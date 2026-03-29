@@ -1,0 +1,1466 @@
+[
+  {
+    "id": "TT-D10-01",
+    "domain": 10,
+    "title": "Mullerian Anomaly Workup: From Suspicion to Surgical Plan",
+    "estimatedMinutes": 20,
+    "steps": [
+      {
+        "id": "s1",
+        "type": "teach",
+        "heading": "The 2021 MAC Classification: Nine Categories",
+        "content": "The ASRM Mullerian Anomalies Classification (MAC 2021) replaced the 1988 AFS system, expanding from uterine-only coverage to include cervical and vaginal anomalies. The nine categories are: (1) Mullerian agenesis (MRKH), (2) cervical agenesis, (3) unicornuate uterus with or without rudimentary horn, (4) uterus didelphys (complete duplication from fusion failure), (5) bicornuate uterus (partial or complete fusion failure), (6) septate uterus, (7) longitudinal vaginal septum, (8) transverse vaginal septum (complete or incomplete), and (9) complex anomalies not fitting a single category. Of these, septate uterus is both the most common and the most surgically treatable. The critical diagnostic distinction between septate and bicornuate uterus rests on a single criterion: the septate uterus has an endometrial septum length greater than 1 cm from the bicornual line with a leading edge angle less than 90 degrees. If the angle is 90 degrees or greater, or the fundal contour is concave, the diagnosis shifts toward bicornuate. This distinction matters because septate uterus is correctable hysteroscopically, whereas bicornuate uterus is not a candidate for metroplasty in most cases."
+      },
+      {
+        "id": "s2",
+        "type": "checkpoint",
+        "prompt": "A pelvic MRI shows a uterine anomaly with two horns. The fundal contour is convex (outward). The internal septum measures 1.8 cm from the bicornual line and the leading edge angle is 72 degrees. Is this a septate or bicornuate uterus, and why does it matter clinically?",
+        "reveal": "This is a septate uterus. The diagnostic criteria are met: septum length greater than 1 cm from the bicornual line (1.8 cm) AND leading edge angle less than 90 degrees (72 degrees). A convex fundal contour further supports this -- bicornuate uteri typically have a concave fundal indentation. This distinction matters because a septate uterus is correctable by hysteroscopic metroplasty, which may reduce miscarriage rates. Bicornuate uterus, by contrast, is not amenable to hysteroscopic correction and management is typically expectant or involves cerclage for cervical insufficiency."
+      },
+      {
+        "id": "s3",
+        "type": "teach",
+        "heading": "Renal Screening: The Non-Negotiable Companion Workup",
+        "content": "All patients diagnosed with any Mullerian anomaly must undergo renal imaging. The embryologic rationale is that the Mullerian (paramesonephric) and mesonephric (Wolffian) duct systems develop in close anatomic proximity and temporal coordination. Disruption of one frequently disrupts the other. The rates are striking: Mullerian agenesis (MRKH) carries approximately 40% incidence of associated renal anomalies, including unilateral renal agenesis, pelvic kidney, horseshoe kidney, hydronephrosis, and ureteral duplication. Unilateral obstructed anomalies -- such as an obstructed hemivagina with ipsilateral renal agenesis (OHVIRA syndrome) -- have ipsilateral renal agenesis in up to 95% of cases. Even septate and bicornuate uteri, though the association is weaker, justify at minimum a screening renal ultrasound. Board questions frequently test whether a candidate remembers to order renal imaging -- failure to screen is considered a management error."
+      },
+      {
+        "id": "s4",
+        "type": "scenario",
+        "prompt": "A 16-year-old presents with primary amenorrhea. She has normal breast development (Tanner V) and normal external genitalia, but examination reveals an absent vaginal canal. Pelvic MRI confirms an absent uterus and upper vagina with normal-appearing bilateral ovaries. What is your diagnostic approach and what must you rule out?",
+        "branches": [
+          {
+            "label": "Diagnose MRKH, order renal ultrasound, and begin counseling about neovagina creation",
+            "optimal": false,
+            "feedback": "You are correct that renal imaging is mandatory, but you cannot diagnose MRKH without first ruling out complete androgen insensitivity syndrome (CAIS). Both MRKH and CAIS present with primary amenorrhea, absent vagina, and absent uterus. The distinguishing test is serum testosterone: female range confirms MRKH (46,XX), while male range indicates CAIS (46,XY). CAIS carries a 14-22% gonadal malignancy risk, making this distinction critical. A karyotype should also be obtained."
+          },
+          {
+            "label": "Check serum testosterone and karyotype to distinguish MRKH from CAIS, then order renal ultrasound",
+            "optimal": true,
+            "feedback": "Correct. The two conditions that present with absent vagina and absent uterus in an otherwise phenotypically female adolescent are MRKH (46,XX, female testosterone) and CAIS (46,XY, male-range testosterone). CAIS accounts for approximately 5% of primary amenorrhea and carries gonadal malignancy risk of 14-22%, requiring gonadectomy after breast development and adult stature. MRKH requires renal imaging because approximately 40% have renal anomalies. Both diagnoses require sensitive multidisciplinary counseling."
+          },
+          {
+            "label": "Order FSH and estradiol to evaluate for primary ovarian insufficiency",
+            "optimal": false,
+            "feedback": "FSH and estradiol would evaluate ovarian function, but this patient has normal breast development (Tanner V), confirming adequate estrogen production. The primary finding here is anatomic -- absent uterus and vagina -- not ovarian failure. The correct next step is distinguishing between the two causes of absent Mullerian structures."
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "type": "teach",
+        "heading": "Imaging Strategy: Layered Approach to Classification",
+        "content": "The diagnostic imaging pathway for suspected Mullerian anomalies proceeds in layers. Pelvic ultrasound (ideally 3D transvaginal) is the first-line screening tool and can identify most anomalies, assess endometrial morphology, and evaluate ovarian position and structure. When the distinction between septate and bicornuate uterus is uncertain on ultrasound, MRI is the definitive modality -- it provides superior soft tissue contrast, can delineate the fundal contour, measure septum angle, and identify associated cervical or vaginal anomalies. HSG has historically been used but cannot reliably differentiate septate from bicornuate uterus and may miss vaginal and cervical anomalies entirely. Sonohysterography adds intracavitary detail to the ultrasound examination and can characterize the depth and breadth of a septum. For complex anomalies (MAC category 9), MRI is typically indispensable. The ASRM provides an interactive MAC Tool through the ASRM Academy that guides standardized classification using imaging findings. In primary amenorrhea, abdominal ultrasound may be needed when vaginal access is not possible -- it can confirm uterus presence or absence but has limited resolution for rudimentary or prepubertal uterine structures."
+      },
+      {
+        "id": "s6",
+        "type": "reveal",
+        "heading": "Mullerian Anomaly Quick-Reference Decision Table",
+        "table": {
+          "columns": [
+            "Anomaly",
+            "MAC Category",
+            "Renal Risk",
+            "Key Diagnostic Finding",
+            "Primary Intervention"
+          ],
+          "rows": [
+            [
+              "MRKH",
+              "1",
+              "~40%",
+              "Absent uterus + upper vagina; normal ovaries; 46,XX; female testosterone",
+              "Neovagina creation; surrogacy or uterus transplant for reproduction"
+            ],
+            [
+              "Unicornuate",
+              "3",
+              "Variable",
+              "Single horn +/- rudimentary horn; check for communicating vs noncommunicating horn",
+              "Excise noncommunicating functional horn (hematometra risk); cerclage if needed"
+            ],
+            [
+              "Didelphys",
+              "4",
+              "Variable",
+              "Complete duplication of uterus, cervix, upper vagina",
+              "Usually expectant; resect vaginal septum if obstructing"
+            ],
+            [
+              "Bicornuate",
+              "5",
+              "Variable",
+              "Concave fundal indentation; two horns; angle >=90 degrees",
+              "Expectant management or cerclage; Strassman unification rarely indicated"
+            ],
+            [
+              "Septate",
+              "6",
+              "Low",
+              "Septum >1 cm from bicornual line; angle <90 degrees; convex fundus",
+              "Hysteroscopic metroplasty"
+            ],
+            [
+              "Transverse vaginal septum",
+              "8",
+              "Low",
+              "Complete or incomplete transverse obstruction",
+              "Surgical excision; may present with hematocolpos"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "type": "scenario",
+        "prompt": "A 24-year-old G2P0020 with two first-trimester miscarriages is found on 3D ultrasound to have a uterine anomaly. The fundal contour is smooth and convex. An endometrial septum extends 2.2 cm from the bicornual line with a leading edge angle of 65 degrees. Renal ultrasound is normal bilaterally. She desires pregnancy. What is your management plan?",
+        "branches": [
+          {
+            "label": "Hysteroscopic septum incision, then attempt natural conception",
+            "optimal": true,
+            "feedback": "Correct. This is a septate uterus (septum >1 cm, angle <90 degrees). Septate uterus is the most common Mullerian anomaly and is associated with elevated miscarriage rates. Hysteroscopic metroplasty is a low-morbidity outpatient procedure that reduces the septum. Although no large RCT has definitively proven that septoplasty improves live birth rates, observational data suggest miscarriage rates decrease from approximately 64% preoperative to approximately 7% postoperative, and this remains the standard recommendation for symptomatic patients with recurrent loss."
+          },
+          {
+            "label": "Expectant management -- two losses are within the range of chance",
+            "optimal": false,
+            "feedback": "While two first-trimester losses alone might be managed expectantly in an anatomically normal uterus, the identification of a septate uterus provides a correctable anatomic explanation. Given the low morbidity of hysteroscopic metroplasty and the association between uterine septum and pregnancy loss, intervention is warranted in this clinical context."
+          },
+          {
+            "label": "Abdominal metroplasty (Strassman procedure) given the long septum",
+            "optimal": false,
+            "feedback": "The Strassman procedure is an abdominal approach historically used for bicornuate uteri, not septate uteri. Septate uterus is corrected hysteroscopically regardless of septum length. Abdominal metroplasty carries substantially higher morbidity, creates a uterine scar requiring cesarean delivery, and is not indicated here."
+          }
+        ]
+      },
+      {
+        "id": "s8",
+        "type": "summary",
+        "heading": "Key Takeaways: Mullerian Anomaly Workup",
+        "content": "The MAC 2021 system has nine categories replacing the 1988 AFS classification; it now covers cervical and vaginal anomalies in addition to uterine. The critical diagnostic criterion for septate uterus is septum greater than 1 cm from the bicornual line with leading edge angle less than 90 degrees. Renal screening is mandatory for ALL Mullerian anomalies -- 40% of MRKH and up to 95% of unilateral obstructed anomalies have associated renal defects. Primary amenorrhea with absent uterus requires testosterone and karyotype to distinguish MRKH (46,XX) from CAIS (46,XY; malignancy risk 14-22%). MRI is the definitive imaging modality when ultrasound is inconclusive. Septate uterus is the most common and most treatable anomaly via hysteroscopic metroplasty.",
+        "testCards": [
+          "D10-001",
+          "D10-002",
+          "D10-003",
+          "D10-004"
+        ]
+      }
+    ],
+    "relatedSummaries": [
+      "TS-D13-01",
+      "TS-D13-02"
+    ],
+    "citations": [
+      "ASRM-PCD-030",
+      "ASRM-PCD-012"
+    ]
+  },
+  {
+    "id": "TT-D10-02",
+    "domain": 10,
+    "title": "Myoma Management Before IVF: The Cavity Question",
+    "estimatedMinutes": 18,
+    "steps": [
+      {
+        "id": "s1",
+        "type": "teach",
+        "heading": "The Central Decision: Does the Myoma Distort the Cavity?",
+        "content": "The single most important question in managing uterine fibroids in the infertility patient is whether the myoma distorts the endometrial cavity. This binary determination drives the entire management algorithm. Cavity-distorting fibroids -- submucosal (FIGO type 0, 1, or 2) or intramural with a submucosal component -- have Grade B evidence supporting myomectomy to improve pregnancy rates. Hysteroscopic myomectomy for submucosal fibroids yields a 43.3% pregnancy rate versus 27.2% in untreated controls. Laparoscopic myomectomy for cavity-distorting intramural fibroids shows a 42% live birth rate versus 11% in women with fibroids who did not undergo surgery. Miscarriage rates may decrease dramatically, from 63.6% preoperative to 7.1% postoperative after laparoscopic myomectomy. In contrast, non-cavity-distorting fibroids -- subserosal or intramural without submucosal component -- have Grade C (insufficient) evidence for myomectomy improving fertility. The only randomized controlled trial addressing this question (Casini, 181 women, solitary fibroids 4 cm or less) showed no improvement in pregnancy rates for intramural or subserosal fibroids after myomectomy. Myomectomy may be reasonable if the fibroid is causing severe anatomic distortion that impedes oocyte retrieval, but this is a narrow indication."
+      },
+      {
+        "id": "s2",
+        "type": "checkpoint",
+        "prompt": "A 34-year-old undergoing her first IVF cycle has a 4 cm intramural fibroid in the posterior wall. SHG shows a smooth endometrial contour without cavity distortion. Should you perform a myomectomy before IVF?",
+        "reveal": "No. A non-cavity-distorting intramural fibroid has Grade C (insufficient) evidence for myomectomy improving fertility. The Casini RCT of 181 women with solitary fibroids 4 cm or less showed no pregnancy improvement for intramural or subserosal fibroids. You should proceed with IVF. Myomectomy in this setting adds surgical risk, delays treatment, and has >90% adhesion formation rate after open myomectomy and >=70% after laparoscopic myomectomy, which could paradoxically reduce fertility."
+      },
+      {
+        "id": "s3",
+        "type": "teach",
+        "heading": "Surgical Approaches and Adhesion Risk",
+        "content": "The choice of surgical approach depends on fibroid location and the surgeon's experience. Hysteroscopic myomectomy is the preferred approach for FIGO type 0-2 submucosal fibroids -- it avoids abdominal incision and its associated adhesion risk. For fibroids requiring an abdominal approach, laparoscopic myomectomy is preferred over open myomectomy for comparable reproductive outcomes with lower adhesion burden. However, adhesion formation remains a major concern regardless of route: open myomectomy produces adhesions in >90% of cases, and laparoscopic myomectomy in >=70%. Approximately one-third of open abdominal or pelvic surgery patients are readmitted within 10 years for adhesion-related conditions, and adhesions are the most common cause of postoperative small bowel obstruction (74% of cases). Adhesion prevention is imperfect: Interceed reduces adhesions by 50-60% but requires complete hemostasis to be effective. Seprafilm reduces adhesion formation after myomectomy but has not demonstrated overall SBO reduction and is approved for laparotomy only. Anti-inflammatory agents, dextran, crystalloid irrigation, and heparin are all ineffective. The key preventive strategy remains microsurgical technique and minimally invasive approach. Importantly, laparoscopy does not automatically produce fewer adhesions than laparotomy -- the extent of tissue injury, not the route of access, is the determining factor."
+      },
+      {
+        "id": "s4",
+        "type": "scenario",
+        "prompt": "A 31-year-old with unexplained infertility is found to have a 3 cm FIGO type 1 submucosal fibroid on SHG. She is scheduled for IVF next cycle. Her husband has mild oligozoospermia. How do you counsel her about myomectomy timing relative to IVF?",
+        "branches": [
+          {
+            "label": "Perform hysteroscopic myomectomy first, then proceed to IVF after one recovery cycle",
+            "optimal": true,
+            "feedback": "Correct. A FIGO type 1 submucosal fibroid distorts the cavity and has Grade B evidence supporting removal to improve pregnancy rates. Hysteroscopic myomectomy is a low-morbidity outpatient procedure with rapid recovery. The expected improvement is from approximately 27% to approximately 43% pregnancy rate. One recovery cycle (typically 4-6 weeks) is usually sufficient before proceeding with IVF. Performing IVF without addressing the cavity-distorting fibroid would reduce implantation probability."
+          },
+          {
+            "label": "Proceed with IVF immediately -- the fibroid is only 3 cm and may not matter",
+            "optimal": false,
+            "feedback": "Size alone does not determine clinical significance -- location does. A type 1 submucosal fibroid directly distorts the endometrial cavity regardless of its diameter. Evidence supports that cavity-distorting fibroids reduce IVF success. The short delay for hysteroscopic myomectomy is justified by the expected improvement in implantation rates."
+          },
+          {
+            "label": "Perform laparoscopic myomectomy to completely excise the fibroid and reconstruct the wall",
+            "optimal": false,
+            "feedback": "A type 1 submucosal fibroid is predominantly intracavitary and is optimally managed hysteroscopically. Laparoscopic myomectomy for a type 1 fibroid is unnecessarily invasive, carries >=70% adhesion risk, and creates a uterine scar that may mandate cesarean delivery. Hysteroscopic approach is the correct choice for type 0, 1, and most type 2 submucosal fibroids."
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "type": "teach",
+        "heading": "Size Thresholds and the Evidence Gap",
+        "content": "One of the most challenging aspects of fibroid counseling is the absence of a consensus size threshold. Published studies have examined fibroids ranging from 4 cm or less to 5 cm or greater, and no clear cutoff delineates when a non-cavity-distorting intramural fibroid becomes large enough to warrant prophylactic removal. Some retrospective data suggest that intramural fibroids greater than 4-5 cm may impair IVF outcomes even without obvious cavity distortion, possibly through altered uterine blood flow, myometrial contractility, or local inflammatory milieu. However, these associations are confounded and no RCT supports intervention. The board-safe answer is that cavity distortion -- not size -- remains the primary surgical indication. When counseling patients, it is reasonable to acknowledge the uncertainty: explain that for non-distorting fibroids, the evidence does not support routine removal, but there may be individualized situations (massive fibroid burden impeding retrieval access, rapid growth, symptoms) where surgery is considered. For the board examination, the clean distinction is: cavity-distorting = Grade B evidence for removal; non-cavity-distorting = Grade C, generally not advised."
+      },
+      {
+        "id": "s6",
+        "type": "reveal",
+        "heading": "Fibroid Classification and Management Summary",
+        "table": {
+          "columns": [
+            "FIGO Type",
+            "Location",
+            "Cavity Distortion",
+            "Evidence Grade",
+            "Management"
+          ],
+          "rows": [
+            [
+              "0",
+              "Pedunculated intracavitary",
+              "Yes",
+              "B",
+              "Hysteroscopic myomectomy"
+            ],
+            [
+              "1",
+              "Submucosal (>50% intracavitary)",
+              "Yes",
+              "B",
+              "Hysteroscopic myomectomy"
+            ],
+            [
+              "2",
+              "Submucosal (<50% intracavitary)",
+              "Yes",
+              "B",
+              "Hysteroscopic or combined approach"
+            ],
+            [
+              "3",
+              "Contacts endometrium, 100% intramural",
+              "Possible",
+              "B-C",
+              "Individualize; SHG to assess cavity"
+            ],
+            [
+              "4",
+              "Intramural, no cavity contact",
+              "No",
+              "C",
+              "Generally not advised for fertility"
+            ],
+            [
+              "5-6",
+              "Subserosal (>50% or <50%)",
+              "No",
+              "C",
+              "Not recommended for fertility indication"
+            ],
+            [
+              "7",
+              "Pedunculated subserosal",
+              "No",
+              "C",
+              "Not recommended for fertility indication"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "type": "summary",
+        "heading": "Key Takeaways: Myomas and IVF",
+        "content": "The critical decision is cavity distortion, not fibroid size. Cavity-distorting fibroids (submucosal or intramural with submucosal component) have Grade B evidence for myomectomy before IVF: hysteroscopic myomectomy improves pregnancy rates from 27% to 43% for submucosal fibroids. Non-cavity-distorting fibroids have Grade C evidence and myomectomy is generally not advised. The only RCT (Casini, 181 women) showed no benefit for intramural or subserosal fibroids 4 cm or less. Adhesion rates are high regardless of approach: >90% open, >=70% laparoscopic. Interceed reduces adhesions 50-60% but requires complete hemostasis. No consensus size threshold exists for non-distorting intramural fibroids.",
+        "testCards": [
+          "D10-005",
+          "D10-006",
+          "D10-007"
+        ]
+      }
+    ],
+    "relatedSummaries": [
+      "TS-D10-01",
+      "TS-D10-02",
+      "TS-D10-03"
+    ],
+    "citations": [
+      "ASRM-PCD-061",
+      "ASRM-PCD-053"
+    ]
+  },
+  {
+    "id": "TT-D10-03",
+    "domain": 10,
+    "title": "Hydrosalpinx Treatment Algorithm: Maximizing IVF Outcomes",
+    "estimatedMinutes": 20,
+    "steps": [
+      {
+        "id": "s1",
+        "type": "teach",
+        "heading": "The Hydrosalpinx Effect: Why It Halves Your IVF Success",
+        "content": "Hydrosalpinges reduce IVF pregnancy, implantation, and delivery rates by approximately 50% -- this is among the most impactful modifiable factors in IVF outcomes. Two independent meta-analyses confirmed this effect, and even a unilateral hydrosalpinx reduces pregnancy rates. The mechanisms are multifactorial: hydrosalpinx fluid may mechanically flush embryos from the uterine cavity, decrease endometrial receptivity through chronic exposure to inflammatory mediators, and exert direct embryotoxic effects via altered cytokine and growth factor profiles. Hydrosalpinges visible on transvaginal ultrasound may have a particularly pronounced negative effect, suggesting that larger fluid collections carry proportionally greater harm. This teaching point is critical for understanding why the management algorithm exists: an untreated hydrosalpinx before IVF is a correctable cause of failure. Tubal disease accounts for 25-35% of female factor infertility, and more than half of tubal disease results from prior salpingitis. The standard first-line diagnostic test is HSG, which can identify hydrosalpinx as a filling defect with absent spillage. However, HSG has a 60% false-positive rate for proximal blockage -- this false-positive concern applies to proximal disease, not to the diagnosis of hydrosalpinx, which is usually reliably detected."
+      },
+      {
+        "id": "s2",
+        "type": "teach",
+        "heading": "The Treatment Hierarchy: Salpingectomy Is Gold Standard",
+        "content": "ASRM establishes a clear hierarchy for hydrosalpinx management before IVF: salpingectomy is superior to sclerotherapy, which is superior to aspiration, which is superior to no intervention. Laparoscopic salpingectomy is the gold standard (Grade A evidence) -- randomized trials demonstrate that it restores pregnancy and live birth rates to levels equivalent to women without hydrosalpinx. Even unilateral salpingectomy for unilateral hydrosalpinx improves IVF rates. A critical board fact: salpingectomy does NOT impair ovarian reserve. The preponderance of evidence shows no difference in gonadotropin dose, stimulation duration, peak estradiol levels, number of oocytes retrieved, or embryo quality after salpingectomy. This addresses the common patient concern that removing a tube will reduce egg supply. Proximal tubal occlusion (clipping or coagulation of the isthmic portion) is an effective alternative when salpingectomy is technically difficult due to dense adhesions, supported by 2 RCTs (Grade B). However, there is a theoretical concern that the hydrosalpinx may enlarge after proximal occlusion, so some surgeons add fenestration. Aspiration of hydrosalpinx fluid at the time of oocyte retrieval provides some benefit over no intervention, but results are conflicting and the fluid tends to reaccumulate. Sclerotherapy (ethanol instillation into the hydrosalpinx) has a similar recurrence rate to aspiration (20-30%) but produces better pregnancy outcomes."
+      },
+      {
+        "id": "s3",
+        "type": "checkpoint",
+        "prompt": "A patient asks: 'If you remove my tube, won't I lose eggs on that side?' How do you respond based on ASRM evidence?",
+        "reveal": "The preponderance of evidence shows that salpingectomy does NOT impair ovarian reserve. Studies comparing stimulation parameters before and after salpingectomy find no difference in gonadotropin dose required, stimulation duration, peak estradiol levels, number of oocytes retrieved, or embryo quality. The ovarian blood supply comes primarily from the ovarian artery (a direct branch of the aorta) and the ovarian branch of the uterine artery. Careful surgical technique preserving the mesosalpinx vasculature minimizes any theoretical risk to ovarian perfusion. In fact, the untreated hydrosalpinx poses a greater threat to fertility outcomes than salpingectomy does."
+      },
+      {
+        "id": "s4",
+        "type": "scenario",
+        "prompt": "A 29-year-old with bilateral hydrosalpinges (left 2 cm, right 1.5 cm) and no other infertility factors is referred for IVF. She prefers to avoid surgery. On the left side the mucosa appears lush on prior laparoscopy, and the tube was mildly dilated. The right side has dense adhesions and absent mucosa. How do you counsel her?",
+        "branches": [
+          {
+            "label": "Recommend bilateral salpingectomy, then IVF",
+            "optimal": false,
+            "feedback": "The left tube has features of good-prognosis distal disease: mild dilation (<3 cm), lush mucosa, limited adhesions. Good-prognosis mild hydrosalpinges treated with neosalpingostomy yield intrauterine pregnancy rates of 58-77%. At age 29 with no other factors, the left tube deserves consideration for repair rather than removal. The right side with dense adhesions and absent mucosa has poor prognosis and should be addressed surgically."
+          },
+          {
+            "label": "Left neosalpingostomy (repair) with right salpingectomy, attempt natural conception for 6-12 months, then IVF if needed",
+            "optimal": true,
+            "feedback": "Correct. This is a nuanced approach that respects the prognostic difference between the two tubes. The left tube meets good-prognosis criteria: tube <3 cm, lush mucosa, limited adhesions -- neosalpingostomy yields 58-77% IUP rates for mild disease. The right tube has poor-prognosis features (dense adhesions, absent mucosa, IUP rate 0-22%) and should be removed to prevent ongoing hydrosalpinx fluid from impairing fertility. At 29 with no other factors, allowing 6-12 months for natural conception through the repaired tube is reasonable. If she does not conceive, she proceeds to IVF with the hydrosalpinx effect already eliminated."
+          },
+          {
+            "label": "Proceed directly to IVF without surgery since she prefers to avoid it",
+            "optimal": false,
+            "feedback": "Bilateral hydrosalpinges reduce IVF pregnancy rates by approximately 50%. Proceeding without addressing this is leaving a major modifiable factor uncorrected. You must counsel that her IVF success rate would be approximately halved. Even the minimum intervention -- proximal tubal occlusion of both tubes -- would significantly improve her IVF outcomes."
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "type": "teach",
+        "heading": "Sterilization Reversal: When It Beats IVF",
+        "content": "A related tubal surgery decision involves women requesting sterilization reversal. Age is the dominant prognostic factor. Microsurgical anastomosis yields pooled pregnancy rates of 65-68%. The age-stratified data are critical: women under 30 achieve 88% pregnancy rates; women under 40 reach >90% cumulative pregnancy by 2 years; women 40-45 achieve 45% pregnancy with a 26% miscarriage rate. For women under 37, cumulative delivery rates are actually higher with tubal anastomosis than IVF (72% vs 52%). Above age 37, no significant difference exists, and above 40, IVF becomes more cost-effective. Minimum tubal length for reversal is 4 cm -- defer if predicted shorter. Ectopic pregnancy risk after anastomosis is 4-8%, compared to 1.4% with IVF. The sterilization method also matters: rings and clips have better reversal prognosis than ligation with resection, which is better than coagulation. If no pregnancy occurs within 6 months of reversal, tubal patency should be reassessed. A notable fellowship training gap: 43% of REI fellows had not performed tubal anastomosis as primary surgeon."
+      },
+      {
+        "id": "s6",
+        "type": "reveal",
+        "heading": "Hydrosalpinx Management Algorithm",
+        "table": {
+          "columns": [
+            "Clinical Scenario",
+            "Recommended Intervention",
+            "Evidence Grade",
+            "Key Numbers"
+          ],
+          "rows": [
+            [
+              "Any hydrosalpinx before IVF",
+              "Salpingectomy (gold standard)",
+              "A",
+              "Restores rates to non-hydrosalpinx levels"
+            ],
+            [
+              "Salpingectomy technically difficult",
+              "Proximal tubal occlusion",
+              "B",
+              "2 RCTs support; consider fenestration"
+            ],
+            [
+              "Hydrosalpinx discovered during IVF stim",
+              "Aspiration at retrieval",
+              "B",
+              "Benefit for newly discovered; less for pre-existing"
+            ],
+            [
+              "Patient declines surgery",
+              "Sclerotherapy (ethanol instillation)",
+              "B",
+              "Recurrence 20-30%; better outcomes than aspiration"
+            ],
+            [
+              "Mild hydrosalpinx, young patient, no other factors",
+              "Neosalpingostomy (repair)",
+              "B",
+              "IUP 58-77% for good prognosis; tube <3 cm, lush mucosa"
+            ],
+            [
+              "Severe hydrosalpinx (dense adhesions, absent mucosa)",
+              "Salpingectomy, then IVF",
+              "A",
+              "IUP 0-22% with repair; do not attempt salpingostomy"
+            ],
+            [
+              "Sterilization reversal, age <37",
+              "Microsurgical anastomosis",
+              "B",
+              "72% cumulative delivery vs 52% IVF; min length 4 cm"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "type": "checkpoint",
+        "prompt": "What is the minimum tubal length required for sterilization reversal, and below what age is anastomosis superior to IVF in cumulative delivery rates?",
+        "reveal": "Minimum tubal length for reversal is 4 cm -- if the predicted remaining length after reapproximation is less than 4 cm, the patient should be deferred to IVF. Tubal anastomosis is superior to IVF in cumulative delivery rates for women under age 37 (72% vs 52%). Above 37, no significant difference exists. Above 40, anastomosis becomes more costly than IVF. The ectopic rate after anastomosis is 4-8% versus 1.4% for IVF."
+      },
+      {
+        "id": "s8",
+        "type": "summary",
+        "heading": "Key Takeaways: Hydrosalpinx Management",
+        "content": "Hydrosalpinges reduce IVF pregnancy rates by approximately 50% -- even unilateral. The treatment hierarchy is salpingectomy > sclerotherapy > aspiration > no intervention. Salpingectomy is gold standard (Grade A), restores IVF rates to normal, and does NOT impair ovarian reserve. Proximal tubal occlusion is an effective alternative (Grade B, 2 RCTs). Good-prognosis distal disease (tube <3 cm, lush mucosa) can be repaired with neosalpingostomy (IUP 58-77%). Sterilization reversal is superior to IVF for women under 37 (72% vs 52% cumulative delivery); minimum tubal length is 4 cm. Ectopic risk: 4-8% after reversal vs 1.4% IVF.",
+        "testCards": [
+          "D10-008",
+          "D10-009",
+          "D10-010",
+          "D10-011"
+        ]
+      }
+    ],
+    "relatedSummaries": [
+      "TS-D01-02",
+      "TS-D01-06"
+    ],
+    "citations": [
+      "ASRM-PCD-039",
+      "Camus E et al. Hum Reprod 1999;14:1243-9 (Hydrosalpinx meta-analysis)",
+      "van Seeters JAH et al. Hum Reprod Update 2017;23:358-70 (Sterilization reversal systematic review)"
+    ]
+  },
+  {
+    "id": "TT-D11-01",
+    "domain": 11,
+    "title": "Donor Screening Requirements: FDA, ASRM, and Clinical Practice",
+    "estimatedMinutes": 22,
+    "steps": [
+      {
+        "id": "s1",
+        "type": "teach",
+        "heading": "Donor Age and Use Limits",
+        "content": "Sperm donors should be legal adults, ideally 21 or older; donors under 21 require a mental health evaluation. Oocyte donors should preferably be between 21 and 34 years of age. Oocyte donors under 21 require a mental health evaluation and individualized decision-making; those over 34 must have the age-related increase in cytogenetic risk and potential decrease in pregnancy rates disclosed to recipients. Donor use limits are set to minimize population-level risks: sperm donors are limited to no more than 25 births per 800,000 population to reduce consanguinity risk, and oocyte donors are limited to a maximum of 6 stimulated cycles per donor because cumulative ovarian stimulation risk (severe OHSS, surgical complications) reaches 8-13% after 6 cycles. Quarantine requirements differ critically between gamete types: nondirected sperm donors require 6-month quarantine with repeat infectious disease testing; directed sperm donors should have greater than 35 days quarantine with repeat testing per ASRM recommendation (though not FDA-required). Oocyte quarantine is NOT required by FDA for either nondirected or directed donation -- this asymmetry reflects the viability of cryopreserving sperm but the historical challenges with oocyte cryopreservation."
+      },
+      {
+        "id": "s2",
+        "type": "teach",
+        "heading": "FDA-Required Infectious Disease Testing",
+        "content": "All genetic contributors (sperm and oocyte donors) must undergo a standardized panel of laboratory testing. For sperm donors, testing must be completed within 7 days of semen production. For oocyte donors, testing must be performed within 30 days before OR up to 7 days after oocyte acquisition. The required tests include: Chlamydia trachomatis and Neisseria gonorrhoeae (both by NAAT); Hepatitis B (surface antigen, core antibody IgG and IgM, and NAAT); Hepatitis C (antibody or NAAT); HIV-1 and HIV-2 (antibody, group O antibody, and combined NAAT); syphilis (nontreponemal or treponemal screening); and West Nile Virus (NAAT, either year-round or seasonally June 1 through October 31). Two additional tests are required for sperm donors only: HTLV-I/II and CMV IgM/IgG. FDA physical examination is required before acceptance and every 6 months while the donor remains active, with specific exclusion criteria including genital ulcerative lesions, needle tracks (including those obscured by tattoos), disseminated lymphadenopathy, unexplained oral thrush, and Kaposi sarcoma spots."
+      },
+      {
+        "id": "s3",
+        "type": "checkpoint",
+        "prompt": "A 26-year-old oocyte donor had her infectious disease panel drawn 40 days before her retrieval. She completed her stimulation and is ready for retrieval tomorrow. Is her testing current?",
+        "reveal": "No. Her testing is out of the required window. For oocyte donors, FDA requires testing within 30 days before OR up to 7 days after oocyte acquisition. At 40 days before retrieval, the pre-acquisition window has been exceeded. She must either have repeat testing done before the retrieval proceeds, or the testing must be completed within 7 days after retrieval. This is a common board question testing knowledge of the asymmetric timing requirements."
+      },
+      {
+        "id": "s4",
+        "type": "teach",
+        "heading": "FDA Deferral Periods and Genetic Screening",
+        "content": "Donors must be deferred for specific risk behaviors within defined timeframes. The key numbers to memorize: males with sex with another male -- 5 years; sex for money or drugs -- 5 years; nonmedical injected drugs -- 5 years; incarceration greater than 72 hours -- 12 months; treatment for syphilis, gonorrhea, or chlamydia -- 12 months; body piercing or tattoo with non-sterile technique -- 12 months; West Nile Virus diagnosis -- 120 days from symptom onset; Zika diagnosis -- 6 months; smallpox vaccination -- 21 days post-vaccination until scab separation; UK residence 1980-1996 for 3 or more months cumulative -- permanent deferral for vCJD risk; European residence 1980-present for 5 or more years cumulative -- permanent deferral. Mandatory genetic screening for ALL donors includes: cystic fibrosis carrier status, spinal muscular atrophy carrier status, and thalassemia/hemoglobinopathy carrier status. Pan-ethnic expanded carrier panels are now recommended over ethnicity-based panels. Fragile X screening may be considered for all oocyte donors regardless of family history."
+      },
+      {
+        "id": "s5",
+        "type": "scenario",
+        "prompt": "An oocyte donor candidate has a maternal aunt with schizophrenia and a paternal cousin with autism spectrum disorder. Her own mental health history is unremarkable. She is 25, healthy, and motivated. How do you handle her candidacy?",
+        "branches": [
+          {
+            "label": "Exclude -- first-degree relative with serious mental illness is a disqualifier",
+            "optimal": false,
+            "feedback": "Review the family relationship carefully. A maternal aunt is a second-degree relative, not a first-degree relative. ASRM exclusion criteria specify personal history of serious mental illness (bipolar, schizophrenia, schizoaffective, major depression) OR first-degree relative with the same. An aunt is not a first-degree relative. Similarly, a paternal cousin with ASD is a third-degree relative. ASRM exclusion requires personal history of ASD or first-degree relative."
+          },
+          {
+            "label": "Proceed with full evaluation -- these are second-degree relatives and do not meet exclusion criteria",
+            "optimal": true,
+            "feedback": "Correct. First-degree relatives include parents, siblings, and children. A maternal aunt is a second-degree relative and a paternal cousin is a third-degree relative. While the family history should be documented and disclosed to recipients as part of comprehensive counseling, neither finding meets the ASRM threshold for exclusion. The donor should undergo full psychological evaluation, standardized testing, and three-generation family history review by a genetics professional."
+          },
+          {
+            "label": "Handle as case-by-case -- ADHD and ASD are evaluated individually",
+            "optimal": false,
+            "feedback": "The cousin has ASD, not the donor herself. The case-by-case category for ASD applies to the donor's personal history or a first-degree relative. A distant relative with ASD is part of the comprehensive family history but does not trigger individual case-by-case review under ASRM criteria."
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "type": "teach",
+        "heading": "Ineligible Tissue and the 2022 Terminology Update",
+        "content": "A critically misunderstood concept: FDA 'ineligible' does NOT mean excluded. Embryos from ineligible contributors CAN be transferred with appropriate labeling of increased risks plus verbal consent from both intended parents and gestational carrier (if applicable). Examples: if a sperm donor tests positive for syphilis, gonorrhea, or chlamydia, the donor is treated, retested, and deferred for 3 months post-treatment. For CMV active infection, the donor is excluded until signs of active infection resolve. Record keeping requirements differ between FDA and ASRM: FDA requires minimum 10 years for donor records (some states mandate longer), while ASRM recommends permanent records to serve as a future medical resource for donor-conceived offspring. The 2022 ASRM terminology update replaced 'known donor' with 'directed (identified) donor' and 'anonymous donor' with 'nonidentified donor.' The rationale acknowledges that perpetual anonymity is no longer possible: tens of millions of people are now in direct-to-consumer genetic databases, making identification of any gamete donor theoretically possible. Selling embryos is ethically unacceptable per ASRM, and donors should receive no compensation for embryos themselves."
+      },
+      {
+        "id": "s7",
+        "type": "reveal",
+        "heading": "Donor Screening Timeline Summary",
+        "table": {
+          "columns": [
+            "Requirement",
+            "Sperm Donor",
+            "Oocyte Donor"
+          ],
+          "rows": [
+            [
+              "Age preference",
+              ">=21 (legal adult minimum)",
+              "21-34 preferred"
+            ],
+            [
+              "Use limit",
+              "25 births per 800,000 population",
+              "6 stimulated cycles maximum"
+            ],
+            [
+              "Quarantine (nondirected)",
+              "6 months with repeat testing",
+              "NOT required"
+            ],
+            [
+              "Testing window",
+              "Within 7 days of production",
+              "30 days before OR 7 days after acquisition"
+            ],
+            [
+              "HTLV-I/II required",
+              "Yes",
+              "No"
+            ],
+            [
+              "CMV IgM/IgG required",
+              "Yes",
+              "No"
+            ],
+            [
+              "Physical exam frequency",
+              "Every 6 months while active",
+              "Every 6 months while active"
+            ],
+            [
+              "Re-evaluation threshold",
+              ">24 months since prior psych eval",
+              ">24 months since prior psych eval"
+            ],
+            [
+              "Record retention (FDA)",
+              ">=10 years",
+              ">=10 years"
+            ],
+            [
+              "Record retention (ASRM)",
+              "Permanent",
+              "Permanent"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "s8",
+        "type": "summary",
+        "heading": "Key Takeaways: Donor Screening",
+        "content": "Oocyte donors preferably 21-34, max 6 cycles. Sperm donors limited to 25 births per 800,000 population. Sperm quarantine is 6 months (nondirected); oocyte quarantine is NOT required. Testing windows differ: sperm within 7 days; oocytes within 30 days before or 7 days after. HTLV and CMV testing required for sperm only. Mandatory genetic screening for all: CF, SMA, thalassemia/hemoglobinopathy -- pan-ethnic expanded panels preferred. Exclude for personal or first-degree-relative serious mental illness, ASD, major malformations. 'Ineligible' does NOT mean excluded -- informed consent allows transfer. Permanent anonymity is no longer possible; terminology updated in 2022. FDA requires 10-year records; ASRM recommends permanent.",
+        "testCards": [
+          "D11-001",
+          "D11-002",
+          "D11-003",
+          "D11-004",
+          "D11-005"
+        ]
+      }
+    ],
+    "relatedSummaries": [
+      "TS-D14-07"
+    ],
+    "citations": [
+      "ASRM-PCD-005",
+      "ASRM-PCD-025"
+    ]
+  },
+  {
+    "id": "TT-D11-02",
+    "domain": 11,
+    "title": "Gestational Carrier Evaluation: Medical, Psychological, and Legal",
+    "estimatedMinutes": 18,
+    "steps": [
+      {
+        "id": "s1",
+        "type": "teach",
+        "heading": "Indications and Selection Criteria",
+        "content": "Gestational carrier (GC) arrangements are indicated for: absent uterus (congenital MRKH or post-hysterectomy), significant uterine anomaly (irreparable Asherman syndrome, unicornuate with recurrent loss), absolute medical or psychological contraindication to pregnancy (pulmonary hypertension, severe cardiac disease), serious conditions exacerbated by pregnancy, biologic inability to carry (single male, male couple), and multiple unexplained IVF failures despite good embryo quality (consideration for unidentified endometrial factor). GC selection criteria include: preferred age 21-45 (above 45 requires informed consent about maternal age risks); parity of at least one prior term uncomplicated pregnancy, no more than 5 total deliveries, and no more than 3 cesarean deliveries; stable family environment with adequate support; no current psychoactive medication use; and no unresolved substance abuse, child abuse, depression, anxiety, eating disorders, or traumatic pregnancy or delivery experiences. Single embryo transfer is strongly recommended for ALL GC cycles given the health risks of multiple gestations in a carrier who has no genetic stake in the offspring."
+      },
+      {
+        "id": "s2",
+        "type": "teach",
+        "heading": "Psychological Evaluation: Standardized Testing Required",
+        "content": "Every GC and her partner must undergo psychological evaluation by a qualified mental health professional experienced in GC evaluations. This is not optional counseling -- it is a mandatory assessment. The evaluation includes standardized testing with either the PAI (Personality Assessment Inventory) or MMPI (Minnesota Multiphasic Personality Inventory). The clinical interview covers social, educational, and family history; psychiatric history including perinatal mood disorders, depression, bipolar disorder, psychosis, eating disorders, hospitalizations, and suicide attempts; current relationships and support system; occupational stability; reproductive and sexual trauma history; substance use history; physical, emotional, and sexual abuse history; legal history including bankruptcy, custody disputes, and child welfare involvement; personality assessment (maturity, judgment, assertiveness, empathy); previous GC experience or rejections; motivation and compensation plans; and coercion assessment examining financial, personal, familial, or dual-relationship pressures. GC rejection criteria include inadequate cognitive functioning, financial or emotional coercion, abnormal psychological testing, unresolved substance abuse or abuse history, current psychoactive medication, history of major depression or postpartum mood disorder, interpersonal instability, inability to emotionally separate from the child, and motivation to use compensation for own infertility treatment."
+      },
+      {
+        "id": "s3",
+        "type": "scenario",
+        "prompt": "A GC candidate is a 38-year-old G3P2012 who had two uncomplicated vaginal deliveries and one first-trimester miscarriage. She takes sertraline 50 mg daily for mild generalized anxiety. She has a strong support system, stable employment, and prior experience as a GC 4 years ago. Does she meet criteria?",
+        "branches": [
+          {
+            "label": "She meets criteria -- prior successful GC experience and adequate parity are strong positives",
+            "optimal": false,
+            "feedback": "She has a disqualifying factor: current psychoactive medication use. ASRM states 'no current psychoactive medication' as a selection criterion. Sertraline is an SSRI and qualifies as psychoactive medication. She would need to discuss medication discontinuation with her prescribing provider and undergo re-evaluation. This does not necessarily permanently disqualify her, but she does not currently meet criteria."
+          },
+          {
+            "label": "She does not currently meet criteria due to psychoactive medication use, but may be reconsidered if she discontinues sertraline under medical supervision",
+            "optimal": true,
+            "feedback": "Correct. Current psychoactive medication use is listed among GC selection criteria. She is otherwise an excellent candidate: adequate age (38, within 21-45 range), parity of 2 term deliveries (<=5 total, <=3 cesareans), stable support, and prior GC experience. However, the medication issue must be resolved. If her anxiety is managed without medication and psychological evaluation confirms stability, she could be reconsidered. Her prior GC experience 4 years ago would also require re-evaluation since the threshold for psych re-assessment is >24 months."
+          },
+          {
+            "label": "She is disqualified because her anxiety disorder represents a history of significant anxiety disorder",
+            "optimal": false,
+            "feedback": "Mild generalized anxiety managed on low-dose sertraline is not automatically a permanent disqualifier. The rejection criterion is 'history of major depression, postpartum mood disorder, bipolar, psychosis, or significant anxiety disorder.' Whether her GAD qualifies as 'significant' requires clinical judgment during the psychological evaluation. The more actionable issue is the current psychoactive medication use, which is a clearer disqualifier."
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "type": "teach",
+        "heading": "Legal Requirements and Conflict of Interest Rules",
+        "content": "Legal protections are extensive and non-negotiable. Independent legal counsel is required for EACH participant or couple -- the GC and her partner, the intended parents, and any gamete donors must each have their own attorney. A fully executed legal agreement must be in place before ANY treatment begins, no later than IVF cycle initiation. The agreement must cover: legal parentage, conduct during pregnancy, prenatal testing and pregnancy management decisions, delivery arrangements, medical expenses, fees, risk allocation, and escrow arrangements. A legal clearance letter to the physician must specify the maximum number of embryos to transfer, the maximum number of transfer attempts, and time limits. Critically, no agreement should contradict the GC's constitutionally protected reproductive decision-making -- the GC retains autonomy over medical decisions about her body during pregnancy. A strict conflict of interest prohibition applies: no practice owner, operator, director, or employee may serve as a gestational carrier or intended parent within that practice. Vaccination requirements are now recommended: clinics should strongly consider requiring GC vaccination per CDC, ACOG, and ASRM guidelines and advise intended parents to include vaccination requirements in contracts."
+      },
+      {
+        "id": "s5",
+        "type": "checkpoint",
+        "prompt": "Name three criteria that would lead to rejection of intended parents (not the GC) from a gestational carrier arrangement.",
+        "reveal": "Intended parent rejection criteria include: (1) inability to maintain a respectful relationship with the GC; (2) current or previous perpetrator of abuse or child welfare involvement; (3) gross marital or relationship instability; (4) failure to follow ASRM embryo transfer guidance (demanding more embryos than recommended); (5) inability to agree with the GC on embryo number, selective reduction, or termination decisions; (6) ongoing legal disputes; (7) noncompliance or problematic interactions with staff; and (8) concurrent pregnancies with more than one GC simultaneously or with both a GC and the IP herself."
+      },
+      {
+        "id": "s6",
+        "type": "summary",
+        "heading": "Key Takeaways: Gestational Carrier Evaluation",
+        "content": "GC preferred age 21-45; parity >=1 term uncomplicated pregnancy, <=5 deliveries, <=3 cesareans. SET strongly recommended for all GC cycles. Mandatory psychological evaluation with PAI or MMPI standardized testing. Current psychoactive medication is a disqualifier. Independent legal counsel required for each party; fully executed agreement before any treatment. Conflict of interest: no practice employee may serve as GC or IP. GC retains constitutionally protected reproductive autonomy during pregnancy. Intended parents can also be rejected for abuse history, instability, noncompliance, or concurrent pregnancies.",
+        "testCards": [
+          "D11-006",
+          "D11-007",
+          "D11-008"
+        ]
+      }
+    ],
+    "relatedSummaries": [
+      "TS-D11-01",
+      "TS-D11-02",
+      "TS-D11-03"
+    ],
+    "citations": [
+      "ASRM-PCD-024",
+      "ASRM-PCD-036"
+    ]
+  },
+  {
+    "id": "TT-D11-03",
+    "domain": 11,
+    "title": "Cross-Border Reproduction: Ethics and Provider Duties",
+    "estimatedMinutes": 15,
+    "steps": [
+      {
+        "id": "s1",
+        "type": "teach",
+        "heading": "Why Patients Cross Borders: Four Motivations",
+        "content": "Cross-border reproductive care (CBRC) is defined as patients traveling outside their country of domicile to seek ART services. The phenomenon is expanding globally, driven by four main motivations: first, access to broader or higher-quality care that is unavailable domestically; second, cost reduction -- fertility treatment costs vary dramatically between countries; third, circumvention of legal restrictions in the departure country (bans on surrogacy, age limits, embryo selection, donor anonymity requirements); and fourth, privacy or cultural comfort in the destination country. Data show that nonresident patients use PGT and gestational carrier services at substantially higher rates than resident patients, confirming that these specific services are primary drivers of CBRC. The ethical complexity arises because CBRC simultaneously expands reproductive access (a benefit) and may expose patients to exploitation, substandard care, or complications that are difficult to manage upon return home. Multiple stakeholders are affected: patients, potential offspring, ART providers in both countries, gamete donors, gestational carriers, and local populations in destination countries."
+      },
+      {
+        "id": "s2",
+        "type": "teach",
+        "heading": "Differentiated Provider Duties",
+        "content": "ASRM draws a critical distinction between the duties of physicians in the departure country versus the destination country. Departure country physicians have no independent duty to inform patients about CBRC opportunities -- they are not obligated to say 'you could go to country X for surrogacy.' However, they must not misinform patients when directly asked about ART options abroad. If a patient asks whether surrogacy is available elsewhere, the physician cannot deny it or provide inaccurate information. Destination country physicians must uphold local standards of care and legal requirements. They must ensure informed consent meets established ethical standards regardless of the patient's international status. However, they have no duty to investigate or disclose legal or practical barriers the patient may face upon return to their home country. The practical implications of this framework: a US-based REI whose patient travels to Europe for treatment has no obligation to arrange or facilitate that care, but should not obstruct the patient's informed decision-making. A physician in the destination country treats the patient to local standards and is not responsible for how the patient's home country will view the resulting pregnancy or child."
+      },
+      {
+        "id": "s3",
+        "type": "scenario",
+        "prompt": "A 48-year-old patient in your US clinic has been denied donor-egg IVF at several programs due to her age. She asks you directly: 'Can I get this treatment in another country with less restrictive age policies?' How should you respond?",
+        "branches": [
+          {
+            "label": "Decline to discuss international options -- it is not your responsibility to facilitate CBRC",
+            "optimal": false,
+            "feedback": "While you have no duty to proactively inform about CBRC, you MUST NOT misinform when directly asked. The patient has posed a direct question. Refusing to engage is acceptable only if you are genuinely uninformed, but you cannot deny that such options exist. The ethical standard requires that you not obstruct her informed decision-making."
+          },
+          {
+            "label": "Acknowledge that age policies vary by country, explain the medical risks of pregnancy at 48 with donor eggs, and recommend she consult a qualified legal expert before pursuing CBRC",
+            "optimal": true,
+            "feedback": "Correct. You must not misinform when directly questioned. You should honestly acknowledge that age restrictions vary internationally. However, your primary obligation remains her medical welfare: counseling about the elevated obstetric risks of pregnancy at 48 (even with donor oocytes, uterine and vascular aging increase risk of hypertension, gestational diabetes, preeclampsia, and cesarean delivery). Recommending legal consultation about both the destination and departure country implications fulfills your duty of care without facilitating or obstructing."
+          },
+          {
+            "label": "Provide her with specific clinic names and contact information for international programs you know accept older patients",
+            "optimal": false,
+            "feedback": "While not ethically prohibited, actively facilitating CBRC by providing specific referrals to international clinics extends beyond your obligation and could raise liability concerns. The appropriate response is to confirm that options exist, provide thorough medical counseling about age-related risks, and recommend she consult qualified legal and medical professionals in the destination country."
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "type": "teach",
+        "heading": "Harms, Benefits, and the Medical Record Gap",
+        "content": "CBRC carries specific risks beyond those of domestic ART. Multiple pregnancies are more common when patients seek care in countries with less restrictive embryo transfer policies, leading to poorer obstetric and neonatal outcomes -- costs that are often borne by the home country's healthcare system. Medical record continuity is a significant concern: patients returning from international treatment may have incomplete records, and complications may be managed by physicians unfamiliar with the protocols used. Some patients withhold information about international fertility care from their home providers, compounding the continuity gap. Quality and consent issues include reduced quality of care due to language barriers, time pressures during travel, different ethical standards, and limited transparency from CBRC brokers and intermediary agencies. Financial exploitation is possible when clinics or brokers provide inadequate pre-treatment counseling. Offspring may face challenges regarding citizenship, legal parentage, and access to genetic information about donors. Against these harms, CBRC provides tangible benefits: access to parenthood for individuals who could not conceive domestically, economic activity supporting reproductive medicine infrastructure in destination countries, and the philosophical benefit that improved access creates offspring who would otherwise not exist."
+      },
+      {
+        "id": "s5",
+        "type": "summary",
+        "heading": "Key Takeaways: Cross-Border Reproduction Ethics",
+        "content": "Four motivations drive CBRC: broader access, lower cost, legal circumvention, privacy. PGT and GC services are used at disproportionately high rates by international patients. Departure country physicians: no duty to inform about CBRC but must not misinform when asked directly. Destination country physicians: must uphold local standards; no duty to investigate home-country barriers. Medical record gaps and multiple pregnancy rates are primary patient safety concerns. Patients should be referred to qualified legal experts for both departure and destination country implications. CBRC is neither categorically beneficial nor harmful -- case-by-case ethical analysis is required.",
+        "testCards": [
+          "D11-009",
+          "D11-010"
+        ]
+      }
+    ],
+    "relatedSummaries": [
+      "TS-D14-09"
+    ],
+    "citations": [
+      "ASRM-EC-020"
+    ]
+  },
+  {
+    "id": "TT-D13-01",
+    "domain": 13,
+    "title": "Amenorrhea Diagnostic Tree: Primary and Secondary",
+    "estimatedMinutes": 22,
+    "steps": [
+      {
+        "id": "s1",
+        "type": "teach",
+        "heading": "Definitions and Evaluation Triggers",
+        "content": "Primary amenorrhea evaluation should be initiated by age 15 in girls with normal secondary sexual development, within 5 years after breast development if thelarche occurred before age 10, or if no breast development has occurred by age 13. Secondary amenorrhea is defined as absence of menses for more than 3 months in women with previously regular cycles or more than 6 months in those with previously irregular cycles. The prevalence of amenorrhea (excluding pregnancy, lactation, and menopause) is 3-4%. Normal menstruation requires four intact functional components: hypothalamus, anterior pituitary, ovaries, and genital outflow tract. Disruption at any level produces amenorrhea, and the diagnostic workup systematically evaluates each level. Six conditions account for the majority of both primary and secondary amenorrhea: PCOS, hyperprolactinemia, thyroid disorders, hypogonadotropic hypogonadism, hypergonadotropic hypogonadism, and anatomic abnormalities. The relative frequencies differ between primary and secondary amenorrhea: ovarian causes predominate in both (24-52% primary, 40% secondary), but outflow tract abnormalities are much more common in primary (15-43%) than secondary (7%), and hypothalamic causes are a larger proportion of secondary (35%) than primary (10-21%)."
+      },
+      {
+        "id": "s2",
+        "type": "teach",
+        "heading": "The Primary Amenorrhea Algorithm",
+        "content": "The primary amenorrhea algorithm branches on two physical exam findings: presence of breast development and presence of a uterus. If breasts are present AND a uterus is present, proceed with the secondary amenorrhea workup -- the HPO axis has functioned at some point and the issue is either anovulation or outflow obstruction. If breasts are absent, measure FSH: elevated FSH indicates hypergonadotropic hypogonadism (primary ovarian insufficiency, gonadal dysgenesis such as Turner syndrome 45,X), and karyotype is indicated. Low or normal FSH indicates hypogonadotropic hypogonadism (GnRH deficiency, CNS lesion, functional hypothalamic amenorrhea, constitutional delay). Kallmann syndrome -- GnRH deficiency with anosmia -- is a classic presentation. If the uterus is absent, measure serum testosterone: female-range testosterone indicates Mullerian agenesis (46,XX karyotype; approximately 15% of primary amenorrhea; always check for renal anomalies). Male-range testosterone indicates complete androgen insensitivity syndrome (CAIS; 46,XY karyotype; incidence 1 in 60,000; approximately 5% of primary amenorrhea). CAIS carries a gonadal malignancy risk of 14-22%, rarely before age 20, and gonadectomy is recommended after breast development and adult stature. Physical examination is abnormal in approximately 15% of primary amenorrhea cases, making it a high-yield clinical assessment."
+      },
+      {
+        "id": "s3",
+        "type": "checkpoint",
+        "prompt": "A 15-year-old has no breast development and no menses. Her FSH is 68 mIU/mL. What is the most likely diagnosis category, and what single test will narrow it further?",
+        "reveal": "Elevated FSH (68 mIU/mL) in a girl with absent breast development indicates hypergonadotropic hypogonadism -- the ovaries are failing and the pituitary is producing high levels of FSH in response. The single most informative next test is a karyotype. The most common cause of gonadal dysgenesis is Turner syndrome (45,X or mosaic variants). If a Y chromosome is present (e.g., 46,XY gonadal dysgenesis or mosaic with Y material), gonadal tumor risk is up to 25%, and gonadectomy at diagnosis is recommended. Turner syndrome accelerates oocyte loss after 18 weeks in utero."
+      },
+      {
+        "id": "s4",
+        "type": "teach",
+        "heading": "The Secondary Amenorrhea Algorithm",
+        "content": "Step 1: Exclude pregnancy -- this is mandatory regardless of sexual history. Step 2: Obtain the initial laboratory panel: TSH, prolactin, FSH, LH, and estradiol. Step 3: Interpret patterns. Elevated FSH with low estradiol indicates ovarian failure (POI if under 40, menopause if appropriate age). Low or normal FSH with disproportionately low LH and low estradiol (less than 30 pg/mL, in the menopausal range) suggests functional hypothalamic amenorrhea. Disproportionately elevated LH relative to FSH with normal to low-normal estradiol suggests PCOS. Prolactin above 15-20 ng/mL is abnormal; 20-40 ng/mL requires repeat testing because confounders (sleep, exercise, breast stimulation, medications, eating) cause transient elevations. Macroprolactin accounts for approximately 20% of diagnosed hyperprolactinemia -- it is biologically inactive, confirmed by PEG precipitation, and its identification avoids unnecessary MRI. Persistently elevated prolactin warrants pituitary MRI: tumors are found in 50-60% of cases, and tumor size is unrelated to prolactin level (only 16% variability explained, r=0.40). The progesterone withdrawal test (PWT) can aid interpretation: positive bleeding indicates anovulation with adequate estrogen and patent outflow; negative bleeding suggests either a hypoestrogenic state or endometrial pathology (Asherman syndrome)."
+      },
+      {
+        "id": "s5",
+        "type": "scenario",
+        "prompt": "A 28-year-old with 6 months of amenorrhea after previously regular cycles reports 15 lb weight loss over 4 months due to increased running. Labs: FSH 4.2 mIU/mL, LH 1.8 mIU/mL, estradiol 18 pg/mL, prolactin 12 ng/mL, TSH 2.1 mIU/L. Progesterone withdrawal test is negative (no bleeding). What is your diagnosis and how do you confirm it?",
+        "branches": [
+          {
+            "label": "PCOS -- the negative PWT suggests anovulation",
+            "optimal": false,
+            "feedback": "PCOS typically shows elevated LH relative to FSH and normal to low-normal estradiol with endometrial proliferation (positive PWT from chronic estrogen exposure). This patient has the opposite pattern: disproportionately low LH (1.8) relative to FSH (4.2) and estradiol in the menopausal range (18 pg/mL). The negative PWT reflects hypoestrogenism, not anovulation with adequate estrogen."
+          },
+          {
+            "label": "Functional hypothalamic amenorrhea -- low LH, low estradiol, negative PWT in context of energy deficit",
+            "optimal": true,
+            "feedback": "Correct. The classic FHA pattern: disproportionately low LH relative to FSH, estradiol less than 30 pg/mL (menopausal range), normal prolactin, normal TSH, and a negative PWT reflecting hypoestrogenism. The clinical history is textbook: new-onset amenorrhea after weight loss and increased exercise, creating an energy deficit. FHA is a diagnosis of exclusion after ruling out thyroid disease, hyperprolactinemia, and POI. Confirmation involves demonstrating the energy deficit and excluding other causes. Treatment addresses the underlying energy imbalance."
+          },
+          {
+            "label": "Primary ovarian insufficiency -- the low estradiol and negative PWT suggest ovarian failure",
+            "optimal": false,
+            "feedback": "POI presents with elevated FSH (typically >25-40 mIU/mL on two measurements separated by at least 1 month) because the pituitary is responding to failing ovaries with increased gonadotropin production. This patient's FSH is 4.2 -- low-normal. The hypothalamic-pituitary axis is suppressed, not hyperactive. The low gonadotropin pattern points to a central cause, not ovarian failure."
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "type": "teach",
+        "heading": "Pattern Recognition: History-Driven Diagnosis",
+        "content": "Clinical history narrows the differential before labs are drawn. Longstanding oligomenorrhea progressing to amenorrhea suggests PCOS, thyroid disease, pituitary pathology, or POI. New-onset amenorrhea after regular cycles points toward energy deficit (weight change, exercise), medication effects, or psychosocial stressors. Gradual hyperandrogenism with amenorrhea is classic PCOS; rapid progression over months (clitoromegaly, voice deepening, temporal balding) mandates exclusion of an androgen-secreting tumor. Amenorrhea after uterine instrumentation (D&C, hysteroscopic surgery, endometrial ablation) suggests Asherman syndrome -- diagnosed by hysteroscopy and suspected on ultrasound showing attenuated hyperechoic endometrium. Amenorrhea after postpartum hemorrhage raises Sheehan syndrome (pituitary infarction) -- this may present with failure to lactate, fatigue, and secondary hypothyroidism requiring free T4 testing (TSH may be unreliable in secondary hypothyroidism). Medications causing secondary amenorrhea include antipsychotics (dopamine antagonists raising prolactin), antiepileptics, chemotherapy (especially cyclophosphamide), steroid hormones, GnRH analogues, and drugs of abuse (heroin, cocaine)."
+      },
+      {
+        "id": "s7",
+        "type": "reveal",
+        "heading": "Gonadotropin Pattern Interpretation",
+        "table": {
+          "columns": [
+            "FSH",
+            "LH",
+            "E2",
+            "Pattern",
+            "Diagnosis"
+          ],
+          "rows": [
+            [
+              "High",
+              "High",
+              "Low",
+              "Hypergonadotropic hypogonadism",
+              "POI, gonadal dysgenesis, menopause"
+            ],
+            [
+              "Normal/Low",
+              "Disproportionately LOW",
+              "<30 pg/mL",
+              "Hypogonadotropic hypogonadism",
+              "FHA, Kallmann, CNS lesion"
+            ],
+            [
+              "Normal/Low",
+              "Disproportionately HIGH",
+              "Normal",
+              "LH/FSH reversal",
+              "PCOS"
+            ],
+            [
+              "Normal",
+              "Normal",
+              "Normal",
+              "Eugonadal anovulation or outflow",
+              "Asherman, PCOS, thyroid"
+            ],
+            [
+              "Normal/Low",
+              "Normal/Low",
+              "Low",
+              "Central suppression",
+              "Medications, eating disorder, Sheehan"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "s8",
+        "type": "summary",
+        "heading": "Key Takeaways: Amenorrhea Diagnostic Tree",
+        "content": "Primary amenorrhea evaluation: branch on breasts (yes/no) and uterus (yes/no). No breasts: check FSH (high = gonadal dysgenesis, karyotype; low = hypogonadotropic). No uterus: check testosterone (female = MRKH; male = CAIS, malignancy risk 14-22%). Secondary amenorrhea: always exclude pregnancy first. Initial labs: TSH, prolactin, FSH, LH, E2. FHA shows low LH/FSH with E2 <30 pg/mL. PCOS shows elevated LH/FSH ratio. POI shows elevated FSH. Macroprolactin is 20% of hyperprolactinemia (PEG test). Pituitary tumors in 50-60% of persistent hyperprolactinemia regardless of level. Amenorrhea after instrumentation = Asherman; after PPH = Sheehan.",
+        "testCards": [
+          "D13-001",
+          "D13-002",
+          "D13-003",
+          "D13-004",
+          "D13-005"
+        ]
+      }
+    ],
+    "relatedSummaries": [
+      "TS-D13-01",
+      "TS-D13-02",
+      "TS-D13-03",
+      "TS-D13-10",
+      "TS-D13-11",
+      "TS-D13-13",
+      "TS-D13-04"
+    ],
+    "citations": [
+      "ASRM-PCD-012",
+      "ASRM-PCD-014"
+    ]
+  },
+  {
+    "id": "TT-D13-02",
+    "domain": 13,
+    "title": "VTE Risk and Contraceptive Choice: Evidence-Based Counseling",
+    "estimatedMinutes": 16,
+    "steps": [
+      {
+        "id": "s1",
+        "type": "teach",
+        "heading": "Absolute VTE Rates: The Numbers You Must Know",
+        "content": "Four absolute VTE rates define the landscape and must be memorized for the board exam: non-pregnant women not using hormones experience 1-5 VTE events per 10,000 woman-years; combined hormonal contraceptive (CHC) users experience 3-15 per 10,000; pregnant women experience 5-20 per 10,000; and postpartum women experience 40-65 per 10,000. The single most important clinical teaching point from these numbers: the VTE risk of pregnancy itself exceeds the VTE risk of CHC use. This framing is essential for patient counseling -- women who decline contraception due to VTE fear face higher VTE risk if they become pregnant. Among CHC formulations, drospirenone and third-generation progestins carry slightly higher absolute VTE rates (10-15 per 10,000) compared to levonorgestrel/norethindrone (approximately 8 per 10,000). However, the clinical recommendation (Grade B) is that in patients for whom CHC is appropriate, any currently available preparation is reasonable. No large prospective randomized trial comparing VTE risk among formulations exists -- all data come from observational studies with inherent confounding."
+      },
+      {
+        "id": "s2",
+        "type": "teach",
+        "heading": "Formulation Generations and the New-User Effect",
+        "content": "CHC formulations are classified by generation: first-generation contains >=50 mcg ethinyl estradiol (EE); second-generation contains 20-35 mcg EE with norethindrone derivatives or levonorgestrel; third-generation contains 20-35 mcg EE with desogestrel, gestodene, or norgestimate; and fourth-generation contains 20-35 mcg EE with drospirenone (a spironolactone-derived progestin with anti-androgenic properties). Higher EE doses increase VTE risk: a Cochrane review showed 50 mcg EE with levonorgestrel carries RR 2.3 compared to 20 mcg EE with levonorgestrel. Below 35 mcg, VTE risk is similar to 35 mcg formulations. A critical confounding factor in all observational studies is the 'new-user effect': VTE risk is highest in the first year of CHC use (OR 5.1 at less than 1 year) and decreases over time (OR 2.1 after more than 5 years). This likely reflects early thrombosis in predisposed individuals. Non-oral delivery routes have not been definitively shown to differ from oral CHC in VTE risk: the vaginal ring (NuvaRing) releases approximately 15 mcg EE daily with roughly half the systemic EE exposure of comparable oral dosing, and transdermal patches deliver approximately 20 mcg EE daily. Evidence on both is conflicting (Grade C)."
+      },
+      {
+        "id": "s3",
+        "type": "checkpoint",
+        "prompt": "A patient with heterozygous Factor V Leiden (confirmed by testing after a family member's DVT) asks about starting birth control pills. What is the relative risk, and how do you counsel her?",
+        "reveal": "Factor V Leiden combined with oral contraceptive use carries a dramatically elevated VTE risk: RR 64.7 with first/second-generation formulations and RR 29.6 with third-generation formulations, compared to RR 2.6 for Factor V Leiden without OC use. This multiplicative interaction makes CHC relatively contraindicated in known Factor V Leiden carriers. However, routine thrombophilia screening before prescribing CHC is NOT recommended because screening more than 1 million women would at best prevent two OC-associated deaths. The clinical implication: if she is already known to carry Factor V Leiden, she should use progestin-only or non-hormonal contraception. The board will not ask you to screen patients without known risk factors."
+      },
+      {
+        "id": "s4",
+        "type": "scenario",
+        "prompt": "A healthy 30-year-old with no personal or family history of VTE, BMI 23, nonsmoker, requests a new CHC prescription. She has been reading online that 'newer pills are more dangerous' and wants your recommendation on the safest formulation. How do you counsel her?",
+        "branches": [
+          {
+            "label": "Prescribe only levonorgestrel-containing 20 mcg EE formulation as the lowest-risk option",
+            "optimal": false,
+            "feedback": "While levonorgestrel formulations have the lowest point estimates for VTE risk among CHCs, the ASRM recommendation (Grade B) is that in patients for whom CHC is appropriate, any currently available preparation is reasonable. Framing one formulation as definitively 'safest' overstates the observational evidence and may unnecessarily restrict a patient's options. The absolute risk difference between formulations is small (approximately 8 vs 10-15 per 10,000 woman-years), and other clinical considerations (cycle control, androgenic side effects, patient preference) are relevant."
+          },
+          {
+            "label": "Explain that all CHC formulations carry low absolute VTE risk, the risk is lower than pregnancy itself, and any formulation is appropriate for her; discuss formulation differences to guide shared decision-making",
+            "optimal": true,
+            "feedback": "Correct. For a healthy woman without risk factors, all CHC formulations are appropriate. The absolute VTE risk of CHC (3-15 per 10,000) is lower than pregnancy (5-20 per 10,000). Third-generation progestins and drospirenone carry marginally higher rates than levonorgestrel but with small absolute differences. No randomized trial has compared formulations for VTE. Shared decision-making should incorporate VTE risk context alongside other considerations: androgenic effects, cycle control, and patient preference."
+          },
+          {
+            "label": "Recommend thrombophilia screening before any CHC to ensure safety",
+            "optimal": false,
+            "feedback": "Routine thrombophilia screening before CHC is explicitly NOT recommended. The yield is too low and the cost too high: screening more than 1 million women would prevent at most two OC-associated deaths. Screening is appropriate only when there is a known personal or family history of VTE or thrombophilia. This patient has no such history."
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "type": "teach",
+        "heading": "CHC in Fertility Treatment and Special Populations",
+        "content": "OCP pretreatment before IVF stimulation increases gonadotropin dose by +542 IU and stimulation duration by +1.41 days, but a 2017 Cochrane review of 29 RCTs found no clear difference in pregnancy or live birth rates. AMH and AFC are suppressed approximately 30% on OCP use of more than 6 months; cessation of 2-3 months is recommended before ovarian reserve testing. AFC recovery begins 1 month post-cessation and plateaus at 6 months. The LNG-IUD can remain in place for oocyte donors and fertility preservation patients with no difference in outcomes. An important board association: migraine with aura combined with CHC carries OR 3.81 for ischemic stroke (WHO study), making this combination contraindicated. OCP does NOT hasten resolution of existing ovarian cysts (2014 Cochrane) but CAN prevent formation of new cysts. High-risk populations for VTE with CHC include women over 35 who smoke, those with obesity, known hereditary thrombophilias, active lupus, current cancer, antiphospholipid syndrome, or history of prolonged immobilization."
+      },
+      {
+        "id": "s6",
+        "type": "summary",
+        "heading": "Key Takeaways: VTE Risk and CHC",
+        "content": "VTE rates per 10,000 woman-years: non-pregnant 1-5; CHC 3-15; pregnancy 5-20; postpartum 40-65. Pregnancy VTE risk exceeds CHC risk. Grade B recommendation: any CHC formulation is appropriate for eligible patients. Drospirenone/third-gen: 10-15 per 10,000 vs levonorgestrel approximately 8 per 10,000. Factor V Leiden + OC: RR 64.7. Routine thrombophilia screening NOT recommended. New-user effect: highest risk in first year (OR 5.1). Migraine with aura + CHC: OR 3.81 for stroke (contraindicated). OCP pretreatment adds 542 IU gonadotropins and 1.4 days stimulation but no LBR difference. AMH/AFC suppressed approximately 30% on OCP; wait 2-3 months before reserve testing.",
+        "testCards": [
+          "D13-006",
+          "D13-007",
+          "D13-008"
+        ]
+      }
+    ],
+    "relatedSummaries": [
+      "TS-D13-05",
+      "TS-D13-06",
+      "TS-D13-12"
+    ],
+    "citations": [
+      "ASRM-PCD-064",
+      "ASRM-PCD-009"
+    ]
+  },
+  {
+    "id": "TT-D13-03",
+    "domain": 13,
+    "title": "Menopause and HRT Decision-Making: The Timing Hypothesis",
+    "estimatedMinutes": 16,
+    "steps": [
+      {
+        "id": "s1",
+        "type": "teach",
+        "heading": "The WHI Reinterpretation: What We Know Now",
+        "content": "The Women's Health Initiative (WHI) published in 2002 dramatically reduced HRT prescribing, but a decade of reanalysis has refined the initial alarming findings. The key insight is the 'timing hypothesis' or 'window of opportunity': hormone therapy is beneficial when initiated within 10 years of menopause onset or before age 59. The WHI enrolled primarily older women (ages 50-79) who were many years past menopause, and results may not apply to younger, recently menopausal women. The critical breast cancer distinction: estrogen alone for 7 years in the WHI showed NO breast cancer increase, while combined estrogen-progestogen (E+P) therapy for 5 or more years showed increased breast cancer risk. This difference has profound clinical implications: hysterectomized women can receive estrogen monotherapy without the breast cancer concern, while women with an intact uterus require progestogen for endometrial protection but face the combined-therapy breast cancer risk. Systemic hormone therapy remains the MOST effective treatment for vasomotor symptoms -- alternatives are less effective. VTE and ischemic stroke risk do increase with HRT, but both are rare events in women aged 50-59."
+      },
+      {
+        "id": "s2",
+        "type": "scenario",
+        "prompt": "A 52-year-old woman, 2 years post-menopause, has severe hot flashes disrupting sleep and work. She has an intact uterus. She is terrified of HRT because 'it causes breast cancer.' How do you counsel her?",
+        "branches": [
+          {
+            "label": "Validate her concern and prescribe a nonhormonal alternative like gabapentin or an SSRI",
+            "optimal": false,
+            "feedback": "While validating concerns is appropriate, systemic HRT is the most effective treatment for vasomotor symptoms, and this patient is within the window of opportunity (2 years post-menopause, under age 59). Nonhormonal alternatives are less effective. The correct approach is to address her specific fear with accurate data: the breast cancer risk applies to combined E+P therapy for 5 or more years, and the absolute risk is small. For severe symptoms significantly affecting quality of life, the benefit-risk analysis generally favors HRT within the timing window."
+          },
+          {
+            "label": "Explain the timing hypothesis, distinguish E-alone from E+P breast cancer risk, discuss the lowest-dose-shortest-duration principle, and present HRT as the most effective option for her symptoms within the window of opportunity",
+            "optimal": true,
+            "feedback": "Correct. At 52 and 2 years post-menopause, she is within the favorable timing window. Key counseling points: combined E+P for <5 years has minimal breast cancer risk; the risk increases at >=5 years. Estrogen alone for 7 years in WHI showed no breast cancer increase -- but she needs progestogen because she has a uterus. VTE and stroke risk are real but rare at her age. The guiding principle is lowest effective dose for shortest duration. She should understand that HRT is the most effective treatment for vasomotor symptoms and that alternatives are less effective."
+          },
+          {
+            "label": "Decline to prescribe HRT because she has an intact uterus and the breast cancer risk of combined therapy is proven",
+            "optimal": false,
+            "feedback": "Declining HRT for a 52-year-old with severe vasomotor symptoms who is within the timing window is inconsistent with current evidence-based guidelines. The breast cancer risk applies to combined E+P for >=5 years, and the absolute increase is small. HRT remains the standard of care for moderate-to-severe vasomotor symptoms in recently menopausal women. Shared decision-making, not categorical refusal, is the appropriate approach."
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "type": "teach",
+        "heading": "Local vs Systemic Therapy and Duration Principles",
+        "content": "For isolated vaginal or urogenital symptoms (dryness, dyspareunia, urinary frequency), local vaginal estrogen is recommended over systemic therapy. At standard low doses, local vaginal estrogen does not produce significant systemic absorption and therefore does not require concomitant progestogen, even in women with an intact uterus. This is an important distinction: systemic HRT in a woman with a uterus mandates progestogen for endometrial protection, but local vaginal estrogen at standard doses does not. The duration principle is 'lowest effective dose for the shortest duration.' For combined E+P therapy, fewer than 5 years is recommended based on the breast cancer data. For estrogen-alone therapy (in hysterectomized women), longer duration may be acceptable given the WHI safety data showing no breast cancer increase at 7 years. When discontinuing systemic HRT, gradual tapering is generally preferred to abrupt cessation to minimize symptom recurrence, though no standardized tapering protocol exists. Women should be counseled that vasomotor symptoms may return upon discontinuation, and the decision to restart should involve shared decision-making."
+      },
+      {
+        "id": "s4",
+        "type": "checkpoint",
+        "prompt": "A 56-year-old woman had a hysterectomy for fibroids 3 years ago. She started estrogen-only HRT 1 year post-menopause and has been on it for 6 years. She has no symptoms but asks whether she should stop because of cancer risk. What do you advise?",
+        "reveal": "In the WHI, estrogen-alone therapy for 7 years showed NO increase in breast cancer risk. Since she is hysterectomized, she does not need progestogen and is not exposed to the combined E+P breast cancer risk. At 6 years of estrogen-only therapy, she is within the safety data from the WHI. However, the general principle remains lowest effective dose for shortest duration. If she has no ongoing vasomotor symptoms, she could consider tapering. If she has reasons to continue (bone health, quality of life), the current evidence does not mandate discontinuation at this point. The discussion should be individualized. VTE and stroke risk increase with HRT duration and age, so these should be weighed."
+      },
+      {
+        "id": "s5",
+        "type": "summary",
+        "heading": "Key Takeaways: Menopause and HRT",
+        "content": "The timing hypothesis: HRT beneficial within 10 years of menopause or before age 59. WHI enrolled older women whose results may not apply to early postmenopause. Estrogen alone for 7 years: NO breast cancer increase. Combined E+P for >=5 years: increased breast cancer risk. Systemic HRT is the MOST effective treatment for vasomotor symptoms. Progestogen required ONLY with intact uterus. Local vaginal estrogen for isolated urogenital symptoms does NOT require progestogen. VTE and stroke risk are real but rare at 50-59. Guiding principle: lowest dose, shortest duration. Combined therapy: aim for <5 years. Estrogen-alone: longer duration may be acceptable.",
+        "testCards": [
+          "D13-009",
+          "D13-010",
+          "D13-011"
+        ]
+      }
+    ],
+    "relatedSummaries": [
+      "TS-D13-08"
+    ],
+    "citations": [
+      "ASRM-PCD-071",
+      "WHI Investigators, JAMA 2002 (initial E+P results)",
+      "WHI Investigators, JAMA 2004 (estrogen-alone results)"
+    ]
+  },
+  {
+    "id": "TT-D14-01",
+    "domain": 14,
+    "title": "Futility Counseling Step-by-Step: When to Treat, When to Decline",
+    "estimatedMinutes": 18,
+    "steps": [
+      {
+        "id": "s1",
+        "type": "teach",
+        "heading": "Defining Futility and Very Poor Prognosis",
+        "content": "ASRM provides quantitative definitions that are critical for board examinations. Futile treatment has less than 1% chance of achieving a live birth per cycle -- essentially zero. Very poor prognosis treatment has a 1% to less than 5% chance of live birth per cycle. This distinction matters because the ethical framework differs: clinicians may refuse futile treatment outright (with appropriate process), whereas very poor prognosis is more complex -- patients have greater justification for insisting on treatment because a small but nonzero chance exists. Examples of likely futile treatment include: IVF with own gametes when the female partner has ovarian failure, the male partner lacks viable spermatozoa, or the couple has undergone several IVF cycles without adequate egg production, fertilization, or embryo development. Importantly, a futility determination may change if patients modify their plan -- for example, switching from own gametes to donor gametes removes the physiologic basis for futility. Clinicians must be circumspect about using ovarian reserve testing alone to declare futility, given its limited predictive capacity for individual patients. The ASRM Ethics Committee quotes Stephen Jay Gould: 'The median isn't the message' -- individual chances are not necessarily the same as group averages."
+      },
+      {
+        "id": "s2",
+        "type": "teach",
+        "heading": "The Ethical Framework: Autonomy vs Professional Integrity",
+        "content": "Two principles are in tension. Reproductive autonomy is a core value but is limited -- when a physician judges treatment futile based on evidence, the patient does not have an absolute right to insist upon it. Conversely, beneficence and professional integrity permit the physician to refuse services unlikely to achieve treatment goals. The physician-patient relationship is consensual, and after accepting a patient, clinicians must use best efforts but are not obligated to provide interventions reliably predicted to produce no benefit. A critical board distinction: protecting a fertility center's success rates is NOT an ethical basis for refusing treatment. SART reporting requirements may inadvertently reward centers that accept only good-prognosis patients, creating motivation to refuse poor-prognosis cases, but this is explicitly ethically impermissible. The ethical basis must be patient-centered. Similarly, financial benefit to the provider or center is NOT an acceptable ground for providing futile treatment -- performing expensive IVF cycles known to be futile solely for revenue is unethical."
+      },
+      {
+        "id": "s3",
+        "type": "scenario",
+        "prompt": "A 44-year-old woman with an AMH of 0.2 ng/mL, three prior IVF cycles with 1-2 oocytes retrieved each time, and no embryos surviving to transfer asks for a fourth cycle with her own eggs. She is aware of the low probability but says this is important for her closure before considering donor eggs. How do you proceed?",
+        "branches": [
+          {
+            "label": "Refuse the cycle -- the prognosis is futile, and proceeding would be unethical",
+            "optimal": false,
+            "feedback": "While the prognosis is very poor or potentially futile, ASRM explicitly permits limited treatment in futile situations for psychological benefit after a stepwise informed consent process. The patient has articulated a valid psychological goal (closure). Categorical refusal without engaging the stepwise process is not required and may not be patient-centered."
+          },
+          {
+            "label": "Apply the ASRM stepwise process: explain the evidence, correct any misconceptions, assess for external pressures, elicit her values, repeat your recommendation against own-egg IVF, and if she reaches an informed judgment, offer a limited attempt or refer",
+            "optimal": true,
+            "feedback": "Correct. The ASRM stepwise process for limited futile treatment is: (1) explain the evidence base for your clinical judgment of futility; (2) correct false or incomplete patient information; (3) be attentive to external pressures (partner, family); (4) elicit the patient's values regarding reproductive treatment; (5) repeat recommendation against treatment with own gametes; (6) if the patient reaches an informed judgment that treatment supports her values despite the high failure rate, it is compatible with professional integrity to provide a limited attempt OR to refuse and offer referral. Psychological consultation is highly recommended. You should also disclose if other programs have reported greater success for her condition."
+          },
+          {
+            "label": "Proceed with the cycle without extensive counseling -- it is her body and her money",
+            "optimal": false,
+            "feedback": "Patient autonomy does not override the requirement for rigorous informed consent. Proceeding without the stepwise process fails to fulfill your ethical obligation to ensure she has a realistic understanding of the probability of success. Financial informed consent is also relevant -- patients should understand the cost relative to the expected benefit. The ASRM process exists precisely because cognitive biases affect both patients and clinicians in these situations."
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "type": "teach",
+        "heading": "Preventing Conflicts: Written Policies and Clinic-Specific Data",
+        "content": "ASRM recommends three preventive steps. First, develop explicit written policies before requests arise -- a 'conscientious practice policy' following the AMA model that states medical criteria for acceptance, program limits, and circumstances for refusal while retaining flexibility for individual cases. Second, discuss policies with patients from the outset and throughout treatment so expectations are set early. Third, share clinic-specific success rates and inform patients if other programs have reported greater success for their condition -- offering referral is both ethical and builds trust. Programs should develop these policies proactively rather than making ad hoc decisions under pressure. The ASRM opinion acknowledges that cognitive biases affect clinician judgment: overestimation or underestimation of treatment utility can occur. Psychological consultation is highly recommended before undertaking treatment deemed futile. For religiously motivated patients, suggesting religious counsel may be valued as part of the decision-making process."
+      },
+      {
+        "id": "s5",
+        "type": "checkpoint",
+        "prompt": "A colleague argues that accepting patients with less than 3% expected LBR per cycle would hurt the program's SART success rates, and therefore the program should decline these patients. Is this an ethical basis for refusal?",
+        "reveal": "No. Protecting success rates is explicitly NOT an ethical basis for refusing treatment per ASRM. SART reporting requirements may inadvertently create motivation to accept only good-prognosis patients, but the Ethics Committee opinion directly addresses this: decisions about treating or refusing must be patient-centered, not program-centered. A 3% expected LBR falls in the very-poor-prognosis range (1-5%), where patients have greater justification for insisting on treatment and the decision requires nuanced, individualized informed consent."
+      },
+      {
+        "id": "s6",
+        "type": "summary",
+        "heading": "Key Takeaways: Futility Counseling",
+        "content": "Futile: <1% LBR per cycle. Very poor prognosis: 1-<5%. Clinicians may refuse futile treatment; very poor prognosis requires more nuanced decision-making. The stepwise process: explain evidence, correct misinformation, assess external pressures, elicit values, repeat recommendation, then proceed or refuse. Psychological goals (closure, hope, knowing they tried) are valid and may justify limited treatment. Protecting success rates is NOT ethical grounds for refusal. Financial gain is NOT ethical grounds for providing futile treatment. Written policies should exist before requests arise. Always offer clinic-specific data and referral to other programs. Ovarian reserve testing alone should not determine futility. Cognitive biases affect both clinicians and patients.",
+        "testCards": [
+          "D14-001",
+          "D14-002",
+          "D14-003",
+          "D14-004"
+        ]
+      }
+    ],
+    "relatedSummaries": [
+      "TS-D14-01",
+      "TS-D14-02"
+    ],
+    "citations": [
+      "ASRM-EC-007",
+      "ASRM-EC-031",
+      "Gould SJ. Discover 1985;6:40-2 (The Median Isn't the Message)"
+    ]
+  },
+  {
+    "id": "TT-D14-02",
+    "domain": 14,
+    "title": "Ethical Dilemma Resolution Framework: Consent, Disclosure, and Access",
+    "estimatedMinutes": 20,
+    "steps": [
+      {
+        "id": "s1",
+        "type": "teach",
+        "heading": "Informed Consent as Process: The Four Elements",
+        "content": "Informed consent in ART is a dynamic process, not a signed document. The four elements of valid informed consent are: (1) Disclosure -- adequate information about the proposed treatment, risks, benefits, and alternatives including no treatment; (2) Comprehension -- the patient understands the information presented; (3) Voluntariness -- the decision is free from coercion or manipulation; and (4) Capacity -- the patient has cognitive ability to understand, appreciate, reason about, and communicate a choice. ART introduces unique consent complexities not present in most medical fields: multi-party arrangements require independent consent from each participant; cryopreservation creates obligations extending years into the future; rapidly evolving technologies mean patients may not fully understand novel techniques; and offspring welfare is a consideration even though offspring are not parties to consent. Embryo disposition consent must be addressed BEFORE embryos are created and should cover: continued storage, thaw and discard, donation for reproduction, donation for research, compassionate transfer, and disposition in case of death, divorce, separation, or inability to agree. Re-consent triggers include: relationship change, treatment plan change, new medical information, significant time lapse, and introduction of new technology."
+      },
+      {
+        "id": "s2",
+        "type": "teach",
+        "heading": "Medical Error Disclosure: An Ethical Duty",
+        "content": "ASRM holds that clinicians have an ethical DUTY to disclose clinically significant errors involving gametes and embryos. This duty is independent of legal requirements -- it exists regardless of whether the law mandates disclosure. Error types range from the most severe (gamete or embryo mix-ups) to loss or damage, labeling errors, and procedural deviations. Disclosure of no-harm errors and near-misses is recommended but not mandatory. The disclosure framework follows a structure: tell what happened, explain why it occurred, express empathy, and describe corrective actions being taken. All clinics must have written policies for error reduction and disclosure. Prevention strategies include double witnessing at all specimen handling steps, barcode or RFID tracking, chain-of-custody documentation, and adherence to standard operating procedures. The therapeutic misconception -- where patients conflate research with clinical care -- is a specific consent pitfall when experimental procedures are offered; patients must clearly understand whether a treatment is experimental. Financial informed consent is also an ASRM concern: patients should understand costs, insurance coverage, and financial obligations before treatment begins."
+      },
+      {
+        "id": "s3",
+        "type": "scenario",
+        "prompt": "During an IVF cycle, a labeling error is discovered: two patients' dishes were switched for 20 minutes during the culture phase but were identified and corrected before insemination. No gamete cross-contamination occurred. The lab director asks whether this near-miss must be disclosed to the patients. What is the ethical answer?",
+        "branches": [
+          {
+            "label": "Yes, disclosure is ethically mandatory for all errors involving gametes and embryos",
+            "optimal": false,
+            "feedback": "Close, but the ASRM distinction matters. Disclosure is ethically MANDATORY for clinically significant errors. No-harm errors and near-misses are RECOMMENDED for disclosure but not mandatory. The dishes were switched but corrected before insemination, and no gamete cross-contamination occurred. This is a near-miss/no-harm event. Disclosure is recommended -- and many programs would disclose to maintain trust -- but it is not ethically obligatory at the same level as a clinically significant error."
+          },
+          {
+            "label": "Disclosure is recommended but not mandatory since this was a near-miss with no clinical impact; the event should be documented and used to improve protocols",
+            "optimal": true,
+            "feedback": "Correct. ASRM distinguishes between clinically significant errors (mandatory disclosure) and no-harm errors or near-misses (recommended but not mandatory disclosure). This near-miss should be documented, reported through the laboratory's quality assurance system, and used to identify systemic vulnerabilities. Many programs choose to disclose near-misses to patients as part of a transparency culture, which is ethically commendable. The prevention takeaway is to reinforce double witnessing and consider barcode or RFID tracking."
+          },
+          {
+            "label": "No, disclosure is not necessary because the error was caught and corrected before any harm occurred",
+            "optimal": false,
+            "feedback": "While not mandatory, ASRM recommends disclosure of near-misses. Stating disclosure is 'not necessary' understates the ethical recommendation. Transparency about near-misses builds patient trust and contributes to a safety culture. The event should at minimum be documented and used for quality improvement."
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "type": "teach",
+        "heading": "Access, Equity, and Nondiscrimination",
+        "content": "Only 24% of ART needs in the US are met, with a median cost of $19,200 per IVF cycle including medications. Nine states have comprehensive IVF insurance mandates (CT, DE, IL, MD, MA, NJ, NH, NY, RI), and insurance mandates increase fertility service use approximately 3-fold while also reducing multiple birth rates (fewer embryos transferred when cost is covered). Approximately 18 million reproductive-age women live in areas where no ART clinics exist. Building a family is recognized as a basic human right (Skinner v. Oklahoma 1942; Bragdon v. Abbott 1998). Programs may withhold services only with 'substantial, non-arbitrary basis' -- the standard is a 'very large deviation' from a 'good enough' home environment. Programs CANNOT refuse based on sexual orientation, gender identity, or marital status. Research confirms that 'development, adjustment, and well-being of children is not markedly impacted by parental sexual orientation or gender identity.' For transgender patients: transgender identity should NOT bar access; fertility preservation counseling is recommended before gender transition; testosterone effects on ovaries show normal cortical follicle distribution preserved; and transgender women on hormones maintain a mean 2.4 million sperm/mL. Advancing parental age alone should not be an absolute barrier; advanced paternal age (>40) increases de novo mutations (doubles approximately every 16 years), but no professional society has established a firm age cutoff."
+      },
+      {
+        "id": "s5",
+        "type": "teach",
+        "heading": "Partners Withholding Information and Embryo Disposition",
+        "content": "When one partner withholds information from the other, ASRM provides a three-tiered framework: (1) ENCOURAGE disclosure to the other partner; (2) MAINTAIN confidentiality if there is no harm risk to the other partner or offspring; (3) REFUSE treatment if nondisclosure combined with harm risk means informed consent cannot be obtained from both parties. The clinician is not obligated to breach confidentiality but IS permitted to refuse treatment. Confidentiality is not absolute in fertility care because creating life links both partners' interests. For embryo disposition: the ABA Model Act standard for unclaimed embryos is 5 years since creation plus diligent contact efforts. Embryos are NOT unclaimed if storage fees are being paid. Unclaimed embryos may be thawed without transfer but CANNOT be donated for reproduction or research without prior written consent. Compassionate transfer -- intentional transfer at a time or in a manner not expected to produce pregnancy -- is ethically permissible but physicians are not obligated to perform it. Approximately 20% of patients are interested, but fewer than 5% of clinics have offered it."
+      },
+      {
+        "id": "s6",
+        "type": "scenario",
+        "prompt": "A male patient privately tells you he had a vasectomy reversal that failed and is azoospermic, but he does not want his wife to know because he fears she will leave. The couple is pursuing IVF with ICSI using his sperm. You know his semen analyses show no sperm. How do you handle this?",
+        "branches": [
+          {
+            "label": "Maintain his confidentiality but proceed with the cycle -- they signed consent forms",
+            "optimal": false,
+            "feedback": "You cannot proceed. The wife cannot provide valid informed consent for IVF-ICSI if she does not know that her partner has azoospermia. This is not a minor withholding -- it directly affects the treatment plan. Without sperm, there is no cycle. Proceeding would violate the consent principle and could constitute fraud."
+          },
+          {
+            "label": "Encourage him to disclose to his wife; if he refuses and the nondisclosure creates an informed consent barrier, refuse treatment and offer referral",
+            "optimal": true,
+            "feedback": "Correct. This follows the ASRM three-tiered framework. Step 1: encourage disclosure. Step 2 is not applicable because there IS harm risk -- his wife will undergo invasive treatment (stimulation, retrieval) based on false premises. Step 3: refuse treatment because informed consent cannot be obtained from both parties. You are not obligated to breach his confidentiality, but you ARE permitted to refuse treatment. You should explain to both (without disclosing his secret) that you cannot proceed with the current plan and recommend they have an open discussion about all factors before resuming treatment. Referral for counseling is appropriate."
+          },
+          {
+            "label": "Tell his wife about the azoospermia because her right to informed consent overrides his confidentiality",
+            "optimal": false,
+            "feedback": "While the wife's right to informed consent is critical, ASRM does not require the clinician to breach confidentiality. The clinician is permitted to refuse treatment -- this achieves the same protective effect without directly violating the partner's privacy. The correct mechanism is refusal to proceed, which compels the couple to resolve the information asymmetry before treatment can continue."
+          }
+        ]
+      },
+      {
+        "id": "s7",
+        "type": "summary",
+        "heading": "Key Takeaways: Ethical Dilemma Resolution",
+        "content": "Informed consent is a process with four elements: disclosure, comprehension, voluntariness, capacity. Embryo disposition consent must precede embryo creation. Medical error disclosure is an ethical duty independent of legal requirements; near-miss disclosure is recommended but not mandatory. Only 24% of US ART needs are met; 9 states have comprehensive IVF mandates. Cannot refuse based on sexual orientation, gender identity, or marital status. Partners withholding information: three-tiered framework (encourage, maintain confidentiality if no harm, refuse treatment if informed consent impossible). Unclaimed embryo standard: 5 years (ABA). Compassionate transfer is ethically permissible but not obligatory. The 14-day rule limits embryo research to before the primitive streak.",
+        "testCards": [
+          "D14-005",
+          "D14-006",
+          "D14-007",
+          "D14-008",
+          "D14-009"
+        ]
+      }
+    ],
+    "relatedSummaries": [
+      "TS-D14-02",
+      "TS-D14-03",
+      "TS-D14-06"
+    ],
+    "citations": [
+      "ASRM-EC-016",
+      "ASRM-EC-008",
+      "ASRM-EC-026",
+      "ASRM-EC-014"
+    ]
+  },
+  {
+    "id": "TT-D15-01",
+    "domain": 15,
+    "title": "Lab Quality Investigation: CLIA, KPIs, and Troubleshooting",
+    "estimatedMinutes": 18,
+    "steps": [
+      {
+        "id": "s1",
+        "type": "teach",
+        "heading": "CLIA Classification: The Critical Distinction",
+        "content": "Understanding CLIA'88 classification is essential for laboratory management and board examinations. The critical distinction: embryology procedures are NOT classified as high-complexity by CLIA'88. However, quantitative semen analysis (concentration, motility, morphology) IS high-complexity and requires an HCLD-certified director. Qualitative andrology (presence or absence of sperm only) does NOT require HCLD oversight. Hormone assays are also high-complexity, requiring HCLD supervision. The practical implication: an embryology laboratory director certified only in embryology (ELD) CANNOT direct a laboratory performing quantitative semen analyses or hormone testing. If a clinic's lab performs both embryology and high-complexity andrology/endocrine testing, the director must hold HCLD certification or the high-complexity testing must have a separately credentialed director. A single individual may hold multiple director positions (practice director, medical director, laboratory director), but each role has specific qualifications. The laboratory director may supervise no more than 5 separate CLIA-licensed laboratories and must make a minimum of 4 physical visits per year to off-site labs."
+      },
+      {
+        "id": "s2",
+        "type": "teach",
+        "heading": "Personnel Qualifications Ladder",
+        "content": "The personnel hierarchy in an ART laboratory has specific educational, training, and proficiency requirements at each level. The medical director must be board-certified in REI by ABOG or an active candidate (effective January 1, 2000). The laboratory director requires an earned doctorate (PhD) or medical degree (MD/DO) with HCLD or ELD certification from the American Board of Bioanalysis (effective January 1, 2006), plus 2 years documented experience in an IVF program and a minimum of 6 months training performing 60 or more ART procedures under supervision. The laboratory supervisor requires a bachelor's or master's degree in a relevant science, with 60 ART procedures under supervision for initial qualification and a minimum of 20 ART procedures per year to maintain proficiency. The laboratory technologist requires a bachelor's or master's degree with 30 ART procedures under continuous supervision. All laboratory personnel -- director, supervisor, and technologist -- must complete a minimum of 24 hours of continuing education every 2 years. A contingency plan is required for all essential personnel to ensure critical operations continue during illness, absence, or departure. SART membership requires CAP or TJC laboratory accreditation."
+      },
+      {
+        "id": "s3",
+        "type": "checkpoint",
+        "prompt": "Your lab director holds ELD certification only (not HCLD). The andrology section performs quantitative semen analyses with concentration, motility, and morphology. Is this compliant?",
+        "reveal": "No. Quantitative semen analysis (concentration, motility, morphology) is classified as high-complexity testing under CLIA'88 and requires HCLD-certified director oversight. An ELD (Embryology Laboratory Director) certification alone does not authorize direction of high-complexity testing. The lab must either have the director obtain HCLD certification, designate a separately HCLD-certified director for the andrology section, or limit andrology services to qualitative (presence/absence) testing only. This is a frequently tested board distinction."
+      },
+      {
+        "id": "s4",
+        "type": "teach",
+        "heading": "Key Performance Indicators and Quality Investigation",
+        "content": "Every embryology laboratory must monitor defined KPIs as part of continuous quality improvement (CQI): fertilization rate, embryo degeneration rate post-ICSI, blastulation rate, and cryopreservation survival rate. Pregnancy outcomes should be benchmarked against SART and CDC national success rates. When a KPI drops below expected values, a systematic investigation protocol should be followed. First, determine whether the drop is a real trend or statistical noise (multiple consecutive cycles, not a single outlier). Second, evaluate potential sources systematically: culture media (lot changes, expiration, storage conditions), incubator conditions (temperature, CO2, O2, humidity -- verified by independent measurement), air quality (VOC levels, particulate counts), equipment calibration (ICSI microscope alignment, laser settings), personnel factors (new staff, technique changes), and patient population shifts (sudden influx of older patients or poor-prognosis cases). Third, pregnancy outcomes reflect multiple factors simultaneously: patient characteristics, stimulation protocols, laboratory handling, embryo transfer technique, and post-transfer management. A decline in pregnancy rates cannot be attributed solely to the laboratory without evaluating all contributing variables. Each lab must develop its own protocols with appropriate controls because no single universal formula exists for IVF laboratory management."
+      },
+      {
+        "id": "s5",
+        "type": "scenario",
+        "prompt": "Over the past 2 months, your lab's blastulation rate has dropped from 55% to 38%. Fertilization rates and Day 3 embryo quality appear unchanged. No personnel changes have occurred. What is your systematic investigation approach?",
+        "branches": [
+          {
+            "label": "Check the extended culture media lot number, incubator conditions, and air quality first since the drop is isolated to post-Day 3 development",
+            "optimal": true,
+            "feedback": "Correct. A selective decline in blastulation with preserved fertilization and Day 3 quality points to factors affecting extended culture specifically. Culture media lot changes are the single most common correctable cause -- check if a new lot was introduced approximately 2 months ago. Verify incubator temperature (a 0.5-degree shift can impair blastocyst development), CO2 and O2 levels, and humidity. Check VOC levels and HEPA filtration. This systematic approach addresses the most likely causes before expanding the investigation to personnel or technique variables."
+          },
+          {
+            "label": "Review the patient population for an age or diagnosis shift that might explain the decline",
+            "optimal": false,
+            "feedback": "Patient population is a valid consideration, but the selective decline in blastulation with normal fertilization and Day 3 quality makes this less likely. If the population had shifted toward older or poorer-prognosis patients, you would typically see declines across all metrics (fertilization, Day 3, blastulation). The isolated post-Day 3 decline points toward a laboratory variable affecting extended culture conditions."
+          },
+          {
+            "label": "Immediately notify SART and pause IVF cycles until the cause is identified",
+            "optimal": false,
+            "feedback": "While quality concerns must be taken seriously, pausing all IVF cycles is a drastic step that harms patients. A 2-month trend warrants urgent investigation and potentially proactive measures (using a different media lot, verifying incubator calibration), but a systematic troubleshooting approach can often identify and correct the cause without shutting down operations. If investigation reveals a fundamental equipment failure or contamination, then cycle suspension becomes appropriate."
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "type": "teach",
+        "heading": "Record Keeping and Emergency Preparedness",
+        "content": "Record retention requirements have specific minimums: paper records must be retained on-site for a minimum of 2 years; total medical records must be retained for 10 years beyond final specimen disposition or per applicable law (whichever is longer); andrology records require a minimum of 2 years (longer per registry requirements); FDA donor records require a minimum of 10 years; and ASRM recommends permanent donor records. All ART practices must participate in CDC ART registry data collection and release clinic-specific success rates with clinic identification per federal law. Emergency plan requirements apply to ALL IVF programs: a written plan must be distributed to all staff, reviewed annually, and practiced annually. The plan must address four domains: safety of personnel and patients, preservation of cryopreserved specimens, continuation or cessation of treatment, and protection of records. For cryopreserved specimens, plans should include topping off liquid nitrogen tanks and moving them to alternative locations with sufficient warning. Duplicate records identifying specimen ownership must be maintained at a separate site. Post-emergency return must be preceded by a formal risk assessment and mitigation plan."
+      },
+      {
+        "id": "s7",
+        "type": "reveal",
+        "heading": "Laboratory Quality Investigation Checklist",
+        "table": {
+          "columns": [
+            "Domain",
+            "Specific Checks",
+            "Documentation"
+          ],
+          "rows": [
+            [
+              "Culture media",
+              "Lot number, expiration date, storage temperature, receipt date, mouse embryo assay results",
+              "QC log with lot-specific outcome tracking"
+            ],
+            [
+              "Incubator",
+              "Temperature (+/- 0.1C), CO2 (5-6%), O2 (5-6% for low-O2), humidity, door-open frequency",
+              "Daily calibration log; independent thermometer verification"
+            ],
+            [
+              "Air quality",
+              "VOC levels, particulate count, HEPA filter status, construction/renovation nearby",
+              "Quarterly or per-event VOC monitoring"
+            ],
+            [
+              "Equipment",
+              "Microscope alignment, laser calibration, warming stage temperature, pH meter calibration",
+              "Calibration schedule with date stamps"
+            ],
+            [
+              "Personnel",
+              "New staff, technique deviations, procedure volume per operator, fatigue patterns",
+              "Competency log; procedure-specific outcome tracking"
+            ],
+            [
+              "Patient factors",
+              "Age distribution, diagnosis mix, stimulation protocol changes, progesterone supplementation",
+              "Cycle-level data analysis with multivariate controls"
+            ],
+            [
+              "Supplies",
+              "Pipette tips, oil overlay, protein source, water quality (ultrapure), plasticware lot",
+              "Supplier change log; lot-specific QC testing"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "s8",
+        "type": "summary",
+        "heading": "Key Takeaways: Lab Quality Investigation",
+        "content": "Embryology is NOT high-complexity under CLIA'88; quantitative semen analysis and hormone assays ARE. ELD-only directors cannot oversee high-complexity testing. Lab director: PhD or MD, HCLD/ELD, 2 years experience, 60+ procedures. Supervisor: 60 procedures initial, 20/year proficiency. All lab personnel: 24 hours CE every 2 years. Off-site director: max 5 labs, 4 visits/year. KPIs: fertilization rate, post-ICSI degeneration, blastulation, cryo survival. Investigate blastulation drops by checking media lot, incubator conditions, and air quality first. Records: 2 years on-site paper, 10 years total. Emergency plan: annual review and practice, four domains covered.",
+        "testCards": [
+          "D15-001",
+          "D15-002",
+          "D15-003",
+          "D15-004"
+        ]
+      }
+    ],
+    "relatedSummaries": [
+      "TS-D15-01",
+      "TS-D15-02",
+      "TS-D15-04"
+    ],
+    "citations": [
+      "ASRM-PCD-041",
+      "ASRM-PCD-067",
+      "ASRM-PCD-040"
+    ]
+  },
+  {
+    "id": "TT-D15-02",
+    "domain": 15,
+    "title": "CPT Coding for Complex ART Cycles: Getting It Right",
+    "estimatedMinutes": 16,
+    "steps": [
+      {
+        "id": "s1",
+        "type": "teach",
+        "heading": "The Fundamental Principle: No Bundling",
+        "content": "The overriding principle of ART laboratory coding is that each procedure must be reported individually with its specific CPT code -- bundling multiple procedures into one or two codes is no longer appropriate. Each code within the 89250-89398 range describes distinct and separately identifiable work. Procedures involving oocytes or embryos are coded to the female partner; procedures involving sperm alone are coded to the male partner (or alternatively, all procedures may be applied to the female). This matters for billing accuracy and audit compliance. The two most frequently tested coding thresholds are: ICSI uses a 10-oocyte cutoff (89280 for 10 or fewer, 89281 for more than 10) and embryo biopsy uses a 5-embryo cutoff (89290 for 5 or fewer, 89291 for more than 5). Biopsy codes do NOT include genetic testing on the removed cells -- PGT testing is coded and billed separately. Oocyte identification (89254) is reported only ONCE per ART cycle regardless of how many oocytes are retrieved. This is a common coding error."
+      },
+      {
+        "id": "s2",
+        "type": "teach",
+        "heading": "Culture, Insemination, and Extended Culture Codes",
+        "content": "Initial culture of oocytes or embryos for less than 4 days is coded as 89250. If feeder cells are used (coculture), code 89251 replaces 89250 -- do not report both. Extended culture from day 4 through day 7 is coded as 89272, reported IN ADDITION TO initial culture (89250 or 89251), not instead of it. Conventional insemination of oocytes is 89268, reported separately from culture. ICSI codes (89280/89281) are reported in addition to culture codes and exclude sperm isolation and hatching. Assisted embryo hatching by any method (acid Tyrode's, laser, or partial zona dissection) is coded as 89253, reported separately from culture. Preparation of embryo for transfer (89255) includes removing from culture, preparing, loading the catheter, transport to the transfer suite, and post-transfer catheter examination -- reported for both fresh and frozen-thawed transfers. Sperm isolation codes (89260 for simple wash and swim-up, 89261 for complex gradient preparation) INCLUDE semen analysis -- semen analysis should not be reported separately when sperm isolation is performed."
+      },
+      {
+        "id": "s3",
+        "type": "scenario",
+        "prompt": "Code the following cycle: A fresh IVF-ICSI cycle retrieves 14 oocytes. 12 mature oocytes undergo ICSI. 8 fertilize normally. They are cultured to blastocyst (day 5). 6 blastocysts are biopsied for PGT-A. Assisted hatching is performed before biopsy. 2 blastocysts are transferred fresh; 4 are cryopreserved. Sperm was prepared by density gradient. What CPT codes apply?",
+        "branches": [
+          {
+            "label": "89254, 89261, 89281, 89250, 89272, 89253, 89291, 89255, 89258 -- nine procedure codes",
+            "optimal": true,
+            "feedback": "Correct. Breaking it down: 89254 (oocyte identification, once per cycle); 89261 (complex sperm isolation by gradient, includes SA); 89281 (ICSI >10 oocytes -- 12 mature oocytes were injected, exceeding the 10-oocyte threshold); 89250 (initial culture <4 days); 89272 (extended culture days 4-7, in addition to 89250); 89253 (assisted hatching); 89291 (embryo biopsy >5 embryos -- 6 blastocysts biopsied, exceeding the 5-embryo threshold); 89255 (embryo preparation for transfer); 89258 (embryo cryopreservation). PGT-A testing on the biopsied cells is coded separately by the genetics laboratory."
+          },
+          {
+            "label": "89254, 89261, 89280, 89250, 89272, 89253, 89290, 89255, 89258",
+            "optimal": false,
+            "feedback": "Two threshold errors. ICSI was performed on 12 oocytes, exceeding the 10-oocyte threshold, so the correct code is 89281 (>10), not 89280 (<=10). Similarly, 6 blastocysts were biopsied, exceeding the 5-embryo threshold, so the correct code is 89291 (>5), not 89290 (<=5). The 10-oocyte and 5-embryo cutoffs are the most commonly tested coding thresholds."
+          },
+          {
+            "label": "89254, 89261, 89281, 89251, 89253, 89291, 89255, 89258",
+            "optimal": false,
+            "feedback": "Several issues. Code 89251 (coculture) should only be used when feeder cells are employed -- standard culture without feeder cells uses 89250. Extended culture code 89272 is missing -- the embryos were cultured to day 5, requiring both 89250 (initial) and 89272 (extended). Coculture replaces initial culture, not extended culture."
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "type": "teach",
+        "heading": "Cryopreservation, Storage, and Thawing Codes",
+        "content": "Cryopreservation codes may be reported multiple times if embryos are cryopreserved on different days within the same cycle (for example, day 5 and day 6 vitrification would generate two 89258 reports). Storage codes (89342 for embryos, 89343 for sperm, 89344 for reproductive tissue, 89346 for oocytes) are annual codes that may be prorated for durations less than one year. They exclude cryopreservation and thawing work. Thawing codes for sperm and oocytes (89353 and 89356) are reported per storage unit (aliquot, straw, or cane) -- if 3 straws of oocytes are thawed, 89356 is reported three times. Embryo thawing (89352) applies when frozen embryos are warmed for transfer or extended culture. If thawed embryos are cultured beyond the thaw date, culture codes apply in addition to the thaw code. Two Category III (experimental) codes exist: 0058T for ovarian tissue cryopreservation and 0357T for immature oocyte cryopreservation. These carry lower reimbursement rates and signal to payers that the procedure is investigational. Sperm identification from testicular tissue (89264) is distinct from sperm identification from aspiration (89257) -- the former applies to micro-TESE specimens."
+      },
+      {
+        "id": "s5",
+        "type": "checkpoint",
+        "prompt": "A frozen embryo transfer cycle thaws 2 vitrified blastocysts. They are cultured overnight (one additional day). Assisted hatching is performed. One blastocyst is transferred. What codes apply?",
+        "reveal": "The codes are: 89352 (thawing of embryos); 89250 (culture -- the embryos were cultured beyond the thaw date, so a culture code applies); 89253 (assisted hatching); and 89255 (preparation of embryo for transfer). Extended culture (89272) does NOT apply because the embryos were cultured for less than 4 days post-thaw. Note that oocyte identification (89254) does NOT apply -- this is a frozen transfer, not a retrieval cycle. ICSI and insemination codes do not apply."
+      },
+      {
+        "id": "s6",
+        "type": "reveal",
+        "heading": "ART CPT Code Quick Reference",
+        "table": {
+          "columns": [
+            "Code",
+            "Description",
+            "Key Rules"
+          ],
+          "rows": [
+            [
+              "89250",
+              "Culture <4 days",
+              "Cannot combine with 89251 (coculture)"
+            ],
+            [
+              "89251",
+              "Coculture (feeder cells)",
+              "Replaces 89250 when feeder cells used"
+            ],
+            [
+              "89254",
+              "Oocyte identification",
+              "ONCE per cycle only"
+            ],
+            [
+              "89255",
+              "Embryo prep for transfer",
+              "Fresh or frozen cycles"
+            ],
+            [
+              "89268",
+              "Conventional insemination",
+              "Separate from culture codes"
+            ],
+            [
+              "89272",
+              "Extended culture (days 4-7)",
+              "Added to 89250 or 89251; not standalone"
+            ],
+            [
+              "89280",
+              "ICSI <=10 oocytes",
+              "10-oocyte threshold"
+            ],
+            [
+              "89281",
+              "ICSI >10 oocytes",
+              "10-oocyte threshold"
+            ],
+            [
+              "89290",
+              "Biopsy <=5 embryos",
+              "Does NOT include genetic testing"
+            ],
+            [
+              "89291",
+              "Biopsy >5 embryos",
+              "Does NOT include genetic testing"
+            ],
+            [
+              "89260",
+              "Sperm isolation (simple)",
+              "INCLUDES semen analysis"
+            ],
+            [
+              "89261",
+              "Sperm isolation (complex)",
+              "INCLUDES semen analysis"
+            ],
+            [
+              "89258",
+              "Embryo cryopreservation",
+              "May report multiple times if different days"
+            ],
+            [
+              "89352",
+              "Embryo thawing",
+              "Add culture codes if cultured post-thaw"
+            ],
+            [
+              "0058T",
+              "Ovarian tissue cryo",
+              "Category III (experimental)"
+            ],
+            [
+              "0357T",
+              "Immature oocyte cryo",
+              "Category III (experimental)"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "type": "summary",
+        "heading": "Key Takeaways: ART Coding",
+        "content": "No bundling -- each procedure reported individually. ICSI threshold: 10 oocytes (89280 vs 89281). Biopsy threshold: 5 embryos (89290 vs 89291). Oocyte ID (89254): once per retrieval cycle. Extended culture (89272): added to initial culture, not standalone. Coculture (89251) replaces 89250 when feeder cells used. Sperm isolation codes include semen analysis. Biopsy codes exclude genetic testing. Cryo may be reported multiple times for different days. Storage codes are annual, may be prorated. Thaw codes for sperm/oocytes: per storage unit. Category III experimental: 0058T (ovarian tissue) and 0357T (immature oocytes). Procedures coded to female partner unless sperm-only.",
+        "testCards": [
+          "D15-005",
+          "D15-006",
+          "D15-007",
+          "D15-008"
+        ]
+      }
+    ],
+    "relatedSummaries": [
+      "TS-D15-03"
+    ],
+    "citations": [
+      "ASRM-PCD-065",
+      "AMA CPT Manual (current edition)"
+    ]
+  }
+]

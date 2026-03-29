@@ -1,0 +1,1815 @@
+[
+  {
+    "id": "D13-029",
+    "domain": 13,
+    "subdomain": "Amenorrhea",
+    "difficulty": 3,
+    "type": "edge_case",
+    "tags": [
+      "amenorrhea",
+      "FHA",
+      "pituitary",
+      "differential-diagnosis",
+      "edge-case"
+    ],
+    "front": {
+      "stem": "A 24-year-old competitive gymnast (BMI 17.8) presents with 8 months of amenorrhea. Labs: FSH 3.8 mIU/mL, LH 1.2 mIU/mL, estradiol 18 pg/mL, prolactin 62 ng/mL, TSH 1.9 mIU/L. She has no galactorrhea and no visual complaints.",
+      "question": "What is the single most important next step, and why can this NOT be attributed solely to functional hypothalamic amenorrhea despite the classic clinical profile?",
+      "distractors": [
+        "Start cabergoline for prolactinoma; no further workup needed given prolactin >50 ng/mL",
+        "Diagnose FHA based on classic triad (low BMI, exercise, low gonadotropins) and counsel on weight gain",
+        "Check macroprolactin by PEG precipitation to exclude biologically inactive prolactin as sole etiology"
+      ]
+    },
+    "back": {
+      "answer": "Order a pituitary MRI. Despite the classic FHA profile, a prolactin of 62 ng/mL exceeds what FHA alone can explain. FHA typically causes mild prolactin elevations (20-40 ng/mL at most from hypothalamic dopamine suppression). Prolactin >50 ng/mL warrants MRI to exclude prolactinoma or other sellar lesion, as pituitary tumors account for 50-60% of persistent hyperprolactinemia.",
+      "explanation": "This vignette tests the critical distinction between FHA with incidental mild hyperprolactinemia and a coexisting pituitary lesion. FHA can modestly elevate prolactin because reduced hypothalamic dopaminergic tone (which normally tonically inhibits prolactin) accompanies GnRH suppression. However, this effect rarely pushes prolactin above 40 ng/mL. The prolactin of 62 ng/mL is in the range where tumor prevalence increases substantially. The low gonadotropins and hypoestrogenism could reflect either FHA or stalk compression from a non-functioning adenoma disrupting dopamine delivery to lactotrophs (the \"stalk effect\"). MRI distinguishes these scenarios. Macroprolactin screening (PEG precipitation) is a reasonable consideration but would not replace MRI when prolactin is this elevated in a symptomatic patient. Approximately 20% of diagnosed hyperprolactinemia is macroprolactin (biologically inactive), but ruling it out does not exclude a structural lesion.",
+      "mechanism": "Prolactin secretion is tonically inhibited by hypothalamic dopamine delivered via the portal circulation. In FHA, reduced GnRH pulsatility may be accompanied by modestly reduced dopamine release, causing mild prolactin elevation. However, a pituitary adenoma (prolactinoma or non-functioning with stalk effect) physically disrupts dopamine delivery or autonomously secretes prolactin, producing higher levels. The correlation between tumor size and prolactin level is weak (r=0.40), but levels >50-100 ng/mL significantly increase pretest probability of a lesion.",
+      "keyNumbers": [
+        "Prolactin >50 ng/mL: high suspicion for tumor",
+        "FHA prolactin elevation: typically 20-40 ng/mL max",
+        "Pituitary tumors: 50-60% of hyperprolactinemia cases",
+        "Macroprolactin: ~20% of diagnosed hyperprolactinemia"
+      ],
+      "pearls": [
+        "Two pathologies can coexist: an athlete CAN have both FHA and a prolactinoma -- do not anchor on the obvious diagnosis",
+        "The stalk effect from non-functioning adenomas typically produces prolactin 25-150 ng/mL, overlapping with prolactinoma range"
+      ],
+      "boardTrap": "The board trap is anchoring on the FHA diagnosis because the clinical picture is textbook (gymnast, low BMI, low gonadotropins, hypoestrogenism). The elevated prolactin is the incongruent finding that demands further workup. Missing a pituitary lesion has consequences for fertility management, visual fields, and bone density.",
+      "edgeCases": "Medications (antipsychotics, metoclopramide, SSRIs) should be excluded before MRI. Chest wall irritation and primary hypothyroidism also elevate prolactin but are less likely given normal TSH and no relevant history.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-012",
+          "short": "Current Evaluation of Amenorrhea (2024)",
+          "grade": "Expert"
+        },
+        {
+          "short": "Molitch ME. N Engl J Med 2010;362:1219-26",
+          "seminal": true,
+          "pmid": "20357283",
+          "id": "SEM-047"
+        }
+      ],
+      "grade": "Expert",
+      "relatedCards": [
+        "D13-005",
+        "D13-006",
+        "D13-008"
+      ],
+      "relatedNumbers": [
+        "KN-222",
+        "KN-248"
+      ]
+    }
+  },
+  {
+    "id": "D13-030",
+    "domain": 13,
+    "subdomain": "Amenorrhea",
+    "difficulty": 3,
+    "type": "pathophysiology",
+    "tags": [
+      "GnRH",
+      "pulsatility",
+      "kisspeptin",
+      "leptin",
+      "neuroendocrine"
+    ],
+    "front": {
+      "stem": "",
+      "question": "Describe the neuroendocrine pathway by which energy deficit leads to amenorrhea. Include the roles of leptin, kisspeptin, and GnRH pulsatility, and explain why LH is suppressed more than FSH.",
+      "distractors": [
+        "Energy deficit directly suppresses ovarian steroidogenesis through reduced substrate availability, leading to low estradiol and secondary FSH/LH elevation",
+        "Caloric restriction activates the HPA axis, and elevated cortisol directly inhibits GnRH neurons at the median eminence without kisspeptin involvement",
+        "Leptin deficiency causes increased hypothalamic dopamine, which tonically suppresses all anterior pituitary hormones equally"
+      ]
+    },
+    "back": {
+      "answer": "Energy deficit reduces adipose-derived leptin, which fails to stimulate kisspeptin neurons in the arcuate nucleus. Reduced kisspeptin signaling decreases GnRH pulse frequency. Because LH preferentially requires high-frequency GnRH pulses (approximately 1 per 60-90 minutes) while FSH is maintained or even enhanced by low-frequency pulses, LH is disproportionately suppressed, producing the characteristic low LH:FSH ratio of FHA.",
+      "explanation": "The neuroendocrine cascade linking energy status to reproduction is a core board concept. Leptin, secreted in proportion to fat mass, acts as a metabolic signal to the reproductive axis. It stimulates kisspeptin/neurokinin B/dynorphin (KNDy) neurons in the hypothalamic arcuate nucleus. These KNDy neurons are the principal upstream regulators of GnRH pulse generation. In energy deficit, falling leptin levels reduce kisspeptin drive to GnRH neurons, slowing pulse frequency. The differential gonadotropin response to GnRH pulse frequency was established by classic studies: high-frequency GnRH favors LH-beta subunit transcription, while low-frequency GnRH favors FSH-beta. This explains why FHA shows disproportionately low LH relative to FSH, in contrast to PCOS where chronic anovulation removes progesterone negative feedback, increasing GnRH pulse frequency and preferentially driving LH. Additional mediators include ghrelin (elevated in caloric deficit, suppresses GnRH) and neuropeptide Y (orexigenic signal that also inhibits GnRH at the median eminence).",
+      "mechanism": "Leptin deficiency → reduced kisspeptin neuron firing → decreased GnRH pulse frequency → preferential LH suppression (LH requires fast pulses, FSH tolerates slow pulses) → hypogonadotropic hypogonadism. Parallel pathways: elevated ghrelin and NPY further suppress GnRH. Elevated cortisol from HPA axis activation (stress response) provides additional GnRH inhibition. The system is an evolved adaptive mechanism preventing reproduction during energy insufficiency.",
+      "keyNumbers": [
+        "GnRH pulse frequency for LH: ~1 per 60-90 min",
+        "GnRH pulse frequency for FSH: ~1 per 2-4 hours",
+        "FHA estradiol: <30 pg/mL (menopausal range)"
+      ],
+      "pearls": [
+        "Kisspeptin is the final common pathway integrating metabolic, stress, and circadian signals to GnRH neurons",
+        "Exogenous pulsatile GnRH at physiologic frequency restores ovulation in FHA, confirming the hypothalamic-level defect"
+      ],
+      "boardTrap": "Do not state that leptin directly acts on GnRH neurons -- the primary pathway is through kisspeptin intermediaries in the arcuate nucleus, though some direct leptin receptor expression on GnRH neurons has been demonstrated in animal models.",
+      "edgeCases": "Congenital leptin deficiency (extremely rare) produces a phenocopy of FHA with hypogonadotropic hypogonadism plus severe obesity, demonstrating that leptin is necessary but its absence is not always associated with leanness.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-012",
+          "short": "Current Evaluation of Amenorrhea (2024)",
+          "grade": "Expert"
+        },
+        {
+          "short": "Seminara SB et al. N Engl J Med 2003;349:1614-27",
+          "seminal": true,
+          "pmid": "14573733",
+          "id": "SEM-048"
+        },
+        {
+          "short": "Gordon CM et al. J Clin Endocrinol Metab 2017;102:3615-27",
+          "seminal": true,
+          "pmid": "28938401",
+          "id": "SEM-049"
+        }
+      ],
+      "grade": "Expert",
+      "relatedCards": [
+        "D13-005",
+        "D13-026"
+      ],
+      "relatedNumbers": [
+        "KN-217",
+        "KN-222"
+      ]
+    }
+  },
+  {
+    "id": "D13-031",
+    "domain": 13,
+    "subdomain": "Amenorrhea",
+    "difficulty": 3,
+    "type": "multi_step",
+    "tags": [
+      "amenorrhea",
+      "workup",
+      "algorithm",
+      "progesterone-challenge",
+      "diagnostic"
+    ],
+    "front": {
+      "stem": "A 30-year-old woman with 5 months of amenorrhea and previously regular cycles has the following initial labs: pregnancy test negative, FSH 6.2 mIU/mL, estradiol 38 pg/mL, prolactin 12 ng/mL, TSH 2.4 mIU/L.",
+      "question": "Walk through the next diagnostic steps systematically. What does the normal FSH with low-normal estradiol suggest? Should you order a progesterone withdrawal test, and what are its limitations? What additional testing would you pursue?",
+      "distractors": [
+        "FSH is normal so ovarian reserve is adequate; prescribe combined OCP to regulate cycles and reassess in 6 months",
+        "Elevated estradiol confirms ongoing follicular activity; diagnose anovulation from PCOS and start letrozole",
+        "Normal TSH and prolactin with normal FSH rules out all central causes; proceed to hysteroscopy for Asherman syndrome"
+      ]
+    },
+    "back": {
+      "answer": "Step 1: The normal FSH with low-normal estradiol excludes ovarian failure (which would show elevated FSH) and suggests the HPO axis is partially functional -- consistent with anovulation from PCOS, mild hypothalamic dysfunction, or early/compensated ovarian compromise. Step 2: A progesterone withdrawal test (medroxyprogesterone 10 mg x 10 days) is a reasonable next step. Withdrawal bleeding = confirms endogenous estrogen production and an intact outflow tract, pointing toward anovulation (most commonly PCOS). No bleeding = either inadequate estrogen priming or outflow obstruction. Step 3: Limitation -- the test has significant false positives/negatives. Some women with adequate estrogen fail to bleed, and some with marginal estrogen do bleed. It should not be the sole determinant. Step 4: Regardless of withdrawal result, evaluate for PCOS (total/free testosterone, DHEA-S), check pelvic ultrasound for ovarian morphology and endometrial thickness, and consider 17-hydroxyprogesterone if virilization present. If no withdrawal bleeding and outflow tract obstruction suspected, order saline infusion sonography or hysteroscopy.",
+      "explanation": "This multi-step card tests the systematic approach to secondary amenorrhea when initial labs are unrevealing. The normal FSH is key -- it eliminates hypergonadotropic states (POI, menopause) and makes severe hypogonadotropic states less likely. The estradiol of 38 pg/mL is at the low end of normal early follicular range (30-50 pg/mL), indicating some but potentially suboptimal ovarian estrogen production. The progesterone withdrawal test was historically central to the amenorrhea algorithm but has well-documented limitations. ASRM's 2024 update notes it requires clinical correlation due to false positives and negatives. The test works because progesterone stabilizes a secretory endometrium only if estrogen has already primed it; withdrawal of progesterone then causes endometrial shedding. In practice, PCOS is the most likely diagnosis in this age group with normal gonadotropins, and the workup should include androgen assessment even before the withdrawal test result.",
+      "mechanism": "The progesterone withdrawal test exploits the physiologic sequence: estrogen primes the endometrium (proliferative phase), progesterone converts it to secretory endometrium, and progesterone withdrawal triggers organized shedding. Failure to bleed after exogenous progesterone indicates either insufficient prior estrogen exposure (hypoestrogenic state) or physical inability to bleed (outflow obstruction). The 30-50% false-negative rate occurs because some women with adequate estrogen have thin endometria from other causes.",
+      "keyNumbers": [
+        "Estradiol 30-50 pg/mL: normal early follicular",
+        "MPA dose: 10 mg x 10 days standard",
+        "PCOS: 40% of secondary amenorrhea cases"
+      ],
+      "pearls": [
+        "The progesterone challenge has been de-emphasized in recent guidelines -- it is a useful adjunct but not definitive",
+        "A PCOS workup (androgens, ultrasound) should proceed in parallel, not wait for challenge results"
+      ],
+      "boardTrap": "Do not diagnose PCOS solely based on positive progesterone withdrawal and anovulation. Rotterdam criteria require 2 of 3: oligo/anovulation, hyperandrogenism (clinical or biochemical), and polycystic ovarian morphology. A withdrawal bleed only confirms estrogen production and anovulation.",
+      "edgeCases": "Asherman syndrome can produce a false-negative withdrawal test (no bleeding despite adequate estrogen) if intrauterine adhesions are extensive. Always ask about prior uterine instrumentation (D&C, endometrial ablation, cesarean section).",
+      "citations": [
+        {
+          "id": "ASRM-PCD-012",
+          "short": "Current Evaluation of Amenorrhea (2024)",
+          "grade": "Expert"
+        }
+      ],
+      "grade": "Expert",
+      "relatedCards": [
+        "D13-004",
+        "D13-005",
+        "D13-008"
+      ],
+      "relatedNumbers": [
+        "KN-218",
+        "KN-219"
+      ]
+    }
+  },
+  {
+    "id": "D13-032",
+    "domain": 13,
+    "subdomain": "Subclinical Hypothyroidism",
+    "difficulty": 3,
+    "type": "yes_no_decision",
+    "tags": [
+      "SCH",
+      "levothyroxine",
+      "TSH",
+      "treatment",
+      "guideline-evolution"
+    ],
+    "front": {
+      "stem": "A 33-year-old woman with unexplained infertility of 14 months has TSH 3.8 mIU/L and normal free T4. She has negative thyroid peroxidase antibodies. Her referring physician started levothyroxine 50 mcg daily 'to optimize TSH below 2.5.' She is now referred to you for IVF.",
+      "question": "According to ASRM 2024 guidelines, is this levothyroxine treatment indicated? Should you continue, discontinue, or modify it?",
+      "distractors": [
+        "Continue levothyroxine; targeting TSH <2.5 mIU/L is evidence-based and improves IVF outcomes",
+        "Increase to 75 mcg to ensure TSH drops below 2.0 mIU/L before IVF cycle start",
+        "Continue but switch to desiccated thyroid (Armour) which provides both T3 and T4 for superior reproductive outcomes"
+      ]
+    },
+    "back": {
+      "answer": "No, levothyroxine is NOT indicated. ASRM 2024 explicitly recommends against treating SCH (TSH above upper limit but below ~4.12 mIU/L with normal free T4) in infertile women. Her TSH of 3.8 is below the recommended upper limit of 4.12 mIU/L and does not even meet SCH criteria. Treatment has not been proven to reduce pregnancy loss or improve clinical pregnancy or live birth rates (Grade B). The practice of targeting TSH <2.5 has resulted in significant delays in appropriate infertility treatment. Discuss tapering/discontinuation with the patient and her prescribing physician.",
+      "explanation": "This card tests the paradigm shift in SCH management that is central to the 2024 ASRM guideline. For over a decade, many endocrinologists and REI physicians treated any TSH >2.5 mIU/L in infertile or pregnant women, based on observational data and one influential clinical trial (Abdel Rahman et al. 2011). The ASRM guideline excludes Abdel Rahman's study due to 'significant concerns for data integrity' -- its 4-8x larger effect sizes drove prior meta-analyses. Three subsequent high-quality RCTs of neurodevelopmental outcomes showed NO benefit at ages 3, 5, or 9.5 years (Grade A evidence). The default upper limit of normal TSH is 4.12 mIU/L for iodine-sufficient populations, with first-trimester adjustment of -0.5 mIU/L. Importantly, TSH 2.5-4.0 mIU/L is specifically NOT associated with increased miscarriage risk (Grade B). The guideline also recommends against universal screening and against screening for thyroid antibodies in asymptomatic patients.",
+      "mechanism": "The TSH 2.5 mIU/L threshold originated from observational data showing that 95% of disease-free individuals have TSH below this value. However, being in the upper 5th percentile of a normal distribution does not constitute disease. The hCG-mediated TSH suppression in the first trimester (reducing the upper limit by ~0.5 mIU/L) is a physiologic effect, not evidence that lower TSH improves outcomes. Levothyroxine carries non-trivial side effects (palpitations, arrhythmia, bone loss, anxiety) and the treatment delays created by pursuing TSH optimization may harm fertility more than the untreated TSH value.",
+      "keyNumbers": [
+        "TSH upper limit default: 4.12 mIU/L",
+        "First trimester TSH adjustment: -0.5 mIU/L",
+        "95% of disease-free: TSH <2.5 mIU/L",
+        "TSH 2.5-4.0 mIU/L: NOT associated with increased miscarriage (Grade B)"
+      ],
+      "pearls": [
+        "The Abdel Rahman 2011 study was excluded for data integrity concerns -- know this for boards",
+        "Targeting TSH <2.5 in infertility patients has caused significant treatment delays without demonstrated benefit"
+      ],
+      "boardTrap": "The board trap is reflexively choosing to continue levothyroxine because 'lower TSH is better for fertility.' The 2024 ASRM guideline is a clear paradigm shift away from the aggressive treatment approach. Know that the evidence grade against treatment is B (moderate), not C (weak).",
+      "edgeCases": "If a patient is ALREADY on levothyroxine before conception and becomes pregnant, do not discontinue -- increase the dose 30-60% in the first trimester. This is different from initiating treatment for SCH. The distinction is between maintaining replacement in established hypothyroidism versus treating subclinical elevation.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-014",
+          "short": "Subclinical Hypothyroidism in the Infertile Female (2024)",
+          "grade": "B"
+        },
+        {
+          "short": "Maraka et al. BMJ 2017;356:i6709",
+          "seminal": true,
+          "pmid": "28052867",
+          "id": "SEM-050"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D13-010",
+        "D13-011",
+        "D13-012"
+      ],
+      "relatedNumbers": [
+        "KN-230",
+        "KN-231"
+      ]
+    }
+  },
+  {
+    "id": "D13-033",
+    "domain": 13,
+    "subdomain": "Subclinical Hypothyroidism",
+    "difficulty": 3,
+    "type": "guideline_evolution",
+    "tags": [
+      "SCH",
+      "guideline-shift",
+      "evidence-quality",
+      "data-integrity",
+      "thyroid"
+    ],
+    "front": {
+      "stem": "",
+      "question": "Trace the evolution of SCH treatment recommendations in reproductive medicine from pre-2024 to the current ASRM guideline. What specific evidence triggered the paradigm shift, and what happened to the Abdel Rahman 2011 study?",
+      "distractors": [
+        "The shift was caused by a single large RCT showing levothyroxine increases miscarriage rates, prompting immediate guideline reversal",
+        "ATA withdrew its 2017 guidelines after discovering that TSH assays are unreliable in pregnancy, making all prior recommendations invalid",
+        "The shift occurred because new data showed SCH spontaneously resolves in 80% of pregnant women, making treatment unnecessary"
+      ]
+    },
+    "back": {
+      "answer": "Pre-2024: Multiple observational studies and the Abdel Rahman 2011 RCT showed benefit of levothyroxine for SCH in pregnancy, driving widespread practice of treating TSH >2.5 mIU/L. The Abdel Rahman study reported 4-8x larger effect sizes than any other trial. Post-2024: ASRM excluded Abdel Rahman for 'significant concerns for data integrity' (Cochrane also excluded it for 'high risk of error'). Without this outlier, meta-analyses lost statistical significance. Three subsequent high-quality RCTs showed NO neurodevelopmental benefit of levothyroxine at 3, 5, and 9.5 years (Grade A). The guideline shifted to recommending against universal screening, against treatment of SCH, and against routine thyroid antibody testing.",
+      "explanation": "This evolution illustrates how a single study with data integrity concerns can distort clinical practice for over a decade. Before 2024, the treatment landscape was shaped by observational data showing associations between SCH/thyroid antibodies and adverse outcomes, reinforced by Abdel Rahman's RCT showing dramatic treatment benefit. Many professional societies (ATA, Endocrine Society) recommended TSH <2.5 mIU/L as a treatment target. However, the ASRM guideline's systematic review of 498 studies (87 meeting inclusion criteria) identified that after excluding the compromised data, the remaining evidence showed: SCH is NOT associated with increased miscarriage (Grade B), TSH 2.5-4.0 is NOT associated with miscarriage (Grade B), levothyroxine does NOT improve live birth rates (Grade B), and SCH in pregnancy is NOT associated with adverse neurodevelopmental outcomes (Grade A -- the strongest evidence grade). The thyroid antibody (TAI) meta-analysis data (subfertility OR 1.5, miscarriage OR 3.73) remains complicated by heterogeneous SCH definitions across studies.",
+      "mechanism": "The statistical impact of removing the Abdel Rahman study: it was a heavily weighted study in prior meta-analyses due to its large effect size and sample size. When an outlier with 4-8x larger effects than comparable trials is removed, the pooled estimate shifts toward the null. This is a textbook example of sensitivity analysis importance in evidence-based medicine.",
+      "keyNumbers": [
+        "498 studies identified in systematic review, 87 met criteria",
+        "Abdel Rahman effect: 4-8x larger than other trials",
+        "Three RCTs: NO IQ benefit at 3, 5, or 9.5 years",
+        "TAI meta-analysis: subfertility OR 1.5, miscarriage OR 3.73"
+      ],
+      "pearls": [
+        "Know the phrase 'significant concerns for data integrity' -- it is the ASRM's specific language for Abdel Rahman exclusion",
+        "The Cochrane Collaboration independently excluded the same study for 'high risk of error'"
+      ],
+      "boardTrap": "Do not confuse thyroid antibody positivity (TAI) with SCH. TAI has its own (weaker) evidence base and ASRM recommends against routine screening. Targeted screening for TAI 'may be considered' only in women with recurrent pregnancy loss (Grade C -- weak recommendation).",
+      "edgeCases": "Overt hypothyroidism (elevated TSH + low free T4) remains an established indication for treatment -- the paradigm shift applies only to subclinical hypothyroidism. Also, patients with symptoms of hypothyroidism should be tested and treated per standard of care regardless of the SCH guideline.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-014",
+          "short": "Subclinical Hypothyroidism in the Infertile Female (2024)",
+          "grade": "B"
+        },
+        {
+          "short": "Abdel Rahman et al. JAMA 2011 [EXCLUDED]",
+          "pmid": "22262378",
+          "id": "SEM-002",
+          "seminal": true
+        },
+        {
+          "short": "ATA Guidelines 2017",
+          "pmid": "28056690",
+          "id": "SEM-051",
+          "seminal": true
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D13-010",
+        "D13-011",
+        "D13-032"
+      ],
+      "relatedNumbers": [
+        "KN-230",
+        "KN-231"
+      ]
+    }
+  },
+  {
+    "id": "D13-034",
+    "domain": 13,
+    "subdomain": "VTE and Contraception",
+    "difficulty": 3,
+    "type": "pathophysiology",
+    "tags": [
+      "VTE",
+      "thrombophilia",
+      "Factor-V-Leiden",
+      "contraception",
+      "coagulation"
+    ],
+    "front": {
+      "stem": "",
+      "question": "Explain the pathophysiologic basis for the synergistic VTE risk between Factor V Leiden and combined hormonal contraceptives. Why is the combined RR (64.7) far greater than the product of individual RRs?",
+      "distractors": [
+        "Factor V Leiden causes isolated protein S deficiency, and estrogen causes isolated protein C deficiency -- the two deficiencies are additive",
+        "The synergy is an artifact of study design; the combined risk is actually the simple product of individual risks (2.6 x 5.0 = 13)",
+        "Factor V Leiden and CHC both reduce fibrinolysis through the same pathway (PAI-1 elevation), so the effect is purely additive"
+      ]
+    },
+    "back": {
+      "answer": "Factor V Leiden produces a mutant Factor Va resistant to inactivation by activated protein C (APC resistance). CHC independently reduces protein S (a cofactor for APC) and increases procoagulant factors (VII, X, fibrinogen). Together, the APC anticoagulant pathway is attacked at two levels simultaneously: the substrate (Factor Va) is resistant to APC, AND APC's cofactor (protein S) is depleted by estrogen. This dual-hit on the same pathway produces multiplicative rather than additive risk, explaining why FVL alone (RR 2.6) plus CHC alone (RR ~3-5) yield a combined RR of 64.7.",
+      "explanation": "This is a paradigm case of synergistic pathophysiology in thrombosis. The APC pathway is a critical natural anticoagulant mechanism: thrombomodulin-thrombin complex activates protein C, which (with protein S as cofactor) cleaves and inactivates Factor Va and Factor VIIIa. In FVL, a point mutation (Arg506Gln) at one of three APC cleavage sites on Factor V renders it partially resistant to proteolytic inactivation. Carriers have APC resistance measurable by a prolonged aPTT-based APC resistance ratio. CHC concurrently depletes protein S by 15-30%, further impairing whatever residual APC activity exists. The result is that the dominant natural anticoagulant pathway is functionally ablated. Third-generation progestins (desogestrel, gestodene) produce slightly greater protein S reduction than levonorgestrel, explaining why FVL + 3rd-gen CHC (RR 29.6) differs from FVL + 1st/2nd-gen (RR 64.7). Despite this dramatic risk multiplication, ASRM does not recommend routine thrombophilia screening before CHC because the absolute event rate remains low and screening >1 million women would prevent at most two OC-associated deaths.",
+      "mechanism": "FVL mutation (Arg506Gln) → APC resistance at Factor Va cleavage site. CHC → reduced protein S + increased factors VII, X, fibrinogen, D-dimer. Combined: APC pathway disabled at both substrate and cofactor level → synergistic thrombotic risk. The 'new-user effect' (highest VTE risk in first year: OR 5.1) reflects the acute prothrombotic shift when CHC-naive women with undiagnosed FVL first encounter estrogen-induced hemostatic changes.",
+      "keyNumbers": [
+        "FVL alone: RR 2.6",
+        "FVL + 1st/2nd-gen CHC: RR 64.7",
+        "FVL + 3rd-gen CHC: RR 29.6",
+        "CHC protein S reduction: 15-30%",
+        "New-user VTE risk: OR 5.1 at <1 year"
+      ],
+      "pearls": [
+        "The synergistic risk explains why routine screening is debated, but ASRM still recommends against it -- absolute risk remains low",
+        "Third-generation progestins paradoxically show lower combined risk with FVL (29.6 vs 64.7) because the comparison groups differ in study designs"
+      ],
+      "boardTrap": "Do not recommend routine thrombophilia screening before CHC prescription. Despite the dramatic RR with FVL, the absolute risk remains in single digits per 10,000 woman-years, and screening is not cost-effective (CDC recommendation, ASRM Grade B).",
+      "edgeCases": "Compound heterozygosity (FVL + prothrombin G20210A) or homozygous FVL further multiplies risk. These patients are more likely to present with VTE at younger ages or with first CHC exposure. Family history of VTE before age 50 should prompt consideration of thrombophilia testing independent of CHC decisions.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-064",
+          "short": "Combined Hormonal Contraception and VTE Risk (2016)",
+          "grade": "B"
+        },
+        {
+          "short": "Vandenbroucke JP et al. Lancet 1994;344:1453-7",
+          "seminal": true,
+          "pmid": "7968118",
+          "id": "SEM-052"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D13-013",
+        "D13-014",
+        "D13-025"
+      ],
+      "relatedNumbers": [
+        "KN-237",
+        "KN-238",
+        "KN-239"
+      ]
+    }
+  },
+  {
+    "id": "D13-035",
+    "domain": 13,
+    "subdomain": "VTE and Contraception",
+    "difficulty": 2,
+    "type": "yes_no_decision",
+    "tags": [
+      "migraine",
+      "aura",
+      "CHC",
+      "contraindication",
+      "stroke"
+    ],
+    "front": {
+      "stem": "A 29-year-old woman with a history of migraine with visual aura (scintillating scotoma, occurring 2-3 times per year) requests combined oral contraceptives for cycle scheduling before her upcoming IVF cycle.",
+      "question": "Is combined hormonal contraception appropriate for this patient?",
+      "distractors": [
+        "Yes -- the low frequency of aura episodes (2-3/year) places her in a low-risk category where CHC is acceptable",
+        "Yes -- IVF cycle scheduling is a time-limited use that does not carry the same stroke risk as long-term CHC",
+        "Yes, but only if she uses a low-dose formulation (20 mcg ethinyl estradiol), which eliminates the stroke risk"
+      ]
+    },
+    "back": {
+      "answer": "No. Combined hormonal contraception is contraindicated in migraine with aura regardless of frequency or intended duration. The WHO study found OR 3.81 for ischemic stroke with CHC in women with migraine with aura (OR 2.97 for migraine without aura). Use a progestin-only method or non-hormonal alternatives for cycle scheduling. The LNG-IUD can remain in place for IVF without affecting outcomes.",
+      "explanation": "Migraine with aura is an absolute contraindication to combined hormonal contraception (WHO Medical Eligibility Criteria category 4). The pathophysiology involves cortical spreading depression during aura episodes, which creates a transient prothrombotic state in cerebral vasculature. When combined with the estrogen-induced procoagulant changes (increased factors VII, X, fibrinogen), the risk of ischemic stroke rises substantially. The OR of 3.81 applies regardless of aura frequency -- even infrequent aura establishes the underlying cortical spreading depression mechanism. There is no safe estrogen dose for this contraindication; dose reduction does not eliminate the risk. For IVF scheduling, alternatives include progestin-only pretreatment (which ASRM notes can be used for cycle coordination), the LNG-IUD (which does not need removal for IVF and shows no difference in outcomes), or GnRH antagonist-based scheduling protocols. The distinction between migraine with and without aura is critical -- migraine without aura is a relative rather than absolute contraindication (WHO category 2-3).",
+      "mechanism": "Cortical spreading depression (the neurophysiologic basis of aura) causes transient endothelial dysfunction and platelet activation in cerebral vasculature. CHC independently promotes a procoagulant state through estrogen-mediated coagulation factor increases and protein S reduction. The combination creates a dual-risk environment for cerebral thrombosis. The risk is for arterial (stroke), not venous, events -- distinguishing it from the VTE risk discussed in general CHC counseling.",
+      "keyNumbers": [
+        "Migraine with aura + CHC: OR 3.81 for ischemic stroke",
+        "Migraine without aura + CHC: OR 2.97",
+        "WHO category 4: absolute contraindication"
+      ],
+      "pearls": [
+        "The distinction is ARTERIAL (stroke) risk, not venous (VTE) risk -- different pathophysiology",
+        "No safe estrogen dose exists for migraine with aura patients on CHC"
+      ],
+      "boardTrap": "Do not downgrade the contraindication because the patient's aura is infrequent. Any history of migraine with aura is WHO category 4. Also do not confuse this with migraine without aura, which has a lower (but still elevated) risk.",
+      "edgeCases": "Migraine with aura that began on CHC may resolve when CHC is discontinued. However, a history of aura at any time remains a contraindication to future CHC use, even if current migraines are without aura.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-009",
+          "short": "Hormonal Contraceptives in Fertility Treatments (2024)",
+          "grade": "Expert"
+        },
+        {
+          "id": "ASRM-PCD-064",
+          "short": "Combined Hormonal Contraception and VTE Risk (2016)",
+          "grade": "B"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D13-013",
+        "D13-016"
+      ],
+      "relatedNumbers": [
+        "KN-237"
+      ]
+    }
+  },
+  {
+    "id": "D13-036",
+    "domain": 13,
+    "subdomain": "Menopause and HRT",
+    "difficulty": 3,
+    "type": "pathophysiology",
+    "tags": [
+      "menopause",
+      "WHI",
+      "timing-hypothesis",
+      "vasomotor",
+      "estrogen"
+    ],
+    "front": {
+      "stem": "",
+      "question": "Explain the biological basis for the 'timing hypothesis' (window of opportunity) for menopausal hormone therapy. Why might early initiation be protective while late initiation increases cardiovascular risk?",
+      "distractors": [
+        "Early estrogen maintains hepatic production of cardioprotective lipoproteins, but after 10 years hepatic receptors are permanently downregulated",
+        "The timing hypothesis is a statistical artifact from the WHI subgroup analyses and has no established biological mechanism",
+        "Progesterone resistance develops after prolonged hypoestrogenism, making combined HRT less effective at endometrial protection after 10 years"
+      ]
+    },
+    "back": {
+      "answer": "The timing hypothesis is based on the vascular effects of estrogen at different stages of atherosclerosis. In healthy arteries (early menopause), estrogen promotes endothelial nitric oxide synthase (eNOS) activity, vasodilation, anti-inflammatory effects, and inhibits smooth muscle proliferation -- net cardioprotective. In arteries with established atherosclerotic plaques (late menopause, >10 years), estrogen promotes plaque instability through matrix metalloproteinase activation, inflammatory cell recruitment, and neovascularization within plaques -- net harmful. The WHI enrolled primarily women 10+ years past menopause (mean age 63), explaining the adverse cardiovascular signal.",
+      "explanation": "The timing hypothesis reconciles the discrepant findings between observational studies (showing cardiovascular benefit in early menopause users) and the WHI (showing increased cardiovascular events). The WHI enrolled women aged 50-79 with a mean age of 63 -- most were well beyond the proposed therapeutic window. Subsequent WHI subanalyses showed that women aged 50-59 (within 10 years of menopause) had a trend toward reduced coronary heart disease, while those initiated >20 years post-menopause had increased risk. The biological mechanism involves differential estrogen receptor expression: healthy endothelium expresses abundant ER-alpha (mediating vasodilation and anti-inflammatory effects), while atherosclerotic plaque macrophages and smooth muscle cells upregulate ER-alpha signaling that promotes matrix degradation and plaque vulnerability. Additionally, endothelial progenitor cell mobilization by estrogen may repair early vascular damage but paradoxically destabilize advanced lesions through neovascularization.",
+      "mechanism": "Healthy arteries: Estrogen → ER-alpha on endothelium → eNOS activation → NO production → vasodilation + anti-inflammatory effects + inhibited smooth muscle proliferation. Atherosclerotic arteries: Estrogen → ER-alpha on plaque macrophages/smooth muscle → MMP activation → collagen degradation → fibrous cap thinning → plaque instability. Also: estrogen-induced neovascularization within advanced plaques creates fragile intraplaque vessels prone to hemorrhage.",
+      "keyNumbers": [
+        "WHI mean age: 63 years",
+        "Window: within 10 years of menopause OR before age 59",
+        "WHI E-alone: NO breast cancer increase at 7 years",
+        "WHI E+P: increased breast cancer at >=5 years"
+      ],
+      "pearls": [
+        "The WHI population does not represent the typical candidate for menopausal HRT (recently menopausal, symptomatic, 50-59)",
+        "The timing hypothesis is supported by both observational evidence and plausible vascular biology but has not been definitively proven by RCT"
+      ],
+      "boardTrap": "Do not state the timing hypothesis is 'proven' -- it is the best current explanatory model supported by subgroup analyses and mechanistic data, but no RCT has randomized women by time since menopause as the primary design. The KEEPS and ELITE trials provide supportive evidence but are underpowered for hard cardiovascular endpoints.",
+      "edgeCases": "Women who undergo premature surgical menopause (bilateral oophorectomy before age 45) represent a population where early HRT is particularly important -- observational data suggest increased cardiovascular mortality without estrogen replacement in this group.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-071",
+          "short": "A Decade After the WHI (2012)",
+          "grade": "Expert"
+        },
+        {
+          "short": "Manson JE et al. N Engl J Med 2003;349:523-34",
+          "seminal": true,
+          "pmid": "12904517",
+          "id": "SEM-053"
+        }
+      ],
+      "grade": "Expert",
+      "relatedCards": [
+        "D13-021",
+        "D13-028"
+      ],
+      "relatedNumbers": [
+        "KN-245",
+        "KN-246"
+      ]
+    }
+  },
+  {
+    "id": "D13-037",
+    "domain": 13,
+    "subdomain": "Menopause and HRT",
+    "difficulty": 2,
+    "type": "complication_management",
+    "tags": [
+      "VTE",
+      "HRT",
+      "menopause",
+      "management",
+      "transdermal"
+    ],
+    "front": {
+      "stem": "A 54-year-old woman (2 years post-menopause, BMI 31) with severe vasomotor symptoms and a history of superficial thrombophlebitis requests menopausal hormone therapy. She is otherwise healthy.",
+      "question": "How do you manage the VTE risk in this patient while addressing her vasomotor symptoms? What route of estrogen administration modifies VTE risk and why?",
+      "distractors": [
+        "Oral estrogen is acceptable at the lowest dose; superficial thrombophlebitis is not a risk factor for deep VTE",
+        "HRT is absolutely contraindicated in any woman with a personal history of thrombotic events",
+        "Progestin-only therapy provides equivalent vasomotor symptom relief without any VTE risk"
+      ]
+    },
+    "back": {
+      "answer": "Transdermal estrogen is the preferred route. Transdermal (patch, gel) estrogen avoids hepatic first-pass metabolism, which is responsible for the procoagulant changes seen with oral estrogen (increased factors VII, X, fibrinogen; decreased protein S; increased APC resistance). Observational data (ESTHER study) suggest transdermal estrogen does not significantly increase VTE risk compared to non-users, while oral estrogen approximately doubles VTE risk. Superficial thrombophlebitis is a relative (not absolute) contraindication that raises VTE risk modestly. Prescribe transdermal estradiol at the lowest effective dose (typically starting 0.025-0.05 mg/day patch), add micronized progesterone for endometrial protection (intact uterus), and counsel on the residual VTE risk -- rare in the 50-59 age group per ASRM/WHI data.",
+      "explanation": "This card tests the clinically important route-of-administration distinction for estrogen's thrombotic effects. The key pharmacologic principle is hepatic first-pass effect: oral estrogen passes through the portal circulation before reaching systemic circulation, directly activating hepatic synthesis of coagulation factors. Transdermal estrogen achieves systemic levels without this first-pass hepatic exposure, resulting in substantially less procoagulant shift. The ESTHER (Estrogen and Thromboembolism Risk) case-control study showed oral estrogen OR 4.2 for VTE versus transdermal OR 0.9 (not significantly different from non-users). While ASRM emphasizes 'lowest dose, shortest duration' as the guiding principle, systemic HT remains the most effective treatment for vasomotor symptoms. The patient's BMI of 31 adds modest VTE risk. The history of superficial thrombophlebitis represents a marker of endothelial susceptibility but is not equivalent to prior DVT/PE.",
+      "mechanism": "Oral estrogen → portal circulation → hepatic first-pass metabolism → upregulation of clotting factor synthesis (VII, X, fibrinogen, prothrombin) + downregulation of antithrombin and protein S + increased APC resistance → net prothrombotic state. Transdermal estrogen → dermal absorption → systemic circulation (bypasses liver) → minimal coagulation factor changes. The hepatocyte ER-alpha-mediated transcriptional effects on coagulation genes require direct high-concentration estrogen exposure from portal blood.",
+      "keyNumbers": [
+        "ESTHER study: oral estrogen VTE OR 4.2, transdermal OR 0.9",
+        "VTE rate on HRT: rare in women 50-59",
+        "Lowest effective transdermal dose: 0.025-0.05 mg/day"
+      ],
+      "pearls": [
+        "Transdermal estrogen is the evidence-based route when VTE risk is a concern",
+        "Superficial thrombophlebitis is a relative risk factor, not an absolute contraindication to HRT"
+      ],
+      "boardTrap": "Do not reflexively withhold HRT from every woman with thrombotic history. Prior DVT/PE is a stronger contraindication than superficial thrombophlebitis. Route of administration matters. Also, do not forget that the VTE risk of PREGNANCY (5-20 per 10,000) exceeds that of HRT.",
+      "edgeCases": "For women with confirmed hereditary thrombophilia (FVL, prothrombin mutation) and severe vasomotor symptoms unresponsive to non-hormonal alternatives, shared decision-making with hematology consultation may lead to transdermal estrogen + low-dose anticoagulation in selected cases.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-071",
+          "short": "A Decade After the WHI (2012)",
+          "grade": "Expert"
+        },
+        {
+          "id": "ASRM-PCD-064",
+          "short": "Combined Hormonal Contraception and VTE Risk (2016)",
+          "grade": "B"
+        }
+      ],
+      "grade": "Expert",
+      "relatedCards": [
+        "D13-013",
+        "D13-021",
+        "D13-028"
+      ],
+      "relatedNumbers": [
+        "KN-237",
+        "KN-245"
+      ]
+    }
+  },
+  {
+    "id": "D13-038",
+    "domain": 13,
+    "subdomain": "Obesity and Reproduction",
+    "difficulty": 2,
+    "type": "yes_no_decision",
+    "tags": [
+      "obesity",
+      "IVF-access",
+      "BMI-threshold",
+      "ethics",
+      "age"
+    ],
+    "front": {
+      "stem": "A 39-year-old woman with BMI 42 (Class 3 obesity) and diminished ovarian reserve (AMH 0.6 ng/mL) is referred for IVF. She has no other medical comorbidities and has been trying to conceive for 2 years. Should you require weight loss before proceeding with IVF?",
+      "question": "Is delaying IVF for weight loss appropriate in this patient?",
+      "distractors": [
+        "Yes -- Class 3 obesity (BMI >40) is an absolute contraindication to IVF per ASRM guidelines",
+        "Yes -- a 6-month structured weight loss program will improve her live birth rate enough to justify the delay",
+        "Yes, but only if bariatric surgery can be completed within 3 months, after which IVF can proceed immediately"
+      ]
+    },
+    "back": {
+      "answer": "No. Delaying IVF for weight loss is potentially detrimental for this patient. ASRM states that delaying IVF for weight loss is 'potentially detrimental for older obese women' because age-related fertility decline has greater impact than BMI at older ages. At 39 with AMH 0.6 ng/mL, her ovarian reserve is declining. While weight loss improves ovulation in anovulatory women, it has NOT been shown to improve live birth rates (OWL PCOS, LIFEstyle, Swedish trial). Obesity should NOT be the sole criterion for denying ART access. Programs may adopt safety-based thresholds for procedural risk (anesthesia, access), but these must be based on safety rather than outcome optimization.",
+      "explanation": "This vignette tests three intersecting ASRM positions: (1) obesity should not be the sole criterion for denying treatment, (2) no medical or ethical directive exists for society-wide BMI thresholds, and (3) time-sensitive fertility must be weighed against BMI-related risks. The patient's age and DOR create urgency -- each month of delay further reduces her already diminished oocyte pool. The evidence is clear that while obesity increases IVF-related risks (anesthetic complications, lower implantation rates, higher miscarriage rates including euploid miscarriage at 46-58% for BMI >40), weight loss interventions have not demonstrated improved live birth rates in ovulatory women. Bariatric surgery requires 12-18 months of pregnancy deferral (ASMBS), which would bring this patient to age 40-41 with even lower ovarian reserve. A pre-IVF multidisciplinary evaluation (including anesthesia consultation) is appropriate to address procedural safety, but should not be a barrier to timely treatment.",
+      "mechanism": "The competing physiologic timelines: ovarian aging (fixed, accelerating decline after 35) versus metabolic/BMI effects (modifiable but slow to change and unproven to improve IVF LBR). The elevated euploid miscarriage rate in BMI >40 (46-58% vs 34-37%) suggests obesity impairs endometrial receptivity or embryo implantation independent of embryo quality, but this does not justify denying the attempt.",
+      "keyNumbers": [
+        "BMI >40 euploid miscarriage: 46-58% vs non-obese 34-37%",
+        "Bariatric surgery: defer pregnancy 12-18 months",
+        "BMI >=32: RR 2.7 for anovulatory infertility",
+        "Weight loss: improves ovulation but NOT live birth rate"
+      ],
+      "pearls": [
+        "Age-related fertility decline trumps BMI-related effects in older women -- do not delay treatment for weight loss in time-sensitive cases",
+        "All weight loss medications except orlistat are pregnancy category X"
+      ],
+      "boardTrap": "The board trap is reflexively requiring weight loss before IVF because obesity increases miscarriage risk. ASRM explicitly warns against this approach in older women. Safety-based thresholds for procedural risk are acceptable, but outcome-based denial is not.",
+      "edgeCases": "A 28-year-old with BMI 42 and normal ovarian reserve presents a different calculus: she has more time, and the recommendation for lifestyle optimization carries less urgency cost. But even here, obesity alone does not justify refusal.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-032",
+          "short": "Obesity and Reproduction (2021)",
+          "grade": "Expert"
+        }
+      ],
+      "grade": "Expert",
+      "relatedCards": [
+        "D13-018",
+        "D13-019",
+        "D13-020"
+      ],
+      "relatedNumbers": [
+        "KN-234",
+        "KN-235"
+      ]
+    }
+  },
+  {
+    "id": "D13-039",
+    "domain": 13,
+    "subdomain": "Hormonal Contraceptives in Fertility",
+    "difficulty": 2,
+    "type": "complication_management",
+    "tags": [
+      "OCP",
+      "AMH",
+      "AFC",
+      "ovarian-reserve",
+      "recovery"
+    ],
+    "front": {
+      "stem": "A 34-year-old woman on combined OCPs for 8 years presents for infertility evaluation. Her AMH is 0.8 ng/mL and AFC is 6 (both performed while on OCP). Her provider diagnosed diminished ovarian reserve and recommended urgent IVF with donor oocyte backup.",
+      "question": "What critical error was made in this evaluation? What is the correct approach to ovarian reserve testing in OCP users?",
+      "distractors": [
+        "The AMH and AFC values are reliable on OCP; the interpretation was correct and donor oocyte counseling is appropriate",
+        "Only AMH is suppressed by OCP, not AFC; the low AFC is the more concerning finding and confirms DOR",
+        "Both values are artificially elevated by OCP through follicular suppression rebound; retest immediately after stopping"
+      ]
+    },
+    "back": {
+      "answer": "The critical error was performing and interpreting ovarian reserve testing while on active combined OCP. AMH and AFC are both suppressed approximately 30% during hormonal contraceptive use of >6 months. ASRM recommends cessation of hormonal contraception for 2-3 months before ovarian reserve assessment for accurate results. AFC recovery begins at 1 month after cessation and plateaus at 6 months. The AMH of 0.8 ng/mL and AFC of 6 may represent normal reserve that is artificially suppressed, not true DOR. The patient should stop OCP and repeat testing at 2-3 months.",
+      "explanation": "This is a high-yield practical pitfall. The ~30% suppression of both AMH and AFC on long-term OCP is well-documented and clinically significant. An AMH of 0.8 ng/mL on OCP could represent a true AMH of approximately 1.0-1.2 ng/mL, which -- while not robust -- may be age-appropriate and does not necessarily warrant donor oocyte counseling. The suppression mechanism involves inhibition of small antral follicle growth through pituitary gonadotropin suppression. With reduced FSH stimulation, fewer small antral follicles reach the size detectable on ultrasound (AFC) and fewer granulosa cells produce AMH. The ASRM guideline notes that a normal AFC on OCP is unlikely to increase further after stopping -- it is the low values that are unreliable. The 2-3 month washout period allows follicular recruitment to resume and AMH/AFC to return to baseline. For patients whose OCP AMH is normal, there is less concern about suppression artifact.",
+      "mechanism": "OCP suppresses pituitary FSH → reduced recruitment and growth of small antral follicles → fewer granulosa cells in actively growing follicles → reduced AMH secretion (~30% decrease). Simultaneously, fewer follicles reach the 2-10 mm detectable range → reduced AFC (~30% decrease). Recovery after cessation: AFC starts improving at 1 month, plateaus by 6 months. AMH recovery parallels but may take the full 2-3 months for reliable measurement.",
+      "keyNumbers": [
+        "AMH/AFC suppression on OCP: ~30%",
+        "Recommended washout: 2-3 months",
+        "AFC recovery: starts at 1 month, plateaus at 6 months",
+        "OCP use threshold for suppression: >6 months"
+      ],
+      "pearls": [
+        "Low AMH/AFC on active OCP should never be used to diagnose DOR without repeat testing after washout",
+        "Normal AMH/AFC on OCP is reassuring and unlikely to change significantly after stopping"
+      ],
+      "boardTrap": "The trap is accepting the OCP-suppressed values at face value and making treatment decisions (especially recommending donor gametes) based on unreliable data. This is a practice-changing clinical pearl.",
+      "edgeCases": "LNG-IUD does not suppress AMH or AFC to the same degree as combined OCP because it does not significantly suppress pituitary gonadotropins. AMH/AFC may be more reliable in IUD users, though slight suppression has been reported.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-009",
+          "short": "Hormonal Contraceptives in Fertility Treatments (2024)",
+          "grade": "Expert"
+        }
+      ],
+      "grade": "Expert",
+      "relatedCards": [
+        "D13-016",
+        "D13-017"
+      ],
+      "relatedNumbers": [
+        "KN-242"
+      ]
+    }
+  },
+  {
+    "id": "D14-023",
+    "domain": 14,
+    "subdomain": "Compassionate Transfer",
+    "difficulty": 2,
+    "type": "yes_no_decision",
+    "tags": [
+      "compassionate-transfer",
+      "Dobbs",
+      "embryo-disposition",
+      "ethics"
+    ],
+    "front": {
+      "stem": "A couple with 3 cryopreserved embryos remaining after completing their family requests compassionate transfer. They are in a state where post-Dobbs legislation defines legal personhood at fertilization. The physician has concerns about legal liability if the transfer results in an unintended pregnancy.",
+      "question": "Is compassionate transfer ethically permissible? Is the physician obligated to provide it?",
+      "distractors": [
+        "Yes, and the physician is ethically obligated to provide it because the couple has a right to control disposition of their embryos",
+        "No -- compassionate transfer is ethically impermissible because it intentionally wastes embryos that could otherwise be donated",
+        "No -- in states recognizing embryo personhood, compassionate transfer constitutes negligent harm to a legal person"
+      ]
+    },
+    "back": {
+      "answer": "Ethically permissible? Yes. ASRM concludes compassionate transfer is ethically permissible provided recipients receive proper informed consent and the decision is not influenced by bias. Obligated? No. Physicians are NOT obligated to provide compassionate transfer, based on physician autonomy, concerns about nonbeneficial treatment, and distributive justice (use of scarce resources). In post-Dobbs jurisdictions, clinics should develop written embryo disposition policies in accordance with applicable law and should refer declining patients to willing providers rather than categorically denying requests.",
+      "explanation": "This card tests the ASRM's 2026 updated ethics opinion on compassionate transfer, which explicitly addresses the post-Dobbs legal landscape. Compassionate transfer involves placing embryos into the body at a location or time when pregnancy is not expected. Approximately 20% of patients would be interested in this option, yet fewer than 5% of clinics offered it (pre-Dobbs data). Post-Dobbs, patient concerns about embryo disposition have intensified dramatically: 89.6% express concern about embryo creation, 95.4% about control over embryos, and 94.4% about discarding embryos. The ethical framework balances reproductive liberty and patient autonomy (supporting) against medical futility, nonmaleficence (risks include pelvic infection, ectopic pregnancy, unintended pregnancy), and distributive justice (opposing). The physician's right to decline is grounded in professional autonomy -- the same principle that allows clinicians to refuse futile treatment. However, categorical denial without referral is not ethically acceptable.",
+      "mechanism": "The risks are real but low: embryos transferred at non-receptive times or to non-uterine locations are very unlikely to implant, but the possibility of ectopic pregnancy or unintended intrauterine implantation exists. Informed consent must explicitly state there is no expectation of pregnancy and must cover all reasonably foreseeable risks.",
+      "keyNumbers": [
+        "~20% of patients interested in compassionate transfer",
+        "<5% of clinics offered it (pre-Dobbs)",
+        "Post-Dobbs: 89.6% concerned about embryo creation",
+        "Post-Dobbs: 95.4% concerned about embryo control"
+      ],
+      "pearls": [
+        "Compassionate transfer is a DISPOSITION option, not a treatment -- frame it that way",
+        "The Dobbs decision has made embryo disposition counseling more urgent and complex in many jurisdictions"
+      ],
+      "boardTrap": "Do not confuse 'ethically permissible' with 'ethically required.' The ASRM's position is explicitly permissive but not obligatory. Physician autonomy to decline is preserved.",
+      "edgeCases": "If a state law defines embryo destruction as a criminal act, compassionate transfer might become the only legally available disposition method besides donation or indefinite storage. Clinics in these jurisdictions must develop specific policies.",
+      "citations": [
+        {
+          "id": "ASRM-EC-001",
+          "short": "Compassionate Transfer (2026)",
+          "grade": "Ethics"
+        }
+      ],
+      "grade": "Ethics",
+      "relatedCards": [
+        "D14-011",
+        "D14-015"
+      ],
+      "relatedNumbers": [
+        "KN-283"
+      ]
+    }
+  },
+  {
+    "id": "D14-024",
+    "domain": 14,
+    "subdomain": "Informed Consent",
+    "difficulty": 3,
+    "type": "edge_case",
+    "tags": [
+      "consent",
+      "re-consent",
+      "relationship-change",
+      "embryo-disposition",
+      "edge-case"
+    ],
+    "front": {
+      "stem": "A couple created and cryopreserved 6 embryos during IVF. Their initial consent designated embryos for 'thaw and discard' in case of divorce. They are now divorcing, and the wife wants to use the embryos. The husband wants them discarded per the original consent. The wife argues that circumstances have changed (she is now 41 with DOR) and the original consent should not be binding.",
+      "question": "What is the ASRM ethical framework for resolving this dispute? Can the original consent be overridden?",
+      "distractors": [
+        "The wife's reproductive autonomy always supersedes the husband's right not to procreate; transfer the embryos to her",
+        "Prior consent is absolutely binding as a legal contract; the embryos must be discarded as agreed",
+        "The clinic should split the embryos: 3 to each party for independent disposition decisions"
+      ]
+    },
+    "back": {
+      "answer": "ASRM recognizes that there is no universal legal or ethical resolution when partners disagree about embryo disposition after relationship change. Prior consent forms carry weight but are not necessarily binding in all jurisdictions -- courts have reached different conclusions. The ASRM framework holds that: (1) consent should be obtained BEFORE embryos are created, (2) re-consent triggers include relationship change, (3) disposition preferences may change over time, and (4) legal enforceability of prior consent varies by state. The clinic should not unilaterally transfer or discard embryos when disposition is disputed. Referral to legal counsel and potential court resolution may be necessary.",
+      "explanation": "This is one of the most contested areas in reproductive ethics and law. ASRM's informed consent opinion identifies relationship change as a specific re-consent trigger, acknowledging that circumstances evolve. However, the ethics committee does not take a definitive position on which party's interest prevails when they conflict -- this reflects genuine moral complexity. Court decisions have varied: some enforce prior agreements as contracts (Davis v. Davis, Kass v. Kass), while others have applied a contemporaneous-mutual-consent approach requiring ongoing agreement. The 'right to procreate' versus the 'right not to procreate' creates an irreconcilable conflict when gametes have already been combined. ASRM emphasizes that embryo disposition consent should address death, divorce, separation, incapacitation, and inability to agree as separate scenarios -- but even well-drafted documents cannot anticipate all circumstances. The clinic's ethical obligation is to not act unilaterally and to ensure both parties' interests are represented.",
+      "mechanism": "The ethical tension operates on two axes: (1) contractual autonomy (honoring prior agreements as expressions of autonomous choice) versus (2) changed circumstances (recognizing that reproductive decisions are too intimate and consequential to be irrevocably bound by prior agreement). Neither principle categorically prevails in ASRM ethics or in case law.",
+      "keyNumbers": [
+        "Embryo disposition consent: must be addressed BEFORE embryo creation",
+        "Re-consent triggers: relationship change, treatment plan change, significant time lapse",
+        "~20% of patients leave embryos in storage indefinitely"
+      ],
+      "pearls": [
+        "ASRM does not prescribe a single resolution for disposition disputes -- this reflects genuine ethical ambiguity, not lack of guidance",
+        "The clinic's role is to protect BOTH parties' interests and avoid unilateral action"
+      ],
+      "boardTrap": "Do not answer that prior consent is always legally binding or always overridable. The correct board answer acknowledges that legal enforceability varies by jurisdiction and that ASRM recognizes the complexity without prescribing a universal solution.",
+      "edgeCases": "Some courts have applied a 'balancing test' weighing one party's interest in procreation against the other's interest in avoiding procreation. The outcome often favors the party seeking to avoid procreation, particularly when the other party has alternative means of becoming a parent -- but this is not universal.",
+      "citations": [
+        {
+          "id": "ASRM-EC-016",
+          "short": "Informed Consent in Assisted Reproduction (2023)",
+          "grade": "Ethics"
+        },
+        {
+          "id": "ASRM-EC-001",
+          "short": "Compassionate Transfer (2026)",
+          "grade": "Ethics"
+        }
+      ],
+      "grade": "Ethics",
+      "relatedCards": [
+        "D14-003",
+        "D14-004",
+        "D14-021"
+      ],
+      "relatedNumbers": []
+    }
+  },
+  {
+    "id": "D14-025",
+    "domain": 14,
+    "subdomain": "Partners Withholding Information",
+    "difficulty": 3,
+    "type": "multi_step",
+    "tags": [
+      "confidentiality",
+      "disclosure",
+      "informed-consent",
+      "harm-risk",
+      "three-tiered"
+    ],
+    "front": {
+      "stem": "A male partner in an IVF couple discloses to you privately that he has an active extramarital sexual relationship and does not want his wife to know. He tests negative for HIV/HBV/HCV on routine screening. His wife has consented to IVF assuming a monogamous relationship.",
+      "question": "Apply ASRM's three-tiered framework. At which tier does this scenario fall, and what are your options? Walk through each tier and explain why.",
+      "distractors": [
+        "Tier 1 only -- encourage disclosure and proceed with IVF regardless, as infectious disease screening is negative",
+        "Immediately disclose to the wife under your duty-to-warn obligation -- patient safety overrides confidentiality",
+        "Refuse treatment entirely and dismiss the patient from the practice for dishonesty"
+      ]
+    },
+    "back": {
+      "answer": "Tier 1: ENCOURAGE the husband to disclose. If he agrees, proceed with his disclosure. Tier 2: If he refuses, assess whether nondisclosure poses a harm risk to the wife. With negative infectious disease screening, the immediate physical harm risk is low. However, the wife's informed consent was predicated on an assumption of monogamy -- her understanding of risks (STI exposure window periods, emotional/relational implications) may be materially incomplete. Tier 3: If nondisclosure creates a situation where the clinician cannot obtain true informed consent from the wife (because she is making decisions based on materially false assumptions), the clinician MAY REFUSE treatment. The clinician is NOT obligated to breach confidentiality but IS permitted to refuse to proceed. Offer referral.",
+      "explanation": "ASRM's three-tiered framework for information withholding is tested here with a nuanced case. The framework distinguishes three escalating responses: encourage disclosure, maintain confidentiality if no harm risk, and refuse treatment if nondisclosure plus harm risk equals inability to obtain informed consent. This scenario is deliberately ambiguous. The negative infectious disease screen reduces (but does not eliminate) physical harm risk -- window periods exist. However, the ethical issue extends beyond STIs: the wife is consenting to create a family under assumptions about the relationship that are materially false. Whether this rises to the level where informed consent cannot be obtained is a judgment call for the clinician. ASRM explicitly states that confidentiality in fertility care is NOT absolute because 'creating life links both partners.' The clinician's strongest ethical footing is to encourage disclosure first (Tier 1), then make a judgment about whether proceeding without disclosure is compatible with both partners' informed consent. Refusing treatment (Tier 3) is the clinician's prerogative, not an obligation.",
+      "mechanism": "The ethical architecture: Tier 1 (encourage) preserves the therapeutic relationship and respects patient autonomy while promoting transparency. Tier 2 (maintain confidentiality) applies when the withheld information does not materially affect the other party's health or informed consent. Tier 3 (refuse treatment) applies when the clinician judges that the withheld information makes genuine informed consent impossible.",
+      "keyNumbers": [],
+      "pearls": [
+        "Confidentiality is NOT absolute in fertility care -- ASRM explicitly states this",
+        "The clinician is NEVER obligated to breach confidentiality but IS permitted to refuse treatment"
+      ],
+      "boardTrap": "The trap is choosing a binary answer (either breach confidentiality or ignore the disclosure). The correct answer recognizes the three tiers and places this scenario in the gray zone between Tier 2 and Tier 3, where clinical judgment determines the response.",
+      "edgeCases": "If the husband were HIV-positive (even with an undetectable viral load), the calculus shifts dramatically toward Tier 3 because the harm risk is material and the wife's consent is clearly compromised. Some jurisdictions have mandatory partner notification laws for certain infections.",
+      "citations": [
+        {
+          "id": "ASRM-EC-016",
+          "short": "Informed Consent in Assisted Reproduction (2023)",
+          "grade": "Ethics"
+        }
+      ],
+      "grade": "Ethics",
+      "relatedCards": [
+        "D14-003",
+        "D14-006"
+      ],
+      "relatedNumbers": []
+    }
+  },
+  {
+    "id": "D14-026",
+    "domain": 14,
+    "subdomain": "Innovation to Practice",
+    "difficulty": 2,
+    "type": "guideline_evolution",
+    "tags": [
+      "innovation",
+      "premature-adoption",
+      "IVF-addons",
+      "evidence-standards"
+    ],
+    "front": {
+      "stem": "",
+      "question": "What three specific examples does ASRM cite as premature adoption of interventions that preceded adequate evidence? What framework should clinicians apply before adopting a new fertility intervention?",
+      "distractors": [
+        "PGT-A, ICSI for non-male-factor, and embryo glue are the three cited examples",
+        "Laser-assisted hatching, endometrial scratch, and time-lapse imaging are the three cited examples",
+        "IVM, mitochondrial transfer, and uterine transplant are the three cited examples"
+      ]
+    },
+    "back": {
+      "answer": "The three cited examples of premature adoption are: (1) electronic fetal heart rate monitoring (EFM), (2) bed rest for preterm birth prevention, and (3) immunotherapy for recurrent pregnancy loss (RPL). The framework for adoption requires four assessments: (A) Is there adequate evidence? -- peer-reviewed data with appropriate study design; (B) What motivations factor in? -- primary motivation should be patient benefit, not financial or reputational; (C) Are research findings applicable? -- generalizability to individual practice, learning curve considerations; (D) Are there sufficient follow-up and outcome data?",
+      "explanation": "This card tests a critical ASRM ethics position that applies broadly to fertility practice. The three examples are deliberately drawn from general obstetrics/gynecology to emphasize that premature adoption is a systemic problem, not unique to IVF. EFM was widely adopted based on the logical assumption that continuous monitoring would improve outcomes -- but RCTs (Alfirevic et al. Cochrane 2013) showed it increased cesarean rates without improving neonatal outcomes. Bed rest for preterm birth was standard practice for decades despite no RCT support. Immunotherapy for RPL (including IVIG, paternal lymphocyte immunization, intralipid) gained traction based on immune-mediated miscarriage hypotheses but has not demonstrated benefit in rigorous trials. The ASRM opinion also warns about 'IVF add-ons' generally -- interventions with limited evidence that patients pay for out of pocket. The learning curve issue is particularly important in fertility: published results from experienced operators may not be achievable by newly adopting practices, and embryos/oocytes are valuable and limited. Oocyte vitrification (removed from 'experimental' status in 2013) is cited as the benchmark for how innovation should be moved to practice.",
+      "mechanism": "The pattern of premature adoption follows a recognizable cycle: biologically plausible mechanism → uncontrolled case series → expert enthusiasm → widespread adoption → eventual RCT showing no benefit or harm → slow de-adoption. ASRM's framework is designed to interrupt this cycle at the evidence-evaluation stage.",
+      "keyNumbers": [
+        "Oocyte vitrification: removed from experimental 2013 (benchmark)",
+        "Industry-sponsored trials: more likely to show positive outcomes"
+      ],
+      "pearls": [
+        "EFM, bed rest for PTB, and immunotherapy for RPL are the three ASRM-cited examples of premature adoption",
+        "The learning curve is explicitly called out: published rates from experienced centers may not apply to new adopters"
+      ],
+      "boardTrap": "Do not cite PGT-A or other IVF-specific technologies as the three examples -- ASRM deliberately chose general OB/GYN examples to make a broader point. However, IVF add-ons are mentioned as a recognized problem in the field.",
+      "edgeCases": "When a patient's needs cannot be addressed by established treatments, innovative practice is acceptable but must include rigorous informed consent disclosing that the intervention lacks full evidence, that published success rates may not apply, and the provider's personal experience level.",
+      "citations": [
+        {
+          "id": "ASRM-EC-025",
+          "short": "Moving Innovation to Practice (2021)",
+          "grade": "Ethics"
+        },
+        {
+          "short": "Alfirevic Z et al. Cochrane Database Syst Rev 2013",
+          "seminal": true,
+          "pmid": "24314209",
+          "id": "SEM-054"
+        }
+      ],
+      "grade": "Ethics",
+      "relatedCards": [
+        "D14-017"
+      ],
+      "relatedNumbers": []
+    }
+  },
+  {
+    "id": "D14-027",
+    "domain": 14,
+    "subdomain": "Advancing Parental Age",
+    "difficulty": 3,
+    "type": "pathophysiology",
+    "tags": [
+      "paternal-age",
+      "de-novo-mutations",
+      "spermatogenesis",
+      "offspring-risk"
+    ],
+    "front": {
+      "stem": "",
+      "question": "Explain the biological mechanism by which advancing paternal age increases de novo mutations in offspring. Include the quantitative rate of increase and why paternal age effects differ fundamentally from maternal age effects on gamete quality.",
+      "distractors": [
+        "Paternal age mutations arise from telomere shortening in spermatogonia, producing chromosomal fusions similar to maternal meiotic nondisjunction errors",
+        "Advancing paternal age causes epigenetic changes (methylation drift) in spermatozoa but does not increase DNA sequence mutations",
+        "Both paternal and maternal age increase de novo mutations at equal rates through the same mechanism of oxidative DNA damage"
+      ]
+    },
+    "back": {
+      "answer": "Spermatogonia undergo continuous mitotic replication throughout adult life, accumulating approximately 1-2 additional de novo mutations per year of paternal age (estimated 4% increase per year). By age 40, a father's sperm carry approximately 65 de novo mutations versus approximately 25 at age 20. This contrasts fundamentally with maternal age effects: oocytes complete their mitotic divisions before birth and arrest in meiosis I until ovulation -- so maternal age effects are primarily meiotic (aneuploidy from cohesin degradation and spindle dysfunction), not replicative mutation accumulation.",
+      "explanation": "The paternal age effect is one of the most important concepts bridging reproductive genetics and ethics. Spermatogonial stem cells divide mitotically approximately every 16 days, accumulating replication errors with each division. By age 20, spermatogonia have undergone approximately 150 mitotic divisions; by age 40, approximately 610 divisions. Each division carries a small probability of base-pair substitution errors that escape DNA repair. The consequence is a linear increase in point mutations (primarily C>T transitions, reflecting CpG deamination during replication). These de novo mutations are the primary source of new genetic diseases in the population, including conditions such as achondroplasia (FGFR3), Apert syndrome (FGFR2), and some neurodevelopmental disorders. Maternal age effects, by contrast, stem from the decades-long meiotic arrest: cohesin proteins that hold sister chromatids together degrade over time, and spindle checkpoint function declines, leading to meiotic nondisjunction and whole-chromosome aneuploidy (trisomy 21, etc.). The two mechanisms are complementary and independent.",
+      "mechanism": "Spermatogonia: continuous mitosis (every ~16 days) → replication errors accumulate linearly with age → ~1-2 additional point mutations per year → by age 40, ~65 de novo mutations per sperm cell. Oocytes: mitotic divisions complete in fetal life → meiotic arrest from fetal period until ovulation → no replication error accumulation → instead, cohesin degradation and spindle dysfunction → meiotic nondisjunction → aneuploidy. Key distinction: paternal age = point mutations (sequence errors); maternal age = aneuploidy (chromosome number errors).",
+      "keyNumbers": [
+        "De novo mutations increase ~4% per year of paternal age",
+        "Age 20 father: ~25 de novo mutations",
+        "Age 40 father: ~65 de novo mutations",
+        "Spermatogonial division: every ~16 days"
+      ],
+      "pearls": [
+        "Paternal age effects = point mutations from replication errors; maternal age effects = aneuploidy from meiotic errors -- fundamentally different mechanisms",
+        "The de novo mutation rate roughly doubles every 16 years of paternal age"
+      ],
+      "boardTrap": "Do not conflate paternal age effects (de novo point mutations) with maternal age effects (aneuploidy). They operate through entirely different biological mechanisms and produce different types of genetic abnormalities in offspring.",
+      "edgeCases": "Advanced paternal age (>40) is also associated with increased risk of autism spectrum disorder and schizophrenia in offspring, though the absolute risk increase is small. The ASRM ethics opinion emphasizes counseling rather than categorical age restrictions.",
+      "citations": [
+        {
+          "id": "ASRM-EC-004",
+          "short": "Assisted Reproduction with Advancing Parental Age (2025)",
+          "grade": "Ethics"
+        },
+        {
+          "short": "Kong A et al. Nature 2012;488:471-5",
+          "seminal": true,
+          "pmid": "22914163",
+          "id": "SEM-045"
+        }
+      ],
+      "grade": "Ethics",
+      "relatedCards": [
+        "D14-019"
+      ],
+      "relatedNumbers": [
+        "KN-288"
+      ]
+    }
+  },
+  {
+    "id": "D14-028",
+    "domain": 14,
+    "subdomain": "Telemedicine",
+    "difficulty": 2,
+    "type": "edge_case",
+    "tags": [
+      "telemedicine",
+      "digital-divide",
+      "physical-exam",
+      "male-factor",
+      "equity"
+    ],
+    "front": {
+      "stem": "A rural male patient (3 hours from the nearest REI clinic) requests a telehealth-only evaluation for infertility. He had a semen analysis at his local lab showing oligozoospermia (concentration 8 million/mL). He asks if all further evaluation and treatment can be conducted remotely.",
+      "question": "Which components of the male infertility evaluation cannot be adequately performed via telemedicine, and what ethical obligation does the provider have regarding the digital divide?",
+      "distractors": [
+        "All male infertility evaluation can be conducted remotely -- semen analysis is the only essential test",
+        "Telehealth is adequate for complete evaluation since scrotal ultrasound can be ordered at a local imaging center as a substitute for physical exam",
+        "The provider should refuse telehealth entirely since male infertility requires in-person evaluation for all components"
+      ]
+    },
+    "back": {
+      "answer": "Physical examination is REQUIRED for adequate male infertility evaluation and cannot be performed via telemedicine. Testicular size/volume (orchiometer), presence of masses, presence of vas deferens (absent in CBAVD/CFTR mutations), and varicocele grading all require hands-on examination. Vital signs are recorded in 93.4% of in-person visits versus NONE with telemedicine. However, initial consultation, results counseling, genetic counseling, and treatment planning ARE appropriate for telehealth. The provider has an ethical obligation to address the digital divide: the patient's 3-hour distance is itself a barrier. The optimal approach is a hybrid model -- telehealth for consultable components, with a focused in-person visit for physical examination and ultrasound.",
+      "explanation": "This card tests the intersection of telemedicine appropriateness and access equity from both the ASRM practice committee and ethics committee. ASRM's telemedicine opinion identifies physical examination as a specific limitation of telehealth in fertility care, with male infertility singled out: testicular size, masses, vas presence, and varicocele presence cannot be assessed remotely. The ethics opinion adds that approximately 18 million women of reproductive age (and their partners) live in locations without ART clinics, making telehealth a partial bridge but not a complete solution. The digital divide -- 21 million Americans lack broadband internet; 13 million older adults are not ready for telemedicine -- creates additional barriers. ASRM states that physician-patient ethical obligations remain unchanged regardless of whether care is virtual or in-person, and providers should address digital divide disparities proactively. The hybrid model maximizes access while maintaining diagnostic adequacy.",
+      "mechanism": "Physical exam findings that alter management: absent vas deferens (found in ~1% of infertile males) mandates CFTR testing before proceeding; varicocele (found in 35-40% of primary infertility) may indicate surgical repair candidacy; testicular size <15 mL suggests impaired spermatogenesis; testicular masses require urgent urologic evaluation. None of these can be detected on semen analysis or patient history alone.",
+      "keyNumbers": [
+        "Vital signs: 93.4% in-person vs 0% telehealth",
+        "~18 million reproductive-age women without ART clinic access",
+        "21 million Americans lack broadband",
+        "13 million older adults not ready for telemedicine"
+      ],
+      "pearls": [
+        "Male infertility physical exam is specifically highlighted by ASRM as inappropriate for telehealth-only evaluation",
+        "Hybrid models (telehealth + focused in-person) optimize both access and diagnostic quality"
+      ],
+      "boardTrap": "Do not choose 'all telehealth' or 'no telehealth' -- the board answer recognizes which components can and cannot be delivered remotely. Also do not state that scrotal ultrasound replaces physical exam -- ultrasound is complementary but the clinical exam provides information (vas palpation, testicular consistency) that imaging may miss.",
+      "edgeCases": "Audio-only visits (telephone) raise particular concerns about care quality, patient identification, and inability to examine -- they are even more limited than video visits for fertility evaluation.",
+      "citations": [
+        {
+          "id": "ASRM-EC-012",
+          "short": "Telemedical Delivery of Fertility Care (2024)",
+          "grade": "Ethics"
+        },
+        {
+          "id": "ASRM-EC-026",
+          "short": "Disparities in Access to Treatment (2021)",
+          "grade": "Ethics"
+        }
+      ],
+      "grade": "Ethics",
+      "relatedCards": [
+        "D14-020",
+        "D14-022"
+      ],
+      "relatedNumbers": [
+        "KN-280"
+      ]
+    }
+  },
+  {
+    "id": "D14-029",
+    "domain": 14,
+    "subdomain": "Financial Risk-Sharing",
+    "difficulty": 2,
+    "type": "yes_no_decision",
+    "tags": [
+      "financial",
+      "refund-programs",
+      "ethics",
+      "embryo-transfer",
+      "guidelines"
+    ],
+    "front": {
+      "stem": "A fertility clinic offering a 'shared risk' IVF program guarantees a 90% refund if no live birth occurs after 3 cycles. To maximize their financial margins, the program transfers 3 embryos per attempt in women under 35 to increase per-cycle success rates.",
+      "question": "Does this practice comply with ASRM ethical guidelines for financial risk-sharing programs?",
+      "distractors": [
+        "Yes -- financial risk-sharing programs are unrestricted in how they structure treatment protocols to manage financial exposure",
+        "Yes -- transferring 3 embryos is within the clinician's judgment and unrelated to the financial arrangement",
+        "No, but only because the refund should be 100%, not 90% -- partial refunds are not ethically acceptable"
+      ]
+    },
+    "back": {
+      "answer": "No. ASRM explicitly states that financial risk-sharing programs must adhere to ASRM embryo transfer guidelines REGARDLESS of financial structure. Programs guarantee refunds, NOT pregnancy -- this is a critical distinction. Transferring 3 embryos in women under 35 violates ASRM embryo transfer number guidelines (which recommend single embryo transfer for favorable prognosis patients) and prioritizes financial performance over patient/offspring safety. The financial structure should not alter clinical decision-making. The practice also conflates the program's financial incentive with clinical protocols in a way that creates conflict of interest.",
+      "explanation": "This card tests a specific and important ASRM guideline about the intersection of financial arrangements and clinical care in IVF. Approximately 58% of practices offered some refund program, but only 6% offered it to more than 25% of patients. ASRM supports financial risk-sharing as ethically permissible for uninsured patients because it reduces financial barriers to treatment. However, the ethical permissibility is conditioned on several requirements: (1) programs must guarantee refunds, not pregnancy; (2) they must adhere to ASRM embryo transfer guidelines regardless of financial structure; (3) they must not alter clinical protocols to optimize financial outcomes at the expense of patient safety. The multi-embryo transfer in this scenario increases multiple gestation risk (twins, triplets), which carries significant maternal and neonatal morbidity. The practice essentially transfers financial risk from the clinic back to the patient in the form of increased medical risk. ASRM views mandated insurance coverage as the preferred policy solution over risk-sharing programs.",
+      "mechanism": "The conflict of interest: when a clinic bears financial risk for failed cycles, it has a perverse incentive to maximize per-cycle success by transferring more embryos. This trades increased multiple gestation risk (clinic bears no financial liability for multiples) for improved single-cycle success rates (clinic avoids issuing refunds). ASRM's requirement that transfer guidelines be followed independently of financial arrangements is designed to prevent exactly this scenario.",
+      "keyNumbers": [
+        "~58% of practices offered some refund program",
+        "Only 6% offered it to >25% of patients",
+        "20 US states mandate fertility insurance",
+        "14 states mandate IVF specifically"
+      ],
+      "pearls": [
+        "Programs guarantee REFUNDS, not pregnancy -- know this precise language",
+        "ASRM embryo transfer guidelines apply regardless of financial structure"
+      ],
+      "boardTrap": "The trap is seeing 'financial risk-sharing' and assuming these programs are either entirely acceptable or entirely unacceptable. The correct answer is conditional: permissible WITH adherence to clinical guidelines. Any deviation from clinical standards to optimize financial outcomes is unethical.",
+      "edgeCases": "Some clinics exclude patients with poor prognosis from risk-sharing programs (selecting only good-prognosis patients to minimize refund payouts). ASRM does not explicitly prohibit patient selection for these programs, but cherry-picking raises equity concerns, particularly given that only 24% of US ART needs are met.",
+      "citations": [
+        {
+          "id": "ASRM-EC-009",
+          "short": "Financial Risk-Sharing Programs (2023)",
+          "grade": "Ethics"
+        }
+      ],
+      "grade": "Ethics",
+      "relatedCards": [
+        "D14-018",
+        "D14-022"
+      ],
+      "relatedNumbers": [
+        "KN-284",
+        "KN-285"
+      ]
+    }
+  },
+  {
+    "id": "D14-030",
+    "domain": 14,
+    "subdomain": "Embryo Research",
+    "difficulty": 2,
+    "type": "yes_no_decision",
+    "tags": [
+      "14-day-rule",
+      "embryo-research",
+      "primitive-streak",
+      "Dickey-Wicker"
+    ],
+    "front": {
+      "stem": "A research team at a university with NIH funding proposes to culture human embryos to day 16 to study gastrulation events. The embryos were donated for research with proper consent.",
+      "question": "Is this research ethically and legally permissible?",
+      "distractors": [
+        "Yes -- proper donor consent is sufficient for any embryo research duration",
+        "Yes -- the 14-day rule is only a guideline and can be exceeded for important scientific questions with IRB approval",
+        "No -- but only because NIH funding is involved; with private funding the research would be unrestricted"
+      ]
+    },
+    "back": {
+      "answer": "No on two grounds. Ethically: ASRM limits research on intact embryos to the first 14 days (before primitive streak formation) -- the '14-day rule.' Legally: the Dickey-Wicker Amendment prohibits federal funding for research in which human embryos are destroyed or knowingly subjected to risk of injury. Even with private funding, ASRM's ethical position limits intact embryo culture to 14 days. The 14-day rule is not merely procedural -- it reflects the embryo's transition from a totipotent cell mass to a structured organism with an anterior-posterior axis (primitive streak), after which twinning is no longer possible and individuation has occurred.",
+      "explanation": "This card tests two overlapping constraints on embryo research: the ASRM ethical framework and the Dickey-Wicker Amendment. The 14-day rule has been a consensus position in bioethics since the Warnock Report (1984) and was adopted by ASRM as the boundary for permissible embryo research. The biological rationale is that before day 14, the embryo is a cluster of cells without organization or individuality (twinning can still occur). After day 14, the primitive streak appears, establishing the body axis, and the embryo transitions to a stage with biological individuality. The Dickey-Wicker Amendment is a federal legislative rider that has been attached to every HHS appropriations bill since 1996. It specifically prohibits federal funding for: (1) creation of embryos for research, and (2) research in which embryos are destroyed or subjected to risk of injury or death greater than minimal. This amendment affects NIH-funded researchers directly. Note that ASRM considers embryo research 'ethically acceptable with appropriate safeguards' including the 14-day limit -- it does not oppose embryo research categorically.",
+      "mechanism": "The primitive streak (day 14-15) marks gastrulation onset: epiblast cells ingress through the streak to form mesoderm and endoderm, establishing the three germ layers and the anterior-posterior axis. Before this point, the embryo can split to form identical twins. The primitive streak represents the earliest point at which individuation is biologically defined.",
+      "keyNumbers": [
+        "14-day rule: before primitive streak",
+        "Dickey-Wicker: every HHS appropriations bill since 1996"
+      ],
+      "pearls": [
+        "The 14-day rule has a clear biological rationale (primitive streak = individuation), not just an arbitrary cutoff",
+        "Dickey-Wicker is a legislative rider, not a statute -- it must be renewed annually but has never lapsed since 1996"
+      ],
+      "boardTrap": "Do not state that the 14-day rule is 'just ASRM policy' -- it is the international consensus boundary shared by the UK (HFEA Act), ISSCR, and most national frameworks. Also, do not confuse Dickey-Wicker (bans federal funding) with a complete ban on embryo research (privately funded research is legal in most states).",
+      "edgeCases": "Recent technological advances allowing embryo culture beyond day 14 have prompted calls to revisit the 14-day rule. The ISSCR relaxed its position in 2021 to allow consideration of extensions on a case-by-case basis. ASRM has not yet modified its position.",
+      "citations": [
+        {
+          "id": "ASRM-EC-030",
+          "short": "Ethics in Embryo Research (2020)",
+          "grade": "Ethics"
+        }
+      ],
+      "grade": "Ethics",
+      "relatedCards": [
+        "D14-012",
+        "D14-013"
+      ],
+      "relatedNumbers": [
+        "KN-287"
+      ]
+    }
+  },
+  {
+    "id": "D14-031",
+    "domain": 14,
+    "subdomain": "Child-Rearing Ability",
+    "difficulty": 3,
+    "type": "multi_step",
+    "tags": [
+      "child-rearing",
+      "discrimination",
+      "LGBTQ",
+      "refusal-ethics",
+      "stepwise"
+    ],
+    "front": {
+      "stem": "A single woman with well-controlled bipolar disorder requests donor sperm IUI. During intake, the fertility counselor expresses concern about the patient's capacity to parent given her psychiatric history. The clinic's policy committee will review whether to proceed.",
+      "question": "Walk through the ASRM ethical framework for evaluating this request. What standard applies, what criteria CANNOT be used to deny services, and what is the proper threshold for refusal?",
+      "distractors": [
+        "Any psychiatric diagnosis is a valid basis for denial because it constitutes a 'substantial deviation' from parenting fitness",
+        "The clinic has no authority to evaluate parenting fitness -- reproductive autonomy is absolute and the patient must be treated",
+        "A psychological evaluation should determine fitness; if the psychologist recommends against treatment, the clinic must refuse"
+      ]
+    },
+    "back": {
+      "answer": "Step 1: Apply the 'very large deviation' standard. Programs may withhold services only when there is a 'substantial, non-arbitrary basis' and the concern represents a 'very large deviation' from a 'good enough' home environment. Step 2: Identify prohibited criteria. The program CANNOT refuse based on sexual orientation, gender identity, or marital status. Being single is not a valid refusal criterion. Step 3: Evaluate the psychiatric history. Well-controlled bipolar disorder with appropriate treatment compliance does not constitute a 'very large deviation' from adequate parenting. Bipolar disorder alone is not a refusal basis. Step 4: If genuine concerns exist about acute decompensation risk or medication teratogenicity, address them through appropriate counseling and medical optimization (medication review, crisis planning), not through categorical denial. Step 5: Document the decision-making process, ensuring it is applied non-discriminatorily.",
+      "explanation": "The ASRM standard for evaluating child-rearing ability is deliberately set at a high threshold ('very large deviation' from 'good enough') to prevent discriminatory gatekeeping while preserving a safety valve for genuinely concerning situations. Research demonstrates that 'development, adjustment, and well-being of children are not markedly impacted by parental sexual orientation or gender identity' -- establishing the evidence base against categorical demographic exclusions. The 'welfare paradox' is relevant: in most cases, the clinic's decision determines whether a child exists at all, so the comparison is not between a 'better' and 'worse' home, but between existence and nonexistence. A well-controlled psychiatric condition managed with appropriate treatment is categorically different from active substance abuse, documented child abuse history, or ongoing domestic violence. The fertility counselor's concern, while potentially well-intentioned, risks applying a discriminatory standard if 'psychiatric history' alone is treated as disqualifying without evidence of functional impairment.",
+      "mechanism": "The ethical architecture balances four principles: reproductive autonomy (patient's right to access treatment), beneficence (promoting offspring welfare), nonmaleficence (avoiding harm to future child), and justice (non-discriminatory application). The 'very large deviation' standard operationalizes this balance by setting refusal at a high bar that cannot be met by demographics or diagnoses alone.",
+      "keyNumbers": [
+        "Standard: 'very large deviation' from 'good enough' home",
+        "Cannot refuse based on: sexual orientation, gender identity, marital status"
+      ],
+      "pearls": [
+        "The threshold is 'very large deviation' from 'good enough' -- not 'ideal' or 'optimal' parenting capacity",
+        "The welfare paradox (existence vs. nonexistence) means the comparison standard is unique to reproductive decisions"
+      ],
+      "boardTrap": "The trap is either extreme: reflexively refusing based on psychiatric history OR stating the clinic has no authority to evaluate parenting fitness. ASRM permits evaluation but sets a deliberately high threshold and prohibits specific categories of discrimination.",
+      "edgeCases": "Active, uncontrolled substance use disorder with documented harm to existing children would more likely meet the 'very large deviation' threshold. But even here, the recommendation is to offer treatment resources rather than permanent denial.",
+      "citations": [
+        {
+          "id": "ASRM-EC-024",
+          "short": "Child-Rearing Ability and Provision of Fertility Services (2021)",
+          "grade": "Ethics"
+        },
+        {
+          "id": "ASRM-EC-029",
+          "short": "Access by Transgender/Nonbinary Persons (2021)",
+          "grade": "Ethics"
+        }
+      ],
+      "grade": "Ethics",
+      "relatedCards": [
+        "D14-007",
+        "D14-008"
+      ],
+      "relatedNumbers": []
+    }
+  },
+  {
+    "id": "D14-032",
+    "domain": 14,
+    "subdomain": "Sex Disclosure from PGT",
+    "difficulty": 2,
+    "type": "guideline_evolution",
+    "tags": [
+      "sex-selection",
+      "PGT",
+      "incidental-findings",
+      "ACMG",
+      "policy-evolution"
+    ],
+    "front": {
+      "stem": "",
+      "question": "How has the ASRM ethics position on sex disclosure from PGT evolved, and how does it interact with ACMG guidance on incidental findings? What is the nondiscrimination absolute?",
+      "distractors": [
+        "ASRM prohibits sex disclosure from PGT under all circumstances to prevent sex-based discrimination",
+        "ASRM requires mandatory sex disclosure because patients have an absolute right to all test results",
+        "ACMG and ASRM have identical policies: both require disclosure of all incidental findings without opt-out"
+      ]
+    },
+    "back": {
+      "answer": "ASRM's position is nuanced: (1) When PGT is performed for a medical indication (PGT-A, PGT-M, PGT-SR), sex may be incidentally revealed. (2) It is ethically permissible to disclose this incidental sex information to patients who request it. (3) Patients also have the right NOT to know. (4) Clinics may develop their own policies (ranging from always disclosing to never disclosing to opt-in/opt-out). (5) The absolute: clinics MUST have nondiscrimination policies -- transferring only male or only female embryos is unethical. (6) Embryo quality should be the primary selection criterion; sex should not override quality. The ACMG framework for secondary genomic findings is referenced: ACMG initially recommended against 'right not to know' (2013) but later clarified that opt-out should be possible (2016 update). This evolution toward patient autonomy in managing incidental findings parallels ASRM's permissive approach.",
+      "explanation": "This card tracks the evolution of two overlapping policy domains: sex disclosure from PGT and management of incidental findings in genetic testing. PGT-A and PGT-SR routinely reveal sex chromosome complement as an inherent byproduct of the technology -- it is not 'opt-in' at the laboratory level. PGT-M for single-gene disorders generally does not report sex, though many labs also screen for aneuploidy during PGT-M, which may reveal it. The ethical tension is between patient autonomy (both the right to know and the right not to know), potential for nonmedical sex selection (when patients use incidental information to guide transfer decisions), and nondiscrimination principles. ASRM permits clinics to have different policies but draws one absolute line: nondiscrimination. A clinic that systematically transfers only one sex or requires 'family balancing' based on sex would be acting unethically. Patients who learn sex and wish to use it in transfer decisions effectively enter the domain of nonmedical sex selection, where ASRM's separate ethics opinion applies.",
+      "mechanism": "PGT-A detects whole-chromosome copy number, necessarily including X and Y status. PGT-SR similarly reveals sex chromosomes. This makes sex information an unavoidable secondary finding of the primary medical test, analogous to incidental findings in clinical exome/genome sequencing.",
+      "keyNumbers": [],
+      "pearls": [
+        "The nondiscrimination absolute: no clinic may systematically transfer only male or only female embryos",
+        "ACMG's evolution from mandatory disclosure (2013) to opt-out permitted (2016) parallels the broader reproductive ethics shift"
+      ],
+      "boardTrap": "Do not state ASRM either 'prohibits' or 'requires' sex disclosure -- the position is explicitly permissive with clinic-level policy discretion. The only absolute is nondiscrimination.",
+      "edgeCases": "Sex-linked genetic diseases (e.g., Duchenne muscular dystrophy) make sex selection medically indicated -- this is explicitly supported by ASRM and is ethically distinct from nonmedical sex selection.",
+      "citations": [
+        {
+          "id": "ASRM-EC-033",
+          "short": "Disclosure of Sex When Incidentally Revealed as Part of PGT (2018)",
+          "grade": "Ethics"
+        }
+      ],
+      "grade": "Ethics",
+      "relatedCards": [
+        "D14-016"
+      ],
+      "relatedNumbers": []
+    }
+  },
+  {
+    "id": "D15-019",
+    "domain": 15,
+    "subdomain": "CLIA Classification",
+    "difficulty": 3,
+    "type": "guideline_evolution",
+    "tags": [
+      "CLIA",
+      "embryology",
+      "high-complexity",
+      "HCLD",
+      "reclassification"
+    ],
+    "front": {
+      "stem": "",
+      "question": "Why is embryology NOT classified as high-complexity under CLIA'88, and what are the practical consequences of this classification? What would change if CLIA reclassified embryology as high-complexity?",
+      "distractors": [
+        "Embryology was classified as low-complexity because IVF was considered experimental when CLIA'88 was enacted",
+        "CLIA does not classify any reproductive laboratory procedures; all IVF lab oversight comes from state regulations",
+        "Embryology is high-complexity under CLIA'88 but exempt from enforcement due to the Fertility Clinic Success Rate Act"
+      ]
+    },
+    "back": {
+      "answer": "CLIA'88 classifies laboratory tests by complexity based on criteria including level of training required, knowledge, troubleshooting, and regulatory requirements. Embryology procedures (oocyte handling, ICSI, embryo culture, vitrification) are NOT classified as high-complexity because they do not produce a quantitative or qualitative diagnostic result used for patient management in the way that clinical laboratory tests do -- they are therapeutic/procedural rather than diagnostic. By contrast, quantitative semen analysis (concentration, motility, morphology) IS high-complexity because it generates diagnostic values. Practical consequence: an embryology-only certified director CANNOT oversee high-complexity testing (andrology quantitative assays, hormone assays), and HCLD certification is not required for embryology-only labs. If CLIA reclassified embryology as high-complexity, all embryology lab directors would need HCLD certification, laboratories would face additional CLIA inspections and proficiency testing requirements, and staffing/supervision standards would increase.",
+      "explanation": "This classification distinction is one of the most counterintuitive facts in reproductive medicine practice management and is heavily tested on boards. Intuitively, ICSI and embryo vitrification seem like 'high-complexity' procedures, but CLIA's framework is built around diagnostic laboratory testing, not therapeutic procedures. The Clinical Laboratory Improvement Amendments of 1988 were designed to regulate tests that produce results used for diagnosis or treatment decisions -- complete blood counts, chemistry panels, cultures. Embryology procedures produce an embryo, not a test result. The practical implications are significant: a PhD embryologist with ELD (Embryology Laboratory Director) certification can direct an embryology lab without HCLD (High-Complexity Clinical Laboratory Director) certification. But if that same lab performs quantitative semen analysis or hormone assays, those functions require HCLD oversight. This creates situations where a single lab may need two directors or a director with dual certification.",
+      "mechanism": "CLIA complexity classification criteria: (1) knowledge required, (2) training and experience, (3) reagent and material preparation, (4) characteristics of operational steps, (5) calibration/QC/proficiency testing complexity, (6) troubleshooting, (7) judgment and interpretation. Embryology procedures score high on many criteria but fall outside CLIA's jurisdiction because CLIA regulates 'examination of materials derived from the human body for the purpose of providing information for the diagnosis, prevention, or treatment of any disease' -- embryology is treatment, not examination.",
+      "keyNumbers": [
+        "CLIA'88 enacted 1988",
+        "HCLD certification effective: January 1, 2006",
+        "Max labs per director: 5 CLIA-licensed",
+        "CE requirement: 24 hours every 2 years"
+      ],
+      "pearls": [
+        "CLIA classifies by diagnostic function, not procedural complexity -- embryology is therapeutic, not diagnostic",
+        "An ELD-certified director can run embryology but NOT andrology quantitative testing or hormone assays"
+      ],
+      "boardTrap": "The trap is assuming embryology is high-complexity because the procedures are technically demanding. The CLIA distinction is functional (diagnostic vs therapeutic), not based on technical difficulty.",
+      "edgeCases": "Qualitative andrology (presence/absence of sperm only) does NOT require HCLD oversight -- only quantitative analysis (concentration, motility, morphology percentages) reaches high-complexity. This distinction matters for labs performing limited sperm checks versus full semen analyses.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-067",
+          "short": "Recommended Practices for Lab Management (2014)",
+          "grade": "Expert"
+        },
+        {
+          "id": "ASRM-PCD-041",
+          "short": "Minimum Standards for ART Practices (2021)",
+          "grade": "Expert"
+        }
+      ],
+      "grade": "Expert",
+      "relatedCards": [
+        "D15-003",
+        "D15-001",
+        "D15-002"
+      ],
+      "relatedNumbers": [
+        "KN-290",
+        "KN-291"
+      ]
+    }
+  },
+  {
+    "id": "D15-020",
+    "domain": 15,
+    "subdomain": "Lab Quality",
+    "difficulty": 3,
+    "type": "multi_step",
+    "tags": [
+      "quality",
+      "KPI",
+      "investigation",
+      "troubleshooting",
+      "embryology-lab"
+    ],
+    "front": {
+      "stem": "Your embryology laboratory's blastulation rate has dropped from 55% to 35% over the past 2 months. Fertilization rates and post-ICSI degeneration rates remain stable. No changes in culture media lot, incubator settings, or personnel have occurred.",
+      "question": "Walk through a systematic quality investigation. What are the ASRM-recommended KPIs to evaluate? What is the most likely category of root cause given the preserved fertilization but impaired blastulation? What corrective action framework applies?",
+      "distractors": [
+        "The drop is within normal variation; continue monitoring for 6 months before investigating",
+        "Immediately switch to a new culture media vendor -- media quality is always the cause of blastulation decline",
+        "Report the decline to SART and halt all IVF cycles pending external investigation"
+      ]
+    },
+    "back": {
+      "answer": "Step 1: ASRM-recommended KPIs to evaluate: fertilization rate (normal -- rules out sperm preparation/ICSI technique issues), post-ICSI embryo degeneration rate (normal -- rules out mechanical damage), blastulation rate (declined -- localizes problem to extended culture conditions), and cryopreservation survival rate (check for concurrent decline suggesting broader environmental issue). Step 2: With preserved fertilization but impaired blastulation, the root cause likely lies in extended culture conditions: culture medium performance (degradation, lot-to-lot variation despite no reported change), incubator gas composition or temperature stability (even without reported 'changes,' sensor drift or calibration issues may have occurred), oil overlay quality (mineral oil can absorb embryotoxic compounds from the environment), water quality, or air quality (VOCs from construction, cleaning products, new equipment). Step 3: Systematic investigation: verify incubator parameters with independent sensors, perform mouse embryo assay (MEA) on all media and supplies, test air quality (HEPA filter integrity, VOC levels), review water purity logs, and check oil lot against prior lots. Step 4: Corrective action: identify root cause, implement fix, document in CQI log, monitor for recovery, benchmark against SART/CDC national rates.",
+      "explanation": "This multi-step card tests laboratory quality management as outlined in ASRM-PCD-067. ASRM identifies four core KPIs: fertilization rate, post-ICSI degeneration rate, blastulation rate, and cryopreservation survival rate. The pattern of preserved fertilization with impaired blastulation is diagnostically useful because it localizes the problem to the extended culture interval (days 3-5/6) rather than the insemination/ICSI step. No single universal protocol exists for embryology labs -- each must develop its own protocols with appropriate controls -- but the CQI (continuous quality improvement) process is mandatory. The committee opinion emphasizes that pregnancy outcomes reflect multiple factors (patient characteristics, stimulation, lab handling, ET technique, post-transfer management), so laboratory KPIs must be interpreted in context. National benchmarking against SART/CDC data provides the reference standard.",
+      "mechanism": "The blastocyst stage requires successful activation of the embryonic genome (day 3 in humans), which is uniquely sensitive to culture environment. Factors that permit fertilization and early cleavage (driven by maternal mRNA) may still impair later development that depends on nascent embryonic gene expression. Environmental toxins, suboptimal pH/osmolality, and gas mixture instability preferentially affect this vulnerable transition.",
+      "keyNumbers": [
+        "ASRM KPIs: fertilization rate, degeneration rate, blastulation rate, cryo survival rate",
+        "Benchmark: SART/CDC national rates",
+        "CE requirement for all lab personnel: 24 hours every 2 years"
+      ],
+      "pearls": [
+        "Preserved fertilization + impaired blastulation localizes the problem to extended culture conditions, not ICSI technique",
+        "Incubator sensor drift and air quality (VOCs) are the most commonly overlooked causes of culture decline"
+      ],
+      "boardTrap": "Do not immediately blame culture media without systematic investigation. The board expects a structured approach: KPI analysis to localize the problem, systematic environmental assessment, then targeted corrective action.",
+      "edgeCases": "A concurrent decline in cryopreservation survival rate alongside blastulation decline would suggest a broader environmental issue (air quality, water purity) affecting the entire laboratory rather than a culture-specific problem.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-067",
+          "short": "Recommended Practices for Lab Management (2014)",
+          "grade": "Expert"
+        },
+        {
+          "id": "ASRM-PCD-041",
+          "short": "Minimum Standards for ART Practices (2021)",
+          "grade": "Expert"
+        }
+      ],
+      "grade": "Expert",
+      "relatedCards": [
+        "D15-010",
+        "D15-017"
+      ],
+      "relatedNumbers": [
+        "KN-290"
+      ]
+    }
+  },
+  {
+    "id": "D15-021",
+    "domain": 15,
+    "subdomain": "Emergency Planning",
+    "difficulty": 2,
+    "type": "complication_management",
+    "tags": [
+      "emergency-plan",
+      "cryopreservation",
+      "disaster",
+      "LN2",
+      "specimens"
+    ],
+    "front": {
+      "stem": "A hurricane warning gives your IVF program 48 hours before a Category 4 hurricane makes landfall. Your clinic houses 1,200 cryopreserved embryo and oocyte samples and 400 sperm samples in liquid nitrogen tanks.",
+      "question": "Per ASRM emergency planning guidelines, what are the four domains your emergency plan must address, and what specific actions should you take for cryopreserved specimens?",
+      "distractors": [
+        "The only requirement is to top off LN2 tanks and secure the building; no specimen relocation is needed for a 48-hour event",
+        "Transfer all specimens to a commercial cryobank regardless of distance -- ASRM requires off-site storage during any natural disaster warning",
+        "Immediately contact all patients for individual disposition decisions before taking any action on specimens"
+      ]
+    },
+    "back": {
+      "answer": "Four domains: (1) Safety of personnel and patients, (2) Preservation of cryopreserved specimens, (3) Continuation or cessation of active treatment cycles, (4) Protection of records. For cryopreserved specimens: top off all LN2 tanks to maximum capacity. If sufficient warning exists, move tanks to an alternative location (pre-identified in the emergency plan) with adequate LN2 supply. Ensure duplicate records identifying specimen ownership are stored at a SEPARATE site. Notify police/authorities that the facility houses stored human specimens. Informed consent should already include disclosure that the clinic makes efforts to maintain cryopreserved state but cannot be held responsible for loss due to disasters beyond its control. After the emergency, a formal risk assessment and mitigation plan must precede return to operations.",
+      "explanation": "ASRM requires ALL IVF programs to maintain a written emergency plan that is distributed to all staff, reviewed annually, and practiced annually. The four domains are comprehensive: personnel/patient safety comes first, followed by specimen preservation, treatment continuity decisions, and records protection. The specimen-specific actions reflect the unique nature of reproductive medicine's custodial obligation: cryopreserved embryos and gametes represent irreplaceable biological material with profound personal significance. LN2 dewars will maintain temperature for extended periods if full (days to weeks depending on tank design), but power loss affecting monitoring systems means drift may go undetected. The duplicate records requirement at a separate site ensures specimen identification can be reconstructed even if the primary facility is destroyed. HIPAA compliance must be maintained for backup records. The informed consent provision about disaster liability should be part of routine cryopreservation consent -- not something addressed during the emergency.",
+      "mechanism": "LN2 maintains specimens at -196 degrees C. As LN2 evaporates, the gas-phase temperature rises. With full tanks and good insulation, holdover time can be 3-7+ days. However, structural damage to the facility (roof collapse, flooding) can physically damage or contaminate tanks. The pre-identified alternative location should be within practical transport distance with its own LN2 supply and secure access.",
+      "keyNumbers": [
+        "Four domains: safety, specimens, treatment, records",
+        "Review frequency: annually",
+        "Practice frequency: annually",
+        "LN2 temperature: -196 degrees C"
+      ],
+      "pearls": [
+        "Duplicate records at a SEPARATE site is mandatory -- not just backup on the same server",
+        "Post-emergency return requires formal risk assessment and mitigation plan before resuming operations"
+      ],
+      "boardTrap": "Do not forget to notify police/authorities about stored human specimens -- this is specifically listed in ASRM guidelines and is often overlooked in emergency planning.",
+      "edgeCases": "Active treatment cycles present unique decisions: embryo transfers may need to be converted to freeze-all, monitoring appointments rescheduled, and gonadotropin stimulation potentially cancelled -- all requiring rapid patient communication and clinical judgment.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-040",
+          "short": "Emergency Plan for IVF Programs (2021)",
+          "grade": "Expert"
+        }
+      ],
+      "grade": "Expert",
+      "relatedCards": [
+        "D15-006",
+        "D15-007",
+        "D15-015"
+      ],
+      "relatedNumbers": [
+        "KN-296"
+      ]
+    }
+  },
+  {
+    "id": "D15-022",
+    "domain": 15,
+    "subdomain": "Record Keeping",
+    "difficulty": 2,
+    "type": "edge_case",
+    "tags": [
+      "records",
+      "donor",
+      "retention",
+      "FDA",
+      "ASRM-discrepancy"
+    ],
+    "front": {
+      "stem": "Your clinic is audited and found to have disposed of donor gamete records 12 years after the last specimen was used. The auditor flags this as a violation.",
+      "question": "Is the auditor correct? What are the differing retention requirements for donor records under FDA versus ASRM, and which is more stringent?",
+      "distractors": [
+        "The auditor is wrong -- 10 years is the maximum retention required for any reproductive medicine records",
+        "FDA and ASRM have identical requirements: both mandate permanent retention of donor records",
+        "The auditor is wrong -- donor records follow the same 2-year on-site minimum as all other records"
+      ]
+    },
+    "back": {
+      "answer": "The auditor is likely correct. FDA requires minimum 10-year retention of donor records. However, ASRM recommends PERMANENT retention of donor records -- a more stringent standard. By disposing at 12 years, the clinic met the FDA minimum but violated the ASRM recommendation. This discrepancy between FDA and ASRM is a key board fact. The rationale for ASRM's permanent retention: donor-conceived individuals may seek genetic/medical information about their donor at any point in their lifetime, potentially decades after conception.",
+      "explanation": "This edge case tests the important distinction between FDA regulatory minimums and ASRM professional standards for record keeping. The general medical record retention standard for ART is 10 years beyond final specimen disposition (or per state/local law, whichever is later). Paper records must be retained on-site for minimum 2 years. Andrology records require minimum 2 years (longer per registry). But donor records represent a special category because of the unique relationship between donors and donor-conceived individuals. FDA's 10-year minimum derives from tissue donor regulations (21 CFR 1271). ASRM's permanent retention recommendation reflects the evolving understanding that donor-conceived individuals have interests in accessing donor information that may not arise until adulthood or even middle age (for medical history, genetic testing, or identity purposes). The ethics committee opinions on informing offspring of their conception by donation further support this position.",
+      "mechanism": "The rationale gap: FDA's 10-year standard was designed for tissue tracking and adverse event investigation, focused on the safety of the tissue product. ASRM's permanent standard addresses the ongoing informational needs of donor-conceived individuals across their entire lifespan, a fundamentally different concern.",
+      "keyNumbers": [
+        "FDA donor records: minimum 10 years",
+        "ASRM donor records: permanent",
+        "General records: 10 years beyond final specimen disposition",
+        "Paper on-site: minimum 2 years",
+        "Andrology records: minimum 2 years"
+      ],
+      "pearls": [
+        "FDA = 10 years minimum; ASRM = permanent -- know the discrepancy",
+        "Donor-conceived individuals may not seek donor information until decades after birth"
+      ],
+      "boardTrap": "The trap is applying the general '10 years beyond final disposition' rule to donor records. Donor records have a separate, more stringent ASRM standard (permanent) that exceeds both the general standard and the FDA minimum.",
+      "edgeCases": "Some states have enacted laws requiring donor registries or mandatory identity disclosure at age 18 (modeled on adoption registries). These laws may create state-level retention requirements that supersede both FDA and ASRM standards.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-041",
+          "short": "Minimum Standards for ART Practices (2021)",
+          "grade": "Expert"
+        },
+        {
+          "id": "ASRM-PCD-067",
+          "short": "Recommended Practices for Lab Management (2014)",
+          "grade": "Expert"
+        }
+      ],
+      "grade": "Expert",
+      "relatedCards": [
+        "D15-004"
+      ],
+      "relatedNumbers": [
+        "KN-293",
+        "KN-294"
+      ]
+    }
+  },
+  {
+    "id": "D15-023",
+    "domain": 15,
+    "subdomain": "Electronic Communication",
+    "difficulty": 2,
+    "type": "yes_no_decision",
+    "tags": [
+      "social-media",
+      "advertising",
+      "medical-advice",
+      "online",
+      "discipline"
+    ],
+    "front": {
+      "stem": "An REI physician responds to a patient's question on the clinic's public Instagram page, writing: 'Based on what you've described, your AMH of 0.4 suggests you should pursue IVF urgently rather than continue with IUI. DM me your phone number and I'll call you.'",
+      "question": "Does this response comply with ASRM guidelines on electronic communication in reproductive medicine?",
+      "distractors": [
+        "Yes -- social media is an acceptable platform for initial consultations per ASRM guidelines if the physician has good intent",
+        "Yes -- the physician did not share the patient's PHI, so there is no HIPAA violation and the response is appropriate",
+        "No, but only because the physician suggested a phone call rather than an in-person visit"
+      ]
+    },
+    "back": {
+      "answer": "No, this violates multiple ASRM guidelines. First, medical advice for specific patients must NEVER be offered on social media. Second, the patient disclosed her AMH value publicly, but the physician's clinical interpretation constitutes patient-specific medical advice on a public platform. Third, requesting contact information via direct message creates an unsecured communication channel (HIPAA concerns). Fourth, all electronic communication is discoverable in lawsuits. Fifth, state medical boards CAN discipline physicians (reprimand to license revocation) for inappropriate online conduct. The correct response is to invite the patient to call the office to schedule a consultation.",
+      "explanation": "ASRM's electronic communication guidelines draw a clear line between general health education on social media (permissible and even encouraged) and patient-specific medical advice (prohibited on public platforms). This scenario crosses the line because the physician interpreted a specific lab value and recommended a specific treatment change for an identifiable individual on a public platform. Even though the patient voluntarily disclosed her AMH, the physician's clinical response transforms the interaction from patient sharing to physician advising. The discoverability of all electronic communication in lawsuits creates additional liability -- the physician's advice, given without full clinical context, could be used against them if the patient had an adverse outcome. SART advertising policies, which are required for SART membership, further constrain how fertility clinics communicate publicly. The institutional risk extends beyond the individual physician: the clinic's public platform is subject to advertising regulations and professional standards.",
+      "mechanism": "The legal and ethical framework: social media posts are discoverable communications, not casual conversation. A physician providing specific clinical interpretation to an identifiable patient on a public platform creates a de facto physician-patient interaction without the protections of a formal clinical encounter (documentation, informed consent, full history review, physical exam). Content including any PHI requires documented patient consent -- the patient's voluntary disclosure does not constitute consent for the physician to respond with clinical interpretation.",
+      "keyNumbers": [
+        "State boards CAN discipline: reprimand to license revocation",
+        "All electronic communication: discoverable in lawsuits",
+        "PHI in any content: requires documented consent"
+      ],
+      "pearls": [
+        "Medical advice for specific patients must NEVER be offered on social media -- general education is permissible, patient-specific advice is not",
+        "All electronic communication is discoverable in lawsuits -- physicians should assume every online statement is part of the medical-legal record"
+      ],
+      "boardTrap": "The trap is focusing only on HIPAA (the patient disclosed her own information) and missing the broader issue of patient-specific medical advice on a public platform. The ASRM prohibition is about the physician's conduct, not just data privacy.",
+      "edgeCases": "General educational content ('AMH below 1.0 generally indicates diminished ovarian reserve and may warrant fertility specialist consultation') on a clinic's social media page is permissible because it does not constitute patient-specific advice. The line is crossed when the physician responds to a specific individual's clinical data.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-038",
+          "short": "Social Media in Reproductive Medicine (2021)",
+          "grade": "Expert"
+        },
+        {
+          "id": "ASRM-PCD-037",
+          "short": "Text, Email, and Video Communication (2021)",
+          "grade": "Expert"
+        }
+      ],
+      "grade": "Expert",
+      "relatedCards": [
+        "D15-011",
+        "D15-018"
+      ],
+      "relatedNumbers": []
+    }
+  },
+  {
+    "id": "D15-024",
+    "domain": 15,
+    "subdomain": "Personnel Qualifications",
+    "difficulty": 2,
+    "type": "edge_case",
+    "tags": [
+      "off-site-director",
+      "multiple-labs",
+      "oversight",
+      "supervision",
+      "qualifications"
+    ],
+    "front": {
+      "stem": "A PhD embryologist with HCLD certification currently directs 4 embryology laboratories across two states. She is offered a fifth directorship. She conducts quarterly in-person visits to each lab and is available by phone/email/video at all other times. She also personally performs embryology procedures at two of the four labs.",
+      "question": "Can she accept the fifth directorship? What are the limits, and what is the minimum visit requirement?",
+      "distractors": [
+        "No -- off-site directors are limited to a maximum of 3 laboratories",
+        "Yes, but only if all 5 labs are in the same state due to licensing requirements",
+        "No -- a director must perform procedures at every lab they direct, and she cannot cover 5 labs"
+      ]
+    },
+    "back": {
+      "answer": "Yes, she can accept. The off-site laboratory director may direct a maximum of 5 separate embryology laboratories with a minimum of 4 physical visits per year to each. She currently directs 4 and adding a fifth reaches but does not exceed the limit. Her quarterly (4/year) visits meet the minimum. She does NOT need to personally perform procedures at every lab she directs -- the requirement is oversight and availability (phone, email, video). She must be physically present for accreditation/certification procedures at each lab. With HCLD certification, she can also oversee high-complexity testing (quantitative andrology, hormone assays) at these labs, unlike an ELD-only certified director.",
+      "explanation": "This edge case tests the specific quantitative limits of the off-site laboratory director role. ASRM-PCD-041 sets three key parameters: maximum 5 labs, minimum 4 visits/year, and availability via fax/phone/video/email at all other times. The director does not need to be the person performing daily procedures -- that is the role of the laboratory supervisor (who must perform minimum 20 ART procedures per year for proficiency) and technologists (minimum 30 procedures under continuous supervision for initial training). The director's role is policy and protocol formulation, communication with the medical director, quality assurance program maintenance, and ensuring personnel competency. The HCLD versus ELD distinction is important: with HCLD, she can oversee both embryology and high-complexity testing. One individual may hold multiple director positions (practice director, medical director, laboratory director), though medical director must be a licensed physician. The multi-state issue is not an ASRM restriction, though individual state licensing boards may have additional requirements.",
+      "mechanism": "The 5-lab/4-visit structure balances practical limitations of expert availability against the quality oversight needs of embryology programs. The assumption is that a competent director with trained on-site supervisors can maintain adequate oversight with quarterly visits plus continuous remote availability, provided quality metrics are monitored remotely.",
+      "keyNumbers": [
+        "Off-site director: max 5 labs",
+        "Minimum visits: 4 per year per lab",
+        "Lab supervisor: minimum 20 procedures/year",
+        "Lab technologist: minimum 30 supervised procedures"
+      ],
+      "pearls": [
+        "The director does NOT need to perform procedures at every lab -- oversight is the role, not hands-on work",
+        "HCLD allows oversight of both embryology AND high-complexity testing; ELD is embryology only"
+      ],
+      "boardTrap": "Do not confuse the director's role (oversight, policy, QA) with the supervisor's role (daily operations, proficiency maintenance). The director's physical presence requirement is limited to 4 visits/year and accreditation events.",
+      "edgeCases": "If one of the 5 labs performs only quantitative semen analysis (no embryology), it still counts toward the 5-lab maximum because it is a CLIA-licensed laboratory under the director's supervision.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-041",
+          "short": "Minimum Standards for ART Practices (2021)",
+          "grade": "Expert"
+        },
+        {
+          "id": "ASRM-PCD-067",
+          "short": "Recommended Practices for Lab Management (2014)",
+          "grade": "Expert"
+        }
+      ],
+      "grade": "Expert",
+      "relatedCards": [
+        "D15-001",
+        "D15-002",
+        "D15-003"
+      ],
+      "relatedNumbers": [
+        "KN-290",
+        "KN-291"
+      ]
+    }
+  },
+  {
+    "id": "D15-025",
+    "domain": 15,
+    "subdomain": "Accreditation",
+    "difficulty": 2,
+    "type": "guideline_evolution",
+    "tags": [
+      "SART",
+      "CDC",
+      "success-rates",
+      "reporting",
+      "federal-law"
+    ],
+    "front": {
+      "stem": "",
+      "question": "What federal law mandates ART clinic outcome reporting, what is the role of SART versus CDC, and how has the tension between mandatory success rate reporting and treating poor-prognosis patients been addressed?",
+      "distractors": [
+        "No federal law mandates ART reporting -- SART reporting is voluntary and CDC collects data from willing clinics only",
+        "The Fertility Clinic Success Rate and Certification Act mandates reporting, but clinics may withhold their identity from public reports",
+        "HIPAA prevents clinic-specific outcome reporting; only aggregate national data may be published"
+      ]
+    },
+    "back": {
+      "answer": "The Fertility Clinic Success Rate and Certification Act (FCSRCA, 1992) mandates that ALL ART practices participate in CDC registry data collection and release clinic-specific success rates with clinic identification. This is federal law, not optional. SART collects data from member clinics and reports to CDC; CDC publishes the National ART Surveillance System data. SART membership requires CAP or TJC laboratory accreditation. The tension: mandatory public reporting of clinic-specific success rates creates a perverse incentive to refuse poor-prognosis patients (improving reported rates by cherry-picking). ASRM's ethics committee (futility opinion) explicitly states that protection of success rates is NOT an ethical basis for refusing treatment. Centers should provide clinic-specific data to patients but must not use reporting pressure as justification for denying access to appropriate candidates.",
+      "explanation": "This card connects regulatory framework, practice management, and ethics. The FCSRCA was enacted in response to concerns about misleading fertility clinic advertising in the late 1980s and early 1990s. It mandates standardized outcome reporting to enable patients to make informed comparisons. However, the unintended consequence is a reporting-driven incentive to avoid challenging cases. The ethics committee has addressed this tension directly: clinics should share their data honestly, acknowledge if other programs have better outcomes for specific conditions, and offer referrals when appropriate -- but should never refuse patients solely to protect statistical performance. The distinction between SART and CDC is important: SART is a professional society that collects data from its members, while CDC is the federal agency that publishes and validates the data. Not all clinics are SART members, but all must report to CDC under federal law.",
+      "mechanism": "The perverse incentive: public success rate reporting creates a quasi-market where patients choose clinics based on rates. Clinics that accept poor-prognosis patients will have lower reported rates than clinics that exclude them, potentially losing patients despite providing more equitable care. ASRM's ethics framework addresses this by labeling success-rate protection as an explicitly unethical basis for patient refusal.",
+      "keyNumbers": [
+        "FCSRCA enacted: 1992",
+        "SART membership requires: CAP or TJC accreditation",
+        "All practices must participate in CDC ART registry"
+      ],
+      "pearls": [
+        "Success rate reporting is FEDERAL LAW, not voluntary",
+        "Protecting success rates is explicitly identified as an UNETHICAL basis for refusing patients"
+      ],
+      "boardTrap": "Do not confuse SART (professional society, voluntary membership) with CDC reporting (federal mandate, non-optional). A clinic can choose not to join SART but cannot choose not to report to CDC.",
+      "edgeCases": "Some clinics report to CDC but not SART; their data appears in CDC reports but not SART reports. Patients should be counseled that comparing clinics using different reporting systems may not be apples-to-apples.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-041",
+          "short": "Minimum Standards for ART Practices (2021)",
+          "grade": "Expert"
+        },
+        {
+          "id": "ASRM-EC-031",
+          "short": "Fertility Treatment When Prognosis Is Very Poor or Futile (2024)",
+          "grade": "Ethics"
+        }
+      ],
+      "grade": "Expert",
+      "relatedCards": [
+        "D15-005",
+        "D14-001",
+        "D14-002"
+      ],
+      "relatedNumbers": []
+    }
+  },
+  {
+    "id": "D15-026",
+    "domain": 15,
+    "subdomain": "CPT Coding",
+    "difficulty": 2,
+    "type": "multi_step",
+    "tags": [
+      "CPT",
+      "coding",
+      "billing",
+      "ICSI",
+      "biopsy",
+      "cryopreservation"
+    ],
+    "front": {
+      "stem": "An IVF cycle retrieves 14 oocytes. ICSI is performed on all 14. On day 5, 7 blastocysts are biopsied for PGT-A. Assisted hatching is performed on all 7 before biopsy. On day 5, 4 blastocysts are vitrified. On day 6, 2 additional blastocysts that developed overnight are vitrified separately.",
+      "question": "List all CPT codes that should be reported for the laboratory procedures, with correct quantities. Identify any coding traps in this scenario.",
+      "distractors": [
+        "Report all codes once each and bundle ICSI with oocyte identification for a single charge",
+        "Report ICSI x1 (89281), biopsy x1 (89291), cryo x1 (89258), assisted hatching x1 (89253) -- one code per procedure type",
+        "Combine all cryopreservation into a single code since the embryos are from the same cycle"
+      ]
+    },
+    "back": {
+      "answer": "Codes to report: (1) 89254 x1 -- Oocyte identification (reported ONCE per cycle regardless of number). (2) 89250 x1 -- Initial culture of oocytes/embryos (<4 days). (3) 89272 x1 -- Extended culture (4-7 days, reported IN ADDITION TO initial culture). (4) 89281 x1 -- ICSI >10 oocytes (14 oocytes; threshold is >10). (5) 89253 x7 -- Assisted hatching (reported per embryo). (6) 89291 x1 -- Embryo biopsy >5 embryos (7 embryos; threshold is >5). (7) 89258 x2 -- Cryopreservation of embryos (reported TWICE because cryo occurred on two different days -- day 5 and day 6). Note: biopsy codes do NOT include genetic testing on removed cells (PGT-A billed separately). ICSI codes (89260/89261 sperm isolation) INCLUDE semen analysis -- do not report SA separately.",
+      "explanation": "This multi-step coding card tests several critical ASRM coding rules simultaneously. Key traps: (1) ICSI oocyte threshold: <=10 uses 89280, >10 uses 89281. With 14 oocytes, use 89281. (2) Biopsy embryo threshold: <=5 uses 89290, >5 uses 89291. With 7 embryos, use 89291. (3) Oocyte identification (89254) is reported only ONCE per cycle regardless of how many oocytes are retrieved. (4) Extended culture (89272) is reported IN ADDITION TO initial culture (89250), not instead of it. (5) Cryopreservation codes may be reported multiple times if embryos are cryopreserved on different days within the same cycle -- day 5 and day 6 are separate events. (6) Each procedure must be reported individually; bundling is NOT appropriate. (7) The biopsy code does NOT include the genetic testing itself. (8) Assisted hatching (89253) is reported per embryo because it involves distinct, separately identifiable work on each.",
+      "mechanism": "ASRM's coding principle: each CPT code describes distinct and separately identifiable work. The shift from bundled to itemized coding reflects the recognition that modern ART involves multiple discrete laboratory procedures, each requiring specific skills, equipment, and time. This mirrors surgical coding where each procedure is reported individually.",
+      "keyNumbers": [
+        "ICSI threshold: 10 oocytes (89280 <=10, 89281 >10)",
+        "Biopsy threshold: 5 embryos (89290 <=5, 89291 >5)",
+        "Oocyte identification: once per cycle",
+        "Extended culture: in addition to initial culture"
+      ],
+      "pearls": [
+        "Cryopreservation on different days = multiple cryo codes -- this is the most commonly missed coding point",
+        "Biopsy codes do NOT include genetic testing -- PGT is billed separately through the genetics laboratory"
+      ],
+      "boardTrap": "The coding traps: (1) using the wrong ICSI code for >10 oocytes, (2) failing to report cryo twice for two different days, (3) forgetting that extended culture is IN ADDITION TO initial culture, (4) trying to include PGT in the biopsy code. Each of these is a distinct board question pitfall.",
+      "edgeCases": "If coculture with feeder cells is used (89251), it REPLACES the initial culture code 89250 -- do not report both. Storage codes may be prorated for durations less than one year.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-065",
+          "short": "Correct Coding for ART Cycle Laboratory Procedures (2016)",
+          "grade": "Expert"
+        }
+      ],
+      "grade": "Expert",
+      "relatedCards": [
+        "D15-008",
+        "D15-009",
+        "D15-012",
+        "D15-016"
+      ],
+      "relatedNumbers": [
+        "KN-297",
+        "KN-298"
+      ]
+    }
+  },
+  {
+    "id": "D13-040",
+    "domain": 13,
+    "subdomain": "Prepregnancy Counseling",
+    "difficulty": 2,
+    "type": "yes_no_decision",
+    "tags": [
+      "bariatric-surgery",
+      "pregnancy-timing",
+      "contraception",
+      "nutrition"
+    ],
+    "front": {
+      "stem": "A 32-year-old woman who underwent Roux-en-Y gastric bypass 8 months ago (BMI decreased from 44 to 32) now requests IVF. She feels 'healthier than ever' and does not want to wait further.",
+      "question": "Should you proceed with IVF at 8 months post-bariatric surgery?",
+      "distractors": [
+        "Yes -- her BMI is now in the Class 1 range and she is medically optimized for pregnancy",
+        "No -- bariatric surgery patients should defer pregnancy for a minimum of 24 months per ASRM guidelines",
+        "Yes, but only if she switches from Roux-en-Y to a less malabsorptive revision before IVF"
+      ]
+    },
+    "back": {
+      "answer": "No. ASMBS (American Society for Metabolic and Bariatric Surgery) recommends deferring pregnancy a minimum of 12-18 months after bariatric surgery. At 8 months post-Roux-en-Y, she has not met this minimum. Rapid weight loss in the first 12-18 months creates nutritional instability, and malabsorptive procedures (Roux-en-Y) specifically impair absorption of folic acid, iron, calcium, vitamin B12, and fat-soluble vitamins critical for pregnancy. Nutritional status and micronutrient supplementation must be assessed before conception. Additionally, oral contraceptive failure rates are increased after malabsorptive procedures due to reduced GI absorption. She should wait at least 4-10 more months and undergo comprehensive nutritional assessment before IVF.",
+      "explanation": "This card tests the intersection of bariatric surgery and reproductive planning from ASRM-PCD-032 (Obesity and Reproduction) and PCD-055 (Prepregnancy Counseling). The 12-18 month minimum is not arbitrary -- it corresponds to the period of most rapid weight loss and greatest nutritional flux. Roux-en-Y is particularly concerning because the bypassed duodenum and proximal jejunum are the primary absorption sites for iron, calcium, and folic acid. Even with supplementation, achieving stable nutritional status takes months. The evidence base for the 12-18 month recommendation comes from ASMBS guidelines, which ASRM endorses. Notably, the PCOS resolution data post-bariatric surgery is dramatic (46% pre-op to 7% post-op), which may improve this patient's fertility independent of IVF -- but the nutritional risk still mandates the waiting period. The contraceptive issue is clinically important: oral hormonal contraception has reduced efficacy after malabsorptive procedures, so barrier methods or LNG-IUD should be used during the waiting period.",
+      "mechanism": "Roux-en-Y creates a small gastric pouch and bypasses the duodenum and proximal jejunum, reducing both restrictive intake and absorptive surface area. During rapid weight loss (first 12-18 months), the body mobilizes fat stores and protein turnover increases, creating a catabolic state. Micronutrient deficiency develops because of reduced dietary intake (restriction) plus malabsorption. Pregnancy in this window risks fetal neural tube defects (folic acid deficiency), maternal anemia (iron/B12), and impaired fetal bone development (calcium/vitamin D).",
+      "keyNumbers": [
+        "Bariatric surgery: defer pregnancy 12-18 months minimum",
+        "Post-bariatric PCOS: 46% pre-op to 7% post-op",
+        "All weight loss medications except orlistat: pregnancy category X"
+      ],
+      "pearls": [
+        "Oral contraceptive failure is increased after malabsorptive bariatric procedures -- use LNG-IUD or barrier methods",
+        "Folic acid, iron, B12, calcium, and fat-soluble vitamins all require assessment and supplementation post-bariatric surgery"
+      ],
+      "boardTrap": "Do not confuse the post-bariatric waiting period (12-18 months) with a simple BMI target. The waiting period is about nutritional stability during rapid weight loss, not achieving a specific BMI.",
+      "edgeCases": "Sleeve gastrectomy (restrictive only, no malabsorption) may allow a shorter waiting period in some clinical contexts, but ASMBS still recommends 12-18 months for all bariatric procedures.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-032",
+          "short": "Obesity and Reproduction (2021)",
+          "grade": "Expert"
+        },
+        {
+          "id": "ASRM-PCD-055",
+          "short": "Prepregnancy Counseling (2019)",
+          "grade": "Expert"
+        }
+      ],
+      "grade": "Expert",
+      "relatedCards": [
+        "D13-018",
+        "D13-022",
+        "D13-038"
+      ],
+      "relatedNumbers": [
+        "KN-235"
+      ]
+    }
+  },
+  {
+    "id": "D13-041",
+    "domain": 13,
+    "subdomain": "Amenorrhea",
+    "difficulty": 3,
+    "type": "edge_case",
+    "tags": [
+      "CAIS",
+      "Mullerian-agenesis",
+      "primary-amenorrhea",
+      "karyotype",
+      "testosterone"
+    ],
+    "front": {
+      "stem": "Two 17-year-old patients present with primary amenorrhea and absent uterus on pelvic ultrasound. Both have breast development (Tanner stage 4-5). Patient A has sparse axillary/pubic hair. Patient B has normal axillary/pubic hair and a palpable vaginal dimple.",
+      "question": "What is the most likely diagnosis for each patient, and what single lab test most reliably distinguishes them? What is the critical management difference?",
+      "distractors": [
+        "Both have Mullerian agenesis (MRKH); the hair difference is ethnic variation with no diagnostic significance",
+        "Patient A has Turner syndrome and Patient B has MRKH; karyotype distinguishes them",
+        "Patient A has MRKH and Patient B has CAIS; estradiol level distinguishes them"
+      ]
+    },
+    "back": {
+      "answer": "Patient A (sparse body hair, breast development, absent uterus): Complete Androgen Insensitivity Syndrome (CAIS) -- 46,XY karyotype. Patient B (normal body hair, breast development, absent uterus): Mullerian agenesis (Mayer-Rokitansky-Kuster-Hauser syndrome) -- 46,XX karyotype. Karyotype is the distinguishing test. In CAIS, androgen receptor dysfunction prevents virilization despite male-level testosterone, and breast development occurs through peripheral aromatization of testosterone to estradiol. The sparse body hair in CAIS reflects end-organ androgen insensitivity. Critical management difference: CAIS patients have intra-abdominal or inguinal gonads (testes) with a 14-22% lifetime gonadal malignancy risk requiring gonadectomy, typically deferred until AFTER puberty to allow spontaneous breast development. Mullerian agenesis requires no gonadectomy and has normal ovarian function.",
+      "explanation": "This is a classic board comparison testing the physical exam findings that distinguish two causes of primary amenorrhea with absent uterus and breast development. Both conditions present with female phenotype, breast development, and absent uterus -- the physical exam distinction lies in body hair. CAIS individuals have minimal body hair because their tissues cannot respond to androgens (including the androgenic stimulation of hair follicles). MRKH individuals have normal 46,XX androgen signaling and therefore normal pubic and axillary hair. Testosterone levels also differ: CAIS patients have male-range testosterone (200-1000 ng/dL) while MRKH patients have normal female testosterone. However, karyotype is the definitive and most reliable single test. CAIS accounts for approximately 5% of primary amenorrhea and has an incidence of 1 in 60,000. Mullerian agenesis accounts for approximately 15% of primary amenorrhea. The renal anomaly association with MRKH (up to 40% have unilateral renal agenesis or other urinary tract anomalies) should prompt renal imaging.",
+      "mechanism": "CAIS: 46,XY individual with nonfunctional androgen receptors. Testes produce testosterone and AMH. AMH causes Mullerian duct regression (no uterus). Testosterone cannot virilize tissues (no male external genitalia, no body hair). Testosterone is peripherally aromatized to estradiol → breast development. MRKH: 46,XX individual with normal ovaries and normal androgen response. Isolated failure of Mullerian duct development (uterus, upper vagina) from unknown cause. Ovarian function is normal → normal puberty, normal body hair, normal estradiol.",
+      "keyNumbers": [
+        "CAIS: 1 in 60,000; ~5% of primary amenorrhea",
+        "CAIS gonadal malignancy risk: 14-22%",
+        "Mullerian agenesis: ~15% of primary amenorrhea",
+        "MRKH renal anomalies: up to 40%"
+      ],
+      "pearls": [
+        "Sparse body hair + absent uterus + breast development = think CAIS until proven otherwise",
+        "CAIS gonadectomy should be deferred until AFTER puberty to allow spontaneous breast development"
+      ],
+      "boardTrap": "Do not order testosterone as the distinguishing test for boards -- karyotype is the gold standard and the expected answer. Testosterone helps confirm but karyotype is definitive. Also, do not recommend early gonadectomy in CAIS before puberty unless there is evidence of gonadal tumor.",
+      "edgeCases": "Partial androgen insensitivity (PAIS) presents with ambiguous genitalia rather than the female phenotype of CAIS, and 5-alpha reductase deficiency can mimic some features. Swyer syndrome (46,XY pure gonadal dysgenesis) has an absent uterus but streak gonads and NO breast development (unlike CAIS).",
+      "citations": [
+        {
+          "id": "ASRM-PCD-012",
+          "short": "Current Evaluation of Amenorrhea (2024)",
+          "grade": "Expert"
+        }
+      ],
+      "grade": "Expert",
+      "relatedCards": [
+        "D13-003",
+        "D13-007",
+        "D13-009"
+      ],
+      "relatedNumbers": [
+        "KN-224",
+        "KN-226",
+        "KN-227"
+      ]
+    }
+  }
+]

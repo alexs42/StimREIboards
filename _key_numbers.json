@@ -1,0 +1,4378 @@
+[
+  {
+    "id": "KN-001",
+    "parameter": "Infertility time criterion (age <35)",
+    "value": "12 months",
+    "context": "Unprotected intercourse without conception",
+    "source": "ASRM-PCD-017",
+    "domain": 1,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "infertility",
+      "definition",
+      "age"
+    ]
+  },
+  {
+    "id": "KN-002",
+    "parameter": "Infertility time criterion (age >=35)",
+    "value": "6 months",
+    "context": "Unprotected intercourse without conception",
+    "source": "ASRM-PCD-017",
+    "domain": 1,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "infertility",
+      "definition",
+      "age"
+    ]
+  },
+  {
+    "id": "KN-003",
+    "parameter": "Progesterone confirming ovulation",
+    "value": ">3 ng/mL",
+    "context": "Serum progesterone ~1 week before expected menses",
+    "source": "ASRM-PCD-031",
+    "domain": 1,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "ovulation",
+      "progesterone",
+      "evaluation"
+    ]
+  },
+  {
+    "id": "KN-004",
+    "parameter": "Cycle day for FSH/E2 testing",
+    "value": "Days 2-4",
+    "context": "Early follicular phase baseline hormonal workup",
+    "source": "ASRM-PCD-031",
+    "domain": 1,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "FSH",
+      "estradiol",
+      "evaluation",
+      "timing"
+    ]
+  },
+  {
+    "id": "KN-005",
+    "parameter": "AMH measurement timing",
+    "value": "Any cycle day",
+    "context": "AMH is cycle-day independent for ovarian reserve",
+    "source": "ASRM-PCD-031",
+    "domain": 1,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "AMH",
+      "ovarian reserve",
+      "timing"
+    ]
+  },
+  {
+    "id": "KN-006",
+    "parameter": "Testosterone trigger for imaging",
+    "value": ">200 ng/dL",
+    "context": "Testosterone level triggering ovarian US and adrenal CT",
+    "source": "ASRM-PCD-031",
+    "domain": 1,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "testosterone",
+      "hyperandrogenism",
+      "imaging"
+    ]
+  },
+  {
+    "id": "KN-007",
+    "parameter": "17-OHP trigger for ACTH stimulation test",
+    "value": ">200 ng/dL",
+    "context": "17-hydroxyprogesterone threshold for CAH evaluation",
+    "source": "ASRM-PCD-031",
+    "domain": 1,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "17-OHP",
+      "CAH",
+      "adrenal"
+    ]
+  },
+  {
+    "id": "KN-008",
+    "parameter": "Severe oligozoospermia threshold",
+    "value": "<5 million/mL",
+    "context": "Triggers karyotype and Y-microdeletion genetic workup",
+    "source": "ASRM-PCD-045",
+    "domain": 1,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "male factor",
+      "oligozoospermia",
+      "genetic testing"
+    ]
+  },
+  {
+    "id": "KN-009",
+    "parameter": "Pyospermia threshold",
+    "value": ">1 million WBC/mL",
+    "context": "Threshold for infection evaluation in semen analysis",
+    "source": "ASRM-PCD-045",
+    "domain": 1,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "pyospermia",
+      "semen analysis",
+      "infection"
+    ]
+  },
+  {
+    "id": "KN-010",
+    "parameter": "Testosterone deficiency threshold",
+    "value": "<300 ng/dL",
+    "context": "Triggers hormonal evaluation in infertile men",
+    "source": "ASRM-PCD-045",
+    "domain": 1,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "testosterone",
+      "male factor",
+      "hormonal"
+    ]
+  },
+  {
+    "id": "KN-011",
+    "parameter": "Advanced paternal age",
+    "value": ">=40 years",
+    "context": "Increased risk of adverse offspring outcomes",
+    "source": "ASRM-PCD-045",
+    "domain": 1,
+    "category": "risk_factor",
+    "tags": [
+      "paternal age",
+      "offspring risk",
+      "counseling"
+    ]
+  },
+  {
+    "id": "KN-012",
+    "parameter": "CFTR mutation rate in CBAVD",
+    "value": "70-80%",
+    "context": "Men with CBAVD carrying at least one CFTR mutation",
+    "source": "ASRM-PCD-045",
+    "domain": 1,
+    "category": "prevalence",
+    "tags": [
+      "CFTR",
+      "CBAVD",
+      "genetic testing"
+    ]
+  },
+  {
+    "id": "KN-013",
+    "parameter": "RPL definition",
+    "value": ">=2 clinical losses",
+    "context": "Documented by ultrasonography or histopathology, not biochemical",
+    "source": "ASRM-PCD-069",
+    "domain": 1,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "RPL",
+      "miscarriage",
+      "definition"
+    ]
+  },
+  {
+    "id": "KN-014",
+    "parameter": "aPL treatment LBR (aspirin + heparin)",
+    "value": "74.3%",
+    "context": "First-line treatment for antiphospholipid syndrome in RPL",
+    "source": "ASRM-PCD-069",
+    "domain": 1,
+    "category": "treatment_outcome",
+    "tags": [
+      "APS",
+      "aspirin",
+      "heparin",
+      "RPL"
+    ]
+  },
+  {
+    "id": "KN-015",
+    "parameter": "Septate uterus correction LBR",
+    "value": "83.2%",
+    "context": "After hysteroscopic correction in RPL patients",
+    "source": "ASRM-PCD-069",
+    "domain": 1,
+    "category": "treatment_outcome",
+    "tags": [
+      "septate uterus",
+      "hysteroscopy",
+      "RPL"
+    ]
+  },
+  {
+    "id": "KN-016",
+    "parameter": "TSH cutoff for RPL evaluation",
+    "value": "<2.5 mIU/L",
+    "context": "Lower than general population cutoff of 4.0-5.0 mIU/L",
+    "source": "ASRM-PCD-069",
+    "domain": 1,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "TSH",
+      "thyroid",
+      "RPL"
+    ]
+  },
+  {
+    "id": "KN-017",
+    "parameter": "TSH upper limit (nonpregnant, default SCH)",
+    "value": "4.12 mIU/L",
+    "context": "Default upper limit when lab-specific cutoffs unavailable",
+    "source": "ASRM-PCD-014",
+    "domain": 1,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "TSH",
+      "thyroid",
+      "SCH"
+    ]
+  },
+  {
+    "id": "KN-018",
+    "parameter": "Gonadotropin starting dose (ovulation induction)",
+    "value": "37.5-75 IU/day",
+    "context": "Low-dose step-up protocol for anovulatory patients",
+    "source": "ASRM-PCD-051",
+    "domain": 1,
+    "category": "dosing",
+    "tags": [
+      "gonadotropin",
+      "ovulation induction",
+      "dosing"
+    ]
+  },
+  {
+    "id": "KN-019",
+    "parameter": "Cycle cancellation: follicles >=16 mm",
+    "value": ">2",
+    "context": "Cancel gonadotropin-IUI cycle if more than 2 follicles >=16 mm",
+    "source": "ASRM-PCD-051",
+    "domain": 1,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "cycle cancellation",
+      "ovulation induction",
+      "safety"
+    ]
+  },
+  {
+    "id": "KN-020",
+    "parameter": "Cycle cancellation: follicles >=10 mm",
+    "value": ">=3",
+    "context": "Cancel gonadotropin cycle if 3+ follicles >=10 mm developing",
+    "source": "ASRM-PCD-051",
+    "domain": 1,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "cycle cancellation",
+      "ovulation induction",
+      "safety"
+    ]
+  },
+  {
+    "id": "KN-021",
+    "parameter": "Tubal cannulation LBR",
+    "value": "22%",
+    "context": "Live birth rate for fluoroscopic proximal tubal cannulation",
+    "source": "ASRM-PCD-039",
+    "domain": 1,
+    "category": "treatment_outcome",
+    "tags": [
+      "tubal cannulation",
+      "proximal obstruction"
+    ]
+  },
+  {
+    "id": "KN-022",
+    "parameter": "Minimum tubal length for reversal",
+    "value": "4 cm",
+    "context": "Defer reversal if predicted remaining tubal length shorter",
+    "source": "ASRM-PCD-039",
+    "domain": 1,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "tubal reversal",
+      "sterilization",
+      "surgery"
+    ]
+  },
+  {
+    "id": "KN-023",
+    "parameter": "HSG false-positive proximal block rate",
+    "value": "60%",
+    "context": "Apparent proximal blockage on HSG often patent on repeat",
+    "source": "ASRM-PCD-039",
+    "domain": 1,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "HSG",
+      "tubal factor",
+      "false positive"
+    ]
+  },
+  {
+    "id": "KN-024",
+    "parameter": "Clomiphene cancer threshold",
+    "value": ">2,000 mg cumulative or >7-10 cycles",
+    "context": "Endometrial cancer risk RR 1.69 above this threshold",
+    "source": "ASRM-PCD-007",
+    "domain": 1,
+    "category": "risk_factor",
+    "tags": [
+      "clomiphene",
+      "cancer",
+      "endometrial"
+    ]
+  },
+  {
+    "id": "KN-025",
+    "parameter": "Folic acid preconception (standard)",
+    "value": ">=400 mcg daily",
+    "context": "Recommended preconception supplementation for all women",
+    "source": "ASRM-PCD-029",
+    "domain": 1,
+    "category": "dosing",
+    "tags": [
+      "folic acid",
+      "preconception",
+      "supplementation"
+    ]
+  },
+  {
+    "id": "KN-026",
+    "parameter": "Fertile window",
+    "value": "6-day interval ending on ovulation day",
+    "context": "Optimal intercourse timing for natural conception",
+    "source": "ASRM-PCD-029",
+    "domain": 1,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "fertile window",
+      "ovulation",
+      "timing"
+    ]
+  },
+  {
+    "id": "KN-027",
+    "parameter": "Eumenorrheic nonhirsute women ovulation rate",
+    "value": "99.5%",
+    "context": "Regular cycles 21-35 days confirm adequate ovulation",
+    "source": "ASRM-PCD-031",
+    "domain": 1,
+    "category": "prevalence",
+    "tags": [
+      "ovulation",
+      "eumenorrheic",
+      "evaluation"
+    ]
+  },
+  {
+    "id": "KN-028",
+    "parameter": "Eumenorrheic hirsute women ovulation rate",
+    "value": "60%",
+    "context": "Progesterone testing recommended in this group",
+    "source": "ASRM-PCD-031",
+    "domain": 1,
+    "category": "prevalence",
+    "tags": [
+      "ovulation",
+      "hirsutism",
+      "evaluation"
+    ]
+  },
+  {
+    "id": "KN-029",
+    "parameter": "Uterine abnormalities in infertility evaluations",
+    "value": "16.2%",
+    "context": "Prevalence in infertility evaluations; 39.6% with abnormal bleeding",
+    "source": "ASRM-PCD-031",
+    "domain": 1,
+    "category": "prevalence",
+    "tags": [
+      "uterine",
+      "anomaly",
+      "prevalence"
+    ]
+  },
+  {
+    "id": "KN-030",
+    "parameter": "Male factor contribution to infertility",
+    "value": "~50%",
+    "context": "Male factor contributes to approximately half of infertile couples",
+    "source": "ASRM-PCD-045",
+    "domain": 1,
+    "category": "prevalence",
+    "tags": [
+      "male factor",
+      "infertility",
+      "prevalence"
+    ]
+  },
+  {
+    "id": "KN-031",
+    "parameter": "OCP minimum cessation for androgen testing",
+    "value": "3 months",
+    "context": "Must be off combined OCP before androgen testing",
+    "source": "ASRM-PCD-031",
+    "domain": 1,
+    "category": "screening_interval",
+    "tags": [
+      "OCP",
+      "androgens",
+      "testing"
+    ]
+  },
+  {
+    "id": "KN-032",
+    "parameter": "eSET recommended for euploid embryo (all ages)",
+    "value": "1 embryo",
+    "context": "Single euploid embryo transfer regardless of patient age",
+    "source": "ASRM-PCD-033",
+    "domain": 2,
+    "category": "laboratory_standard",
+    "tags": [
+      "eSET",
+      "embryo transfer",
+      "euploid"
+    ]
+  },
+  {
+    "id": "KN-033",
+    "parameter": "PGT-A NNT (women >37)",
+    "value": "21 cycles (35 embryo transfers)",
+    "context": "Number needed to treat for one additional live birth",
+    "source": "ASRM-PCD-008",
+    "domain": 2,
+    "category": "treatment_outcome",
+    "tags": [
+      "PGT-A",
+      "NNT",
+      "IVF"
+    ]
+  },
+  {
+    "id": "KN-034",
+    "parameter": "PGT-A donor oocyte effect on LBR",
+    "value": "OR 0.65 (0.53-0.80)",
+    "context": "PGT-A reduces LBR in donor oocyte cycles",
+    "source": "ASRM-PCD-008",
+    "domain": 2,
+    "category": "treatment_outcome",
+    "tags": [
+      "PGT-A",
+      "donor oocyte",
+      "LBR"
+    ]
+  },
+  {
+    "id": "KN-035",
+    "parameter": "Mosaic embryo fetal aneuploidy rate",
+    "value": "<1%",
+    "context": "Of 2,759 transferred mosaic embryos",
+    "source": "ASRM-PCD-019",
+    "domain": 2,
+    "category": "complication_rate",
+    "tags": [
+      "mosaicism",
+      "PGT-A",
+      "aneuploidy"
+    ]
+  },
+  {
+    "id": "KN-036",
+    "parameter": "ICSI NNT for fertilization failure prevention",
+    "value": "33",
+    "context": "In non-male factor; to prevent one total fertilization failure",
+    "source": "ASRM-PCD-048",
+    "domain": 2,
+    "category": "treatment_outcome",
+    "tags": [
+      "ICSI",
+      "NNT",
+      "fertilization"
+    ]
+  },
+  {
+    "id": "KN-037",
+    "parameter": "ICSI birth defect OR",
+    "value": "1.57 (1.30-1.90)",
+    "context": "vs. IVF-only OR 1.24; confounded by male factor",
+    "source": "ASRM-PCD-048",
+    "domain": 2,
+    "category": "complication_rate",
+    "tags": [
+      "ICSI",
+      "birth defects",
+      "risk"
+    ]
+  },
+  {
+    "id": "KN-038",
+    "parameter": "Assisted hatching effect on LBR (Cochrane)",
+    "value": "OR 1.01 (0.81-1.26)",
+    "context": "No benefit; laser-AH should not be routinely recommended",
+    "source": "ASRM-PCD-027",
+    "domain": 2,
+    "category": "treatment_outcome",
+    "tags": [
+      "assisted hatching",
+      "IVF",
+      "Cochrane"
+    ]
+  },
+  {
+    "id": "KN-039",
+    "parameter": "Blastocyst vs. cleavage LBR (good prognosis)",
+    "value": "OR 1.48 (1.20-1.82)",
+    "context": "Evidence supports blastocyst transfer in good-prognosis patients",
+    "source": "ASRM-PCD-056",
+    "domain": 2,
+    "category": "treatment_outcome",
+    "tags": [
+      "blastocyst",
+      "cleavage",
+      "embryo transfer"
+    ]
+  },
+  {
+    "id": "KN-040",
+    "parameter": "US-guided embryo transfer LBR improvement",
+    "value": "OR 1.47 (1.30-1.65)",
+    "context": "Transabdominal ultrasound guidance during transfer (Grade A)",
+    "source": "ASRM-PCD-062",
+    "domain": 2,
+    "category": "treatment_outcome",
+    "tags": [
+      "embryo transfer",
+      "ultrasound",
+      "technique"
+    ]
+  },
+  {
+    "id": "KN-041",
+    "parameter": "Soft vs. firm catheter pregnancy improvement",
+    "value": "RR 1.36 (1.16-1.59)",
+    "context": "Soft catheter preferred for embryo transfer (Grade A)",
+    "source": "ASRM-PCD-062",
+    "domain": 2,
+    "category": "treatment_outcome",
+    "tags": [
+      "embryo transfer",
+      "catheter",
+      "technique"
+    ]
+  },
+  {
+    "id": "KN-042",
+    "parameter": "No bed rest vs. rest LBR post-transfer",
+    "value": "56.7% vs. 41.6%",
+    "context": "No bed rest superior to 10-min rest (P=0.02, Grade A)",
+    "source": "ASRM-PCD-062",
+    "domain": 2,
+    "category": "treatment_outcome",
+    "tags": [
+      "bed rest",
+      "embryo transfer",
+      "post-procedure"
+    ]
+  },
+  {
+    "id": "KN-043",
+    "parameter": "GnRH antagonist OHSS reduction",
+    "value": "OR 0.61 (0.51-0.72)",
+    "context": "Antagonist protocol vs. agonist for OHSS prevention",
+    "source": "ASRM-PCD-016",
+    "domain": 2,
+    "category": "treatment_outcome",
+    "tags": [
+      "GnRH antagonist",
+      "OHSS",
+      "prevention"
+    ]
+  },
+  {
+    "id": "KN-044",
+    "parameter": "GnRH agonist trigger OHSS reduction",
+    "value": "OR 0.15",
+    "context": "0% vs. 31% OHSS in high-risk RCT; Cochrane meta-analysis",
+    "source": "ASRM-PCD-016",
+    "domain": 2,
+    "category": "treatment_outcome",
+    "tags": [
+      "GnRH agonist trigger",
+      "OHSS",
+      "prevention"
+    ]
+  },
+  {
+    "id": "KN-045",
+    "parameter": "Freeze-all OHSS reduction",
+    "value": "OR 0.26 (0.17-0.39)",
+    "context": "No LBR difference with freeze-all strategy",
+    "source": "ASRM-PCD-016",
+    "domain": 2,
+    "category": "treatment_outcome",
+    "tags": [
+      "freeze-all",
+      "OHSS",
+      "prevention"
+    ]
+  },
+  {
+    "id": "KN-046",
+    "parameter": "Cabergoline OHSS reduction",
+    "value": "RR 0.38 (0.29-0.51)",
+    "context": "0.25-0.5 mg/day starting trigger day for 8 days",
+    "source": "ASRM-PCD-016",
+    "domain": 2,
+    "category": "treatment_outcome",
+    "tags": [
+      "cabergoline",
+      "OHSS",
+      "prevention"
+    ]
+  },
+  {
+    "id": "KN-047",
+    "parameter": "AMH threshold for OHSS risk",
+    "value": ">3.4 ng/mL",
+    "context": "Conservative risk threshold for OHSS prediction",
+    "source": "ASRM-PCD-016",
+    "domain": 2,
+    "category": "risk_factor",
+    "tags": [
+      "AMH",
+      "OHSS",
+      "risk"
+    ]
+  },
+  {
+    "id": "KN-048",
+    "parameter": "Low-oxygen culture (5%) blastocyst formation",
+    "value": "45.7% vs. 35.2%",
+    "context": "Low oxygen improves blastocyst formation rate (P<0.03)",
+    "source": "ASRM-PCD-056",
+    "domain": 2,
+    "category": "laboratory_standard",
+    "tags": [
+      "oxygen",
+      "culture",
+      "blastocyst"
+    ]
+  },
+  {
+    "id": "KN-049",
+    "parameter": "Day 7 blastocyst implantation rate",
+    "value": "OR 0.28-0.32",
+    "context": "Significantly reduced vs. Day 5; select Day 5/6 over Day 7",
+    "source": "ASRM-PCD-008",
+    "domain": 2,
+    "category": "treatment_outcome",
+    "tags": [
+      "Day 7",
+      "blastocyst",
+      "implantation"
+    ]
+  },
+  {
+    "id": "KN-050",
+    "parameter": "STAR trial ITT LBR (PGT-A)",
+    "value": "41.8% vs. 43.5%",
+    "context": "No benefit in intent-to-treat analysis (n=661, age 25-40)",
+    "source": "ASRM-PCD-008",
+    "domain": 2,
+    "category": "treatment_outcome",
+    "tags": [
+      "STAR trial",
+      "PGT-A",
+      "RCT"
+    ]
+  },
+  {
+    "id": "KN-051",
+    "parameter": "China RCT LBR (PGT-A vs. conventional)",
+    "value": "77.2% vs. 81.8%",
+    "context": "Conventional IVF noninferior (n=1,212, age 20-37)",
+    "source": "ASRM-PCD-008",
+    "domain": 2,
+    "category": "treatment_outcome",
+    "tags": [
+      "PGT-A",
+      "RCT",
+      "conventional IVF"
+    ]
+  },
+  {
+    "id": "KN-052",
+    "parameter": "Cervical mucus removal effect on LBR",
+    "value": "33.6% vs. 17.4%",
+    "context": "Nearly doubles LBR; Grade B evidence (P<0.001)",
+    "source": "ASRM-PCD-062",
+    "domain": 2,
+    "category": "treatment_outcome",
+    "tags": [
+      "embryo transfer",
+      "cervical mucus",
+      "technique"
+    ]
+  },
+  {
+    "id": "KN-053",
+    "parameter": "eSET euploid multiple pregnancy rate",
+    "value": "0%",
+    "context": "vs. 65% with DET euploid, vs. 45% DET untested",
+    "source": "ASRM-PCD-033",
+    "domain": 2,
+    "category": "complication_rate",
+    "tags": [
+      "eSET",
+      "multiple pregnancy",
+      "euploid"
+    ]
+  },
+  {
+    "id": "KN-054",
+    "parameter": "PCOM: FNPO threshold (2023 update)",
+    "value": ">=20 follicles/ovary",
+    "context": "Increased from prior >=12 threshold; at least one ovary",
+    "source": "ASRM-PCD-020",
+    "domain": 3,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "PCOS",
+      "PCOM",
+      "ultrasound"
+    ]
+  },
+  {
+    "id": "KN-055",
+    "parameter": "PCOM: ovarian volume threshold",
+    "value": ">=10 mL",
+    "context": "In either ovary for PCOS diagnosis",
+    "source": "ASRM-PCD-020",
+    "domain": 3,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "PCOS",
+      "PCOM",
+      "ovarian volume"
+    ]
+  },
+  {
+    "id": "KN-056",
+    "parameter": "Prior FNPO threshold (outdated)",
+    "value": ">=12",
+    "context": "Rotterdam 2003 criterion, now replaced by >=20",
+    "source": "ASRM-PCD-020",
+    "domain": 3,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "PCOS",
+      "PCOM",
+      "historical"
+    ]
+  },
+  {
+    "id": "KN-057",
+    "parameter": "PCOS prevalence (NIH criteria)",
+    "value": "6-10%",
+    "context": "Using more restrictive NIH 1990 criteria",
+    "source": "ASRM-PCD-073",
+    "domain": 3,
+    "category": "prevalence",
+    "tags": [
+      "PCOS",
+      "prevalence",
+      "NIH"
+    ]
+  },
+  {
+    "id": "KN-058",
+    "parameter": "PCOS prevalence (Rotterdam criteria)",
+    "value": "Up to 15%",
+    "context": "Using broader Rotterdam 2003 criteria",
+    "source": "ASRM-PCD-073",
+    "domain": 3,
+    "category": "prevalence",
+    "tags": [
+      "PCOS",
+      "prevalence",
+      "Rotterdam"
+    ]
+  },
+  {
+    "id": "KN-059",
+    "parameter": "T2DM by 4th decade in PCOS",
+    "value": "~40%",
+    "context": "Type 2 diabetes prevalence in PCOS women by age 40",
+    "source": "ASRM-PCD-073",
+    "domain": 3,
+    "category": "complication_rate",
+    "tags": [
+      "PCOS",
+      "diabetes",
+      "metabolic"
+    ]
+  },
+  {
+    "id": "KN-060",
+    "parameter": "GDM in PCOS pregnancy",
+    "value": "40-50%",
+    "context": "Very high gestational diabetes rate in PCOS pregnancies",
+    "source": "ASRM-PCD-073",
+    "domain": 3,
+    "category": "complication_rate",
+    "tags": [
+      "PCOS",
+      "GDM",
+      "pregnancy"
+    ]
+  },
+  {
+    "id": "KN-061",
+    "parameter": "Endometrial cancer risk increase in PCOS",
+    "value": "2.7-fold",
+    "context": "Usually well-differentiated with good prognosis",
+    "source": "ASRM-PCD-073",
+    "domain": 3,
+    "category": "risk_factor",
+    "tags": [
+      "PCOS",
+      "endometrial cancer",
+      "risk"
+    ]
+  },
+  {
+    "id": "KN-062",
+    "parameter": "Metformin max adult dose",
+    "value": "2.5 g/day",
+    "context": "Maximum metformin dose for adult PCOS patients",
+    "source": "ASRM-PCD-020",
+    "domain": 3,
+    "category": "dosing",
+    "tags": [
+      "metformin",
+      "PCOS",
+      "dosing"
+    ]
+  },
+  {
+    "id": "KN-063",
+    "parameter": "Metformin max adolescent dose",
+    "value": "2.0 g/day",
+    "context": "Maximum metformin dose for adolescent PCOS patients",
+    "source": "ASRM-PCD-020",
+    "domain": 3,
+    "category": "dosing",
+    "tags": [
+      "metformin",
+      "PCOS",
+      "adolescent"
+    ]
+  },
+  {
+    "id": "KN-064",
+    "parameter": "OCP estrogen dose range for PCOS",
+    "value": "20-30 mcg EE",
+    "context": "Ethinyl estradiol dose in OCPs for PCOS management",
+    "source": "ASRM-PCD-020",
+    "domain": 3,
+    "category": "dosing",
+    "tags": [
+      "OCP",
+      "PCOS",
+      "estrogen"
+    ]
+  },
+  {
+    "id": "KN-065",
+    "parameter": "Max cyproterone acetate dose",
+    "value": "<10 mg/day",
+    "context": "Maximum antiandrogen dose due to hepatotoxicity risk",
+    "source": "ASRM-PCD-020",
+    "domain": 3,
+    "category": "dosing",
+    "tags": [
+      "cyproterone",
+      "PCOS",
+      "antiandrogen"
+    ]
+  },
+  {
+    "id": "KN-066",
+    "parameter": "Exercise recommendation (PCOS)",
+    "value": "150-300 min/week moderate",
+    "context": "Physical activity recommendation for PCOS management",
+    "source": "ASRM-PCD-020",
+    "domain": 3,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "exercise",
+      "PCOS",
+      "lifestyle"
+    ]
+  },
+  {
+    "id": "KN-067",
+    "parameter": "OGTT screening frequency in PCOS",
+    "value": "Every 1-3 years",
+    "context": "Oral glucose tolerance test screening interval",
+    "source": "ASRM-PCD-020",
+    "domain": 3,
+    "category": "screening_interval",
+    "tags": [
+      "OGTT",
+      "PCOS",
+      "diabetes screening"
+    ]
+  },
+  {
+    "id": "KN-068",
+    "parameter": "Asian BMI threshold for OGTT in PCOS",
+    "value": ">25 kg/m2",
+    "context": "Lower threshold for OGTT screening in Asian populations",
+    "source": "ASRM-PCD-073",
+    "domain": 3,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "BMI",
+      "OGTT",
+      "Asian"
+    ]
+  },
+  {
+    "id": "KN-069",
+    "parameter": "Non-Asian BMI threshold for OGTT in PCOS",
+    "value": ">30 kg/m2",
+    "context": "Standard threshold for OGTT screening in PCOS",
+    "source": "ASRM-PCD-073",
+    "domain": 3,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "BMI",
+      "OGTT",
+      "screening"
+    ]
+  },
+  {
+    "id": "KN-070",
+    "parameter": "Spontaneous ovulation rate in PCOS cycles",
+    "value": "Up to 32%",
+    "context": "Spontaneous ovulation occurs in some PCOS cycles",
+    "source": "ASRM-PCD-073",
+    "domain": 3,
+    "category": "prevalence",
+    "tags": [
+      "PCOS",
+      "ovulation",
+      "spontaneous"
+    ]
+  },
+  {
+    "id": "KN-071",
+    "parameter": "PCOS first-line fertility treatment",
+    "value": "Letrozole",
+    "context": "Preferred over clomiphene as first-line ovulation induction",
+    "source": "ASRM-PCD-020",
+    "domain": 3,
+    "category": "treatment_outcome",
+    "tags": [
+      "letrozole",
+      "PCOS",
+      "ovulation induction"
+    ]
+  },
+  {
+    "id": "KN-072",
+    "parameter": "CVD risk in PCOS vs. general population",
+    "value": "3x higher",
+    "context": "Cardiovascular disease risk compared to general population",
+    "source": "ASRM-PCD-073",
+    "domain": 3,
+    "category": "risk_factor",
+    "tags": [
+      "PCOS",
+      "cardiovascular",
+      "risk"
+    ]
+  },
+  {
+    "id": "KN-073",
+    "parameter": "Endometriosis prevalence in infertile women",
+    "value": "25-50%",
+    "context": "30-50% of women with endometriosis are infertile",
+    "source": "ASRM-PCD-070",
+    "domain": 4,
+    "category": "prevalence",
+    "tags": [
+      "endometriosis",
+      "infertility",
+      "prevalence"
+    ]
+  },
+  {
+    "id": "KN-074",
+    "parameter": "Monthly fecundity (untreated endometriosis)",
+    "value": "2-10%",
+    "context": "vs. 15-20% normal monthly fecundity",
+    "source": "ASRM-PCD-070",
+    "domain": 4,
+    "category": "treatment_outcome",
+    "tags": [
+      "endometriosis",
+      "fecundity",
+      "natural"
+    ]
+  },
+  {
+    "id": "KN-075",
+    "parameter": "Normal monthly fecundity rate",
+    "value": "15-20%",
+    "context": "Baseline monthly fecundity in fertile couples",
+    "source": "ASRM-PCD-070",
+    "domain": 4,
+    "category": "prevalence",
+    "tags": [
+      "fecundity",
+      "normal",
+      "baseline"
+    ]
+  },
+  {
+    "id": "KN-076",
+    "parameter": "NNT for surgical treatment Stage I/II endometriosis",
+    "value": "12",
+    "context": "Laparoscopic ablation/excision absolute benefit 8.6%",
+    "source": "ASRM-PCD-070",
+    "domain": 4,
+    "category": "treatment_outcome",
+    "tags": [
+      "endometriosis",
+      "surgery",
+      "NNT"
+    ]
+  },
+  {
+    "id": "KN-077",
+    "parameter": "GnRH agonist pretreatment OR (IVF for endometriosis)",
+    "value": "4.28",
+    "context": "3-6 months GnRH agonist before IVF in endometriosis",
+    "source": "ASRM-PCD-070",
+    "domain": 4,
+    "category": "treatment_outcome",
+    "tags": [
+      "GnRH agonist",
+      "endometriosis",
+      "IVF"
+    ]
+  },
+  {
+    "id": "KN-078",
+    "parameter": "IVF outcome endometriosis vs. tubal factor",
+    "value": "OR 0.56",
+    "context": "Lower IVF success with endometriosis than tubal factor",
+    "source": "ASRM-PCD-070",
+    "domain": 4,
+    "category": "treatment_outcome",
+    "tags": [
+      "endometriosis",
+      "IVF",
+      "prognosis"
+    ]
+  },
+  {
+    "id": "KN-079",
+    "parameter": "Uterotubal transport abnormality rate in endometriosis",
+    "value": "64% vs. 32% controls",
+    "context": "Abnormal uterotubal transport contributing to subfertility",
+    "source": "ASRM-PCD-070",
+    "domain": 4,
+    "category": "prevalence",
+    "tags": [
+      "endometriosis",
+      "uterotubal transport"
+    ]
+  },
+  {
+    "id": "KN-080",
+    "parameter": "CC/IUI pregnancy rate per cycle (endometriosis)",
+    "value": "9.5%",
+    "context": "vs. 3.3% timed intercourse for minimal/mild endometriosis",
+    "source": "ASRM-PCD-070",
+    "domain": 4,
+    "category": "treatment_outcome",
+    "tags": [
+      "CC",
+      "IUI",
+      "endometriosis"
+    ]
+  },
+  {
+    "id": "KN-081",
+    "parameter": "Gonadotropin/IUI pregnancy rate per cycle (endometriosis)",
+    "value": "15%",
+    "context": "vs. untreated 4.5% for endometriosis patients",
+    "source": "ASRM-PCD-070",
+    "domain": 4,
+    "category": "treatment_outcome",
+    "tags": [
+      "gonadotropin",
+      "IUI",
+      "endometriosis"
+    ]
+  },
+  {
+    "id": "KN-082",
+    "parameter": "Endometrioma resection threshold before IVF",
+    "value": ">4 cm",
+    "context": "Consider surgical resection before IVF if endometrioma >4 cm",
+    "source": "ASRM-PCD-070",
+    "domain": 4,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "endometrioma",
+      "surgery",
+      "IVF"
+    ]
+  },
+  {
+    "id": "KN-083",
+    "parameter": "Endometriosis antepartum hemorrhage OR",
+    "value": "1.76 (1.56-1.99)",
+    "context": "Antepartum bleeding/placental complications in endometriosis",
+    "source": "ASRM-PCD-070",
+    "domain": 4,
+    "category": "complication_rate",
+    "tags": [
+      "endometriosis",
+      "pregnancy",
+      "hemorrhage"
+    ]
+  },
+  {
+    "id": "KN-084",
+    "parameter": "Endometriosis-related ovarian cancer risk",
+    "value": "SRR 1.93",
+    "context": "Increased ovarian cancer risk associated with endometriosis",
+    "source": "ASRM-PCD-007",
+    "domain": 4,
+    "category": "risk_factor",
+    "tags": [
+      "endometriosis",
+      "ovarian cancer",
+      "risk"
+    ]
+  },
+  {
+    "id": "KN-085",
+    "parameter": "Extremely low AMH threshold",
+    "value": "<0.16 ng/mL",
+    "context": "Still yields 9.5% LBR per cycle start, 20.5% per transfer",
+    "source": "ASRM-PCD-046",
+    "domain": 5,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "AMH",
+      "DOR",
+      "ovarian reserve"
+    ]
+  },
+  {
+    "id": "KN-086",
+    "parameter": "Extremely low AMH LBR per cycle start",
+    "value": "9.5%",
+    "context": "Should not deny IVF access based solely on AMH",
+    "source": "ASRM-PCD-046",
+    "domain": 5,
+    "category": "treatment_outcome",
+    "tags": [
+      "AMH",
+      "LBR",
+      "DOR"
+    ]
+  },
+  {
+    "id": "KN-087",
+    "parameter": "Extremely low AMH LBR per transfer",
+    "value": "20.5%",
+    "context": "Per transfer success rate even with AMH <0.16 ng/mL",
+    "source": "ASRM-PCD-046",
+    "domain": 5,
+    "category": "treatment_outcome",
+    "tags": [
+      "AMH",
+      "LBR",
+      "DOR"
+    ]
+  },
+  {
+    "id": "KN-088",
+    "parameter": "Low AMH threshold (EAGER trial)",
+    "value": "<1.0 ng/mL",
+    "context": "Similar cumulative pregnancy rates to normal AMH",
+    "source": "ASRM-PCD-046",
+    "domain": 5,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "AMH",
+      "EAGER trial",
+      "ovarian reserve"
+    ]
+  },
+  {
+    "id": "KN-089",
+    "parameter": "Low AMH threshold (Time to Conceive study)",
+    "value": "<0.7 ng/mL",
+    "context": "Similar 6- and 12-cycle natural pregnancy rates (750 women)",
+    "source": "ASRM-PCD-046",
+    "domain": 5,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "AMH",
+      "natural conception",
+      "ovarian reserve"
+    ]
+  },
+  {
+    "id": "KN-090",
+    "parameter": "AMH-AFC discordance rate",
+    "value": "Up to 30%",
+    "context": "AMH and AFC discordant in a significant proportion",
+    "source": "ASRM-PCD-046",
+    "domain": 5,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "AMH",
+      "AFC",
+      "discordance"
+    ]
+  },
+  {
+    "id": "KN-091",
+    "parameter": "STRAW Stage -2 (early menopausal transition)",
+    "value": ">=7 days cycle variability",
+    "context": "Persistent cycle length variation defining early transition",
+    "source": "ASRM-PCD-072",
+    "domain": 5,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "STRAW",
+      "menopause",
+      "transition"
+    ]
+  },
+  {
+    "id": "KN-092",
+    "parameter": "STRAW Stage -1 (late menopausal transition)",
+    "value": ">=60 days amenorrhea; FSH >25 IU/L",
+    "context": "Intervals of amenorrhea and elevated FSH defining late transition",
+    "source": "ASRM-PCD-072",
+    "domain": 5,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "STRAW",
+      "menopause",
+      "FSH"
+    ]
+  },
+  {
+    "id": "KN-093",
+    "parameter": "POI diagnostic FSH threshold",
+    "value": ">25 IU/L",
+    "context": "Two elevated values 4+ weeks apart required for diagnosis",
+    "source": "ASRM-PCD-004",
+    "domain": 5,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "POI",
+      "FSH",
+      "diagnosis"
+    ]
+  },
+  {
+    "id": "KN-094",
+    "parameter": "POI amenorrhea duration for diagnosis",
+    "value": ">=4 months",
+    "context": "Amenorrhea duration requirement for POI diagnosis",
+    "source": "ASRM-PCD-004",
+    "domain": 5,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "POI",
+      "amenorrhea",
+      "diagnosis"
+    ]
+  },
+  {
+    "id": "KN-095",
+    "parameter": "POI prevalence (updated)",
+    "value": "3.5%",
+    "context": "Updated prevalence of premature ovarian insufficiency",
+    "source": "ASRM-PCD-004",
+    "domain": 5,
+    "category": "prevalence",
+    "tags": [
+      "POI",
+      "prevalence"
+    ]
+  },
+  {
+    "id": "KN-096",
+    "parameter": "POI HRT minimum estradiol (oral)",
+    "value": ">=2 mg/day",
+    "context": "Minimum oral estradiol replacement dose in POI",
+    "source": "ASRM-PCD-004",
+    "domain": 5,
+    "category": "dosing",
+    "tags": [
+      "POI",
+      "HRT",
+      "estradiol"
+    ]
+  },
+  {
+    "id": "KN-097",
+    "parameter": "POI HRT minimum estradiol (transdermal)",
+    "value": ">=100 mcg/day",
+    "context": "Minimum transdermal estradiol replacement dose in POI",
+    "source": "ASRM-PCD-004",
+    "domain": 5,
+    "category": "dosing",
+    "tags": [
+      "POI",
+      "HRT",
+      "transdermal"
+    ]
+  },
+  {
+    "id": "KN-098",
+    "parameter": "Bologna poor response age criterion",
+    "value": ">=40 years",
+    "context": "Age component of Bologna criteria for poor ovarian response",
+    "source": "ASRM-PCD-046",
+    "domain": 5,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "Bologna",
+      "poor response",
+      "DOR"
+    ]
+  },
+  {
+    "id": "KN-099",
+    "parameter": "False-positive rate for ovarian reserve testing",
+    "value": "20-25%",
+    "context": "Risk of false poor-prognosis classification from ORT",
+    "source": "ASRM-PCD-072",
+    "domain": 5,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "ORT",
+      "false positive",
+      "ovarian reserve"
+    ]
+  },
+  {
+    "id": "KN-100",
+    "parameter": "Smoking: AMH reduction in current smokers",
+    "value": "44% lower",
+    "context": "21% faster annual AMH decline in smokers",
+    "source": "ASRM-PCD-015",
+    "domain": 5,
+    "category": "risk_factor",
+    "tags": [
+      "smoking",
+      "AMH",
+      "ovarian aging"
+    ]
+  },
+  {
+    "id": "KN-101",
+    "parameter": "Smoking: earlier menopause",
+    "value": "1-4 years",
+    "context": "Dose-dependent acceleration of menopause onset",
+    "source": "ASRM-PCD-015",
+    "domain": 5,
+    "category": "risk_factor",
+    "tags": [
+      "smoking",
+      "menopause",
+      "ovarian aging"
+    ]
+  },
+  {
+    "id": "KN-102",
+    "parameter": "Aneuploidy rate age <35 (STAR trial)",
+    "value": "52%",
+    "context": "Baseline embryo aneuploidy in younger patients",
+    "source": "ASRM-PCD-008",
+    "domain": 5,
+    "category": "prevalence",
+    "tags": [
+      "aneuploidy",
+      "age",
+      "embryo"
+    ]
+  },
+  {
+    "id": "KN-103",
+    "parameter": "Aneuploidy rate age 35-40 (STAR trial)",
+    "value": "64.5%",
+    "context": "Increased embryo aneuploidy with advancing age",
+    "source": "ASRM-PCD-008",
+    "domain": 5,
+    "category": "prevalence",
+    "tags": [
+      "aneuploidy",
+      "age",
+      "embryo"
+    ]
+  },
+  {
+    "id": "KN-104",
+    "parameter": "Low total motile count (IUI futility threshold)",
+    "value": "<5 million",
+    "context": "Consider IVF/ICSI instead of IUI when TMC below threshold",
+    "source": "ASRM-PCD-045",
+    "domain": 6,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "TMC",
+      "IUI",
+      "male factor"
+    ]
+  },
+  {
+    "id": "KN-105",
+    "parameter": "Semen volume (ejaculatory duct obstruction suspicion)",
+    "value": "<1.5 mL",
+    "context": "Acidic, azoospermic, low volume triggers TRUS evaluation",
+    "source": "ASRM-PCD-045",
+    "domain": 6,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "semen volume",
+      "EDO",
+      "TRUS"
+    ]
+  },
+  {
+    "id": "KN-106",
+    "parameter": "CBAVD CFTR mutation rate",
+    "value": "70-80%",
+    "context": "Always test CFTR in CBAVD patients",
+    "source": "ASRM-PCD-045",
+    "domain": 6,
+    "category": "prevalence",
+    "tags": [
+      "CBAVD",
+      "CFTR",
+      "genetic"
+    ]
+  },
+  {
+    "id": "KN-107",
+    "parameter": "Klinefelter micro-TESE sperm retrieval rate",
+    "value": "50-60%",
+    "context": "Micro-TESE should be offered in Klinefelter syndrome",
+    "source": "ASRM-PCD-045",
+    "domain": 6,
+    "category": "treatment_outcome",
+    "tags": [
+      "Klinefelter",
+      "micro-TESE",
+      "azoospermia"
+    ]
+  },
+  {
+    "id": "KN-108",
+    "parameter": "AZFc micro-TESE sperm retrieval rate",
+    "value": "50-70%",
+    "context": "AZFc deletions have favorable retrieval prognosis",
+    "source": "ASRM-PCD-045",
+    "domain": 6,
+    "category": "treatment_outcome",
+    "tags": [
+      "AZFc",
+      "micro-TESE",
+      "Y microdeletion"
+    ]
+  },
+  {
+    "id": "KN-109",
+    "parameter": "AZFa/AZFb micro-TESE sperm retrieval rate",
+    "value": "~0%",
+    "context": "Do NOT offer TESE for AZFa or AZFb deletions",
+    "source": "ASRM-PCD-045",
+    "domain": 6,
+    "category": "treatment_outcome",
+    "tags": [
+      "AZFa",
+      "AZFb",
+      "micro-TESE"
+    ]
+  },
+  {
+    "id": "KN-110",
+    "parameter": "Post-chemotherapy sperm retrieval rate",
+    "value": "42%",
+    "context": "Pooled retrieval rate; counsel before treatment",
+    "source": "ASRM-PCD-045",
+    "domain": 6,
+    "category": "treatment_outcome",
+    "tags": [
+      "chemotherapy",
+      "sperm retrieval",
+      "fertility preservation"
+    ]
+  },
+  {
+    "id": "KN-111",
+    "parameter": "SA minimum interval between samples",
+    "value": "1 month",
+    "context": "At least one month between semen analysis samples",
+    "source": "ASRM-PCD-045",
+    "domain": 6,
+    "category": "screening_interval",
+    "tags": [
+      "semen analysis",
+      "interval",
+      "evaluation"
+    ]
+  },
+  {
+    "id": "KN-112",
+    "parameter": "Avoid pregnancy post-chemotherapy",
+    "value": "12 months minimum (24 months preferred)",
+    "context": "Waiting period after gonadotoxic therapy before conception",
+    "source": "ASRM-PCD-045",
+    "domain": 6,
+    "category": "screening_interval",
+    "tags": [
+      "chemotherapy",
+      "pregnancy",
+      "timing"
+    ]
+  },
+  {
+    "id": "KN-113",
+    "parameter": "Varicocelectomy pregnancy rate (microsurgical)",
+    "value": "42%",
+    "context": "vs. 17% with no treatment; subinguinal microsurgical",
+    "source": "ASRM-PCD-045",
+    "domain": 6,
+    "category": "treatment_outcome",
+    "tags": [
+      "varicocele",
+      "microsurgery",
+      "pregnancy rate"
+    ]
+  },
+  {
+    "id": "KN-114",
+    "parameter": "ED prevalence in infertile men",
+    "value": "18-89%",
+    "context": "5% severe, 17% moderate in men aged 40-49",
+    "source": "ASRM-PCD-018",
+    "domain": 6,
+    "category": "prevalence",
+    "tags": [
+      "erectile dysfunction",
+      "male infertility",
+      "prevalence"
+    ]
+  },
+  {
+    "id": "KN-115",
+    "parameter": "Klinefelter syndrome prevalence",
+    "value": "1 in 500-600 males",
+    "context": "Accounts for ~11% of azoospermic men",
+    "source": "ASRM-PCD-045",
+    "domain": 6,
+    "category": "prevalence",
+    "tags": [
+      "Klinefelter",
+      "prevalence",
+      "azoospermia"
+    ]
+  },
+  {
+    "id": "KN-116",
+    "parameter": "Chromosomal abnormality rate in infertile men",
+    "value": "5-6%",
+    "context": "vs. 0.6% general population (10x increase)",
+    "source": "ASRM-PC-082",
+    "domain": 6,
+    "category": "prevalence",
+    "tags": [
+      "chromosomal",
+      "male infertility",
+      "genetic"
+    ]
+  },
+  {
+    "id": "KN-117",
+    "parameter": "RPL definition",
+    "value": ">=2 failed clinical pregnancies",
+    "context": "Ultrasonographic/histopathologic documentation required",
+    "source": "ASRM-PCD-069",
+    "domain": 7,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "RPL",
+      "definition",
+      "miscarriage"
+    ]
+  },
+  {
+    "id": "KN-118",
+    "parameter": "aPL prevalence in RPL patients",
+    "value": "8-42% (mean 15%)",
+    "context": "Most common treatable cause of RPL",
+    "source": "ASRM-PCD-069",
+    "domain": 7,
+    "category": "prevalence",
+    "tags": [
+      "APS",
+      "RPL",
+      "prevalence"
+    ]
+  },
+  {
+    "id": "KN-119",
+    "parameter": "Aspirin + heparin LBR for APS",
+    "value": "74.3%",
+    "context": "First-line treatment for antiphospholipid syndrome",
+    "source": "ASRM-PCD-069",
+    "domain": 7,
+    "category": "treatment_outcome",
+    "tags": [
+      "aspirin",
+      "heparin",
+      "APS"
+    ]
+  },
+  {
+    "id": "KN-120",
+    "parameter": "Aspirin-only LBR for APS",
+    "value": "42.9%",
+    "context": "Inferior to aspirin + heparin combination",
+    "source": "ASRM-PCD-069",
+    "domain": 7,
+    "category": "treatment_outcome",
+    "tags": [
+      "aspirin",
+      "APS",
+      "monotherapy"
+    ]
+  },
+  {
+    "id": "KN-121",
+    "parameter": "Septate uterus loss rate in RPL",
+    "value": "44.3%",
+    "context": "Most common and most treatable anomaly in RPL",
+    "source": "ASRM-PCD-069",
+    "domain": 7,
+    "category": "complication_rate",
+    "tags": [
+      "septate uterus",
+      "RPL",
+      "loss rate"
+    ]
+  },
+  {
+    "id": "KN-122",
+    "parameter": "Septate uterus post-repair LBR in RPL",
+    "value": "83.2%",
+    "context": "After hysteroscopic septum correction (range 77.4-90.9%)",
+    "source": "ASRM-PCD-069",
+    "domain": 7,
+    "category": "treatment_outcome",
+    "tags": [
+      "septate uterus",
+      "hysteroscopy",
+      "RPL"
+    ]
+  },
+  {
+    "id": "KN-123",
+    "parameter": "Balanced translocation rate in RPL couples",
+    "value": "2-5%",
+    "context": "Karyotype both partners; carrier counseling needed",
+    "source": "ASRM-PCD-069",
+    "domain": 7,
+    "category": "prevalence",
+    "tags": [
+      "translocation",
+      "RPL",
+      "karyotype"
+    ]
+  },
+  {
+    "id": "KN-124",
+    "parameter": "Uterine anomaly rate in RPL",
+    "value": "12.6%",
+    "context": "vs. 4.3% in general fertile population",
+    "source": "ASRM-PCD-069",
+    "domain": 7,
+    "category": "prevalence",
+    "tags": [
+      "uterine anomaly",
+      "RPL",
+      "prevalence"
+    ]
+  },
+  {
+    "id": "KN-125",
+    "parameter": "Sporadic miscarriage chromosomal anomaly rate",
+    "value": "~60%",
+    "context": "Proportion of early losses with chromosomal abnormalities",
+    "source": "ASRM-PCD-069",
+    "domain": 7,
+    "category": "prevalence",
+    "tags": [
+      "miscarriage",
+      "chromosomal",
+      "sporadic"
+    ]
+  },
+  {
+    "id": "KN-126",
+    "parameter": "RPL unexplained etiology rate",
+    "value": "Up to 50%",
+    "context": "Prognosis still >50-60% for next successful pregnancy",
+    "source": "ASRM-PCD-069",
+    "domain": 7,
+    "category": "prevalence",
+    "tags": [
+      "RPL",
+      "unexplained",
+      "prognosis"
+    ]
+  },
+  {
+    "id": "KN-127",
+    "parameter": "Tender-loving care intervention LBR",
+    "value": "85%",
+    "context": "vs. 36% without support (non-randomized data)",
+    "source": "ASRM-PCD-069",
+    "domain": 7,
+    "category": "treatment_outcome",
+    "tags": [
+      "TLC",
+      "RPL",
+      "psychological support"
+    ]
+  },
+  {
+    "id": "KN-128",
+    "parameter": "Bromocriptine LBR in hyperprolactinemia RPL",
+    "value": "85.7%",
+    "context": "vs. 52.4% untreated (N=64)",
+    "source": "ASRM-PCD-069",
+    "domain": 7,
+    "category": "treatment_outcome",
+    "tags": [
+      "bromocriptine",
+      "hyperprolactinemia",
+      "RPL"
+    ]
+  },
+  {
+    "id": "KN-129",
+    "parameter": "PGT-A time to pregnancy in RPL",
+    "value": "6.5 months",
+    "context": "vs. 3.0 months with expectant management",
+    "source": "ASRM-PCD-008",
+    "domain": 7,
+    "category": "treatment_outcome",
+    "tags": [
+      "PGT-A",
+      "RPL",
+      "time to pregnancy"
+    ]
+  },
+  {
+    "id": "KN-130",
+    "parameter": "Miscarriage rate age >40",
+    "value": "~50%",
+    "context": "Age-related aneuploidy driving high loss rates",
+    "source": "ASRM-PCD-069",
+    "domain": 7,
+    "category": "complication_rate",
+    "tags": [
+      "miscarriage",
+      "age",
+      "aneuploidy"
+    ]
+  },
+  {
+    "id": "KN-131",
+    "parameter": "PGT-A SART adoption rate",
+    "value": "44% of IVF cycles (2019)",
+    "context": "Up from 14% in 2014; rapid increase",
+    "source": "ASRM-PCD-008",
+    "domain": 8,
+    "category": "prevalence",
+    "tags": [
+      "PGT-A",
+      "adoption",
+      "SART"
+    ]
+  },
+  {
+    "id": "KN-132",
+    "parameter": "Day 7 euploidy rate",
+    "value": "40.5%",
+    "context": "vs. 54.7% on Day 5; Day 7 has reduced outcomes",
+    "source": "ASRM-PCD-008",
+    "domain": 8,
+    "category": "laboratory_standard",
+    "tags": [
+      "Day 7",
+      "euploidy",
+      "biopsy timing"
+    ]
+  },
+  {
+    "id": "KN-133",
+    "parameter": "Mosaic embryo result rate",
+    "value": "2% to >20%",
+    "context": "Varies significantly by laboratory",
+    "source": "ASRM-PCD-019",
+    "domain": 8,
+    "category": "laboratory_standard",
+    "tags": [
+      "mosaicism",
+      "PGT-A",
+      "variability"
+    ]
+  },
+  {
+    "id": "KN-134",
+    "parameter": "MET SAB rate vs. euploid",
+    "value": ">2x euploid",
+    "context": "Higher miscarriage risk with mosaic embryo transfer",
+    "source": "ASRM-PCD-019",
+    "domain": 8,
+    "category": "complication_rate",
+    "tags": [
+      "mosaic",
+      "SAB",
+      "miscarriage"
+    ]
+  },
+  {
+    "id": "KN-135",
+    "parameter": "NGS error rate (PGT-A)",
+    "value": "0-2.43%",
+    "context": "Current primary testing platform error range",
+    "source": "ASRM-PCD-008",
+    "domain": 8,
+    "category": "laboratory_standard",
+    "tags": [
+      "NGS",
+      "PGT-A",
+      "error rate"
+    ]
+  },
+  {
+    "id": "KN-136",
+    "parameter": "PGT-M misdiagnosis rate",
+    "value": "<1-2%",
+    "context": "With established linkage-based protocols",
+    "source": "ASRM-PCD-022",
+    "domain": 8,
+    "category": "laboratory_standard",
+    "tags": [
+      "PGT-M",
+      "misdiagnosis",
+      "accuracy"
+    ]
+  },
+  {
+    "id": "KN-137",
+    "parameter": "HLA match probability per embryo (full sibling)",
+    "value": "25%",
+    "context": "Chance of HLA match for PGT-M with HLA typing",
+    "source": "ASRM-PCD-022",
+    "domain": 8,
+    "category": "treatment_outcome",
+    "tags": [
+      "HLA",
+      "PGT-M",
+      "sibling"
+    ]
+  },
+  {
+    "id": "KN-138",
+    "parameter": "PGT-M concurrent aneuploid rate",
+    "value": "50%",
+    "context": "50% of PGT-M unaffected embryos were aneuploid (mean age 32.4)",
+    "source": "ASRM-PCD-022",
+    "domain": 8,
+    "category": "laboratory_standard",
+    "tags": [
+      "PGT-M",
+      "aneuploidy",
+      "concurrent"
+    ]
+  },
+  {
+    "id": "KN-139",
+    "parameter": "UPD imprinted chromosomes of concern in MET",
+    "value": "6, 7, 11, 14, 15, 20",
+    "context": "Chromosomes with imprinting risks for UPD after MET",
+    "source": "ASRM-PCD-019",
+    "domain": 8,
+    "category": "laboratory_standard",
+    "tags": [
+      "UPD",
+      "imprinting",
+      "mosaic"
+    ]
+  },
+  {
+    "id": "KN-140",
+    "parameter": "Sex ratio with PGT sex selection",
+    "value": "164",
+    "context": "vs. normal sex ratio of 105 males per 100 females",
+    "source": "ASRM-PCD-008",
+    "domain": 8,
+    "category": "treatment_outcome",
+    "tags": [
+      "sex selection",
+      "PGT",
+      "sex ratio"
+    ]
+  },
+  {
+    "id": "KN-141",
+    "parameter": "Oocyte cryo LBR (oncofertility)",
+    "value": "35%",
+    "context": "In 80 patients who returned to use vitrified oocytes",
+    "source": "ASRM-PCD-001",
+    "domain": 9,
+    "category": "treatment_outcome",
+    "tags": [
+      "oocyte cryopreservation",
+      "oncofertility",
+      "LBR"
+    ]
+  },
+  {
+    "id": "KN-142",
+    "parameter": "Ovarian tissue transplant LBR",
+    "value": "28%",
+    "context": "2022 systematic review; >=189 live births worldwide",
+    "source": "ASRM-PCD-001",
+    "domain": 9,
+    "category": "treatment_outcome",
+    "tags": [
+      "ovarian tissue",
+      "transplant",
+      "LBR"
+    ]
+  },
+  {
+    "id": "KN-143",
+    "parameter": "Ovarian tissue transplant pregnancy rate",
+    "value": "37%",
+    "context": "69% conceived without ART after transplantation",
+    "source": "ASRM-PCD-001",
+    "domain": 9,
+    "category": "treatment_outcome",
+    "tags": [
+      "ovarian tissue",
+      "transplant",
+      "pregnancy"
+    ]
+  },
+  {
+    "id": "KN-144",
+    "parameter": "Total live births from ovarian tissue cryopreservation",
+    "value": ">=189",
+    "context": "Worldwide reported live births from OTC",
+    "source": "ASRM-PCD-001",
+    "domain": 9,
+    "category": "treatment_outcome",
+    "tags": [
+      "OTC",
+      "live births",
+      "worldwide"
+    ]
+  },
+  {
+    "id": "KN-145",
+    "parameter": "OTC conceived without ART",
+    "value": "69%",
+    "context": "Spontaneous conception rate after transplantation",
+    "source": "ASRM-PCD-001",
+    "domain": 9,
+    "category": "treatment_outcome",
+    "tags": [
+      "OTC",
+      "spontaneous conception"
+    ]
+  },
+  {
+    "id": "KN-146",
+    "parameter": "Ovarian function resumption after OTC",
+    "value": ">70% at mean 19 weeks",
+    "context": "Average duration of function 2.5 years",
+    "source": "ASRM-PCD-001",
+    "domain": 9,
+    "category": "treatment_outcome",
+    "tags": [
+      "OTC",
+      "ovarian function",
+      "duration"
+    ]
+  },
+  {
+    "id": "KN-147",
+    "parameter": "Radiation dose: adult ovarian failure",
+    "value": ">6 Gy",
+    "context": "Damage begins at ~2 Gy to pelvis",
+    "source": "ASRM-PCD-001",
+    "domain": 9,
+    "category": "radiation_dose",
+    "tags": [
+      "radiation",
+      "ovarian failure",
+      "adult"
+    ]
+  },
+  {
+    "id": "KN-148",
+    "parameter": "Radiation dose: prepubertal ovarian failure",
+    "value": ">20 Gy",
+    "context": "Prepubertal ovary more resistant than adult",
+    "source": "ASRM-PCD-001",
+    "domain": 9,
+    "category": "radiation_dose",
+    "tags": [
+      "radiation",
+      "ovarian failure",
+      "prepubertal"
+    ]
+  },
+  {
+    "id": "KN-149",
+    "parameter": "Radiation dose: spermatogenesis damage",
+    "value": ">0.1 Gy",
+    "context": "Very radiosensitive; recovery possible at lower doses",
+    "source": "ASRM-PCD-001",
+    "domain": 9,
+    "category": "radiation_dose",
+    "tags": [
+      "radiation",
+      "spermatogenesis",
+      "male"
+    ]
+  },
+  {
+    "id": "KN-150",
+    "parameter": "Radiation dose: Leydig cell damage",
+    "value": ">20 Gy",
+    "context": "More resistant than germ cells",
+    "source": "ASRM-PCD-001",
+    "domain": 9,
+    "category": "radiation_dose",
+    "tags": [
+      "radiation",
+      "Leydig cells",
+      "testosterone"
+    ]
+  },
+  {
+    "id": "KN-151",
+    "parameter": "Ovarian transposition recommended distance",
+    "value": "4 cm from radiation field",
+    "context": "Minimum recommended distance from radiation field",
+    "source": "ASRM-PCD-001",
+    "domain": 9,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "ovarian transposition",
+      "radiation",
+      "surgery"
+    ]
+  },
+  {
+    "id": "KN-152",
+    "parameter": "Transposition menopause rate (age >=30)",
+    "value": "71.2%",
+    "context": "vs. 26% in age <30; age is major prognostic factor",
+    "source": "ASRM-PCD-001",
+    "domain": 9,
+    "category": "complication_rate",
+    "tags": [
+      "transposition",
+      "menopause",
+      "age"
+    ]
+  },
+  {
+    "id": "KN-153",
+    "parameter": "GnRHa delay post-trigger",
+    "value": "7-14 days",
+    "context": "Delay depot GnRHa after retrieval trigger to avoid OHSS",
+    "source": "ASRM-PCD-001",
+    "domain": 9,
+    "category": "dosing",
+    "tags": [
+      "GnRHa",
+      "timing",
+      "OHSS"
+    ]
+  },
+  {
+    "id": "KN-154",
+    "parameter": "AMH plateau post-chemotherapy",
+    "value": "2-3 years",
+    "context": "Peak oocyte yield at AMH plateau after treatment",
+    "source": "ASRM-PCD-001",
+    "domain": 9,
+    "category": "screening_interval",
+    "tags": [
+      "AMH",
+      "chemotherapy",
+      "recovery"
+    ]
+  },
+  {
+    "id": "KN-155",
+    "parameter": "Sperm banking rate pre-chemotherapy",
+    "value": "20-50%",
+    "context": "Inadequately low; standard of care counseling needed",
+    "source": "ASRM-PCD-001",
+    "domain": 9,
+    "category": "prevalence",
+    "tags": [
+      "sperm banking",
+      "chemotherapy",
+      "utilization"
+    ]
+  },
+  {
+    "id": "KN-156",
+    "parameter": "Vitrification embryo survival rate",
+    "value": "~100%",
+    "context": "Modern vitrification systems; standard of care",
+    "source": "ASRM-PCD-042",
+    "domain": 9,
+    "category": "laboratory_standard",
+    "tags": [
+      "vitrification",
+      "embryo",
+      "survival"
+    ]
+  },
+  {
+    "id": "KN-157",
+    "parameter": "Vitrification cooling rate",
+    "value": ">-10,000 deg C/min",
+    "context": "Room temperature to -196 degrees C in <2 seconds",
+    "source": "ASRM-PCD-042",
+    "domain": 9,
+    "category": "laboratory_standard",
+    "tags": [
+      "vitrification",
+      "cooling rate",
+      "cryopreservation"
+    ]
+  },
+  {
+    "id": "KN-158",
+    "parameter": "BRCA1 RRSO timing",
+    "value": "Ages 35-40",
+    "context": "Risk-reducing salpingo-oophorectomy after childbearing",
+    "source": "ASRM-PCD-052",
+    "domain": 9,
+    "category": "screening_interval",
+    "tags": [
+      "BRCA1",
+      "RRSO",
+      "timing"
+    ]
+  },
+  {
+    "id": "KN-159",
+    "parameter": "BRCA2 RRSO timing",
+    "value": "Ages 40-45",
+    "context": "Risk-reducing salpingo-oophorectomy after childbearing",
+    "source": "ASRM-PCD-052",
+    "domain": 9,
+    "category": "screening_interval",
+    "tags": [
+      "BRCA2",
+      "RRSO",
+      "timing"
+    ]
+  },
+  {
+    "id": "KN-160",
+    "parameter": "RRSO ovarian cancer risk reduction",
+    "value": "70-85%",
+    "context": "Standard of care for BRCA carriers",
+    "source": "ASRM-PCD-052",
+    "domain": 9,
+    "category": "treatment_outcome",
+    "tags": [
+      "RRSO",
+      "ovarian cancer",
+      "risk reduction"
+    ]
+  },
+  {
+    "id": "KN-161",
+    "parameter": "PGT-M BRCA-negative embryo rate",
+    "value": "40.8%",
+    "context": "Of 720 embryos tested for BRCA mutations",
+    "source": "ASRM-PCD-052",
+    "domain": 9,
+    "category": "treatment_outcome",
+    "tags": [
+      "PGT-M",
+      "BRCA",
+      "embryo selection"
+    ]
+  },
+  {
+    "id": "KN-162",
+    "parameter": "Oocytes needed <35 for ~70% LB chance",
+    "value": "15-20",
+    "context": "Number of oocytes for planned cryopreservation counseling",
+    "source": "ASRM-PCD-034",
+    "domain": 9,
+    "category": "treatment_outcome",
+    "tags": [
+      "oocyte banking",
+      "counseling",
+      "age"
+    ]
+  },
+  {
+    "id": "KN-163",
+    "parameter": "Oocytes needed 38-40 for ~70% LB chance",
+    "value": "25-30+",
+    "context": "More oocytes needed with advancing age at freeze",
+    "source": "ASRM-PCD-034",
+    "domain": 9,
+    "category": "treatment_outcome",
+    "tags": [
+      "oocyte banking",
+      "counseling",
+      "age"
+    ]
+  },
+  {
+    "id": "KN-164",
+    "parameter": "Septate uterus diagnostic criterion",
+    "value": "Septum >1 cm from bicornual line + angle <90 degrees",
+    "context": "Key differentiating criterion from other anomalies",
+    "source": "ASRM-PCD-030",
+    "domain": 10,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "septate uterus",
+      "diagnosis",
+      "MAC 2021"
+    ]
+  },
+  {
+    "id": "KN-165",
+    "parameter": "Renal anomaly rate in Mullerian agenesis",
+    "value": "~40%",
+    "context": "Screen all patients with Mullerian anomalies",
+    "source": "ASRM-PCD-030",
+    "domain": 10,
+    "category": "prevalence",
+    "tags": [
+      "Mullerian agenesis",
+      "renal",
+      "screening"
+    ]
+  },
+  {
+    "id": "KN-166",
+    "parameter": "Renal anomaly rate in unilateral obstruction",
+    "value": "Up to 95%",
+    "context": "Ipsilateral renal agenesis with obstructed anomalies",
+    "source": "ASRM-PCD-030",
+    "domain": 10,
+    "category": "prevalence",
+    "tags": [
+      "unilateral obstruction",
+      "renal",
+      "agenesis"
+    ]
+  },
+  {
+    "id": "KN-167",
+    "parameter": "Tubal disease proportion of female factor infertility",
+    "value": "25-35%",
+    "context": "Most from salpingitis-related damage",
+    "source": "ASRM-PCD-039",
+    "domain": 10,
+    "category": "prevalence",
+    "tags": [
+      "tubal factor",
+      "infertility",
+      "prevalence"
+    ]
+  },
+  {
+    "id": "KN-168",
+    "parameter": "Tubal cannulation ectopic rate",
+    "value": "4% (3-5%)",
+    "context": "Acceptable ectopic risk with proximal cannulation",
+    "source": "ASRM-PCD-039",
+    "domain": 10,
+    "category": "complication_rate",
+    "tags": [
+      "tubal cannulation",
+      "ectopic",
+      "complication"
+    ]
+  },
+  {
+    "id": "KN-169",
+    "parameter": "Reocclusion rate after tubal cannulation",
+    "value": "~1/3 of tubes",
+    "context": "Expect recurrence after cannulation",
+    "source": "ASRM-PCD-039",
+    "domain": 10,
+    "category": "complication_rate",
+    "tags": [
+      "tubal cannulation",
+      "reocclusion",
+      "prognosis"
+    ]
+  },
+  {
+    "id": "KN-170",
+    "parameter": "Mild hydrosalpinx IUP rate (surgery)",
+    "value": "58-77%",
+    "context": "Good prognosis for mild disease with surgical repair",
+    "source": "ASRM-PCD-039",
+    "domain": 10,
+    "category": "treatment_outcome",
+    "tags": [
+      "hydrosalpinx",
+      "surgery",
+      "mild"
+    ]
+  },
+  {
+    "id": "KN-171",
+    "parameter": "Severe hydrosalpinx IUP rate",
+    "value": "0-22%",
+    "context": "Poor prognosis; consider IVF instead of surgery",
+    "source": "ASRM-PCD-039",
+    "domain": 10,
+    "category": "treatment_outcome",
+    "tags": [
+      "hydrosalpinx",
+      "severe",
+      "prognosis"
+    ]
+  },
+  {
+    "id": "KN-172",
+    "parameter": "Hydrosalpinx IVF rate reduction",
+    "value": "~50%",
+    "context": "Reduction in pregnancy/implantation/delivery with hydrosalpinx",
+    "source": "ASRM-PCD-039",
+    "domain": 10,
+    "category": "risk_factor",
+    "tags": [
+      "hydrosalpinx",
+      "IVF",
+      "adverse effect"
+    ]
+  },
+  {
+    "id": "KN-173",
+    "parameter": "Tube diameter good prognosis threshold",
+    "value": "<3 cm",
+    "context": "For distal tubal repair; larger = worse prognosis",
+    "source": "ASRM-PCD-039",
+    "domain": 10,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "hydrosalpinx",
+      "diameter",
+      "prognosis"
+    ]
+  },
+  {
+    "id": "KN-174",
+    "parameter": "Sterilization reversal pregnancy rate",
+    "value": "65-68% (pooled)",
+    "context": "Microsurgical technique; 88% for age <30",
+    "source": "ASRM-PCD-039",
+    "domain": 10,
+    "category": "treatment_outcome",
+    "tags": [
+      "sterilization reversal",
+      "pregnancy rate",
+      "microsurgery"
+    ]
+  },
+  {
+    "id": "KN-175",
+    "parameter": "Reversal vs. IVF pregnancy rate age <37",
+    "value": "72% vs. 52%",
+    "context": "Anastomosis superior to IVF in younger patients",
+    "source": "ASRM-PCD-039",
+    "domain": 10,
+    "category": "treatment_outcome",
+    "tags": [
+      "reversal",
+      "IVF",
+      "comparison"
+    ]
+  },
+  {
+    "id": "KN-176",
+    "parameter": "Hysteroscopic myomectomy CPR (submucosal)",
+    "value": "43.3% vs. 27.2% controls",
+    "context": "Clinical pregnancy rate for submucosal fibroids",
+    "source": "ASRM-PCD-061",
+    "domain": 10,
+    "category": "treatment_outcome",
+    "tags": [
+      "myomectomy",
+      "hysteroscopic",
+      "submucosal"
+    ]
+  },
+  {
+    "id": "KN-177",
+    "parameter": "Laparoscopic myomectomy LBR",
+    "value": "42%",
+    "context": "vs. 11% with myomas but no surgery",
+    "source": "ASRM-PCD-061",
+    "domain": 10,
+    "category": "treatment_outcome",
+    "tags": [
+      "myomectomy",
+      "laparoscopic",
+      "LBR"
+    ]
+  },
+  {
+    "id": "KN-178",
+    "parameter": "Post-laparotomy adhesion rate",
+    "value": "Up to 94%",
+    "context": "Adhesions nearly universal after laparotomy",
+    "source": "ASRM-PCD-053",
+    "domain": 10,
+    "category": "complication_rate",
+    "tags": [
+      "adhesions",
+      "laparotomy",
+      "complication"
+    ]
+  },
+  {
+    "id": "KN-179",
+    "parameter": "Open myomectomy adhesion rate",
+    "value": ">90%",
+    "context": "Very high adhesion rate after open myomectomy",
+    "source": "ASRM-PCD-053",
+    "domain": 10,
+    "category": "complication_rate",
+    "tags": [
+      "adhesions",
+      "myomectomy",
+      "open"
+    ]
+  },
+  {
+    "id": "KN-180",
+    "parameter": "Laparoscopic myomectomy adhesion rate",
+    "value": ">=70%",
+    "context": "Still high despite minimally invasive approach",
+    "source": "ASRM-PCD-053",
+    "domain": 10,
+    "category": "complication_rate",
+    "tags": [
+      "adhesions",
+      "myomectomy",
+      "laparoscopic"
+    ]
+  },
+  {
+    "id": "KN-181",
+    "parameter": "Interceed adhesion reduction",
+    "value": "50-60%",
+    "context": "Requires complete hemostasis for effectiveness",
+    "source": "ASRM-PCD-053",
+    "domain": 10,
+    "category": "treatment_outcome",
+    "tags": [
+      "Interceed",
+      "adhesion barrier",
+      "prevention"
+    ]
+  },
+  {
+    "id": "KN-182",
+    "parameter": "SBO from adhesions",
+    "value": "74% of cases",
+    "context": "Adhesions are most common cause of small bowel obstruction",
+    "source": "ASRM-PCD-053",
+    "domain": 10,
+    "category": "complication_rate",
+    "tags": [
+      "adhesions",
+      "SBO",
+      "bowel obstruction"
+    ]
+  },
+  {
+    "id": "KN-183",
+    "parameter": "Uterine factor infertility prevalence",
+    "value": "1-5%",
+    "context": "Of reproductive-age infertile women",
+    "source": "ASRM-PCD-057",
+    "domain": 10,
+    "category": "prevalence",
+    "tags": [
+      "UFI",
+      "uterine factor",
+      "prevalence"
+    ]
+  },
+  {
+    "id": "KN-184",
+    "parameter": "Uterus transplant mean gestational age",
+    "value": "35 weeks 1 day",
+    "context": "Preterm but viable; Cesarean delivery required",
+    "source": "ASRM-PCD-057",
+    "domain": 10,
+    "category": "treatment_outcome",
+    "tags": [
+      "uterus transplant",
+      "gestational age",
+      "prognosis"
+    ]
+  },
+  {
+    "id": "KN-185",
+    "parameter": "Uterus transplant recipient BMI max",
+    "value": "<=30 kg/m2",
+    "context": "Exclusion criterion for transplant candidacy",
+    "source": "ASRM-PCD-057",
+    "domain": 10,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "uterus transplant",
+      "BMI",
+      "eligibility"
+    ]
+  },
+  {
+    "id": "KN-186",
+    "parameter": "Uterus transplant recipient age max",
+    "value": "45 years",
+    "context": "Upper age limit for transplant candidacy",
+    "source": "ASRM-PCD-057",
+    "domain": 10,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "uterus transplant",
+      "age",
+      "eligibility"
+    ]
+  },
+  {
+    "id": "KN-187",
+    "parameter": "Max oocyte donation cycles",
+    "value": "6",
+    "context": "Cumulative ovarian stimulation risk limitation",
+    "source": "ASRM-PCD-049",
+    "domain": 11,
+    "category": "laboratory_standard",
+    "tags": [
+      "oocyte donation",
+      "cycle limit",
+      "safety"
+    ]
+  },
+  {
+    "id": "KN-188",
+    "parameter": "Max sperm donor births per 800,000 population",
+    "value": "25",
+    "context": "Consanguinity risk limitation for sperm donors",
+    "source": "ASRM-PCD-005",
+    "domain": 11,
+    "category": "laboratory_standard",
+    "tags": [
+      "sperm donation",
+      "birth limit",
+      "consanguinity"
+    ]
+  },
+  {
+    "id": "KN-189",
+    "parameter": "Sperm quarantine (nondirected donor)",
+    "value": "6 months",
+    "context": "With repeat infectious disease testing",
+    "source": "ASRM-PCD-005",
+    "domain": 11,
+    "category": "screening_interval",
+    "tags": [
+      "sperm donor",
+      "quarantine",
+      "testing"
+    ]
+  },
+  {
+    "id": "KN-190",
+    "parameter": "Preferred oocyte donor age range",
+    "value": "21-34 years",
+    "context": ">34 must disclose cytogenetic risks to recipient",
+    "source": "ASRM-PCD-005",
+    "domain": 11,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "oocyte donor",
+      "age",
+      "eligibility"
+    ]
+  },
+  {
+    "id": "KN-191",
+    "parameter": "Preferred gestational carrier age range",
+    "value": "21-45 years",
+    "context": ">45 with informed consent about increased risks",
+    "source": "ASRM-PCD-024",
+    "domain": 11,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "gestational carrier",
+      "age",
+      "eligibility"
+    ]
+  },
+  {
+    "id": "KN-192",
+    "parameter": "Max GC cesarean deliveries",
+    "value": "3",
+    "context": "Maximum prior cesarean sections for GC eligibility",
+    "source": "ASRM-PCD-024",
+    "domain": 11,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "gestational carrier",
+      "cesarean",
+      "limit"
+    ]
+  },
+  {
+    "id": "KN-193",
+    "parameter": "Max GC total deliveries",
+    "value": "5",
+    "context": "Maximum total prior deliveries for GC eligibility",
+    "source": "ASRM-PCD-024",
+    "domain": 11,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "gestational carrier",
+      "deliveries",
+      "limit"
+    ]
+  },
+  {
+    "id": "KN-194",
+    "parameter": "FDA donor record retention",
+    "value": "10 years minimum",
+    "context": "ASRM recommends permanent records",
+    "source": "ASRM-PCD-005",
+    "domain": 11,
+    "category": "laboratory_standard",
+    "tags": [
+      "donor records",
+      "FDA",
+      "retention"
+    ]
+  },
+  {
+    "id": "KN-195",
+    "parameter": "Sperm donor testing timing",
+    "value": "Within 7 days of production",
+    "context": "FDA-required infectious disease testing window",
+    "source": "ASRM-PCD-005",
+    "domain": 11,
+    "category": "screening_interval",
+    "tags": [
+      "sperm donor",
+      "testing",
+      "timing"
+    ]
+  },
+  {
+    "id": "KN-196",
+    "parameter": "Oocyte donor testing timing",
+    "value": "30 days before or 7 days after acquisition",
+    "context": "FDA-required infectious disease testing window",
+    "source": "ASRM-PCD-005",
+    "domain": 11,
+    "category": "screening_interval",
+    "tags": [
+      "oocyte donor",
+      "testing",
+      "timing"
+    ]
+  },
+  {
+    "id": "KN-197",
+    "parameter": "Per-cycle severe OHSS rate in oocyte donors",
+    "value": "1-2%",
+    "context": "Cumulative risk 8-13% over 6 donation cycles",
+    "source": "ASRM-PCD-049",
+    "domain": 11,
+    "category": "complication_rate",
+    "tags": [
+      "oocyte donation",
+      "OHSS",
+      "complication"
+    ]
+  },
+  {
+    "id": "KN-198",
+    "parameter": "Per-cycle acute complication rate (oocyte retrieval)",
+    "value": "<0.5%",
+    "context": "Per-cycle acute complication risk from retrieval",
+    "source": "ASRM-PCD-049",
+    "domain": 11,
+    "category": "complication_rate",
+    "tags": [
+      "oocyte retrieval",
+      "complication",
+      "acute"
+    ]
+  },
+  {
+    "id": "KN-199",
+    "parameter": "CMV newborn infection risk from seropositive donor",
+    "value": "~1%",
+    "context": "Risk of newborn CMV infection from seropositive donor sperm",
+    "source": "ASRM-PCD-005",
+    "domain": 11,
+    "category": "complication_rate",
+    "tags": [
+      "CMV",
+      "donor sperm",
+      "newborn"
+    ]
+  },
+  {
+    "id": "KN-200",
+    "parameter": "Cumulative adverse event risk (6 oocyte donation cycles)",
+    "value": "8-13%",
+    "context": "Cumulative serious adverse event risk over max cycles",
+    "source": "ASRM-PCD-049",
+    "domain": 11,
+    "category": "complication_rate",
+    "tags": [
+      "oocyte donation",
+      "cumulative risk",
+      "safety"
+    ]
+  },
+  {
+    "id": "KN-201",
+    "parameter": "OHSS early onset timing",
+    "value": "4-7 days post-hCG",
+    "context": "Usually resolves with menses; self-limiting",
+    "source": "ASRM-PCD-016",
+    "domain": 12,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "OHSS",
+      "early onset",
+      "timing"
+    ]
+  },
+  {
+    "id": "KN-202",
+    "parameter": "OHSS late onset timing",
+    "value": ">=9 days post-trigger",
+    "context": "Pregnancy-driven; more severe and prolonged",
+    "source": "ASRM-PCD-016",
+    "domain": 12,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "OHSS",
+      "late onset",
+      "timing"
+    ]
+  },
+  {
+    "id": "KN-203",
+    "parameter": "Moderate OHSS Hct threshold",
+    "value": ">41%",
+    "context": "Hematocrit threshold for moderate OHSS classification",
+    "source": "ASRM-PCD-016",
+    "domain": 12,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "OHSS",
+      "hematocrit",
+      "moderate"
+    ]
+  },
+  {
+    "id": "KN-204",
+    "parameter": "Severe OHSS Hct threshold",
+    "value": ">45%",
+    "context": "Hematocrit threshold for severe OHSS classification",
+    "source": "ASRM-PCD-016",
+    "domain": 12,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "OHSS",
+      "hematocrit",
+      "severe"
+    ]
+  },
+  {
+    "id": "KN-205",
+    "parameter": "Severe OHSS WBC threshold",
+    "value": ">25,000/mL",
+    "context": "White blood cell count threshold for severe OHSS",
+    "source": "ASRM-PCD-016",
+    "domain": 12,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "OHSS",
+      "WBC",
+      "severe"
+    ]
+  },
+  {
+    "id": "KN-206",
+    "parameter": "Severe OHSS Cr threshold",
+    "value": ">1.6 mg/dL",
+    "context": "Creatinine threshold for severe OHSS classification",
+    "source": "ASRM-PCD-016",
+    "domain": 12,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "OHSS",
+      "creatinine",
+      "severe"
+    ]
+  },
+  {
+    "id": "KN-207",
+    "parameter": "Severe OHSS Na threshold",
+    "value": "<135 mEq/L",
+    "context": "Hyponatremia threshold for severe OHSS",
+    "source": "ASRM-PCD-016",
+    "domain": 12,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "OHSS",
+      "sodium",
+      "severe"
+    ]
+  },
+  {
+    "id": "KN-208",
+    "parameter": "Severe OHSS K threshold",
+    "value": ">5 mEq/L",
+    "context": "Hyperkalemia threshold for severe OHSS",
+    "source": "ASRM-PCD-016",
+    "domain": 12,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "OHSS",
+      "potassium",
+      "severe"
+    ]
+  },
+  {
+    "id": "KN-209",
+    "parameter": "AMH high-risk threshold for OHSS",
+    "value": ">10 ng/mL",
+    "context": ">3-fold OHSS risk; 6-fold higher than controls",
+    "source": "ASRM-PCD-016",
+    "domain": 12,
+    "category": "risk_factor",
+    "tags": [
+      "AMH",
+      "OHSS",
+      "high risk"
+    ]
+  },
+  {
+    "id": "KN-210",
+    "parameter": "AFC risk threshold for OHSS",
+    "value": ">24",
+    "context": "OHSS risk 8.6% vs. 2.2% with AFC <24",
+    "source": "ASRM-PCD-016",
+    "domain": 12,
+    "category": "risk_factor",
+    "tags": [
+      "AFC",
+      "OHSS",
+      "risk"
+    ]
+  },
+  {
+    "id": "KN-211",
+    "parameter": "E2 risk threshold at trigger",
+    "value": ">3,500-5,000 pg/mL",
+    "context": "Elevated estradiol at trigger indicating OHSS risk",
+    "source": "ASRM-PCD-016",
+    "domain": 12,
+    "category": "risk_factor",
+    "tags": [
+      "estradiol",
+      "OHSS",
+      "trigger"
+    ]
+  },
+  {
+    "id": "KN-212",
+    "parameter": "Oocyte threshold (no added LBR benefit)",
+    "value": ">15",
+    "context": "Retrieving >15 oocytes adds no LBR benefit",
+    "source": "ASRM-PCD-016",
+    "domain": 12,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "oocytes",
+      "retrieval",
+      "plateau"
+    ]
+  },
+  {
+    "id": "KN-213",
+    "parameter": "Follicle count at trigger (OHSS risk)",
+    "value": ">17-19 follicles >=10-11 mm",
+    "context": "85% sensitivity, 77% specificity for OHSS",
+    "source": "ASRM-PCD-016",
+    "domain": 12,
+    "category": "risk_factor",
+    "tags": [
+      "follicles",
+      "OHSS",
+      "trigger"
+    ]
+  },
+  {
+    "id": "KN-214",
+    "parameter": "Cabergoline dosing for OHSS prevention",
+    "value": "0.25-0.5 mg/day x 8 days",
+    "context": "Starting on trigger day; no pregnancy impact",
+    "source": "ASRM-PCD-016",
+    "domain": 12,
+    "category": "dosing",
+    "tags": [
+      "cabergoline",
+      "OHSS",
+      "prevention"
+    ]
+  },
+  {
+    "id": "KN-215",
+    "parameter": "Critical weight gain threshold (OHSS)",
+    "value": ">1 kg/24 hours",
+    "context": "Critical OHSS classification criterion",
+    "source": "ASRM-PCD-016",
+    "domain": 12,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "OHSS",
+      "weight gain",
+      "critical"
+    ]
+  },
+  {
+    "id": "KN-216",
+    "parameter": "OHSS risk in Black patients (any OHSS)",
+    "value": "OR 1.88",
+    "context": "Severe OHSS OR 2.93 vs. white patients",
+    "source": "ASRM-PCD-016",
+    "domain": 12,
+    "category": "risk_factor",
+    "tags": [
+      "OHSS",
+      "race",
+      "disparity"
+    ]
+  },
+  {
+    "id": "KN-217",
+    "parameter": "Primary amenorrhea evaluation age (normal development)",
+    "value": "Age 15",
+    "context": "Or age 13 if no breast development (thelarche)",
+    "source": "ASRM-PCD-012",
+    "domain": 13,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "amenorrhea",
+      "primary",
+      "evaluation"
+    ]
+  },
+  {
+    "id": "KN-218",
+    "parameter": "Secondary amenorrhea definition (regular cycles)",
+    "value": ">3 months absent menses",
+    "context": "Or >6 months with previously irregular cycles",
+    "source": "ASRM-PCD-012",
+    "domain": 13,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "amenorrhea",
+      "secondary",
+      "definition"
+    ]
+  },
+  {
+    "id": "KN-219",
+    "parameter": "Amenorrhea prevalence",
+    "value": "3-4%",
+    "context": "Excluding pregnancy, lactation, and menopause",
+    "source": "ASRM-PCD-012",
+    "domain": 13,
+    "category": "prevalence",
+    "tags": [
+      "amenorrhea",
+      "prevalence"
+    ]
+  },
+  {
+    "id": "KN-220",
+    "parameter": "1st trimester TSH adjustment",
+    "value": "Reduce by 0.5 mIU/L",
+    "context": "hCG effect lowers TSH upper limit in first trimester",
+    "source": "ASRM-PCD-014",
+    "domain": 13,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "TSH",
+      "pregnancy",
+      "first trimester"
+    ]
+  },
+  {
+    "id": "KN-221",
+    "parameter": "Levothyroxine dose increase in pregnancy",
+    "value": "30-60%",
+    "context": "Increase in first trimester for existing hypothyroidism",
+    "source": "ASRM-PCD-014",
+    "domain": 13,
+    "category": "dosing",
+    "tags": [
+      "levothyroxine",
+      "pregnancy",
+      "dose adjustment"
+    ]
+  },
+  {
+    "id": "KN-222",
+    "parameter": "Normal prolactin level",
+    "value": "<15-20 ng/mL",
+    "context": "Upper limit of normal for serum prolactin",
+    "source": "ASRM-PCD-012",
+    "domain": 13,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "prolactin",
+      "normal",
+      "laboratory"
+    ]
+  },
+  {
+    "id": "KN-223",
+    "parameter": "Macroprolactin prevalence in hyperprolactinemia",
+    "value": "20%",
+    "context": "Biologically inactive; PEG pretreatment to confirm",
+    "source": "ASRM-PCD-012",
+    "domain": 13,
+    "category": "prevalence",
+    "tags": [
+      "macroprolactin",
+      "hyperprolactinemia"
+    ]
+  },
+  {
+    "id": "KN-224",
+    "parameter": "CAIS incidence",
+    "value": "1 in 60,000",
+    "context": "Complete androgen insensitivity syndrome",
+    "source": "ASRM-PCD-012",
+    "domain": 13,
+    "category": "prevalence",
+    "tags": [
+      "CAIS",
+      "incidence",
+      "DSD"
+    ]
+  },
+  {
+    "id": "KN-225",
+    "parameter": "CAIS malignancy risk",
+    "value": "14-22%",
+    "context": "Gonadal malignancy; gonadectomy after breast development",
+    "source": "ASRM-PCD-012",
+    "domain": 13,
+    "category": "risk_factor",
+    "tags": [
+      "CAIS",
+      "malignancy",
+      "gonadectomy"
+    ]
+  },
+  {
+    "id": "KN-226",
+    "parameter": "Imperforate hymen incidence",
+    "value": "1 in 1,000",
+    "context": "Outflow tract cause of primary amenorrhea",
+    "source": "ASRM-PCD-012",
+    "domain": 13,
+    "category": "prevalence",
+    "tags": [
+      "imperforate hymen",
+      "incidence",
+      "outflow"
+    ]
+  },
+  {
+    "id": "KN-227",
+    "parameter": "Transverse vaginal septum incidence",
+    "value": "1 in 80,000",
+    "context": "Rare cause of primary amenorrhea",
+    "source": "ASRM-PCD-012",
+    "domain": 13,
+    "category": "prevalence",
+    "tags": [
+      "vaginal septum",
+      "incidence"
+    ]
+  },
+  {
+    "id": "KN-228",
+    "parameter": "Mullerian agenesis (% of primary amenorrhea)",
+    "value": "15%",
+    "context": "Associated with renal anomalies",
+    "source": "ASRM-PCD-012",
+    "domain": 13,
+    "category": "prevalence",
+    "tags": [
+      "Mullerian agenesis",
+      "primary amenorrhea"
+    ]
+  },
+  {
+    "id": "KN-229",
+    "parameter": "Y chromosome gonadal tumor risk",
+    "value": "<=25%",
+    "context": "Remove at diagnosis; do not delay gonadectomy",
+    "source": "ASRM-PCD-012",
+    "domain": 13,
+    "category": "risk_factor",
+    "tags": [
+      "Y chromosome",
+      "gonadal tumor",
+      "gonadectomy"
+    ]
+  },
+  {
+    "id": "KN-230",
+    "parameter": "BMI threshold for anovulatory infertility risk",
+    "value": ">=32 kg/m2 (RR 2.7)",
+    "context": "Obesity-associated anovulatory infertility",
+    "source": "ASRM-PCD-032",
+    "domain": 13,
+    "category": "risk_factor",
+    "tags": [
+      "BMI",
+      "obesity",
+      "anovulation"
+    ]
+  },
+  {
+    "id": "KN-231",
+    "parameter": "Euploid miscarriage rate (BMI >40)",
+    "value": "46-58%",
+    "context": "High loss rate even with chromosomally normal embryos",
+    "source": "ASRM-PCD-032",
+    "domain": 13,
+    "category": "complication_rate",
+    "tags": [
+      "obesity",
+      "miscarriage",
+      "euploid"
+    ]
+  },
+  {
+    "id": "KN-232",
+    "parameter": "Post-bariatric pregnancy deferral",
+    "value": "12-18 months",
+    "context": "Recommended waiting period after bariatric surgery",
+    "source": "ASRM-PCD-032",
+    "domain": 13,
+    "category": "screening_interval",
+    "tags": [
+      "bariatric",
+      "pregnancy",
+      "deferral"
+    ]
+  },
+  {
+    "id": "KN-233",
+    "parameter": "VTE rate baseline (no hormones)",
+    "value": "1-5 per 10,000 woman-years",
+    "context": "Background VTE risk without hormonal exposure",
+    "source": "ASRM-PCD-064",
+    "domain": 13,
+    "category": "prevalence",
+    "tags": [
+      "VTE",
+      "baseline",
+      "no hormones"
+    ]
+  },
+  {
+    "id": "KN-234",
+    "parameter": "VTE rate on CHC",
+    "value": "3-15 per 10,000 woman-years",
+    "context": "Combined hormonal contraception VTE risk",
+    "source": "ASRM-PCD-064",
+    "domain": 13,
+    "category": "complication_rate",
+    "tags": [
+      "VTE",
+      "CHC",
+      "contraception"
+    ]
+  },
+  {
+    "id": "KN-235",
+    "parameter": "VTE rate postpartum",
+    "value": "40-65 per 10,000 woman-years",
+    "context": "Highest VTE risk period in reproductive life",
+    "source": "ASRM-PCD-064",
+    "domain": 13,
+    "category": "complication_rate",
+    "tags": [
+      "VTE",
+      "postpartum",
+      "risk"
+    ]
+  },
+  {
+    "id": "KN-236",
+    "parameter": "Factor V Leiden + OC relative risk for VTE",
+    "value": "64.7",
+    "context": "Extremely high synergistic VTE risk",
+    "source": "ASRM-PCD-064",
+    "domain": 13,
+    "category": "risk_factor",
+    "tags": [
+      "Factor V Leiden",
+      "OC",
+      "VTE"
+    ]
+  },
+  {
+    "id": "KN-237",
+    "parameter": "Folic acid (standard preconception)",
+    "value": "400 mcg/day",
+    "context": "Daily folic acid for all women planning pregnancy",
+    "source": "ASRM-PCD-055",
+    "domain": 13,
+    "category": "dosing",
+    "tags": [
+      "folic acid",
+      "preconception",
+      "prevention"
+    ]
+  },
+  {
+    "id": "KN-238",
+    "parameter": "Folic acid (high-risk NTD)",
+    "value": "4 mg/day",
+    "context": "For women with prior NTD-affected pregnancy",
+    "source": "ASRM-PCD-055",
+    "domain": 13,
+    "category": "dosing",
+    "tags": [
+      "folic acid",
+      "NTD",
+      "high risk"
+    ]
+  },
+  {
+    "id": "KN-239",
+    "parameter": "Caffeine safe threshold in pregnancy",
+    "value": "<200 mg/day",
+    "context": "Recommended maximum daily caffeine intake",
+    "source": "ASRM-PCD-055",
+    "domain": 13,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "caffeine",
+      "pregnancy",
+      "safety"
+    ]
+  },
+  {
+    "id": "KN-240",
+    "parameter": "HbA1C preconception target",
+    "value": "<6.5%",
+    "context": "Target glycemic control before conception",
+    "source": "ASRM-PCD-055",
+    "domain": 13,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "HbA1c",
+      "diabetes",
+      "preconception"
+    ]
+  },
+  {
+    "id": "KN-241",
+    "parameter": "AMH/AFC suppression on OCP",
+    "value": "~30%",
+    "context": "Hormonal contraceptives suppress ovarian reserve markers",
+    "source": "ASRM-PCD-009",
+    "domain": 13,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "AMH",
+      "AFC",
+      "OCP"
+    ]
+  },
+  {
+    "id": "KN-242",
+    "parameter": "WHI E+P breast cancer threshold",
+    "value": ">=5 years combined therapy",
+    "context": "Increased breast cancer risk with prolonged E+P",
+    "source": "ASRM-PCD-071",
+    "domain": 13,
+    "category": "risk_factor",
+    "tags": [
+      "HRT",
+      "breast cancer",
+      "WHI"
+    ]
+  },
+  {
+    "id": "KN-243",
+    "parameter": "WHI E-alone breast cancer at 7 years",
+    "value": "No increase",
+    "context": "Estrogen alone did not increase breast cancer risk",
+    "source": "ASRM-PCD-071",
+    "domain": 13,
+    "category": "treatment_outcome",
+    "tags": [
+      "HRT",
+      "estrogen alone",
+      "breast cancer"
+    ]
+  },
+  {
+    "id": "KN-244",
+    "parameter": "HT timing window",
+    "value": "<10 years from menopause or age <59",
+    "context": "Greatest benefits within this timing window",
+    "source": "ASRM-PCD-071",
+    "domain": 13,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "HRT",
+      "timing",
+      "menopause"
+    ]
+  },
+  {
+    "id": "KN-245",
+    "parameter": "Early follicular E2 (normal)",
+    "value": "30-50 pg/mL",
+    "context": "Normal baseline estradiol range",
+    "source": "ASRM-PCD-012",
+    "domain": 13,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "estradiol",
+      "early follicular",
+      "normal"
+    ]
+  },
+  {
+    "id": "KN-246",
+    "parameter": "FHA estradiol level",
+    "value": "<30 pg/mL",
+    "context": "Menopausal-range estradiol in functional hypothalamic amenorrhea",
+    "source": "ASRM-PCD-012",
+    "domain": 13,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "FHA",
+      "estradiol",
+      "amenorrhea"
+    ]
+  },
+  {
+    "id": "KN-247",
+    "parameter": "Peak preovulatory E2",
+    "value": "150-300 pg/mL",
+    "context": "Expected peak estradiol before ovulation",
+    "source": "ASRM-PCD-012",
+    "domain": 13,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "estradiol",
+      "preovulatory",
+      "normal"
+    ]
+  },
+  {
+    "id": "KN-248",
+    "parameter": "Pituitary tumor prevalence in hyperprolactinemia",
+    "value": "50-60%",
+    "context": "High proportion of hyperprolactinemia from pituitary tumors",
+    "source": "ASRM-PCD-012",
+    "domain": 13,
+    "category": "prevalence",
+    "tags": [
+      "pituitary tumor",
+      "hyperprolactinemia",
+      "prevalence"
+    ]
+  },
+  {
+    "id": "KN-249",
+    "parameter": "US women obesity prevalence",
+    "value": "42%",
+    "context": "Current national prevalence of female obesity",
+    "source": "ASRM-PCD-032",
+    "domain": 13,
+    "category": "prevalence",
+    "tags": [
+      "obesity",
+      "prevalence",
+      "US"
+    ]
+  },
+  {
+    "id": "KN-250",
+    "parameter": "US severe obesity prevalence (BMI >40, women)",
+    "value": "11.5%",
+    "context": "Severe obesity (Class 3) prevalence in US women",
+    "source": "ASRM-PCD-032",
+    "domain": 13,
+    "category": "prevalence",
+    "tags": [
+      "severe obesity",
+      "prevalence",
+      "US"
+    ]
+  },
+  {
+    "id": "KN-251",
+    "parameter": "Miscarriage OR (obese)",
+    "value": "1.31",
+    "context": "Increased miscarriage risk with obesity",
+    "source": "ASRM-PCD-032",
+    "domain": 13,
+    "category": "risk_factor",
+    "tags": [
+      "obesity",
+      "miscarriage",
+      "OR"
+    ]
+  },
+  {
+    "id": "KN-252",
+    "parameter": "Recurrent miscarriage OR (obese)",
+    "value": "1.75",
+    "context": "Increased recurrent miscarriage risk with obesity",
+    "source": "ASRM-PCD-032",
+    "domain": 13,
+    "category": "risk_factor",
+    "tags": [
+      "obesity",
+      "recurrent miscarriage",
+      "OR"
+    ]
+  },
+  {
+    "id": "KN-253",
+    "parameter": "GDM RR by obesity class (Class 1/2/3)",
+    "value": "2.94/3.97/5.47",
+    "context": "Dose-response relationship between BMI and GDM risk",
+    "source": "ASRM-PCD-032",
+    "domain": 13,
+    "category": "risk_factor",
+    "tags": [
+      "GDM",
+      "obesity",
+      "dose-response"
+    ]
+  },
+  {
+    "id": "KN-254",
+    "parameter": "Post-bariatric PCOS prevalence",
+    "value": "46% pre to 7% post",
+    "context": "Dramatic reduction in PCOS prevalence after bariatric surgery",
+    "source": "ASRM-PCD-032",
+    "domain": 13,
+    "category": "treatment_outcome",
+    "tags": [
+      "bariatric",
+      "PCOS",
+      "prevalence"
+    ]
+  },
+  {
+    "id": "KN-255",
+    "parameter": "Male infertility OR (obese)",
+    "value": "1.66",
+    "context": "Increased male infertility risk with obesity",
+    "source": "ASRM-PCD-032",
+    "domain": 13,
+    "category": "risk_factor",
+    "tags": [
+      "obesity",
+      "male infertility",
+      "OR"
+    ]
+  },
+  {
+    "id": "KN-256",
+    "parameter": "Migraine + aura + CHC stroke OR",
+    "value": "3.81",
+    "context": "Contraindication for CHC in migraine with aura",
+    "source": "ASRM-PCD-009",
+    "domain": 13,
+    "category": "risk_factor",
+    "tags": [
+      "migraine",
+      "aura",
+      "CHC",
+      "stroke"
+    ]
+  },
+  {
+    "id": "KN-257",
+    "parameter": "VTE risk at <1 year OCP use",
+    "value": "OR 5.1",
+    "context": "Highest VTE risk in first year of OCP use",
+    "source": "ASRM-PCD-009",
+    "domain": 13,
+    "category": "risk_factor",
+    "tags": [
+      "VTE",
+      "OCP",
+      "new user"
+    ]
+  },
+  {
+    "id": "KN-258",
+    "parameter": "OCP cessation for accurate ORT",
+    "value": "2-3 months",
+    "context": "Waiting period for accurate ovarian reserve testing off OCP",
+    "source": "ASRM-PCD-009",
+    "domain": 13,
+    "category": "screening_interval",
+    "tags": [
+      "OCP",
+      "ORT",
+      "timing"
+    ]
+  },
+  {
+    "id": "KN-259",
+    "parameter": "AFC recovery post-OCP plateau",
+    "value": "6 months",
+    "context": "AFC takes longer than AMH to recover after OCP cessation",
+    "source": "ASRM-PCD-009",
+    "domain": 13,
+    "category": "screening_interval",
+    "tags": [
+      "AFC",
+      "OCP",
+      "recovery"
+    ]
+  },
+  {
+    "id": "KN-260",
+    "parameter": "Interpregnancy interval (minimum)",
+    "value": ">6 months",
+    "context": "Minimum recommended interpregnancy interval",
+    "source": "ASRM-PCD-055",
+    "domain": 13,
+    "category": "screening_interval",
+    "tags": [
+      "interpregnancy",
+      "interval",
+      "minimum"
+    ]
+  },
+  {
+    "id": "KN-261",
+    "parameter": "Interpregnancy interval (recommended)",
+    "value": ">18 months",
+    "context": "Optimal interpregnancy interval recommendation",
+    "source": "ASRM-PCD-055",
+    "domain": 13,
+    "category": "screening_interval",
+    "tags": [
+      "interpregnancy",
+      "interval",
+      "optimal"
+    ]
+  },
+  {
+    "id": "KN-262",
+    "parameter": "Exercise recommendation (preconception)",
+    "value": ">=150 min moderate/week",
+    "context": "Preconception physical activity recommendation",
+    "source": "ASRM-PCD-055",
+    "domain": 13,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "exercise",
+      "preconception",
+      "lifestyle"
+    ]
+  },
+  {
+    "id": "KN-263",
+    "parameter": "Transgender women sperm concentration on hormones",
+    "value": "2.4 million/mL",
+    "context": "Mean sperm concentration maintained on feminizing hormones",
+    "source": "ASRM-EC-029",
+    "domain": 13,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "transgender",
+      "sperm",
+      "hormones"
+    ]
+  },
+  {
+    "id": "KN-264",
+    "parameter": "Very poor prognosis threshold",
+    "value": "<5% LBR/cycle",
+    "context": "May offer with counseling; ethical to continue with consent",
+    "source": "ASRM-EC-007",
+    "domain": 14,
+    "category": "ethics_threshold",
+    "tags": [
+      "futility",
+      "poor prognosis",
+      "ethics"
+    ]
+  },
+  {
+    "id": "KN-265",
+    "parameter": "Futile treatment threshold",
+    "value": "<1% or ~0%",
+    "context": "May ethically decline to provide treatment",
+    "source": "ASRM-EC-007",
+    "domain": 14,
+    "category": "ethics_threshold",
+    "tags": [
+      "futility",
+      "threshold",
+      "ethics"
+    ]
+  },
+  {
+    "id": "KN-266",
+    "parameter": "Posthumous sperm retrieval window",
+    "value": "24-36 hours (ideally <12-24 h)",
+    "context": "Time-critical window after death for sperm retrieval",
+    "source": "ASRM-EC-023",
+    "domain": 14,
+    "category": "ethics_threshold",
+    "tags": [
+      "posthumous",
+      "sperm retrieval",
+      "timing"
+    ]
+  },
+  {
+    "id": "KN-267",
+    "parameter": "US ART needs met",
+    "value": "24%",
+    "context": "Only a quarter of ART needs in the US are met",
+    "source": "ASRM-EC-026",
+    "domain": 14,
+    "category": "prevalence",
+    "tags": [
+      "access",
+      "ART",
+      "disparity"
+    ]
+  },
+  {
+    "id": "KN-268",
+    "parameter": "Median IVF cost per cycle",
+    "value": "$19,200",
+    "context": "Including medications; major access barrier",
+    "source": "ASRM-EC-026",
+    "domain": 14,
+    "category": "ethics_threshold",
+    "tags": [
+      "IVF cost",
+      "access",
+      "disparity"
+    ]
+  },
+  {
+    "id": "KN-269",
+    "parameter": "States with comprehensive IVF mandates",
+    "value": "9",
+    "context": "CT, DE, IL, MD, MA, NJ, NH, NY, RI",
+    "source": "ASRM-EC-026",
+    "domain": 14,
+    "category": "ethics_threshold",
+    "tags": [
+      "insurance mandate",
+      "IVF",
+      "states"
+    ]
+  },
+  {
+    "id": "KN-270",
+    "parameter": "Insurance mandate effect on ART utilization",
+    "value": "~3-fold increase",
+    "context": "Mandated states also have lower multiple birth rates",
+    "source": "ASRM-EC-026",
+    "domain": 14,
+    "category": "treatment_outcome",
+    "tags": [
+      "insurance mandate",
+      "utilization",
+      "access"
+    ]
+  },
+  {
+    "id": "KN-271",
+    "parameter": "Women without ART clinic access",
+    "value": "~18 million",
+    "context": "Reproductive-age women in areas without ART clinics",
+    "source": "ASRM-EC-026",
+    "domain": 14,
+    "category": "prevalence",
+    "tags": [
+      "access",
+      "ART clinics",
+      "disparity"
+    ]
+  },
+  {
+    "id": "KN-272",
+    "parameter": "ABA unclaimed embryo standard",
+    "value": "5 years",
+    "context": "Model Act: 5 years since creation + diligent contact efforts",
+    "source": "ASRM-EC-027",
+    "domain": 14,
+    "category": "ethics_threshold",
+    "tags": [
+      "unclaimed embryos",
+      "ABA",
+      "standard"
+    ]
+  },
+  {
+    "id": "KN-273",
+    "parameter": "Patients interested in compassionate transfer",
+    "value": "~20%",
+    "context": "vs. <5% of clinics offering it",
+    "source": "ASRM-EC-001",
+    "domain": 14,
+    "category": "prevalence",
+    "tags": [
+      "compassionate transfer",
+      "patient interest"
+    ]
+  },
+  {
+    "id": "KN-274",
+    "parameter": "Clinics offering compassionate transfer",
+    "value": "<5%",
+    "context": "Large gap between patient interest and availability",
+    "source": "ASRM-EC-001",
+    "domain": 14,
+    "category": "prevalence",
+    "tags": [
+      "compassionate transfer",
+      "clinic availability"
+    ]
+  },
+  {
+    "id": "KN-275",
+    "parameter": "De novo mutations per year of paternal age",
+    "value": "~1-2 additional per year",
+    "context": "40-year-old father ~65 mutations vs. ~25 at age 20",
+    "source": "ASRM-EC-005",
+    "domain": 14,
+    "category": "risk_factor",
+    "tags": [
+      "de novo mutations",
+      "paternal age",
+      "genetics"
+    ]
+  },
+  {
+    "id": "KN-276",
+    "parameter": "14-day rule for embryo research",
+    "value": "14 days",
+    "context": "Before primitive streak formation; international standard",
+    "source": "ASRM-EC-030",
+    "domain": 14,
+    "category": "ethics_threshold",
+    "tags": [
+      "embryo research",
+      "14-day rule",
+      "ethics"
+    ]
+  },
+  {
+    "id": "KN-277",
+    "parameter": "Financial risk-sharing programs offered by practices",
+    "value": "~58%",
+    "context": "Only 6% offer to >25% of their patients",
+    "source": "ASRM-EC-009",
+    "domain": 14,
+    "category": "prevalence",
+    "tags": [
+      "financial risk-sharing",
+      "IVF",
+      "cost"
+    ]
+  },
+  {
+    "id": "KN-278",
+    "parameter": "States mandating fertility insurance",
+    "value": "20",
+    "context": "Only 14 mandate IVF specifically",
+    "source": "ASRM-EC-009",
+    "domain": 14,
+    "category": "ethics_threshold",
+    "tags": [
+      "insurance mandate",
+      "fertility",
+      "states"
+    ]
+  },
+  {
+    "id": "KN-279",
+    "parameter": "Transgender prevalence (MTF)",
+    "value": "1:12,000-1:45,000",
+    "context": "Male-to-female transgender prevalence estimate",
+    "source": "ASRM-EC-029",
+    "domain": 14,
+    "category": "prevalence",
+    "tags": [
+      "transgender",
+      "prevalence",
+      "MTF"
+    ]
+  },
+  {
+    "id": "KN-280",
+    "parameter": "Lab Director minimum experience",
+    "value": "2 years + 60 procedures",
+    "context": "Minimum experience for ART laboratory director",
+    "source": "ASRM-PCD-041",
+    "domain": 15,
+    "category": "laboratory_standard",
+    "tags": [
+      "lab director",
+      "experience",
+      "qualifications"
+    ]
+  },
+  {
+    "id": "KN-281",
+    "parameter": "Lab Supervisor annual minimum procedures",
+    "value": "20/year",
+    "context": "Annual minimum ART procedures for proficiency",
+    "source": "ASRM-PCD-041",
+    "domain": 15,
+    "category": "laboratory_standard",
+    "tags": [
+      "lab supervisor",
+      "proficiency",
+      "annual"
+    ]
+  },
+  {
+    "id": "KN-282",
+    "parameter": "Lab Technologist minimum supervised procedures",
+    "value": "30",
+    "context": "Under continuous supervision before independent work",
+    "source": "ASRM-PCD-041",
+    "domain": 15,
+    "category": "laboratory_standard",
+    "tags": [
+      "lab technologist",
+      "training",
+      "supervised"
+    ]
+  },
+  {
+    "id": "KN-283",
+    "parameter": "CE requirement (all lab personnel)",
+    "value": "24 hours every 2 years",
+    "context": "Continuing education requirement for ART lab staff",
+    "source": "ASRM-PCD-041",
+    "domain": 15,
+    "category": "laboratory_standard",
+    "tags": [
+      "CE",
+      "continuing education",
+      "requirement"
+    ]
+  },
+  {
+    "id": "KN-284",
+    "parameter": "Off-site Lab Director max labs",
+    "value": "5",
+    "context": "Maximum number of labs an off-site director may oversee",
+    "source": "ASRM-PCD-041",
+    "domain": 15,
+    "category": "laboratory_standard",
+    "tags": [
+      "lab director",
+      "off-site",
+      "maximum"
+    ]
+  },
+  {
+    "id": "KN-285",
+    "parameter": "Off-site Lab Director min visits/year",
+    "value": "4",
+    "context": "Minimum physical visits per year for off-site direction",
+    "source": "ASRM-PCD-041",
+    "domain": 15,
+    "category": "laboratory_standard",
+    "tags": [
+      "lab director",
+      "off-site",
+      "visits"
+    ]
+  },
+  {
+    "id": "KN-286",
+    "parameter": "Paper records on-site retention",
+    "value": "2 years minimum",
+    "context": "Minimum duration for on-site paper record storage",
+    "source": "ASRM-PCD-041",
+    "domain": 15,
+    "category": "laboratory_standard",
+    "tags": [
+      "records",
+      "retention",
+      "on-site"
+    ]
+  },
+  {
+    "id": "KN-287",
+    "parameter": "Total record retention",
+    "value": "10 years beyond final specimen disposition",
+    "context": "Or per state law, whichever is longer",
+    "source": "ASRM-PCD-041",
+    "domain": 15,
+    "category": "laboratory_standard",
+    "tags": [
+      "records",
+      "retention",
+      "total"
+    ]
+  },
+  {
+    "id": "KN-288",
+    "parameter": "Emergency plan review frequency",
+    "value": "Annually",
+    "context": "Both review and practice drill required annually",
+    "source": "ASRM-PCD-040",
+    "domain": 15,
+    "category": "laboratory_standard",
+    "tags": [
+      "emergency plan",
+      "review",
+      "annual"
+    ]
+  },
+  {
+    "id": "KN-289",
+    "parameter": "ICSI coding oocyte threshold",
+    "value": "10 oocytes",
+    "context": "Threshold for ICSI billing code assignment",
+    "source": "ASRM-PCD-065",
+    "domain": 15,
+    "category": "laboratory_standard",
+    "tags": [
+      "ICSI",
+      "coding",
+      "billing"
+    ]
+  },
+  {
+    "id": "KN-290",
+    "parameter": "Biopsy coding embryo threshold",
+    "value": "5 embryos",
+    "context": "Threshold for biopsy billing code assignment",
+    "source": "ASRM-PCD-065",
+    "domain": 15,
+    "category": "laboratory_standard",
+    "tags": [
+      "biopsy",
+      "coding",
+      "billing"
+    ]
+  },
+  {
+    "id": "KN-291",
+    "parameter": "HCLD certification effective date",
+    "value": "January 1, 2006",
+    "context": "Required for high-complexity clinical laboratory directors",
+    "source": "ASRM-PCD-041",
+    "domain": 15,
+    "category": "laboratory_standard",
+    "tags": [
+      "HCLD",
+      "certification",
+      "date"
+    ]
+  },
+  {
+    "id": "KN-292",
+    "parameter": "REI board certification effective date",
+    "value": "January 1, 2000",
+    "context": "Medical Director must be board-certified after this date",
+    "source": "ASRM-PCD-041",
+    "domain": 15,
+    "category": "laboratory_standard",
+    "tags": [
+      "REI",
+      "board certification",
+      "date"
+    ]
+  },
+  {
+    "id": "KN-293",
+    "parameter": "Drospirenone/3rd-gen progestin VTE rate",
+    "value": "10-15 per 10,000 woman-years",
+    "context": "Higher VTE risk than levonorgestrel-containing OCPs",
+    "source": "ASRM-PCD-064",
+    "domain": 13,
+    "category": "complication_rate",
+    "tags": [
+      "drospirenone",
+      "VTE",
+      "progestin"
+    ]
+  },
+  {
+    "id": "KN-294",
+    "parameter": "Levonorgestrel VTE rate",
+    "value": "8 per 10,000 woman-years",
+    "context": "Lower VTE risk; reference second-generation progestin",
+    "source": "ASRM-PCD-064",
+    "domain": 13,
+    "category": "complication_rate",
+    "tags": [
+      "levonorgestrel",
+      "VTE",
+      "progestin"
+    ]
+  },
+  {
+    "id": "KN-295",
+    "parameter": "VTE in pregnancy",
+    "value": "5-20 per 10,000 woman-years",
+    "context": "VTE risk during pregnancy (higher than CHC alone)",
+    "source": "ASRM-PCD-064",
+    "domain": 13,
+    "category": "complication_rate",
+    "tags": [
+      "VTE",
+      "pregnancy",
+      "risk"
+    ]
+  },
+  {
+    "id": "KN-296",
+    "parameter": "AMH high sensitivity threshold for OHSS",
+    "value": ">6.95 ng/mL",
+    "context": "75% sensitivity, 84% specificity for OHSS prediction",
+    "source": "ASRM-PCD-016",
+    "domain": 12,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "AMH",
+      "OHSS",
+      "sensitivity"
+    ]
+  },
+  {
+    "id": "KN-297",
+    "parameter": "Rubella/varicella to pregnancy interval",
+    "value": ">=28 days",
+    "context": "Wait after live vaccination before conception",
+    "source": "ASRM-PCD-055",
+    "domain": 13,
+    "category": "screening_interval",
+    "tags": [
+      "vaccination",
+      "pregnancy",
+      "interval"
+    ]
+  },
+  {
+    "id": "KN-298",
+    "parameter": "Fertile window (detailed)",
+    "value": "3-4 days before ovulation",
+    "context": "Peak fertility window for natural conception",
+    "source": "ASRM-PCD-029",
+    "domain": 13,
+    "category": "diagnostic_threshold",
+    "tags": [
+      "fertile window",
+      "ovulation",
+      "timing"
+    ]
+  },
+  {
+    "id": "KN-299",
+    "parameter": "Smoking: basal FSH increase",
+    "value": "66% higher in active smokers",
+    "context": "Significantly elevated basal FSH indicating ovarian aging",
+    "source": "ASRM-PCD-015",
+    "domain": 5,
+    "category": "risk_factor",
+    "tags": [
+      "smoking",
+      "FSH",
+      "ovarian aging"
+    ]
+  },
+  {
+    "id": "KN-300",
+    "parameter": "Smoking: gonadotropin requirements increase",
+    "value": "48.1 vs. 38.9 ampules (P<0.0001)",
+    "context": "Smokers require significantly more gonadotropin for IVF",
+    "source": "ASRM-PCD-015",
+    "domain": 5,
+    "category": "risk_factor",
+    "tags": [
+      "smoking",
+      "gonadotropin",
+      "IVF"
+    ]
+  },
+  {
+    "id": "KN-301",
+    "parameter": "Endometriosis preterm birth OR (without ART)",
+    "value": "1.37 (1.25-1.50)",
+    "context": "Swedish cohort of 8,922 women with endometriosis",
+    "source": "ASRM-PCD-070",
+    "domain": 4,
+    "category": "complication_rate",
+    "tags": [
+      "endometriosis",
+      "preterm birth",
+      "pregnancy"
+    ]
+  },
+  {
+    "id": "KN-302",
+    "parameter": "Endometriosis cesarean section OR",
+    "value": "1.47 (1.40-1.54)",
+    "context": "Increased cesarean risk in endometriosis pregnancies",
+    "source": "ASRM-PCD-070",
+    "domain": 4,
+    "category": "complication_rate",
+    "tags": [
+      "endometriosis",
+      "cesarean",
+      "pregnancy"
+    ]
+  },
+  {
+    "id": "KN-303",
+    "parameter": "Beckwith-Wiedemann syndrome risk with ICSI",
+    "value": "3-6x increased (absolute ~1 in 2,300-4,600)",
+    "context": "Imprinting disorder risk with ICSI",
+    "source": "ASRM-PC-082",
+    "domain": 6,
+    "category": "complication_rate",
+    "tags": [
+      "ICSI",
+      "Beckwith-Wiedemann",
+      "imprinting"
+    ]
+  },
+  {
+    "id": "KN-304",
+    "parameter": "ICSI offspring sex chromosome aneuploidy",
+    "value": "0.8-1.0% vs. 0.2% general",
+    "context": "3-4x increased sex chromosome abnormalities after ICSI",
+    "source": "ASRM-PC-082",
+    "domain": 6,
+    "category": "complication_rate",
+    "tags": [
+      "ICSI",
+      "sex chromosome",
+      "aneuploidy"
+    ]
+  },
+  {
+    "id": "KN-305",
+    "parameter": "Oocyte/embryo cryopreservation cost",
+    "value": "$5,000-$15,000+ plus $500-$1,000/year storage",
+    "context": "Cost range for fertility preservation cycle plus storage",
+    "source": "ASRM-PCD-001",
+    "domain": 9,
+    "category": "ethics_threshold",
+    "tags": [
+      "cost",
+      "cryopreservation",
+      "fertility preservation"
+    ]
+  },
+  {
+    "id": "KN-306",
+    "parameter": "FDA deferral: MSM",
+    "value": "5 years",
+    "context": "Males with sex with another male deferral period",
+    "source": "ASRM-PCD-005",
+    "domain": 11,
+    "category": "screening_interval",
+    "tags": [
+      "FDA",
+      "deferral",
+      "MSM"
+    ]
+  },
+  {
+    "id": "KN-307",
+    "parameter": "FDA deferral: sex for money/drugs",
+    "value": "5 years",
+    "context": "Deferral period for commercial sex work",
+    "source": "ASRM-PCD-005",
+    "domain": 11,
+    "category": "screening_interval",
+    "tags": [
+      "FDA",
+      "deferral",
+      "sex work"
+    ]
+  },
+  {
+    "id": "KN-308",
+    "parameter": "FDA deferral: nonmedical IV drug use",
+    "value": "5 years",
+    "context": "Injected drugs for nonmedical purposes",
+    "source": "ASRM-PCD-005",
+    "domain": 11,
+    "category": "screening_interval",
+    "tags": [
+      "FDA",
+      "deferral",
+      "IV drugs"
+    ]
+  },
+  {
+    "id": "KN-309",
+    "parameter": "FDA deferral: incarceration >72 hours",
+    "value": "12 months",
+    "context": "After release from incarceration",
+    "source": "ASRM-PCD-005",
+    "domain": 11,
+    "category": "screening_interval",
+    "tags": [
+      "FDA",
+      "deferral",
+      "incarceration"
+    ]
+  },
+  {
+    "id": "KN-310",
+    "parameter": "FDA deferral: WNV diagnosis",
+    "value": "120 days from symptom onset",
+    "context": "West Nile Virus deferral period",
+    "source": "ASRM-PCD-005",
+    "domain": 11,
+    "category": "screening_interval",
+    "tags": [
+      "FDA",
+      "deferral",
+      "WNV"
+    ]
+  },
+  {
+    "id": "KN-311",
+    "parameter": "FDA deferral: Zika diagnosis",
+    "value": "6 months",
+    "context": "Zika virus deferral period",
+    "source": "ASRM-PCD-005",
+    "domain": 11,
+    "category": "screening_interval",
+    "tags": [
+      "FDA",
+      "deferral",
+      "Zika"
+    ]
+  },
+  {
+    "id": "KN-312",
+    "parameter": "FDA deferral: UK residence 1980-1996",
+    "value": "Permanent (if >=3 months cumulative)",
+    "context": "vCJD risk from UK residence during BSE outbreak",
+    "source": "ASRM-PCD-005",
+    "domain": 11,
+    "category": "screening_interval",
+    "tags": [
+      "FDA",
+      "deferral",
+      "vCJD",
+      "permanent"
+    ]
+  },
+  {
+    "id": "KN-313",
+    "parameter": "Couples conceiving within 6 months",
+    "value": "~80%",
+    "context": "Approximately 80% of couples conceive within 6 months",
+    "source": "ASRM-PCD-029",
+    "domain": 1,
+    "category": "prevalence",
+    "tags": [
+      "natural conception",
+      "fecundity",
+      "timeline"
+    ]
+  }
+]

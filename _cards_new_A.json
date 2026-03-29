@@ -1,0 +1,2403 @@
+[
+  {
+    "id": "D01-043",
+    "domain": 1,
+    "subdomain": "Ovarian Reserve Interpretation",
+    "difficulty": 4,
+    "type": "edge_case",
+    "tags": [
+      "ovarian-reserve",
+      "AMH",
+      "DOR",
+      "counseling"
+    ],
+    "front": {
+      "stem": "A 28-year-old G0 with regular cycles and no infertility history presents for preconception counseling. An AMH drawn at her annual exam returns at 0.4 ng/mL. Her AFC is 6. She asks whether she should freeze her eggs immediately.",
+      "question": "How should you counsel this patient regarding her low AMH in the context of untested fertility? Should ovarian reserve markers be used to recommend planned oocyte cryopreservation?",
+      "distractors": [
+        "Recommend immediate egg freezing because AMH <1 ng/mL predicts inability to conceive (EAGER trial showed low AMH predicts similar cumulative pregnancy rates in non-infertile women)",
+        "Refer directly for IVF because she has diminished ovarian reserve (DOR markers predict oocyte yield, not reproductive potential -- she is not infertile)",
+        "Reassure completely and dismiss AMH as meaningless (low AMH is clinically relevant for IVF dosing and may warrant expedited family planning counseling, though it should not be used as a fertility test)"
+      ]
+    },
+    "back": {
+      "answer": "Do NOT use ovarian reserve markers as a fertility test in women with untested fertility. Do NOT use markers to recommend planned oocyte cryopreservation. Counsel that AMH and AFC predict oocyte yield but are poor independent predictors of reproductive potential (pregnancy/live birth). The EAGER trial showed that low AMH (<1 ng/mL) resulted in similar cumulative pregnancy rates in non-infertile women.",
+      "explanation": "This is a common clinical trap. The EAGER trial (n=750, women 30-44 attempting spontaneous conception) demonstrated that low AMH was not associated with reduced fecundability. The Time to Conceive study confirmed that women with AMH <0.7 ng/mL had similar 6- and 12-cycle pregnancy rates to those with normal AMH. ASRM explicitly states that ovarian reserve testing should augment, not replace, age-based counseling and should not be used to promote planned oocyte cryopreservation. Even extremely low AMH (<0.16 ng/mL) yields 9.5% LBR per IVF cycle start. However, it is appropriate to discuss expedited family-building timelines given her age and reserve markers.",
+      "mechanism": "AMH reflects the pool of growing follicles recruited from the primordial pool, correlating with the number of oocytes retrievable by stimulation. It does not measure oocyte quality, which is primarily determined by age-dependent meiotic competence and mitochondrial function. The disconnect between quantity and quality explains why low AMH does not predict natural conception failure.",
+      "keyNumbers": [
+        "AMH <1 ng/mL: similar pregnancy rates in EAGER trial",
+        "AMH <0.7 ng/mL: similar 6-/12-cycle rates (Time to Conceive)",
+        "AMH <0.16 ng/mL: 9.5% LBR per IVF cycle start"
+      ],
+      "pearls": [
+        "AMH declines BEFORE FSH rises -- it is an earlier indicator of diminished reserve",
+        "AMIGOS trial (900 women, unexplained infertility): AMH did not predict pregnancy after OS/IUI",
+        "AMH may be falsely low on hormonal contraceptives"
+      ],
+      "boardTrap": "Common mistake: equating low AMH with infertility and recommending egg freezing or IVF. ASRM states markers should NOT be used as a fertility test or to recommend planned oocyte cryopreservation in women with untested fertility.",
+      "edgeCases": "If this patient were 38 with the same AMH, counseling shifts: age itself reduces fecundity, and the combination of advanced age + low reserve may warrant more proactive discussion of timeline acceleration. The AMH still does not predict inability to conceive, but the window is narrowing.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-046",
+          "short": "Ovarian Reserve Testing 2020",
+          "grade": "A"
+        },
+        {
+          "short": "Steiner AZ et al. (EAGER trial), JAMA 2017",
+          "seminal": true,
+          "id": "SEM-001"
+        }
+      ],
+      "grade": "A",
+      "relatedCards": [
+        "D01-032",
+        "D01-002"
+      ],
+      "relatedNumbers": [
+        "KN-003"
+      ]
+    }
+  },
+  {
+    "id": "D01-044",
+    "domain": 1,
+    "subdomain": "Subclinical Hypothyroidism",
+    "difficulty": 4,
+    "type": "guideline_evolution",
+    "tags": [
+      "SCH",
+      "TSH",
+      "thyroid",
+      "paradigm-shift",
+      "levothyroxine"
+    ],
+    "front": {
+      "stem": "An REI colleague tells a fellow that all women with TSH >2.5 mIU/L who are trying to conceive should be started on levothyroxine before IVF, citing the historical standard of care.",
+      "question": "What changed in the ASRM 2024 SCH guideline, and why did prior meta-analyses showing treatment benefit collapse?",
+      "distractors": [
+        "The 2024 guideline lowered the threshold further to TSH >2.0 mIU/L (the guideline RAISED the actionable threshold to 4.12 mIU/L and recommended against treatment)",
+        "New RCTs demonstrated levothyroxine improves IVF live birth rates (three high-quality RCTs showed NO neurodevelopmental benefit, and treatment has NOT been proven to reduce pregnancy loss)",
+        "The paradigm shifted because thyroid antibodies were found to be the real driver, not TSH (the guideline also recommends AGAINST screening for thyroid antibodies in asymptomatic infertility patients)"
+      ]
+    },
+    "back": {
+      "answer": "The 2024 ASRM guideline recommends a default TSH upper limit of 4.12 mIU/L (not 2.5), states that SCH is NOT associated with increased miscarriage risk, that TSH 2.5-4.0 mIU/L is NOT associated with miscarriage, and recommends AGAINST treating SCH with levothyroxine in women desiring pregnancy. Prior meta-analyses were driven by the Abdel Rahman et al. (2011) study, which was excluded for significant data integrity concerns (effect sizes 4-8x larger than other trials). The Cochrane review also excluded it for high risk of error.",
+      "explanation": "This represents one of the most significant paradigm shifts in recent REI practice. For over a decade, TSH >2.5 was treated aggressively based on meta-analyses that included the Abdel Rahman study. When that study was excluded, the apparent treatment benefit evaporated. Three high-quality RCTs of neurodevelopmental outcomes (IQ at 3, 5, and 9.5 years) all showed no benefit of levothyroxine. The guideline also found that targeting TSH <2.5 caused significant treatment delays for infertility patients. This is board-critical because it directly contradicts what many practicing REIs were taught.",
+      "mechanism": "In SCH, the hypothalamic-pituitary-thyroid axis compensates with elevated TSH to maintain adequate free T4 levels. The proposed harm was through effects on trophoblast invasion and placental development, but RCT data do not support a causal link at the SCH level. The hCG-driven TSH suppression in early pregnancy (via structural homology with TSH receptor) naturally shifts the axis, making first-trimester thresholds 0.5 mIU/L lower than nonpregnant values.",
+      "keyNumbers": [
+        "Default TSH upper limit: 4.12 mIU/L",
+        "First trimester: reduce by 0.5 mIU/L",
+        "Abdel Rahman effect sizes: 4-8x larger than other trials",
+        "IQ at 5 years: levothyroxine 97 vs. placebo 94 (P=0.71)"
+      ],
+      "pearls": [
+        "If a patient is already on levothyroxine pre-conception, increase dose 30-60% in first trimester",
+        "Screening for thyroid antibodies in asymptomatic infertility patients is NOT recommended",
+        "Universal thyroid screening in pregnancy is NOT recommended"
+      ],
+      "boardTrap": "Common mistake: applying the old TSH 2.5 threshold and treating all patients with TSH 2.5-4.0. The 2024 guideline explicitly states this range is NOT associated with increased miscarriage. Prescribing levothyroxine for SCH in pregnancy is not recommended.",
+      "edgeCases": "Targeted thyroid screening in pregnancy IS recommended for patients with autoimmune disease, psychiatric disorder, family history of thyroid disease, or prior thyroid dysfunction. TAI may be considered in recurrent pregnancy loss (OR 2.3-3.73 for miscarriage), though the guideline still recommends against routine screening.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-014",
+          "short": "SCH in Infertility 2024",
+          "grade": "B"
+        },
+        {
+          "short": "Abdel Rahman et al. 2011 (EXCLUDED)",
+          "pmid": "22262378",
+          "id": "SEM-002",
+          "seminal": true
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D01-024",
+        "D01-025"
+      ],
+      "relatedNumbers": [
+        "KN-015",
+        "KN-016"
+      ]
+    }
+  },
+  {
+    "id": "D01-045",
+    "domain": 1,
+    "subdomain": "Male Infertility Evaluation",
+    "difficulty": 3,
+    "type": "yes_no_decision",
+    "tags": [
+      "male-factor",
+      "Y-microdeletion",
+      "genetic-testing",
+      "azoospermia"
+    ],
+    "front": {
+      "stem": "A 34-year-old man presents with severe oligozoospermia (2 million/mL), normal FSH, normal testosterone, and normal testis size bilaterally.",
+      "question": "Is Y-chromosome microdeletion testing indicated in this patient?",
+      "distractors": [
+        "No, Y-microdeletion testing is only indicated for azoospermic men, not oligospermic men (testing is indicated for severe oligozoospermia <5 million/mL)",
+        "Yes, but only after karyotype returns normal (both should be ordered simultaneously with severe oligospermia)",
+        "No, because normal FSH and testis size suggest obstructive pathology where Y-microdeletions are irrelevant (normal volume/FSH with oligospermia does not exclude non-obstructive causes; the indication is concentration-based)"
+      ]
+    },
+    "back": {
+      "answer": "Yes. Y-chromosome microdeletion testing is indicated for azoospermia OR severe oligozoospermia (<5 million/mL). This patient's concentration of 2 million/mL meets the threshold. It should be ordered alongside karyotype. The result directly affects prognosis: AZFa or AZFb deletions predict no sperm retrieval, while AZFc deletions have at least 50% retrieval success with micro-TESE.",
+      "explanation": "The AUA/ASRM 2021 guideline specifies genetic testing triggers by sperm concentration, not by FSH or clinical phenotype. The threshold is <5 million/mL combined with elevated FSH or testicular atrophy, but given his severe oligospermia, genetic evaluation is warranted regardless. Y-microdeletion results have direct clinical implications: AZFa complete deletion (Sertoli cell-only) and AZFb deletion predict zero sperm retrieval, making surgical sperm retrieval futile. AZFc deletions allow at least 50% successful retrieval, and these deletions would be transmitted to male offspring conceived via ICSI.",
+      "mechanism": "The Y chromosome long arm contains three azoospermia factor regions (AZFa, AZFb, AZFc) encoding genes critical for spermatogenesis including DAZ, RBMY, and USP9Y. Deletions disrupt specific stages: AZFa affects spermatogonial survival (Sertoli cell-only syndrome), AZFb disrupts meiotic arrest, and AZFc impairs post-meiotic maturation but preserves some spermatogonia, explaining the differential prognosis.",
+      "keyNumbers": [
+        "Severe oligozoospermia threshold: <5 million/mL",
+        "AZFc deletion retrieval rate: at least 50%",
+        "AZFa/AZFb: zero sperm retrieval expected"
+      ],
+      "pearls": [
+        "AZFc deletions are transmissible to male offspring via ICSI -- counsel accordingly",
+        "Klinefelter (47,XXY) patients still have 50-60% chance of rare spermatogenesis foci retrievable by micro-TESE",
+        "1-6% of infertile men have undiagnosed medical pathology -- male infertility is a marker for subsequent health issues"
+      ],
+      "boardTrap": "Common mistake: not ordering Y-microdeletion because FSH is normal. The testing trigger is concentration-based (<5M), not FSH-based. Another trap: proceeding with TESE without checking Y-microdeletion -- AZFa/AZFb deletions make retrieval futile.",
+      "edgeCases": "In men with partial AZFc deletions (gr/gr), spermatogenesis may be present but at risk of progressive decline. These patients should be offered sperm cryopreservation before further deterioration. CFTR testing (not Y-microdeletion) is indicated for vasal agenesis.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-045",
+          "short": "Male Infertility Evaluation (AUA/ASRM) 2021",
+          "grade": "B"
+        },
+        {
+          "short": "Krausz et al. Hum Reprod Update 2011",
+          "pmid": "21672902",
+          "id": "SEM-003",
+          "seminal": true
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D01-006",
+        "D01-008",
+        "D01-035"
+      ],
+      "relatedNumbers": [
+        "KN-008",
+        "KN-009"
+      ]
+    }
+  },
+  {
+    "id": "D01-046",
+    "domain": 1,
+    "subdomain": "Tubal Assessment",
+    "difficulty": 4,
+    "type": "edge_case",
+    "tags": [
+      "HSG",
+      "false-positive",
+      "proximal-blockage",
+      "tubal-cannulation"
+    ],
+    "front": {
+      "stem": "A 31-year-old G0 undergoes HSG showing bilateral proximal tubal obstruction. She has regular cycles, normal ovarian reserve, and a normal semen analysis from her partner. She is distraught and asks whether IVF is her only option.",
+      "question": "What is the false-positive rate for HSG-diagnosed proximal tubal blockage, and what is the next step?",
+      "distractors": [
+        "HSG false-positive rate for proximal blockage is only 10%; proceed to laparoscopic assessment (the false-positive rate is 60%, not 10%)",
+        "The bilateral finding is definitive; proceed directly to IVF (60% of apparent proximal blockage on HSG resolves spontaneously or is patent on repeat testing)",
+        "Order chlamydia antibody testing to differentiate true from false obstruction (chlamydia antibody testing has sensitivity of 40-50% for distal disease; it does not help characterize proximal blockage)"
+      ]
+    },
+    "back": {
+      "answer": "60% of patients with apparent proximal tubal blockage on HSG show tubal patency on repeat HSG performed approximately one month later, or on subsequent laparoscopy. The next step is to repeat the HSG in one month or proceed directly to selective tubal cannulation. Do not rush to IVF based on a single HSG showing proximal obstruction.",
+      "explanation": "Proximal blockage accounts for 10-25% of tubal disease. The high false-positive rate is attributed to tubal spasm, mucus plugs, and endometrial debris at the cornual ostia during contrast injection. ASRM recommends confirming proximal obstruction before committing to IVF. If confirmed, selective tubal cannulation (fluoroscopic or hysteroscopic) is the treatment of choice in young women, with a pooled live birth rate of 22% (95% CI 18-26%), ectopic rate of 4%, and reocclusion rate of approximately one-third. Tubal perforation during cannulation occurs in 3-11% of cases without clinical consequences.",
+      "mechanism": "The uterotubal junction has a sphincter-like muscular segment that can undergo reflex spasm during contrast injection, mimicking organic obstruction. Prostaglandin release during the procedure exacerbates this. Mucus plugs and endometrial debris from the proliferative phase also accumulate at the cornual ostia. Repeat testing after one cycle allows resolution of transient factors.",
+      "keyNumbers": [
+        "HSG false-positive proximal blockage: 60%",
+        "Tubal cannulation pooled LBR: 22% (95% CI 18-26%)",
+        "Post-cannulation reocclusion: ~33%",
+        "Tubal perforation rate: 3-11% (no clinical consequence)"
+      ],
+      "pearls": [
+        "Always confirm normal distal anatomy before proceeding with proximal cannulation",
+        "HSG with oil-based contrast has a therapeutic effect (higher fecundity for several months post-procedure)",
+        "The 60% false-positive rate is one of the most board-tested numbers in tubal factor infertility"
+      ],
+      "boardTrap": "Common mistake: taking a single HSG at face value and proceeding to IVF for bilateral proximal blockage. The board expects you to know the 60% false-positive rate and to recommend repeat testing or cannulation before IVF.",
+      "edgeCases": "If proximal blockage is confirmed on repeat HSG AND distal anatomy is abnormal, tubal cannulation is less likely to succeed and IVF becomes the preferred option. Salpingitis isthmica nodosa (SIN) causes true proximal obstruction that cannot be resolved by cannulation.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-039",
+          "short": "Tubal Surgery in Era of ART 2021",
+          "grade": "B"
+        },
+        {
+          "short": "De Silva PM et al. Hum Reprod 2017;32:836-52",
+          "pmid": "29025019",
+          "id": "SEM-004",
+          "seminal": true
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D01-005",
+        "D01-016",
+        "D01-017"
+      ],
+      "relatedNumbers": [
+        "KN-021",
+        "KN-022"
+      ]
+    }
+  },
+  {
+    "id": "D01-047",
+    "domain": 1,
+    "subdomain": "Gonadotropin Ovulation Induction",
+    "difficulty": 3,
+    "type": "yes_no_decision",
+    "tags": [
+      "WHO-classification",
+      "GnRH-agonist-trigger",
+      "hypothalamic-amenorrhea",
+      "OHSS"
+    ],
+    "front": {
+      "stem": "A 26-year-old female athlete with hypothalamic amenorrhea (WHO Type I anovulation) is undergoing gonadotropin ovulation induction. Monitoring shows 4 follicles >14 mm and the physician considers using a GnRH agonist trigger instead of hCG to reduce OHSS risk.",
+      "question": "Is a GnRH agonist trigger appropriate for this patient?",
+      "distractors": [
+        "Yes, GnRH agonist trigger is always preferred over hCG when multiple follicles are present (GnRH agonist trigger is contraindicated in WHO Type I patients due to inadequate pituitary LH stores)",
+        "Yes, but use a dual trigger protocol combining agonist with low-dose hCG (the fundamental problem remains -- agonist trigger requires endogenous LH stores which this patient lacks)",
+        "No, because she only has 4 follicles which does not meet OHSS risk criteria (the correct answer is no, but not because of follicle count -- it is because GnRH agonist trigger requires endogenous pituitary LH stores, which are absent in hypogonadotropic hypogonadism)"
+      ]
+    },
+    "back": {
+      "answer": "No. GnRH agonist trigger is contraindicated in WHO Type I (hypogonadotropic hypogonadism) because these patients lack adequate pituitary LH stores. The agonist trigger works by inducing an endogenous LH surge from the pituitary, which requires intact GnRH receptor signaling and gonadotropin reserves. In hypothalamic amenorrhea, the pituitary has not been primed by endogenous GnRH pulsatility, so the agonist cannot elicit a sufficient LH surge.",
+      "explanation": "This question tests whether you understand the mechanism of GnRH agonist trigger, not just when to use it. In WHO Type I patients, the hypothalamic-pituitary axis is quiescent with low FSH and LH. These patients require exogenous preparations with both FSH and LH activity (oral agents are ineffective). The flare effect of a GnRH agonist depends on displacing endogenous GnRH and stimulating massive gonadotropin release from stored pools. Without those stores, the trigger fails. The appropriate management is hCG trigger with cycle cancellation if >2 follicles are >=16 mm or >=3 follicles >=10 mm.",
+      "mechanism": "GnRH agonist trigger exploits the pituitary flare effect: initial binding of agonist to GnRH receptors causes massive release of stored FSH and LH before downregulation occurs. In hypothalamic amenorrhea, chronic GnRH deficiency leaves the pituitary with insufficient gonadotropin stores and potentially downregulated GnRH receptors, rendering the agonist trigger ineffective.",
+      "keyNumbers": [
+        "Suboptimal LH response to agonist trigger: 5.2% overall",
+        "25% suboptimal when LH undetectable on trigger day",
+        "Risk factors for suboptimal response: lower baseline FSH/LH, prolonged OCP use"
+      ],
+      "pearls": [
+        "WHO Type I patients also need luteal phase support with all gonadotropin OI cycles",
+        "For WHO Type II (PCOS) patients, GnRH agonist trigger IS appropriate and highly effective for OHSS prevention",
+        "Always check the WHO classification before selecting a trigger -- this is a board favorite"
+      ],
+      "boardTrap": "Common mistake: reflexively choosing GnRH agonist trigger whenever OHSS risk is present, without considering the patient's hypothalamic-pituitary axis status. WHO Type I patients cannot mount the LH surge needed for agonist trigger efficacy.",
+      "edgeCases": "Patients with partial hypothalamic suppression (e.g., recovering from functional hypothalamic amenorrhea) may have some pituitary LH stores but unpredictable response. These patients are at risk of suboptimal agonist response. Check LH level on trigger day; LH <15 IU/L predicts 25% suboptimal response.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-051",
+          "short": "Gonadotropin Ovulation Induction 2020",
+          "grade": "B"
+        },
+        {
+          "id": "ASRM-PCD-016",
+          "short": "OHSS Prevention 2023",
+          "grade": "A"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D01-014",
+        "D01-015",
+        "D12-005"
+      ],
+      "relatedNumbers": [
+        "KN-017",
+        "KN-018"
+      ]
+    }
+  },
+  {
+    "id": "D01-048",
+    "domain": 1,
+    "subdomain": "Smoking and Infertility",
+    "difficulty": 3,
+    "type": "pathophysiology",
+    "tags": [
+      "smoking",
+      "ectopic",
+      "AMH",
+      "IVF-outcomes",
+      "passive-smoke"
+    ],
+    "front": {
+      "stem": "A 33-year-old woman undergoing IVF has a 10-pack-year smoking history. She quit 6 months ago. Her partner continues to smoke at home.",
+      "question": "What is the pathophysiologic mechanism by which smoking increases ectopic pregnancy risk, and does passive smoke exposure have reproductive consequences comparable to active smoking?",
+      "distractors": [
+        "Smoking increases ectopic risk through direct tubal scarring, and passive smoke is clinically insignificant (the mechanism is through ciliary dysfunction and oocyte pickup impairment, not scarring; passive smoke produces reproductive consequences as great as active smoking)",
+        "The ectopic risk is primarily through thrombotic effects on the tubal vasculature, and passive smoke only affects respiratory outcomes (the mechanism involves ciliary beat frequency and cumulus complex pickup; passive smoke clinical pregnancy rates are comparable to active smokers)",
+        "Smoking causes tubal infection leading to ectopic risk, and she should be fully protected since she quit 6 months ago (the mechanism is functional, not infectious; ectopic risk normalizes 10 years post-cessation, not immediately)"
+      ]
+    },
+    "back": {
+      "answer": "Smoking increases ectopic pregnancy risk through inhibition of oocyte-cumulus complex pickup by the fimbriae and reduced ciliary beat frequency in the fallopian tube, impairing tubal transport. The ectopic OR is 3.5 (95% CI 1.4-8.6) for heavy smokers (>20 cigarettes/day). Critically, passive smoke exposure produces reproductive consequences as great as active smoking, with clinical pregnancy rates comparable to active smokers.",
+      "explanation": "Smoking exerts multiple effects on the reproductive tract. Follicular fluid shows elevated cadmium, lipid peroxidation products, and cotinine in a dose-dependent manner. These toxins impair tubal ciliary function and fimbrial motility, delaying oocyte transport and increasing ectopic implantation risk. AMH is 44% lower in current smokers with 21% faster annual decline. IVF live birth OR is 0.59 (95% CI 0.44-0.79). Passive smoke exposure is not a minor concern -- it produces equivalent reproductive harm, meaning her partner's ongoing smoking at home continues to affect her fertility outcomes. Ectopic risk normalizes to never-smoker levels 10 years after cessation, not immediately.",
+      "mechanism": "Cigarette smoke constituents (cadmium, benzo[a]pyrene, cotinine) directly damage tubal epithelial cells. Cadmium inhibits ciliary dynein motors, reducing beat frequency. Benzo[a]pyrene induces apoptosis of granulosa cells and reduces progesterone receptor expression in tubal epithelium, impairing the coordinated peristaltic and ciliary transport required for timely embryo transit. Nicotine itself causes tubal smooth muscle contraction dysregulation. In the ovary, polycyclic aromatic hydrocarbons activate aryl hydrocarbon receptors, accelerating primordial follicle apoptosis -- explaining the 1-4 year earlier menopause.",
+      "keyNumbers": [
+        "Ectopic OR: 3.5 (>20 cig/day)",
+        "AMH: 44% lower in smokers",
+        "AMH decline: 21% faster per year",
+        "IVF LBR OR: 0.59",
+        "Ectopic normalization: 10 years post-cessation",
+        "Menopause: 1-4 years earlier"
+      ],
+      "pearls": [
+        "Passive smoke clinical pregnancy rates are comparable to active smoker rates",
+        "Smokers require nearly 2x IVF attempts compared to non-smokers",
+        "Donor oocyte cycle pregnancy rate: 34.1% (moderate-heavy smokers) vs. 52.2% (light/non-smokers) -- this controls for oocyte quality and demonstrates a uterine/endometrial effect"
+      ],
+      "boardTrap": "Common mistake: dismissing passive smoke as clinically minor. ASRM states passive smoke produces reproductive consequences as great as active smoking. Also: assuming cessation immediately normalizes all risk -- ectopic risk takes 10 years, while general fecundity improves within 1 year.",
+      "edgeCases": "The donor oocyte data (34.1% vs. 52.2%) isolates the endometrial/uterine effect of smoking from the oocyte quality effect. This is board-relevant because it proves smoking harms implantation independently of oocyte damage.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-015",
+          "short": "Tobacco/Marijuana and Infertility 2023",
+          "grade": "B"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D01-026",
+        "D01-027"
+      ],
+      "relatedNumbers": [
+        "KN-037",
+        "KN-038"
+      ]
+    }
+  },
+  {
+    "id": "D01-049",
+    "domain": 1,
+    "subdomain": "Unexplained Infertility",
+    "difficulty": 4,
+    "type": "multi_step",
+    "tags": [
+      "unexplained-infertility",
+      "treatment-hierarchy",
+      "age-specific",
+      "FASTT-trial"
+    ],
+    "front": {
+      "stem": "Step 1: A 39-year-old G0 presents with 8 months of infertility. Evaluation shows normal ovulation, patent tubes on HSG, AFC 10, AMH 1.8 ng/mL, and normal semen analysis. She is diagnosed with unexplained infertility.\n\nStep 2: You initiate letrozole-IUI for 3 cycles. All three fail.\n\nStep 3: She asks whether to try gonadotropin-IUI next or proceed directly to IVF.",
+      "question": "At each step, what is the evidence-based recommendation? What trial data support your recommendation at Step 3 specifically for women >=38?",
+      "distractors": [
+        "Step 1: Begin with timed intercourse with clomiphene (NOT recommended -- CC with TI is not better than expectant management for unexplained infertility)",
+        "Step 3: Proceed to gonadotropin-IUI for 3 cycles before IVF (the FASTT trial and age-specific data show women >=38 benefit from immediate IVF over gonadotropin-IUI)",
+        "Step 3: Continue oral agent IUI for 3 more cycles given her adequate ovarian reserve (3-4 cycles of oral-IUI is the recommended course before escalation; continuing adds time without improved cumulative outcome at her age)"
+      ]
+    },
+    "back": {
+      "answer": "Step 1: Appropriate -- unexplained infertility diagnosis at 6+ months for age >=35 with completed evaluation. Step 2: Oral agent-IUI (CC or letrozole) for 3-4 cycles is correct first-line. Step 3: Proceed directly to IVF, bypassing gonadotropin-IUI. For women >=38, data show immediate IVF is superior: LBR 31.4% vs. CC-IUI 15.7% vs. FSH-IUI 13.5% after 2 cycles. The FASTT trial demonstrated that an accelerated protocol (skipping gonadotropin-IUI and going directly from oral-IUI to IVF) shortened time to pregnancy by 3 months (8 vs. 11 months, HR 1.25, P=0.045) without reducing cumulative pregnancy rates.",
+      "explanation": "The ASRM treatment hierarchy for unexplained infertility is: (1) 3-4 cycles oral agent-IUI, then (2) IVF. Gonadotropin-IUI is explicitly NOT recommended as a step between oral-IUI and IVF because it offers only marginally better pregnancy rates at the cost of a 31.8% multiple gestation rate. For women >=38, the data are even more compelling: IVF per-cycle LBR is double that of either CC-IUI or FSH-IUI. The FASTT trial is the seminal study supporting accelerated protocols, showing that skipping the gonadotropin step saves 3 months with equivalent outcomes. In a 39-year-old, those 3 months represent meaningful fertility decline.",
+      "mechanism": "The superovulation-IUI approach works by overcoming subtle defects in folliculogenesis, sperm transport, and oocyte-sperm interaction that individually fall below detection thresholds in standard testing. IVF bypasses all of these steps entirely. The diminishing marginal benefit of OS-IUI with age reflects the increasing contribution of oocyte quality (not captured by ovarian reserve markers) as the dominant factor -- a factor only partially addressable by maximizing oocyte yield through IVF.",
+      "keyNumbers": [
+        "Women >=38: IVF 31.4% vs. CC-IUI 15.7% vs. FSH-IUI 13.5%",
+        "FASTT trial: 8 vs. 11 months to pregnancy (P=0.045)",
+        "Gonadotropin-IUI multiple rate: 31.8%",
+        "IVF per cycle LBR: 30.7%"
+      ],
+      "pearls": [
+        "Natural cycle IUI alone is NOT better than expectant management",
+        "CC with timed intercourse is NOT better than expectant management",
+        "For women <38, oral-IUI is still appropriate first-line before IVF",
+        "Conventional-dose gonadotropin-IUI: 16.7% moderate OHSS rate"
+      ],
+      "boardTrap": "Common mistake: inserting gonadotropin-IUI between oral-IUI and IVF. ASRM recommends going directly to IVF after failed oral-IUI, especially in women >=38 where time is the critical variable.",
+      "edgeCases": "In settings where IVF is not accessible or affordable, low-dose gonadotropin-IUI with strict monitoring may be considered, but the patient must understand the 31.8% multiple gestation risk with conventional dosing. Some programs use mini-IVF as an intermediate option.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-050",
+          "short": "Unexplained Infertility Treatments 2020",
+          "grade": "A"
+        },
+        {
+          "short": "Reindollar et al. (FASTT trial), Fertil Steril 2010",
+          "seminal": true,
+          "id": "SEM-005"
+        }
+      ],
+      "grade": "A",
+      "relatedCards": [
+        "D01-011",
+        "D01-012",
+        "D01-013",
+        "D01-039"
+      ],
+      "relatedNumbers": [
+        "KN-030",
+        "KN-031"
+      ]
+    }
+  },
+  {
+    "id": "D01-050",
+    "domain": 1,
+    "subdomain": "RPL Evaluation",
+    "difficulty": 4,
+    "type": "yes_no_decision",
+    "tags": [
+      "RPL",
+      "thrombophilia",
+      "antiphospholipid",
+      "not-recommended"
+    ],
+    "front": {
+      "stem": "A 32-year-old G3P0 with three consecutive first-trimester losses presents for RPL evaluation. She has no personal or family history of thrombotic events. A colleague suggests ordering a full thrombophilia panel including Factor V Leiden, prothrombin gene mutation, protein C, protein S, and antithrombin III in addition to antiphospholipid antibodies.",
+      "question": "Is routine inherited thrombophilia screening recommended for recurrent pregnancy loss?",
+      "distractors": [
+        "Yes, all women with RPL should have complete thrombophilia testing because inherited thrombophilias double miscarriage risk (prospective cohorts have failed to confirm the association seen in retrospective case-control studies)",
+        "Yes, because anticoagulation therapy for thrombophilia-positive RPL patients improves live birth rates (RCTs of LMWH for inherited thrombophilia-associated RPL have NOT shown benefit)",
+        "No, but only because treatment is contraindicated in pregnancy (treatment is not contraindicated; heparin is safe in pregnancy. The issue is that screening is not recommended because even positive results do not lead to proven effective therapy)"
+      ]
+    },
+    "back": {
+      "answer": "No. Routine thrombophilia screening is NOT recommended for RPL. ASRM states that prospective cohort studies have failed to confirm the association between inherited thrombophilias and recurrent pregnancy loss that was suggested by earlier retrospective case-control studies. Furthermore, even when thrombophilias are identified, anticoagulation therapy has not been proven to improve outcomes in RPL patients without antiphospholipid syndrome.",
+      "explanation": "This is a critical distinction between inherited thrombophilias and antiphospholipid syndrome. The ASRM RPL guideline specifically recommends AGAINST screening for Factor V Leiden, prothrombin G20210A, protein C/S deficiency, and antithrombin III deficiency. The recommendation FOR testing is limited to antiphospholipid antibodies (lupus anticoagulant, anticardiolipin IgG/IgM, anti-beta2-glycoprotein I). The only proven effective treatment in RPL is for antiphospholipid syndrome: low-dose aspirin plus unfractionated heparin BID, which achieves a 74.3% LBR versus 42.9% with aspirin alone.",
+      "mechanism": "Antiphospholipid antibodies cause placental thrombosis and direct trophoblast injury through complement activation, disrupting spiral artery remodeling. This is a distinct pathophysiology from inherited thrombophilias, where the hypercoagulable state is systemic but the evidence for placental-specific thrombotic effects sufficient to cause pregnancy loss is weak. The negative prospective data suggest that the initial case-control associations were confounded by selection bias.",
+      "keyNumbers": [
+        "APS prevalence in RPL: 8-42% (mean 15%)",
+        "Aspirin + heparin LBR: 74.3%",
+        "Aspirin alone LBR: 42.9%",
+        "Balanced translocation prevalence in RPL couples: 2-5%"
+      ],
+      "pearls": [
+        "Also NOT recommended for RPL: ANA, NK cell testing, IVIG, paternal leukocyte immunization",
+        "The ONLY proven treatment in RPL is aspirin + heparin for antiphospholipid syndrome",
+        "Prednisone for RPL is NOT recommended (increases gestational HTN and GDM risk)",
+        "Up to 50% of RPL has no identified etiology, but prognosis is still >50-60% for next success"
+      ],
+      "boardTrap": "Common mistake: ordering a complete thrombophilia panel in all RPL patients. The board tests whether you can distinguish antiphospholipid antibody testing (recommended) from inherited thrombophilia screening (not recommended). Another trap: recommending LMWH for Factor V Leiden-positive RPL patients.",
+      "edgeCases": "Inherited thrombophilia testing MAY be considered in patients with a personal or strong family history of venous thromboembolism, but this is for VTE risk management, not for RPL treatment. In such patients, the thrombophilia result may affect peripartum anticoagulation decisions but does not change the RPL-specific management.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-069",
+          "short": "Recurrent Pregnancy Loss 2012",
+          "grade": "B"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D01-019",
+        "D01-020",
+        "D01-021"
+      ],
+      "relatedNumbers": [
+        "KN-012",
+        "KN-013"
+      ]
+    }
+  },
+  {
+    "id": "D01-051",
+    "domain": 1,
+    "subdomain": "Male Infertility Treatment",
+    "difficulty": 3,
+    "type": "pathophysiology",
+    "tags": [
+      "testosterone",
+      "spermatogenesis",
+      "contraindicated",
+      "HPG-axis"
+    ],
+    "front": {
+      "stem": "A 36-year-old man with low testosterone (220 ng/dL) and oligozoospermia (8 million/mL) was started on exogenous testosterone replacement by his PCP for fatigue and low libido. He presents 4 months later with azoospermia.",
+      "question": "Why does exogenous testosterone suppress spermatogenesis, and what alternatives should have been used?",
+      "distractors": [
+        "Testosterone directly damages Sertoli cells, causing irreversible germinal aplasia (the mechanism is HPG axis suppression, not direct toxicity; it is typically reversible upon discontinuation)",
+        "Testosterone decreases estrogen levels needed for spermatogenesis (testosterone increases aromatization to estrogen; the mechanism is suppression of FSH and intratesticular testosterone via negative feedback)",
+        "Exogenous testosterone competes with dihydrotestosterone at the androgen receptor in the testis (the mechanism is central, not peripheral -- negative feedback on hypothalamic GnRH and pituitary gonadotropins)"
+      ]
+    },
+    "back": {
+      "answer": "Exogenous testosterone suppresses the hypothalamic-pituitary-gonadal axis through negative feedback, reducing GnRH pulsatility, FSH, and LH secretion. Without LH stimulation, Leydig cell intratesticular testosterone (which must be 50-100x higher than serum levels for spermatogenesis) plummets. Without FSH, Sertoli cell support of spermatogenesis fails. Alternatives include SERMs (clomiphene, tamoxifen), aromatase inhibitors, and hCG -- all of which raise endogenous testosterone while preserving or enhancing gonadotropin secretion.",
+      "explanation": "This is one of the highest-yield male infertility board topics. Exogenous testosterone monotherapy is explicitly CONTRAINDICATED in men seeking fertility per AUA/ASRM guidelines. Intratesticular testosterone must be 50-100 times serum concentration for normal spermatogenesis. Exogenous testosterone raises serum levels while paradoxically depleting intratesticular testosterone by suppressing LH-driven Leydig cell production. Recovery after discontinuation typically takes 3-6 months but may extend longer. Spermatogenesis usually recovers to baseline, though some men with borderline function may not fully recover.",
+      "mechanism": "The hypothalamus detects elevated circulating testosterone and reduces GnRH pulse frequency and amplitude. The anterior pituitary consequently decreases LH and FSH secretion. LH is required for Leydig cell testosterone production -- the intratesticular concentration needed for spermatogenesis is 50-100x serum level. FSH supports Sertoli cell function including production of androgen-binding protein, inhibin, and growth factors essential for spermatogonial survival and meiotic progression. Without both signals, spermatogenesis arrests.",
+      "keyNumbers": [
+        "Intratesticular testosterone: 50-100x serum level",
+        "Testosterone deficiency threshold: <300 ng/dL",
+        "Recovery time: typically 3-6 months after discontinuation",
+        "43% of normozoospermic infertile men have testosterone deficiency symptoms"
+      ],
+      "pearls": [
+        "hCG stimulates Leydig cells directly (mimics LH), maintaining intratesticular testosterone",
+        "SERMs block estrogen negative feedback at the hypothalamus, increasing GnRH/LH/FSH",
+        "FSH analogues for idiopathic infertility may improve sperm concentration and LBR",
+        "Supplements/antioxidants for male infertility: no specific agent can be recommended per ASRM"
+      ],
+      "boardTrap": "Common mistake: not recognizing exogenous testosterone as the cause of azoospermia. PCP-prescribed testosterone for hypogonadal symptoms in men of reproductive age is one of the most common iatrogenic causes of male infertility seen in REI practice.",
+      "edgeCases": "Men who have been on long-term (>1 year) exogenous testosterone may have prolonged recovery, occasionally exceeding 12 months. Some sources describe persistent azoospermia in men with previously borderline spermatogenesis. hCG can be used as bridge therapy during recovery from exogenous testosterone.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-044",
+          "short": "Male Infertility Treatment (AUA/ASRM Part II) 2021",
+          "grade": "B"
+        },
+        {
+          "short": "Finkelstein JS et al. JCEM 1991;73:609",
+          "pmid": "1809178",
+          "id": "SEM-006",
+          "seminal": true
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D01-009",
+        "D01-010",
+        "D01-033"
+      ],
+      "relatedNumbers": [
+        "KN-010"
+      ]
+    }
+  },
+  {
+    "id": "D01-052",
+    "domain": 1,
+    "subdomain": "Hydrosalpinx Management",
+    "difficulty": 3,
+    "type": "yes_no_decision",
+    "tags": [
+      "hydrosalpinx",
+      "salpingectomy",
+      "IVF-outcomes",
+      "ovarian-reserve"
+    ],
+    "front": {
+      "stem": "A 34-year-old undergoing her second IVF cycle has a visible hydrosalpinx on transvaginal ultrasound. Her first IVF cycle with 2 good-quality blastocysts transferred resulted in a chemical pregnancy only. She is concerned that salpingectomy will damage her already borderline ovarian reserve (AMH 1.1 ng/mL).",
+      "question": "Is salpingectomy indicated, and does it impair ovarian reserve?",
+      "distractors": [
+        "Salpingectomy is unnecessary because the hydrosalpinx effect is overstated (hydrosalpinges reduce IVF pregnancy, implantation, and delivery rates by approximately 50%; salpingectomy is Grade A recommended)",
+        "Salpingectomy should be avoided because it significantly reduces AMH and antral follicle count (the preponderance of evidence shows salpingectomy does NOT impair ovarian reserve or stimulation parameters)",
+        "Aspiration of the hydrosalpinx at egg retrieval is equivalent to salpingectomy (aspiration is superior to no intervention but inferior to salpingectomy, which remains the gold standard)"
+      ]
+    },
+    "back": {
+      "answer": "Yes. Salpingectomy is indicated for surgically irreparable hydrosalpinx prior to IVF -- this is a Grade A recommendation. Salpingectomy does NOT impair ovarian reserve. The preponderance of evidence shows no difference in stimulation parameters or IVF outcomes after salpingectomy. Hydrosalpinges visible on ultrasound reduce IVF pregnancy, implantation, and delivery rates by approximately 50%.",
+      "explanation": "Meta-analyses consistently show that hydrosalpinges exert a toxic effect on the endometrium through leakage of inflammatory fluid into the uterine cavity. This embryotoxic fluid impairs implantation and early embryo development. Salpingectomy eliminates this effect and is supported by the highest level of evidence. The concern about ovarian reserve damage is common among patients and even some practitioners, but surgical data show that careful salpingectomy preserving the mesosalpinx vasculature does not compromise the ipsilateral ovary. Proximal tubal occlusion is an effective alternative when salpingectomy is technically challenging.",
+      "mechanism": "Hydrosalpinx fluid contains prostaglandins, cytokines (TNF-alpha, IL-1, IL-6), and endotoxins that impair endometrial receptivity by disrupting integrin expression and leukemia inhibitory factor (LIF) signaling. The fluid is mechanically embryotoxic -- direct culture of embryos in hydrosalpinx fluid reduces blastocyst development. Retrograde flow through the tubal ostium delivers this fluid to the endometrial cavity, explaining why ultrasound-visible hydrosalpinges (which correlate with larger fluid volumes) have worse IVF outcomes than small ones.",
+      "keyNumbers": [
+        "Hydrosalpinx IVF outcome reduction: ~50%",
+        "Salpingectomy for hydrosalpinx: Grade A",
+        "Proximal occlusion: Grade B alternative",
+        "Aspiration: superior to no intervention but inferior to salpingectomy"
+      ],
+      "pearls": [
+        "Ultrasound-visible hydrosalpinges may have more significant effects than those found only at laparoscopy",
+        "Mild hydrosalpinx in women <37 with no other factors: neosalpingostomy may achieve 58-77% pregnancy rates",
+        "Proximal tubal occlusion by hysteroscopic insertion or laparoscopic clip is an alternative to salpingectomy"
+      ],
+      "boardTrap": "Common mistake: avoiding salpingectomy out of concern for ovarian reserve. The evidence consistently shows no reserve impairment. Another trap: choosing aspiration alone instead of salpingectomy -- aspiration provides temporary relief but the hydrosalpinx recurs.",
+      "edgeCases": "In patients with extremely poor ovarian reserve or extensive pelvic adhesions making salpingectomy surgically risky, proximal tubal occlusion or ultrasound-guided aspiration on the day of transfer are reasonable alternatives, though less effective than salpingectomy.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-039",
+          "short": "Tubal Surgery in Era of ART 2021",
+          "grade": "A"
+        },
+        {
+          "short": "Camus E et al. Hum Reprod 1999;14:1243-9",
+          "pmid": "10573038",
+          "id": "SEM-007",
+          "seminal": true
+        }
+      ],
+      "grade": "A",
+      "relatedCards": [
+        "D01-016",
+        "D01-017",
+        "D01-038"
+      ],
+      "relatedNumbers": [
+        "KN-022"
+      ]
+    }
+  },
+  {
+    "id": "D01-053",
+    "domain": 1,
+    "subdomain": "Varicocele Management",
+    "difficulty": 3,
+    "type": "yes_no_decision",
+    "tags": [
+      "varicocele",
+      "subclinical",
+      "male-factor",
+      "surgery"
+    ],
+    "front": {
+      "stem": "A 30-year-old man with 18 months of infertility has a normal semen analysis. Physical exam reveals no palpable varicocele. A scrotal ultrasound, ordered by his PCP, shows a left-sided subclinical varicocele with reflux on Valsalva.",
+      "question": "Is varicocele repair indicated for this patient?",
+      "distractors": [
+        "Yes, any varicocele with documented reflux should be repaired (subclinical varicoceles detected only on imaging should NOT be repaired per AUA/ASRM guidelines)",
+        "Yes, because varicocele repair may improve future fertility potential even with normal SA (no benefit has been demonstrated for repair of subclinical varicoceles)",
+        "No, but routine scrotal ultrasound was appropriate as part of male infertility evaluation (routine scrotal ultrasound is NOT recommended for initial male infertility evaluation per AUA/ASRM)"
+      ]
+    },
+    "back": {
+      "answer": "No. Do NOT operate on subclinical (imaging-only) varicoceles -- no benefit has been demonstrated. Varicocele repair is indicated only for clinically palpable varicoceles in men with abnormal semen parameters who are in couples with otherwise unexplained infertility. Furthermore, routine scrotal ultrasound is NOT recommended as part of the initial male infertility evaluation per AUA/ASRM guidelines.",
+      "explanation": "The AUA/ASRM guideline makes a clear distinction between clinical varicoceles (palpable on physical exam, graded I-III) and subclinical varicoceles (detected only by imaging). Only clinical varicoceles with concurrent semen abnormalities warrant repair. This patient has a normal SA and a subclinical varicocele -- neither criterion for repair is met. Subinguinal microsurgical varicocelectomy is the preferred technique when repair is indicated, with a pooled pregnancy rate of 42% (95% CI 26-61%) versus 17% baseline. Scrotal ultrasound in the initial evaluation is not recommended and leads to overdiagnosis of subclinical findings that do not change management.",
+      "mechanism": "Varicoceles impair spermatogenesis through elevated scrotal temperature, reflux of adrenal and renal metabolites, and increased oxidative stress in the testicular microenvironment. However, these effects require a threshold of venous incompetence that correlates with clinical palpability. Subclinical reflux detected only by ultrasound falls below this threshold, explaining the lack of benefit from repair.",
+      "keyNumbers": [
+        "Varicocele repair pregnancy rate: 42% (95% CI 26-61%)",
+        "Baseline without treatment: 17%",
+        "NOA + varicocele repair: 9.6% return of adequate motile sperm"
+      ],
+      "pearls": [
+        "Subinguinal microsurgical approach has the highest pregnancy rate and lowest recurrence",
+        "NOA patients with varicocele may benefit from repair: 9.6% return adequate motile sperm, up to 35% detectable rare sperm",
+        "Isolated right varicocele warrants abdominal imaging (rule out retroperitoneal mass)"
+      ],
+      "boardTrap": "Common mistake: repairing a subclinical varicocele because the ultrasound shows reflux. The board tests whether you know the distinction between clinical and subclinical, and that subclinical repair has no proven benefit.",
+      "edgeCases": "In men with NOA and a clinically palpable varicocele, repair may enable return of sperm to the ejaculate in ~10% of cases, potentially avoiding the need for surgical sperm retrieval. This is a niche but board-relevant indication.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-044",
+          "short": "Male Infertility Treatment (AUA/ASRM Part II) 2021",
+          "grade": "B"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D01-009",
+        "D01-010",
+        "D01-042"
+      ],
+      "relatedNumbers": [
+        "KN-009"
+      ]
+    }
+  },
+  {
+    "id": "D01-054",
+    "domain": 1,
+    "subdomain": "Obesity and ART",
+    "difficulty": 3,
+    "type": "edge_case",
+    "tags": [
+      "obesity",
+      "BMI",
+      "IVF-access",
+      "euploid-miscarriage"
+    ],
+    "front": {
+      "stem": "A 36-year-old woman with BMI 42 kg/m2 and 2 years of anovulatory infertility is referred for IVF after failing letrozole and metformin. Your clinic has a BMI cutoff of 40 for IVF treatment. She asks if weight loss before IVF will improve her live birth rate.",
+      "question": "What does ASRM say about BMI cutoffs for ART access, and does pre-IVF weight loss improve live birth rates in ovulatory women?",
+      "distractors": [
+        "ASRM endorses a BMI cutoff of 40 for IVF based on safety and efficacy data (no society-wide BMI threshold for ART exists; obesity should NOT be sole criterion for denying treatment)",
+        "Pre-IVF weight loss consistently improves LBR in all populations (pre-IVF weight loss has NOT improved LBR in ovulatory women in RCTs)",
+        "Obese women have equivalent euploid miscarriage rates to non-obese women, so obesity mainly affects oocyte retrieval logistics (euploid miscarriage rate in obese women is 46-58% vs. 34-37% in non-obese, suggesting endometrial/implantation effects)"
+      ]
+    },
+    "back": {
+      "answer": "ASRM states that obesity should NOT be the sole criterion for denying treatment access, and no society-wide BMI threshold for ART exists. Pre-IVF weight loss has NOT improved live birth rates in ovulatory women. However, obesity increases miscarriage risk (OR 1.31, 95% CI 1.18-1.46), recurrent miscarriage risk (OR 1.75), and euploid miscarriage rate (46-58% vs. 34-37% in non-obese). Bariatric surgery patients should defer pregnancy a minimum of 12-18 months post-procedure.",
+      "explanation": "This is a nuanced board topic that tests ethics, evidence, and clinical judgment simultaneously. While obesity increases anesthetic risk and reduces IVF success, ASRM explicitly states that clinic-imposed BMI cutoffs should not deny access. The euploid miscarriage data are particularly illuminating: the elevated loss rate in obese women even with chromosomally normal embryos demonstrates an endometrial/implantation-specific effect of obesity independent of oocyte quality. Pre-IVF weight loss trials in ovulatory women have failed to show LBR improvement, though anovulatory women with PCOS do benefit from weight loss for ovulation restoration.",
+      "mechanism": "Obesity impairs endometrial receptivity through chronic low-grade inflammation, altered adipokine signaling (elevated leptin, reduced adiponectin), insulin resistance affecting endometrial decidualization, and altered steroid hormone metabolism. The elevated euploid miscarriage rate indicates that the implantation/placentation failure occurs downstream of oocyte quality, likely at the endometrial-embryo interface.",
+      "keyNumbers": [
+        "Miscarriage OR in obesity: 1.31 (95% CI 1.18-1.46)",
+        "Recurrent miscarriage OR: 1.75",
+        "Euploid miscarriage: 46-58% (obese) vs. 34-37% (non-obese)",
+        "Anovulatory infertility at BMI >=32: RR 2.7",
+        "Post-bariatric pregnancy deferral: 12-18 months minimum"
+      ],
+      "pearls": [
+        "The euploid miscarriage data isolate an endometrial effect of obesity independent of oocyte aneuploidy",
+        "No society-wide BMI threshold for ART exists per ASRM",
+        "Pre-IVF weight loss shows no LBR benefit in ovulatory women specifically"
+      ],
+      "boardTrap": "Common mistake: imposing arbitrary BMI cutoffs as absolute contraindications to IVF. ASRM says obesity should not be the sole denial criterion. Another trap: recommending weight loss to improve LBR in ovulatory obese women -- the data do not support this.",
+      "edgeCases": "Anovulatory obese women with PCOS DO benefit from weight loss -- even 5-10% weight reduction can restore ovulation. The distinction between ovulatory and anovulatory populations is critical. Post-bariatric surgery patients need micronutrient monitoring and must wait 12-18 months before conception.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-032",
+          "short": "Obesity and Reproduction 2021",
+          "grade": "B"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D01-026",
+        "D01-027"
+      ],
+      "relatedNumbers": [
+        "KN-039"
+      ]
+    }
+  },
+  {
+    "id": "D01-055",
+    "domain": 1,
+    "subdomain": "Recurrent Pregnancy Loss",
+    "difficulty": 4,
+    "type": "edge_case",
+    "tags": [
+      "RPL",
+      "septate-uterus",
+      "metroplasty",
+      "IVF-PGT"
+    ],
+    "front": {
+      "stem": "A 29-year-old G4P0 with four consecutive first-trimester losses is found to have a partial septate uterus and a balanced reciprocal translocation (carrier) on karyotype. She asks whether IVF with PGT for the translocation should be her next step.",
+      "question": "For RPL patients who are balanced translocation carriers, is IVF/PGT recommended over natural conception? Should the septate uterus be addressed first?",
+      "distractors": [
+        "IVF/PGT is the standard recommendation for all balanced translocation RPL carriers (ASRM states that cumulative natural conception LBR of 55-74% exceeds IVF/PGT LBR of 31-35% per cycle)",
+        "The septate uterus is incidental and does not need correction since the translocation explains the losses (the septate uterus has a 44.3% loss rate and should be corrected; the dual pathology makes this complex)",
+        "Correct the septum but proceed directly to IVF/PGT to address both problems simultaneously (correcting the septum is appropriate, but natural conception may be reasonable given the high cumulative LBR for translocation carriers)"
+      ]
+    },
+    "back": {
+      "answer": "Address the septate uterus first with hysteroscopic metroplasty -- it is the most common uterine anomaly, the most treatable, and has a loss rate of 44.3% (post-correction LBR 83.2%). For the balanced translocation, IVF/PGT is NOT routinely recommended over natural conception: cumulative natural conception LBR is 55-74% versus 31-35% per IVF/PGT cycle. After septum correction, expectant management with natural conception is reasonable, with IVF/PGT reserved if losses continue.",
+      "explanation": "This patient has two identified causes of RPL, and the management of each differs. The septate uterus has clear surgical treatment with excellent outcomes -- hysteroscopic metroplasty reduces the loss rate dramatically. The balanced translocation is more nuanced: while PGT can select against unbalanced segregation products, the per-cycle IVF/PGT LBR of 31-35% is substantially lower than the cumulative natural conception LBR of 55-74%. This reflects the fact that most unbalanced products result in early, pre-clinical loss (natural selection), and the cost/time/physical burden of IVF cycles must be weighed against the relatively favorable natural prognosis.",
+      "mechanism": "Septate uteri cause RPL through poor vascularization of the septum -- the fibromuscular tissue lacks the normal myometrial spiral arteries, leading to inadequate decidualization and implantation failure or early placental insufficiency. Balanced translocations cause RPL through meiotic segregation producing unbalanced gametes. However, the majority of unbalanced products are so severely affected (trisomy/monosomy for large segments) that they fail before clinical recognition, giving rise to the high eventual success rate with natural conception.",
+      "keyNumbers": [
+        "Septate uterus loss rate: 44.3%",
+        "Post-metroplasty LBR: 83.2%",
+        "Balanced translocation prevalence in RPL: 2-5%",
+        "Natural conception cumulative LBR (translocation carriers): 55-74%",
+        "IVF/PGT LBR per cycle: 31-35%"
+      ],
+      "pearls": [
+        "The septate uterus is the most common anomaly AND the most treatable -- always address it",
+        "HSG cannot reliably differentiate septate from bicornuate uteri -- 3D ultrasound or MRI needed",
+        "Uterine anomaly prevalence in RPL: 12.6% vs. 4.3% in fertile population",
+        "IVF/PGT for translocation adds cost and physical burden with lower per-cycle success than natural conception"
+      ],
+      "boardTrap": "Common mistake: recommending IVF/PGT as first-line for all balanced translocation RPL carriers. The counterintuitive data show that natural conception with expectant management produces higher cumulative success. Another trap: ignoring the septum because you found the translocation.",
+      "edgeCases": "If the translocation involves small segments with many possible viable unbalanced products (e.g., Robertsonian translocations with higher rates of viable trisomy), the risk-benefit of PGT shifts. Also, if the couple has been trying for >2 years post-metroplasty with continued losses, IVF/PGT becomes more reasonable.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-069",
+          "short": "Recurrent Pregnancy Loss 2012",
+          "grade": "B"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D01-019",
+        "D01-020",
+        "D01-022"
+      ],
+      "relatedNumbers": [
+        "KN-013",
+        "KN-014"
+      ]
+    }
+  },
+  {
+    "id": "D02-043",
+    "domain": 2,
+    "subdomain": "PGT-A Utility Debate",
+    "difficulty": 4,
+    "type": "guideline_evolution",
+    "tags": [
+      "PGT-A",
+      "STAR-trial",
+      "China-RCT",
+      "donor-oocytes",
+      "paradigm-shift"
+    ],
+    "front": {
+      "stem": "PGT-A adoption in the US increased from 14% of IVF cycles in 2014 to 44% in 2019. A patient asks whether universal PGT-A is the standard of care.",
+      "question": "What is the current ASRM position on routine PGT-A for all IVF patients, and what key RCT data drove this conclusion? How does the evidence differ for donor oocyte cycles specifically?",
+      "distractors": [
+        "ASRM recommends routine PGT-A for all patients given its increasing adoption and improved per-transfer rates (ASRM explicitly states routine PGT-A CANNOT be recommended for all IVF patients)",
+        "The China RCT showed PGT-A was superior to conventional IVF (the China RCT showed conventional IVF was NONINFERIOR: LBR 81.8% vs. 77.2%)",
+        "PGT-A improves donor oocyte cycle outcomes (SART data show PGT-A is associated with REDUCED LBR in donor cycles: OR 0.65)"
+      ]
+    },
+    "back": {
+      "answer": "ASRM 2024: routine PGT-A for all IVF patients CANNOT be recommended. The STAR trial (n=661, ages 25-40) showed no ITT difference (41.8% vs. 43.5%) with a post-hoc benefit only in women 35-40. The China RCT (n=1,212, ages 20-37) showed conventional IVF was noninferior (LBR 81.8% vs. 77.2%). For donor oocyte cycles, the evidence argues AGAINST PGT-A: SART data show reduced LBR with PGT-A (OR 0.65, 95% CI 0.53-0.80, P<0.001). PGT-A is also NOT recommended for advanced paternal age alone or male factor alone.",
+      "explanation": "The evolution from FISH-based PGS (which REDUCED LBR in the Mastenbroek 2007 trial) to NGS-based PGT-A shifted the technology but not the fundamental question of whether universal screening improves cumulative outcomes. While PGT-A undeniably improves per-transfer implantation rates (by selecting euploid embryos), it does not improve intent-to-treat cumulative live birth rates in favorable-prognosis populations. The NNT for women >37 is 21 cycles (35 embryo transfers) for one additional live birth. The donor oocyte finding is striking: PGT-A actually reduces LBR, likely by discarding mosaic or misclassified embryos that would have implanted successfully.",
+      "mechanism": "PGT-A selects against aneuploid and mosaic embryos, improving per-transfer success. However, it reduces the total transferable embryo pool. For young patients with high euploid rates, the embryos discarded include false-positive aneuploid calls and mosaic embryos that could self-correct (1 in 6 potentially viable embryos discarded per PGT-M data). The net effect on cumulative LBR is neutral or negative when accounting for the cost of testing, biopsy-related damage, and reduced embryo inventory.",
+      "keyNumbers": [
+        "STAR trial ITT: 41.8% vs. 43.5% (no difference)",
+        "China RCT: 81.8% vs. 77.2% (conventional noninferior)",
+        "Donor oocyte PGT-A: OR 0.65 for LBR",
+        "NNT (women >37): 21 cycles",
+        "PGT-A adoption: 14% (2014) to 44% (2019)"
+      ],
+      "pearls": [
+        "Mastenbroek 2007: FISH-based PGS actually REDUCED LBR -- prompted move to 24-chromosome testing",
+        "Day 7 blastocysts: reduced euploidy (40.5% vs. 54.7%) and implantation (OR 0.28-0.32)",
+        "50% of PGT-M unaffected embryos were aneuploid -- showing concurrent PGT-A value in PGT-M cycles",
+        "1 in 6 embryos with reproductive potential would be discarded for mosaicism/false aneuploidy"
+      ],
+      "boardTrap": "Common mistake: recommending PGT-A for all IVF patients based on per-transfer rates. The board tests whether you understand that ITT cumulative rates (which matter clinically) are not improved. The donor oocyte OR 0.65 is a classic board question.",
+      "edgeCases": "PGT-A may benefit women >=37 with good ovarian reserve (STAR post-hoc: 51% vs. 37% per transfer). It also supports eSET policy in older patients. SART data show increasing PGT-A benefit with age (OR 1.31 at <35 to 3.8 at >42 for RPL population). The decision should be individualized.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-008",
+          "short": "PGT-A 2024",
+          "grade": "B"
+        },
+        {
+          "short": "Yan et al. (China RCT) 2021",
+          "seminal": true,
+          "pmid": "35480164",
+          "id": "SEM-008"
+        },
+        {
+          "short": "Mastenbroek et al. NEJM 2007",
+          "seminal": true,
+          "pmid": "17626057",
+          "id": "SEM-009"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D02-001",
+        "D02-002",
+        "D02-003",
+        "D02-024"
+      ],
+      "relatedNumbers": [
+        "KN-043",
+        "KN-044"
+      ]
+    }
+  },
+  {
+    "id": "D02-044",
+    "domain": 2,
+    "subdomain": "Mosaic Embryo Transfer",
+    "difficulty": 4,
+    "type": "multi_step",
+    "tags": [
+      "mosaicism",
+      "PGT-A",
+      "counseling",
+      "prenatal-testing",
+      "amniocentesis"
+    ],
+    "front": {
+      "stem": "Step 1: A 38-year-old completes IVF and PGT-A. Of 5 blastocysts biopsied, results are: 1 euploid, 2 aneuploid (trisomy 21, monosomy 16), and 2 mosaic (one low-level monosomy 4, one complex mosaic with 3 chromosomes involved).\n\nStep 2: The euploid embryo is transferred and fails to implant. She asks about transferring a mosaic embryo.\n\nStep 3: She becomes pregnant after transfer of the low-level monosomy 4 mosaic embryo. What prenatal testing is indicated?",
+      "question": "At each step, how do you counsel and manage this patient, particularly regarding the mosaic embryo hierarchy, transfer decision, and post-transfer prenatal testing?",
+      "distractors": [
+        "Step 2: Mosaic embryos should never be transferred; recommend a new IVF cycle (mosaic embryos CAN be transferred with appropriate counseling; ASRM requires clinics to have a written policy on mosaic management)",
+        "Step 3: cfDNA (NIPT) is sufficient for prenatal testing after mosaic transfer (cfDNA is NOT designed to detect mosaicism because it analyzes placental DNA; amniocentesis is preferred)",
+        "Step 2: Transfer the complex mosaic first since all mosaic embryos have equal potential (>=3 mosaic chromosomes reduces pregnancy potential; lower percentage mosaicism and segmental aneuploidies have higher pregnancy rates)"
+      ]
+    },
+    "back": {
+      "answer": "Step 1: The mosaic embryos should be ranked -- the low-level monosomy 4 is preferable (lower % mosaicism, single chromosome, non-imprinted). The complex mosaic with 3 chromosomes has reduced pregnancy potential. Step 2: After euploid transfer failure, mosaic transfer is appropriate with genetic counseling. Clinics MUST have a written policy on mosaic embryo management. Counsel on the <1% fetal aneuploidy rate from 2,759 transferred mosaic embryos, but also the >2x SAB rate versus euploid. Step 3: Amniocentesis is the preferred prenatal test after mosaic embryo transfer. cfDNA (NIPT) is NOT designed to detect mosaicism because it analyzes placental (trophoblast-derived) DNA, which is the same tissue that was biopsied and found mosaic.",
+      "explanation": "Mosaic embryo management is one of the most rapidly evolving areas in ART. The first mosaic live births were documented in 2015. ASRM's key points: a mosaic PGT-A result may represent true mosaicism, a euploid embryo (artifact), an aneuploid embryo (misclassification), or DNA amplification bias. The mosaic result rate varies from 2% to >20% depending on laboratory factors. The largest retrospective (n=1,000) showed lower implantation and >2x SAB rate versus euploid, but the fetal aneuploidy rate from 2,759 transferred mosaic embryos was <1%. Ranking considerations: lower percentage mosaicism is better, segmental aneuploidies are more likely false-positive, >=3 mosaic chromosomes reduces pregnancy potential, and UPD-imprinted chromosomes (6, 7, 11, 14, 15, 20) deserve extra caution.",
+      "mechanism": "Mosaicism arises from mitotic errors in the early embryo, creating cell populations with different chromosomal constitutions. Trophectoderm biopsy samples 5-10 cells and may not represent the inner cell mass. Self-correction mechanisms include preferential allocation of aneuploid cells to the trophoblast lineage, apoptotic elimination of aneuploid cells, and corrective mitotic events. These mechanisms explain why the fetal aneuploidy rate is far lower than the initial mosaic diagnosis rate.",
+      "keyNumbers": [
+        "Fetal aneuploidy from mosaic transfer: <1% (of 2,759 transfers)",
+        "Mosaic SAB rate: >2x euploid",
+        "Mosaic result rate: 2% to >20%",
+        "UPD-imprinted chromosomes: 6, 7, 11, 14, 15, 20",
+        "Monosomy vs. trisomy: no difference in outcomes"
+      ],
+      "pearls": [
+        "cfDNA analyzes placental DNA (same lineage as trophectoderm biopsy) and is NOT designed to detect mosaicism",
+        "Amniocentesis samples fetal cells directly and is the preferred prenatal test after mosaic transfer",
+        "Segmental mosaicism is more likely a false-positive and carries higher pregnancy rates",
+        "Clinics MUST have a written policy on mosaic embryo disposition"
+      ],
+      "boardTrap": "Common mistake: relying on cfDNA/NIPT for prenatal testing after mosaic transfer. The board tests whether you understand that NIPT analyzes placental (trophoblast) DNA, which is the same tissue lineage that yielded the mosaic result at biopsy. Amniocentesis samples fetal cells directly.",
+      "edgeCases": "Mosaic embryos involving UPD-imprinted chromosomes (6, 7, 11, 14, 15, 20) warrant special caution due to the risk of uniparental disomy with associated imprinting disorders (e.g., Beckwith-Wiedemann on 11, Prader-Willi/Angelman on 15). These should be discussed with a genetic counselor before transfer.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-019",
+          "short": "Mosaic PGT-A Management 2023",
+          "grade": "C"
+        },
+        {
+          "short": "Greco et al. 2015 (first mosaic live births)",
+          "seminal": true,
+          "pmid": "26260813",
+          "id": "SEM-010"
+        },
+        {
+          "short": "Munne et al. 2017 (mosaicism categories)",
+          "pmid": "28390690",
+          "id": "SEM-011",
+          "seminal": true
+        }
+      ],
+      "grade": "C",
+      "relatedCards": [
+        "D02-005",
+        "D02-025",
+        "D02-029"
+      ],
+      "relatedNumbers": [
+        "KN-046"
+      ]
+    }
+  },
+  {
+    "id": "D02-045",
+    "domain": 2,
+    "subdomain": "ICSI Indications",
+    "difficulty": 3,
+    "type": "yes_no_decision",
+    "tags": [
+      "ICSI",
+      "non-male-factor",
+      "DOR",
+      "AMA",
+      "NNT"
+    ],
+    "front": {
+      "stem": "A 40-year-old with diminished ovarian reserve (AMH 0.5 ng/mL, AFC 4) retrieves only 3 oocytes during her IVF cycle. The embryologist asks whether ICSI should be performed on all oocytes given the low yield, to maximize fertilization.",
+      "question": "Is ICSI indicated for low oocyte yield without male factor? What about for advanced maternal age?",
+      "distractors": [
+        "Yes, ICSI should always be used with low oocyte yield to maximize fertilization of each oocyte (ICSI for low oocyte yield does NOT improve LBR; SART DOR analysis showed ICSI LBR 20.4% vs. IVF 21.9%)",
+        "Yes, because at age 40, ICSI improves live birth rates (ICSI for advanced maternal age does NOT improve LBR; fertilization was similar at 64% vs. 67%, LBR 11.9% IVF vs. 9.6% ICSI)",
+        "No, but the NNT to prevent fertilization failure is only 5, making it cost-effective (the NNT is 33, not 5 -- meaning 33 unnecessary ICSI procedures to prevent one fertilization failure)"
+      ]
+    },
+    "back": {
+      "answer": "No. ICSI for low oocyte yield does NOT improve live birth outcomes. A DOR-specific SART analysis showed ICSI LBR of 20.4% versus conventional IVF 21.9% (P=0.002, ICSI actually lower). ICSI for advanced maternal age also does NOT improve LBR (fertilization 64% vs. 67%, LBR 11.9% IVF vs. 9.6% ICSI). The overall NNT to prevent one fertilization failure is 33 -- meaning 33 unnecessary ICSI procedures for each failure prevented.",
+      "explanation": "ICSI use in the US exploded from 15.4% to 66.9% of non-male-factor cycles (1996-2012) without proportional LBR improvement. ASRM concludes that routine ICSI for all oocytes without male factor is NOT supported. The data for specific non-male-factor indications are consistently negative for LBR: low oocyte yield, advanced age, unexplained infertility (higher fertilization but no LBR difference), and poor oocyte quality. ICSI IS beneficial for: prior failed fertilization, PGT-M (contamination concern), and cryopreserved oocytes (zona changes). The IVM paradox is notable: ICSI gives higher fertilization (69.3% vs. 37.7%) but LOWER implantation and pregnancy.",
+      "mechanism": "ICSI bypasses the zona pellucida and cumulus cell interaction entirely, directly injecting a single sperm into the ooplasm. While this prevents total fertilization failure, it does not improve oocyte competence, which in DOR and AMA is the limiting factor. The mechanical manipulation adds stress to already compromised oocytes without addressing the fundamental age-related defects in meiotic spindle integrity, mitochondrial function, and cytoplasmic maturation.",
+      "keyNumbers": [
+        "NNT to prevent fertilization failure: 33",
+        "DOR: ICSI 20.4% vs. IVF 21.9% (P=0.002)",
+        "AMA: LBR 11.9% IVF vs. 9.6% ICSI",
+        "US ICSI non-male factor use: 15.4% to 66.9% (1996-2012)",
+        "ICSI birth defect OR: 1.57 (95% CI 1.30-1.90)"
+      ],
+      "pearls": [
+        "ICSI carries a small increased birth defect risk: OR 1.57 (may be confounded by underlying male factor)",
+        "ICSI IS indicated for: prior failed fertilization, PGT-M, cryopreserved oocytes",
+        "The IVM paradox: ICSI gives higher fertilization but LOWER implantation/pregnancy vs. IVF",
+        "Modern NGS reduces the historical rationale for mandatory ICSI with PGT"
+      ],
+      "boardTrap": "Common mistake: reflexively performing ICSI with low oocyte yield because 'every oocyte counts.' The data show no LBR benefit and potentially worse outcomes. Another trap: citing the higher fertilization rate with ICSI in unexplained infertility without acknowledging the unchanged LBR.",
+      "edgeCases": "If prior IVF cycle had unexpected failed or poor fertilization, ICSI IS indicated in subsequent cycles. Also, cryopreserved oocytes have altered zona pellucida and absent cumulus cells, making ICSI the preferred method.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-048",
+          "short": "ICSI for Non-Male Factor 2020",
+          "grade": "A"
+        }
+      ],
+      "grade": "A",
+      "relatedCards": [
+        "D02-008",
+        "D02-009",
+        "D02-028",
+        "D02-036"
+      ],
+      "relatedNumbers": [
+        "KN-048",
+        "KN-049"
+      ]
+    }
+  },
+  {
+    "id": "D02-046",
+    "domain": 2,
+    "subdomain": "Embryo Transfer Technique",
+    "difficulty": 3,
+    "type": "complication_management",
+    "tags": [
+      "embryo-transfer",
+      "retained-embryo",
+      "cervical-mucus",
+      "bed-rest"
+    ],
+    "front": {
+      "stem": "During embryo transfer, the embryologist inspects the catheter and reports that the embryo is retained in the catheter tip. The patient is upset and the team is unsure whether to reload and re-transfer.",
+      "question": "What is the incidence of retained embryo, what is the management, and what is the effect on outcomes?",
+      "distractors": [
+        "Retained embryo occurs in 10-15% of transfers and requires a new embryo (the incidence is <3%, and the SAME embryo should be immediately re-transferred)",
+        "The retained embryo should be discarded and another embryo thawed for transfer (immediate re-transfer of the same embryo produces equivalent outcomes)",
+        "Wait 30 minutes to allow the uterus to relax before attempting re-transfer (immediate re-transfer is recommended; there is no evidence that delay improves outcomes)"
+      ]
+    },
+    "back": {
+      "answer": "Retained embryo occurs in <3% of transfers. Immediate re-transfer of the same embryo produces equivalent outcomes to uncomplicated transfers. The catheter should be quickly reloaded with the retained embryo and transferred without delay. This does not require additional endometrial preparation or a new embryo.",
+      "explanation": "Retained embryo is a known complication of embryo transfer that can cause significant anxiety for both the patient and team. ASRM guidelines confirm that this is an uncommon event (<3%) and that immediate re-transfer salvages the cycle without outcome penalty. The key evidence-based principles of embryo transfer include: (1) transabdominal ultrasound guidance (LBR OR 1.47), (2) soft catheters (RR 1.36), (3) cervical mucus removal before transfer (LBR 33.6% vs. 17.4%), (4) optimal placement 1.5-2 cm from fundus, and (5) no bed rest post-transfer (LBR 56.7% vs. 41.6% with 10-min rest). The last point is counterintuitive to patients but well-supported.",
+      "mechanism": "Retained embryo typically results from the embryo adhering to the catheter wall due to air bubble displacement, mucus contamination, or catheter design. Gentle flushing or media bolus dislodges it. The endometrial window of receptivity extends long enough that the brief delay of re-transfer does not compromise implantation. Ultrasound guidance reduces retained embryo rate by confirming placement before catheter withdrawal.",
+      "keyNumbers": [
+        "Retained embryo incidence: <3%",
+        "US-guided ET: LBR OR 1.47 (95% CI 1.30-1.65)",
+        "Soft vs. firm catheter: RR 1.36 (95% CI 1.16-1.59)",
+        "No bed rest vs. rest: LBR 56.7% vs. 41.6% (P=0.02)",
+        "Cervical mucus removal: LBR 33.6% vs. 17.4% (P<0.001)"
+      ],
+      "pearls": [
+        "Cervical mucus removal nearly doubles LBR -- one of the most impactful and underappreciated interventions",
+        "No bed rest after transfer is SUPERIOR to rest -- this is counterintuitive and a board favorite",
+        "Acupuncture at time of transfer: NO consistent LBR benefit",
+        "Prophylactic antibiotics at transfer: NO benefit on pregnancy rates"
+      ],
+      "boardTrap": "Common mistake: panicking over retained embryo and recommending cycle cancellation or using a new embryo. Immediate re-transfer produces equivalent outcomes. Another trap: recommending bed rest after transfer -- the data show rest is HARMFUL.",
+      "edgeCases": "If the retained embryo is damaged during attempted re-loading (rare), the decision becomes whether to transfer a damaged embryo or cancel. Most evidence suggests transferring even a potentially damaged embryo, as some may still develop normally.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-062",
+          "short": "Performing the Embryo Transfer 2017",
+          "grade": "B"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D02-013",
+        "D02-014",
+        "D02-039"
+      ],
+      "relatedNumbers": [
+        "KN-050",
+        "KN-051"
+      ]
+    }
+  },
+  {
+    "id": "D02-047",
+    "domain": 2,
+    "subdomain": "Blastocyst Culture",
+    "difficulty": 3,
+    "type": "pathophysiology",
+    "tags": [
+      "blastocyst",
+      "extended-culture",
+      "sex-ratio",
+      "oxygen-tension",
+      "cancellation"
+    ],
+    "front": {
+      "stem": "A patient asks why her IVF program uses 5% oxygen incubators instead of atmospheric oxygen (20%), and whether growing embryos to blastocyst stage changes the sex ratio of resulting pregnancies.",
+      "question": "What is the evidence for low-oxygen culture in IVF, and does blastocyst culture alter the sex ratio?",
+      "distractors": [
+        "Atmospheric oxygen is preferred because it more closely mimics in vivo conditions (the fallopian tube and uterus have oxygen tension of 2-8%, much lower than atmospheric 20%; low-oxygen culture improves blastocyst formation)",
+        "Blastocyst culture does not affect sex ratio (standard insemination blastocyst transfer produces 56.8% male offspring; ICSI shows the opposite)",
+        "Low-oxygen culture has no effect on blastocyst formation rates (low-oxygen 5% significantly improves blastocyst formation: 45.7% vs. 35.2%, P<0.03)"
+      ]
+    },
+    "back": {
+      "answer": "Low-oxygen culture (5%) significantly improves blastocyst formation: 45.7% versus 35.2% (P<0.03) with atmospheric oxygen (20%). The reproductive tract maintains 2-8% oxygen, making 5% culture more physiologic. Blastocyst culture does alter the sex ratio: standard insemination produces 56.8% male offspring, while ICSI produces the opposite (decreased male ratio). This is attributed to sex-differential survival during extended culture.",
+      "explanation": "The oxygen tension of the fallopian tube and early uterine environment is 2-8%, far below atmospheric levels. Culture in 20% oxygen generates reactive oxygen species that cause lipid peroxidation, DNA damage, and impaired embryo development. The 5% oxygen environment reduces oxidative stress and more closely mimics in vivo conditions. The sex ratio shift with blastocyst culture is attributed to differential survival kinetics: male embryos develop faster (due to X-chromosome inactivation timing and differential metabolic rates) and are more likely to reach blastocyst by day 5 with conventional insemination. ICSI reverses this pattern through mechanisms not fully understood but possibly related to sperm selection bias.",
+      "mechanism": "Atmospheric oxygen (20%) generates superoxide radicals and hydrogen peroxide through mitochondrial electron transport chain leak. Early embryos have limited antioxidant defense systems (low glutathione, undeveloped catalase/SOD), making them vulnerable. At 5% O2, ROS production decreases proportionally. The sex ratio alteration relates to X-linked gene dosage: male embryos (XY) express X-linked genes from a single copy before X-inactivation occurs in female embryos, leading to faster early cleavage divisions. During extended culture, this faster development gives male embryos a survival advantage.",
+      "keyNumbers": [
+        "Low-oxygen blastocyst formation: 45.7% vs. 35.2% (P<0.03)",
+        "Blastocyst transfer sex ratio (standard insemination): 56.8% male",
+        "Blastocyst LBR advantage (good prognosis): OR 1.48 (95% CI 1.20-1.82)",
+        "Cancellation risk: blastocyst 8.9% vs. cleavage 2.8%",
+        "MZT slight increase: 2.09% to 2.8%"
+      ],
+      "pearls": [
+        "The reproductive tract is a low-oxygen environment (2-8%) -- 5% culture is more physiologic than atmospheric",
+        "Blastocyst culture has a higher cancellation rate (8.9% vs. 2.8%) in unselected patients",
+        "Cumulative pregnancy rate including frozen embryos: no difference between cleavage and blastocyst transfer",
+        "eSET with blastocyst achieves 10-15% lower LBR per transfer than DET but 47% reduction in twinning"
+      ],
+      "boardTrap": "Common mistake: stating that atmospheric oxygen is physiologic for embryo culture. The reproductive tract oxygen tension is 2-8%. Another trap: not knowing the sex ratio shift -- this is a distinctive board question about extended culture.",
+      "edgeCases": "In patients with few embryos (1-2), cleavage-stage transfer may be preferred to avoid the risk of no blastocysts for transfer (8.9% cancellation rate). The extended culture advantage is most evident in good-prognosis patients with multiple embryos.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-056",
+          "short": "Blastocyst Culture and Transfer 2018",
+          "grade": "B"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D02-011",
+        "D02-020",
+        "D02-035"
+      ],
+      "relatedNumbers": [
+        "KN-053"
+      ]
+    }
+  },
+  {
+    "id": "D02-048",
+    "domain": 2,
+    "subdomain": "Assisted Hatching",
+    "difficulty": 3,
+    "type": "guideline_evolution",
+    "tags": [
+      "assisted-hatching",
+      "MZT",
+      "DOR",
+      "laser"
+    ],
+    "front": {
+      "stem": "An IVF lab director proposes implementing routine laser-assisted hatching for all embryo transfers, citing older literature showing implantation improvement. A fellow asks about the current evidence.",
+      "question": "What does current evidence show for laser-assisted hatching effect on live birth rate, and what are the specific concerns for DOR patients and monozygotic twinning?",
+      "distractors": [
+        "Laser-AH improves LBR and is recommended for poor-prognosis patients (Cochrane shows laser-AH LBR OR 1.01; SART data show LOWER LBR in DOR patients with AH)",
+        "AH increases MZT risk with blastocyst transfers (MZT risk is increased only with day 2-3 transfers, NOT day 5-6)",
+        "AH is outdated technology replaced by PGT biopsy techniques (AH is still performed but should NOT be routinely recommended based on current evidence)"
+      ]
+    },
+    "back": {
+      "answer": "Laser-assisted hatching should NOT be routinely recommended. Cochrane meta-analysis: laser-AH LBR OR 1.01 (95% CI 0.81-1.26) -- no benefit. In DOR patients specifically, SART Database analysis showed LBR was LOWER with AH: aOR 0.77 (95% CI 0.71-0.84). Japan Registry confirmed: LBR lower with AH (OR 0.87, 95% CI 0.82-0.93). MZT risk is increased with day 2-3 transfers (aRR 2.16, 95% CI 1.53-3.06) but NOT with day 5-6 blastocyst transfers.",
+      "explanation": "Assisted hatching was introduced based on the hypothesis that zona hardening (from in vitro culture or cryopreservation) impairs hatching. Early studies suggested benefit, but large-scale data have not confirmed this. The finding that AH actually worsens outcomes in DOR patients is particularly important because these patients were historically considered the best candidates. The MZT risk distinction between cleavage and blastocyst transfers relates to the timing of inner cell mass splitting relative to zona disruption. This is a clear example of a technology that gained widespread adoption before rigorous outcomes data were available.",
+      "mechanism": "Zona pellucida thinning or disruption was hypothesized to facilitate blastocyst hatching, particularly for embryos with thickened or hardened zonae. However, the zona is not a simple passive barrier -- it plays roles in polyspermy prevention, immunoprotection, and timing of implantation. Premature or excessive zona disruption may expose the embryo to immune attack or inappropriate uterine signaling. The MZT mechanism likely involves herniation of the inner cell mass through the artificial zona opening at cleavage stage, with mechanical splitting of the cell mass.",
+      "keyNumbers": [
+        "Cochrane laser-AH: LBR OR 1.01 (NS)",
+        "SART DOR patients: aOR 0.77 (AH lowers LBR)",
+        "Japan Registry: OR 0.87 (AH lowers LBR)",
+        "MZT with day 2-3 AH: aRR 2.16 (95% CI 1.53-3.06)",
+        "MZT with day 5-6 AH: NOT increased"
+      ],
+      "pearls": [
+        "AH is the most common IVF adjunct that has been conclusively shown to NOT improve outcomes",
+        "DOR patients have WORSE outcomes with AH -- the opposite of what was initially hypothesized",
+        "The MZT risk is transfer-day-dependent, not procedure-dependent",
+        "This is a case study in the adoption of technology before adequate evidence -- relevant to board questions about evidence-based practice"
+      ],
+      "boardTrap": "Common mistake: recommending AH for older patients or those with DOR. The data show it REDUCES LBR in these populations. Another trap: attributing MZT risk to all AH -- the risk is specific to day 2-3 transfers.",
+      "edgeCases": "Some clinics still perform AH on cryopreserved embryos with visibly thickened zonae. While the zona thickening hypothesis is plausible, the outcomes data do not support routine use even in this population.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-027",
+          "short": "Assisted Hatching 2022",
+          "grade": "A"
+        },
+        {
+          "short": "Carney SK et al. Cochrane 2012",
+          "pmid": "23997878",
+          "id": "SEM-012",
+          "seminal": true
+        }
+      ],
+      "grade": "A",
+      "relatedCards": [
+        "D02-010"
+      ],
+      "relatedNumbers": [
+        "KN-047"
+      ]
+    }
+  },
+  {
+    "id": "D02-049",
+    "domain": 2,
+    "subdomain": "Single Embryo Transfer Policy",
+    "difficulty": 4,
+    "type": "guideline_evolution",
+    "tags": [
+      "eSET",
+      "multiple-gestation",
+      "embryo-transfer-limits",
+      "SART"
+    ],
+    "front": {
+      "stem": "A 41-year-old patient with 2 euploid embryos after PGT-A insists on transferring both simultaneously, arguing that her age makes this medically necessary for a reasonable chance of pregnancy.",
+      "question": "What are the current embryo transfer number limits for euploid embryos regardless of age, and what are the consequences of persistent noncompliance for IVF programs?",
+      "distractors": [
+        "Transfer 2 euploid embryos for patients >40 to compensate for age-related decline (the limit is 1 euploid embryo regardless of age -- the euploid status already addresses aneuploidy risk)",
+        "Programs that exceed transfer limits face only voluntary reporting requirements (persistent noncompliance with ASRM/SART transfer guidelines may lead to SART expulsion and public reporting consequences)",
+        "Transfer limits only apply to fresh cycles, not frozen (transfer limits apply to all cycles including FET)"
+      ]
+    },
+    "back": {
+      "answer": "For euploid embryos: transfer 1, regardless of patient age. This is the ASRM/SART guideline across all age groups (<35, 35-37, 38-40, 41-42). The rationale is that euploid status already selects for chromosomal competence, making additional embryos unnecessary for implantation potential and carrying significant multiple gestation risk. eSET with euploid achieves 56% LBR versus 57% with DET, but with 0% multiple pregnancy versus 65%. Programs may be audited for high multiple rates, and persistent noncompliance may result in possible SART expulsion.",
+      "explanation": "The evolution of embryo transfer policy is one of the most important guideline developments in ART. The shift from multiple embryo transfer to eSET was driven by the recognition that multiple gestation is the most significant adverse outcome of ART, with increased maternal morbidity (preeclampsia, gestational diabetes, hemorrhage, cesarean) and neonatal morbidity (prematurity, NICU admission, cerebral palsy). With PGT-A selection, the marginal benefit of adding a second embryo is negligible (1% LBR increase) while the risk of twins increases by 65%. For donor oocyte cycles, the DONOR's age (not the recipient's) determines transfer limits. For gestational carrier cycles, SET is strongly recommended.",
+      "mechanism": "Euploid embryos have similar implantation potential regardless of patient age (SART data: 53.7-62.7% across all age groups with PGT-A). Transferring two euploid embryos does not meaningfully increase the chance of at least one implanting but dramatically increases dizygotic twin risk. The multiple pregnancy risk is not merely doubled -- it introduces superimposition of risks including twin-twin transfusion, discordant growth, preterm delivery, and the consequences of multifetal pregnancy reduction if higher-order multiples occur.",
+      "keyNumbers": [
+        "eSET euploid LBR: 56% vs. DET euploid 57%",
+        "Multiple pregnancy: 0% (eSET euploid) vs. 65% (DET euploid)",
+        "Euploid implantation rate (all ages with PGT-A): 53.7-62.7%",
+        "Donor cycles: use DONOR age for limits",
+        "Medical conditions increasing multiple risk: maximum 1 embryo"
+      ],
+      "pearls": [
+        "For non-euploid embryos, limits increase with age -- e.g., age 38-40 unfavorable: up to 3 blastocysts",
+        "Donor oocyte cycles use DONOR age -- this catches examinees who apply recipient age",
+        "Gestational carrier cycles: SET strongly recommended regardless of embryo status",
+        "Programs audited for high multiple rates -- this has regulatory and public reporting consequences"
+      ],
+      "boardTrap": "Common mistake: applying age-adjusted transfer limits to euploid embryos. Euploid = 1 embryo, period. Another trap: using recipient age instead of donor age for donor oocyte cycle limits.",
+      "edgeCases": "Patients with medical conditions that increase the risk of complications from multiple pregnancy (such as prior uterine surgery, unicornuate uterus, or significant cardiovascular disease) should have a maximum of 1 embryo transferred regardless of embryo testing status or age.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-033",
+          "short": "Embryo Transfer Limits 2021",
+          "grade": "A"
+        },
+        {
+          "short": "Forman et al. Fertil Steril 2013",
+          "seminal": true,
+          "pmid": "23260857",
+          "id": "SEM-013"
+        }
+      ],
+      "grade": "A",
+      "relatedCards": [
+        "D02-012",
+        "D02-018",
+        "D02-026"
+      ],
+      "relatedNumbers": [
+        "KN-042"
+      ]
+    }
+  },
+  {
+    "id": "D02-050",
+    "domain": 2,
+    "subdomain": "Vitrification Safety",
+    "difficulty": 3,
+    "type": "pathophysiology",
+    "tags": [
+      "vitrification",
+      "cooling-rate",
+      "warming-rate",
+      "open-closed-systems"
+    ],
+    "front": {
+      "stem": "A patient asks about the safety of her frozen embryos stored in liquid nitrogen for 5 years. She is concerned about contamination between samples, damage from long-term storage, and whether there is a storage time limit.",
+      "question": "What are the critical physics of vitrification, does LN2 cross-contamination pose a clinical risk, and is there a time limit for cryopreserved embryo viability?",
+      "distractors": [
+        "Cooling rate is the only critical parameter in vitrification (warming rate is at least as important as cooling rate for embryo survival)",
+        "LN2 cross-contamination between samples is a documented cause of disease transmission in human ART (no disease transmission from LN2 cross-contamination has been reported in human ART)",
+        "Embryo viability declines significantly after 5 years of storage (no time-dependent degradation has been demonstrated; embryos stored for >20 years have produced live births)"
+      ]
+    },
+    "back": {
+      "answer": "Vitrification achieves cooling rates of -10,000 to -50,000 degrees C/min, reaching -196 degrees C in <2 seconds. The warming rate is at least as important as the cooling rate for embryo survival -- rapid warming prevents ice crystal formation during thawing. No disease transmission from LN2 cross-contamination has been reported in human ART. Modern vitrification achieves approximately 100% embryo survival with pregnancy rates comparable to or exceeding fresh transfer. There is no demonstrated time limit for viability: cryopreserved at -196 degrees C, all biological activity ceases.",
+      "explanation": "Vitrification transformed cryopreservation from a compromise to a standard of care. The key physics: vitrification means solidification without ice crystal formation. This requires ultra-rapid cooling rates that exceed the crystallization kinetics of water. Cryoprotectants (DMSO, ethylene glycol, sucrose) increase solution viscosity and reduce the critical cooling rate needed. During warming, the same physics apply in reverse -- slow warming allows devitrification (ice crystal formation during thawing), which is equally damaging. Open carrier systems (Cryotop, Cryoloop) achieve faster cooling/warming by direct LN2 contact; closed systems add a sealed barrier. No significant outcome difference has been demonstrated, though there is a non-significant trend toward lower LBR with closed systems (RR 0.77).",
+      "mechanism": "At temperatures above -130 degrees C (the glass transition point), water molecules can still reorganize into ice crystals, which expand and rupture cell membranes and organelles. Vitrification avoids this by transitioning directly to an amorphous glass state. The cooling rate must exceed the solution-specific critical cooling rate, which depends on cryoprotectant concentration. During warming, the reverse glass-to-liquid transition must similarly outpace crystallization kinetics, making warming rate at least equally critical. At -196 degrees C (LN2 temperature), molecular motion essentially ceases, preserving the vitrified state indefinitely.",
+      "keyNumbers": [
+        "Cooling rates: -10,000 to -50,000 degrees C/min",
+        "Time to -196 degrees C: <2 seconds",
+        "Modern survival rate: ~100%",
+        "Open vs. closed LBR trend: RR 0.77 (NS)",
+        "No disease transmission from LN2 in human ART"
+      ],
+      "pearls": [
+        "Warming rate is at least as important as cooling rate -- this is the most frequently tested vitrification concept",
+        "Open systems achieve faster rates by direct LN2 contact; no significant outcome difference from closed",
+        "Vitrification has REPLACED slow freezing as standard of care for both oocytes and embryos",
+        "Neonatal outcomes: no adverse effects (1,072 children study)"
+      ],
+      "boardTrap": "Common mistake: focusing only on cooling rate. The board specifically tests whether you know that warming rate is at least as important. Another trap: citing disease transmission risk from LN2 -- no such case has been reported in human ART.",
+      "edgeCases": "While no time limit has been demonstrated, regulatory frameworks in some jurisdictions impose storage limits (e.g., UK had a 10-year limit later extended). These are legislative, not biologic, constraints. Extremely long-term stored embryos have produced healthy live births.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-042",
+          "short": "Vitrification of Oocytes and Embryos 2021",
+          "grade": "A"
+        },
+        {
+          "short": "Kuwayama et al. Reprod Biomed Online 2005",
+          "pmid": "15820043",
+          "id": "SEM-014",
+          "seminal": true
+        }
+      ],
+      "grade": "A",
+      "relatedCards": [
+        "D02-015",
+        "D02-016",
+        "D02-045"
+      ],
+      "relatedNumbers": [
+        "KN-055"
+      ]
+    }
+  },
+  {
+    "id": "D02-051",
+    "domain": 2,
+    "subdomain": "Fertility Preservation",
+    "difficulty": 3,
+    "type": "edge_case",
+    "tags": [
+      "fertility-preservation",
+      "ovarian-tissue",
+      "random-start",
+      "prepubertal"
+    ],
+    "front": {
+      "stem": "A 7-year-old girl with newly diagnosed acute lymphoblastic leukemia requires immediate chemotherapy starting in 48 hours. Her oncologist asks the REI team about fertility preservation options.",
+      "question": "What is the principal fertility preservation method for prepubertal girls, and what is its current experimental status per ASRM 2026?",
+      "distractors": [
+        "GnRH agonist co-treatment during chemotherapy is the recommended method for prepubertal patients (GnRH agonists reduce POI risk in postpubertal patients but are not the principal method for prepubertal girls who have not entered puberty)",
+        "Oocyte cryopreservation with random-start stimulation can be performed urgently (prepubertal girls cannot undergo ovarian stimulation -- they have no gonadotropin-responsive follicles)",
+        "Ovarian tissue cryopreservation remains experimental and should not be offered outside clinical trials (as of ASRM 2026, ovarian tissue cryopreservation is NO LONGER EXPERIMENTAL and is an acceptable technique)"
+      ]
+    },
+    "back": {
+      "answer": "Ovarian tissue cryopreservation is the principal method for prepubertal girls. As of the ASRM 2026 guideline, it is NO LONGER EXPERIMENTAL and is considered an acceptable technique. Ovarian tissue is harvested laparoscopically, cortical strips are cryopreserved, and they can be autotransplanted after cancer treatment. Outcomes: 37% pregnancy rate, 28% LBR, >70% ovarian function resumption at mean 19 weeks post-transplant. For postpubertal patients, COS for oocyte/embryo cryopreservation remains most likely to result in pregnancy. Random-start COS allows stimulation to begin immediately regardless of cycle phase.",
+      "explanation": "This case tests two critical updates: (1) the reclassification of ovarian tissue cryopreservation from experimental to accepted practice, and (2) the understanding that prepubertal girls cannot undergo standard fertility preservation methods (ovarian stimulation, oocyte cryopreservation) because they have not developed gonadotropin-responsive antral follicles. The ovarian cortex of prepubertal girls contains abundant primordial follicles that can be cryopreserved in cortical strips. After cancer treatment and remission, these strips are autotransplanted (typically to the remaining ovary or a peritoneal pocket), with function resuming in a median of 19 weeks. More than 130 live births have been reported from ovarian tissue transplantation worldwide.",
+      "mechanism": "The primordial follicle pool is established during fetal development and resides in the ovarian cortex in a quiescent state. These follicles are small (diameter ~30 micrometers), avascular at the individual follicle level, and metabolically dormant -- properties that make them exceptionally amenable to cryopreservation. Gonadotoxic chemotherapy (particularly alkylating agents) damages growing follicles and primordial follicles through DNA cross-linking. Pre-chemotherapy harvest captures the undamaged primordial pool. After transplantation, the cortical tissue revascularizes within 5-7 days and resumes cyclic folliculogenesis.",
+      "keyNumbers": [
+        "Ovarian tissue transplant pregnancy rate: 37%",
+        "Ovarian tissue transplant LBR: 28%",
+        "Ovarian function resumption: >70% at mean 19 weeks",
+        "Worldwide live births from tissue transplant: >130",
+        "Random-start COS: can begin immediately regardless of cycle phase"
+      ],
+      "pearls": [
+        "Prepubertal boys: testicular tissue cryopreservation remains INVESTIGATIONAL (unlike ovarian tissue)",
+        "Random-start stimulation yields comparable results to conventional start -- no need to wait for menses",
+        "GnRH agonists may reduce POI risk in breast cancer but should NOT REPLACE oocyte/embryo cryo",
+        "All patients facing fertility-threatening treatments should receive PROMPT counseling"
+      ],
+      "boardTrap": "Common mistake: recommending oocyte cryopreservation for a prepubertal patient. She has no responsive follicles. Another trap: stating that ovarian tissue cryopreservation is still experimental -- the 2026 guideline reclassified it.",
+      "edgeCases": "For leukemia specifically, there is a theoretical risk of reintroducing malignant cells with autotransplanted ovarian tissue. Options include IVM of follicles from the cryopreserved tissue (avoiding reimplantation) or thorough histological/molecular screening of tissue before transplant. This risk is lower with certain cancers (breast, lymphoma) than with leukemia.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-001",
+          "short": "Fertility Preservation 2026",
+          "grade": "B"
+        },
+        {
+          "short": "Donnez et al. Lancet 2004 (first live birth from tissue)",
+          "seminal": true,
+          "pmid": "15364187",
+          "id": "SEM-015"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D02-017",
+        "D02-031"
+      ],
+      "relatedNumbers": [
+        "KN-056",
+        "KN-057"
+      ]
+    }
+  },
+  {
+    "id": "D02-052",
+    "domain": 2,
+    "subdomain": "PGT-M Technical Challenges",
+    "difficulty": 4,
+    "type": "edge_case",
+    "tags": [
+      "PGT-M",
+      "huntington",
+      "nondisclosure",
+      "linkage-analysis",
+      "HLA-matching"
+    ],
+    "front": {
+      "stem": "A 30-year-old woman requests PGT-M for Huntington disease. Her father is affected but she does not want to know her own carrier status. She asks whether testing is possible without revealing her results.",
+      "question": "What are the two approaches to nondisclosure PGT for Huntington disease, and what is the role of linkage analysis in PGT-M?",
+      "distractors": [
+        "Nondisclosure PGT is not possible because the lab must know the patient's status to test embryos (two nondisclosure approaches exist: direct nondisclosure testing and exclusion-based testing)",
+        "PGT-M uses direct mutation detection only, without need for family samples (linkage analysis is the gold standard for PGT-M, requiring family DNA samples and markers flanking the mutation)",
+        "PGT-M for Huntington is a Category 4 indication (not recommended) given the adult-onset nature (Huntington is a Category 2 indication -- serious adult-onset conditions are supported for PGT-M)"
+      ]
+    },
+    "back": {
+      "answer": "Two approaches exist for nondisclosure PGT in Huntington disease: (1) Direct nondisclosure: the lab tests embryos for the HTT CAG repeat expansion and reports only transfer suitability (affected vs. unaffected) without revealing the patient's carrier status; if she is not a carrier, all embryos are unaffected and she learns nothing. (2) Exclusion-based: embryos inheriting the at-risk grandparent's chromosome are discarded regardless of whether they carry the expansion, avoiding direct mutation testing entirely. Linkage analysis is the gold standard for PGT-M because it overcomes allele dropout by using polymorphic markers flanking the mutation to track chromosome inheritance.",
+      "explanation": "Huntington disease PGT-M is classified as Category 2 (serious adult-onset, supported for PGT-M). Approximately 25% of US PGT-M cycles are for adult-onset conditions. The nondisclosure option is unique to Huntington and a few other late-onset conditions where patients may prefer not to know their own status while preventing transmission. Linkage analysis uses informative SNP markers flanking the gene of interest to track which parental haplotype each embryo inherits, rather than relying solely on direct mutation detection. This overcomes allele dropout (ADO), a PCR artifact where one allele fails to amplify, which could cause a heterozygous carrier embryo to appear homozygous normal. PGT-M test development requires weeks to months and is laboratory-specific.",
+      "mechanism": "The HTT gene contains a polymorphic CAG trinucleotide repeat in exon 1. Normal alleles have 10-35 repeats; pathogenic alleles have >=40. The repeat is unstable during meiosis (anticipation), potentially expanding in offspring. Linkage analysis tracks polymorphic STR/SNP markers on either side of HTT that cosegregate with the pathogenic allele in the family. By requiring informative markers and family DNA (typically both parents and the affected grandparent or another affected relative), the lab establishes phase and can definitively assign haplotype inheritance to each embryo.",
+      "keyNumbers": [
+        "Category 2 (adult-onset): ~25% of US PGT-M cycles",
+        "PGT-M test development: weeks to months",
+        "HLA matching: 25% chance per embryo for full sibling match",
+        "Must repeat testing if changing labs"
+      ],
+      "pearls": [
+        "Linkage analysis overcomes allele dropout -- the most important technical limitation of direct mutation testing",
+        "ICSI is typically recommended for PGT-M to minimize sperm DNA contamination, though modern NGS reduces this concern",
+        "Triplet repeat genes (HTT, FMR1) are technically challenging due to repeat instability during PCR",
+        "Challenging PGT-M targets: large deletions (DMD), pseudogenes (GBA, CYP21A2, SMN1), intragenic inversions (F8)"
+      ],
+      "boardTrap": "Common mistake: assuming PGT-M is a simple PCR-based test that can be run on any embryo without family workup. The linkage analysis requirement means family DNA is needed and test development takes weeks to months.",
+      "edgeCases": "For the exclusion approach, approximately 50% of embryos from an at-risk individual will be discarded (those inheriting the at-risk grandparent's chromosome) even if they are unaffected -- this creates an ethical tension of discarding potentially normal embryos. Pre-test genetic counseling must address this.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-022",
+          "short": "PGT-M 2023",
+          "grade": "B"
+        },
+        {
+          "short": "Handyside et al. Nature 1990 (first PGT)",
+          "seminal": true,
+          "pmid": "1970322",
+          "id": "SEM-016"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D02-006",
+        "D02-007",
+        "D02-027",
+        "D02-033"
+      ],
+      "relatedNumbers": []
+    }
+  },
+  {
+    "id": "D02-053",
+    "domain": 2,
+    "subdomain": "IVF Complications",
+    "difficulty": 4,
+    "type": "complication_management",
+    "tags": [
+      "ectopic",
+      "heterotopic",
+      "IVF",
+      "multiple-gestation"
+    ],
+    "front": {
+      "stem": "A 35-year-old is 6 weeks pregnant after transfer of 2 blastocysts. She presents with right lower quadrant pain and vaginal spotting. Transvaginal ultrasound shows an intrauterine gestational sac with cardiac activity AND an adnexal mass with a ring of fire sign on Doppler.",
+      "question": "What is this diagnosis, what is the estimated incidence after IVF with double embryo transfer, and how does management differ from a standard ectopic pregnancy?",
+      "distractors": [
+        "This is a standard ectopic pregnancy; treat with methotrexate (methotrexate is CONTRAINDICATED because it would destroy the viable intrauterine pregnancy)",
+        "The incidence of heterotopic pregnancy after IVF is the same as spontaneous conception (~1/30,000) (IVF dramatically increases the rate; estimates range from 1/100 to 1/500 after ART)",
+        "Expectant management is appropriate since the intrauterine pregnancy may be viable (the ectopic component requires urgent surgical management to prevent rupture)"
+      ]
+    },
+    "back": {
+      "answer": "This is a heterotopic pregnancy -- simultaneous intrauterine and ectopic pregnancies. The incidence after IVF (especially with multiple embryo transfer) is dramatically elevated: estimated 1/100 to 1/500 versus approximately 1/30,000 in spontaneous conception. Management differs critically from standard ectopic: methotrexate is ABSOLUTELY CONTRAINDICATED because it would harm the viable intrauterine pregnancy. Treatment is laparoscopic salpingectomy or salpingostomy of the ectopic component with careful preservation of the intrauterine pregnancy. The intrauterine pregnancy continues to delivery in a majority of cases when the ectopic is managed surgically.",
+      "explanation": "Heterotopic pregnancy is a classic IVF complication that tests multiple clinical reasoning domains. The index of suspicion must be high after ART, especially with DET. The diagnosis is often delayed because the presence of an intrauterine sac gives false reassurance. The ring of fire sign (hypervascularity surrounding an adnexal mass on color Doppler) is a classic finding for ectopic pregnancy. The critical management distinction is that ALL medical treatments for ectopic (methotrexate, expectant management) are contraindicated when a viable IUP coexists. This is the strongest argument for eSET policy -- reducing the number of embryos transferred reduces heterotopic pregnancy risk.",
+      "mechanism": "In natural conception, heterotopic pregnancy requires two independent ovulation-fertilization-implantation events at different sites, which is extremely rare. After IVF with multiple embryo transfer, each transferred embryo has an independent probability of ectopic implantation. The risk is further elevated in patients with tubal disease (a common IVF indication), where the tubal environment favors ectopic implantation. With DET, one embryo may reflux into the tube during or after transfer while the other implants normally.",
+      "keyNumbers": [
+        "Spontaneous heterotopic: ~1/30,000",
+        "After IVF: 1/100 to 1/500",
+        "Ectopic pregnancy rate in IVF: 1.4%",
+        "Ectopic rate after tubal anastomosis: 4-8%"
+      ],
+      "pearls": [
+        "Methotrexate is ABSOLUTELY CONTRAINDICATED in heterotopic pregnancy",
+        "High index of suspicion after IVF, especially with DET and tubal factor history",
+        "The viable IUP continues to delivery in most cases after surgical management of the ectopic",
+        "This is a strong argument for eSET -- reducing embryo number reduces heterotopic risk"
+      ],
+      "boardTrap": "Common mistake: treating with methotrexate when seeing an adnexal mass without carefully confirming the absence of an intrauterine pregnancy. In all IVF patients, ALWAYS look for both intrauterine and extrauterine implantation. Another trap: expectant management of the ectopic component.",
+      "edgeCases": "Cornual (interstitial) heterotopic pregnancy is particularly dangerous due to the rich blood supply and risk of catastrophic hemorrhage. Cervical heterotopic pregnancy may be amenable to ultrasound-guided KCl injection of the cervical component, preserving the IUP. Rarely, heterotopic pregnancies have been reported in cesarean scar sites after ART.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-028",
+          "short": "Multiple Gestation and Infertility 2021",
+          "grade": "B"
+        },
+        {
+          "id": "ASRM-PCD-033",
+          "short": "Embryo Transfer Limits 2021",
+          "grade": "A"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D02-012",
+        "D02-022",
+        "D02-023"
+      ],
+      "relatedNumbers": []
+    }
+  },
+  {
+    "id": "D02-054",
+    "domain": 2,
+    "subdomain": "PGT-A Day 7 Biopsy",
+    "difficulty": 3,
+    "type": "yes_no_decision",
+    "tags": [
+      "PGT-A",
+      "day-7-biopsy",
+      "blastocyst",
+      "euploidy"
+    ],
+    "front": {
+      "stem": "After IVF stimulation, a 39-year-old patient has 3 blastocysts biopsied on day 5, 2 biopsied on day 6, and 1 morula that reaches blastocyst on day 7. The embryologist asks whether to biopsy and include the day 7 blastocyst for PGT-A.",
+      "question": "Should day 7 blastocysts be biopsied for PGT-A? What do the data show for day 7 implantation potential?",
+      "distractors": [
+        "Day 7 blastocysts have equivalent euploidy and implantation rates to day 5 (day 7 euploidy rate is reduced: 40.5% vs. 54.7%; implantation is significantly lower: OR 0.28-0.32)",
+        "Day 7 blastocysts should never be biopsied or cryopreserved (ASRM recommends selecting day 5 and day 6 over day 7 WHEN AVAILABLE, but day 7 biopsy may be reasonable when few embryos exist)",
+        "Day 7 blastocysts have no implantation potential and should be discarded (they have reduced but non-zero potential; OR 0.28-0.32 still represents meaningful pregnancy rates in some contexts)"
+      ]
+    },
+    "back": {
+      "answer": "Day 7 blastocysts should be biopsied only when limited embryo inventory necessitates it. ASRM recommends selecting day 5 and day 6 blastocysts over day 7 when available. Day 7 data: reduced euploidy rate (40.5% vs. 54.7% for day 5), significantly reduced implantation and LBR (OR 0.28-0.32). For this 39-year-old with 5 blastocysts already biopsied on days 5-6, the day 7 embryo provides limited additional value but is worth biopsying if the patient has few euploid results from the day 5-6 cohort.",
+      "explanation": "Day 5 versus day 6 blastocysts show no significant differences in outcomes if euploid. Day 7 represents a clear step down: the delayed development correlates with lower developmental competence. However, for patients with few embryos, even the reduced implantation potential (OR 0.28-0.32) represents a non-trivial chance. The clinical decision depends on the overall embryo inventory. In this patient's case, she already has 5 biopsied embryos from days 5-6, making the day 7 embryo a lower priority. Had she only one or two total embryos, the calculation shifts toward inclusion.",
+      "mechanism": "Delayed blastocyst formation (day 7 vs. day 5) reflects slower cell division kinetics, which correlates with chromosomal abnormalities, suboptimal mitochondrial function, and impaired compaction/cavitation. The trophectoderm of day 7 blastocysts shows lower cell number and altered gene expression compared to day 5, potentially affecting both PGT-A sampling accuracy and implantation competence. The higher aneuploidy rate in day 7 embryos suggests that chromosomally abnormal embryos develop more slowly, making developmental pace an indirect selection marker.",
+      "keyNumbers": [
+        "Day 7 euploidy rate: 40.5% (vs. 54.7% day 5)",
+        "Day 7 implantation: OR 0.28-0.32",
+        "Day 5 vs. day 6 euploid: no significant difference"
+      ],
+      "pearls": [
+        "Day 5 and day 6 euploid embryos have equivalent outcomes -- do not preferentially select day 5",
+        "Day 7 blastocysts have reduced but non-zero potential; worth considering when few embryos exist",
+        "The euploidy rate drop at day 7 means more embryos need testing per euploid obtained"
+      ],
+      "boardTrap": "Common mistake: discarding all day 7 blastocysts. While outcomes are reduced, OR 0.28-0.32 is clinically meaningful when alternatives are limited. Another trap: assuming day 5 is inherently superior to day 6 when euploid -- it is not.",
+      "edgeCases": "In patients undergoing IVF with very few oocytes retrieved (<5), every embryo matters. A day 7 euploid blastocyst may be the only transferable embryo and offers a real, if reduced, chance of pregnancy.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-008",
+          "short": "PGT-A 2024",
+          "grade": "B"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D02-001",
+        "D02-003",
+        "D02-004"
+      ],
+      "relatedNumbers": [
+        "KN-058"
+      ]
+    }
+  },
+  {
+    "id": "D02-055",
+    "domain": 2,
+    "subdomain": "IVM Paradox",
+    "difficulty": 4,
+    "type": "edge_case",
+    "tags": [
+      "IVM",
+      "ICSI",
+      "fertilization",
+      "implantation-paradox"
+    ],
+    "front": {
+      "stem": "An IVF program is considering implementing in vitro maturation (IVM) for PCOS patients to avoid stimulation-related OHSS. The embryologist asks whether ICSI should be used for all IVM oocytes, citing higher fertilization rates.",
+      "question": "What is the IVM-ICSI paradox, and which insemination method produces better clinical outcomes for IVM oocytes?",
+      "distractors": [
+        "ICSI is universally preferred for IVM oocytes because it improves both fertilization and pregnancy rates (ICSI improves fertilization but produces LOWER implantation and pregnancy rates with IVM oocytes)",
+        "Conventional IVF and ICSI produce identical outcomes with IVM oocytes (there is a clear paradox: ICSI gives 69.3% vs. 37.7% fertilization, but conventional IVF gives higher implantation 24.2% vs. 14.8% and pregnancy 34.5% vs. 20.0%)",
+        "IVM oocytes cannot be fertilized by conventional IVF due to absent cumulus cells (IVM oocytes can be fertilized by conventional IVF and it produces better implantation/pregnancy outcomes)"
+      ]
+    },
+    "back": {
+      "answer": "The IVM-ICSI paradox: ICSI produces significantly higher fertilization rates (69.3% vs. 37.7%) but LOWER implantation (14.8% vs. 24.2%) and clinical pregnancy rates (20.0% vs. 34.5%) compared to conventional IVF for IVM oocytes. Despite the intuitive logic of maximizing fertilization, conventional IVF appears to produce better clinical outcomes with IVM.",
+      "explanation": "This paradox is one of the most intellectually stimulating findings in ART biology. IVM oocytes that undergo conventional IVF may be self-selecting for higher developmental competence: only oocytes with complete cytoplasmic maturation (including cortical granule redistribution and zona receptor expression) can be fertilized by standard insemination. ICSI bypasses these selection mechanisms, allowing fertilization of oocytes with incomplete cytoplasmic maturation that then fail at later developmental stages. The IVM field is evolving, with ASRM noting that the first IVM pregnancy was reported in 1991 (Cha et al.) and subsequent work has established clinical protocols primarily for PCOS patients.",
+      "mechanism": "In vitro matured oocytes complete nuclear maturation (meiosis I to MII) but may have incomplete cytoplasmic maturation (cortical granule positioning, mitochondrial redistribution, mRNA storage). Conventional IVF requires sperm binding to the zona pellucida and cumulus cell interaction, which depend on oocyte surface maturity markers. ICSI bypasses all extracellular selection, injecting sperm directly into oocytes regardless of cytoplasmic maturation status. The result: ICSI fertilizes more oocytes (including cytoplasmically immature ones) but these embryos have lower developmental competence, leading to the implantation/pregnancy paradox.",
+      "keyNumbers": [
+        "IVM + ICSI fertilization: 69.3%",
+        "IVM + IVF fertilization: 37.7%",
+        "IVM + ICSI implantation: 14.8%",
+        "IVM + IVF implantation: 24.2%",
+        "IVM + ICSI clinical pregnancy: 20.0%",
+        "IVM + IVF clinical pregnancy: 34.5%"
+      ],
+      "pearls": [
+        "First IVM pregnancy: Cha et al. 1991",
+        "IVM primarily offered for PCOS patients to avoid OHSS",
+        "The paradox demonstrates that fertilization rate alone is an insufficient outcome measure",
+        "Cytoplasmic maturation is the key missing link -- nuclear maturity does not guarantee developmental competence"
+      ],
+      "boardTrap": "Common mistake: assuming ICSI is always preferred when fertilization rates are higher. This paradox is a powerful demonstration that fertilization rate does not equal implantation/pregnancy rate. Board examiners use this to test understanding of oocyte biology beyond simple outcomes.",
+      "edgeCases": "The evidence against vitrifying IVM oocytes is also notable: Cohen et al. (2018) showed decreased pregnancy and LBR after vitrification of IVM oocytes. IVM oocytes appear more vulnerable to cryopreservation damage, possibly due to the same cytoplasmic maturation deficits.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-048",
+          "short": "ICSI for Non-Male Factor 2020",
+          "grade": "C"
+        },
+        {
+          "short": "Cha et al. Fertil Steril 1991 (first IVM pregnancy)",
+          "pmid": "2044556",
+          "id": "SEM-017",
+          "seminal": true
+        }
+      ],
+      "grade": "C",
+      "relatedCards": [
+        "D02-008",
+        "D02-009",
+        "D02-036"
+      ],
+      "relatedNumbers": []
+    }
+  },
+  {
+    "id": "D12-023",
+    "domain": 12,
+    "subdomain": "OHSS Pathophysiology",
+    "difficulty": 4,
+    "type": "pathophysiology",
+    "tags": [
+      "OHSS",
+      "VEGF",
+      "vascular-permeability",
+      "cabergoline",
+      "dopamine"
+    ],
+    "front": {
+      "stem": "A fellow asks why cabergoline (a dopamine agonist) prevents OHSS, given that dopamine seems unrelated to ovarian hyperstimulation.",
+      "question": "What is the central molecular pathway driving OHSS pathophysiology, and how does cabergoline interrupt it?",
+      "distractors": [
+        "OHSS is caused by prostaglandin-mediated inflammation, and cabergoline acts as an anti-inflammatory (the primary driver is VEGF-mediated vascular permeability, not prostaglandins; cabergoline acts through VEGFR-2 phosphorylation)",
+        "OHSS results from direct hCG ovarian toxicity, and cabergoline blocks hCG receptors (hCG triggers the cascade but the effector is VEGF; cabergoline does not block hCG receptors)",
+        "Cabergoline reduces prolactin, which indirectly reduces ovarian stimulation (the mechanism is through dopamine receptor-mediated inhibition of VEGFR-2 phosphorylation, independent of prolactin)"
+      ]
+    },
+    "back": {
+      "answer": "OHSS is driven by hCG-triggered VEGF overexpression from luteinized granulosa cells. VEGF increases vascular permeability through VEGFR-2 (KDR/Flk-1) activation, causing massive fluid shifts from the intravascular space into third-space compartments (ascites, pleural effusion). Cabergoline works through an unexpected mechanism: dopamine receptor 2 (D2R) activation on endothelial cells directly inhibits VEGFR-2 phosphorylation, blocking the downstream permeability cascade without affecting luteogenesis or pregnancy rates.",
+      "explanation": "The VEGF pathway is the central molecular mechanism in OHSS. Multiple luteinized follicles after supraphysiologic stimulation produce excessive VEGF, particularly VEGF-A165. hCG (both the trigger dose and endogenous pregnancy hCG) further upregulates VEGF expression, explaining why late-onset OHSS (pregnancy-driven) is more severe. The finding that dopamine D2 receptors can inhibit VEGFR-2 signaling was a landmark discovery that explained a previously mysterious clinical observation: that dopamine agonists, primarily used for prolactinomas, reduce OHSS. Cabergoline at 0.25-0.5 mg/day starting on trigger day for 8 days reduces OHSS with RR 0.38 (95% CI 0.29-0.51) without impacting pregnancy rates (RR 1.02).",
+      "mechanism": "hCG binding to LH/hCG receptors on luteinized granulosa cells activates the cAMP-PKA pathway, upregulating VEGF-A transcription. VEGF-A165 binds VEGFR-2 on endothelial cells, triggering phosphorylation cascades (PLCgamma, PI3K, Src) that disrupt VE-cadherin junctions, increasing paracellular permeability. Fluid extravasation causes hemoconcentration, hypoalbuminemia, and electrolyte disturbances. Dopamine D2 receptor activation recruits beta-arrestin, which physically associates with VEGFR-2 and promotes its internalization and dephosphorylation, specifically blocking the permeability pathway without affecting endothelial survival or angiogenesis.",
+      "keyNumbers": [
+        "Cabergoline OHSS reduction: RR 0.38 (95% CI 0.29-0.51)",
+        "Cabergoline pregnancy impact: RR 1.02 (no effect)",
+        "Dose: 0.25-0.5 mg/day x 8 days starting trigger day",
+        "Moderate OHSS prevention: 20% vs. 43.8% (P=0.04)"
+      ],
+      "pearls": [
+        "The D2R-VEGFR2 interaction is the mechanistic basis for cabergoline in OHSS -- know this for boards",
+        "Early-onset OHSS (4-7 days post-trigger) is driven by exogenous hCG",
+        "Late-onset OHSS (>=9 days) is driven by endogenous pregnancy hCG -- more severe and prolonged",
+        "Cabergoline does not affect pregnancy rates because it blocks permeability, not luteal function"
+      ],
+      "boardTrap": "Common mistake: explaining cabergoline's OHSS benefit through prolactin suppression. The mechanism is D2R-mediated VEGFR-2 dephosphorylation, which is independent of the prolactin pathway. This is a classic mechanism question on boards.",
+      "edgeCases": "Patients allergic to ergot derivatives cannot use cabergoline. In those cases, the alternative prevention strategy relies on GnRH agonist trigger + freeze-all, which eliminates both the exogenous hCG trigger and the endogenous pregnancy hCG exposure.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-016",
+          "short": "OHSS Prevention 2023",
+          "grade": "A"
+        },
+        {
+          "short": "Alvarez et al. 2007 (cabergoline mechanism)",
+          "pmid": "18947693",
+          "id": "SEM-018",
+          "seminal": true
+        }
+      ],
+      "grade": "A",
+      "relatedCards": [
+        "D12-004",
+        "D12-008",
+        "D12-012"
+      ],
+      "relatedNumbers": [
+        "KN-066"
+      ]
+    }
+  },
+  {
+    "id": "D12-024",
+    "domain": 12,
+    "subdomain": "OHSS VTE Management",
+    "difficulty": 4,
+    "type": "complication_management",
+    "tags": [
+      "OHSS",
+      "VTE",
+      "arterial-thrombosis",
+      "hemoconcentration"
+    ],
+    "front": {
+      "stem": "A 28-year-old PCOS patient develops severe OHSS 10 days after embryo transfer (Hct 48%, WBC 28,000, ascites, bilateral pleural effusions, weight gain 3 kg in 24 hours). On day 3 of hospitalization, she develops sudden left arm pain and pallor with diminished radial pulse.",
+      "question": "What is the thrombotic risk profile in severe OHSS, and why might this patient have an arterial rather than venous thrombotic event?",
+      "distractors": [
+        "OHSS causes only venous thrombosis; this must be an unrelated event (OHSS causes BOTH venous and arterial thrombosis; arterial events account for a significant minority of OHSS-associated thrombotic complications)",
+        "Arterial thrombosis in OHSS occurs through the same mechanism as venous thrombosis (arterial and venous mechanisms differ: arterial events result primarily from hemoconcentration-induced hyperviscosity, while venous events involve stasis + hypercoagulability)",
+        "Thromboprophylaxis is not indicated for OHSS because it interferes with pregnancy (anticoagulation prophylaxis IS indicated in severe OHSS and does not adversely affect pregnancy)"
+      ]
+    },
+    "back": {
+      "answer": "Severe OHSS creates a profound hypercoagulable state through multiple mechanisms: hemoconcentration (Hct >45%) increases blood viscosity, third-space fluid shifts cause intravascular volume depletion and stasis, estrogen excess upregulates clotting factors (fibrinogen, vWF, Factor VIII), and immobilization from illness compounds venous stasis. OHSS causes BOTH venous and arterial thrombosis. Arterial events (stroke, limb ischemia) occur through extreme hemoconcentration and hyperviscosity that can trigger thrombosis in the higher-flow arterial system. This patient's Hct of 48% and weight gain of 3 kg/24h indicate critical-grade OHSS with massive hemoconcentration.",
+      "explanation": "VTE is one of the most serious complications of severe/critical OHSS. Unique features of OHSS-associated thrombosis: (1) arterial thrombosis is disproportionately common compared to other hypercoagulable states (up to 25% of OHSS-associated thromboembolic events are arterial), (2) upper extremity and cerebrovascular events are overrepresented versus typical DVT/PE, (3) the thrombotic risk extends for weeks after the acute OHSS episode. Critical OHSS indicators in this patient include: Hct >45%, WBC >25,000, weight gain >1 kg/24 hours, bilateral pleural effusions, and the late onset (>=9 days post-trigger, pregnancy-driven). Management includes aggressive IV hydration to reduce hemoconcentration, thromboprophylaxis with LMWH (not unfractionated heparin, to avoid the need for monitoring), paracentesis for symptomatic ascites, and in this case, immediate vascular surgery/interventional radiology consultation for the arterial event.",
+      "mechanism": "Hemoconcentration in OHSS results from VEGF-mediated capillary leak with extravasation of protein-poor fluid into third spaces, leaving behind concentrated cellular elements and proteins. The resulting hyperviscosity exceeds the compensatory capacity of the vascular endothelium. Estradiol at supraphysiologic levels (often >5,000 pg/mL) directly increases hepatic synthesis of procoagulant factors. Simultaneously, antithrombin III and protein S levels fall (consumed and diluted, respectively). The combination of hyperviscosity, hypercoagulability, and stasis (Virchow's triad) produces the thrombotic milieu. In the arterial system, extreme hemoconcentration is the dominant factor -- RBC aggregation and rouleaux formation increase whole blood viscosity exponentially above Hct 45%.",
+      "keyNumbers": [
+        "Severe OHSS Hct threshold: >45%",
+        "Critical weight gain: >1 kg/24 hours",
+        "Arterial events: up to 25% of OHSS-associated thrombosis",
+        "Late-onset OHSS: >=9 days post-trigger",
+        "Moderate OHSS Hct: >41%"
+      ],
+      "pearls": [
+        "OHSS arterial thrombosis preferentially involves upper extremity and cerebral vessels -- atypical distribution",
+        "Late-onset OHSS (pregnancy-driven) is more severe and prolonged than early-onset",
+        "Thromboprophylaxis with LMWH is indicated in all hospitalized severe OHSS patients",
+        "Weight gain >1 kg/24h is a critical-grade indicator requiring immediate intervention"
+      ],
+      "boardTrap": "Common mistake: thinking OHSS only causes venous thrombosis. The board tests whether you recognize arterial events as part of the OHSS thrombotic spectrum. Another trap: withholding anticoagulation out of concern for the pregnancy.",
+      "edgeCases": "Patients with underlying thrombophilia (e.g., Factor V Leiden, antiphospholipid antibodies) and concurrent severe OHSS are at compounded risk and may require therapeutic (not just prophylactic) anticoagulation. The decision to continue or terminate the pregnancy in life-threatening OHSS is a complex ethical and clinical discussion.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-016",
+          "short": "OHSS Prevention 2023",
+          "grade": "A"
+        }
+      ],
+      "grade": "A",
+      "relatedCards": [
+        "D12-001",
+        "D12-002",
+        "D12-009"
+      ],
+      "relatedNumbers": [
+        "KN-060",
+        "KN-061"
+      ]
+    }
+  },
+  {
+    "id": "D12-025",
+    "domain": 12,
+    "subdomain": "OHSS Prevention Strategy",
+    "difficulty": 4,
+    "type": "multi_step",
+    "tags": [
+      "OHSS",
+      "dual-trigger",
+      "freeze-all",
+      "agonist-trigger",
+      "luteolysis"
+    ],
+    "front": {
+      "stem": "Step 1: A 26-year-old PCOS patient on an antagonist protocol has 22 follicles >=12 mm and E2 of 4,800 pg/mL on day of trigger decision.\n\nStep 2: You elect a GnRH agonist trigger. Post-retrieval, 28 oocytes are obtained. The patient wants a fresh embryo transfer.\n\nStep 3: The patient returns at day 9 post-retrieval with increasing abdominal distension, Hct 43%, and mild ascites on ultrasound despite the agonist trigger.",
+      "question": "At each step, what are the evidence-based management decisions? Why can late-onset OHSS still occur after an agonist trigger?",
+      "distractors": [
+        "Step 1: Use hCG trigger with freeze-all since that eliminates OHSS risk (freeze-all reduces but does not eliminate OHSS if hCG trigger is used; agonist trigger is preferred for this high-risk patient)",
+        "Step 2: Fresh transfer is safe after agonist trigger because OHSS has been eliminated (fresh transfer after agonist trigger WITHOUT intensive luteal support has lower LBR: OR 0.47; and pregnancy-driven hCG can still trigger late-onset OHSS)",
+        "Step 3: This cannot be OHSS because an agonist trigger was used (late-onset OHSS can still occur if conception occurs, because endogenous pregnancy hCG drives the same VEGF cascade)"
+      ]
+    },
+    "back": {
+      "answer": "Step 1: GnRH agonist trigger is correct for this high-risk patient (22 follicles, E2 >4,800, PCOS). Also start cabergoline 0.5 mg/day for 8 days. Step 2: STRONGLY recommend freeze-all. Fresh transfer after agonist trigger has lower LBR (OR 0.47) due to rapid luteolysis, AND if she conceives, endogenous pregnancy hCG can trigger late-onset OHSS. If she insists on fresh transfer, intensive luteal support is mandatory (progesterone IM + E2). Step 3: This is late-onset OHSS driven by pregnancy hCG. Even with an agonist trigger, a conception restarts the hCG-VEGF cascade. Manage with hydration, monitoring, and consider paracentesis if symptoms worsen.",
+      "explanation": "This multi-step scenario tests the most nuanced aspect of OHSS prevention: the GnRH agonist trigger eliminates early-onset OHSS (0% vs. 31% in high-risk RCT) by inducing an endogenous LH/FSH surge instead of exogenous hCG. However, it does NOT prevent late-onset OHSS because that form is driven by pregnancy-derived hCG, not the trigger. The critical limitation of agonist trigger is rapid luteolysis: without the sustained hCG signal, the corpus luteum involutes, causing LBR OR 0.47 in fresh cycles without intensive luteal support. Freeze-all is the cleanest solution: it eliminates both early and late OHSS risk (no trigger hCG + no pregnancy hCG) while preserving comparable cumulative LBR. The dual trigger (agonist + low-dose hCG 1,500 IU) is a compromise that balances OHSS prevention with fresh transfer feasibility: OHSS 5% vs. 14% (P=0.047) with comparable pregnancy rates.",
+      "mechanism": "GnRH agonist trigger acts by inducing an endogenous LH/FSH surge (flare effect) that matures oocytes but is short-lived (~24-36 hours vs. hCG's ~6-day half-life). Without sustained LH-like activity, the corpus luteum cannot maintain progesterone production beyond a few days, causing luteolysis. If freeze-all is performed, no pregnancy occurs, no endogenous hCG is produced, and OHSS risk approaches zero. If fresh transfer results in conception, the trophoblast-derived hCG restimulates the already-sensitized ovaries, triggering the VEGF-permeability cascade that characterizes late-onset OHSS.",
+      "keyNumbers": [
+        "Agonist trigger OHSS: 0% vs. 31% (early-onset)",
+        "Fresh transfer after agonist: LBR OR 0.47",
+        "Freeze-all OHSS reduction: OR 0.26",
+        "Dual trigger: OHSS 5% vs. 14% (P=0.047)",
+        "Suboptimal LH response to agonist: 5.2% overall"
+      ],
+      "pearls": [
+        "Freeze-all eliminates BOTH early and late OHSS risk -- the safest strategy for high-risk patients",
+        "Agonist trigger prevents early-onset but NOT late-onset OHSS (if pregnancy occurs)",
+        "The dual trigger is a compromise: agonist + 1,500 IU hCG balances OHSS prevention and fresh transfer viability",
+        "Always check LH on trigger day in patients with hypothalamic suppression: LH <15 predicts 25% suboptimal response"
+      ],
+      "boardTrap": "Common mistake: believing agonist trigger eliminates all OHSS risk. It eliminates early-onset only. If the patient conceives from a fresh transfer, late-onset OHSS can still develop from pregnancy hCG. Another trap: performing fresh transfer without recognizing the luteolysis issue (OR 0.47).",
+      "edgeCases": "For the dual trigger, the hCG dose must be carefully titrated -- 1,500 IU provides luteal support while minimizing OHSS. Higher doses (>2,000 IU) increase OHSS risk. Metformin may provide additional protection in PCOS patients on agonist protocols (RR 0.44) but is NOT effective in antagonist protocols.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-016",
+          "short": "OHSS Prevention 2023",
+          "grade": "A"
+        }
+      ],
+      "grade": "A",
+      "relatedCards": [
+        "D12-004",
+        "D12-005",
+        "D12-008",
+        "D12-010",
+        "D12-015"
+      ],
+      "relatedNumbers": [
+        "KN-062",
+        "KN-063",
+        "KN-064"
+      ]
+    }
+  },
+  {
+    "id": "D12-026",
+    "domain": 12,
+    "subdomain": "Ovarian Torsion After IVF",
+    "difficulty": 3,
+    "type": "complication_management",
+    "tags": [
+      "torsion",
+      "OHSS",
+      "ovarian-enlargement",
+      "surgical-management"
+    ],
+    "front": {
+      "stem": "A 31-year-old is 3 days post-egg retrieval with 18 oocytes obtained. She presents to the ED with sudden-onset right lower quadrant pain, nausea, and vomiting. Ultrasound shows a 10 cm right ovary with absent arterial flow on Doppler. She may be pregnant from a fresh transfer.",
+      "question": "What is the diagnosis and recommended surgical approach, given that she may have an early pregnancy and stimulated ovaries?",
+      "distractors": [
+        "Perform right oophorectomy given the absent flow and enlarged ovary (detorsion with ovarian conservation is the preferred approach; ovarian viability is often preserved even with absent Doppler flow)",
+        "Manage conservatively with pain control since IVF patients commonly have large ovaries (absent arterial flow on Doppler with acute pain is an emergency requiring surgical intervention)",
+        "Laparotomy is required because laparoscopy cannot safely manage a 10 cm ovary (laparoscopic detorsion is feasible and preferred even for large ovaries; it minimizes adhesion formation)"
+      ]
+    },
+    "back": {
+      "answer": "This is ovarian torsion, a recognized complication of ovarian stimulation and OHSS. The recommended surgical approach is laparoscopic detorsion with ovarian conservation. Oophorectomy should be avoided: even ovaries with absent Doppler flow and dark/ischemic appearance at surgery frequently recover function after detorsion. In a potentially pregnant post-IVF patient, the ovary is especially critical -- it houses the corpus luteum that supports the pregnancy. Progesterone supplementation should continue. Handle the ovary gently to avoid rupturing stimulated follicles/cysts.",
+      "explanation": "Ovarian torsion after IVF occurs because stimulated ovaries are enlarged and heavy, making them more mobile on the utero-ovarian ligament. The risk increases with OHSS. In the IVF population, special considerations include: (1) bilateral ovarian enlargement increases risk of contralateral torsion if aggressive unilateral surgery is performed, (2) the corpus luteum is essential for early pregnancy progesterone production, (3) follicular cysts may rupture during manipulation causing hemorrhage. Detorsion is preferred over oophorectomy in all age groups and is successful in >90% of cases. The concern about thromboembolism from detorsing an ischemic ovary has NOT been substantiated clinically.",
+      "mechanism": "Ovarian torsion occurs when the ovary rotates on its vascular pedicle (infundibulopelvic ligament and utero-ovarian ligament), first compressing lymphatic and venous drainage (causing congestion and enlargement), then arterial inflow (causing ischemia). Stimulated ovaries are 3-10x normal volume, shifting the center of mass laterally and making rotation more likely with position changes or sudden movements. The enlarged ovary acts like a pendulum. In severe OHSS, ascitic fluid further increases ovarian mobility by reducing friction between pelvic organs.",
+      "keyNumbers": [
+        "Ovarian torsion: recognized OHSS complication",
+        "Detorsion success rate: >90% with conservation",
+        "Absent Doppler flow does NOT predict non-viability"
+      ],
+      "pearls": [
+        "Always attempt detorsion before oophorectomy -- even dark/ischemic ovaries recover",
+        "The concern about thromboembolic risk from detorsion has NOT been substantiated",
+        "In IVF patients, preserve the ovary for corpus luteum function in early pregnancy",
+        "Consider fixation (oophoropexy) to prevent recurrence in enlarged ovaries"
+      ],
+      "boardTrap": "Common mistake: performing oophorectomy based on the ischemic appearance of a torsed stimulated ovary. Conservation is always preferred initially. Another trap: delaying surgery for serial imaging when clinical presentation is classic.",
+      "edgeCases": "Bilateral ovarian torsion has been reported after IVF (extremely rare). In the postmenopausal donor oocyte recipient, torsion is rare because the ovaries are not stimulated. In adnexal torsion with an underlying dermoid or cystadenoma discovered incidentally, the approach depends on the pathology -- but detorsion first, evaluate second.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-016",
+          "short": "OHSS Prevention 2023",
+          "grade": "B"
+        },
+        {
+          "id": "ASRM-PCD-040",
+          "short": "Emergency Plan for IVF Programs 2021",
+          "grade": "C"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D12-001",
+        "D12-009"
+      ],
+      "relatedNumbers": []
+    }
+  },
+  {
+    "id": "D12-027",
+    "domain": 12,
+    "subdomain": "OHSS Classification Edge Cases",
+    "difficulty": 4,
+    "type": "edge_case",
+    "tags": [
+      "OHSS",
+      "classification",
+      "race-disparity",
+      "age-risk",
+      "late-onset"
+    ],
+    "front": {
+      "stem": "A 32-year-old Black woman with PCOS develops moderate OHSS after IVF (Hct 42%, ascites on ultrasound, 15 follicles at trigger). Her colleague, a 32-year-old White woman with the same follicle count, developed only mild symptoms. The first patient's OHSS progresses to severe grade over 48 hours.",
+      "question": "What do the data show about racial disparities in OHSS severity, and what other demographic risk factors beyond ovarian response modify OHSS risk?",
+      "distractors": [
+        "There are no racial disparities in OHSS incidence; all risk is follicle-count-dependent (Black women have significantly higher OHSS risk: any OHSS OR 1.88, severe OHSS OR 2.93 vs. White women)",
+        "Age >40 decreases OHSS risk because older patients have lower response (age >40 increases the risk of life-threatening complications among those who develop severe OHSS)",
+        "Hispanic women have higher OHSS rates than White women (Hispanic women actually have lower OHSS rates: OR 0.79)"
+      ]
+    },
+    "back": {
+      "answer": "Significant racial disparities exist: Black women have any-OHSS OR 1.88 and severe OHSS OR 2.93 versus White women. Hispanic women have lower risk (OR 0.79). Age >40 does not increase the overall incidence of OHSS but increases the risk of life-threatening complications among those who develop severe OHSS. These demographic modifiers operate independently of traditional ovarian response markers (AMH, AFC, follicle count, E2).",
+      "explanation": "The racial disparity in OHSS severity is an important board-level knowledge gap. The OR 2.93 for severe OHSS in Black women is not fully explained by differences in PCOS prevalence, BMI, or ovarian response parameters -- suggesting biological differences in VEGF signaling, inflammatory response, or vascular permeability regulation. This has clinical implications: Black patients undergoing IVF may warrant more conservative stimulation protocols and a lower threshold for implementing prevention strategies. The age >40 finding is nuanced: older patients are less likely to develop OHSS (lower ovarian response) but when they do, complications are more severe (reduced cardiopulmonary and renal reserve). ASRM explicitly notes that ethnicity-based aneuploidy risk stratification is NOT indicated for PGT-A, but the OHSS racial data DO influence stimulation planning.",
+      "mechanism": "The biological basis for racial OHSS disparities is incompletely understood. Proposed mechanisms include: differences in VEGF gene polymorphisms affecting receptor density or ligand production, variation in renin-angiotensin system activity (contributing to fluid regulation), and differences in inflammatory cytokine profiles. The age interaction likely reflects decreased physiologic reserve: reduced albumin production capacity, lower cardiac output, and diminished renal function in older patients make the same degree of capillary leak produce more severe clinical consequences.",
+      "keyNumbers": [
+        "Black women: any OHSS OR 1.88, severe OR 2.93 vs. White",
+        "Hispanic women: OR 0.79 vs. White",
+        "Age >40: increased life-threatening complications when severe OHSS develops",
+        "E2 risk threshold: >3,500-5,000 pg/mL (IRR 1.43)"
+      ],
+      "pearls": [
+        "OHSS racial disparities are independent of ovarian response parameters",
+        "Age >40 paradox: lower OHSS incidence but higher complication severity",
+        "These demographic factors should modify the threshold for implementing prevention strategies",
+        "PCOS is consistently associated with higher OHSS incidence across all racial groups"
+      ],
+      "boardTrap": "Common mistake: ignoring demographic risk factors and basing OHSS risk assessment solely on ovarian response markers. Race and age modify risk independently and should influence clinical decision-making about prevention strategies.",
+      "edgeCases": "In a Black patient with PCOS, AFC >24, and AMH >10 ng/mL, the compounded risk may warrant the most aggressive prevention: antagonist protocol, agonist trigger, freeze-all, AND cabergoline. The racial disparity data support a lower threshold for maximal prevention in this population.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-016",
+          "short": "OHSS Prevention 2023",
+          "grade": "B"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D12-003",
+        "D12-014",
+        "D12-022"
+      ],
+      "relatedNumbers": [
+        "KN-067"
+      ]
+    }
+  },
+  {
+    "id": "D12-028",
+    "domain": 12,
+    "subdomain": "Gonadotropin Dosing for OHSS Prevention",
+    "difficulty": 3,
+    "type": "yes_no_decision",
+    "tags": [
+      "OHSS",
+      "gonadotropin-dose",
+      "individualized-dosing",
+      "follitropin-delta"
+    ],
+    "front": {
+      "stem": "A 30-year-old with PCOS (AMH 8.5 ng/mL, BMI 24) is about to start her first IVF cycle. The standard starting dose at your clinic is 225 IU FSH/day. The attending asks whether the dose should be individualized based on her risk profile.",
+      "question": "Is individualized gonadotropin dosing recommended for OHSS prevention, and what evidence supports lower starting doses?",
+      "distractors": [
+        "Standard doses (225 IU) are recommended for all patients to ensure adequate response (individualized dosing based on ovarian reserve IS recommended; lower doses reduce OHSS without compromising LBR)",
+        "Dose individualization has no evidence base and is based only on clinical judgment (follitropin delta individualized by AMH/BMI showed 50% lower moderate-severe OHSS; lower fixed doses also effective)",
+        "Adding oral agents to gonadotropins increases OHSS risk (oral agents COMBINED with gonadotropins actually reduce OHSS: OR 0.21 vs. gonadotropins alone)"
+      ]
+    },
+    "back": {
+      "answer": "Yes, individualized gonadotropin dosing is recommended for OHSS prevention (Grade B). Multiple approaches are supported: (1) Follitropin delta individualized by AMH/BMI produced 50% lower moderate-severe OHSS versus follitropin alpha. (2) Low starting dose (100 IU/day) versus standard (150 IU/day): OHSS 5.2% vs. 11.8% (RR 0.44) with no LBR difference. (3) Oral agents (letrozole/clomiphene) combined with lower gonadotropin doses: OHSS OR 0.21 versus gonadotropins alone. For this patient with AMH 8.5 (>3-fold risk threshold) and PCOS, a starting dose of 100-150 IU is appropriate.",
+      "explanation": "Gonadotropin dosing is the first-line modifiable factor in OHSS prevention. The traditional approach of fixed high doses (225 IU) developed in an era before AMH-based risk stratification. Current evidence supports multiple dose-reduction strategies, all of which reduce OHSS without compromising pregnancy rates. The oral agent co-stimulation approach is particularly efficient: adding letrozole or clomiphene allows lower gonadotropin doses while maintaining an adequate number of follicles, with OHSS OR 0.21. For high-risk patients like this one, the combination of individualized low-dose gonadotropins + antagonist protocol + agonist trigger + freeze-all represents the maximum prevention strategy.",
+      "mechanism": "OHSS risk is directly proportional to the degree of multifollicular development, which is primarily driven by gonadotropin dose. Higher doses recruit more antral follicles into the growing pool, each producing estradiol and VEGF after luteinization. The dose-response relationship is not linear -- it follows a sigmoidal curve where small dose increases above the individual's threshold produce dramatic increases in follicle recruitment. Individualized dosing aims to find the minimum effective dose for adequate (not maximal) follicular development. Oral agents contribute by raising the FSH threshold through different mechanisms (clomiphene blocks estrogen feedback; letrozole reduces estrogen production), allowing lower exogenous FSH dosing.",
+      "keyNumbers": [
+        "Follitropin delta individualized: 50% lower moderate-severe OHSS",
+        "Low dose (100 IU) vs. standard (150 IU): OHSS 5.2% vs. 11.8% (RR 0.44)",
+        "Oral agent + gonadotropin: OHSS OR 0.21",
+        "AMH >3.4 ng/mL: conservative OHSS risk threshold",
+        "AMH >10 ng/mL: >3-fold OHSS risk"
+      ],
+      "pearls": [
+        "Individualized dosing is both effective and cost-saving -- fewer monitoring visits, less medication",
+        "The combination of oral agent + low-dose gonadotropin achieves 80% OHSS reduction (OR 0.21)",
+        "Metformin in PCOS: effective for OHSS prevention in agonist protocols (RR 0.44) but NOT in antagonist protocols",
+        "hCG dose reduction should NOT be relied upon as primary prevention"
+      ],
+      "boardTrap": "Common mistake: using a fixed high starting dose for all patients regardless of AMH/AFC. Another trap: relying on hCG dose reduction as a primary OHSS prevention strategy -- ASRM says this is NOT reliable (Grade C).",
+      "edgeCases": "In patients with very high AMH (>10 ng/mL), even 75-100 IU starting dose may produce excessive response. Some protocols use 50 IU starting doses with gradual escalation. The ultra-low-dose approach extends cycle length but may be necessary for extreme hyperresponders.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-016",
+          "short": "OHSS Prevention 2023",
+          "grade": "B"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D12-004",
+        "D12-006",
+        "D12-012"
+      ],
+      "relatedNumbers": [
+        "KN-065"
+      ]
+    }
+  },
+  {
+    "id": "D12-029",
+    "domain": 12,
+    "subdomain": "OHSS Management - Severe",
+    "difficulty": 4,
+    "type": "complication_management",
+    "tags": [
+      "OHSS",
+      "paracentesis",
+      "electrolytes",
+      "renal-failure",
+      "critical"
+    ],
+    "front": {
+      "stem": "A 29-year-old with severe OHSS is admitted on day 8 post-retrieval. Initial labs: Hct 47%, WBC 26,000, Cr 1.8 mg/dL, Na 132 mEq/L, K 5.4 mEq/L, albumin 2.1 g/dL. She has tense ascites, 2L pleural effusion, and oliguria (150 mL/12 hours). She is now tachycardic (HR 110) and hypotensive (BP 88/52).",
+      "question": "Classify the severity, outline the stepped management approach, and identify the lab parameters that indicate critical-grade disease.",
+      "distractors": [
+        "This is moderate OHSS requiring outpatient management with oral hydration (this is critical OHSS: Cr >1.6, Na <135, K >5, oliguria, hypotension, tachycardia -- requires ICU-level care)",
+        "Aggressive IV normal saline at 250 mL/hr will correct the hemoconcentration (overly aggressive crystalloid administration without addressing the capillary leak will worsen third-spacing; albumin infusion and paracentesis are needed)",
+        "Therapeutic paracentesis is contraindicated because it may rupture enlarged ovaries (ultrasound-guided paracentesis is indicated for tense ascites with respiratory compromise or renal impairment; it is safe with proper technique)"
+      ]
+    },
+    "back": {
+      "answer": "This is critical-grade OHSS. Critical indicators: Cr >1.6 (1.8), Na <135 (132), K >5 (5.4), hypotension, tachycardia, oliguria. Management: (1) ICU admission with continuous monitoring. (2) IV albumin 25% followed by crystalloid to restore intravascular volume (albumin draws third-space fluid back into the vasculature). (3) Ultrasound-guided paracentesis for tense ascites (immediate symptomatic relief, improves renal perfusion by reducing abdominal compartment pressure). (4) Thromboprophylaxis with LMWH. (5) Strict I/O monitoring with Foley catheter. (6) Correct electrolytes: hyperkalemia (K 5.4) may require emergent treatment if ECG changes present. (7) Thoracentesis only if respiratory compromise. (8) Daily labs (Hct, Cr, electrolytes, LFTs). (9) Consider pregnancy termination discussion if life-threatening and refractory to maximal medical management.",
+      "explanation": "The OHSS classification system directly maps to management intensity. Mild = outpatient; moderate = close monitoring, possible admission; severe = inpatient with parenteral management; critical = ICU with potential for multiorgan support. This patient's labs demonstrate the severe-to-critical transition: Hct >45% (hemoconcentration), WBC >25,000 (stress leukocytosis and peritoneal inflammation), Cr >1.6 (prerenal AKI from hypovolemia), Na <135 (dilutional from ADH activation), K >5 (from hemoconcentration and renal impairment). The therapeutic paracentesis is a key intervention that addresses multiple pathophysiologic mechanisms simultaneously: it reduces intra-abdominal pressure (improving renal venous return and GFR), improves diaphragmatic excursion (reducing respiratory compromise), and provides immediate symptom relief. Serial paracentesis may be needed.",
+      "mechanism": "In critical OHSS, the capillary leak syndrome has progressed to effective hypovolemia despite total body fluid overload (anasarca). The kidneys respond to the perceived volume depletion with renin-angiotensin-aldosterone activation, ADH release, and sympathetic activation, creating a vicious cycle of fluid retention, third-spacing, and progressive intravascular depletion. Hyperkalemia results from hemoconcentration, metabolic acidosis, and impaired renal excretion. The oliguria reflects prerenal AKI; if prolonged, intrinsic renal damage (ATN) can develop. Paracentesis breaks the cycle by reducing abdominal compartment pressure, improving renal perfusion pressure, and allowing redistribution of fluid.",
+      "keyNumbers": [
+        "Severe Hct: >45%",
+        "Severe WBC: >25,000",
+        "Severe Cr: >1.6 mg/dL",
+        "Severe Na: <135 mEq/L",
+        "Severe K: >5 mEq/L",
+        "Critical weight gain: >1 kg/24h"
+      ],
+      "pearls": [
+        "Albumin 25% before crystalloid -- draws third-space fluid into the vasculature",
+        "Paracentesis improves renal function by reducing abdominal compartment pressure",
+        "LMWH thromboprophylaxis is essential in all hospitalized severe/critical OHSS",
+        "Track weight daily -- >1 kg/24h gain indicates critical progression",
+        "Oliguria is the most important clinical indicator of critical disease"
+      ],
+      "boardTrap": "Common mistake: treating OHSS with aggressive crystalloid alone. Without albumin or paracentesis, crystalloid simply third-spaces and worsens the problem. Another trap: withholding paracentesis out of concern for the enlarged ovaries -- ultrasound guidance makes it safe.",
+      "edgeCases": "In extremely rare cases of refractory critical OHSS with multiorgan failure, therapeutic pregnancy termination may be discussed as a life-saving measure, since removing the hCG source (trophoblast) will halt the VEGF cascade. This decision requires multidisciplinary consultation and ethics review.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-016",
+          "short": "OHSS Prevention 2023",
+          "grade": "A"
+        }
+      ],
+      "grade": "A",
+      "relatedCards": [
+        "D12-001",
+        "D12-002",
+        "D12-009",
+        "D12-024"
+      ],
+      "relatedNumbers": [
+        "KN-060",
+        "KN-061"
+      ]
+    }
+  },
+  {
+    "id": "D12-030",
+    "domain": 12,
+    "subdomain": "Agents NOT Recommended for OHSS",
+    "difficulty": 3,
+    "type": "yes_no_decision",
+    "tags": [
+      "OHSS",
+      "coasting",
+      "IV-albumin",
+      "aspirin",
+      "not-recommended"
+    ],
+    "front": {
+      "stem": "During morning rounds for a high-risk IVF patient with E2 >5,000 pg/mL and 20 follicles, a senior physician suggests coasting (withholding gonadotropins for 2-3 days before trigger) as the primary OHSS prevention strategy.",
+      "question": "Is coasting recommended as a primary OHSS prevention strategy?",
+      "distractors": [
+        "Yes, coasting reduces E2 and follicle count, effectively preventing OHSS (ASRM states do NOT use coasting as primary strategy; it is Grade C with inconsistent evidence)",
+        "Coasting should be combined with IV albumin for maximum protection (IV albumin has detrimental pregnancy effect: OR 0.72; ASRM recommends against it)",
+        "No, but aspirin is a reasonable alternative primary prevention (aspirin has mixed results for OHSS prevention and is NOT recommended)"
+      ]
+    },
+    "back": {
+      "answer": "No. ASRM states: do NOT use coasting as a primary OHSS prevention strategy (Grade C). Coasting may be combined with cabergoline and freeze-all when other options are unavailable, but it is not a first-line approach. Multiple other agents are also NOT recommended as primary OHSS prevention: IV albumin (detrimental pregnancy effect OR 0.72), aspirin (mixed results), mifepristone, inositol, glucocorticoids, luteal letrozole (contradictory evidence), and luteal GnRH antagonist (most studies negative). hCG dose reduction should also NOT be relied upon as primary prevention.",
+      "explanation": "The list of agents NOT recommended for OHSS prevention is as board-relevant as the list of recommended strategies. Coasting was widely practiced based on the logic that withholding gonadotropins would allow small follicles to undergo atresia while larger ones survived, reducing the OHSS-prone cohort. However, the evidence is inconsistent, and coasting has unpredictable effects on oocyte quality and may compromise cycle outcomes. IV albumin's story is cautionary: initially promoted as intravascular volume expander to prevent OHSS, a meta-analysis showed it was associated with reduced pregnancy rates (OR 0.72), possibly through interference with embryo implantation. The take-home: the five Grade A strategies (antagonist protocol, agonist trigger, luteal support with agonist trigger, cabergoline, freeze-all) should be used before any of these lower-evidence approaches.",
+      "mechanism": "Coasting works by withdrawing FSH support, causing smaller follicles (more dependent on FSH for survival) to undergo apoptosis while larger follicles (with autocrine/paracrine survival signals) persist. However, the FSH withdrawal also reduces the quality of maturing oocytes in the surviving follicles, as granulosa cell function depends on sustained FSH signaling for LH receptor upregulation and steroidogenic enzyme expression. The result is variable oocyte maturity and potentially compromised embryo quality.",
+      "keyNumbers": [
+        "IV albumin pregnancy effect: OR 0.72 (detrimental)",
+        "Coasting: Grade C (NOT primary strategy)",
+        "Aspirin: mixed results (NOT recommended)",
+        "Glucocorticoids: no significant reduction in PCOS (NOT recommended)",
+        "Metformin: NOT effective in antagonist protocols"
+      ],
+      "pearls": [
+        "Know the complete NOT-recommended list: coasting, IV albumin, aspirin, mifepristone, inositol, glucocorticoids, luteal letrozole, luteal GnRH antagonist, hCG dose reduction",
+        "The five Grade A strategies are: antagonist protocol, agonist trigger, luteal support, cabergoline, freeze-all",
+        "IV albumin may be used for intravascular volume expansion in TREATMENT of established OHSS (different from prevention)",
+        "Metformin works in agonist protocols (RR 0.44) but NOT in antagonist protocols -- this distinction is frequently tested"
+      ],
+      "boardTrap": "Common mistake: recommending coasting or IV albumin as OHSS prevention. Both are Grade C with significant limitations. Another frequently tested point: metformin for OHSS prevention works only in GnRH agonist protocols, not antagonist protocols.",
+      "edgeCases": "In a clinical situation where agonist trigger is not available (e.g., patient on a long GnRH agonist protocol who cannot receive an agonist trigger because the pituitary is already suppressed), coasting combined with cabergoline and freeze-all may be the best available option. This is the narrow clinical scenario where coasting has a role.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-016",
+          "short": "OHSS Prevention 2023",
+          "grade": "C"
+        }
+      ],
+      "grade": "C",
+      "relatedCards": [
+        "D12-007",
+        "D12-019",
+        "D12-020"
+      ],
+      "relatedNumbers": [
+        "KN-066"
+      ]
+    }
+  },
+  {
+    "id": "D12-031",
+    "domain": 12,
+    "subdomain": "Suboptimal Agonist Trigger Response",
+    "difficulty": 4,
+    "type": "edge_case",
+    "tags": [
+      "agonist-trigger",
+      "suboptimal-response",
+      "LH",
+      "OCP",
+      "empty-follicle"
+    ],
+    "front": {
+      "stem": "A 33-year-old on an antagonist protocol with AMH 9.2 ng/mL receives a GnRH agonist trigger (leuprolide 1 mg). She had been on OCP for 6 weeks prior to stimulation. Twelve hours post-trigger, the lab reports LH 8 IU/L (expected >15). At retrieval 36 hours post-trigger, only 2 of 20 aspirated follicles contain mature oocytes.",
+      "question": "What happened, what are the risk factors for suboptimal agonist trigger response, and how should this have been prevented?",
+      "distractors": [
+        "This is empty follicle syndrome caused by a manufacturing defect in the GnRH agonist (this is suboptimal agonist response due to inadequate pituitary LH stores; the prolonged OCP use suppressed the pituitary)",
+        "The agonist dose was too low; standard dose is 4 mg (standard leuprolide dose is 1-4 mg; the dose was appropriate -- the problem is pituitary suppression, not dose)",
+        "LH of 8 IU/L is adequate for oocyte maturation (LH <15 IU/L 12 hours post-agonist trigger indicates suboptimal response; adequate response requires LH >15)"
+      ]
+    },
+    "back": {
+      "answer": "This is a suboptimal agonist trigger response. The GnRH agonist failed to induce an adequate LH surge because the pituitary's gonadotropin stores were depleted by prolonged OCP use (6 weeks). The risk of suboptimal response (LH <15 post-trigger) is 5.2% overall but rises to 25% when LH is undetectable on trigger day. Risk factors include: lower baseline FSH/LH, LH <15 on trigger day, irregular menses, and prolonged OCP use. Prevention: check LH on the day of trigger; if low, consider adding a rescue hCG dose (dual trigger) or converting to hCG trigger with appropriate OHSS prevention.",
+      "explanation": "The GnRH agonist trigger depends on inducing a pituitary flare -- rapid release of stored FSH and LH. When the pituitary has been suppressed by prolonged OCP use (which suppresses GnRH pulsatility through exogenous estrogen/progestin feedback), the gonadotropin stores are depleted. The agonist binds GnRH receptors but there is insufficient stored LH to release. The clinical result mimics empty follicle syndrome: follicles are present but oocytes are immature because without the LH surge, final oocyte maturation (resumption of meiosis I, cumulus expansion, germinal vesicle breakdown) does not occur. This is a preventable complication through LH monitoring on trigger day.",
+      "mechanism": "OCP suppresses the hypothalamic-pituitary axis through exogenous estrogen and progestin, reducing GnRH pulse frequency and amplitude. Prolonged suppression (>3-4 weeks) leads to depletion of pituitary gonadotropin stores (LH and FSH pools within secretory granules). When a GnRH agonist is administered, it causes initial receptor activation (flare) but the magnitude of gonadotropin release is proportional to stored pools. With depleted stores, the LH surge is inadequate for final oocyte maturation. The threshold for adequate maturation is approximately LH 15 IU/L at 12 hours post-trigger.",
+      "keyNumbers": [
+        "Suboptimal response rate: 5.2% overall",
+        "Risk when LH undetectable on trigger day: 25%",
+        "Adequate LH post-trigger: >15 IU/L",
+        "Risk factors: low baseline FSH/LH, prolonged OCP, irregular menses"
+      ],
+      "pearls": [
+        "Always check LH on the day of planned agonist trigger in patients with risk factors",
+        "If LH is undetectable, add rescue hCG (dual trigger) or convert to hCG trigger",
+        "Prolonged OCP use (>3-4 weeks) depletes pituitary stores and increases suboptimal response risk",
+        "This is entirely preventable with a single LH level on trigger day"
+      ],
+      "boardTrap": "Common mistake: attributing empty follicle syndrome to agonist manufacturing issues. In the context of a high-risk patient (prolonged OCP, antagonist protocol), suboptimal agonist response is the far more likely diagnosis. Another trap: not recognizing that the OCP-free interval matters for pituitary recovery.",
+      "edgeCases": "In patients with functional hypothalamic amenorrhea who are put on OCP before IVF, the pituitary may be profoundly suppressed. These patients are at highest risk for suboptimal agonist response. Consider a wash-out period of at least one cycle after OCP discontinuation, or use hCG trigger with alternative OHSS prevention strategies.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-016",
+          "short": "OHSS Prevention 2023",
+          "grade": "B"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D12-005",
+        "D12-010",
+        "D12-025"
+      ],
+      "relatedNumbers": [
+        "KN-068"
+      ]
+    }
+  },
+  {
+    "id": "D12-032",
+    "domain": 12,
+    "subdomain": "Multiple Gestation Risk",
+    "difficulty": 3,
+    "type": "complication_management",
+    "tags": [
+      "multiple-gestation",
+      "MZT",
+      "IVF-complications",
+      "assisted-hatching",
+      "blastocyst"
+    ],
+    "front": {
+      "stem": "A patient undergoes single blastocyst transfer and is found to have a monochorionic-diamniotic twin pregnancy at her 7-week ultrasound. She asks how this is possible with a single embryo transfer.",
+      "question": "What is the mechanism and incidence of monozygotic twinning (MZT) after IVF, and which ART procedures modify MZT risk?",
+      "distractors": [
+        "MZT after IVF occurs at the same rate as spontaneous MZT (~0.4%) and is not influenced by laboratory procedures (MZT rate after ART is elevated: 2.09-2.8% overall, significantly higher than spontaneous)",
+        "Blastocyst transfer reduces MZT risk compared to cleavage-stage transfer (blastocyst transfer is associated with a small absolute increase in MZT: 2.09% to 2.8%)",
+        "Assisted hatching increases MZT risk at all developmental stages (AH increases MZT with day 2-3 transfers: aRR 2.16, but NOT with day 5-6 blastocyst transfers)"
+      ]
+    },
+    "back": {
+      "answer": "Monozygotic twinning (MZT) occurs when a single embryo splits into two genetically identical individuals. MZT rate after ART is elevated compared to spontaneous conception (2.09-2.8% vs. ~0.4%). Contributing ART factors: (1) Blastocyst culture is associated with a small increase (2.09% to 2.8%). (2) Assisted hatching increases MZT with cleavage-stage (day 2-3) transfers (aRR 2.16, 95% CI 1.53-3.06) but NOT with blastocyst transfers. (3) ICSI may contribute through zona manipulation. The monochorionic-diamniotic presentation indicates splitting occurred 4-8 days post-fertilization, consistent with the blastocyst stage.",
+      "explanation": "MZT is the most common type of multiple pregnancy after single embryo transfer and represents a complication unique to ART that cannot be prevented by transfer number reduction alone. The elevated rate after IVF compared to spontaneous conception suggests that laboratory manipulations (zona drilling, extended culture, media composition) may destabilize the inner cell mass cohesion. The chorionicity/amnionicity of MZT reflects timing: dichorionic-diamniotic (days 1-3, before morula), monochorionic-diamniotic (days 4-8, inner cell mass splitting before amniotic cavity formation), monochorionic-monoamniotic (days 8-13), and conjoined (>day 13). Monochorionic twins carry risks of twin-twin transfusion syndrome, selective growth restriction, and cord entanglement (if monoamniotic).",
+      "mechanism": "The zona pellucida normally provides a constraining structure that keeps the inner cell mass cohesive during blastocyst formation and hatching. Zona manipulation (AH, biopsy, ICSI) may create points of weakness that allow herniation of the ICM during hatching, with mechanical separation into two cell masses. Extended culture to blastocyst stage may increase ICM cell number and create a larger mass more prone to splitting. Culture media composition and oxygen tension may also affect cell adhesion molecules (E-cadherin) that maintain ICM integrity.",
+      "keyNumbers": [
+        "Spontaneous MZT: ~0.4%",
+        "ART MZT: 2.09-2.8%",
+        "AH + day 2-3 MZT: aRR 2.16 (95% CI 1.53-3.06)",
+        "AH + day 5-6 MZT: NOT increased"
+      ],
+      "pearls": [
+        "MZT is the residual multiple pregnancy risk after successful eSET implementation",
+        "Monochorionic twins require specialized surveillance (twin-twin transfusion screening every 2 weeks from 16 weeks)",
+        "The timing of splitting determines chorionicity -- a classic embryology/obstetrics board question",
+        "Day 2-3 AH + MZT association is one of the strongest arguments against routine AH"
+      ],
+      "boardTrap": "Common mistake: telling a patient that single embryo transfer eliminates all twin risk. MZT at 2-3% after ART means approximately 1 in 40-50 eSET pregnancies will be twins. Another trap: attributing MZT risk to blastocyst transfer generally without specifying that AH is the dominant modifier at cleavage stage.",
+      "edgeCases": "Monochorionic-monoamniotic twins (splitting days 8-13) are a rare but serious complication with high perinatal mortality from cord entanglement. The extremely rare occurrence of conjoined twins (splitting >day 13) has been reported after IVF, though the absolute risk is negligible.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-027",
+          "short": "Assisted Hatching 2022",
+          "grade": "B"
+        },
+        {
+          "id": "ASRM-PCD-056",
+          "short": "Blastocyst Culture and Transfer 2018",
+          "grade": "B"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D02-010",
+        "D02-011",
+        "D12-021"
+      ],
+      "relatedNumbers": [
+        "KN-070"
+      ]
+    }
+  },
+  {
+    "id": "D01-056",
+    "domain": 1,
+    "subdomain": "Fertility Drugs and Cancer",
+    "difficulty": 3,
+    "type": "yes_no_decision",
+    "tags": [
+      "clomiphene",
+      "cancer-risk",
+      "endometrial",
+      "ovarian",
+      "BRCA"
+    ],
+    "front": {
+      "stem": "A BRCA1 carrier who completed fertility treatment 5 years ago asks whether her prior use of clomiphene for 6 cycles and gonadotropins for 2 IVF cycles increased her cancer risk.",
+      "question": "Is fertility treatment associated with increased cancer risk in BRCA carriers? What are the specific concerns with prolonged clomiphene use?",
+      "distractors": [
+        "BRCA carriers should avoid all fertility drugs due to clearly elevated cancer risk (ASRM states fertility treatment is NOT associated with increased cancer risk in BRCA carriers)",
+        "Clomiphene at any dose or duration is safe with no cancer associations (clomiphene cumulative dose >2,000 mg or >7 cycles is associated with endometrial cancer RR 1.69)",
+        "Gonadotropins significantly increase breast cancer risk (gonadotropins are NOT associated with increased risk of invasive ovarian, breast, endometrial, thyroid, colon, or cervical cancer)"
+      ]
+    },
+    "back": {
+      "answer": "BRCA carriers: fertility treatment is NOT associated with increased cancer risk. This patient can be reassured. However, prolonged clomiphene use (cumulative dose >2,000 mg or >7-10 cycles) is associated with endometrial cancer RR 1.69 regardless of BRCA status. Her 6 cycles of clomiphene is below the concerning threshold. Gonadotropins are NOT associated with increased risk of invasive ovarian, breast, endometrial, thyroid, colon, or cervical cancer. Ovarian cancer: there may be a small increase (~3 more cases per 100,000 person-years) confounded by underlying infertility, endometriosis, and nulliparity. Breast cancer: NO increased risk with ART.",
+      "explanation": "This question addresses two common patient concerns simultaneously. For BRCA carriers specifically, the data are reassuring: multiple studies have shown no increased cancer risk from ovarian stimulation, likely because the gonadotropin exposure is brief compared to the decades of endogenous hormonal cycling. The clomiphene concern is real but dose-dependent: the antiestrogen effect on the endometrium, when prolonged, may promote unopposed endometrial proliferation during non-treatment cycles. The general ART-cancer association is heavily confounded: infertile women have underlying risk factors (nulliparity, endometriosis, PCOS, chronic anovulation) that independently increase cancer risk, making it difficult to isolate the drug effect.",
+      "mechanism": "Clomiphene is a selective estrogen receptor modulator (SERM) that occupies estrogen receptors in the hypothalamus, blocking negative feedback and increasing GnRH/FSH secretion. In the endometrium, prolonged antiestrogen effect may paradoxically promote proliferation by sensitizing the endometrium to subsequent estrogen exposure during non-treatment cycles, or by promoting endometrial atypical hyperplasia through chronic hormonal disruption. Gonadotropins do not have direct oncogenic effects; the transient supraphysiologic estradiol during stimulation has not been shown to promote malignant transformation in ovarian or breast tissue.",
+      "keyNumbers": [
+        "BRCA carriers: fertility treatment NOT associated with increased cancer risk",
+        "Clomiphene cancer threshold: >2,000 mg cumulative or >7-10 cycles",
+        "Clomiphene endometrial cancer: RR 1.69 above threshold",
+        "Ovarian cancer: ~3 extra cases per 100,000 person-years (confounded)",
+        "Breast cancer: NO increased risk with ART"
+      ],
+      "pearls": [
+        "The ovarian cancer signal is confounded by infertility itself, endometriosis, and nulliparity",
+        "Avoid prolonged clomiphene >10 cycles -- switch to other agents or IVF",
+        "Gonadotropins cleared for ALL major cancer types including breast, ovarian, endometrial",
+        "BRCA carriers can pursue IVF and fertility preservation without elevated cancer concern"
+      ],
+      "boardTrap": "Common mistake: advising BRCA carriers against fertility treatment due to cancer risk. ASRM explicitly states the association is NOT present. Another trap: being unable to cite the specific clomiphene threshold that raises endometrial cancer concern.",
+      "edgeCases": "The Cochrane review of 4.7 million women showed a slight ovarian cancer increase with fertility drugs but with extreme heterogeneity, making the clinical significance uncertain. For patients with Lynch syndrome or other endometrial cancer predispositions, even standard clomiphene courses may warrant extra endometrial monitoring.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-007",
+          "short": "Fertility Drugs and Cancer 2024",
+          "grade": "B"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D01-029"
+      ],
+      "relatedNumbers": [
+        "KN-040"
+      ]
+    }
+  },
+  {
+    "id": "D02-056",
+    "domain": 2,
+    "subdomain": "Ovarian Tissue Cryopreservation",
+    "difficulty": 4,
+    "type": "guideline_evolution",
+    "tags": [
+      "ovarian-tissue",
+      "fertility-preservation",
+      "experimental-reclassification",
+      "GnRH-agonist"
+    ],
+    "front": {
+      "stem": "A medical student asks why ovarian tissue cryopreservation was classified as experimental for so long and what evidence led to the 2026 reclassification.",
+      "question": "What milestone evidence led to ovarian tissue cryopreservation's reclassification from experimental to accepted practice, and what is the role of GnRH agonists as an alternative?",
+      "distractors": [
+        "A single large RCT demonstrated superiority over oocyte cryopreservation (no head-to-head RCT exists; reclassification was based on accumulated case series showing >130 live births and predictable outcomes)",
+        "GnRH agonists fully replace ovarian tissue cryopreservation for fertility preservation (GnRH agonists reduce POI risk but should NOT replace oocyte/embryo cryopreservation or ovarian tissue cryopreservation)",
+        "The reclassification occurred because ovarian tissue cryopreservation now has higher success rates than oocyte cryopreservation (COS for oocyte/embryo cryopreservation remains most likely to result in pregnancy; tissue cryopreservation has distinct advantages for prepubertal patients and those without time for stimulation)"
+      ]
+    },
+    "back": {
+      "answer": "Key milestones leading to reclassification: (1) Donnez et al. 2004: first live birth from transplanted cryopreserved ovarian tissue. (2) Accumulated worldwide experience: >130 live births from tissue transplantation with consistent outcomes (37% pregnancy rate, 28% LBR, >70% ovarian function resumption). (3) The 2026 ASRM guideline formally reclassified it as an acceptable (no longer experimental) technique. GnRH agonists during chemotherapy may reduce POI risk (POEMS trial, Moore et al. 2015: preserved ovarian function in breast cancer) but should NOT replace oocyte/embryo cryopreservation as the primary method.",
+      "explanation": "The trajectory from experimental to accepted practice followed the ASRM innovation adoption framework. Initially, only case reports existed (Donnez 2004). Over the subsequent two decades, the cumulative evidence grew through multicenter case series demonstrating reproducible function resumption and pregnancy outcomes. The key advantages of tissue cryopreservation over oocyte cryopreservation are: (1) no stimulation required (can be done in hours, not weeks), (2) applicable to prepubertal patients, (3) restores both fertility and endocrine function. COS for oocyte/embryo cryopreservation remains the most effective method for postpubertal patients who have time for stimulation. Random-start protocols allow stimulation to begin regardless of cycle phase, further reducing delays.",
+      "mechanism": "Ovarian cortical strips contain thousands of primordial follicles in a metabolically quiescent state, making them ideal for cryopreservation. After transplantation, the tissue revascularizes within 5-7 days through angiogenesis from the graft bed. An initial ischemia-reperfusion injury causes loss of approximately 50% of primordial follicles in the first weeks, but the surviving pool resumes cyclic recruitment. Ovarian function typically resumes at a median of 19 weeks post-transplant. GnRH agonists work through a different mechanism: they create a temporary hypogonadotropic state that may protect primordial follicles from chemotherapy-induced apoptosis by maintaining quiescence, though the exact protective mechanism remains debated.",
+      "keyNumbers": [
+        "First tissue live birth: Donnez et al. 2004",
+        "Total live births: >130 worldwide",
+        "Tissue transplant pregnancy rate: 37%",
+        "Tissue transplant LBR: 28%",
+        "Function resumption: >70% at mean 19 weeks",
+        "Oocyte cryo LBR (oncofertility): 35% of patients returning to use"
+      ],
+      "pearls": [
+        "Random-start COS: stimulation begins immediately regardless of cycle phase -- eliminates the delay concern",
+        "GnRH agonists should NOT replace oocyte/embryo cryo; they are adjunctive only",
+        "The 50% initial follicle loss after transplantation is a known limitation -- counsel patients about limited tissue lifespan",
+        "Testicular tissue cryopreservation for prepubertal boys remains INVESTIGATIONAL (asymmetry with ovarian tissue)"
+      ],
+      "boardTrap": "Common mistake: stating that ovarian tissue cryopreservation is still experimental. The 2026 guideline reclassified it. Another trap: recommending GnRH agonists as a replacement for cryopreservation -- they are complementary, not substitutive.",
+      "edgeCases": "For leukemia patients, there is a risk of reintroducing malignant cells with autotransplanted tissue. In vitro maturation (IVM) of follicles from cryopreserved cortex is being investigated as an alternative that avoids reimplantation. For patients with both ovaries removed (e.g., bilateral oophorectomy for ovarian cancer risk reduction), heterotopic transplant sites (forearm, abdominal wall) have been used with endocrine function restoration but no pregnancies.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-001",
+          "short": "Fertility Preservation 2026",
+          "grade": "B"
+        },
+        {
+          "short": "Donnez et al. Lancet 2004",
+          "seminal": true,
+          "pmid": "15364187",
+          "id": "SEM-015"
+        },
+        {
+          "short": "Moore et al. NEJM 2015 (POEMS trial)",
+          "seminal": true,
+          "pmid": "25738668",
+          "id": "SEM-019"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D02-017",
+        "D02-031",
+        "D02-051"
+      ],
+      "relatedNumbers": [
+        "KN-056",
+        "KN-057"
+      ]
+    }
+  },
+  {
+    "id": "D12-033",
+    "domain": 12,
+    "subdomain": "OHSS Prevention Hierarchy",
+    "difficulty": 3,
+    "type": "multi_step",
+    "tags": [
+      "OHSS",
+      "prevention-algorithm",
+      "risk-stratification",
+      "grade-A-strategies"
+    ],
+    "front": {
+      "stem": "Step 1: A 29-year-old with PCOS (AMH 12.4 ng/mL, AFC 38) is about to start her first IVF cycle.\n\nStep 2: Stimulation is planned.\n\nStep 3: On day of trigger, she has 24 follicles >=12 mm and E2 of 5,200 pg/mL.\n\nStep 4: Post-retrieval (30 oocytes), she is being managed.",
+      "question": "At each step, what prevention strategies should be implemented? List the five Grade A/Strong OHSS prevention strategies and their evidence.",
+      "distractors": [
+        "Step 1: No action needed until stimulation response is known (pre-cycle risk assessment based on AMH/AFC should guide protocol selection BEFORE stimulation begins)",
+        "Step 2: Use a GnRH agonist long protocol for better follicular synchronization (GnRH antagonist protocol is Grade A recommended over agonist for OHSS prevention: OR 0.61)",
+        "Step 4: Metformin should be started now as prevention (metformin is NOT effective for OHSS prevention in antagonist protocols; it works only in agonist protocols)"
+      ]
+    },
+    "back": {
+      "answer": "Step 1 (Pre-cycle): Risk-stratify using AMH >10 (>3-fold risk) and AFC >24 (8.6% vs. 2.2% OHSS). Select antagonist protocol (Grade A, OR 0.61). Consider low-dose gonadotropin start (100 IU, RR 0.44 for OHSS) or oral agent co-stimulation (OR 0.21). Step 2 (Stimulation): Monitor closely; individualized dosing with AMH/BMI (follitropin delta: 50% less OHSS). Step 3 (Trigger): GnRH agonist trigger (Grade A, 0% vs. 31% OHSS). Start cabergoline 0.5 mg/day for 8 days (Grade A, RR 0.38). Plan freeze-all (Grade A, OR 0.26). Step 4 (Post-retrieval): Confirm freeze-all. Ensure adequate luteal support only if fresh transfer insisted upon (Grade A). Monitor for late-onset OHSS if pregnancy in fresh cycle.\n\nThe five Grade A strategies: (1) GnRH antagonist over agonist protocol, (2) GnRH agonist trigger, (3) Adequate luteal support with agonist trigger, (4) Cabergoline starting trigger day x 8 days, (5) Freeze-all for high-risk patients.",
+      "explanation": "This card synthesizes the entire OHSS prevention algorithm into a temporal sequence. The key principle is that prevention is a multi-layered strategy implemented at every decision point, not a single intervention. Pre-cycle risk stratification determines protocol selection. Stimulation dosing is individualized. At trigger, the most impactful decisions are made (trigger type, freeze-all). Post-retrieval monitoring catches the patients who develop OHSS despite prevention. Each Grade A strategy reduces OHSS independently, and they are additive when combined. This patient (AMH 12.4, AFC 38, PCOS) represents maximum risk and warrants maximum prevention at every step.",
+      "mechanism": "The five Grade A strategies target different nodes in the OHSS cascade: (1) Antagonist protocols allow flexible trigger timing without premature LH surge; (2) Agonist trigger avoids exogenous hCG (the primary driver of OHSS) by inducing a short-lived endogenous LH surge; (3) Luteal support overcomes the rapid luteolysis from agonist trigger if fresh transfer is performed; (4) Cabergoline blocks VEGFR-2 phosphorylation via D2R signaling; (5) Freeze-all eliminates pregnancy-derived hCG, preventing late-onset OHSS. Together, they address both early and late OHSS pathways.",
+      "keyNumbers": [
+        "Antagonist vs. agonist protocol: OHSS OR 0.61",
+        "Agonist trigger: 0% vs. 31% OHSS",
+        "Cabergoline: RR 0.38",
+        "Freeze-all: OR 0.26",
+        "Low-dose gonadotropin: OHSS RR 0.44",
+        "Oral agent co-stimulation: OHSS OR 0.21"
+      ],
+      "pearls": [
+        "All five Grade A strategies are ADDITIVE -- use multiple layers for high-risk patients",
+        "Pre-cycle risk assessment changes protocol selection -- do not wait until stimulation to start prevention",
+        "The prevention hierarchy mirrors the timeline: pre-cycle (protocol), stimulation (dosing), trigger (type), post-trigger (cabergoline, freeze-all)",
+        "No single intervention is 100% effective -- layered prevention is the standard of care"
+      ],
+      "boardTrap": "Common mistake: knowing the five Grade A strategies but not implementing them in temporal sequence. The board tests whether you can apply the algorithm to a specific clinical scenario, not just recite the list.",
+      "edgeCases": "In patients who develop OHSS despite maximum prevention (rare with full implementation), supportive management becomes the focus: IV fluids, monitoring, paracentesis, thromboprophylaxis. The lowest-risk approach combines all five strategies and approaches 0% incidence.",
+      "citations": [
+        {
+          "id": "ASRM-PCD-016",
+          "short": "OHSS Prevention 2023",
+          "grade": "A"
+        }
+      ],
+      "grade": "A",
+      "relatedCards": [
+        "D12-004",
+        "D12-005",
+        "D12-006",
+        "D12-008",
+        "D12-012",
+        "D12-015",
+        "D12-025"
+      ],
+      "relatedNumbers": [
+        "KN-062",
+        "KN-063",
+        "KN-064",
+        "KN-065",
+        "KN-066"
+      ]
+    }
+  }
+]

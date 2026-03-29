@@ -1,0 +1,1600 @@
+[
+  {
+    "id": "D03-001",
+    "domain": 3,
+    "subdomain": "Diagnostic Criteria",
+    "difficulty": 1,
+    "type": "recall",
+    "tags": ["PCOS", "Rotterdam", "NIH", "AE-PCOS", "diagnosis"],
+    "front": {
+      "stem": "",
+      "question": "What are the three diagnostic criteria systems for PCOS and what does each require?"
+    },
+    "back": {
+      "answer": "NIH 1990: hyperandrogenism (clinical or biochemical) AND ovulatory dysfunction (both required). Rotterdam 2003 (reaffirmed 2023): 2 of 3 -- oligo/anovulation, hyperandrogenism, polycystic ovarian morphology. AE-PCOS Society 2006: hyperandrogenism required PLUS either ovulatory dysfunction or polycystic ovaries.",
+      "explanation": "Rotterdam is the current standard and the broadest criteria, capturing four phenotypes. NIH is the most restrictive. AE-PCOS Society requires hyperandrogenism as a mandatory feature. All three systems require exclusion of other etiologies before diagnosis.",
+      "keyNumbers": ["Rotterdam: 2 of 3", "NIH: both required", "AE-PCOS: hyperandrogenism mandatory"],
+      "pearls": ["Rotterdam captures 4 phenotypes", "NIH is most restrictive", "All require exclusion of other etiologies"],
+      "citations": [
+        {"id": "ASRM-PCD-020", "short": "International PCOS Guideline 2023"},
+        {"id": "ASRM-PCD-073", "short": "Amsterdam PCOS Consensus 2012"}
+      ],
+      "grade": "Evidence-Based Recommendation"
+    }
+  },
+  {
+    "id": "D03-002",
+    "domain": 3,
+    "subdomain": "Diagnostic Criteria",
+    "difficulty": 2,
+    "type": "numbers",
+    "tags": ["PCOS", "PCOM", "FNPO", "ultrasound", "paradigm-shift"],
+    "front": {
+      "stem": "",
+      "question": "What is the updated 2023 FNPO threshold for polycystic ovarian morphology (PCOM), and how does it differ from the original Rotterdam threshold?"
+    },
+    "back": {
+      "answer": "Updated threshold: FNPO >=20 follicles in at least one ovary (increased from prior >=12 threshold). Ovarian volume >=10 mL in either ovary remains unchanged. Alternative: FNPS >=10 in at least one ovary.",
+      "explanation": "The increase from 12 to 20 follicles reflects improved ultrasound resolution that now detects smaller follicles that were previously invisible. The 2023 guideline also allows AMH to substitute for ultrasound in adults only (not adolescents), with population- and assay-specific cutoffs required.",
+      "keyNumbers": ["FNPO >=20 (2023)", "Previously >=12 (2003)", "Volume >=10 mL", "FNPS >=10"],
+      "pearls": ["Paradigm shift from 12 to 20 due to improved US technology", "AMH can replace US in adults only"],
+      "citations": [
+        {"id": "ASRM-PCD-020", "short": "International PCOS Guideline 2023"}
+      ],
+      "grade": "Evidence-Based Recommendation"
+    }
+  },
+  {
+    "id": "D03-003",
+    "domain": 3,
+    "subdomain": "Adolescent Diagnosis",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["PCOS", "adolescent", "diagnosis", "Rotterdam"],
+    "front": {
+      "stem": "A 15-year-old girl presents 2.5 years after menarche with cycles occurring every 40-50 days, moderate acne, and a BMI of 28. Pelvic ultrasound shows ovarian volume of 12 cm3 with 22 follicles in the right ovary. Total testosterone is mildly elevated.",
+      "question": "Does this patient meet criteria for PCOS diagnosis? Why or why not?"
+    },
+    "back": {
+      "answer": "No. In adolescents, ALL THREE Rotterdam criteria are required (not 2 of 3): (1) biochemical hyperandrogenemia, (2) oligomenorrhea persisting >=2 years post-menarche OR primary amenorrhea by age 16, and (3) ovarian volume >10 cm3. While she has elevated testosterone and enlarged ovaries, her oligomenorrhea has only persisted 2.5 years after menarche and acne is NOT a reliable hyperandrogenism indicator. Importantly, 59% of cycles remain anovulatory in the third year post-menarche, making overdiagnosis a risk.",
+      "explanation": "The Amsterdam consensus established more stringent adolescent criteria because normal pubertal physiology mimics PCOS. Biochemical (not just clinical) hyperandrogenism is required, and cycle irregularity must persist at least 2 years post-menarche.",
+      "keyNumbers": ["Adolescent: ALL 3 criteria required", "Oligomenorrhea >=2 years post-menarche", "85% anovulatory in year 1", "59% anovulatory in year 3"],
+      "pearls": ["Acne and alopecia are NOT reliable hyperandrogenism markers", "Only hirsutism is reliable"],
+      "citations": [
+        {"id": "ASRM-PCD-073", "short": "Amsterdam PCOS Consensus 2012"}
+      ],
+      "grade": "Consensus"
+    }
+  },
+  {
+    "id": "D03-004",
+    "domain": 3,
+    "subdomain": "Irregular Cycles",
+    "difficulty": 2,
+    "type": "recall",
+    "tags": ["PCOS", "menstrual-irregularity", "life-stage"],
+    "front": {
+      "stem": "",
+      "question": "Define irregular menstrual cycles at each life stage relevant to PCOS diagnosis per the 2023 guideline."
+    },
+    "back": {
+      "answer": "Year 1 post-menarche: cycles are normally variable (not irregular). 1 to <3 years post-menarche: <21 or >45 days. 3 years post-menarche to perimenopause: <21 or >35 days OR <8 cycles/year. Any stage: single cycle >90 days. Primary amenorrhea: by age 15 OR >3 years post-thelarche.",
+      "explanation": "These life-stage-specific definitions prevent overdiagnosis in early adolescence (when anovulation is physiologic) and underdiagnosis in older adolescents (where persistent irregularity becomes pathologic).",
+      "keyNumbers": [">45 days (1-3yr post-menarche)", ">35 days (adults)", ">90 days (any age)", "<8 cycles/year"],
+      "pearls": ["Year 1 post-menarche is NOT considered irregular by definition", "Single cycle >90 days is always abnormal"],
+      "citations": [
+        {"id": "ASRM-PCD-020", "short": "International PCOS Guideline 2023"}
+      ],
+      "grade": "Evidence-Based Recommendation"
+    }
+  },
+  {
+    "id": "D03-005",
+    "domain": 3,
+    "subdomain": "Androgen Assessment",
+    "difficulty": 2,
+    "type": "management",
+    "tags": ["PCOS", "androgens", "testosterone", "LC-MS/MS"],
+    "front": {
+      "stem": "A 28-year-old woman is referred for evaluation of hirsutism and oligomenorrhea. She has been taking a combined oral contraceptive pill for the past 6 months.",
+      "question": "What is the correct approach to androgen testing in this patient?"
+    },
+    "back": {
+      "answer": "She must discontinue combined OCPs for a minimum of 3 months before androgen testing. Then measure BOTH total and free testosterone. Free testosterone should be calculated by Free Androgen Index (FAI). LC-MS/MS assays are preferred over immunoassays for accuracy. If androgens are markedly elevated above the reference range, rule out ovarian/adrenal tumors, congenital adrenal hyperplasia (17-OHP screening), and Cushing syndrome.",
+      "explanation": "OCPs suppress gonadotropins and increase SHBG, which lowers free testosterone. Testing while on OCPs will produce falsely low androgen levels, potentially missing the diagnosis.",
+      "keyNumbers": ["Off OCP >=3 months", "LC-MS/MS preferred"],
+      "pearls": ["Hirsutism is a reliable hyperandrogenism marker", "Acne and alopecia are NOT reliable indicators"],
+      "citations": [
+        {"id": "ASRM-PCD-020", "short": "International PCOS Guideline 2023"}
+      ],
+      "grade": "Evidence-Based Recommendation"
+    }
+  },
+  {
+    "id": "D03-006",
+    "domain": 3,
+    "subdomain": "Metabolic Screening",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["PCOS", "OGTT", "metabolic", "screening"],
+    "front": {
+      "stem": "A colleague states they screen PCOS patients for diabetes using fasting glucose and HbA1c only, reserving OGTT for obese patients with BMI >30.",
+      "question": "What is wrong with this approach according to ASRM guidelines?"
+    },
+    "back": {
+      "answer": "Fasting glucose and HbA1c alone are NOT recommended as primary screening. The 75g OGTT is recommended at diagnosis and every 1-3 years for ALL women with PCOS regardless of BMI. Fasting glucose or HbA1c should only be used when OGTT is unavailable, as they are less sensitive. The BMI threshold for OGTT is >30 for non-Asian populations and >25 for Asian populations -- but the 2023 guideline recommends OGTT for all PCOS women regardless of BMI.",
+      "explanation": "Approximately 40% of PCOS women develop Type 2 diabetes by the fourth decade (OR 4:1 vs. controls). The 2-hour glucose value on OGTT identifies impaired glucose tolerance that fasting glucose and HbA1c miss. This is why OGTT is recommended universally in PCOS.",
+      "keyNumbers": ["75g OGTT for ALL", "Every 1-3 years", "~40% develop T2DM by 4th decade", "OR 4:1 vs. controls", "BMI >25 (Asian) / >30 (non-Asian) for targeted screening"],
+      "pearls": ["OGTT is recommended regardless of BMI per 2023 guideline", "Fasting glucose/HbA1c are less sensitive alternatives"],
+      "citations": [
+        {"id": "ASRM-PCD-020", "short": "International PCOS Guideline 2023"},
+        {"id": "ASRM-PCD-073", "short": "Amsterdam PCOS Consensus 2012"}
+      ],
+      "grade": "Evidence-Based Recommendation"
+    }
+  },
+  {
+    "id": "D03-007",
+    "domain": 3,
+    "subdomain": "Fertility Treatment",
+    "difficulty": 1,
+    "type": "recall",
+    "tags": ["PCOS", "letrozole", "ovulation-induction", "treatment-hierarchy"],
+    "front": {
+      "stem": "",
+      "question": "What is the recommended treatment hierarchy for ovulation induction in PCOS-related infertility?"
+    },
+    "back": {
+      "answer": "First-line: Letrozole (aromatase inhibitor) -- superior to clomiphene citrate for ovulation rate, clinical pregnancy rate, and live birth rate. Second-line: Clomiphene citrate; metformin (alone or combined). Third-line: Gonadotropins (low-dose step-up protocol). Fourth option: IVF if anovulation persists or other infertility factors present.",
+      "explanation": "Letrozole replaced clomiphene citrate as first-line based on evidence demonstrating superiority for all three endpoints. IVF in PCOS does NOT confer additional risk of miscarriage, preterm birth, impaired fetal growth, or cesarean section compared to non-PCOS IVF.",
+      "keyNumbers": ["Letrozole = first-line", "Gonadotropin starting dose: 37.5-75 IU/day"],
+      "pearls": ["IVF does NOT increase obstetric risk in PCOS", "Low-dose step-up protocol for gonadotropins"],
+      "citations": [
+        {"id": "ASRM-PCD-020", "short": "International PCOS Guideline 2023"}
+      ],
+      "grade": "Evidence-Based Recommendation"
+    }
+  },
+  {
+    "id": "D03-008",
+    "domain": 3,
+    "subdomain": "Fertility Treatment",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["PCOS", "metformin", "fertility", "board-trap"],
+    "front": {
+      "stem": "A 30-year-old woman with PCOS and a BMI of 24 is trying to conceive. Her gynecologist started metformin 1500 mg daily for fertility treatment.",
+      "question": "Is metformin appropriate as a fertility treatment in this patient? What does the evidence show?"
+    },
+    "back": {
+      "answer": "No. Metformin does NOT improve fertility or live birth rates (Level A evidence). Metformin is indicated for metabolic benefits in women with BMI >=25 kg/m2 or impaired glucose tolerance, but it is not a first-line fertility treatment. The appropriate first-line fertility treatment is letrozole. Metformin may be used as a second-line agent in combination with clomiphene citrate.",
+      "explanation": "This is a common board trap. Level A evidence (multiple RCTs) demonstrates metformin has no benefit for fertility or live birth. Its role in PCOS is metabolic management, not ovulation induction.",
+      "keyNumbers": ["No LBR benefit (Level A)", "Metformin indication: BMI >=25", "Max dose: 2.5 g/day (adult), 2 g/day (adolescent)"],
+      "pearls": ["Level A = strongest evidence against fertility benefit", "Metformin preferred OVER inositol for hirsutism/adiposity"],
+      "citations": [
+        {"id": "ASRM-PCD-073", "short": "Amsterdam PCOS Consensus 2012"},
+        {"id": "ASRM-PCD-020", "short": "International PCOS Guideline 2023"}
+      ],
+      "grade": "Level A"
+    }
+  },
+  {
+    "id": "D03-009",
+    "domain": 3,
+    "subdomain": "Pharmacotherapy",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["PCOS", "anti-androgen", "spironolactone", "cyproterone", "hirsutism"],
+    "front": {
+      "stem": "A 25-year-old woman with PCOS and severe hirsutism has been on an OCP (30 mcg ethinyl estradiol) for 4 months with minimal improvement. Her physician considers adding cyproterone acetate 25 mg daily.",
+      "question": "What is the concern with this plan, and what is a safer alternative?"
+    },
+    "back": {
+      "answer": "Cyproterone acetate at >=10 mg/day carries meningioma risk. The dose of 25 mg exceeds the safe threshold. The maximum recommended cyproterone acetate dose is <10 mg/day. A safer first-line anti-androgen alternative is spironolactone 25-100 mg/day. Additionally, a minimum of 6 months is required to assess the effectiveness of any hirsutism therapy, so 4 months is premature for adding agents.",
+      "explanation": "All anti-androgens require reliable contraception because they are teratogenic. Spironolactone is first-line. Cyproterone acetate should be limited to <10 mg/day due to meningioma risk at higher doses. A minimum 6-month assessment period is consensus-based.",
+      "keyNumbers": ["Cyproterone acetate: <10 mg/day max", "Spironolactone: 25-100 mg/day", "6 months minimum to assess hirsutism treatment"],
+      "pearls": ["All anti-androgens are teratogenic -- contraception mandatory", "OCP estrogen dose: 20-30 mcg EE recommended"],
+      "citations": [
+        {"id": "ASRM-PCD-020", "short": "International PCOS Guideline 2023"},
+        {"id": "ASRM-PCD-073", "short": "Amsterdam PCOS Consensus 2012"}
+      ],
+      "grade": "Consensus Recommendation"
+    }
+  },
+  {
+    "id": "D03-010",
+    "domain": 3,
+    "subdomain": "Metabolic Risk",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["PCOS", "phenotype", "metabolic-risk", "CVD"],
+    "front": {
+      "stem": "Two PCOS patients present: Patient A has hyperandrogenism and oligoanovulation with regular ultrasound findings. Patient B has polycystic ovarian morphology and oligoanovulation but normal androgens.",
+      "question": "Which patient carries the highest metabolic risk, and what are the best clinical CVD indicators to monitor in PCOS?"
+    },
+    "back": {
+      "answer": "Patient A (hyperandrogenism + oligoanovulation) carries the HIGHEST metabolic risk. Rotterdam-diagnosed women with regular cycles are metabolically less abnormal. The best clinical CVD indicators in PCOS are non-HDL cholesterol and waist circumference. CVD marker odds are 3x higher in PCOS vs. general population and 2x higher vs. BMI-matched controls.",
+      "explanation": "Not all PCOS phenotypes carry equal metabolic risk. The classic NIH phenotype (hyperandrogenism + ovulatory dysfunction) is the most metabolically severe. Monitoring should include lipid profile at diagnosis, blood pressure annually, and consideration that all PCOS women are at increased cardiovascular risk.",
+      "keyNumbers": ["CVD markers: 3x vs. general", "2x vs. BMI-matched", "Non-HDL cholesterol + waist circumference = best CVD indicators"],
+      "pearls": ["Hyperandrogenism + oligoanovulation = highest metabolic risk phenotype", "Regular-cycle PCOS = lower metabolic risk"],
+      "citations": [
+        {"id": "ASRM-PCD-073", "short": "Amsterdam PCOS Consensus 2012"}
+      ],
+      "grade": "Level B"
+    }
+  },
+  {
+    "id": "D03-011",
+    "domain": 3,
+    "subdomain": "Cancer Risk",
+    "difficulty": 2,
+    "type": "numbers",
+    "tags": ["PCOS", "endometrial-cancer", "cancer-risk"],
+    "front": {
+      "stem": "",
+      "question": "What is the endometrial cancer risk in PCOS, and is routine endometrial cancer screening recommended?"
+    },
+    "back": {
+      "answer": "Endometrial cancer risk is increased 2.7-fold (95% CI 1.0-7.3) in PCOS. However, most cancers are well-differentiated with good prognosis. Routine endometrial cancer screening is NOT recommended. Prevention strategies include: weight management, cycle regulation, and regular progestogen therapy to prevent chronic unopposed estrogen from anovulation. There is no increased ovarian or breast cancer risk with PCOS.",
+      "explanation": "The increased risk is attributed to chronic anovulation resulting in unopposed estrogen stimulation of the endometrium. The favorable cancer biology (well-differentiated) is reassuring. Prevention via cycle regulation is more effective than screening.",
+      "keyNumbers": ["2.7-fold increased risk", "95% CI 1.0-7.3", "No increased ovarian or breast cancer risk"],
+      "pearls": ["Screening NOT recommended -- prevent via cycle regulation", "Well-differentiated cancers with good prognosis"],
+      "citations": [
+        {"id": "ASRM-PCD-073", "short": "Amsterdam PCOS Consensus 2012"},
+        {"id": "ASRM-PCD-020", "short": "International PCOS Guideline 2023"}
+      ],
+      "grade": "Level B"
+    }
+  },
+  {
+    "id": "D03-012",
+    "domain": 3,
+    "subdomain": "Pregnancy Outcomes",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["PCOS", "pregnancy", "GDM", "miscarriage"],
+    "front": {
+      "stem": "A 32-year-old G1P0 with PCOS conceives after letrozole ovulation induction. She asks about her pregnancy risks compared to women without PCOS.",
+      "question": "What are the key pregnancy complications associated with PCOS, and is her miscarriage risk elevated?"
+    },
+    "back": {
+      "answer": "GDM incidence in PCOS pregnancy is 40-50% (very high). Gestational hypertension affects approximately 5%. Fetal macrosomia is associated. Miscarriage rate is NOT increased above other subfertile populations. Close monitoring for GDM and gestational hypertension is recommended. Pre-conception health optimization should be emphasized.",
+      "explanation": "PCOS pregnancy has high GDM rates reflecting the underlying insulin resistance. The miscarriage point is a common board trap: while PCOS patients may have higher absolute miscarriage rates than the general population, when compared to other infertile populations, the rate is comparable.",
+      "keyNumbers": ["GDM: 40-50%", "Gestational hypertension: ~5%", "Fetal macrosomia associated", "Miscarriage: NOT increased vs. other subfertile women"],
+      "pearls": ["Board trap: PCOS miscarriage rate comparable to other subfertile populations", "Spontaneous ovulation occurs in up to 32% of PCOS cycles"],
+      "citations": [
+        {"id": "ASRM-PCD-073", "short": "Amsterdam PCOS Consensus 2012"}
+      ],
+      "grade": "Level B"
+    }
+  },
+  {
+    "id": "D03-013",
+    "domain": 3,
+    "subdomain": "Lifestyle Management",
+    "difficulty": 1,
+    "type": "management",
+    "tags": ["PCOS", "exercise", "lifestyle", "diet"],
+    "front": {
+      "stem": "",
+      "question": "What are the specific exercise recommendations for PCOS management, and is any particular diet superior?"
+    },
+    "back": {
+      "answer": "Exercise: 150-300 minutes/week moderate intensity OR 75-150 minutes/week vigorous intensity, PLUS resistance training 2 days/week. No evidence supports any single diet type for PCOS. Focus on prevention of excess weight gain and modest weight loss. Lifestyle intervention is the FOUNDATION of all PCOS management. Metformin is preferred OVER inositol for hirsutism and adiposity.",
+      "explanation": "Lifestyle modification is first-line for metabolic dysfunction in PCOS (Level A-B evidence). The emphasis on exercise specificity (with resistance training) and the explicit statement that no diet is superior are both high-yield board points.",
+      "keyNumbers": ["150-300 min/week moderate", "75-150 min/week vigorous", "Resistance training 2 days/week"],
+      "pearls": ["No single diet type is superior", "Lifestyle is foundation of ALL PCOS management"],
+      "citations": [
+        {"id": "ASRM-PCD-020", "short": "International PCOS Guideline 2023"}
+      ],
+      "grade": "Evidence-Based Recommendation"
+    }
+  },
+  {
+    "id": "D03-014",
+    "domain": 3,
+    "subdomain": "Exclusion Diagnoses",
+    "difficulty": 2,
+    "type": "differential",
+    "tags": ["PCOS", "differential", "CAH", "Cushing", "exclusion"],
+    "front": {
+      "stem": "A 29-year-old woman presents with oligomenorrhea, hirsutism, and acne. Her total testosterone is markedly elevated at 250 ng/dL.",
+      "question": "What conditions must be excluded before diagnosing PCOS, and what specific workup is indicated for this level of testosterone elevation?"
+    },
+    "back": {
+      "answer": "Conditions to exclude: ovarian tumors (androgen-secreting), adrenal tumors, congenital adrenal hyperplasia (17-OHP screening), Cushing syndrome, severe insulin resistance syndromes, thyroid dysfunction, and hyperprolactinemia. For testosterone >200 ng/dL: obtain ovarian ultrasound and adrenal CT. For 17-OHP >200 ng/dL: ACTH stimulation test. She must be off combined OCPs for minimum 3 months before androgen testing is valid.",
+      "explanation": "Markedly elevated androgens require tumor exclusion. Gradual onset of hyperandrogenism suggests PCOS, while rapid progression over months suggests an androgen-secreting tumor. The testosterone threshold of >200 ng/dL triggers imaging.",
+      "keyNumbers": ["Testosterone >200 ng/dL: imaging indicated", "17-OHP >200 ng/dL: ACTH stimulation test"],
+      "pearls": ["Gradual onset = PCOS; rapid progression = tumor", "Off OCP >=3 months before testing"],
+      "citations": [
+        {"id": "ASRM-PCD-020", "short": "International PCOS Guideline 2023"}
+      ],
+      "grade": "Evidence-Based Recommendation"
+    }
+  },
+  {
+    "id": "D03-015",
+    "domain": 3,
+    "subdomain": "Prevalence",
+    "difficulty": 1,
+    "type": "numbers",
+    "tags": ["PCOS", "prevalence", "epidemiology"],
+    "front": {
+      "stem": "",
+      "question": "What is the prevalence of PCOS using NIH criteria versus Rotterdam criteria?"
+    },
+    "back": {
+      "answer": "NIH criteria: 6-10%. Rotterdam criteria: up to 15%. The difference reflects Rotterdam's broader diagnostic net, capturing four phenotypes compared to NIH's requirement for both hyperandrogenism and ovulatory dysfunction.",
+      "explanation": "The prevalence difference between criteria systems is board-relevant because it illustrates the clinical impact of diagnostic criteria choice. Rotterdam includes women with PCOM + anovulation (without hyperandrogenism) and PCOM + hyperandrogenism (with regular cycles), both of which NIH excludes.",
+      "keyNumbers": ["NIH: 6-10%", "Rotterdam: up to 15%"],
+      "pearls": ["Rotterdam broadest = highest prevalence", "NIH most restrictive = lowest prevalence"],
+      "citations": [
+        {"id": "ASRM-PCD-073", "short": "Amsterdam PCOS Consensus 2012"}
+      ],
+      "grade": "Level B"
+    }
+  },
+  {
+    "id": "D03-016",
+    "domain": 3,
+    "subdomain": "Psychological Features",
+    "difficulty": 1,
+    "type": "management",
+    "tags": ["PCOS", "depression", "anxiety", "screening"],
+    "front": {
+      "stem": "",
+      "question": "What psychological screening is recommended at PCOS diagnosis, and what additional screening should be performed?"
+    },
+    "back": {
+      "answer": "Screen ALL adults and adolescents for depression and anxiety at diagnosis using regionally validated screening tools. Also screen for sleep apnea symptoms (snoring plus waking unrefreshed, daytime sleepiness, or fatigue) using the Berlin questionnaire as an acceptable tool, with formal sleep study for confirmation. PCOS patients have elevated prevalence of depression, anxiety, body image concerns, eating disorders, and psychosexual dysfunction.",
+      "explanation": "Weight issues most strongly impact quality of life in PCOS. The PCOSQ (PCOS Quality of Life Questionnaire) is the only validated disease-specific QOL instrument.",
+      "keyNumbers": [],
+      "pearls": ["Depression/anxiety screening at diagnosis for ALL", "Sleep apnea screening also recommended", "PCOSQ is only validated PCOS-specific QOL tool"],
+      "citations": [
+        {"id": "ASRM-PCD-020", "short": "International PCOS Guideline 2023"},
+        {"id": "ASRM-PCD-073", "short": "Amsterdam PCOS Consensus 2012"}
+      ],
+      "grade": "Consensus Recommendation"
+    }
+  },
+  {
+    "id": "D03-017",
+    "domain": 3,
+    "subdomain": "Gonadotropin Use",
+    "difficulty": 3,
+    "type": "management",
+    "tags": ["PCOS", "gonadotropins", "ovulation-induction", "cancellation"],
+    "front": {
+      "stem": "A 31-year-old PCOS patient failed letrozole and clomiphene. She is started on low-dose gonadotropin ovulation induction at 50 IU/day. On day 10, ultrasound shows three follicles measuring 12 mm, 14 mm, and 17 mm.",
+      "question": "What are the cancellation criteria, and should this cycle be cancelled?"
+    },
+    "back": {
+      "answer": "Cancellation criteria: >2 follicles >=16 mm OR >=3 follicles >=10 mm. This patient has 3 follicles >=10 mm (12, 14, and 17 mm), meeting the cancellation threshold. The cycle should be cancelled or converted to IVF to prevent high-order multiples. Without strict cancellation criteria, multifetal gestation risk is up to 36%. For PCOS patients at high OHSS risk, GnRH agonist trigger can be used instead of hCG, but this is contraindicated in hypogonadotropic hypogonadism.",
+      "explanation": "Low-dose step-up protocol (starting at 37.5-75 IU/day) with small incremental increases after 7+ days is required for WHO Type II patients. The goal is monofollicular development. PCOS patients are especially sensitive to gonadotropins and require careful monitoring.",
+      "keyNumbers": ["Cancel: >2 follicles >=16 mm", "Cancel: >=3 follicles >=10 mm", "Multifetal risk without cancellation: up to 36%", "Starting dose: 37.5-75 IU/day"],
+      "pearls": ["GnRH agonist trigger option for OHSS risk in PCOS", "GnRH agonist trigger contraindicated in hypogonadotropic hypogonadism"],
+      "citations": [
+        {"id": "ASRM-PCD-051", "short": "Gonadotropins for Ovulation Induction 2020"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D03-018",
+    "domain": 3,
+    "subdomain": "Metformin",
+    "difficulty": 2,
+    "type": "numbers",
+    "tags": ["PCOS", "metformin", "dosing", "inositol"],
+    "front": {
+      "stem": "",
+      "question": "What are the specific metformin dosing parameters for PCOS, and how does metformin compare to inositol?"
+    },
+    "back": {
+      "answer": "Starting dose: 500 mg. Titration: 1-2 weekly increments. Maximum adult dose: 2.5 g/day. Maximum adolescent dose: 2.0 g/day. Primary indication: BMI >=25 kg/m2. Metformin should be considered OVER inositol for hirsutism and adiposity. Inositol has limited clinical benefits and is rated as 'could be considered' based on patient preference.",
+      "explanation": "The gradual titration reduces GI side effects. Metformin is explicitly preferred over inositol, which is a common patient request based on social media promotion. This hierarchy (metformin > inositol) is an evidence-based recommendation.",
+      "keyNumbers": ["Start: 500 mg", "Max adult: 2.5 g/day", "Max adolescent: 2.0 g/day", "Indication: BMI >=25"],
+      "pearls": ["Gradual titration reduces GI side effects", "Metformin preferred OVER inositol"],
+      "citations": [
+        {"id": "ASRM-PCD-020", "short": "International PCOS Guideline 2023"}
+      ],
+      "grade": "Evidence-Based Recommendation"
+    }
+  },
+  {
+    "id": "D03-019",
+    "domain": 3,
+    "subdomain": "Ethnic Variations",
+    "difficulty": 2,
+    "type": "differential",
+    "tags": ["PCOS", "ethnicity", "anthropometric"],
+    "front": {
+      "stem": "A South Asian woman with PCOS has a BMI of 27 and waist circumference of 88 cm. An Asian-American woman with PCOS has a BMI of 26.",
+      "question": "How do ethnic variations affect PCOS phenotype and screening thresholds?"
+    },
+    "back": {
+      "answer": "South Asian women: central obesity is more important than BMI as an indicator; they have high metabolic syndrome and T2DM risk. The BMI threshold for diabetes screening (OGTT) is >25 for Asian populations (vs. >30 for non-Asian populations). Asian women in general have lower BMI, milder hyperandrogen phenotype, and shorter stature. Mediterranean/Middle Eastern women have strikingly high hirsutism prevalence. African American and Hispanic women have higher obesity prevalence. Ethnically appropriate anthropometric thresholds are required.",
+      "explanation": "Board exams test awareness that PCOS phenotype varies by ethnicity and that one-size-fits-all thresholds are inappropriate, particularly for metabolic screening in Asian populations.",
+      "keyNumbers": ["Asian OGTT threshold: BMI >25", "Non-Asian OGTT threshold: BMI >30"],
+      "pearls": ["Central obesity > BMI in South Asians", "Mediterranean/Middle Eastern: high hirsutism prevalence"],
+      "citations": [
+        {"id": "ASRM-PCD-073", "short": "Amsterdam PCOS Consensus 2012"}
+      ],
+      "grade": "Level B-C"
+    }
+  },
+  {
+    "id": "D03-020",
+    "domain": 3,
+    "subdomain": "Postmenopause",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["PCOS", "postmenopause", "diagnosis", "bone"],
+    "front": {
+      "stem": "A 55-year-old postmenopausal woman with a history of irregular cycles and hirsutism in her 30s asks if she has PCOS.",
+      "question": "Can PCOS be diagnosed in postmenopausal women? What happens to PCOS features with aging?"
+    },
+    "back": {
+      "answer": "PCOS CANNOT be properly diagnosed post-menopause. With aging: menstrual cycles often normalize, testosterone levels decrease (3rd-5th decades), and ovarian morphology improves. The primary follicle cohort is larger than age-matched controls pre-menopause. Bone mineral density in PCOS is normal or increased (protective effect). Whether PCOS independently increases cardiovascular mortality remains unclear.",
+      "explanation": "The inability to diagnose PCOS post-menopause is a board-relevant distinction. The natural history of improving androgenic features with aging and the protective effect on bone density are counterintuitive points tested on boards.",
+      "keyNumbers": [],
+      "pearls": ["PCOS cannot be diagnosed postmenopause", "BMD is normal or increased (protective)", "Testosterone decreases with age in PCOS"],
+      "citations": [
+        {"id": "ASRM-PCD-073", "short": "Amsterdam PCOS Consensus 2012"}
+      ],
+      "grade": "Consensus"
+    }
+  },
+  {
+    "id": "D03-021",
+    "domain": 3,
+    "subdomain": "OCP Therapy",
+    "difficulty": 2,
+    "type": "management",
+    "tags": ["PCOS", "OCP", "contraception", "estrogen"],
+    "front": {
+      "stem": "",
+      "question": "What are the specific OCP recommendations for PCOS management, and what is the evidence regarding safety?"
+    },
+    "back": {
+      "answer": "Lowest effective estrogen dose: 20-30 mcg ethinyl estradiol. Second-line: 35 mcg EE + cyproterone acetate (low dose <10 mg). Benefits outweigh risks in most PCOS patients (Level B). No increased VTE risk vs. normal women absent other risk factors. Long-term OCP use does not worsen metabolic risk. Does not impair subsequent fertility. Mechanism: suppresses LH, decreases ovarian androgens, increases SHBG, decreases free testosterone.",
+      "explanation": "OCPs serve dual purpose in PCOS: cycle regulation (preventing endometrial hyperplasia from chronic anovulation) and anti-androgenic effects (via SHBG elevation). The safety profile in PCOS is specifically affirmed by consensus.",
+      "keyNumbers": ["20-30 mcg EE recommended", "Cyproterone acetate: <10 mg/day"],
+      "pearls": ["Benefits outweigh risks in most PCOS patients", "Long-term use does NOT worsen metabolic risk"],
+      "citations": [
+        {"id": "ASRM-PCD-020", "short": "International PCOS Guideline 2023"},
+        {"id": "ASRM-PCD-073", "short": "Amsterdam PCOS Consensus 2012"}
+      ],
+      "grade": "Consensus Recommendation / Level B"
+    }
+  },
+  {
+    "id": "D03-022",
+    "domain": 3,
+    "subdomain": "AMH in PCOS",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["PCOS", "AMH", "diagnosis", "paradigm-shift"],
+    "front": {
+      "stem": "A 14-year-old girl presents with oligomenorrhea 1.5 years post-menarche and mild acne. Ultrasound is technically limited due to body habitus. Her physician orders AMH as an alternative to ultrasound for PCOM assessment.",
+      "question": "Is AMH appropriate as a diagnostic substitute for ultrasound in this patient?"
+    },
+    "back": {
+      "answer": "No. AMH can replace ultrasound for PCOM assessment in ADULTS only -- it is NOT validated in adolescents. Furthermore, population- and assay-specific cutoffs are required, and no standardized adolescent AMH thresholds exist. In this patient, ultrasound limitations should be addressed with alternative imaging approaches. Additionally, at 1.5 years post-menarche, the adolescent diagnostic criteria require ALL THREE Rotterdam criteria and persistence of >=2 years.",
+      "explanation": "The 2023 guideline update allowing AMH as a PCOM alternative applies exclusively to adults. AMH peaks between ages 20-25 years, and adolescent values are not comparable to adult reference ranges.",
+      "keyNumbers": ["AMH: adults only", "AMH peaks age 20-25", "Population/assay-specific cutoffs required"],
+      "pearls": ["AMH NOT validated for adolescent PCOS diagnosis", "AMH is disproportionately elevated in PCOS"],
+      "citations": [
+        {"id": "ASRM-PCD-020", "short": "International PCOS Guideline 2023"}
+      ],
+      "grade": "Consensus Recommendation"
+    }
+  },
+  {
+    "id": "D03-023",
+    "domain": 3,
+    "subdomain": "Ovulation",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["PCOS", "ovulation", "LH", "OPK"],
+    "front": {
+      "stem": "A 28-year-old woman with PCOS and oligomenorrhea is using over-the-counter LH surge ovulation predictor kits to time intercourse. She reports getting positive results almost every cycle.",
+      "question": "Why might her OPK results be unreliable, and what does the evidence say about spontaneous ovulation in PCOS?"
+    },
+    "back": {
+      "answer": "LH surge OPK results are unreliable in PCOS because these patients often have tonically elevated LH, producing false-positive results. Disproportionately elevated LH relative to FSH is characteristic of PCOS. However, spontaneous ovulation does occur in up to 32% of PCOS cycles. Serum progesterone >3 ng/mL approximately 1 week before expected menses is a more reliable method to confirm ovulation.",
+      "explanation": "PCOS is characterized by elevated LH:FSH ratio. Standard OPKs that detect an LH threshold may register as positive due to the chronically elevated LH baseline rather than a true ovulatory surge.",
+      "keyNumbers": ["Spontaneous ovulation: up to 32% of PCOS cycles", "Progesterone >3 ng/mL = presumptive ovulation"],
+      "pearls": ["LH OPK false positives from tonic LH elevation in PCOS", "Spontaneous ovulation possible despite diagnosis"],
+      "citations": [
+        {"id": "ASRM-PCD-073", "short": "Amsterdam PCOS Consensus 2012"},
+        {"id": "ASRM-PCD-031", "short": "Fertility Evaluation of Infertile Women 2021"}
+      ],
+      "grade": "Level B / Committee Opinion"
+    }
+  },
+  {
+    "id": "D03-024",
+    "domain": 3,
+    "subdomain": "Insulin Resistance",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["PCOS", "thiazolidinediones", "GLP-1", "insulin"],
+    "front": {
+      "stem": "A patient asks about using GLP-1 receptor agonists or thiazolidinediones for insulin resistance management in PCOS.",
+      "question": "What does the ASRM consensus say about these agents in reproductive-age PCOS women?"
+    },
+    "back": {
+      "answer": "Thiazolidinediones and GLP-1 analogues should be AVOIDED in reproductive-age women with PCOS. The recommended approach is: first-line: diet and lifestyle modification. Second-line for impaired glucose tolerance: metformin. Metformin is safe in frank diabetes. Insulin resistance in PCOS has unique cellular mechanisms that differ from obesity and Type 2 diabetes. Pancreatic beta-cell dysfunction is present in women with family history of diabetes.",
+      "explanation": "The recommendation against thiazolidinediones and GLP-1 agonists in reproductive-age women reflects teratogenicity concerns and insufficient safety data for this population. Metformin has an established safety profile in pregnancy.",
+      "keyNumbers": [],
+      "pearls": ["Avoid TZDs and GLP-1 agonists in reproductive-age PCOS", "Metformin safe in frank diabetes", "IR mechanisms in PCOS differ from obesity/T2DM"],
+      "citations": [
+        {"id": "ASRM-PCD-073", "short": "Amsterdam PCOS Consensus 2012"}
+      ],
+      "grade": "Level C / Consensus"
+    }
+  },
+  {
+    "id": "D03-025",
+    "domain": 3,
+    "subdomain": "Gonadotropin Use",
+    "difficulty": 3,
+    "type": "algorithm",
+    "tags": ["PCOS", "WHO-classification", "gonadotropin", "treatment"],
+    "front": {
+      "stem": "Three anovulatory patients present: Patient A has low FSH and LH (eating disorder history). Patient B has normal FSH, mildly elevated LH, and oligomenorrhea (PCOS). Patient C has markedly elevated FSH and undetectable AMH.",
+      "question": "Classify each patient by WHO type and describe the correct gonadotropin approach for each."
+    },
+    "back": {
+      "answer": "Patient A: WHO Type I (hypogonadotropic hypogonadism) -- requires gonadotropin preparations with BOTH FSH and LH activity; oral agents are ineffective; GnRH agonist trigger is contraindicated (inadequate LH stores). Patient B: WHO Type II (eugonadotropic, PCOS) -- low-dose FSH alone is sufficient (endogenous LH adequate); oral agents as first-line before gonadotropins. Patient C: WHO Type III (primary ovarian insufficiency) -- generally unresponsive to exogenous gonadotropins; treatment is contraindicated.",
+      "explanation": "WHO classification determines the gonadotropin strategy. Type I lacks endogenous LH and thus requires LH-containing preparations and cannot use GnRH agonist trigger. Type II has adequate LH and is most sensitive to gonadotropins. Type III will not respond.",
+      "keyNumbers": [],
+      "pearls": ["WHO I: needs LH activity, no GnRH agonist trigger", "WHO II: FSH alone, low-dose protocol", "WHO III: gonadotropins contraindicated"],
+      "citations": [
+        {"id": "ASRM-PCD-051", "short": "Gonadotropins for Ovulation Induction 2020"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D03-026",
+    "domain": 3,
+    "subdomain": "Evidence Grading",
+    "difficulty": 1,
+    "type": "recall",
+    "tags": ["PCOS", "evidence", "guideline-structure"],
+    "front": {
+      "stem": "",
+      "question": "How many total recommendations does the 2023 international PCOS guideline contain, and what are the three recommendation types?"
+    },
+    "back": {
+      "answer": "254 total recommendations across five domains. Evidence-Based Recommendations (EBR): 77 -- sufficient published evidence. Consensus Recommendations (CR): 54 -- insufficient PCOS-specific evidence; expert consensus. Practice Points (PP): 123 -- implementation guidance for clinical practice.",
+      "explanation": "Understanding the evidence structure helps interpret the guideline. Notably, nearly half the recommendations are Practice Points reflecting the gaps in PCOS-specific evidence for many management decisions.",
+      "keyNumbers": ["254 total", "77 EBR", "54 CR", "123 PP"],
+      "pearls": ["Five domains: screening/diagnosis, psychological, lifestyle, non-fertility, infertility"],
+      "citations": [
+        {"id": "ASRM-PCD-020", "short": "International PCOS Guideline 2023"}
+      ],
+      "grade": "Evidence-Based Recommendation"
+    }
+  },
+  {
+    "id": "D03-027",
+    "domain": 3,
+    "subdomain": "OCP and AMH",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["PCOS", "OCP", "AMH", "AFC", "ovarian-reserve"],
+    "front": {
+      "stem": "A 33-year-old woman with PCOS has been on combined OCPs for 8 months. She is considering stopping to attempt pregnancy and asks for ovarian reserve testing while still on the pill.",
+      "question": "How does OCP use affect AMH and AFC, and what should you advise?"
+    },
+    "back": {
+      "answer": "AMH and AFC are suppressed approximately 30% during hormonal contraception use (with >6 months exposure). She should discontinue OCPs for 2-3 months before ovarian reserve assessment for accurate results. AFC starts increasing at 1 month after cessation and plateaus at 6 months. A normal AFC on OCP is unlikely to increase further after stopping. Note that AMH may also be suppressed on hormonal contraceptives per ASRM guidance.",
+      "explanation": "Testing on OCPs will underestimate her actual ovarian reserve, which could lead to unnecessarily aggressive treatment or premature IVF referral. The 2-3 month washout is specifically recommended by ASRM.",
+      "keyNumbers": ["~30% decrease in AMH/AFC", "Cessation: 2-3 months for accurate ORT", "AFC recovery starts at 1 month, plateaus at 6 months"],
+      "pearls": ["Normal AFC on OCP unlikely to increase further", "AMH is cycle-day independent but affected by OCPs"],
+      "citations": [
+        {"id": "ASRM-PCD-009", "short": "Hormonal Contraceptives in Fertility 2024"},
+        {"id": "ASRM-PCD-046", "short": "Ovarian Reserve Testing 2020"}
+      ],
+      "grade": "Grade C / Committee Opinion"
+    }
+  },
+  {
+    "id": "D03-028",
+    "domain": 3,
+    "subdomain": "Menstrual Irregularity",
+    "difficulty": 2,
+    "type": "numbers",
+    "tags": ["PCOS", "menstrual", "anovulation", "amenorrhea"],
+    "front": {
+      "stem": "",
+      "question": "What percentage of PCOS patients experience oligomenorrhea/amenorrhea, and what does the severity of menstrual irregularity indicate?"
+    },
+    "back": {
+      "answer": "Up to 95% of PCOS patients experience oligomenorrhea or amenorrhea. Greater irregularity correlates with more severe phenotype. Amenorrheic women have the most severe hyperandrogenism and highest AFC. Cycles become more regular approaching menopause. The obesity link: higher BMI correlates with greater menstrual irregularity, hyperandrogenemia, and hirsutism. Increased BMI is the major risk factor for persistent anovulation in adolescents.",
+      "explanation": "The correlation between cycle irregularity severity and phenotypic severity is clinically useful for risk stratification. The natural history of improving cycles with age reflects decreasing androgen levels and follicle depletion.",
+      "keyNumbers": ["Up to 95% have oligomenorrhea/amenorrhea", "Amenorrheic women = most severe phenotype"],
+      "pearls": ["Greater irregularity = more severe phenotype", "Cycles improve approaching menopause"],
+      "citations": [
+        {"id": "ASRM-PCD-073", "short": "Amsterdam PCOS Consensus 2012"}
+      ],
+      "grade": "Level B"
+    }
+  },
+  {
+    "id": "D04-001",
+    "domain": 4,
+    "subdomain": "Epidemiology",
+    "difficulty": 1,
+    "type": "numbers",
+    "tags": ["endometriosis", "prevalence", "fecundity"],
+    "front": {
+      "stem": "",
+      "question": "What are the key prevalence and fecundity figures for endometriosis?"
+    },
+    "back": {
+      "answer": "25-50% of infertile women have endometriosis. 30-50% of women with endometriosis are infertile. Infertile women have 6-8x greater likelihood of endometriosis vs. fertile women. Normal monthly fecundity: 15-20%. Untreated endometriosis monthly fecundity: 2-10%.",
+      "explanation": "These bidirectional prevalence figures are high-yield board facts. The fecundity reduction from 15-20% to 2-10% quantifies the fertility impact of endometriosis and is frequently tested.",
+      "keyNumbers": ["25-50% of infertile women", "30-50% with endo are infertile", "6-8x likelihood", "Fecundity: 2-10% vs. 15-20% normal"],
+      "pearls": ["Bidirectional relationship: infertility and endometriosis each predict the other"],
+      "citations": [
+        {"id": "ASRM-PCD-070", "short": "Endometriosis and Infertility 2012"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D04-002",
+    "domain": 4,
+    "subdomain": "Pathophysiology",
+    "difficulty": 2,
+    "type": "recall",
+    "tags": ["endometriosis", "mechanism", "implantation", "cytokines"],
+    "front": {
+      "stem": "",
+      "question": "What are the proposed biological mechanisms by which endometriosis causes infertility?"
+    },
+    "back": {
+      "answer": "Distorted pelvic anatomy. Altered peritoneal function with elevated prostaglandins and cytokines (IL-1, IL-6, TNF-alpha, IL-8, VEGF). Impaired implantation from reduced alpha-v-beta-3 integrin expression and low L-selectin ligand enzyme. Abnormal uterotubal transport (64% of patients vs. 32% of controls). Oocyte and embryo quality alterations. Altered hormonal and cell-mediated function.",
+      "explanation": "Multiple mechanisms operate simultaneously. The uterotubal transport data (64% vs. 32%) provides the most direct evidence for a mechanical/functional transport defect. The implantation markers (integrins, L-selectin) explain how endometriosis impairs fertility even with anatomically mild disease.",
+      "keyNumbers": ["Uterotubal transport abnormality: 64% vs. 32% controls", "Cytokines: IL-1, IL-6, TNF-alpha, IL-8, VEGF"],
+      "pearls": ["These mechanisms are proposed but not definitively proven", "Explains fertility impairment even in Stage I/II disease"],
+      "citations": [
+        {"id": "ASRM-PCD-070", "short": "Endometriosis and Infertility 2012"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D04-003",
+    "domain": 4,
+    "subdomain": "Stage I/II Treatment",
+    "difficulty": 2,
+    "type": "numbers",
+    "tags": ["endometriosis", "surgery", "NNT", "stage-I-II"],
+    "front": {
+      "stem": "",
+      "question": "What is the NNT for laparoscopic surgical treatment of Stage I/II endometriosis, and what does this mean clinically?"
+    },
+    "back": {
+      "answer": "Laparoscopic ablation/excision provides an absolute benefit of 8.6% (95% CI 2.1-15). NNT = 12 (95% CI 7-49). This means approximately 12 patients need surgical treatment for 1 additional pregnancy. In unselected populations, approximately 40 laparoscopies are needed for 1 additional pregnancy. Surgery should be performed when laparoscopy is done for other indications. Based on 2 RCTs (Marcoux et al. 1997; Parazzini 1999).",
+      "explanation": "The modest NNT of 12 supports surgery when laparoscopy is already being performed, but does not justify diagnostic laparoscopy solely for minimal/mild endometriosis in asymptomatic infertile women.",
+      "keyNumbers": ["Absolute benefit: 8.6%", "NNT = 12 (95% CI 7-49)", "~40 laparoscopies per additional pregnancy (unselected)"],
+      "pearls": ["Perform when already doing laparoscopy", "Does NOT justify diagnostic laparoscopy in asymptomatic women"],
+      "citations": [
+        {"id": "ASRM-PCD-070", "short": "Endometriosis and Infertility 2012"}
+      ],
+      "grade": "Committee Opinion (supported by RCTs)"
+    }
+  },
+  {
+    "id": "D04-004",
+    "domain": 4,
+    "subdomain": "Medical Treatment",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["endometriosis", "medical-suppression", "fertility", "board-trap"],
+    "front": {
+      "stem": "A 30-year-old woman with Stage II endometriosis and infertility is started on a GnRH agonist to 'improve her fertility' before attempting IUI.",
+      "question": "Is medical suppressive therapy appropriate for treating endometriosis-related infertility? What does the evidence show?"
+    },
+    "back": {
+      "answer": "Medical suppressive therapy (progestins, GnRH agonists, danazol) does NOT improve fertility in endometriosis. Meta-analysis shows common OR 0.85 (95% CI as printed in ASRM source: 0.95-1.22 [VERIFY: CI lower bound exceeds point estimate; likely erroneous in original publication]) -- no superiority over expectant management. Medical therapy treats PAIN only, not infertility. The appropriate fertility treatments for Stage I/II endometriosis are: expectant management, superovulation with IUI (CC/IUI: 9.5% per cycle; gonadotropin/IUI: 15% per cycle), or IVF.",
+      "explanation": "This is a critical board distinction: GnRH agonists treat endometriosis PAIN but NOT infertility. However, GnRH agonist pretreatment for 3-6 months BEFORE IVF (not as a standalone fertility treatment) does improve IVF outcomes -- a separate indication. Note: the CI (0.95-1.22) as printed in the ASRM source is internally inconsistent with the point estimate of 0.85; this appears to be a transcription error in the original publication.",
+      "keyNumbers": ["OR 0.85 (no superiority) [CI as printed: 0.95-1.22; likely erroneous]", "CC/IUI: 9.5% per cycle", "Gonadotropin/IUI: 15% per cycle"],
+      "pearls": ["Medical suppression = pain treatment only", "GnRH agonist BEFORE IVF is different -- that DOES help"],
+      "citations": [
+        {"id": "ASRM-PCD-070", "short": "Endometriosis and Infertility 2012"}
+      ],
+      "grade": "Committee Opinion (against)"
+    }
+  },
+  {
+    "id": "D04-005",
+    "domain": 4,
+    "subdomain": "IVF Pretreatment",
+    "difficulty": 3,
+    "type": "clinical_vignette",
+    "tags": ["endometriosis", "GnRH-agonist", "IVF", "pretreatment"],
+    "front": {
+      "stem": "A 34-year-old woman with Stage III endometriosis has failed conservative surgery and two cycles of gonadotropin/IUI. She is proceeding to IVF. Her RE recommends 3-6 months of GnRH agonist before starting the IVF cycle.",
+      "question": "What is the evidence supporting GnRH agonist pretreatment before IVF in endometriosis, and how does it differ from medical suppression for infertility?"
+    },
+    "back": {
+      "answer": "GnRH agonist pretreatment for 3-6 months BEFORE IVF significantly improves clinical pregnancy: OR 4.28 (95% CI 2.00-9.15). Based on 3 RCTs with clinical pregnancy rates of 75-80% reported. This is distinct from using medical suppression AS a fertility treatment (which does NOT work, OR 0.85). The pretreatment suppresses disease activity before controlled ovarian stimulation, whereas standalone medical suppression merely delays definitive fertility treatment.",
+      "explanation": "This is a board favorite because students must distinguish two different uses of the same drug class. GnRH agonist as standalone fertility treatment = ineffective. GnRH agonist as IVF pretreatment = OR 4.28 improvement. The mechanism likely involves suppressing disease-related inflammatory activity before stimulation.",
+      "keyNumbers": ["Pretreatment OR: 4.28 (95% CI 2.00-9.15)", "Duration: 3-6 months", "Clinical pregnancy rates: 75-80% reported"],
+      "pearls": ["Board favorite: distinguish pretreatment from standalone suppression", "3 RCTs support this approach"],
+      "citations": [
+        {"id": "ASRM-PCD-070", "short": "Endometriosis and Infertility 2012"}
+      ],
+      "grade": "Committee Opinion (supported by RCTs)"
+    }
+  },
+  {
+    "id": "D04-006",
+    "domain": 4,
+    "subdomain": "IVF Outcomes",
+    "difficulty": 2,
+    "type": "numbers",
+    "tags": ["endometriosis", "IVF", "outcomes", "tubal-factor"],
+    "front": {
+      "stem": "",
+      "question": "How do IVF outcomes in endometriosis compare to tubal factor infertility, and does severity matter?"
+    },
+    "back": {
+      "answer": "Endometriosis vs. tubal factor: OR 0.56 (95% CI 0.44-0.70) -- significantly worse outcomes. Severe endometriosis: further reduced OR 0.60 (95% CI 0.42-0.87). Overall IVF delivery rates with endometriosis: 44.6% (<35 years) to 14.9% (41-42 years). Average delivery rate: 33.2% across all diagnoses.",
+      "explanation": "Tubal factor is commonly used as the reference group for IVF outcome comparisons because it represents a purely mechanical barrier without inherent oocyte/embryo quality issues. The reduction in endometriosis suggests intrinsic effects on gamete and embryo quality beyond anatomy.",
+      "keyNumbers": ["Endo vs. tubal: OR 0.56 (0.44-0.70)", "Severe endo: OR 0.60 (0.42-0.87)", "Delivery rate <35yr: 44.6%"],
+      "pearls": ["Endometriosis affects oocyte/embryo quality beyond anatomy", "Tubal factor = reference comparator for IVF studies"],
+      "citations": [
+        {"id": "ASRM-PCD-070", "short": "Endometriosis and Infertility 2012"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D04-007",
+    "domain": 4,
+    "subdomain": "Endometrioma Management",
+    "difficulty": 2,
+    "type": "management",
+    "tags": ["endometriosis", "endometrioma", "ovarian-reserve", "IVF"],
+    "front": {
+      "stem": "A 36-year-old woman with a 5 cm right ovarian endometrioma is preparing for IVF. She is asymptomatic.",
+      "question": "Should the endometrioma be removed before IVF? What are the key considerations?"
+    },
+    "back": {
+      "answer": "For endometriomas >4 cm: consider removal. For asymptomatic endometriomas before IVF/ICSI: there is no evidence supporting removal. Resection is preferred over ablation. Resection/ablation is preferred over drainage alone. Critical consideration: endometrioma removal DECREASES ovarian volume (unlike dermoid removal, which does not). At 5 cm, removal should be considered given the size threshold, but the decision should weigh the risk of ovarian reserve reduction against potential benefits.",
+      "explanation": "The 4 cm threshold and the impact on ovarian volume are frequently tested. The distinction from dermoid removal (which does not decrease volume) is a board pearl. The decision is individualized based on symptoms, size, and planned fertility treatment.",
+      "keyNumbers": [">4 cm: consider removal", "Resection preferred over ablation", "Ablation preferred over drainage alone"],
+      "pearls": ["Endometrioma removal DECREASES ovarian volume (dermoid does not)", "Asymptomatic small endometriomas: no evidence for removal before IVF"],
+      "citations": [
+        {"id": "ASRM-PCD-070", "short": "Endometriosis and Infertility 2012"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D04-008",
+    "domain": 4,
+    "subdomain": "Management Algorithm",
+    "difficulty": 3,
+    "type": "algorithm",
+    "tags": ["endometriosis", "age", "stage", "management"],
+    "front": {
+      "stem": "Two patients with endometriosis and infertility present: Patient A is 29 with Stage I disease. Patient B is 37 with Stage II disease.",
+      "question": "How does the management algorithm differ based on age and stage?"
+    },
+    "back": {
+      "answer": "Patient A (age <35, Stage I/II): Expectant management or superovulation/IUI as first-line. Patient B (age >=35, Stage I/II): More aggressive approach -- SO/IUI or IVF. For Stage III/IV at any age: Conservative surgery OR IVF-ET. For any patient going to IVF (any stage): Consider 3-6 months GnRH agonist pretreatment. Treatment selection is guided by: female age, infertility duration, pelvic pain presence, and disease stage.",
+      "explanation": "Age is the primary modifier of the treatment algorithm. The shift from expectant management to aggressive treatment at age 35 reflects the accelerating decline in fertility and the diminishing time available for sequential interventions.",
+      "keyNumbers": ["Age <35 + Stage I/II: expectant or SO/IUI", "Age >=35 + Stage I/II: SO/IUI or IVF", "Stage III/IV: surgery or IVF"],
+      "pearls": ["Age is the primary algorithm modifier", "Four factors guide treatment: age, duration, pain, stage"],
+      "citations": [
+        {"id": "ASRM-PCD-070", "short": "Endometriosis and Infertility 2012"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D04-009",
+    "domain": 4,
+    "subdomain": "Pregnancy Complications",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["endometriosis", "pregnancy", "preterm-birth", "antepartum-hemorrhage"],
+    "front": {
+      "stem": "A 33-year-old woman with a history of Stage II endometriosis conceives spontaneously. She asks about pregnancy complications associated with her diagnosis.",
+      "question": "What pregnancy complications are increased in women with endometriosis, and what are the specific odds ratios from the Swedish cohort data?"
+    },
+    "back": {
+      "answer": "From the Swedish cohort (8,922 women, 13,090 singleton births): Preterm birth without ART: OR 1.37 (95% CI 1.25-1.50). Preeclampsia: OR 1.13 (95% CI 1.02-1.26). Antepartum bleeding/placental complications: OR 1.76 (95% CI 1.56-1.99). Cesarean section: OR 1.47 (95% CI 1.40-1.54). Preterm birth with ART: OR 1.24 (95% CI 0.99-1.57) -- notably NOT significant.",
+      "explanation": "The antepartum bleeding/placental complications carry the highest OR (1.76) and are most clinically concerning. The non-significant association with ART-related preterm birth is noteworthy, suggesting that ART itself may not compound the endometriosis-related preterm birth risk.",
+      "keyNumbers": ["PTB: OR 1.37", "Preeclampsia: OR 1.13", "Antepartum hemorrhage: OR 1.76", "C-section: OR 1.47"],
+      "pearls": ["Antepartum hemorrhage has the highest OR", "PTB with ART is NOT significantly increased"],
+      "citations": [
+        {"id": "ASRM-PCD-070", "short": "Endometriosis and Infertility 2012"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D04-010",
+    "domain": 4,
+    "subdomain": "Diagnostic Approach",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["endometriosis", "laparoscopy", "diagnosis", "asymptomatic"],
+    "front": {
+      "stem": "A 31-year-old woman with 14 months of unexplained infertility, regular cycles, and no pelvic pain is offered diagnostic laparoscopy by her physician to 'rule out endometriosis.'",
+      "question": "Is diagnostic laparoscopy indicated in this patient?"
+    },
+    "back": {
+      "answer": "Laparoscopy should NOT be performed in asymptomatic infertile women simply to rule out or confirm endometriosis. The appropriate approach for unexplained infertility is to proceed with empiric treatment (CC/IUI or gonadotropin/IUI) rather than surgical diagnosis. Laparoscopy should only be performed when surgery is already indicated for other reasons, at which point any endometriosis found should be treated. Laparoscopy for infertility evaluation finds endometriosis in 9-50% of cases, but the NNT of 12 for treatment benefit does not justify purely diagnostic surgery.",
+      "explanation": "This is a direct ASRM recommendation against a common practice. The modest surgical benefit (NNT 12) does not justify the risks and costs of diagnostic surgery in asymptomatic women when empiric fertility treatments are available.",
+      "keyNumbers": ["Laparoscopy for infertility: 9-50% endometriosis prevalence", "NNT = 12 for surgical treatment"],
+      "pearls": ["Do NOT do diagnostic laparoscopy in asymptomatic infertile women", "Treat any endo found during surgery done for other indications"],
+      "citations": [
+        {"id": "ASRM-PCD-070", "short": "Endometriosis and Infertility 2012"}
+      ],
+      "grade": "Committee Opinion (against)"
+    }
+  },
+  {
+    "id": "D04-011",
+    "domain": 4,
+    "subdomain": "Stage I/II Treatment",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["endometriosis", "SO-IUI", "cumulative-LBR"],
+    "front": {
+      "stem": "A 32-year-old woman with Stage I endometriosis (found incidentally during appendectomy) is considering superovulation/IUI. She is concerned about her pregnancy chances compared to unexplained infertility patients.",
+      "question": "What are the per-cycle and cumulative pregnancy rates for SO/IUI in minimal/mild endometriosis?"
+    },
+    "back": {
+      "answer": "CC/IUI: 9.5% per cycle vs. timed intercourse 3.3%. Gonadotropin/IUI: 15% per cycle vs. untreated 4.5%. Cumulative live birth rates after 4 cycles are comparable across groups: minimal endometriosis 70.2%, mild endometriosis 68.2%, unexplained infertility 66.5%. This demonstrates that SO/IUI outcomes in Stage I/II endometriosis are not significantly different from unexplained infertility.",
+      "explanation": "The comparable cumulative rates provide reassurance. The treatment effect of SO/IUI (9.5% and 15% per cycle) substantially exceeds the untreated monthly fecundity of 2-10% in endometriosis.",
+      "keyNumbers": ["CC/IUI: 9.5% per cycle", "Gonadotropin/IUI: 15% per cycle", "4-cycle cumulative LBR: 70.2% (minimal), 68.2% (mild), 66.5% (unexplained)"],
+      "pearls": ["SO/IUI outcomes comparable to unexplained infertility", "Timed intercourse alone: only 3.3% per cycle with endo"],
+      "citations": [
+        {"id": "ASRM-PCD-070", "short": "Endometriosis and Infertility 2012"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D04-012",
+    "domain": 4,
+    "subdomain": "Stage III/IV Treatment",
+    "difficulty": 2,
+    "type": "management",
+    "tags": ["endometriosis", "surgery", "stage-III-IV", "cumulative-rate"],
+    "front": {
+      "stem": "",
+      "question": "What are the cumulative pregnancy rates after conservative surgery for Stage III/IV endometriosis, and how do laparoscopy and laparotomy compare?"
+    },
+    "back": {
+      "answer": "Conservative surgery cumulative pregnancy rates over 2 years: 45% for laparoscopy, 63% for laparotomy. IVF/ET is indicated as primary or secondary treatment for Stage III/IV. The higher laparotomy rate likely reflects the ability to perform more complete excision of deep disease and dense adhesions, though the data predate modern surgical techniques.",
+      "explanation": "Both surgical approaches yield meaningful pregnancy rates over 2 years. The choice between surgery and IVF depends on the individual patient's age, disease extent, prior surgical history, and presence of other infertility factors.",
+      "keyNumbers": ["Laparoscopy: 45% cumulative over 2 years", "Laparotomy: 63% cumulative over 2 years"],
+      "pearls": ["IVF is primary or secondary option for Stage III/IV", "Laparotomy historically achieved higher rates"],
+      "citations": [
+        {"id": "ASRM-PCD-070", "short": "Endometriosis and Infertility 2012"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D04-013",
+    "domain": 4,
+    "subdomain": "Cancer Risk",
+    "difficulty": 2,
+    "type": "numbers",
+    "tags": ["endometriosis", "ovarian-cancer", "cancer-risk"],
+    "front": {
+      "stem": "",
+      "question": "What is the relationship between endometriosis and ovarian cancer risk?"
+    },
+    "back": {
+      "answer": "Endometriosis increases ovarian cancer risk with SRR 1.93 (95% CI 1.68-2.22). In the Danish ART cohort, women with endometriosis had HR 3.78 (95% CI 2.45-5.84) for ovarian cancer. Without endometriosis, there was no significant increase in ovarian cancer risk from ART. Confounding factors include nulliparity and infertility itself. Absolute excess risk from ART overall is approximately 3.4 cases per 100,000 person-years. BRCA mutation carriers showed reassuringly no increased risk with fertility treatment (OR 0.63).",
+      "explanation": "Endometriosis is a major confounder in the fertility drugs-cancer literature. The nearly 2-fold increase in ovarian cancer risk with endometriosis appears to be disease-related rather than treatment-related, as the increase concentrates in the endometriosis subgroup.",
+      "keyNumbers": ["Endometriosis ovarian cancer: SRR 1.93", "With endometriosis + ART: HR 3.78", "Absolute excess: ~3.4 per 100,000 person-years", "BRCA + ART: OR 0.63 (no increase)"],
+      "pearls": ["Endometriosis is key confounder in fertility drug-cancer studies", "BRCA carriers NOT at increased risk from ART"],
+      "citations": [
+        {"id": "ASRM-PCD-007", "short": "Fertility Drugs and Cancer 2024"},
+        {"id": "ASRM-PCD-070", "short": "Endometriosis and Infertility 2012"}
+      ],
+      "grade": "Strength B"
+    }
+  },
+  {
+    "id": "D04-014",
+    "domain": 4,
+    "subdomain": "Endometriosis Staging",
+    "difficulty": 1,
+    "type": "recall",
+    "tags": ["endometriosis", "staging", "rASRM", "definitions"],
+    "front": {
+      "stem": "",
+      "question": "Define the rASRM endometriosis stages and what distinguishes them clinically."
+    },
+    "back": {
+      "answer": "Stage I (Minimal): Superficial peritoneal implants, minimal adhesions. Stage II (Mild): Superficial implants with some adhesions. Stage III (Moderate): Deep implants, small endometriomas, moderate adhesions. Stage IV (Severe): Large endometriomas, dense adhesions, deep implants. The Endometriosis Fertility Index (EFI) is a validated surgical staging tool that predicts pregnancy after endometriosis treatment and adds prognostic value beyond rASRM staging alone.",
+      "explanation": "The staging system has known limitations: it does not perfectly correlate with symptom severity, fertility impairment, or treatment response. The EFI was developed to address prognostic limitations of rASRM staging.",
+      "keyNumbers": [],
+      "pearls": ["Staging does not perfectly predict fertility impact", "EFI adds prognostic value beyond rASRM staging"],
+      "citations": [
+        {"id": "ASRM-PCD-070", "short": "Endometriosis and Infertility 2012"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D04-015",
+    "domain": 4,
+    "subdomain": "Stage I/II Treatment",
+    "difficulty": 3,
+    "type": "not_recommended",
+    "tags": ["endometriosis", "medical-therapy", "danazol", "progestins"],
+    "front": {
+      "stem": "A 34-year-old woman with Stage II endometriosis, pelvic pain, and infertility is prescribed danazol by her physician to 'treat both the pain and the infertility.'",
+      "question": "What is incorrect about this approach, and what should the treatment plan address separately?"
+    },
+    "back": {
+      "answer": "Medical suppressive therapy (including danazol, progestins, and GnRH agonists) treats endometriosis PAIN only. It does NOT improve fertility. Meta-analysis: common OR for pregnancy 0.85 (95% CI as printed: 0.95-1.22 [VERIFY: CI lower bound exceeds point estimate; likely erroneous in original publication]) -- no superiority over expectant management. Pain and infertility require SEPARATE treatment strategies. For infertility: SO/IUI (CC/IUI 9.5% or gonadotropin/IUI 15% per cycle) or IVF. Medical suppression during the treatment period actually delays fertility attempts. Additionally, danazol carries androgenic side effects.",
+      "explanation": "This is a fundamental board concept: endometriosis pain and endometriosis-related infertility are managed with different strategies. Medical suppression suppresses ovulation, inherently preventing conception during treatment.",
+      "keyNumbers": ["Medical suppression OR 0.85 (no benefit) [CI as printed: 0.95-1.22; likely erroneous]", "CC/IUI: 9.5%", "Gonadotropin/IUI: 15%"],
+      "pearls": ["Pain and infertility require SEPARATE treatment strategies", "Medical suppression delays fertility attempts"],
+      "citations": [
+        {"id": "ASRM-PCD-070", "short": "Endometriosis and Infertility 2012"}
+      ],
+      "grade": "Committee Opinion (against)"
+    }
+  },
+  {
+    "id": "D04-016",
+    "domain": 4,
+    "subdomain": "Implantation",
+    "difficulty": 2,
+    "type": "differential",
+    "tags": ["endometriosis", "implantation", "integrin", "transport"],
+    "front": {
+      "stem": "A patient with Stage I endometriosis and 3 years of infertility has normal tubal patency on HSG and normal semen analysis. She asks why she is not conceiving despite minimal disease.",
+      "question": "What mechanisms explain infertility in minimal/mild endometriosis where anatomy appears preserved?"
+    },
+    "back": {
+      "answer": "In anatomically minimal disease, infertility is explained by: (1) Impaired implantation -- reduced alpha-v-beta-3 integrin expression and low L-selectin ligand enzyme; (2) Altered peritoneal environment -- elevated prostaglandins and cytokines (IL-1, IL-6, TNF-alpha, IL-8, VEGF) that are hostile to gametes and embryos; (3) Abnormal uterotubal transport in 64% of patients vs. 32% of controls; (4) Subtle oocyte and embryo quality alterations. These non-anatomic mechanisms explain why even minimal endometriosis reduces monthly fecundity to 2-10%.",
+      "explanation": "The discrepancy between minimal anatomic disease and significant fertility impairment is a hallmark of endometriosis biology. The inflammatory peritoneal environment and implantation defects operate independently of visible anatomic distortion.",
+      "keyNumbers": ["Uterotubal transport: 64% vs. 32% controls", "Fecundity with minimal endo: 2-10%"],
+      "pearls": ["Anatomic severity does not predict fertility impairment", "Inflammatory peritoneal milieu explains Stage I/II infertility"],
+      "citations": [
+        {"id": "ASRM-PCD-070", "short": "Endometriosis and Infertility 2012"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D04-017",
+    "domain": 4,
+    "subdomain": "Endometrioma Management",
+    "difficulty": 3,
+    "type": "clinical_vignette",
+    "tags": ["endometriosis", "endometrioma", "surgical-technique"],
+    "front": {
+      "stem": "A 35-year-old woman with a 3 cm left endometrioma is scheduled for laparoscopy for pelvic pain. The surgeon plans to drain the endometrioma only.",
+      "question": "What is the preferred surgical approach for endometriomas, and why is drainage alone insufficient?"
+    },
+    "back": {
+      "answer": "Resection (excisional stripping of the cyst wall) is preferred over ablation. Both resection and ablation are preferred over drainage alone. Drainage alone has a high recurrence rate because the endometriotic cyst lining remains intact. The hierarchy is: resection > ablation > drainage. At 3 cm, this endometrioma is below the 4 cm threshold where removal is specifically recommended before IVF, but surgical treatment is indicated given her pain symptoms and the planned laparoscopy.",
+      "explanation": "Complete removal of the cyst wall (resection) provides the lowest recurrence rate and the best histologic assessment. Ablation destroys the lining but may leave residual disease in deeper layers.",
+      "keyNumbers": ["Resection > ablation > drainage", ">4 cm: consider removal before IVF"],
+      "pearls": ["Drainage alone has high recurrence", "Endometrioma removal decreases ovarian volume (unlike dermoid)"],
+      "citations": [
+        {"id": "ASRM-PCD-070", "short": "Endometriosis and Infertility 2012"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D04-018",
+    "domain": 4,
+    "subdomain": "OCP Pretreatment",
+    "difficulty": 3,
+    "type": "clinical_vignette",
+    "tags": ["endometriosis", "OCP", "IVF", "pretreatment", "paradigm-shift"],
+    "front": {
+      "stem": "A 32-year-old woman with endometriosis is starting an IVF cycle. Her RE considers OCP pretreatment for cycle scheduling.",
+      "question": "What does the evidence show about OCP pretreatment specifically in endometriosis patients undergoing IVF?"
+    },
+    "back": {
+      "answer": "In endometriosis patients, 6-8 weeks of OCP pretreatment showed higher pregnancy rates per retrieval and per fresh transfer (35% vs. 12.9%). This is in contrast to the general IVF population where OCP pretreatment shows no clear benefit or possibly slightly reduced outcomes. The mechanism may relate to suppression of disease-related inflammation and endometrial disruption. Separately, 3-6 months of GnRH agonist pretreatment yields OR 4.28 for clinical pregnancy.",
+      "explanation": "Endometriosis is one of the few populations where pretreatment suppression appears to specifically benefit IVF outcomes. This contrasts with the Cochrane review showing no clear benefit in the general IVF population.",
+      "keyNumbers": ["Endo + OCP pretreatment: 35% vs. 12.9% pregnancy rate", "GnRH agonist pretreatment: OR 4.28"],
+      "pearls": ["Endometriosis is an exception to the general rule about OCP pretreatment", "Both OCP and GnRH agonist pretreatment may benefit endo-IVF"],
+      "citations": [
+        {"id": "ASRM-PCD-009", "short": "Hormonal Contraceptives in Fertility 2024"},
+        {"id": "ASRM-PCD-070", "short": "Endometriosis and Infertility 2012"}
+      ],
+      "grade": "Grade B / Committee Opinion"
+    }
+  },
+  {
+    "id": "D04-019",
+    "domain": 4,
+    "subdomain": "Definitions",
+    "difficulty": 1,
+    "type": "recall",
+    "tags": ["endometriosis", "definitions", "EFI", "fecundity"],
+    "front": {
+      "stem": "",
+      "question": "Define the following terms as used in ASRM endometriosis guidelines: fecundity, endometrioma, NNT, and Endometriosis Fertility Index (EFI)."
+    },
+    "back": {
+      "answer": "Fecundity: probability of achieving a pregnancy within a single menstrual cycle. Endometrioma: ovarian cyst lined with endometrial tissue ('chocolate cyst'). NNT (Number Needed to Treat): number of patients treated for one additional successful outcome. Endometriosis Fertility Index (EFI): validated surgical staging tool predicting pregnancy after endometriosis treatment.",
+      "explanation": "Fecundity is distinct from fertility (the ability to have a live birth). Monthly fecundity is the standard metric for comparing endometriosis outcomes (normal 15-20%, untreated endometriosis 2-10%). The EFI integrates surgical findings with patient factors for individualized prognostication.",
+      "keyNumbers": ["Normal fecundity: 15-20%", "Endometriosis fecundity: 2-10%"],
+      "pearls": ["Fecundity = per-cycle probability (not same as fertility)", "EFI adds patient factors to surgical staging"],
+      "citations": [
+        {"id": "ASRM-PCD-070", "short": "Endometriosis and Infertility 2012"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D04-020",
+    "domain": 4,
+    "subdomain": "Fertility Drug Safety",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["endometriosis", "clomiphene", "cancer", "thresholds"],
+    "front": {
+      "stem": "A 33-year-old woman with endometriosis has completed 12 cycles of clomiphene over 18 months with a cumulative dose of approximately 2,400 mg.",
+      "question": "What cancer risks are associated with prolonged clomiphene use, and what thresholds should not be exceeded?"
+    },
+    "back": {
+      "answer": "Prolonged clomiphene use is associated with increased cancer risk at the following thresholds: Endometrial cancer: >2,000 mg cumulative dose or >7 treatment cycles (RR 1.69, 95% CI 1.16-2.47). Breast cancer: >10 cycles (meta-analysis). Thyroid cancer: heavy exposure (RR 2.29, 95% CI 1.08-4.82). This patient at 12 cycles and 2,400 mg has exceeded ALL thresholds. The recommended approach is to NOT use prolonged clomiphene and to transition to alternative treatments (letrozole, gonadotropins, or IVF).",
+      "explanation": "The endometrial cancer association likely reflects disease severity (PCOS, anovulation) rather than direct carcinogenesis, but the dose-response relationship warrants attention. Clomiphene is structurally similar to tamoxifen.",
+      "keyNumbers": ["Endometrial: >2,000 mg cumulative, >7 cycles (RR 1.69)", "Breast: >10 cycles", "Thyroid: heavy exposure (RR 2.29)"],
+      "pearls": ["Clomiphene structurally similar to tamoxifen", "When subfertile women used as controls: NO increased endometrial cancer"],
+      "citations": [
+        {"id": "ASRM-PCD-007", "short": "Fertility Drugs and Cancer 2024"}
+      ],
+      "grade": "Strength B"
+    }
+  },
+  {
+    "id": "D04-021",
+    "domain": 4,
+    "subdomain": "Cumulative Rates",
+    "difficulty": 2,
+    "type": "management",
+    "tags": ["endometriosis", "SO-IUI", "treatment-decisions"],
+    "front": {
+      "stem": "A couple presents after 2 failed CC/IUI cycles for Stage I endometriosis. They want to know if they should continue IUI or proceed to IVF.",
+      "question": "What evidence informs the decision between continuing IUI versus proceeding to IVF in mild endometriosis?"
+    },
+    "back": {
+      "answer": "Cumulative live birth rates after 4 cycles of SO/IUI are approximately 70% for minimal endometriosis (70.2%) and 68.2% for mild endometriosis, comparable to unexplained infertility (66.5%). After only 2 cycles, significant cumulative benefit remains with continued treatment. Per-cycle rates remain steady (CC/IUI 9.5%, gonadotropin/IUI 15%). The decision to move to IVF should consider: patient age, total infertility duration, pelvic pain severity, and disease stage. For this young couple with Stage I, 2-4 more SO/IUI cycles are reasonable before IVF.",
+      "explanation": "The high cumulative rates over 4 cycles support completing at least 3-4 IUI cycles before IVF in younger patients with mild disease. The comparable rates to unexplained infertility are reassuring.",
+      "keyNumbers": ["4-cycle cumulative LBR: 70.2% (minimal), 68.2% (mild)", "CC/IUI: 9.5%/cycle", "Gonadotropin/IUI: 15%/cycle"],
+      "pearls": ["3-4 IUI cycles reasonable before IVF in young patients with mild endo", "Outcomes comparable to unexplained infertility"],
+      "citations": [
+        {"id": "ASRM-PCD-070", "short": "Endometriosis and Infertility 2012"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D04-022",
+    "domain": 4,
+    "subdomain": "Seminal Studies",
+    "difficulty": 2,
+    "type": "recall",
+    "tags": ["endometriosis", "evidence", "RCTs", "seminal-papers"],
+    "front": {
+      "stem": "",
+      "question": "Name the key landmark studies that form the evidence base for endometriosis and infertility management."
+    },
+    "back": {
+      "answer": "Marcoux et al. (1997, NEJM): RCT demonstrating laparoscopic ablation benefit in Stage I/II. Parazzini (1999, Hum Reprod): Second RCT confirming surgical benefit. Hughes et al. (2007, Cochrane): Medical therapy does NOT improve fertility. Sallam et al. (2006, Cochrane): GnRH agonist before IVF yields OR 4.28. Stephansson et al. (2009, Hum Reprod): Swedish cohort documenting pregnancy complications. Barnhart et al. (2002, Fertil Steril): IVF outcomes meta-analysis showing endometriosis vs. tubal factor OR 0.56.",
+      "explanation": "These six studies are repeatedly cited in board-relevant endometriosis discussions. The two surgical RCTs (Marcoux and Parazzini), the Cochrane reviews (medical therapy and GnRH pretreatment), and the outcomes studies (Stephansson and Barnhart) cover the major management questions.",
+      "keyNumbers": ["Marcoux 1997: surgical benefit", "Hughes 2007: no medical therapy benefit", "Sallam 2006: OR 4.28", "Barnhart 2002: OR 0.56"],
+      "pearls": ["Know these six studies by first author and key finding"],
+      "citations": [
+        {"id": "ASRM-PCD-070", "short": "Endometriosis and Infertility 2012"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D05-001",
+    "domain": 5,
+    "subdomain": "Ovarian Reserve Testing",
+    "difficulty": 1,
+    "type": "recall",
+    "tags": ["DOR", "AMH", "AFC", "ovarian-reserve"],
+    "front": {
+      "stem": "",
+      "question": "What is the critical distinction between ovarian reserve (quantity) and oocyte quality, and which markers assess each?"
+    },
+    "back": {
+      "answer": "Ovarian reserve refers to oocyte QUANTITY (number of remaining oocytes), NOT quality. Quality relates to fertilization potential and live-birth outcomes. AMH and AFC are the most sensitive and reliable markers of ovarian reserve (quantity). These markers CAN predict: oocyte yield in IVF, poor response to stimulation, and cycle cancellation risk. They CANNOT predict: current reproductive potential in women with unproven fertility, likelihood of unassisted pregnancy, pregnancy after OS/IUI for unexplained infertility, or oocyte quality.",
+      "explanation": "This quantity vs. quality distinction is the single most important concept in ovarian reserve testing. Board questions will test whether candidates inappropriately use low AMH/AFC to predict natural fertility or deny treatment access.",
+      "keyNumbers": [],
+      "pearls": ["Quantity NOT quality is the fundamental distinction", "AMH and AFC are the best markers"],
+      "citations": [
+        {"id": "ASRM-PCD-046", "short": "Ovarian Reserve Testing 2020"}
+      ],
+      "grade": "Grade A-B"
+    }
+  },
+  {
+    "id": "D05-002",
+    "domain": 5,
+    "subdomain": "Ovarian Reserve Testing",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["DOR", "AMH", "fertility-test", "screening"],
+    "front": {
+      "stem": "A healthy 33-year-old woman without fertility complaints requests AMH testing to 'check her fertility.' Based on a low result of 0.8 ng/mL, her primary care physician refers her for urgent IVF.",
+      "question": "What are the problems with this approach according to ASRM guidelines?"
+    },
+    "back": {
+      "answer": "Three ASRM-defined misuses: (1) ORT should NOT be used as a fertility test for women who are not infertile or have untested fertility. (2) ORT should NOT be used to deny access to IVF treatment. (3) ORT should NOT be used to promote planned oocyte cryopreservation -- decisions should be based on reproductive plans and age. The EAGER trial showed low AMH (<1 ng/mL) = similar cumulative pregnancy rates to normal. The Time to Conceive study (750 women, ages 30-44) showed low AMH (<0.7 ng/mL) = similar 6- and 12-cycle natural pregnancy rates.",
+      "explanation": "This scenario combines multiple common errors. Low AMH in a non-infertile woman does not predict her ability to conceive naturally. The urgency is misplaced because AMH predicts response to stimulation, not natural fertility.",
+      "keyNumbers": ["EAGER: low AMH <1 ng/mL = similar pregnancy rates", "Time to Conceive: low AMH <0.7 ng/mL = similar pregnancy rates"],
+      "pearls": ["Do NOT screen non-infertile women", "Do NOT deny IVF based on low ORT", "Do NOT use ORT to promote egg freezing"],
+      "citations": [
+        {"id": "ASRM-PCD-046", "short": "Ovarian Reserve Testing 2020"}
+      ],
+      "grade": "Grade A"
+    }
+  },
+  {
+    "id": "D05-003",
+    "domain": 5,
+    "subdomain": "Ovarian Reserve Testing",
+    "difficulty": 2,
+    "type": "numbers",
+    "tags": ["DOR", "AMH", "extremely-low", "IVF-outcomes"],
+    "front": {
+      "stem": "",
+      "question": "What are the IVF outcomes for patients with extremely low AMH (<0.16 ng/mL)?"
+    },
+    "back": {
+      "answer": "From national data of 5,000+ fresh autologous cycles with AMH <0.16 ng/mL: 54% of cycles were cancelled. 50.7% of completed cycles yielded <=3 oocytes. 25% had no embryo available for transfer. Live birth rate per cycle start: 9.5%. Live birth rate per transfer: 20.5%. Despite these challenges, treatment should NOT be denied based on extremely low AMH alone.",
+      "explanation": "The 9.5% LBR per start and 20.5% per transfer demonstrate that even with extremely low AMH, meaningful success is possible. This is the evidence base for the ASRM recommendation against denying IVF access based on ORT results.",
+      "keyNumbers": ["54% cancelled", "<=3 oocytes in 50.7%", "No embryo: 25%", "LBR/start: 9.5%", "LBR/transfer: 20.5%"],
+      "pearls": ["Do NOT deny IVF based on extremely low AMH", "20.5% LBR per transfer is clinically meaningful"],
+      "citations": [
+        {"id": "ASRM-PCD-046", "short": "Ovarian Reserve Testing 2020"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D05-004",
+    "domain": 5,
+    "subdomain": "Ovarian Reserve Testing",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["DOR", "CCCT", "obsolete", "FSH"],
+    "front": {
+      "stem": "An REI fellow asks whether the clomiphene citrate challenge test (CCCT) adds diagnostic value beyond basal FSH and AMH for ovarian reserve assessment.",
+      "question": "What is the current ASRM position on the CCCT?"
+    },
+    "back": {
+      "answer": "The CCCT is OBSOLETE and should be abandoned. It does not improve test accuracy for poor response prediction beyond basal testing (Grade B). AMH has largely replaced basal FSH and estradiol as the primary biochemical marker because AMH declines BEFORE FSH rises (earlier indicator). Combined ovarian reserve tests do not consistently improve predictive ability over single tests. AMH and AFC are discordant up to 30% of the time.",
+      "explanation": "The CCCT added time, cost, and inconvenience without improving diagnostic accuracy. The hierarchy of markers is: AMH (cycle-day independent, earliest change) > AFC > basal FSH (late marker, high intercycle variability).",
+      "keyNumbers": ["AMH-AFC discordance: up to 30%", "CCCT: obsolete (Grade B)"],
+      "pearls": ["AMH declines BEFORE FSH rises", "CCCT should be abandoned", "Combined testing does not consistently improve prediction"],
+      "citations": [
+        {"id": "ASRM-PCD-046", "short": "Ovarian Reserve Testing 2020"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D05-005",
+    "domain": 5,
+    "subdomain": "STRAW+10",
+    "difficulty": 2,
+    "type": "recall",
+    "tags": ["STRAW", "reproductive-aging", "staging", "FMP"],
+    "front": {
+      "stem": "",
+      "question": "Describe the seven stages of the STRAW+10 reproductive aging system, including the anchor point and key defining criteria for each stage."
+    },
+    "back": {
+      "answer": "The anchor point is the Final Menstrual Period (FMP) = Stage 0. Stages -5/-4 (Early/Peak Reproductive): regular cycles, normal FSH/AMH/AFC. Stage -3b (Late Reproductive Early): regular cycles, normal FSH, but LOW AMH and LOW AFC -- earliest detectable change. Stage -3a (Late Reproductive Late): subtle cycle shortening, rising/variable FSH, low AMH/AFC. Stage -2 (Early Menopausal Transition): >=7 days cycle variability between consecutive cycles, persistence = recurrence within 10 cycles. Stage -1 (Late Menopausal Transition): amenorrhea >=60 days, FSH >25 IU/L, duration 1-3 years. Stages +1a/+1b (Early Postmenopause): FSH and estradiol stabilize ~2 years post-FMP. Stage +1c (Early Postmenopause Late): stable high FSH, 3-6 years. Stage +2 (Late Postmenopause): stable, somatic aging predominates.",
+      "explanation": "The STRAW+10 is THE standard for staging reproductive aging. The key board point is recognizing Stage -3b as the earliest detectable change (low AMH/AFC with normal FSH and regular cycles), which precedes any menstrual changes.",
+      "keyNumbers": ["Stage -2: >=7 days variability", "Stage -1: >=60 days amenorrhea, FSH >25 IU/L", "Stage -3b: earliest detectable (low AMH/AFC, normal FSH)"],
+      "pearls": ["FMP = Stage 0 (anchor)", "Stage -3b is earliest change", "Total 7 stages plus substages"],
+      "citations": [
+        {"id": "ASRM-PCD-072", "short": "STRAW+10 Reproductive Aging 2012"}
+      ],
+      "grade": "Workshop Consensus"
+    }
+  },
+  {
+    "id": "D05-006",
+    "domain": 5,
+    "subdomain": "STRAW+10",
+    "difficulty": 3,
+    "type": "clinical_vignette",
+    "tags": ["STRAW", "stage-3b", "AMH", "early-detection"],
+    "front": {
+      "stem": "A 38-year-old woman with regular 28-day cycles and no fertility complaints undergoes AMH testing for family planning purposes. AMH is 0.9 ng/mL (low) and AFC is 6 (low). FSH is 7.2 IU/L (normal). She asks what this means.",
+      "question": "What STRAW+10 stage does this patient represent, and what is the clinical significance?"
+    },
+    "back": {
+      "answer": "This is STRAW Stage -3b (Late Reproductive, Early): regular menstrual cycles without length changes, normal early follicular phase FSH, but LOW AMH and LOW AFC. This is the EARLIEST detectable decline in ovarian reserve. Despite normal FSH and regular cycles, her AMH and AFC indicate diminished oocyte quantity. Important: this does NOT predict her current ability to conceive naturally (EAGER and Time to Conceive trials showed similar pregnancy rates with low AMH). However, it does indicate that her window for fertility treatments requiring oocyte retrieval is narrower.",
+      "explanation": "Stage -3b is the highest-yield STRAW stage for boards because it tests the concept that AMH/AFC change before FSH and before menstrual patterns. A normal FSH does NOT exclude diminished reserve.",
+      "keyNumbers": ["Stage -3b: low AMH/AFC, normal FSH, regular cycles"],
+      "pearls": ["Earliest detectable change", "Normal FSH does NOT exclude DOR", "Low AMH does NOT predict natural fertility"],
+      "citations": [
+        {"id": "ASRM-PCD-072", "short": "STRAW+10 Reproductive Aging 2012"},
+        {"id": "ASRM-PCD-046", "short": "Ovarian Reserve Testing 2020"}
+      ],
+      "grade": "Workshop Consensus / Grade A"
+    }
+  },
+  {
+    "id": "D05-007",
+    "domain": 5,
+    "subdomain": "STRAW+10",
+    "difficulty": 2,
+    "type": "numbers",
+    "tags": ["STRAW", "menopausal-transition", "stage-2", "stage-1"],
+    "front": {
+      "stem": "",
+      "question": "What are the specific defining criteria for STRAW Stages -2 and -1 (menopausal transition stages)?"
+    },
+    "back": {
+      "answer": "Stage -2 (Early Menopausal Transition): menstrual cycle variability of >=7 days between consecutive cycles, with persistence defined as recurrence within 10 cycles. Elevated but variable early follicular phase FSH. Low AMH and AFC. Stage -1 (Late Menopausal Transition): amenorrhea lasting >=60 days. FSH >25 IU/L on random blood draw. Extreme hormonal fluctuations. Increased anovulation. Average duration 1-3 years. Vasomotor symptoms likely.",
+      "explanation": "These are the two stages with the most specific numeric criteria. The >=7 days variability (not just any irregularity) and >=60 days amenorrhea (not just missed period) are precise board-testable thresholds.",
+      "keyNumbers": ["Stage -2: >=7 days variability, persistence within 10 cycles", "Stage -1: >=60 days amenorrhea, FSH >25 IU/L, duration 1-3 years"],
+      "pearls": ["Stage -2: variability between CONSECUTIVE cycles, not just any irregularity", "Stage -1: FSH >25 on RANDOM blood draw (no specific cycle day needed)"],
+      "citations": [
+        {"id": "ASRM-PCD-072", "short": "STRAW+10 Reproductive Aging 2012"}
+      ],
+      "grade": "Workshop Consensus"
+    }
+  },
+  {
+    "id": "D05-008",
+    "domain": 5,
+    "subdomain": "STRAW+10",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["STRAW", "PCOS", "hypothalamic-amenorrhea", "limitations"],
+    "front": {
+      "stem": "A 42-year-old woman with longstanding PCOS reports her cycles have become irregular over the past year. Her physician attempts to stage her using STRAW+10 menstrual criteria.",
+      "question": "Is STRAW+10 menstrual cycle staging appropriate for this patient?"
+    },
+    "back": {
+      "answer": "No. STRAW+10 menstrual cycle criteria are NOT applicable to women with PCOS, hypothalamic amenorrhea, or other chronic conditions affecting cycle regularity. For PCOS patients, baseline cycle irregularity makes it impossible to identify the menstrual changes that define STRAW transitions. Staging must rely on biomarkers (AMH, AFC, FSH) and clinical context rather than menstrual patterns. After hysterectomy or endometrial ablation: wait at least 3 months before assessing endocrine markers for staging.",
+      "explanation": "STRAW+10 was validated in healthy women with regular cycles. Its menstrual criteria lose diagnostic value when the baseline pattern is already abnormal.",
+      "keyNumbers": ["Post-hysterectomy: wait >=3 months for endocrine staging"],
+      "pearls": ["STRAW NOT applicable to: PCOS, hypothalamic amenorrhea, chronic illness", "Must use biomarkers alone in these populations"],
+      "citations": [
+        {"id": "ASRM-PCD-072", "short": "STRAW+10 Reproductive Aging 2012"}
+      ],
+      "grade": "Workshop Consensus"
+    }
+  },
+  {
+    "id": "D05-009",
+    "domain": 5,
+    "subdomain": "POI Diagnosis",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["POI", "diagnosis", "FSH", "paradigm-shift"],
+    "front": {
+      "stem": "A 36-year-old woman presents with 5 months of amenorrhea. FSH is 32 IU/L. Her physician orders a repeat FSH in 6 weeks because 'two measurements are required for POI diagnosis.'",
+      "question": "Is the repeat measurement necessary per the updated 2025 ASRM/ESHRE guideline?"
+    },
+    "back": {
+      "answer": "No. Per the 2025 joint ASRM/ESHRE guideline, a SINGLE FSH >25 IU/L is now sufficient for POI diagnosis (changed from the prior requirement of two measurements). Repeat after 4-6 weeks is only indicated if there is genuine diagnostic uncertainty. This patient meets diagnostic criteria: amenorrhea >=4 months (she has 5 months) AND FSH >25 IU/L (she has 32 IU/L). The diagnosis should be made and the workup initiated promptly. FSH does NOT require specific cycle day timing. POI prevalence is 3.5% (higher than previously estimated 1%).",
+      "explanation": "This is a paradigm shift from the prior two-measurement requirement. The change streamlines diagnosis and avoids delay in initiating workup and hormone therapy.",
+      "keyNumbers": ["Single FSH >25 IU/L sufficient", "Amenorrhea >=4 months", "Prevalence: 3.5%"],
+      "pearls": ["Paradigm shift: single FSH now sufficient", "FSH does NOT require specific cycle day", "POI prevalence higher than previously thought"],
+      "citations": [
+        {"id": "ASRM-PCD-004", "short": "Premature Ovarian Insufficiency 2025"}
+      ],
+      "grade": "Strong, Low evidence"
+    }
+  },
+  {
+    "id": "D05-010",
+    "domain": 5,
+    "subdomain": "POI Workup",
+    "difficulty": 2,
+    "type": "management",
+    "tags": ["POI", "genetics", "FMR1", "autoimmune", "karyotype"],
+    "front": {
+      "stem": "A 33-year-old woman is diagnosed with POI (amenorrhea 6 months, FSH 38 IU/L, no prior chemotherapy or radiation).",
+      "question": "What is the recommended workup for non-iatrogenic POI?"
+    },
+    "back": {
+      "answer": "Genetic testing: chromosomal analysis (karyotype) AND FMR1 premutation (Fragile X) testing -- both recommended for ALL non-iatrogenic POI. Next-generation sequencing available after genetic counseling. Age should NOT restrict genetic testing access. Autoimmune screening: 21-hydroxylase autoantibodies (21OH-Abs) -- screen ALL. Positive result: refer to endocrinologist for adrenal function testing. TSH at diagnosis and every 5 years. Do NOT screen TPO antibodies routinely (high false-positive rate). Do NOT screen anti-ovarian autoantibodies. AMH should NOT be used as primary diagnostic test for POI. DXA scan at diagnosis.",
+      "explanation": "The comprehensive workup targets the treatable and heritable causes. FMR1 premutation is critical because it has implications for family members (female relatives have increased POI risk; offspring are at risk for Fragile X syndrome).",
+      "keyNumbers": ["21OH-Abs: screen all", "TSH: at diagnosis + every 5 years", "DXA: at diagnosis"],
+      "pearls": ["FMR1 testing has implications for family members", "Do NOT screen TPO or anti-ovarian antibodies routinely", "AMH is NOT for primary POI diagnosis"],
+      "citations": [
+        {"id": "ASRM-PCD-004", "short": "Premature Ovarian Insufficiency 2025"}
+      ],
+      "grade": "Strong, Low evidence"
+    }
+  },
+  {
+    "id": "D05-011",
+    "domain": 5,
+    "subdomain": "POI HRT",
+    "difficulty": 2,
+    "type": "numbers",
+    "tags": ["POI", "HRT", "estradiol", "bone", "dose"],
+    "front": {
+      "stem": "",
+      "question": "What are the minimum HRT doses for bone protection in POI, and until when should HRT continue?"
+    },
+    "back": {
+      "answer": "HRT is recommended until usual menopause age regardless of symptoms (primary prevention). Minimum bone-protective dose: >=2 mg oral estradiol OR >=100 mcg transdermal estradiol. Progestogen is required in all women with intact uterus. Increase progestogen dose when higher estrogen doses are used. HRT does NOT provide contraception. Sequential regimen is recommended for women desiring natural pregnancy. Bioidentical compounds are NOT recommended (lack efficacy/safety data). No evidence that HRT increases breast cancer risk in POI women.",
+      "explanation": "The minimum dosing (2 mg oral or 100 mcg transdermal) is higher than typical menopausal HRT because POI women need physiologic estrogen replacement, not merely symptom management. The recommendation to continue until usual menopause age reflects primary prevention of cardiovascular, bone, and cognitive sequelae.",
+      "keyNumbers": [">=2 mg oral estradiol", ">=100 mcg transdermal", "Continue until usual menopause age"],
+      "pearls": ["Higher doses than typical menopausal HRT needed", "No increased breast cancer risk in POI", "Bioidentical compounds NOT recommended"],
+      "citations": [
+        {"id": "ASRM-PCD-004", "short": "Premature Ovarian Insufficiency 2025"}
+      ],
+      "grade": "Conditional, Very Low evidence"
+    }
+  },
+  {
+    "id": "D05-012",
+    "domain": 5,
+    "subdomain": "POI Cancer-Specific HRT",
+    "difficulty": 3,
+    "type": "clinical_vignette",
+    "tags": ["POI", "BRCA", "breast-cancer", "HRT", "cervical-cancer"],
+    "front": {
+      "stem": "Three POI patients request HRT guidance: Patient A has BRCA1 mutation without prior breast cancer, post-BSO at age 35. Patient B has a history of breast cancer. Patient C is a cervical squamous cell carcinoma survivor.",
+      "question": "What are the HRT recommendations for each patient?"
+    },
+    "back": {
+      "answer": "Patient A (BRCA1, no prior breast cancer, post-BSO): HRT IS an option. BRCA1/2 carriers without prior breast cancer can use HRT after risk-reducing BSO. Patient B (breast cancer history): HRT is generally NOT recommended (Strong, Moderate evidence). Patient C (cervical squamous cell carcinoma): HRT IS recommended -- it does NOT increase recurrence. Additionally: avoid HRT in uterine sarcoma, endometrioid carcinoma, ovarian clear cell tumors, granulosa cell tumors, and sex cord-stromal tumors (hormone-dependent tumors).",
+      "explanation": "The distinction between BRCA carriers without cancer (HRT acceptable) and breast cancer survivors (HRT generally not recommended) is a board favorite. Cervical squamous cell carcinoma specifically does not recur with HRT, unlike adenocarcinoma which carries slightly increased recurrence risk.",
+      "keyNumbers": [],
+      "pearls": ["BRCA without cancer: HRT OK after BSO", "Breast cancer history: HRT generally NOT recommended", "Cervical squamous: HRT does NOT increase recurrence"],
+      "citations": [
+        {"id": "ASRM-PCD-004", "short": "Premature Ovarian Insufficiency 2025"}
+      ],
+      "grade": "Strong, Moderate evidence"
+    }
+  },
+  {
+    "id": "D05-013",
+    "domain": 5,
+    "subdomain": "POI Fertility",
+    "difficulty": 2,
+    "type": "management",
+    "tags": ["POI", "fertility", "oocyte-donation", "spontaneous-pregnancy"],
+    "front": {
+      "stem": "A 34-year-old woman newly diagnosed with POI asks about her chances of having a biological child.",
+      "question": "What fertility options exist for POI patients, and is spontaneous pregnancy possible?"
+    },
+    "back": {
+      "answer": "No interventions reliably increase ovarian activity (Strong, Moderate evidence). Oocyte donation is the established fertility option. However, spontaneous pregnancy MAY occur in non-surgical POI (ovarian activity can be intermittent). Use contraception if pregnancy avoidance is desired. Natural pregnancy after idiopathic POI does NOT carry higher obstetric or neonatal risk. High-risk pregnancies include: oocyte donation pregnancies, post-uterine radiation, and Turner Syndrome. Sister donor oocytes: shared genetic risk plus higher cycle cancellation rates.",
+      "explanation": "The key message is honest but not nihilistic: no treatments reliably restore fertility, but spontaneous pregnancy is possible. Oocyte donation pregnancies specifically carry higher obstetric risk compared to spontaneous conceptions in POI.",
+      "keyNumbers": ["No reliable ovarian activity interventions (Strong, Moderate)", "Sister donors: higher cycle cancellation"],
+      "pearls": ["Spontaneous pregnancy possible in non-surgical POI", "Natural POI pregnancy: no higher obstetric risk", "Oocyte donation pregnancy: high risk"],
+      "citations": [
+        {"id": "ASRM-PCD-004", "short": "Premature Ovarian Insufficiency 2025"}
+      ],
+      "grade": "Strong, Moderate / Strong, Low"
+    }
+  },
+  {
+    "id": "D05-014",
+    "domain": 5,
+    "subdomain": "POI Cardiovascular/Cognitive",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["POI", "cardiovascular", "cognitive", "oophorectomy"],
+    "front": {
+      "stem": "A 43-year-old woman with a family history of ovarian cancer is considering prophylactic bilateral oophorectomy. She has no BRCA mutation.",
+      "question": "What long-term health consequences should be discussed regarding early surgical menopause?"
+    },
+    "back": {
+      "answer": "POI (including surgical) is associated with: increased coronary artery disease, heart failure, and stroke risk; non-use of HRT associated with increased cardiovascular events and mortality; increased risk of cognitive impairment and dementia; reduced bone mineral density with possible increased osteoporosis and fracture risk; and potential reduced muscle mass and strength. Must discuss detrimental effects on cognition, dementia risk, and parkinsonism risk before age-45 bilateral oophorectomy. If performed, HRT is recommended until usual menopause age. Monitoring: annual blood pressure, weight, smoking status; at diagnosis: lipid profile and diabetes screening.",
+      "explanation": "The cognitive and cardiovascular consequences of premature estrogen deprivation are often underappreciated. The guideline mandates discussion of these risks before elective oophorectomy in women under 45, even if ovarian cancer risk is a concern.",
+      "keyNumbers": ["Annual: BP, weight, smoking", "At diagnosis: lipid profile + diabetes screen"],
+      "pearls": ["Must discuss cognitive/dementia risk before age-45 oophorectomy", "HRT recommended until usual menopause age post-BSO"],
+      "citations": [
+        {"id": "ASRM-PCD-004", "short": "Premature Ovarian Insufficiency 2025"}
+      ],
+      "grade": "Strong, Very Low evidence"
+    }
+  },
+  {
+    "id": "D05-015",
+    "domain": 5,
+    "subdomain": "POI Puberty Induction",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["POI", "puberty", "estradiol", "COC"],
+    "front": {
+      "stem": "A 13-year-old girl with Turner syndrome needs puberty induction. Her pediatric endocrinologist plans to start combined oral contraceptives.",
+      "question": "Is this approach correct? What is the recommended protocol for puberty induction in POI?"
+    },
+    "back": {
+      "answer": "Combined oral contraceptives should NOT be used for puberty induction (Strong, Very Low evidence). The correct approach is: start low-dose estradiol at age 11, with gradual increase over 2-3 years. Transdermal estradiol may be preferred for more physiological concentrations. Start cyclical progestogens after approximately 2 years of estrogen therapy or at breakthrough bleeding. Modified regimen if late diagnosis or growth is not a concern. For Turner syndrome specifically, comprehensive cardiac screening is required before pregnancy.",
+      "explanation": "COCs contain supraphysiologic estrogen doses that cause premature epiphyseal fusion and compromise final height. The gradual low-dose estradiol approach mimics normal pubertal physiology and allows linear growth to continue.",
+      "keyNumbers": ["Start estradiol at age 11", "Increase over 2-3 years", "Progestogens after ~2 years"],
+      "pearls": ["COCs cause premature epiphyseal fusion -- NOT for puberty induction", "Transdermal may be preferred for physiologic dosing"],
+      "citations": [
+        {"id": "ASRM-PCD-004", "short": "Premature Ovarian Insufficiency 2025"}
+      ],
+      "grade": "Strong, Very Low / Strong, Low"
+    }
+  },
+  {
+    "id": "D05-016",
+    "domain": 5,
+    "subdomain": "Smoking and Ovarian Aging",
+    "difficulty": 2,
+    "type": "numbers",
+    "tags": ["DOR", "smoking", "AMH", "menopause"],
+    "front": {
+      "stem": "",
+      "question": "Quantify the impact of smoking on ovarian reserve markers and reproductive aging."
+    },
+    "back": {
+      "answer": "Menopause: 1-4 years earlier in smokers (dose-dependent). AMH: 44% lower in current smokers vs. never-smokers; AMH declines 21% faster per year in smokers. Basal FSH: 66% higher in active smokers; 39% higher in passive smokers. Gonadotropin requirements in IVF: 48.1 +/- 15.6 ampules (smokers) vs. 38.9 +/- 13.6 ampules (non-smokers), P<0.0001. IVF live birth: OR 0.59 (95% CI 0.44-0.79) per cycle in smokers. Passive smoke exposure produces reproductive consequences as great as active smoking.",
+      "explanation": "Smoking accelerates every measurable aspect of ovarian aging. The 44% AMH reduction and 66% FSH elevation are dramatic effects that directly impact fertility treatment outcomes. Passive smoke exposure being equivalent to active smoking is frequently tested.",
+      "keyNumbers": ["AMH: 44% lower", "AMH decline: 21% faster/year", "FSH: 66% higher (active)", "Menopause: 1-4 years earlier", "IVF gonadotropins: 48.1 vs. 38.9 ampules"],
+      "pearls": ["Passive smoke = active smoke in reproductive consequences", "IVF LBR: OR 0.59 per cycle"],
+      "citations": [
+        {"id": "ASRM-PCD-015", "short": "Tobacco or Marijuana Use and Infertility 2023"}
+      ],
+      "grade": "Good evidence"
+    }
+  },
+  {
+    "id": "D05-017",
+    "domain": 5,
+    "subdomain": "Bologna Criteria",
+    "difficulty": 2,
+    "type": "recall",
+    "tags": ["DOR", "poor-response", "Bologna", "IVF"],
+    "front": {
+      "stem": "",
+      "question": "What are the Bologna criteria for poor ovarian response, and what is the exception clause?"
+    },
+    "back": {
+      "answer": "Bologna criteria require 2 of 3: (1) Advanced maternal age (>=40 years) or other poor response risk factor; (2) Previous poor ovarian response episode; (3) Abnormal ovarian reserve test result. Exception: Two episodes of poor response after maximal stimulation are sufficient for diagnosis even without advanced age or abnormal reserve testing.",
+      "explanation": "The Bologna criteria standardize the definition of poor ovarian response, which is critical for research comparison and clinical counseling. The exception clause recognizes that empirical response to stimulation is the most definitive evidence of poor reserve.",
+      "keyNumbers": [">=40 years (age criterion)", "2 of 3 criteria required"],
+      "pearls": ["Exception: 2 poor response episodes = diagnosis without other criteria", "Standardizes definition for research and clinical use"],
+      "citations": [
+        {"id": "ASRM-PCD-046", "short": "Ovarian Reserve Testing 2020"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D05-018",
+    "domain": 5,
+    "subdomain": "Ovarian Reserve Testing",
+    "difficulty": 3,
+    "type": "clinical_vignette",
+    "tags": ["DOR", "AMIGOS", "EAGER", "unexplained-infertility"],
+    "front": {
+      "stem": "A 35-year-old woman with unexplained infertility has an AMH of 0.6 ng/mL. Her RE recommends proceeding directly to IVF rather than IUI because 'her low AMH means IUI won't work.'",
+      "question": "What is the evidence regarding AMH as a predictor of IUI success in unexplained infertility?"
+    },
+    "back": {
+      "answer": "The AMIGOS trial (900 women with unexplained infertility) demonstrated that AMH did NOT predict pregnancy rates after OS/IUI. This patient should not bypass IUI solely based on low AMH. Additionally, the EAGER trial showed low AMH (<1 ng/mL) = similar cumulative pregnancy rates to normal values, and the Time to Conceive study (750 women, ages 30-44) showed low AMH (<0.7 ng/mL) = similar 6- and 12-cycle natural pregnancy rates. Ovarian reserve markers are POOR independent predictors of reproductive potential.",
+      "explanation": "Three major trials (AMIGOS, EAGER, Time to Conceive) consistently show that low AMH does not predict natural or IUI-assisted pregnancy. AMH predicts IVF oocyte yield, not fertility. Skipping IUI based solely on low AMH is not evidence-based.",
+      "keyNumbers": ["AMIGOS: 900 women, AMH did NOT predict OS/IUI pregnancy", "EAGER: low AMH <1 ng/mL = similar pregnancy rates", "Time to Conceive: low AMH <0.7 ng/mL = similar rates"],
+      "pearls": ["AMH does NOT predict IUI success", "Three major trials consistently support this"],
+      "citations": [
+        {"id": "ASRM-PCD-046", "short": "Ovarian Reserve Testing 2020"}
+      ],
+      "grade": "Grade A-B"
+    }
+  },
+  {
+    "id": "D05-019",
+    "domain": 5,
+    "subdomain": "Ovarian Reserve Testing",
+    "difficulty": 2,
+    "type": "differential",
+    "tags": ["DOR", "FSH", "E2", "basal", "interpretation"],
+    "front": {
+      "stem": "A 39-year-old woman has the following cycle day 3 labs: FSH 8.5 IU/L (normal), estradiol 85 pg/mL.",
+      "question": "How should this combination be interpreted, and why is the estradiol level important?"
+    },
+    "back": {
+      "answer": "Elevated basal E2 (>60-80 pg/mL) with normal FSH may indicate diminished ovarian reserve. The high estradiol is prematurely elevating through negative feedback, which suppresses FSH into the normal range. This masks what would otherwise be an elevated FSH. Elevated FSH is specific but NOT sensitive for DOR, with high intercycle variability being a sign of advanced DOR. Basal E2 should not be a standalone screening test but adds context to FSH interpretation. The most reliable markers remain AMH (cycle-day independent) and AFC.",
+      "explanation": "The elevated E2 / normal FSH pattern is a board favorite. It demonstrates that FSH must be interpreted in the context of E2. The E2 suppresses FSH via negative feedback, creating a falsely reassuring FSH. This combination actually suggests accelerated follicular recruitment consistent with DOR.",
+      "keyNumbers": ["Basal E2 >60-80 pg/mL: concerning with normal FSH", "FSH/E2 testing: days 2-4", "AMH: any cycle day"],
+      "pearls": ["High E2 can mask elevated FSH via negative feedback", "High intercycle FSH variability = advanced DOR", "Normal FSH does NOT exclude DOR"],
+      "citations": [
+        {"id": "ASRM-PCD-046", "short": "Ovarian Reserve Testing 2020"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D05-020",
+    "domain": 5,
+    "subdomain": "Age-Related Decline",
+    "difficulty": 2,
+    "type": "numbers",
+    "tags": ["DOR", "age", "aneuploidy", "miscarriage", "fecundity"],
+    "front": {
+      "stem": "",
+      "question": "What are the key age-related fertility decline statistics from ASRM guidelines?"
+    },
+    "back": {
+      "answer": "Approximately 80% of couples conceive within 6 months. Relative fertility decreases by about half at age 40 vs. late 20s-early 30s. Sporadic miscarriage rates: <35 years 9-12%; >40 years approximately 50%. Aneuploidy rates: <35 years 52%; 35-40 years 64.5% (STAR trial data). Pregnancy probability by cycle day: day 8 = 3.2%, day 12 = 9.4%, day 21 = <2%. The fertile window is 3-4 days before ovulation.",
+      "explanation": "These numbers quantify the time-dependent nature of fertility. The near-doubling of aneuploidy rates from under 35 to 35-40 and the approximate 50% miscarriage rate over 40 drive the clinical urgency for older patients.",
+      "keyNumbers": ["80% conceive within 6 months", "Fertility halves at 40 vs. late 20s", "Miscarriage: 9-12% (<35) vs. ~50% (>40)", "Aneuploidy: 52% (<35) vs. 64.5% (35-40)"],
+      "pearls": ["Fertile window: 3-4 days before ovulation", "Cycle day 12 = peak probability (9.4%)"],
+      "citations": [
+        {"id": "ASRM-PCD-029", "short": "Optimizing Natural Fertility 2022"},
+        {"id": "ASRM-PCD-069", "short": "Recurrent Pregnancy Loss 2012"},
+        {"id": "ASRM-PCD-008", "short": "PGT-A 2024"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D05-021",
+    "domain": 5,
+    "subdomain": "POI Bone Health",
+    "difficulty": 2,
+    "type": "management",
+    "tags": ["POI", "DXA", "bone", "osteoporosis"],
+    "front": {
+      "stem": "A 32-year-old woman with POI has a normal DXA scan at diagnosis. She is started on transdermal estradiol 100 mcg with cyclic progesterone.",
+      "question": "When should her DXA be repeated, and what determines the monitoring interval?"
+    },
+    "back": {
+      "answer": "If normal BMD AND adequate HRT adherence: repeat DXA within 5 years has low clinical value. If osteoporosis or low BMD: reassess every 1-3 years. General bone health measures: weight-bearing exercise, healthy diet, avoid smoking, maintain normal BMI, calcium and vitamin D if deficient. Bisphosphonates should only be used with osteoporosis specialist involvement. Continuous/extended COC regimen is an acceptable alternative to HRT for bone protection.",
+      "explanation": "The 5-year interval for normal BMD with adequate HRT reflects the slow rate of bone loss when estrogen replacement is physiologic. More frequent monitoring is reserved for those with established osteoporosis or poor adherence.",
+      "keyNumbers": ["Normal BMD + HRT: repeat DXA in 5 years has low value", "Osteoporosis/low BMD: reassess every 1-3 years", "Minimum bone dose: >=2 mg oral E2 or >=100 mcg transdermal"],
+      "pearls": ["Bisphosphonates only with specialist involvement", "Extended COC is acceptable alternative for bone"],
+      "citations": [
+        {"id": "ASRM-PCD-004", "short": "Premature Ovarian Insufficiency 2025"}
+      ],
+      "grade": "Strong, Low evidence"
+    }
+  },
+  {
+    "id": "D05-022",
+    "domain": 5,
+    "subdomain": "Fertility Preservation",
+    "difficulty": 3,
+    "type": "clinical_vignette",
+    "tags": ["DOR", "fertility-preservation", "ovarian-tissue", "COS"],
+    "front": {
+      "stem": "A 28-year-old woman is diagnosed with breast cancer requiring chemotherapy. Her AMH is 2.5 ng/mL and AFC is 14. She wants to preserve her fertility before treatment.",
+      "question": "What are the established fertility preservation options, and what is the most effective strategy?"
+    },
+    "back": {
+      "answer": "COS for oocyte or embryo cryopreservation is the strategy most likely to result in subsequent pregnancy and should be recommended when the patient's condition safely allows it. Immediate/random start antagonist protocols enable stimulation regardless of cycle phase. Ovarian tissue cryopreservation is no longer experimental and is an acceptable technique. GnRH agonists may be offered to breast cancer patients to reduce POI risk but should NOT replace oocyte/embryo cryopreservation. Breast cancer: long-term safety of stimulation is reassuring; concomitant aromatase inhibitor or tamoxifen use is encouraged. Multiple stimulation cycles should be considered to maximize future chances. Oncofertility oocyte cryopreservation: 35% live birth rate in patients returning to use vitrified oocytes.",
+      "explanation": "COS with oocyte/embryo cryopreservation remains the gold standard. The paradigm shift of ovarian tissue cryopreservation moving from experimental to established expands options for patients who cannot delay treatment.",
+      "keyNumbers": ["Oocyte cryo LBR (oncofertility): 35%", "Ovarian tissue transplant: 37% pregnancy rate, 28% LBR", "GnRH agonist: may reduce POI risk but NOT a substitute"],
+      "pearls": ["Immediate/random start protocols eliminate cycle timing delays", "Ovarian tissue cryo is no longer experimental"],
+      "citations": [
+        {"id": "ASRM-PCD-001", "short": "Fertility Preservation 2026"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  }
+]

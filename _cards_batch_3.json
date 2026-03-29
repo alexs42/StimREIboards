@@ -1,0 +1,1768 @@
+[
+  {
+    "id": "D06-001",
+    "domain": 6,
+    "subdomain": "Male Evaluation Principles",
+    "difficulty": 1,
+    "type": "recall",
+    "tags": ["male factor", "evaluation", "prevalence"],
+    "front": {
+      "stem": "",
+      "question": "What percentage of infertile couples have a male factor component, and what is the recommended timing for partner evaluation?"
+    },
+    "back": {
+      "answer": "Male factor contributes to approximately 50% of infertile couples. Both partners should undergo CONCURRENT initial evaluation.",
+      "explanation": "Male factor evaluation should not be delayed until after the female workup is complete. A systematic approach aims to identify correctable conditions, irreversible conditions amenable to ART, conditions requiring donor sperm, and underlying health-threatening conditions.",
+      "keyNumbers": ["50% of infertile couples", "1-6% have undiagnosed medical pathology"],
+      "pearls": ["Male infertility itself increases risk of subsequent cancer and chronic disease -- counsel all patients", "1-6% of infertile men harbor undiagnosed significant medical conditions discovered during evaluation"],
+      "citations": [
+        {"id": "ASRM-PCD-045", "short": "AUA/ASRM Male Infertility Part I 2021"},
+        {"id": "ASRM-PC-052", "short": "Diagnostic Evaluation of the Infertile Male 2020"}
+      ],
+      "grade": "Expert Opinion / Grade B"
+    }
+  },
+  {
+    "id": "D06-002",
+    "domain": 6,
+    "subdomain": "Semen Analysis",
+    "difficulty": 1,
+    "type": "numbers",
+    "tags": ["semen analysis", "WHO", "reference values"],
+    "front": {
+      "stem": "",
+      "question": "List the WHO 2010 lower reference limits (5th percentile) for: volume, concentration, total motility, progressive motility, morphology, and WBC."
+    },
+    "back": {
+      "answer": "Volume >=1.5 mL, Concentration >=15 million/mL, Total motility >=40%, Progressive motility >=32%, Morphology >=4% (strict Kruger), WBC <1 million/mL.",
+      "explanation": "These are 5th percentile values from men of proven fertility, not absolute thresholds for diagnosis. Results are most clinically significant when multiple abnormalities are present. A single abnormal SA should be confirmed with a repeat after one full spermatogenic cycle (72 days).",
+      "keyNumbers": ["Volume >=1.5 mL", "Concentration >=15 M/mL", "Total motility >=40%", "Progressive motility >=32%", "Morphology >=4%", "WBC <1 M/mL (pyospermia threshold)"],
+      "pearls": ["Total sperm count >=39 million per ejaculate", "Vitality >=58% live", "pH >=7.2", "SA minimum interval between samples: 1 month"],
+      "citations": [
+        {"id": "ASRM-PC-052", "short": "Diagnostic Eval Infertile Male 2020"},
+        {"ref": "WHO Laboratory Manual 5th ed, 2010", "finding": "Semen analysis reference values"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D06-003",
+    "domain": 6,
+    "subdomain": "Genetic Testing",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["azoospermia", "genetics", "karyotype", "Y-microdeletion"],
+    "front": {
+      "stem": "A 30-year-old man with primary infertility has azoospermia on two semen analyses. FSH is 18 mIU/mL (elevated) and testicular volume is 8 mL bilaterally (small).",
+      "question": "What genetic tests should be ordered, and what is the most common abnormality expected?"
+    },
+    "back": {
+      "answer": "Order karyotype and Y-chromosome microdeletion analysis. The most common finding is Klinefelter syndrome (47,XXY), which accounts for approximately 2/3 of sex chromosome abnormalities in infertile men and ~11% of azoospermic men.",
+      "explanation": "Chromosomal abnormality rate in non-obstructive azoospermia is 13-15% (~22-25x the 0.6% general population rate). The overall infertile male rate is 5-6% (10x general population). Elevated FSH, small testes, and azoospermia point to non-obstructive azoospermia (primary testicular failure), which mandates genetic testing before any sperm retrieval attempt.",
+      "keyNumbers": ["13-15% chromosomal abnormality rate in NOA (~22-25x general population)", "5-6% in infertile men overall (10x general population rate of 0.6%)", "11% of azoospermic men have Klinefelter"],
+      "pearls": ["Klinefelter prevalence: 1 in 500-600 males", "Sex chromosome abnormalities account for ~2/3 of chromosomal findings in infertile men"],
+      "citations": [
+        {"id": "ASRM-PCD-045", "short": "AUA/ASRM Male Infertility Part I 2021"},
+        {"id": "ASRM-PC-082", "short": "Genetic Considerations Related to ICSI 2014"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D06-004",
+    "domain": 6,
+    "subdomain": "AZF Regions",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["Y-microdeletion", "AZF", "micro-TESE", "prognosis"],
+    "front": {
+      "stem": "A 28-year-old azoospermic man is found to have a complete AZFc deletion on Y-chromosome microdeletion analysis. His partner is 32 with normal fertility evaluation. They wish to conceive using his sperm.",
+      "question": "What is the prognosis for sperm retrieval, and what critical counseling point must be addressed regarding male offspring?"
+    },
+    "back": {
+      "answer": "AZFc deletion: sperm retrieval is possible in 50-70% of cases with micro-TESE. ALL male offspring conceived via ICSI will inherit the Y-microdeletion and will likely have impaired spermatogenesis.",
+      "explanation": "AZFc contains the DAZ gene cluster and is the most commonly deleted AZF region. Unlike AZFa and AZFb deletions, AZFc has a variable phenotype ranging from oligozoospermia to azoospermia, making sperm retrieval worth attempting.",
+      "keyNumbers": ["AZFc micro-TESE retrieval: 50-70%", "AZFa: ~0% retrieval (Sertoli cell-only)", "AZFb: ~0% retrieval (maturation arrest)", "Y microdeletions in 10-15% of azoospermic men"],
+      "pearls": ["AZFa = Sertoli cell-only syndrome -- do NOT offer TESE", "AZFb = maturation arrest -- do NOT offer TESE", "Complete AZFb+c deletion = no sperm retrieval expected", "AZFc = DAZ gene cluster, most commonly deleted region"],
+      "citations": [
+        {"id": "ASRM-PC-082", "short": "Genetic Considerations Related to ICSI 2014"},
+        {"ref": "Vogt et al., Lancet 1996", "finding": "Defined AZFa, AZFb, AZFc regions"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D06-005",
+    "domain": 6,
+    "subdomain": "AZF Regions",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["AZFa", "AZFb", "TESE", "sperm retrieval"],
+    "front": {
+      "stem": "A man with non-obstructive azoospermia is found to have a complete AZFa deletion.",
+      "question": "Should micro-TESE be offered? What is the expected histologic finding?"
+    },
+    "back": {
+      "answer": "NO. Micro-TESE should NOT be offered for complete AZFa deletion. The expected finding is complete Sertoli cell-only syndrome with no sperm retrieval expected.",
+      "explanation": "AZFa and AZFb deletions are uniformly associated with absent spermatogenesis. AZFa deletion results in Sertoli cell-only syndrome (no germ cells), while AZFb deletion results in maturation arrest. Surgical sperm retrieval in these cases is futile. Only AZFc deletions have a variable phenotype where sperm retrieval is possible.",
+      "keyNumbers": ["AZFa retrieval rate: ~0%", "AZFb retrieval rate: ~0%", "AZFc retrieval rate: 50-70%"],
+      "pearls": ["This is a high-yield board distinction: know which AZF deletions preclude TESE", "The recommended alternative is donor sperm or adoption"],
+      "citations": [
+        {"id": "ASRM-PC-082", "short": "Genetic Considerations Related to ICSI 2014"},
+        {"id": "ASRM-PCD-045", "short": "AUA/ASRM Male Infertility Part I 2021"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D06-006",
+    "domain": 6,
+    "subdomain": "CBAVD",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["CBAVD", "CFTR", "cystic fibrosis", "obstructive azoospermia"],
+    "front": {
+      "stem": "A 34-year-old man presents with azoospermia. Physical exam reveals absent vas deferens bilaterally. Semen volume is 0.8 mL with acidic pH. FSH and testosterone are normal.",
+      "question": "What is the diagnosis, what genetic test is indicated, and what testing must be performed on the female partner?"
+    },
+    "back": {
+      "answer": "Diagnosis: Congenital bilateral absence of the vas deferens (CBAVD), a genital form of cystic fibrosis. Order CFTR mutation analysis including the 5T allele. The female partner MUST be tested for CFTR mutations.",
+      "explanation": "CBAVD is present in 1-2% of infertile men. 70-80% carry at least one CFTR mutation, and ~50% are compound heterozygous or homozygous. If both partners carry CFTR mutations, there is a 25% risk of classic CF in offspring. Sperm can be retrieved by MESA or TESE for use with ICSI.",
+      "keyNumbers": ["CBAVD prevalence: 1-2% of infertile men", "CFTR mutation rate in CBAVD: 70-80%", "25% CF risk if both partners carry CFTR mutations"],
+      "pearls": ["Low volume + acidic pH + azoospermia + absent vas = classic CBAVD presentation", "5T allele (intron 8 splice variant) is commonly found in CBAVD", "Even if standard CFTR panel is negative, residual carrier risk is ~1-2% due to rare mutations"],
+      "citations": [
+        {"id": "ASRM-PC-082", "short": "Genetic Considerations Related to ICSI 2014"},
+        {"ref": "Anguiano et al., JAMA 1992", "finding": "70-80% of CBAVD men carry CFTR mutations"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D06-007",
+    "domain": 6,
+    "subdomain": "CBAVD",
+    "difficulty": 2,
+    "type": "differential",
+    "tags": ["CBAVD", "renal anomalies", "vas deferens"],
+    "front": {
+      "stem": "A man with unilateral absence of the vas deferens is found on CFTR testing to carry no identifiable mutations.",
+      "question": "What associated anomaly must be evaluated, and what is the expected prevalence?"
+    },
+    "back": {
+      "answer": "Evaluate for ipsilateral renal anomalies (renal agenesis). Unilateral vasal agenesis with ipsilateral renal anomalies occurs in 26-75% of cases.",
+      "explanation": "Unilateral vasal agenesis is more commonly associated with renal anomalies than bilateral CBAVD (26-75% vs. 10%). When CFTR testing is negative in unilateral vasal agenesis, the etiology is more likely a developmental anomaly of the mesonephric (Wolffian) duct rather than a forme fruste of cystic fibrosis.",
+      "keyNumbers": ["Unilateral vasal agenesis + renal anomaly: 26-75%", "Bilateral vasal agenesis + renal anomaly: 10%"],
+      "pearls": ["CFTR-negative unilateral vasal agenesis suggests Wolffian duct developmental anomaly", "Renal ultrasound is indicated in all cases of vasal agenesis"],
+      "citations": [
+        {"id": "ASRM-PCD-045", "short": "AUA/ASRM Male Infertility Part I 2021"}
+      ],
+      "grade": "Expert Opinion"
+    }
+  },
+  {
+    "id": "D06-008",
+    "domain": 6,
+    "subdomain": "Klinefelter Syndrome",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["Klinefelter", "47XXY", "micro-TESE"],
+    "front": {
+      "stem": "A 29-year-old man with azoospermia, small firm testes (3 mL bilateral), elevated FSH, and gynecomastia is diagnosed with Klinefelter syndrome (47,XXY). He desires biological children.",
+      "question": "What is the sperm retrieval rate with micro-TESE for Klinefelter syndrome patients?"
+    },
+    "back": {
+      "answer": "50-60% of Klinefelter men have rare spermatogenesis foci retrievable by micro-TESE.",
+      "explanation": "Despite the severe testicular phenotype, focal areas of spermatogenesis exist in the majority of Klinefelter patients. Micro-TESE is the recommended retrieval method due to its ability to identify these small foci. Klinefelter syndrome is the most common sex chromosome abnormality in infertile men and accounts for approximately 11% of azoospermic men.",
+      "keyNumbers": ["Klinefelter micro-TESE retrieval: 50-60%", "Klinefelter prevalence: 1 in 500-600 males", "~11% of azoospermic men"],
+      "pearls": ["Klinefelter accounts for ~2/3 of sex chromosome abnormalities found in infertile men", "Micro-TESE is 1.5x more successful than conventional TESE for NOA"],
+      "citations": [
+        {"id": "ASRM-PCD-045", "short": "AUA/ASRM Male Infertility Part I 2021"},
+        {"id": "ASRM-PC-082", "short": "Genetic Considerations Related to ICSI 2014"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D06-009",
+    "domain": 6,
+    "subdomain": "Varicocele",
+    "difficulty": 2,
+    "type": "management",
+    "tags": ["varicocele", "varicocelectomy", "microsurgical"],
+    "front": {
+      "stem": "A 33-year-old man with a clinically palpable left varicocele has oligoasthenozoospermia (concentration 8 million/mL, motility 28%). His partner has a normal fertility evaluation.",
+      "question": "What is the recommended surgical approach, expected pregnancy rate, and what type of varicocele should NOT be treated?"
+    },
+    "back": {
+      "answer": "Subinguinal microsurgical varicocelectomy is recommended, with a 42% pregnancy rate (95% CI 26-61%) vs. 17% without treatment. Subclinical (imaging-only) varicoceles should NOT be repaired.",
+      "explanation": "Varicocele is the most common correctable cause of male infertility, found in 35-40% of infertile men vs. 15% of the general male population. The strong recommendation against operating on subclinical varicoceles is based on the absence of demonstrated benefit from surgical repair when the varicocele is only detectable by imaging.",
+      "keyNumbers": ["Microsurgical varicocelectomy: 42% pregnancy rate", "No treatment: 17% pregnancy rate", "NOA + varicocele repair: 9.6% return of adequate motile sperm"],
+      "pearls": ["Subclinical varicocele repair = no benefit (Strong Recommendation)", "Varicocele found in ~15% general population, 35-40% of infertile men"],
+      "citations": [
+        {"id": "ASRM-PCD-044", "short": "AUA/ASRM Male Infertility Part II 2021"}
+      ],
+      "grade": "Strong Recommendation"
+    }
+  },
+  {
+    "id": "D06-010",
+    "domain": 6,
+    "subdomain": "Varicocele",
+    "difficulty": 1,
+    "type": "not_recommended",
+    "tags": ["varicocele", "subclinical", "imaging"],
+    "front": {
+      "stem": "A man with infertility has normal physical examination but is found to have a left varicocele on scrotal Doppler ultrasound only (not palpable).",
+      "question": "Should this subclinical varicocele be repaired?"
+    },
+    "back": {
+      "answer": "NO. Surgical repair of subclinical (imaging-only) varicoceles is NOT recommended. There is no demonstrated fertility benefit from treating varicoceles that are not clinically palpable.",
+      "explanation": "This is a Strong Recommendation from the AUA/ASRM guidelines. Varicocele repair is only indicated when the varicocele is clinically palpable AND the male partner has abnormal semen parameters AND the couple has documented infertility.",
+      "keyNumbers": ["Subclinical varicocele repair: no benefit"],
+      "pearls": ["Board trap: only clinically palpable varicoceles with abnormal semen warrant repair", "Routine scrotal ultrasound is NOT recommended in initial male evaluation"],
+      "citations": [
+        {"id": "ASRM-PCD-044", "short": "AUA/ASRM Male Infertility Part II 2021"}
+      ],
+      "grade": "Strong Recommendation"
+    }
+  },
+  {
+    "id": "D06-011",
+    "domain": 6,
+    "subdomain": "Medical Therapy",
+    "difficulty": 1,
+    "type": "not_recommended",
+    "tags": ["testosterone", "spermatogenesis", "contraindicated"],
+    "front": {
+      "stem": "A 36-year-old man with oligozoospermia and testosterone of 240 ng/dL is prescribed testosterone cypionate injections by his primary care physician to improve his sperm parameters.",
+      "question": "Is this management appropriate? What alternatives should be used?"
+    },
+    "back": {
+      "answer": "NO. Exogenous testosterone monotherapy is CONTRAINDICATED in men seeking fertility. It suppresses the HPG axis, reducing intratesticular testosterone and often causing azoospermia. Alternatives: clomiphene citrate, aromatase inhibitors (anastrozole), or hCG.",
+      "explanation": "Exogenous testosterone provides negative feedback to the hypothalamus and pituitary, suppressing GnRH, LH, and FSH secretion. This dramatically reduces intratesticular testosterone (which must be 50-100x higher than serum levels for normal spermatogenesis). SERMs like clomiphene and hCG maintain endogenous production.",
+      "keyNumbers": ["Testosterone deficiency threshold: <300 ng/dL", "Clomiphene: 25-50 mg daily or every other day", "hCG: 1,500-5,000 IU 2-3x/week"],
+      "pearls": ["This is one of the highest-yield male factor board points", "Recovery of spermatogenesis after testosterone cessation can take 6-12+ months"],
+      "citations": [
+        {"id": "ASRM-PCD-044", "short": "AUA/ASRM Male Infertility Part II 2021"},
+        {"id": "ASRM-PC-017", "short": "Sexual Dysfunction in Male Infertility 2023"}
+      ],
+      "grade": "Strong Recommendation"
+    }
+  },
+  {
+    "id": "D06-012",
+    "domain": 6,
+    "subdomain": "Sperm Retrieval",
+    "difficulty": 2,
+    "type": "management",
+    "tags": ["micro-TESE", "TESE", "NOA", "sperm retrieval"],
+    "front": {
+      "stem": "A man with non-obstructive azoospermia (NOA) and AZFc deletion is counseled about sperm retrieval options.",
+      "question": "Compare micro-TESE vs. conventional TESE for NOA. Can retrieved sperm be cryopreserved for later ICSI?"
+    },
+    "back": {
+      "answer": "Micro-TESE is 1.5x more successful than conventional TESE for NOA. TESE is 2x more likely to succeed than testicular aspiration. Either fresh or cryopreserved sperm is acceptable for ICSI.",
+      "explanation": "Micro-TESE allows the surgeon to identify dilated seminiferous tubules under the operating microscope, targeting foci of active spermatogenesis. This approach maximizes retrieval while minimizing tissue damage. For CBAVD (obstructive), MESA is preferred.",
+      "keyNumbers": ["Micro-TESE: 1.5x more successful than conventional TESE (NOA)", "TESE: 2x more successful than testicular aspiration", "Post-chemo sperm retrieval rate: 42%"],
+      "pearls": ["Fresh vs. cryopreserved sperm for ICSI: EITHER acceptable", "Post-chemotherapy recovery: typically 2-3 years"],
+      "citations": [
+        {"id": "ASRM-PCD-044", "short": "AUA/ASRM Male Infertility Part II 2021"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D06-013",
+    "domain": 6,
+    "subdomain": "Sexual Dysfunction",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["erectile dysfunction", "cardiovascular risk", "infertility"],
+    "front": {
+      "stem": "A 38-year-old man presenting for infertility evaluation reports difficulty maintaining erections during timed intercourse. He has no known cardiovascular disease. IIEF-5 score is 18. Semen analysis is normal.",
+      "question": "What does the erectile dysfunction indicate beyond fertility concerns, and what initial treatment is appropriate?"
+    },
+    "back": {
+      "answer": "ED without cardiovascular history confers a 45% increased risk of cardiovascular event within 5 years. Refer for cardiovascular risk assessment. For fertility: PDE5 inhibitors (sildenafil, tadalafil) are safe and do not impair sperm parameters.",
+      "explanation": "ED in an otherwise healthy man is a sentinel marker for occult vascular disease. The IIEF-5 (SHIM) score <=21 indicates ED (range 5-25). Three domains must be assessed in every male infertility evaluation: erectile dysfunction, ejaculatory dysfunction, and diminished libido.",
+      "keyNumbers": ["ED without CV history: 45% increased CV event risk within 5 years", "IIEF-5/SHIM: <=21 = ED", "ED prevalence in infertile men: 18-89%"],
+      "pearls": ["43% of normozoospermic infertile men have testosterone deficiency symptoms", "PDE5 inhibitors do NOT impair sperm parameters"],
+      "citations": [
+        {"id": "ASRM-PC-017", "short": "Sexual Dysfunction in Male Infertility 2023"}
+      ],
+      "grade": "Expert Opinion"
+    }
+  },
+  {
+    "id": "D06-014",
+    "domain": 6,
+    "subdomain": "Sexual Dysfunction",
+    "difficulty": 2,
+    "type": "management",
+    "tags": ["retrograde ejaculation", "alpha blocker", "anejaculation"],
+    "front": {
+      "stem": "A 40-year-old man on tamsulosin for BPH now presents with infertility. Semen volume is 0.3 mL. Post-ejaculatory urinalysis reveals numerous sperm.",
+      "question": "What is the diagnosis, immediate management, and what must be counseled regarding retroperitoneal lymph node dissection (RPLND)?"
+    },
+    "back": {
+      "answer": "Diagnosis: retrograde ejaculation secondary to alpha-blocker use. Management: discontinue tamsulosin, which restores antegrade ejaculation. Key counseling: unlike alpha-blocker-induced retrograde ejaculation, NO treatment restores seminal emission after RPLND -- sperm must be banked BEFORE surgery.",
+      "explanation": "Alpha blockers relax the bladder neck, allowing semen to enter the bladder. This is reversible by stopping the medication. In contrast, RPLND disrupts the sympathetic nerves controlling emission, causing permanent anejaculation. If medication cannot be stopped, sperm can be recovered from alkalinized urine.",
+      "keyNumbers": ["Premature ejaculation: lifelong = within 1 minute; acquired = up to 3 minutes"],
+      "pearls": ["Post-ejaculatory urinalysis with sperm confirms retrograde ejaculation", "Bank sperm BEFORE RPLND -- no treatment restores emission afterward", "Treatment hierarchy: lifestyle modification --> alternative meds --> PDE5i --> intracavernosal injection --> prosthesis"],
+      "citations": [
+        {"id": "ASRM-PC-017", "short": "Sexual Dysfunction in Male Infertility 2023"},
+        {"id": "ASRM-PCD-018", "short": "Sexual Dysfunction and Male Infertility 2023"}
+      ],
+      "grade": "Expert Opinion"
+    }
+  },
+  {
+    "id": "D06-015",
+    "domain": 6,
+    "subdomain": "ICSI Indications",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["ICSI", "non-male factor", "NNT"],
+    "front": {
+      "stem": "A couple with unexplained infertility and normal semen parameters is undergoing IVF. The clinic routinely uses ICSI for all cycles.",
+      "question": "Is routine ICSI for non-male factor infertility supported by evidence? What is the NNT?"
+    },
+    "back": {
+      "answer": "NO. Routine ICSI without male factor is NOT supported. The NNT to prevent one fertilization failure is 33. ICSI does NOT improve live birth rates for unexplained infertility, low oocyte yield, advanced maternal age, or poor-quality oocytes.",
+      "explanation": "ICSI is used in >70% of US IVF cycles, despite male factor being present in only ~40%. ICSI reduces total fertilization failure (from 5-10% to <2%) but at added cost ($1,500-3,000) and without demonstrated improvement in live birth rates when semen is normal.",
+      "keyNumbers": ["NNT = 33 to prevent one fertilization failure", "TFF with conventional IVF: 5-10%", "TFF with ICSI: <2%"],
+      "pearls": ["ICSI IS indicated for: surgically retrieved sperm, prior failed fertilization, PGT-M, cryopreserved oocytes", "ICSI does NOT overcome oocyte activation defects"],
+      "citations": [
+        {"id": "ASRM-PCD-048", "short": "ICSI for Non-Male Factor 2020"},
+        {"id": "ASRM-PC-051", "short": "ICSI for Non-Male Factor Indications 2020"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D06-016",
+    "domain": 6,
+    "subdomain": "Genetic Risks of ICSI",
+    "difficulty": 2,
+    "type": "numbers",
+    "tags": ["ICSI", "birth defects", "imprinting disorders", "Beckwith-Wiedemann"],
+    "front": {
+      "stem": "",
+      "question": "What are the risks of chromosomal abnormalities and birth defects in ICSI offspring compared to the general population?"
+    },
+    "back": {
+      "answer": "ICSI offspring sex chromosome aneuploidy: 0.8-1.0% vs. 0.2% general population (3-4x). ICSI birth defect OR: 1.57 (1.30-1.90). Major birth defect rate: 4-5% ICSI vs. 3-4% general population. Beckwith-Wiedemann syndrome: 3-6x increased risk (absolute ~1 in 2,300-4,600).",
+      "explanation": "These risks are confounded by underlying male factor infertility and parental age. ICSI bypasses natural selection barriers at fertilization. Hypospadias shows ~2x increased risk. Large follow-up studies show generally reassuring neurodevelopmental outcomes.",
+      "keyNumbers": ["Sex chromosome aneuploidy: 0.8-1.0% vs. 0.2% (3-4x)", "Birth defect OR: 1.57 (1.30-1.90)", "BWS: 3-6x increased (absolute ~1:2,300-4,600)", "Hypospadias: ~2x increased"],
+      "pearls": ["IVF-only birth defect OR: 1.24 (1.09-1.41) -- lower than ICSI", "Autosomal abnormalities are NOT significantly increased with ICSI", "BWS related to 11p15 imprinting errors"],
+      "citations": [
+        {"id": "ASRM-PC-082", "short": "Genetic Considerations Related to ICSI 2014"},
+        {"ref": "Van Steirteghem et al., Hum Reprod 2002", "finding": "ICSI offspring sex chromosome aneuploidy ~0.8%"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D06-017",
+    "domain": 6,
+    "subdomain": "Male Evaluation",
+    "difficulty": 1,
+    "type": "not_recommended",
+    "tags": ["male evaluation", "tests not recommended"],
+    "front": {
+      "stem": "A man with oligozoospermia (12 million/mL) is undergoing initial infertility evaluation.",
+      "question": "List the tests that are NOT recommended as part of the initial male infertility workup."
+    },
+    "back": {
+      "answer": "Not recommended initially: sperm DNA fragmentation (except RPL), antisperm antibody testing, diagnostic testicular biopsy, routine scrotal ultrasound, TRUS (unless EDO suspected), and abdominal imaging for isolated right varicocele.",
+      "explanation": "TRUS is indicated ONLY when ejaculatory duct obstruction is suspected: acidic pH + azoospermia + volume <1.5 mL + normal testosterone + palpable vas deferens. Sperm DNA fragmentation testing may be indicated in the setting of recurrent pregnancy loss (2+ losses).",
+      "keyNumbers": ["Semen volume <1.5 mL (EDO suspicion trigger)"],
+      "pearls": ["Board trap: scrotal ultrasound is NOT routine -- only if palpable abnormality or suspected testicular mass", "Antisperm antibody testing has no proven clinical utility in guiding treatment"],
+      "citations": [
+        {"id": "ASRM-PCD-045", "short": "AUA/ASRM Male Infertility Part I 2021"},
+        {"id": "ASRM-PC-052", "short": "Diagnostic Eval Infertile Male 2020"}
+      ],
+      "grade": "Expert Opinion"
+    }
+  },
+  {
+    "id": "D06-018",
+    "domain": 6,
+    "subdomain": "OA vs NOA",
+    "difficulty": 2,
+    "type": "differential",
+    "tags": ["azoospermia", "obstructive", "non-obstructive", "FSH"],
+    "front": {
+      "stem": "Two azoospermic men present for evaluation. Patient A has normal FSH, normal testis size, and a history of inguinal hernia repair. Patient B has elevated FSH, small testes, and no surgical history.",
+      "question": "Classify each patient's azoospermia (obstructive vs. non-obstructive) and explain the differentiating features."
+    },
+    "back": {
+      "answer": "Patient A: Obstructive azoospermia (OA) -- normal FSH, normal testis size, prior inguinal surgery. Patient B: Non-obstructive azoospermia (NOA) -- elevated FSH, small testes, primary testicular failure.",
+      "explanation": "OA features: normal semen volume, normal FSH, normal testicular volume, identifiable obstruction cause. NOA features: low semen volume may be present, elevated FSH indicates primary testicular failure, small testes reflect impaired spermatogenesis. This distinction is critical because prognosis and treatment differ significantly.",
+      "keyNumbers": ["FSH >7.6 IU/L with azoospermia suggests NOA", "Testosterone <300 ng/dL triggers hormonal evaluation"],
+      "pearls": ["Pre-testicular (low FSH/low T) = hypothalamic-pituitary cause (Kallmann, pituitary tumor, exogenous testosterone)", "Post-testicular (normal FSH/normal T) = obstruction", "Testicular (elevated FSH) = primary spermatogenic failure"],
+      "citations": [
+        {"id": "ASRM-PC-052", "short": "Diagnostic Eval Infertile Male 2020"},
+        {"id": "ASRM-PCD-045", "short": "AUA/ASRM Male Infertility Part I 2021"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D06-019",
+    "domain": 6,
+    "subdomain": "Sexual Dysfunction",
+    "difficulty": 1,
+    "type": "recall",
+    "tags": ["premature ejaculation", "definitions"],
+    "front": {
+      "stem": "",
+      "question": "Define lifelong versus acquired premature ejaculation by ISSM criteria."
+    },
+    "back": {
+      "answer": "Lifelong premature ejaculation: ejaculation within approximately 1 minute of vaginal penetration. Acquired premature ejaculation: ejaculation up to 3 minutes.",
+      "explanation": "Premature ejaculation is the most common male sexual dysfunction globally. Three domains must be assessed in every male infertility evaluation: erectile dysfunction, ejaculatory dysfunction, and diminished libido. Treatment includes behavioral therapy, SSRIs (paradoxically used therapeutically), and topical anesthetics.",
+      "keyNumbers": ["Lifelong PE: within 1 minute", "Acquired PE: up to 3 minutes"],
+      "pearls": ["SSRIs cause delayed ejaculation as a side effect but are used therapeutically for PE", "ED prevalence: 5% severe, 17% moderate in men aged 40-49"],
+      "citations": [
+        {"id": "ASRM-PC-017", "short": "Sexual Dysfunction in Male Infertility 2023"}
+      ],
+      "grade": "Expert Opinion"
+    }
+  },
+  {
+    "id": "D06-020",
+    "domain": 6,
+    "subdomain": "Medical Therapy",
+    "difficulty": 2,
+    "type": "management",
+    "tags": ["antioxidants", "supplements", "FSH", "medical therapy"],
+    "front": {
+      "stem": "A 35-year-old man with idiopathic oligozoospermia (concentration 6 million/mL, normal FSH, normal testosterone) asks about supplements and medical therapy to improve his sperm count.",
+      "question": "What is the evidence for antioxidant supplements and FSH analogues in idiopathic male infertility?"
+    },
+    "back": {
+      "answer": "Supplements/antioxidants: questionable clinical utility; no specific agent can be recommended. FSH analogue therapy for idiopathic infertility: may improve sperm concentration and live birth rate (Grade B), but evidence is limited.",
+      "explanation": "Multiple antioxidant trials have shown inconsistent results. No single supplement has sufficient evidence for a recommendation. FSH analogue therapy shows more promise in men with idiopathic oligozoospermia and normal baseline FSH, but the magnitude of benefit and optimal patient selection remain unclear.",
+      "keyNumbers": ["Low total motile count <5 million: consider IVF/ICSI (IUI futility threshold)"],
+      "pearls": ["Avoid pregnancy for 12 months minimum (preferably 24 months) after chemotherapy/radiation", "SA timing post-gonadotoxic therapy: minimum 12 months, preferably 24 months"],
+      "citations": [
+        {"id": "ASRM-PCD-044", "short": "AUA/ASRM Male Infertility Part II 2021"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D06-021",
+    "domain": 6,
+    "subdomain": "ICSI Indications",
+    "difficulty": 2,
+    "type": "algorithm",
+    "tags": ["ICSI", "indications", "cryopreserved oocytes", "PGT"],
+    "front": {
+      "stem": "",
+      "question": "List the accepted indications where ICSI IS clearly beneficial, beyond standard male factor infertility."
+    },
+    "back": {
+      "answer": "ICSI is indicated for: (1) surgically retrieved sperm (TESA, MESA, micro-TESE), (2) prior total fertilization failure with conventional IVF, (3) PGT-M cycles (to avoid cumulus cell DNA contamination), (4) cryopreserved/vitrified oocytes (zona pellucida hardening), and (5) in vitro matured (IVM) oocytes.",
+      "explanation": "ICSI for surgically retrieved sperm is a strong indication regardless of sperm parameters. For PGT-M, ICSI minimizes contamination with cumulus cell DNA that could interfere with single-gene testing. For vitrified oocytes, zona hardening during cryopreservation impairs conventional fertilization.",
+      "keyNumbers": ["ICSI fertilization rate: 70-80%", "Conventional IVF fertilization rate: 60-70%", "Oocyte degeneration from ICSI: 1-3%"],
+      "pearls": ["ICSI for cryopreserved oocytes is standard, not optional", "ICSI eliminates polyspermy risk", "ICSI cost addition: ~$1,500-3,000 per cycle"],
+      "citations": [
+        {"id": "ASRM-PC-051", "short": "ICSI for Non-Male Factor Indications 2020"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D06-022",
+    "domain": 6,
+    "subdomain": "Genetic Testing",
+    "difficulty": 3,
+    "type": "clinical_vignette",
+    "tags": ["chromosomal abnormalities", "translocation", "infertility", "RPL"],
+    "front": {
+      "stem": "A 32-year-old man with severe oligozoospermia (3 million/mL) undergoes karyotype analysis that reveals a Robertsonian translocation rob(13;14). His partner is 30 with no fertility issues.",
+      "question": "What is the reproductive significance of this finding, and what counseling should be provided regarding offspring risks?"
+    },
+    "back": {
+      "answer": "Robertsonian translocations are the most common autosomal structural abnormality in infertile men. Rob(13;14) carriers have increased risk of: (1) trisomy 13 in offspring, (2) trisomy 14 uniparental disomy, and (3) recurrent pregnancy loss from unbalanced segregation. Options include natural conception with prenatal diagnosis (CVS/amnio) or IVF with PGT-SR.",
+      "explanation": "Overall chromosomal abnormality rate in infertile men is 5-6% (vs. 0.6% in the general population). Severity correlates with spermatogenic impairment: normal semen 0.6%, mild oligozoospermia 2-3%, severe oligozoospermia ~5%, NOA 13-15%.",
+      "keyNumbers": ["Infertile men chromosomal abnormality: 5-6%", "General population: 0.6% (10x increase)", "Severe oligozoospermia: ~5%", "NOA: 13-15%"],
+      "pearls": ["Rob(13;14) is the most frequent Robertsonian translocation", "Risk of unbalanced offspring depends on specific breakpoints", "PGT-SR can identify balanced/normal embryos for transfer"],
+      "citations": [
+        {"id": "ASRM-PC-082", "short": "Genetic Considerations Related to ICSI 2014"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D06-023",
+    "domain": 6,
+    "subdomain": "Advanced Paternal Age",
+    "difficulty": 1,
+    "type": "recall",
+    "tags": ["paternal age", "offspring risk"],
+    "front": {
+      "stem": "",
+      "question": "At what age is advanced paternal age defined, and what offspring risks should be counseled?"
+    },
+    "back": {
+      "answer": "Advanced paternal age: >=40 years. Associated with increased risk of adverse offspring outcomes including de novo mutations, autism spectrum disorder, schizophrenia, and achondroplasia.",
+      "explanation": "De novo mutations increase with paternal age due to the continuous nature of spermatogenesis and accumulation of replication errors. Unlike oocytes (which do not divide after fetal life), spermatogonia undergo approximately 23 divisions per year after puberty.",
+      "keyNumbers": ["Advanced paternal age threshold: >=40 years"],
+      "pearls": ["Paternal age is NOT an indication for PGT-A -- no association between paternal age and embryo aneuploidy", "De novo mutations increase linearly with paternal age"],
+      "citations": [
+        {"id": "ASRM-PCD-045", "short": "AUA/ASRM Male Infertility Part I 2021"}
+      ],
+      "grade": "Expert Opinion"
+    }
+  },
+  {
+    "id": "D06-024",
+    "domain": 6,
+    "subdomain": "Medications and Infertility",
+    "difficulty": 2,
+    "type": "differential",
+    "tags": ["medications", "sexual dysfunction", "retrograde ejaculation"],
+    "front": {
+      "stem": "A man presents with infertility and takes multiple medications. His semen volume is markedly reduced.",
+      "question": "Which medications commonly cause ejaculatory dysfunction (retrograde ejaculation, anejaculation, or delayed ejaculation), and which cause erectile dysfunction?"
+    },
+    "back": {
+      "answer": "Ejaculatory dysfunction: alpha-blockers (tamsulosin -- retrograde ejaculation), SSRIs/SNRIs (delayed ejaculation), antipsychotics (via hyperprolactinemia). Erectile dysfunction: PDE5 inhibitors are NOT a cause (they treat ED); beta-blockers, 5-alpha reductase inhibitors (finasteride), spironolactone (anti-androgenic), opioids (hypogonadism).",
+      "explanation": "Tamsulosin is the most common medication causing retrograde ejaculation. SSRIs paradoxically treat premature ejaculation but cause delayed ejaculation/anorgasmia in other patients. A thorough medication review is essential in every male infertility evaluation.",
+      "keyNumbers": ["IIEF-5/SHIM score <=21 = ED (range 5-25)"],
+      "pearls": ["Alpha-blocker retrograde ejaculation is REVERSIBLE by stopping the medication", "5-alpha reductase inhibitors: ED + decreased libido + decreased ejaculate volume", "Opioids suppress GnRH --> hypogonadism"],
+      "citations": [
+        {"id": "ASRM-PC-017", "short": "Sexual Dysfunction in Male Infertility 2023"}
+      ],
+      "grade": "Expert Opinion"
+    }
+  },
+  {
+    "id": "D06-025",
+    "domain": 6,
+    "subdomain": "Sperm Retrieval",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["chemotherapy", "sperm banking", "gonadotoxic"],
+    "front": {
+      "stem": "A 25-year-old man is diagnosed with testicular cancer requiring chemotherapy. He asks about future fertility. He did not bank sperm before treatment. Two years later, his semen analysis shows azoospermia.",
+      "question": "What is the sperm retrieval rate post-chemotherapy, the recommended waiting period for SA, and the critical pre-treatment counseling point that was missed?"
+    },
+    "back": {
+      "answer": "Post-chemotherapy sperm retrieval rate: 42% (pooled). SA timing: minimum 12 months, preferably 24 months post-therapy. Recovery typically takes 2-3 years. Critical counseling missed: sperm banking should be offered to ALL men BEFORE gonadotoxic therapy -- only 20-50% of patients bank sperm before chemotherapy.",
+      "explanation": "Sperm banking before gonadotoxic therapy is an essential step that is underutilized. Even a single sample can be sufficient for ICSI. For patients who did not bank, micro-TESE may find residual foci of spermatogenesis.",
+      "keyNumbers": ["Post-chemo sperm retrieval: 42%", "Avoid pregnancy: 12 months minimum post-chemo", "SA timing: preferably 24 months post-therapy", "Sperm banking rate: only 20-50%"],
+      "pearls": ["Sperm banking should be offered before RPLND as well -- no treatment restores emission after RPLND"],
+      "citations": [
+        {"id": "ASRM-PCD-044", "short": "AUA/ASRM Male Infertility Part II 2021"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D06-026",
+    "domain": 6,
+    "subdomain": "Hormonal Evaluation",
+    "difficulty": 2,
+    "type": "algorithm",
+    "tags": ["hormonal workup", "FSH", "testosterone", "hypogonadism"],
+    "front": {
+      "stem": "",
+      "question": "When is hormonal evaluation (FSH, testosterone) indicated in the male infertility workup, and how do you differentiate primary from secondary hypogonadism?"
+    },
+    "back": {
+      "answer": "Hormonal evaluation is indicated for: oligozoospermia (<10 million/mL), azoospermia, impaired libido or ED, or atrophic testes. Primary hypogonadism: low testosterone + HIGH LH (testicular failure). Secondary hypogonadism: low testosterone + LOW/normal LH (hypothalamic-pituitary cause).",
+      "explanation": "Morning testosterone (8-10 AM) is essential as levels fluctuate diurnally. If testosterone is low, LH differentiates the level of the defect. Elevated prolactin in secondary hypogonadism warrants pituitary MRI to rule out adenoma.",
+      "keyNumbers": ["Testosterone deficiency: <300 ng/dL", "FSH >7.6 IU/L with azoospermia: suggests NOA", "Testosterone timing: 8-10 AM"],
+      "pearls": ["Primary (high LH) = Klinefelter, Y-microdeletion, cryptorchidism, toxin/radiation", "Secondary (low LH) = Kallmann, pituitary tumor, exogenous testosterone", "Check prolactin if hypogonadotropic hypogonadism + decreased libido"],
+      "citations": [
+        {"id": "ASRM-PC-052", "short": "Diagnostic Eval Infertile Male 2020"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D06-027",
+    "domain": 6,
+    "subdomain": "ICSI Genetic Risks",
+    "difficulty": 3,
+    "type": "clinical_vignette",
+    "tags": ["ICSI", "imprinting", "Beckwith-Wiedemann", "counseling"],
+    "front": {
+      "stem": "A couple is undergoing ICSI for severe male factor (concentration 1 million/mL with AZFc microdeletion). They ask about the risk of imprinting disorders in their offspring.",
+      "question": "What imprinting disorders are associated with ICSI, and what is the absolute risk?"
+    },
+    "back": {
+      "answer": "Beckwith-Wiedemann syndrome (BWS): 3-6x increased risk, related to loss of methylation at KvDMR1 on chromosome 11p15. Angelman syndrome: possibly increased, related to 15q11 maternal imprinting errors. Absolute risk of BWS: approximately 1 in 2,300-4,600 (background rate 1 in 13,700).",
+      "explanation": "Causality is unclear: the increased risk may relate to the ICSI procedure itself, ovarian stimulation, in vitro culture conditions, or underlying subfertility. The absolute risk remains very low (<1% for any single imprinting disorder). Neurodevelopmental outcomes in large follow-up studies are generally reassuring.",
+      "keyNumbers": ["BWS: 3-6x increase (absolute ~1:2,300-4,600)", "BWS background rate: ~1:13,700", "Major birth defect rate ICSI: 4-5% vs. 3-4% general population"],
+      "pearls": ["Russell-Silver syndrome: some reports of association, data limited", "Counseling should emphasize absolute risk is low despite relative increase"],
+      "citations": [
+        {"id": "ASRM-PC-082", "short": "Genetic Considerations Related to ICSI 2014"},
+        {"ref": "DeBaun et al., Am J Hum Genet 2003", "finding": "Increased BWS after ART; associated with 11p15 epigenetic errors"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D06-028",
+    "domain": 6,
+    "subdomain": "IUI Threshold",
+    "difficulty": 1,
+    "type": "numbers",
+    "tags": ["IUI", "total motile count", "treatment threshold"],
+    "front": {
+      "stem": "",
+      "question": "Below what total motile count is IUI considered futile, and what should be recommended instead?"
+    },
+    "back": {
+      "answer": "Total motile count <5 million: IUI is unlikely to succeed, and IVF/ICSI should be considered instead.",
+      "explanation": "The total motile count (TMC) is calculated as volume x concentration x motility fraction. Below 5 million total motile sperm, the likelihood of IUI success drops significantly. Some centers use <10 million as their threshold. This is a commonly tested board point when discussing management algorithms for male factor infertility.",
+      "keyNumbers": ["TMC <5 million: consider IVF/ICSI", "Severe oligozoospermia: <5 million/mL (triggers genetic workup)"],
+      "pearls": ["TMC is a more useful clinical parameter than isolated concentration or motility", "ICSI is required for surgically retrieved sperm regardless of count"],
+      "citations": [
+        {"id": "ASRM-PCD-044", "short": "AUA/ASRM Male Infertility Part II 2021"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D07-001",
+    "domain": 7,
+    "subdomain": "RPL Definition",
+    "difficulty": 1,
+    "type": "recall",
+    "tags": ["RPL", "definition", "clinical pregnancy"],
+    "front": {
+      "stem": "",
+      "question": "Define recurrent pregnancy loss per ASRM criteria. What types of pregnancies count, and what is the prevalence?"
+    },
+    "back": {
+      "answer": "RPL = two or more failed CLINICAL pregnancies documented by ultrasonography or histopathological examination. Chemical/hCG-only pregnancies do NOT count. <5% of women experience 2 consecutive miscarriages; only 1% experience >=3.",
+      "explanation": "The threshold was lowered from three to two losses to allow earlier evaluation. Epidemiological studies should still use three or more losses. Up to 50% of RPL has no identified etiology, yet prognosis remains favorable (>50-60% subsequent live birth rate with supportive care).",
+      "keyNumbers": ["RPL definition: >=2 failed clinical pregnancies", "<5% have 2 consecutive losses", "1% have >=3 losses", "15-25% of all pregnancies result in clinically recognized loss"],
+      "pearls": ["Chemical pregnancy = positive hCG without ultrasound confirmation -- does NOT count", "Unexplained RPL: up to 50% of cases"],
+      "citations": [
+        {"id": "ASRM-PCD-069", "short": "Evaluation and Treatment of RPL 2012"},
+        {"id": "ASRM-PC-050", "short": "Recurrent Pregnancy Loss 2020"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D07-002",
+    "domain": 7,
+    "subdomain": "RPL Workup",
+    "difficulty": 2,
+    "type": "algorithm",
+    "tags": ["RPL", "workup", "evaluation"],
+    "front": {
+      "stem": "",
+      "question": "List the five components of the recommended RPL evaluation in order."
+    },
+    "back": {
+      "answer": "(1) Peripheral karyotyping of BOTH parents (balanced translocations in 2-5%). (2) Antiphospholipid antibody testing: LA, aCL IgG/IgM, anti-beta2-glycoprotein I. (3) Anatomic assessment: HSG, sonohysterography, or hysteroscopy. (4) TSH and prolactin screening (RPL TSH cutoff: <2.5 mIU/L). (5) Male evaluation: karyotype + sperm DNA fragmentation (for 2+ losses).",
+      "explanation": "The workup targets the five treatable or informative categories: genetic, immunologic (APS), anatomic, endocrine, and male factor. HbA1c screening for diabetes should also be included. Up to 50% of RPL remains unexplained after complete evaluation.",
+      "keyNumbers": ["Balanced translocation rate: 2-5% of RPL couples", "RPL TSH cutoff: <2.5 mIU/L", "aPL prevalence in RPL: 8-42% (mean 15%)"],
+      "pearls": ["TSH cutoff for RPL (<2.5) is LOWER than the general population SCH threshold (4.12)", "Karyotype BOTH partners -- not just the woman"],
+      "citations": [
+        {"id": "ASRM-PCD-069", "short": "RPL Committee Opinion 2012"},
+        {"id": "ASRM-PC-050", "short": "Recurrent Pregnancy Loss 2020"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D07-003",
+    "domain": 7,
+    "subdomain": "APS Treatment",
+    "difficulty": 2,
+    "type": "management",
+    "tags": ["RPL", "APS", "heparin", "aspirin"],
+    "front": {
+      "stem": "A 32-year-old G4P0 with 3 consecutive first-trimester losses has elevated lupus anticoagulant and anticardiolipin IgG on two occasions 12 weeks apart.",
+      "question": "What is the recommended treatment and expected outcome?"
+    },
+    "back": {
+      "answer": "Low-dose aspirin (81 mg daily) + unfractionated heparin (5,000-10,000 U SC BID), started at positive pregnancy test. Expected outcome: 74.3% live birth rate.",
+      "explanation": "APS is the ONLY proven treatable cause of RPL. Aspirin alone achieves only 42.9% LBR. Continue heparin through at least 34-36 weeks. Prednisone is NOT recommended for APS in RPL -- it causes gestational HTN and GDM without improving outcomes.",
+      "keyNumbers": ["74.3% LBR (aspirin + heparin)", "42.9% LBR (aspirin alone)", "Mean aPL prevalence in RPL: 15%"],
+      "pearls": ["APS = the ONLY proven treatable immunologic cause of RPL", "Prednisone causes gestational HTN + GDM without benefit", "Empiric heparin without APS diagnosis is NOT recommended"],
+      "citations": [
+        {"id": "ASRM-PCD-069", "short": "RPL Committee Opinion 2012"},
+        {"ref": "Empson et al., Cochrane Database Syst Rev 2005", "finding": "Aspirin + heparin meta-analysis for RPL with APS"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D07-004",
+    "domain": 7,
+    "subdomain": "APS Diagnosis",
+    "difficulty": 2,
+    "type": "numbers",
+    "tags": ["APS", "diagnostic criteria", "antiphospholipid"],
+    "front": {
+      "stem": "",
+      "question": "What are the International Consensus clinical criteria for APS testing in the RPL population, and what laboratory tests must be positive on how many occasions?"
+    },
+    "back": {
+      "answer": "Clinical criteria: (1) >=3 unexplained consecutive losses <10 weeks, OR (2) >=1 unexplained fetal death >10 weeks, OR (3) premature birth <34 weeks for severe preeclampsia/placental insufficiency. Laboratory: positive lupus anticoagulant, anticardiolipin (>40 GPL/MPL or >99th percentile), or anti-beta2-glycoprotein I (>99th percentile) on TWO occasions >=12 weeks apart.",
+      "explanation": "Both clinical AND laboratory criteria must be met for APS diagnosis. APS prevalence in RPL patients ranges from 8-42% (mean 15%). Testing must be confirmed on two separate occasions at least 12 weeks apart to exclude transient positivity.",
+      "keyNumbers": ["APS prevalence in RPL: 8-42% (mean 15%)", "Confirmation interval: >=12 weeks apart", "aCL threshold: >40 GPL/MPL or >99th percentile"],
+      "pearls": ["Three tests: LA + aCL IgG/IgM + anti-beta2-glycoprotein I IgG/IgM", "Non-standardized aPL panels are NOT recommended"],
+      "citations": [
+        {"id": "ASRM-PC-050", "short": "Recurrent Pregnancy Loss 2020"},
+        {"ref": "Miyakis S et al., J Thromb Haemost 2006", "finding": "International consensus APS classification criteria (Sydney)"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D07-005",
+    "domain": 7,
+    "subdomain": "Anatomic Factors",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["septate uterus", "uterine anomaly", "RPL"],
+    "front": {
+      "stem": "A 29-year-old G3P0 with 3 first-trimester losses undergoes sonohysterography showing a uterine midline defect. MRI confirms a septate uterus.",
+      "question": "What is the miscarriage rate with a septate uterus, and what is the expected live birth rate after hysteroscopic correction?"
+    },
+    "back": {
+      "answer": "Septate uterus loss rate: 44.3% -- the highest among uterine anomalies. Hysteroscopic septum resection yields 83.2% live birth rate (range 77.4-90.9%).",
+      "explanation": "The septate uterus is both the most common AND the most treatable uterine anomaly associated with RPL. Uterine anomalies are present in 12.6% of RPL patients vs. 4.3% in the general fertile population. HSG cannot reliably distinguish septate from bicornuate uteri -- 3D ultrasound or MRI is required.",
+      "keyNumbers": ["Septate uterus loss rate: 44.3%", "Post-repair LBR: 83.2%", "Bicornuate loss rate: 36.0%", "Arcuate loss rate: 25.7%", "Uterine anomaly rate in RPL: 12.6%"],
+      "pearls": ["Must distinguish septate (surgical) from bicornuate (no surgery) -- use MRI or 3D US, not HSG", "Uterine anomaly rate in general fertile population: 4.3%"],
+      "citations": [
+        {"id": "ASRM-PCD-069", "short": "RPL Committee Opinion 2012"},
+        {"id": "ASRM-PC-050", "short": "Recurrent Pregnancy Loss 2020"}
+      ],
+      "grade": "Grade C"
+    }
+  },
+  {
+    "id": "D07-006",
+    "domain": 7,
+    "subdomain": "Tests NOT Recommended",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["RPL", "NK cells", "IVIG", "ANA", "thrombophilia"],
+    "front": {
+      "stem": "A patient with RPL asks about testing for NK cells, ANA, and inherited thrombophilias, and about treatment with IVIG.",
+      "question": "Which of these tests and treatments are NOT recommended in routine RPL evaluation?"
+    },
+    "back": {
+      "answer": "ALL of them are NOT recommended routinely. Not recommended tests: ANA, circulating CD16 NK cell testing, anti-thyroid antibodies (without TSH elevation), non-standardized aPL panels, standard semen parameters, routine endometrial biopsy, infectious agent screening, routine inherited thrombophilia screening. Not recommended treatments: IVIG, paternal leukocyte immunization, prednisone for APS, empiric heparin without APS, antibiotics.",
+      "explanation": "IVIG has been evaluated in multiple trials and meta-analyses and is consistently ineffective. NK cell testing lacks standardized assays and proven treatment. Inherited thrombophilia screening may be justified ONLY with personal VTE history or first-degree relative with thrombophilia.",
+      "keyNumbers": [],
+      "pearls": ["Board trap: thrombophilia testing is NOT routine despite frequent clinical use", "Exception: thrombophilia testing may be justified with personal VTE history or first-degree relative with thrombophilia", "IVIG: expensive, potential adverse effects, no proven benefit"],
+      "citations": [
+        {"id": "ASRM-PCD-069", "short": "RPL Committee Opinion 2012"},
+        {"id": "ASRM-PC-050", "short": "Recurrent Pregnancy Loss 2020"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D07-007",
+    "domain": 7,
+    "subdomain": "Tests NOT Recommended",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["RPL", "paternal leukocyte immunization", "intralipid"],
+    "front": {
+      "stem": "A 35-year-old G5P0 with unexplained RPL is referred by another provider who recommends paternal leukocyte immunization and intralipid infusions to 'boost maternal immune tolerance.'",
+      "question": "Is this management supported by evidence? What IS the recommended approach?"
+    },
+    "back": {
+      "answer": "NO. Neither paternal leukocyte immunization nor intralipid therapy is recommended for RPL. Multiple trials show no benefit. The recommended approach for unexplained RPL is supportive care ('tender loving care'), which achieves 85% LBR in non-randomized studies vs. 36% without support.",
+      "explanation": "Unexplained RPL (up to 50% of cases) carries a favorable prognosis with supportive care alone. Empiric immunomodulatory therapies lack evidence of efficacy and may carry risks. Counseling should be offered to ALL RPL couples. Progesterone supplementation may benefit women with >=3 consecutive prior losses.",
+      "keyNumbers": ["TLC intervention LBR: 85%", "Without support: 36% (non-RCT)", "Unexplained RPL subsequent LBR: >50-60%"],
+      "pearls": ["Supportive care alone has remarkably good outcomes", "Progesterone: consider after >=3 consecutive losses (vaginal 200-400 mg daily)", "Counseling should be offered to ALL RPL couples"],
+      "citations": [
+        {"id": "ASRM-PCD-069", "short": "RPL Committee Opinion 2012"},
+        {"id": "ASRM-PC-050", "short": "Recurrent Pregnancy Loss 2020"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D07-008",
+    "domain": 7,
+    "subdomain": "Chromosomal Factors",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["balanced translocation", "RPL", "PGT-SR"],
+    "front": {
+      "stem": "A couple with RPL undergoes karyotyping. The woman is found to carry a balanced reciprocal translocation. They ask about IVF with PGT to prevent future losses.",
+      "question": "What is the live birth rate with IVF/PGT versus natural conception for translocation carriers with RPL?"
+    },
+    "back": {
+      "answer": "IVF/PGD for balanced translocation carriers: 31-35% LBR per cycle. Natural conception cumulative LBR: 55-74%. Current data are insufficient to conclude that IVF/PGT improves overall outcomes over natural conception with supportive care.",
+      "explanation": "Balanced translocations are found in only 2-5% of RPL couples. Approximately 36-39% of subsequent losses from translocation carriers will have unbalanced rearrangements. While IVF/PGT-SR can identify balanced or normal embryos, the per-cycle success rate is lower than cumulative natural conception rates.",
+      "keyNumbers": ["Balanced translocation rate in RPL: 2-5%", "IVF/PGT LBR per cycle: 31-35%", "Natural conception cumulative LBR: 55-74%", "Unbalanced rearrangement in subsequent losses: 36-39%"],
+      "pearls": ["PGT-SR may reduce miscarriage but does not clearly improve cumulative LBR", "~60% of early sporadic losses show chromosomal anomalies", "Products of conception karyotype: CMA preferred over conventional (avoids maternal cell contamination)"],
+      "citations": [
+        {"id": "ASRM-PCD-069", "short": "RPL Committee Opinion 2012"},
+        {"id": "ASRM-PC-050", "short": "Recurrent Pregnancy Loss 2020"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D07-009",
+    "domain": 7,
+    "subdomain": "PGT-A in RPL",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["PGT-A", "RPL", "cost-effectiveness"],
+    "front": {
+      "stem": "A 33-year-old G4P0 with unexplained RPL is offered IVF with PGT-A by her clinic to 'select the best embryo' and reduce miscarriage risk.",
+      "question": "Is PGT-A recommended for the RPL population? What does the data show about time to pregnancy?"
+    },
+    "back": {
+      "answer": "PGT-A is NOT recommended for RPL. Time to successful pregnancy is SHORTER with expectant management (3.0 months) vs. PGT-A (6.5 months). PGT-A is not cost-effective for RPL. PGT-A benefit increases with age but does not justify routine use in younger RPL patients.",
+      "explanation": "While PGT-A may reduce per-transfer miscarriage rates by selecting euploid embryos, the delay inherent in IVF + PGT-A processing means expectant management achieves pregnancy faster. The cost of IVF + PGT-A without demonstrated cumulative benefit makes this approach not cost-effective for RPL.",
+      "keyNumbers": ["Expectant management: 3.0 months to pregnancy", "PGT-A: 6.5 months to pregnancy", "PGT-A benefit by age: OR 1.31 at <35 to OR 3.8 at >42"],
+      "pearls": ["Board trap: PGT-A sounds logical for RPL but data do not support routine use", "Age >40: ~50% sporadic miscarriage rate from aneuploidy"],
+      "citations": [
+        {"id": "ASRM-PCD-008", "short": "Use of PGT-A Committee Opinion 2024"},
+        {"id": "ASRM-PCD-069", "short": "RPL Committee Opinion 2012"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D07-010",
+    "domain": 7,
+    "subdomain": "Hormonal Factors",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["hyperprolactinemia", "bromocriptine", "RPL"],
+    "front": {
+      "stem": "A 30-year-old G3P0 with RPL has a prolactin level of 45 ng/mL on two occasions. TSH is normal. MRI shows a 4 mm microadenoma.",
+      "question": "What is the recommended treatment and expected live birth rate?"
+    },
+    "back": {
+      "answer": "Treatment: bromocriptine (or cabergoline) for hyperprolactinemia. Expected LBR: 85.7% with treatment vs. 52.4% untreated (N=64).",
+      "explanation": "Hyperprolactinemia causes luteal phase deficiency through disruption of GnRH pulsatility, leading to inadequate progesterone support in early pregnancy. Treatment with dopamine agonists normalizes prolactin and restores normal luteal function. This is one of the more effectively treatable endocrine causes of RPL.",
+      "keyNumbers": ["Bromocriptine LBR: 85.7%", "Untreated LBR: 52.4%", "Normal prolactin: <15-20 ng/mL", "Mild hyperprolactinemia: 20-40 ng/mL"],
+      "pearls": ["Well-controlled diabetes is NOT a risk factor for RPL; uncontrolled diabetes IS", "RPL TSH target: <2.5 mIU/L (lower than general population SCH threshold of 4.12)"],
+      "citations": [
+        {"id": "ASRM-PCD-069", "short": "RPL Committee Opinion 2012"},
+        {"id": "ASRM-PC-050", "short": "Recurrent Pregnancy Loss 2020"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D07-011",
+    "domain": 7,
+    "subdomain": "Prognosis",
+    "difficulty": 1,
+    "type": "numbers",
+    "tags": ["RPL", "prognosis", "subsequent LBR"],
+    "front": {
+      "stem": "",
+      "question": "What is the subsequent live birth rate based on the number of prior pregnancy losses?"
+    },
+    "back": {
+      "answer": "2 prior losses: 65-75% LBR. 3 prior losses: 55-65%. 4 prior losses: 50-60%. 5+ prior losses: 45-55%.",
+      "explanation": "Even with multiple prior losses, the prognosis for subsequent pregnancy remains favorable, especially with unexplained RPL. This is a critical counseling point and a board favorite: the examiner wants to see that you would provide reassurance rather than pursuing unproven treatments.",
+      "keyNumbers": ["2 losses: 65-75% LBR", "3 losses: 55-65%", "4 losses: 50-60%", "5+ losses: 45-55%"],
+      "pearls": ["Unexplained RPL prognosis: >50-60% subsequent LBR with supportive care alone", "Board favorite: the best answer for unexplained RPL is reassurance and support"],
+      "citations": [
+        {"id": "ASRM-PC-050", "short": "Recurrent Pregnancy Loss 2020"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D07-012",
+    "domain": 7,
+    "subdomain": "Progesterone",
+    "difficulty": 2,
+    "type": "management",
+    "tags": ["progesterone", "RPL", "luteal support"],
+    "front": {
+      "stem": "A 34-year-old G5P0 with 4 consecutive first-trimester losses has completed a full RPL evaluation that is entirely normal.",
+      "question": "Should empiric progesterone supplementation be offered? What is the evidence?"
+    },
+    "back": {
+      "answer": "Yes. Empiric progesterone supplementation should be considered for women with >=3 consecutive prior losses (vaginal progesterone 200-400 mg daily). The PROMISE trial and subsequent data suggest a modest benefit in this specific subgroup.",
+      "explanation": "Progesterone support is one of the few empiric interventions with any evidence of benefit in unexplained RPL, specifically in women with three or more consecutive losses. It is not recommended for women with only two losses. The mechanism relates to adequate luteal support and endometrial receptivity.",
+      "keyNumbers": ["Progesterone dose: 200-400 mg vaginal daily", "Threshold: >=3 consecutive losses"],
+      "pearls": ["PROMISE trial (Coomarasamy et al., NEJM 2015) provides the evidence base", "Not recommended for 2 losses only -- threshold is 3+"],
+      "citations": [
+        {"id": "ASRM-PC-050", "short": "Recurrent Pregnancy Loss 2020"},
+        {"ref": "Coomarasamy A et al., NEJM 2015", "finding": "PROMISE trial: progesterone in RPL"}
+      ],
+      "grade": "Grade C"
+    }
+  },
+  {
+    "id": "D07-013",
+    "domain": 7,
+    "subdomain": "Prednisone NOT Recommended",
+    "difficulty": 1,
+    "type": "not_recommended",
+    "tags": ["prednisone", "APS", "RPL", "gestational HTN"],
+    "front": {
+      "stem": "A colleague prescribes prednisone to a patient with antiphospholipid syndrome and RPL.",
+      "question": "Is prednisone recommended for APS-associated RPL? What are the risks?"
+    },
+    "back": {
+      "answer": "NO. Prednisone is NOT recommended for APS-associated RPL. It causes gestational hypertension and gestational diabetes mellitus without improving live birth rates. The recommended treatment is low-dose aspirin + heparin.",
+      "explanation": "This is a direct board question. Prednisone was historically used for APS but was shown to cause significant maternal morbidity (gestational HTN, GDM) without improving pregnancy outcomes. Aspirin + heparin is the evidence-based standard.",
+      "keyNumbers": ["Aspirin + heparin LBR: 74.3%", "Aspirin alone: 42.9%"],
+      "pearls": ["Prednisone harms (gestational HTN + GDM) outweigh any potential benefit in RPL", "This is one of the most commonly tested 'NOT recommended' points in RPL"],
+      "citations": [
+        {"id": "ASRM-PCD-069", "short": "RPL Committee Opinion 2012"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D07-014",
+    "domain": 7,
+    "subdomain": "Thrombophilia",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["thrombophilia", "Factor V Leiden", "RPL", "screening"],
+    "front": {
+      "stem": "A 31-year-old G3P0 with RPL has no personal or family history of venous thromboembolism. Her provider orders a full thrombophilia panel (Factor V Leiden, prothrombin gene mutation, protein C, protein S, antithrombin III).",
+      "question": "Is this testing recommended? Under what specific circumstances might thrombophilia testing be justified?"
+    },
+    "back": {
+      "answer": "NO. Routine inherited thrombophilia screening is NOT recommended for RPL evaluation. Testing may be justified ONLY with (1) personal history of VTE, or (2) first-degree relative with documented thrombophilia.",
+      "explanation": "Despite theoretical mechanisms linking thrombophilia to placental insufficiency, there is no proven benefit of treating inherited thrombophilias in the RPL population. The high rate of false positives and lack of effective treatment make routine screening wasteful and potentially harmful through unnecessary anticoagulation.",
+      "keyNumbers": [],
+      "pearls": ["Board trap: thrombophilia testing is one of the most commonly over-ordered tests in RPL", "Empiric heparin without APS diagnosis is NOT recommended", "APS is the only immunologic condition with proven treatment benefit in RPL"],
+      "citations": [
+        {"id": "ASRM-PCD-069", "short": "RPL Committee Opinion 2012"},
+        {"id": "ASRM-PC-050", "short": "Recurrent Pregnancy Loss 2020"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D07-015",
+    "domain": 7,
+    "subdomain": "Embryonic Aneuploidy",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["aneuploidy", "sporadic loss", "age", "RPL"],
+    "front": {
+      "stem": "A 42-year-old G6P1 (1 live birth at age 34, followed by 4 consecutive first-trimester losses) undergoes evaluation for RPL. Products of conception from her most recent loss show trisomy 16.",
+      "question": "What percentage of early sporadic losses show chromosomal anomalies, and what is the expected miscarriage rate at age >40?"
+    },
+    "back": {
+      "answer": "Approximately 60% of early sporadic losses show chromosomal anomalies. Miscarriage rate at age >40: approximately 50%.",
+      "explanation": "Advanced maternal age dramatically increases aneuploidy risk, which is the most common cause of sporadic first-trimester loss. However, aneuploidy is LESS common in true RPL than in sporadic losses, which is an important distinction. Products of conception karyotyping is useful for counseling -- chromosomal microarray (CMA) is preferred over conventional karyotype to avoid maternal cell contamination.",
+      "keyNumbers": ["~60% of early sporadic losses show chromosomal anomalies", "Miscarriage rate age >40: ~50%", "PGT-A OR by age: 1.31 at <35, 3.8 at >42"],
+      "pearls": ["Aneuploidy is more common in SPORADIC loss than in RPL", "CMA preferred over conventional karyotype for POC (avoids maternal cell contamination)"],
+      "citations": [
+        {"id": "ASRM-PCD-069", "short": "RPL Committee Opinion 2012"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D07-016",
+    "domain": 7,
+    "subdomain": "Infections NOT Recommended",
+    "difficulty": 1,
+    "type": "not_recommended",
+    "tags": ["RPL", "infections", "screening"],
+    "front": {
+      "stem": "A patient with RPL is screened for TORCH infections including Ureaplasma, Mycoplasma, Chlamydia, Listeria, Toxoplasma, rubella, CMV, and HSV.",
+      "question": "Is infectious agent screening recommended in the RPL workup? What about treatment with antibiotics?"
+    },
+    "back": {
+      "answer": "NO. Routine infectious agent screening is NOT recommended in the RPL workup. Antibiotics for RPL are also NOT recommended. There is no established causal link between chronic endometrial infection and recurrent early pregnancy loss.",
+      "explanation": "While acute infections can cause isolated pregnancy loss, there is no evidence that chronic infection or specific pathogens cause recurrent pregnancy loss. Screening for these agents does not change management and adds unnecessary cost and patient anxiety.",
+      "keyNumbers": [],
+      "pearls": ["Acute infection may cause a single loss but is not a recognized cause of RPL", "Full list of agents NOT to screen: Ureaplasma, Mycoplasma, Chlamydia, Listeria, Toxoplasma, rubella, CMV, HSV"],
+      "citations": [
+        {"id": "ASRM-PCD-069", "short": "RPL Committee Opinion 2012"},
+        {"id": "ASRM-PC-050", "short": "Recurrent Pregnancy Loss 2020"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D07-017",
+    "domain": 7,
+    "subdomain": "TSH in RPL",
+    "difficulty": 2,
+    "type": "numbers",
+    "tags": ["TSH", "thyroid", "RPL", "paradigm shift"],
+    "front": {
+      "stem": "A woman with RPL has a TSH of 3.2 mIU/L. Her RPL clinic treats her with levothyroxine to lower the TSH below 2.5 mIU/L.",
+      "question": "What is the RPL TSH cutoff, and how does the 2024 ASRM SCH guideline change the approach?"
+    },
+    "back": {
+      "answer": "Traditional RPL TSH cutoff: <2.5 mIU/L. However, the 2024 ASRM SCH guideline (PCD-014) represents a paradigm shift: SCH (TSH between 2.5-4.0 mIU/L) is NOT associated with increased miscarriage risk. The evidence-based upper limit is 4.12 mIU/L. Levothyroxine treatment for SCH has NOT been proven to reduce pregnancy loss.",
+      "explanation": "This is a major paradigm shift. The traditional 2.5 mIU/L cutoff was based on low-quality observational data and one trial with data integrity concerns (Abdel Rahman 2011, excluded by Cochrane). Three high-quality RCTs show no neurodevelopmental benefit of treatment. Targeting TSH <2.5 has caused significant treatment delays.",
+      "keyNumbers": ["Traditional RPL TSH cutoff: <2.5 mIU/L", "2024 guideline upper limit: 4.12 mIU/L", "First trimester adjustment: subtract 0.5 mIU/L"],
+      "pearls": ["Paradigm shift: SCH treatment for fertility/pregnancy outcomes is NOT supported", "Abdel Rahman study was excluded for data integrity concerns", "TAI meta-analysis: OR 3.73 for miscarriage, BUT populations were heterogeneous"],
+      "citations": [
+        {"id": "ASRM-PCD-014", "short": "Subclinical Hypothyroidism Guideline 2024"},
+        {"id": "ASRM-PCD-069", "short": "RPL Committee Opinion 2012"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D07-018",
+    "domain": 7,
+    "subdomain": "Male Factor in RPL",
+    "difficulty": 2,
+    "type": "management",
+    "tags": ["RPL", "male factor", "sperm DNA fragmentation", "karyotype"],
+    "front": {
+      "stem": "A couple with 3 consecutive first-trimester losses has normal female workup. The male partner has normal semen parameters.",
+      "question": "What male evaluation is specifically indicated for RPL, and why are standard semen parameters insufficient?"
+    },
+    "back": {
+      "answer": "Male evaluation for RPL: karyotype + sperm DNA fragmentation analysis. Standard semen parameters (concentration, motility, morphology) are NOT predictive of RPL and should not be relied upon for this purpose.",
+      "explanation": "Balanced translocations in the male partner can cause recurrent unbalanced embryos. Sperm DNA fragmentation reflects sperm chromatin integrity, which is associated with implantation failure and early pregnancy loss even when standard parameters are normal. This is the one indication where DNA fragmentation testing is recommended.",
+      "keyNumbers": ["Balanced translocation rate: 2-5% of RPL couples"],
+      "pearls": ["DNA fragmentation testing: NOT recommended for routine male infertility, but IS recommended for RPL", "Standard semen parameters are NOT predictive of RPL outcomes"],
+      "citations": [
+        {"id": "ASRM-PCD-045", "short": "AUA/ASRM Male Infertility Part I 2021"},
+        {"id": "ASRM-PCD-069", "short": "RPL Committee Opinion 2012"}
+      ],
+      "grade": "Expert Opinion"
+    }
+  },
+  {
+    "id": "D07-019",
+    "domain": 7,
+    "subdomain": "Uterine Anomalies",
+    "difficulty": 2,
+    "type": "differential",
+    "tags": ["uterine anomalies", "RPL", "septate", "bicornuate"],
+    "front": {
+      "stem": "HSG in a woman with RPL shows a fundal filling defect creating two separate cavities.",
+      "question": "What are the two diagnoses that must be differentiated, and why is this distinction critical?"
+    },
+    "back": {
+      "answer": "Septate uterus vs. bicornuate uterus. This distinction is critical because septate uterus is treated surgically (hysteroscopic septum resection, 83.2% LBR) while bicornuate uterus has a lower loss rate (36.0%) and metroplasty is not routinely recommended.",
+      "explanation": "HSG CANNOT reliably differentiate septate from bicornuate uteri because it only images the cavity, not the external fundal contour. 3D ultrasound or MRI is required to see the fundal contour: septate has a flat/convex external contour with an internal septum, while bicornuate has an indented external fundal contour.",
+      "keyNumbers": ["Septate loss rate: 44.3%", "Bicornuate loss rate: 36.0%", "Arcuate loss rate: 25.7%", "Post-septum resection LBR: 83.2%"],
+      "pearls": ["Board trap: HSG shows the cavity but cannot determine external fundal contour", "3D US or MRI is required for definitive classification"],
+      "citations": [
+        {"id": "ASRM-PCD-069", "short": "RPL Committee Opinion 2012"}
+      ],
+      "grade": "Grade C"
+    }
+  },
+  {
+    "id": "D07-020",
+    "domain": 7,
+    "subdomain": "Supportive Care",
+    "difficulty": 1,
+    "type": "management",
+    "tags": ["RPL", "tender loving care", "supportive care", "unexplained"],
+    "front": {
+      "stem": "A 28-year-old G3P0 with unexplained RPL (complete workup is negative) is distraught and asks 'What can we DO?'",
+      "question": "What is the evidence for supportive care ('tender loving care') in unexplained RPL, and what should be offered?"
+    },
+    "back": {
+      "answer": "Supportive care (TLC) alone: 85% LBR vs. 36% without support in non-randomized studies. Counseling should be offered to ALL RPL couples. Overall, unexplained RPL has a favorable prognosis of >50-60% subsequent LBR.",
+      "explanation": "The dramatic difference between supported and unsupported patients (85% vs. 36%) highlights the importance of psychological support, close monitoring, and early pregnancy ultrasound in the RPL population. The reassurance that most RPL patients will eventually have a successful pregnancy is itself therapeutic.",
+      "keyNumbers": ["TLC LBR: 85%", "Without support: 36%", "Unexplained RPL subsequent LBR: >50-60%"],
+      "pearls": ["This is a board favorite: the best answer for unexplained RPL is supportive care, NOT empiric treatments", "Close monitoring in early pregnancy provides both clinical and psychological benefit"],
+      "citations": [
+        {"id": "ASRM-PCD-069", "short": "RPL Committee Opinion 2012"},
+        {"id": "ASRM-PC-050", "short": "Recurrent Pregnancy Loss 2020"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D07-021",
+    "domain": 7,
+    "subdomain": "Endometrial Biopsy",
+    "difficulty": 1,
+    "type": "not_recommended",
+    "tags": ["endometrial biopsy", "RPL", "luteal phase"],
+    "front": {
+      "stem": "A provider orders a mid-luteal endometrial biopsy to evaluate for 'luteal phase defect' in a patient with RPL.",
+      "question": "Is endometrial biopsy recommended in the RPL workup?"
+    },
+    "back": {
+      "answer": "NO. Routine endometrial biopsy is NOT recommended for RPL evaluation. A landmark multicenter RCT of 847 women showed 49% mid-luteal and 35% late luteal biopsies were 'out of phase' with NO difference between fertile and infertile women.",
+      "explanation": "Endometrial biopsy for luteal phase dating has been definitively shown to be non-diagnostic for RPL or infertility. The high rate of out-of-phase biopsies in fertile controls demonstrates that this test cannot distinguish pathology from normal variation.",
+      "keyNumbers": ["49% mid-luteal biopsies out of phase", "35% late luteal biopsies out of phase", "NO difference fertile vs. infertile"],
+      "pearls": ["This test is also NOT recommended for routine infertility evaluation", "Serum progesterone >3 ng/mL confirms ovulation but CANNOT assess luteal quality"],
+      "citations": [
+        {"id": "ASRM-PCD-069", "short": "RPL Committee Opinion 2012"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D07-022",
+    "domain": 7,
+    "subdomain": "Obesity and RPL",
+    "difficulty": 2,
+    "type": "numbers",
+    "tags": ["obesity", "RPL", "BMI", "miscarriage"],
+    "front": {
+      "stem": "",
+      "question": "What is the relationship between obesity and recurrent pregnancy loss, including specific OR values?"
+    },
+    "back": {
+      "answer": "Miscarriage OR (obese): 1.31. Recurrent miscarriage OR (obese): 1.75. Euploid miscarriage rate (BMI >40): 46-58%.",
+      "explanation": "Obesity increases both the overall miscarriage risk and the recurrent miscarriage risk, even for chromosomally normal (euploid) pregnancies. The mechanism involves chronic inflammation, altered endometrial receptivity, and metabolic dysfunction. This is an important paradigm concept: euploid miscarriage in the morbidly obese suggests that aneuploidy is not the only mechanism.",
+      "keyNumbers": ["Miscarriage OR (obese): 1.31", "Recurrent miscarriage OR (obese): 1.75", "Euploid miscarriage (BMI >40): 46-58%"],
+      "pearls": ["Male obesity infertility OR: 1.66 (also affects male partner)", "Post-bariatric PCOS prevalence drops from 46% to 7%", "Weight counseling is part of RPL management"],
+      "citations": [
+        {"ref": "ASRM-PCD-032", "finding": "Obesity and Reproduction 2021"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D08-001",
+    "domain": 8,
+    "subdomain": "PGT-A Evidence",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["PGT-A", "STAR trial", "RCT", "evidence"],
+    "front": {
+      "stem": "A 37-year-old woman undergoing IVF asks whether she should add PGT-A testing. Her provider cites the STAR trial as supporting PGT-A.",
+      "question": "What did the STAR trial actually show on intention-to-treat analysis, and what is the current ASRM recommendation on routine PGT-A?"
+    },
+    "back": {
+      "answer": "STAR Trial (2019, n=661, age 25-40): NO ITT benefit -- 41.8% vs. 43.5% ongoing pregnancy rate. Post hoc analysis showed benefit in the 35-40 age group only (51% vs. 37% per transfer). ASRM recommendation: 'The routine use of blastocyst biopsy with aneuploidy testing in all infertile patients undergoing IVF treatment cannot be recommended.'",
+      "explanation": "The STAR trial is the largest multicenter RCT of PGT-A. The ITT analysis found no benefit. The China RCT (2021, n=1,212, age 20-37) confirmed that conventional IVF was NONINFERIOR (LBR 77.2% PGT-A vs. 81.8% conventional). PGT-A improves per-transfer rates but not cumulative rates.",
+      "keyNumbers": ["STAR ITT: 41.8% vs. 43.5% (no benefit)", "STAR 35-40 subgroup: 51% vs. 37% per transfer", "China RCT: 77.2% vs. 81.8% (conventional noninferior)"],
+      "pearls": ["Key distinction: per-transfer improvement vs. per-cycle/cumulative outcome (no improvement)", "NNT for women >37: 21 cycles (35 embryo transfers) for one additional live birth"],
+      "citations": [
+        {"id": "ASRM-PCD-008", "short": "Use of PGT-A Committee Opinion 2024"},
+        {"ref": "Munne et al., Fertil Steril 2019 (STAR Trial)", "finding": "No ITT benefit of PGT-A"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D08-002",
+    "domain": 8,
+    "subdomain": "PGT-A SART Data",
+    "difficulty": 2,
+    "type": "numbers",
+    "tags": ["PGT-A", "SART", "age-stratified", "implantation"],
+    "front": {
+      "stem": "",
+      "question": "Provide the SART age-stratified implantation and miscarriage rates WITH vs. WITHOUT PGT-A for the <35, 38-40, and 43+ age groups."
+    },
+    "back": {
+      "answer": "<35: Implantation 62.7% WITH vs. 54% WITHOUT; Miscarriage 11.2% vs. 15.4%. 38-40: Implantation 59.5% vs. 30.0%; Miscarriage 13.6% vs. 27.7%. 43+: Implantation 53.7% vs. 7.4%; Miscarriage 18.3% vs. 51.5%.",
+      "explanation": "PGT-A narrows the gap in implantation rates across age groups by selecting euploid embryos. The benefit on per-transfer outcomes is most dramatic at 43+ (53.7% vs. 7.4% implantation). However, this reflects fewer euploid embryos available at advanced age. PGT-A adoption in the US increased from 14% (2014) to 44% (2019).",
+      "keyNumbers": ["<35: 62.7% vs. 54% implantation", "38-40: 59.5% vs. 30.0%", "43+: 53.7% vs. 7.4%", "PGT-A adoption: 14% (2014) to 44% (2019)"],
+      "pearls": ["Per-transfer benefit is dramatic at advanced age, but fewer embryos available", "Miscarriage reduction is most significant at 41+"],
+      "citations": [
+        {"id": "ASRM-PCD-008", "short": "Use of PGT-A Committee Opinion 2024"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D08-003",
+    "domain": 8,
+    "subdomain": "PGT-A NOT Recommended",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["PGT-A", "donor oocytes", "paternal age", "male factor"],
+    "front": {
+      "stem": "A couple using donor oocytes (donor age 25) is offered PGT-A by their clinic.",
+      "question": "Is PGT-A recommended for donor oocyte cycles? List all populations where PGT-A is NOT recommended."
+    },
+    "back": {
+      "answer": "PGT-A in donor oocyte cycles is associated with REDUCED LBR (OR 0.65, 95% CI 0.53-0.80). PGT-A is NOT recommended for: (1) donor oocyte cycles, (2) advanced paternal age (no association with embryo aneuploidy), (3) male factor infertility alone, (4) RPL (not cost-effective; expectant management achieves pregnancy faster).",
+      "explanation": "Donor oocytes from young women have low aneuploidy rates, so PGT-A has a higher false-positive rate relative to true aneuploid embryos, leading to unnecessary discard of viable embryos. The OR of 0.65 means PGT-A REDUCES live birth rates in this population.",
+      "keyNumbers": ["Donor oocyte PGT-A OR: 0.65 (0.53-0.80) -- REDUCED LBR", "RPL: expectant 3.0 months vs. PGT-A 6.5 months to pregnancy"],
+      "pearls": ["Board trap: PGT-A actually HARMS donor oocyte outcomes", "Advanced paternal age: increases de novo mutations but NOT embryo aneuploidy"],
+      "citations": [
+        {"id": "ASRM-PCD-008", "short": "Use of PGT-A Committee Opinion 2024"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D08-004",
+    "domain": 8,
+    "subdomain": "Biopsy Timing",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["biopsy", "Day 5", "Day 7", "trophectoderm"],
+    "front": {
+      "stem": "A patient's IVF cycle yields 8 blastocysts: 5 on Day 5, 2 on Day 6, and 1 on Day 7. All undergo PGT-A biopsy.",
+      "question": "How do outcomes differ by day of biopsy, and which embryos should be prioritized?"
+    },
+    "back": {
+      "answer": "Day 5 vs. Day 6: no significant outcome differences if euploid -- both should be prioritized equally. Day 7: reduced euploidy rate (40.5% vs. 54.7% Day 5) and significantly reduced LBR (OR 0.28-0.32). Recommendation: select Day 5/6 embryos over Day 7.",
+      "explanation": "Day 7 blastocysts have reached the blastocyst stage later, reflecting slower development. This is associated with both lower euploidy rates and poorer implantation potential even when euploid. Trophectoderm biopsy (5-10 cells) at blastocyst stage is the preferred timing, replacing Day 3 cleavage-stage biopsy.",
+      "keyNumbers": ["Day 7 euploidy: 40.5% vs. 54.7% Day 5", "Day 7 LBR OR: 0.28-0.32", "TE biopsy removes 5-10 cells (<5% of cell mass)"],
+      "pearls": ["Day 3 blastomere biopsy is largely obsolete -- removes 12-15% of cell mass", "TE biopsy samples placental lineage, not inner cell mass"],
+      "citations": [
+        {"id": "ASRM-PCD-008", "short": "Use of PGT-A Committee Opinion 2024"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D08-005",
+    "domain": 8,
+    "subdomain": "Mosaicism",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["mosaicism", "mosaic embryo transfer", "counseling"],
+    "front": {
+      "stem": "A 39-year-old woman's PGT-A results show 2 aneuploid embryos, 1 euploid, and 2 mosaic embryos (one low-level monosomy 8, one high-level trisomy 21). The euploid embryo fails to implant on transfer.",
+      "question": "Which mosaic embryo should be prioritized for transfer, and what prenatal testing should be offered?"
+    },
+    "back": {
+      "answer": "Prioritize the low-level mosaic monosomy 8 (non-viable trisomy chromosome, lower level mosaicism). The high-level trisomy 21 mosaic carries higher risk (viable aneuploidy). Offer amniocentesis (>=16 weeks) -- NOT cfDNA/NIPT, which analyzes placental DNA and is not designed to detect mosaicism.",
+      "explanation": "Transfer priority: (1) low-level mosaic, single chromosome, non-viable trisomy, (2) low-level mosaic, viable trisomy (13,18,21) or monosomy X, (3) high-level mosaic, (4) complex mosaic. Fetal aneuploidy after mosaic transfer: <1% of 2,759 embryos transferred. However, SAB rate is >2x euploid.",
+      "keyNumbers": ["Fetal aneuploidy after MET: <1% of 2,759", "MET SAB rate: >2x euploid", "Mosaic result rate: 2% to >20% by laboratory", "First live births from mosaic embryos: 2015"],
+      "pearls": ["cfDNA/NIPT analyzes PLACENTAL DNA -- false negatives possible for mosaicism", "Amniocentesis: direct FETAL cell analysis (major advantage)", "Imprinted chromosomes with UPD concern: 6, 7, 11, 14, 15, 20"],
+      "citations": [
+        {"id": "ASRM-PCD-019", "short": "Clinical Management of Mosaic PGT-A 2023"},
+        {"id": "ASRM-PC-018", "short": "Mosaic Results Management 2023"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D08-006",
+    "domain": 8,
+    "subdomain": "Mosaicism",
+    "difficulty": 2,
+    "type": "algorithm",
+    "tags": ["mosaicism", "transfer priority", "viable aneuploidy"],
+    "front": {
+      "stem": "",
+      "question": "Provide the mosaic embryo transfer priority algorithm when no euploid embryos are available."
+    },
+    "back": {
+      "answer": "Priority order: (1) Low-level mosaic, single chromosome, non-viable trisomy. (2) Low-level mosaic, single chromosome, viable trisomy (13, 18, 21) or monosomy X. (3) High-level mosaic, single chromosome. (4) Complex mosaic (multiple chromosomes). >=3 mosaic chromosomes reduces pregnancy potential.",
+      "explanation": "Segmental mosaicism is more likely a false positive and has higher pregnancy rates than whole chromosome mosaicism. Mosaicism <50% did NOT impact early embryonic development in a prospective non-selection study. Self-correction mechanisms include apoptosis of aneuploid cells and preferential allocation to trophectoderm.",
+      "keyNumbers": ["Low-level mosaic: 20-40% aneuploid cells", "High-level mosaic: 40-80%", "Euploid threshold: <20% aneuploidy", "Aneuploid threshold: >80%"],
+      "pearls": ["Clinics MUST have written policy on mosaic result management", "Segmental mosaicism: more likely false-positive, higher pregnancy rates", "No universally applicable method to rank mosaic embryos exists"],
+      "citations": [
+        {"id": "ASRM-PCD-019", "short": "Clinical Management of Mosaic PGT-A 2023"},
+        {"id": "ASRM-PC-018", "short": "Mosaic Results Management 2023"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D08-007",
+    "domain": 8,
+    "subdomain": "Mosaicism Biology",
+    "difficulty": 3,
+    "type": "recall",
+    "tags": ["mosaicism", "self-correction", "UPD", "imprinting"],
+    "front": {
+      "stem": "",
+      "question": "List the mechanisms of embryo 'self-correction' in mosaicism, and identify the chromosomes of concern for uniparental disomy (UPD) after mosaic embryo transfer."
+    },
+    "back": {
+      "answer": "Self-correction mechanisms: (1) apoptosis of aneuploid cells, (2) preferential allocation of aneuploid cells to trophectoderm rather than inner cell mass, (3) mitotic correction (trisomy rescue or monosomy rescue). UPD-concern chromosomes: 6, 7, 11, 14, 15, 20.",
+      "explanation": "These imprinted chromosomes carry parent-of-origin specific gene expression. If trisomy rescue leads to UPD (both copies from one parent), imprinted gene expression is disrupted. However, the largest MET UPD dataset (38 infants) showed all confirmed biparental inheritance -- no UPD detected.",
+      "keyNumbers": ["Imprinted chromosomes: 6, 7, 11, 14, 15, 20", "Largest MET UPD dataset: 38 infants, all biparental (no UPD)"],
+      "pearls": ["Confined placental mosaicism (CPM): mosaicism limited to placental tissue, not fetus", "Trophectoderm biopsy limitation: 5-10 cells may not represent the entire embryo"],
+      "citations": [
+        {"id": "ASRM-PC-018", "short": "Mosaic Results Management 2023"},
+        {"id": "ASRM-PCD-019", "short": "Clinical Management of Mosaic PGT-A 2023"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D08-008",
+    "domain": 8,
+    "subdomain": "eSET with PGT-A",
+    "difficulty": 1,
+    "type": "numbers",
+    "tags": ["eSET", "DET", "euploid", "multiple pregnancy"],
+    "front": {
+      "stem": "",
+      "question": "Compare live birth rate and multiple pregnancy rate for elective single embryo transfer (eSET) vs. double embryo transfer (DET) with euploid embryos."
+    },
+    "back": {
+      "answer": "eSET euploid: 56% LBR, 0% multiple pregnancy rate. DET euploid: 57% LBR, 65% multiple pregnancy rate. DET untested: 45% multiple pregnancy rate.",
+      "explanation": "The near-identical LBR (56% vs. 57%) with dramatically different multiple pregnancy rates (0% vs. 65%) provides the strongest argument for eSET when a euploid embryo is available. This eliminates the iatrogenic risk of multiple gestation while maintaining equivalent singleton success.",
+      "keyNumbers": ["eSET euploid LBR: 56%", "DET euploid LBR: 57%", "eSET multiple rate: 0%", "DET euploid multiple rate: 65%"],
+      "pearls": ["eSET with euploid embryo is the strongest application of PGT-A", "Multiple pregnancy is the single greatest complication of ART"],
+      "citations": [
+        {"id": "ASRM-PCD-008", "short": "Use of PGT-A Committee Opinion 2024"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D08-009",
+    "domain": 8,
+    "subdomain": "Testing Platforms",
+    "difficulty": 1,
+    "type": "recall",
+    "tags": ["NGS", "FISH", "SNP array", "testing platforms"],
+    "front": {
+      "stem": "",
+      "question": "What is the current primary platform for PGT-A, and why is FISH obsolete? What unique advantage does SNP microarray have?"
+    },
+    "back": {
+      "answer": "NGS (next-generation sequencing) is the current primary platform. FISH is obsolete because it only screens 5-10 chromosomes (not all 24). SNP microarray uniquely detects sperm vs. egg origin of aneuploidy and triploidy/tetraploidy.",
+      "explanation": "NGS provides high throughput, detects mosaicism and segmental aneuploidies, with an error rate of 0-2.43%. SNP microarray positive predictive value: 96%. The Mastenbroek 2007 landmark RCT showed FISH-based PGS actually REDUCED LBR, prompting the shift to 24-chromosome platforms.",
+      "keyNumbers": ["NGS error rate: 0-2.43%", "SNP array PPV: 96%", "FISH: limited to 5-10 chromosomes", "Inconclusive results: 0.86-3.8% of biopsies"],
+      "pearls": ["Mastenbroek 2007 showed FISH-based PGS REDUCED LBR -- this killed first-generation PGT-A", "Technology evolution: FISH --> aCGH --> SNP array --> NGS"],
+      "citations": [
+        {"id": "ASRM-PCD-008", "short": "Use of PGT-A Committee Opinion 2024"},
+        {"ref": "Mastenbroek et al., NEJM 2007", "finding": "FISH-based PGS reduced LBR"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D08-010",
+    "domain": 8,
+    "subdomain": "PGT-M Categories",
+    "difficulty": 2,
+    "type": "recall",
+    "tags": ["PGT-M", "categories", "indications"],
+    "front": {
+      "stem": "",
+      "question": "Describe the four-category indication system for PGT-M and give examples for each."
+    },
+    "back": {
+      "answer": "Category 1 (childhood lethal/severe): Tay-Sachs, sickle cell disease, SMA, CF -- most accepted. Category 2 (serious adult-onset): BRCA1/2, Huntington, HCM -- accounts for ~25% of US PGT-M cycles. Category 3 (mild/limited risk): APOE-e4, Factor V Leiden, 5T allele, VUS, de novo variants. Category 4 (NOT recommended): AR carrier status without manifestations, pseudodeficiency alleles, somatic-only variants.",
+      "explanation": "The category system helps clinicians and patients navigate the ethical complexity of PGT-M. Category 1 has the broadest consensus. Category 2 is ethically permissible -- treatability does not eliminate the permissibility of avoidance. Category 3 requires careful counseling. Category 4 represents misapplication of PGT-M.",
+      "keyNumbers": ["Category 2 = ~25% of US PGT-M cycles"],
+      "pearls": ["VUS (variants of uncertain significance) are generally NOT appropriate for PGT-M", "Patient autonomy is paramount in defining what conditions justify PGT-M"],
+      "citations": [
+        {"id": "ASRM-PCD-022", "short": "PGT-M Indications and Management 2023"},
+        {"id": "ASRM-EC-039", "short": "PGT-M for Adult-Onset Conditions 2018"}
+      ],
+      "grade": "Grade B / Grade C"
+    }
+  },
+  {
+    "id": "D08-011",
+    "domain": 8,
+    "subdomain": "PGT-M Technical",
+    "difficulty": 2,
+    "type": "management",
+    "tags": ["PGT-M", "linkage analysis", "allele dropout"],
+    "front": {
+      "stem": "A couple where both partners carry sickle cell trait (HbAS) wants PGT-M to avoid a child with sickle cell disease.",
+      "question": "What is the gold standard PGT-M method, and why is direct mutation detection alone insufficient?"
+    },
+    "back": {
+      "answer": "Gold standard: combined direct mutation detection + linkage analysis using polymorphic markers (STRs/SNPs) flanking the gene. Direct detection alone is insufficient because allele dropout (ADO) -- where one allele fails to amplify -- can cause misdiagnosis. Combined approach reduces ADO risk to <1%.",
+      "explanation": "ADO rate is approximately 5-10% with single-cell analysis. Linkage markers flanking the gene confirm which parental haplotype each embryo inherited, serving as an internal control. Test development takes 4-8 weeks and requires DNA from both partners plus ideally one additional informative family member.",
+      "keyNumbers": ["ADO rate: ~5-10% (single cell)", "Combined direct + linkage misdiagnosis rate: <1-2%", "Test development time: 4-8 weeks"],
+      "pearls": ["50% of PGT-M unaffected embryos were aneuploid when concurrent PGT-A performed (mean age 32.4)", "Trophectoderm biopsy preferred: more DNA, lower ADO than Day 3", "ICSI typically recommended for PGT-M to minimize contamination"],
+      "citations": [
+        {"id": "ASRM-PCD-022", "short": "PGT-M Indications and Management 2023"},
+        {"id": "ASRM-PC-020", "short": "PGT-M Committee Opinion 2023"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D08-012",
+    "domain": 8,
+    "subdomain": "Nondisclosure Testing",
+    "difficulty": 3,
+    "type": "clinical_vignette",
+    "tags": ["Huntington", "nondisclosure", "exclusion testing"],
+    "front": {
+      "stem": "A 28-year-old woman whose father has Huntington disease wants to undergo PGT-M but explicitly does NOT want to know her own carrier status. Her father has confirmed CAG expansion.",
+      "question": "What testing strategy can be offered, and what is the critical counseling point about cycle outcomes?"
+    },
+    "back": {
+      "answer": "Offer exclusion-based testing: embryos are excluded based on the 50% risk haplotype (grandpaternal chromosome) without determining the at-risk parent's own status. Critical counseling: patients should NOT learn ANY cycle outcome details (oocyte count, zygote count, embryos available) to prevent statistical inference about their own status.",
+      "explanation": "Two approaches exist: (1) direct nondisclosure -- lab determines status but does not disclose to patient, (2) exclusion-based -- no party determines status, embryos excluded based on haplotype. Exclusion testing discards 50% of embryos (including potentially unaffected ones), which is a significant consideration.",
+      "keyNumbers": ["50% of embryos excluded regardless (includes potentially unaffected)", "Huntington penetrance: ~100%"],
+      "pearls": ["If patient learns 8 oocytes were retrieved and 0 embryos are transferable, they can infer their status", "Exclusion testing works through linkage to grandparental haplotype", "Anticipation: HD may present earlier in successive generations"],
+      "citations": [
+        {"id": "ASRM-PCD-022", "short": "PGT-M Indications and Management 2023"},
+        {"id": "ASRM-EC-039", "short": "PGT-M for Adult-Onset Conditions 2018"}
+      ],
+      "grade": "Grade C"
+    }
+  },
+  {
+    "id": "D08-013",
+    "domain": 8,
+    "subdomain": "HLA Matching",
+    "difficulty": 2,
+    "type": "numbers",
+    "tags": ["HLA matching", "savior sibling", "PGT-M"],
+    "front": {
+      "stem": "A couple has a child with beta-thalassemia major who needs a hematopoietic stem cell transplant. They want IVF with PGT-M for thalassemia AND HLA matching.",
+      "question": "What is the probability per embryo of being both unaffected AND HLA-matched?"
+    },
+    "back": {
+      "answer": "Each embryo has a 25% chance of being an HLA match for a full sibling. Combined with 75% chance of being unaffected (autosomal recessive), the probability is approximately 18-25% per embryo of being both unaffected and HLA-matched.",
+      "explanation": "This low per-embryo probability significantly reduces available embryos, often requiring multiple IVF cycles. Common conditions for HLA + PGT-M: beta-thalassemia, sickle cell disease, Fanconi anemia, Diamond-Blackfan anemia. Ethical considerations include the welfare of the future child, who should be valued as an individual.",
+      "keyNumbers": ["HLA match probability per embryo: 25% (full sibling)", "Combined unaffected + HLA match: ~18-25%"],
+      "pearls": ["Multiple IVF cycles often required due to low per-embryo probability", "Child must be valued as an individual, not solely as a donor", "PGT-M + HLA typing was pioneered by Verlinsky et al."],
+      "citations": [
+        {"id": "ASRM-PCD-022", "short": "PGT-M Indications and Management 2023"},
+        {"id": "ASRM-PC-020", "short": "PGT-M Committee Opinion 2023"}
+      ],
+      "grade": "Grade C"
+    }
+  },
+  {
+    "id": "D08-014",
+    "domain": 8,
+    "subdomain": "PGT-M Adult-Onset",
+    "difficulty": 2,
+    "type": "management",
+    "tags": ["BRCA", "PGT-M", "adult-onset", "ethics"],
+    "front": {
+      "stem": "A 32-year-old BRCA1 carrier (lifetime breast cancer risk 40-87%) asks whether PGT-M is ethical for a condition that may not manifest and has screening/prophylactic options.",
+      "question": "What is the ASRM Ethics Committee position on PGT-M for BRCA, and what are the key ethical principles?"
+    },
+    "back": {
+      "answer": "PGT-M for BRCA1/2 is ethically permissible. Availability of effective treatment/screening (prophylactic mastectomy, surveillance) does NOT eliminate the ethical permissibility of PGT-M. Patient autonomy in reproductive decision-making is paramount. The decision should be left to prospective parents after thorough counseling.",
+      "explanation": "The ASRM Ethics Committee concludes PGT-M is permissible for conditions with intermediate penetrance (40-80%) because the substantial risk justifies testing. No universal penetrance threshold exists for PGT-M justification. Clinicians should not impose their own value judgments about what constitutes a sufficiently 'serious' condition.",
+      "keyNumbers": ["BRCA1/2 lifetime risk: 40-87%", "Category 2 = ~25% of US PGT-M cycles"],
+      "pearls": ["Treatability does not eliminate the permissibility of avoidance", "No consensus on minimum penetrance threshold", "Paradigm shift: BRCA PGT-M has become increasingly accepted"],
+      "citations": [
+        {"id": "ASRM-EC-039", "short": "PGT-M for Adult-Onset Conditions 2018"},
+        {"id": "ASRM-PCD-022", "short": "PGT-M Indications and Management 2023"}
+      ],
+      "grade": "Ethics Committee Opinion"
+    }
+  },
+  {
+    "id": "D08-015",
+    "domain": 8,
+    "subdomain": "Challenging Genes",
+    "difficulty": 3,
+    "type": "recall",
+    "tags": ["PGT-M", "trinucleotide repeats", "pseudogenes", "technical challenges"],
+    "front": {
+      "stem": "",
+      "question": "Which gene categories present technical challenges for PGT-M, and why?"
+    },
+    "back": {
+      "answer": "Challenging categories: (1) Trinucleotide repeat disorders (FMR1, HTT, DMPK): require linkage only at many labs due to repeat instability. (2) Large deletions (22q11.1, DMD): require linkage or SNP-based approaches. (3) Pseudogenes (GBA, CYP21A2, PKD1, SMN1): require linkage due to gene-homologous interference. (4) Mitochondrial DNA variants: not widely available; mutant load in biopsy may not represent the child.",
+      "explanation": "Trinucleotide repeats are dynamic mutations that can expand during PCR, making direct sizing unreliable. Pseudogenes share high sequence homology with the disease gene, causing PCR to amplify both copies indistinguishably. Linkage analysis using flanking markers bypasses these technical hurdles.",
+      "keyNumbers": ["PGT-M misdiagnosis rate: <1-2% for established protocols"],
+      "pearls": ["FMR1 (Fragile X) = CGG repeat", "HTT (Huntington) = CAG repeat", "DMPK (Myotonic dystrophy) = CTG repeat", "Karyomapping (SNP-based genome-wide linkage) enables rapid test development for difficult genes"],
+      "citations": [
+        {"id": "ASRM-PCD-022", "short": "PGT-M Indications and Management 2023"},
+        {"id": "ASRM-PC-020", "short": "PGT-M Committee Opinion 2023"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D08-016",
+    "domain": 8,
+    "subdomain": "Sex Selection Ethics",
+    "difficulty": 2,
+    "type": "management",
+    "tags": ["sex selection", "PGT", "ethics", "nondiscrimination"],
+    "front": {
+      "stem": "A couple undergoing PGT-A for advanced maternal age requests that only male embryos be transferred for 'family balancing.'",
+      "question": "What are the ASRM ethical guidelines on sex selection when sex is incidentally revealed by PGT?"
+    },
+    "back": {
+      "answer": "Clinics MUST have nondiscrimination policies -- transferring only male or only female embryos is unethical. Embryo quality should be the PRIMARY selection criterion. Clinics may have policies disallowing sex as a factor in embryo selection. Patients should be informed that sex may be known and asked whether they wish to receive this information.",
+      "explanation": "SART data show IVF with PGT sex ratio = 115 (vs. normal 105); PGT specifically for sex selection: ratio = 164. While PGT-A incidentally reveals sex, using this information to select embryos raises ethical concerns. Clinics may differ in their disclosure policies but must maintain nondiscrimination.",
+      "keyNumbers": ["PGT sex ratio: 115 (vs. normal 105)", "PGT for sex selection specifically: ratio = 164"],
+      "pearls": ["Patients have a right to know AND a right to not know embryo sex", "Clinic policies on sex disclosure must be established BEFORE treatment begins"],
+      "citations": [
+        {"id": "ASRM-EC-033", "short": "Disclosure of Sex in PGT 2018"},
+        {"id": "ASRM-PCD-008", "short": "Use of PGT-A Committee Opinion 2024"}
+      ],
+      "grade": "Ethics Committee Opinion"
+    }
+  },
+  {
+    "id": "D08-017",
+    "domain": 8,
+    "subdomain": "Concurrent PGT-A and PGT-M",
+    "difficulty": 2,
+    "type": "numbers",
+    "tags": ["PGT-A", "PGT-M", "concurrent", "aneuploidy"],
+    "front": {
+      "stem": "A 33-year-old CF carrier couple undergoes IVF with PGT-M for cystic fibrosis. They also request concurrent PGT-A.",
+      "question": "What is the rate of aneuploidy among PGT-M unaffected embryos when concurrent PGT-A is performed?"
+    },
+    "back": {
+      "answer": "50% of PGT-M unaffected embryos were aneuploid when concurrent PGT-A was performed (mean patient age 32.4).",
+      "explanation": "This finding is striking because the patients were relatively young (mean 32.4). It demonstrates that even in a young population, concurrent PGT-A significantly reduces the pool of transferable embryos. Combined PGT-M + PGT-A increases test complexity and the number of embryos classified as non-transferable.",
+      "keyNumbers": ["50% of unaffected embryos were aneuploid", "Mean age: 32.4"],
+      "pearls": ["Combined testing reduces available embryos substantially", "Patients should be counseled about the possibility of no transferable embryos", "Prenatal testing should be offered for ALL PGT-M pregnancies"],
+      "citations": [
+        {"id": "ASRM-PCD-022", "short": "PGT-M Indications and Management 2023"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D08-018",
+    "domain": 8,
+    "subdomain": "PGT-A Limitations",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["PGT-A", "limitations", "false positive", "trophectoderm"],
+    "front": {
+      "stem": "A 35-year-old woman has one embryo classified as 'aneuploid' by PGT-A. She asks whether to discard it.",
+      "question": "What are the key limitations of PGT-A that should be discussed before discarding an aneuploid embryo?"
+    },
+    "back": {
+      "answer": "PGT-A limitations: (1) Samples trophectoderm (placental lineage), NOT inner cell mass (embryo proper) -- discordance is possible. (2) False positive rates estimated at 2-10%. (3) Mosaic embryos may be misclassified as aneuploid. (4) Cannot detect balanced translocations, single-gene disorders, or UPD. (5) Some 'aneuploid' embryos may self-correct.",
+      "explanation": "Trophectoderm and ICM may have different chromosomal complements due to confined placental mosaicism or self-correction during development. Discarding embryos that might have resulted in healthy pregnancies offsets PGT-A's per-transfer gains and explains why cumulative LBR is not improved.",
+      "keyNumbers": ["False positive rate: 2-10%", "Inconclusive results: 0.86-3.8%", "NGS error rate: 0-2.43%"],
+      "pearls": ["TE-ICM discordance is a biological limitation, not a technical failure", "PGT-A provides probabilistic assessment, NOT definitive diagnosis", "Board favorite: understanding these limitations is critical to informed consent"],
+      "citations": [
+        {"id": "ASRM-PCD-008", "short": "Use of PGT-A Committee Opinion 2024"},
+        {"id": "ASRM-PC-007", "short": "PGT-A Committee Opinion 2024"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D08-019",
+    "domain": 8,
+    "subdomain": "PGT-M Process",
+    "difficulty": 2,
+    "type": "algorithm",
+    "tags": ["PGT-M", "process", "test development", "timeline"],
+    "front": {
+      "stem": "",
+      "question": "Outline the PGT-M process from initial consultation to prenatal confirmation, including timeline considerations."
+    },
+    "back": {
+      "answer": "Process: (1) Genetic counseling -- review history, confirm diagnosis. (2) Carrier/diagnostic testing -- confirm variants in both partners. (3) Test development -- 4-8 weeks for custom assay with linkage markers. (4) IVF cycle -- ovarian stimulation, retrieval, ICSI. (5) TE biopsy at Day 5/6/7. (6) Genetic analysis -- direct mutation + linkage. (7) Results: affected, unaffected (carrier), unaffected (non-carrier), or no result. (8) FET of unaffected embryo. (9) Prenatal confirmation by amniocentesis or CVS.",
+      "explanation": "The 4-8 week test development phase is critical and cannot be bypassed. DNA from both partners and ideally one additional informative family member is required. Tests are laboratory-specific and cannot be transferred between labs. This timeline must be factored into treatment planning.",
+      "keyNumbers": ["Test development: 4-8 weeks", "Misdiagnosis rate: <1-2%", "ADO rate with TE biopsy: lower than Day 3"],
+      "pearls": ["PGT-M tests for the SPECIFIC known variant only -- does not screen for all genetic conditions", "Some cycles may yield NO transferable embryos", "PGT-M requires IVF even in fertile couples"],
+      "citations": [
+        {"id": "ASRM-PCD-022", "short": "PGT-M Indications and Management 2023"},
+        {"id": "ASRM-PC-020", "short": "PGT-M Committee Opinion 2023"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D08-020",
+    "domain": 8,
+    "subdomain": "Transfer of Affected Embryos",
+    "difficulty": 3,
+    "type": "clinical_vignette",
+    "tags": ["PGT-M", "affected embryo", "ethics", "transfer"],
+    "front": {
+      "stem": "A deaf couple (both carry connexin 26 mutations) undergoes PGT-M. All three transferable embryos are homozygous for the mutation (affected). They request transfer of an affected embryo.",
+      "question": "What is the ASRM Ethics Committee position on transferring embryos known to be affected by a monogenic condition?"
+    },
+    "back": {
+      "answer": "Physicians may ethically assist OR decline to assist in most cases -- both positions are defensible. Transfer is HIGHLY DISCOURAGED only when a child is highly likely to be born with a life-threatening condition causing severe and early debility with no possibility of reasonable function. Clinics should have written policies drafted BEFORE patient treatment begins.",
+      "explanation": "Three categories: (1) Highly discouraged = life-threatening with severe early debility. (2) Ethically acceptable to transfer = treatable/manageable conditions. (3) Ethically acceptable to decline = physician may refuse if applied non-discriminatorily. Key principle: fertile individuals can conceive affected children without interference; infertile patients deserve equivalent freedom.",
+      "keyNumbers": [],
+      "pearls": ["Procreative beneficence: select embryos expected to have best quality of life when choices exist", "Physician refusals must be applied non-discriminatorily", "Variable disease expression complicates the ethics (e.g., NF1 ranges from mild to severe)"],
+      "citations": [
+        {"id": "ASRM-EC-005", "short": "Transfer of Embryos Affected by Monogenic Conditions 2025"}
+      ],
+      "grade": "Ethics Committee Opinion"
+    }
+  },
+  {
+    "id": "D08-021",
+    "domain": 8,
+    "subdomain": "PGT-M Adult-Onset",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["PGT-M", "Category 4", "not recommended", "carrier status"],
+    "front": {
+      "stem": "A couple where one partner is a heterozygous CF carrier (the other is not) asks about PGT-M to select embryos that are non-carriers.",
+      "question": "Is PGT-M for autosomal recessive carrier status alone (without risk of an affected child) recommended?"
+    },
+    "back": {
+      "answer": "NO. PGT-M is NOT recommended for: (1) autosomal recessive carrier status without manifestations, (2) pseudodeficiency alleles, or (3) somatic-only variants. These fall into Category 4, where the clinical utility does not justify IVF and embryo selection.",
+      "explanation": "When only one partner carries an AR mutation, the child has 0% risk of being affected (but 50% carrier risk). Being a carrier for an AR condition does not constitute disease. PGT-M requires IVF, which carries its own risks and costs -- these are not justified to prevent carrier status alone.",
+      "keyNumbers": ["Category 4 = NOT recommended for PGT-M"],
+      "pearls": ["0% risk of affected child when only one partner is an AR carrier", "VUS are also generally NOT appropriate for PGT-M", "Board trap: distinguish carrier prevention (not justified) from disease prevention (justified)"],
+      "citations": [
+        {"id": "ASRM-PCD-022", "short": "PGT-M Indications and Management 2023"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D08-022",
+    "domain": 8,
+    "subdomain": "Mosaicism Prenatal Testing",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["mosaicism", "NIPT", "amniocentesis", "prenatal testing"],
+    "front": {
+      "stem": "A patient conceives after transfer of a low-level mosaic embryo. Her provider orders cfDNA/NIPT at 10 weeks to screen for fetal mosaicism.",
+      "question": "Is cfDNA/NIPT appropriate for detecting mosaicism after mosaic embryo transfer? What is the recommended test?"
+    },
+    "back": {
+      "answer": "NO. cfDNA/NIPT is NOT designed to detect mosaicism -- it analyzes PLACENTAL DNA and may produce false negatives. The recommended test is amniocentesis (>=16 weeks), which provides direct FETAL cell analysis. CVS is also suboptimal because it samples trophoblast/placental tissue.",
+      "explanation": "cfDNA in maternal blood is primarily derived from trophoblast cells (placenta). If mosaicism is confined to the placenta (CPM), cfDNA may appear normal while the fetus may be affected, or vice versa. Amniocentesis directly samples fetal cells, providing the most accurate assessment of fetal karyotype after mosaic transfer.",
+      "keyNumbers": ["Amniocentesis timing: >=16 weeks", "Most MET pregnancies show normal prenatal testing results"],
+      "pearls": ["cfDNA = placental DNA --> false negatives for mosaicism possible", "CVS also samples trophoblast --> may detect CPM rather than true fetal karyotype", "Prenatal testing should be offered to ALL patients who conceive after MET"],
+      "citations": [
+        {"id": "ASRM-PCD-019", "short": "Clinical Management of Mosaic PGT-A 2023"},
+        {"id": "ASRM-PC-018", "short": "Mosaic Results Management 2023"}
+      ],
+      "grade": "Grade C"
+    }
+  },
+  {
+    "id": "D08-023",
+    "domain": 8,
+    "subdomain": "PGT-A Cost-Effectiveness",
+    "difficulty": 2,
+    "type": "not_recommended",
+    "tags": ["PGT-A", "cost", "NNT", "routine screening"],
+    "front": {
+      "stem": "A 38-year-old woman asks whether PGT-A is cost-effective for her IVF cycle.",
+      "question": "What is the NNT for women >37, and what is the added cost of PGT-A per cycle?"
+    },
+    "back": {
+      "answer": "For women >37: NNT = 21 cycles (35 embryo transfers) for one additional live birth. PGT-A adds $3,000-6,000+ per cycle plus requiring a freeze-all with subsequent FET cycle.",
+      "explanation": "The high NNT combined with substantial per-cycle cost makes routine PGT-A difficult to justify on cost-effectiveness grounds. PGT-A requires embryo cryopreservation while awaiting results, adding the delay and cost of an FET cycle. Shared decision-making with discussion of benefits, limitations, and costs is appropriate.",
+      "keyNumbers": ["NNT (>37): 21 cycles / 35 ETs", "PGT-A cost: $3,000-6,000+ per cycle"],
+      "pearls": ["Freeze-all is required for PGT-A (adds FET cost and delay)", "Cumulative LBR per stimulation cycle is NOT improved by PGT-A in multicenter RCTs"],
+      "citations": [
+        {"id": "ASRM-PCD-008", "short": "Use of PGT-A Committee Opinion 2024"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D08-024",
+    "domain": 8,
+    "subdomain": "PGT-M X-Linked",
+    "difficulty": 2,
+    "type": "clinical_vignette",
+    "tags": ["PGT-M", "X-linked", "Duchenne", "carrier"],
+    "front": {
+      "stem": "A woman who is a known carrier of a Duchenne muscular dystrophy (DMD) deletion undergoes IVF with PGT-M. Her cycle yields 6 blastocysts.",
+      "question": "What are the expected genetic results, and what unique technical challenge does DMD present for PGT-M?"
+    },
+    "back": {
+      "answer": "Expected results: ~50% female (25% carrier, 25% non-carrier) and ~50% male (25% affected, 25% unaffected). The technical challenge: DMD involves large deletions in the dystrophin gene, which requires linkage or SNP-based approaches rather than standard direct PCR mutation detection.",
+      "explanation": "Large deletions can span multiple exons, making direct PCR detection unreliable if primers fall within the deleted region. Linkage analysis with flanking markers provides robust detection regardless of deletion size. PGT-M for X-linked conditions also requires consideration of whether to disclose carrier status of female embryos.",
+      "keyNumbers": ["DMD mutation: large deletions most common (~65% of cases)"],
+      "pearls": ["Large deletions (22q11.1, DMD): linkage or SNP-based PGT-M required", "Pseudogenes (SMN1, GBA, CYP21A2, PKD1) also require linkage due to gene-homologous interference", "Carrier females are typically unaffected but may have mild manifestations"],
+      "citations": [
+        {"id": "ASRM-PCD-022", "short": "PGT-M Indications and Management 2023"},
+        {"id": "ASRM-PC-020", "short": "PGT-M Committee Opinion 2023"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D08-025",
+    "domain": 8,
+    "subdomain": "PGT-M Trinucleotide Repeats",
+    "difficulty": 3,
+    "type": "clinical_vignette",
+    "tags": ["PGT-M", "Fragile X", "FMR1", "trinucleotide repeat", "anticipation"],
+    "front": {
+      "stem": "A 30-year-old woman is a premutation carrier for Fragile X syndrome (FMR1 CGG repeat = 92). She is concerned about expansion to a full mutation in her offspring.",
+      "question": "What PGT-M approach is required for trinucleotide repeat disorders, and what concept explains why disease severity may increase in successive generations?"
+    },
+    "back": {
+      "answer": "PGT-M for trinucleotide repeats requires linkage-only testing at many laboratories because repeat instability during PCR makes direct sizing unreliable. Anticipation explains increasing severity in successive generations: trinucleotide repeats tend to expand during meiotic transmission, particularly through maternal (FMR1) or paternal (HTT) germlines.",
+      "explanation": "FMR1 premutation carriers (55-200 CGG repeats) have risk of expansion to full mutation (>200 repeats) in offspring, causing Fragile X syndrome. Risk of expansion increases with repeat size. Linkage markers flanking FMR1 track which maternal X chromosome each embryo inherited, allowing selection without direct repeat sizing.",
+      "keyNumbers": ["FMR1: CGG repeat (Fragile X)", "HTT: CAG repeat (Huntington)", "DMPK: CTG repeat (Myotonic dystrophy)"],
+      "pearls": ["Anticipation: disease presents earlier and more severely in successive generations", "Maternal transmission has higher expansion risk for FMR1", "Paternal transmission has higher expansion risk for HTT"],
+      "citations": [
+        {"id": "ASRM-PCD-022", "short": "PGT-M Indications and Management 2023"},
+        {"id": "ASRM-EC-039", "short": "PGT-M for Adult-Onset Conditions 2018"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D08-026",
+    "domain": 8,
+    "subdomain": "PGT Terminology",
+    "difficulty": 1,
+    "type": "recall",
+    "tags": ["terminology", "PGT-A", "PGT-M", "PGT-SR"],
+    "front": {
+      "stem": "",
+      "question": "Define and distinguish PGT-A, PGT-M, and PGT-SR. What did each replace in the older nomenclature?"
+    },
+    "back": {
+      "answer": "PGT-A (aneuploidy): replaces PGS (preimplantation genetic screening). Screens for whole-chromosome gains/losses. PGT-M (monogenic): replaces PGD (preimplantation genetic diagnosis). Tests for specific single-gene mutations. PGT-SR (structural rearrangements): replaces 'PGD for translocations.' Tests for structural chromosomal rearrangements (translocations, inversions).",
+      "explanation": "The nomenclature was standardized by ESHRE/ASRM to clarify the different purposes: screening (PGT-A) vs. diagnosis of a known condition (PGT-M) vs. structural rearrangement assessment (PGT-SR). PGT-A and PGT-M may be performed concurrently but serve different clinical purposes.",
+      "keyNumbers": [],
+      "pearls": ["PGS --> PGT-A", "PGD --> PGT-M", "PGD for translocations --> PGT-SR", "PGT-A cannot detect single-gene disorders or balanced translocations"],
+      "citations": [
+        {"id": "ASRM-PCD-008", "short": "Use of PGT-A Committee Opinion 2024"},
+        {"id": "ASRM-PC-048", "short": "PGT-A Committee Opinion 2018"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  },
+  {
+    "id": "D08-027",
+    "domain": 8,
+    "subdomain": "Mosaicism Prevalence",
+    "difficulty": 2,
+    "type": "numbers",
+    "tags": ["mosaicism", "prevalence", "laboratory variability"],
+    "front": {
+      "stem": "",
+      "question": "What is the reported range of mosaic results in PGT-A, and what explains the wide variation between laboratories?"
+    },
+    "back": {
+      "answer": "Mosaic result rate: 2% to >20% of biopsied blastocysts. The wide variation reflects differences in: (1) laboratory reporting thresholds, (2) NGS platform sensitivity, (3) bioinformatics pipelines, (4) biopsy cell number, and (5) the distinction between 'true biological mosaicism' and 'technical artifact.'",
+      "explanation": "There is NO universal standardized threshold for calling mosaicism. Common ranges: euploid <20% (some labs use <30%), low-level mosaic 20-40%, high-level mosaic 40-80%, aneuploid >80%. Inter- and intra-laboratory variability in mosaic calling remains a significant issue. A mosaic result may represent: true mosaicism, test artifact, misclassified aneuploid, or amplification bias.",
+      "keyNumbers": ["Mosaic rate: 2% to >20%", "Euploid: <20% aneuploidy", "Low-level: 20-40%", "High-level: 40-80%", "Aneuploid: >80%"],
+      "pearls": ["No universally standardized mosaicism threshold exists", "Biological mosaicism is estimated in 15-90% of human preimplantation embryos", "The distinction between true mosaicism and artifact is a major challenge"],
+      "citations": [
+        {"id": "ASRM-PC-018", "short": "Mosaic Results Management 2023"},
+        {"ref": "Victor et al., 2019", "finding": "Questioned reliability of mosaic detection; highlighted technical variability"}
+      ],
+      "grade": "Grade B"
+    }
+  },
+  {
+    "id": "D08-028",
+    "domain": 8,
+    "subdomain": "PGT-A Paradigm Shifts",
+    "difficulty": 3,
+    "type": "clinical_vignette",
+    "tags": ["PGT-A", "paradigm shift", "routine screening", "shared decision-making"],
+    "front": {
+      "stem": "A fellowship trainee argues that PGT-A should be offered to all IVF patients because it 'improves implantation rates.' A senior attending challenges this view.",
+      "question": "Summarize the two paradigm shifts in PGT-A history and explain why PGT-A does not improve cumulative outcomes despite improving per-transfer rates."
+    },
+    "back": {
+      "answer": "Paradigm shift 1: Mastenbroek 2007 showed FISH-based PGS REDUCED LBR, killing first-generation PGT-A. Paradigm shift 2: STAR (2019) and China RCT (2021) showed NGS-based PGT-A does NOT improve cumulative LBR despite improving per-transfer rates. The paradox: discarding aneuploid embryos that might have self-corrected or resulted in healthy pregnancies offsets per-transfer gains.",
+      "explanation": "PGT-A selects the best embryo first (improving per-transfer rates) but reduces the total pool of potentially viable embryos. Trophectoderm-ICM discordance means some 'aneuploid' embryos have euploid inner cell mass. Self-correction mechanisms allow some mosaic/aneuploid embryos to develop normally. Shared decision-making is the current recommendation.",
+      "keyNumbers": ["FISH-PGS: reduced LBR (Mastenbroek 2007)", "STAR ITT: 41.8% vs. 43.5% (no benefit)", "China RCT: 77.2% vs. 81.8% (conventional noninferior)"],
+      "pearls": ["False positive rate 2-10% means viable embryos are discarded", "TE samples placenta, not embryo proper -- inherent biological limitation", "The shift from 'screen everyone' to 'shared decision-making' is the current standard"],
+      "citations": [
+        {"id": "ASRM-PCD-008", "short": "Use of PGT-A Committee Opinion 2024"},
+        {"ref": "Mastenbroek et al., NEJM 2007", "finding": "FISH-based PGS reduced LBR"}
+      ],
+      "grade": "Committee Opinion"
+    }
+  }
+]

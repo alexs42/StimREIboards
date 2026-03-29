@@ -1,0 +1,30 @@
+# Copyrighted PDFs (not distributed)
+LITERATURE/**/*.pdf
+LITERATURE/*.pdf
+SEMINAL_PAPERS/pdfs/
+
+# Build artifacts and temp files
+_build_artifacts/
+_extract_summaries.txt
+_topic_summaries_B1.json
+_ts_D01_01-06.json
+_ts_D01_07-13.json
+_pdf_download_list.json
+BUILD_LOG.md
+BUILD_LOG.pdf
+ASRM_INTELLIGENCE_DB.docx
+node_modules/
+
+# Testing artifacts
+.playwright-cli/
+
+# Claude Code project files
+CLAUDE.md
+.claude/
+
+# Notes
+Stim Room for the Boards.txt
+
+# OS files
+.DS_Store
+Thumbs.db

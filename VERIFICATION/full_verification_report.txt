@@ -1,0 +1,65 @@
+
+Verifying 572 cards...
+Verifying 313 key numbers...
+Verifying 121 topic summaries...
+Verifying 45 tutorials...
+Checking cross-data consistency...
+
+======================================================================
+VERIFICATION REPORT — The Stim Room for the REI Boards
+======================================================================
+
+Data loaded:
+  Cards: 572
+  Key Numbers: 313
+  Definitions: 86
+  Citations: 116
+  Topic Summaries: 121
+  Tutorials: 45
+
+Issues found: 237 total (1 MAJOR, 80 MINOR, 156 INFO)
+
+--- MAJOR ISSUES ---
+
+[coverage] (1 issues)
+  D12: No tutorials
+
+--- MINOR ISSUES ---
+
+[card-citation] (54 issues)
+  D01-010: Seminal citation "SEM-057" missing PMID
+  D01-026: Seminal citation "SEM-059" missing PMID
+  D06-002: Seminal citation "SEM-077" missing PMID
+  D07-001: Seminal citation "SEM-086" missing PMID
+  D07-002: Seminal citation "SEM-087" missing PMID
+  D07-003: Seminal citation "SEM-088" missing PMID
+  D07-003: Seminal citation "SEM-089" missing PMID
+  D07-004: Seminal citation "SEM-090" missing PMID
+  D07-006: Seminal citation "SEM-091" missing PMID
+  D07-007: Seminal citation "SEM-092" missing PMID
+  ... and 44 more
+
+[topic-content] (26 issues)
+  TS-D03-01: No Know Cold content (sections or top-level)
+  TS-D03-01: No Board Trap content (sections or top-level)
+  TS-D03-02: No Know Cold content (sections or top-level)
+  TS-D03-02: No Board Trap content (sections or top-level)
+  TS-D03-03: No Know Cold content (sections or top-level)
+  TS-D03-03: No Board Trap content (sections or top-level)
+  TS-D03-04: No Know Cold content (sections or top-level)
+  TS-D03-04: No Board Trap content (sections or top-level)
+  TS-D03-05: No Know Cold content (sections or top-level)
+  TS-D03-05: No Board Trap content (sections or top-level)
+  ... and 16 more
+
+--- SUMMARY BY CATEGORY ---
+Category                       MAJOR  MINOR
+card-citation                      0     54
+coverage                           1      0
+topic-citation-external            0      0
+topic-content                      0     26
+tut-citation-external              0      0
+
+TOTAL                              1     80
+
+Full report written to VERIFICATION/_verify_full_report.tsv
