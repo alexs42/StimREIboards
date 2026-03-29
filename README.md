@@ -9,8 +9,8 @@ A comprehensive, interactive study application for **Reproductive Endocrinology 
 | Content | Count | Description |
 |---------|-------|-------------|
 | Flashcards | 572 | Expert-level Q&A across 13 card types, with mechanistic explanations, board traps, edge cases, and distractors |
-| Topic Summaries | 121 | 800-1500 word deep-dives per clinical subdomain, with comparison tables, Know Cold items, and Board Trap callouts |
-| Interactive Tutorials | 45 | Step-by-step walkthroughs with checkpoints, branching scenarios, and progressive disclosure |
+| Topic Summaries | 200 | 800-1500 word deep-dives per clinical subdomain, with comparison tables, Know Cold items, and Board Trap callouts |
+| Interactive Tutorials | 50 | Step-by-step walkthroughs with checkpoints, branching scenarios, and progressive disclosure |
 | Key Numbers | 313 | Searchable clinical cutoffs and thresholds with source citations |
 | Glossary | 86 | ASRM-sourced definitions |
 | Citations | 116 | Full ASRM document catalog with summaries |
@@ -53,7 +53,7 @@ Board-style MCQ with substantive explanations. Filter by domain.
 5-minute timed key numbers recall.
 
 ### Detailed Study — "The Reading Room"
-121 long-form topic summaries organized by domain. Each includes:
+200 long-form topic summaries organized by domain (~13 per domain). Each includes:
 - Structured sections with clinical algorithms and evidence hierarchies
 - **Comparison tables** (e.g., 3 PCOS diagnostic criteria, STRAW+10 stages, MAC classification)
 - **Know Cold for Boards** — highlighted must-memorize items (amber callouts)
@@ -62,7 +62,7 @@ Board-style MCQ with substantive explanations. Filter by domain.
 - Bookmarks (localStorage)
 
 ### Tutor Mode — "The Tutorial Hall"
-45 interactive tutorials with progressive disclosure (Basic -> Intermediate -> Advanced):
+50 interactive tutorials with progressive disclosure (Basic -> Intermediate -> Advanced):
 - **Teach** steps — expert-level content (250-400 words)
 - **Checkpoint** steps — question before reveal (self-assessment)
 - **Scenario** steps — "What if?" branching with optimal/suboptimal feedback
