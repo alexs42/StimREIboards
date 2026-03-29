@@ -713,6 +713,650 @@
     ]
   },
   {
+    "id": "TT-D12-01",
+    "domain": 12,
+    "title": "OHSS Prevention: Risk Stratification and Trigger Strategy Selection",
+    "estimatedMinutes": 20,
+    "steps": [
+      {
+        "id": "s1",
+        "type": "teach",
+        "heading": "Risk Factor Assessment: The Numbers That Drive Prevention",
+        "content": "OHSS prevention begins before the first injection with a systematic risk assessment anchored in quantitative thresholds. AMH is the single most predictive pre-stimulation marker. The conservative risk threshold is AMH >3.4 ng/mL. At AMH >6.95 ng/mL, sensitivity reaches 75% and specificity 84% for OHSS prediction. AMH >10 ng/mL confers more than 3-fold risk. Patients who develop OHSS have AMH levels 6-fold higher than age- and weight-matched controls. Antral follicle count (AFC) >24 increases the OHSS rate from 2.2% to 8.6%. During stimulation, the follicle count at trigger is the key real-time predictor: >17-19 follicles measuring >=10-11 mm yields 85% sensitivity and 77% specificity for OHSS. Estradiol at trigger >3,500-5,000 pg/mL is associated with an incidence rate ratio of 1.43 (95% CI 1.31-1.57). Oocyte retrieval of >=15-18 increases risk, and retrieval of more than 15 oocytes provides no additional live birth benefit -- an important counseling point. PCOS is consistently associated with higher OHSS incidence. Racial disparities exist: Black patients have an odds ratio of 1.88 for any OHSS and 2.93 for severe OHSS compared with white patients; Hispanic patients have lower risk (OR 0.79). Age >40, while associated with lower OHSS incidence, increases the risk of life-threatening complications among those who develop severe disease. The clinical imperative is that risk stratification is not a single timepoint assessment but a continuous process: pre-cycle (AMH, AFC, BMI, PCOS status, race), during stimulation (follicle count, estradiol trajectory), and at trigger (follicle number, estradiol level). Each checkpoint should update the prevention strategy in real time."
+      },
+      {
+        "id": "s2",
+        "type": "checkpoint",
+        "prompt": "A 28-year-old woman with PCOS has AMH 11.2 ng/mL, AFC 32, and BMI 22. She is undergoing her first IVF cycle. On stimulation day 8, she has 22 follicles >=10 mm and E2 of 4,200 pg/mL. How many independent risk factors for OHSS does she have, and which are present?",
+        "reveal": "She has five independent risk factors: (1) PCOS -- consistently associated with higher incidence; (2) AMH >10 ng/mL -- confers more than 3-fold risk; (3) AFC >24 (her AFC is 32) -- OHSS rate 8.6% vs. 2.2%; (4) follicle count >17-19 at trigger (she has 22 follicles >=10 mm) -- 85% sensitivity, 77% specificity; (5) E2 >3,500-5,000 pg/mL (hers is 4,200) -- IRR 1.43. Her young age, low BMI, and first-cycle status further compound the risk. This patient requires the full prevention armamentarium: GnRH antagonist protocol (if not already), GnRH agonist trigger, cabergoline, and freeze-all. Dual trigger with fresh transfer would be imprudent given the number and magnitude of concurrent risk factors."
+      },
+      {
+        "id": "s3",
+        "type": "teach",
+        "heading": "Protocol Selection: Why the Antagonist Protocol Is Foundational",
+        "content": "The choice of stimulation protocol is the first prevention decision and it constrains every downstream option. GnRH antagonist protocols reduce severe OHSS compared with agonist (long) protocols: 5.1% versus 8.9% in a large multicenter RCT (n=1,050, P=0.02), with a Cochrane meta-analysis of 73 RCTs (n=12,212) confirming an OR of 0.61 (95% CI 0.51-0.72) and no difference in live birth rates. ASRM assigns this its highest evidence grade (Grade A/Strong). Beyond the direct OHSS reduction, the antagonist protocol confers a second critical advantage: it preserves the option of GnRH agonist triggering. An agonist trigger works by inducing an endogenous LH/FSH surge from the pituitary, but this requires a pituitary that has not been desensitized. In a GnRH agonist (long) protocol, the pituitary is already downregulated -- an agonist trigger simply cannot produce a surge, leaving hCG as the only trigger option. This mechanistic constraint means that choosing an agonist protocol in a high-risk patient eliminates the single most effective prevention tool. Gonadotropin dosing should also be individualized. Follitropin delta, dosed by AMH and body weight, reduced moderate-severe OHSS by 50% compared with follitropin alfa (OR 0.50, 95% CI 0.26-0.97) without compromising live birth. Low starting doses (100 IU/day versus 150 IU/day) reduced any OHSS from 11.8% to 5.2% (RR 0.44, P=0.001) with no difference in severe OHSS or live birth. Adding oral agents (letrozole or clomiphene) to gonadotropins reduced OHSS substantially (Cochrane OR 0.21, 95% CI 0.11-0.41). Metformin co-treatment in PCOS patients is effective in GnRH agonist protocols (RR 0.44, 95% CI 0.26-0.77) but is NOT effective in antagonist protocols -- a frequently tested distinction."
+      },
+      {
+        "id": "s4",
+        "type": "scenario",
+        "prompt": "A 31-year-old with PCOS (AMH 8.3 ng/mL, AFC 28) is on day 7 of a GnRH antagonist cycle using 150 IU follitropin alfa daily. Monitoring shows 24 follicles >=11 mm and E2 of 3,800 pg/mL. She desires a fresh embryo transfer this cycle if possible. What is your trigger strategy?",
+        "branches": [
+          {
+            "label": "Standard hCG trigger (10,000 IU) with close monitoring afterward",
+            "optimal": false,
+            "feedback": "A standard hCG trigger in this patient carries unacceptable OHSS risk. She has AMH >6.95, AFC >24, >17-19 follicles at trigger, E2 approaching 4,000 pg/mL, and PCOS. In the landmark high-risk RCT, hCG trigger produced 31% OHSS versus 0% with agonist trigger. Close monitoring does not prevent OHSS once hCG has been administered -- the sustained 7-10 day LH-like activity drives VEGF production regardless of monitoring."
+          },
+          {
+            "label": "Dual trigger (triptorelin 0.4 mg + hCG 1,500 IU) with intensive luteal support for fresh transfer",
+            "optimal": true,
+            "feedback": "This is the best compromise between OHSS prevention and fresh transfer. The dual trigger protocol (triptorelin 0.4 mg + hCG 1,500 IU, 35 hours before retrieval) with intensive luteal support (progesterone 100 mg IM daily + estradiol 6 mg daily) reduced OHSS from 14% to 5% (P=0.047) while maintaining comparable pregnancy rates (51.6% versus 52.6%) in a high-risk RCT (n=190). However, it requires acknowledging that the safest approach in a patient with this many risk factors would be agonist-only trigger with freeze-all. The dual trigger represents a calculated concession to her preference for fresh transfer."
+          },
+          {
+            "label": "GnRH agonist trigger alone (leuprolide 1 mg) with freeze-all",
+            "optimal": false,
+            "feedback": "GnRH agonist trigger with freeze-all is the safest option and would be correct if the question did not specify her desire for fresh transfer. This approach virtually eliminates OHSS (0% versus 31% in the high-risk RCT; Cochrane OR 0.15). Given her specific preference, the dual trigger offers a middle path. That said, if counseling reveals she prioritizes safety, agonist trigger with freeze-all is the gold-standard prevention strategy and should always be discussed."
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "type": "teach",
+        "heading": "GnRH Agonist Trigger: Mechanism, Efficacy, and Limitations",
+        "content": "The GnRH agonist trigger is the most effective single intervention against OHSS, earning Grade A/Strong from ASRM. Agents used include leuprolide (1-4 mg) or triptorelin (0.2-0.4 mg), administered 35-36 hours before retrieval in place of hCG. The mechanism exploits the pituitary flare effect: in the setting of an antagonist protocol where the pituitary retains full GnRH sensitivity, the agonist produces an acute endogenous surge of both LH and FSH lasting approximately 24-36 hours. This duration is sufficient for final oocyte maturation and cumulus expansion but avoids the sustained 7-10 day LH-like activity produced by exogenous hCG, which drives the VEGF-mediated capillary leak underlying OHSS pathophysiology. In the landmark high-risk RCT (n=66), agonist trigger produced 0% OHSS versus 31% with hCG -- one of the most dramatic treatment effects in reproductive medicine. In oocyte donor cycles (n=4,052), agonist trigger yielded 0% moderate-severe OHSS (n=1,519) versus 0.87% with hCG (n=2,533). A Cochrane review of 17 RCTs (n=1,847) confirmed an OR of 0.15 for OHSS in autologous cycles and 0.05 in donor cycles. The critical limitation that constrains universal adoption is that agonist trigger causes rapid luteolysis through abrupt withdrawal of the transient LH surge, reducing live birth in fresh transfer cycles with an OR of 0.47 (95% CI 0.31-0.70) -- a more than 50% reduction. This mandates either intensive luteal support (progesterone plus estradiol supplementation) or a freeze-all strategy. Suboptimal agonist response -- defined as LH failing to reach 15 mIU/mL -- occurs in 5.2% of patients overall and 25% of patients with undetectable LH on the trigger day. Risk factors for suboptimal response include lower baseline FSH/LH ratios, LH <15 on trigger day, irregular menses, and prolonged OCP pretreatment which suppresses pituitary LH stores. Checking a serum LH 12 hours post-agonist trigger (target LH >=15 mIU/mL) can identify patients who may require rescue low-dose hCG administration."
+      },
+      {
+        "id": "s6",
+        "type": "reveal",
+        "heading": "Trigger Strategy Decision Table",
+        "table": {
+          "columns": [
+            "Trigger Option",
+            "OHSS Risk Reduction",
+            "LBR Impact",
+            "Luteal Support Required",
+            "Best Candidate"
+          ],
+          "rows": [
+            [
+              "Standard hCG (5,000-10,000 IU)",
+              "None (reference)",
+              "Reference",
+              "Standard progesterone",
+              "Low-risk patients only"
+            ],
+            [
+              "GnRH agonist alone",
+              "OR 0.15 (eliminates OHSS)",
+              "OR 0.47 in fresh (>50% reduction)",
+              "Intensive or freeze-all",
+              "High-risk with freeze-all; oocyte donors"
+            ],
+            [
+              "Dual trigger (agonist + hCG 1,000-1,500 IU)",
+              "OHSS 5% vs. 14% (P=0.047)",
+              "Pregnancy 51.6% vs. 52.6% (NS)",
+              "Intensive: P4 100mg IM + E2 6mg daily",
+              "High-risk desiring fresh transfer"
+            ],
+            [
+              "Cabergoline adjunct (any trigger)",
+              "RR 0.38 (0.29-0.51)",
+              "No pregnancy impact (RR 1.02)",
+              "Per trigger protocol",
+              "Additive prevention with any trigger"
+            ],
+            [
+              "Freeze-all (any trigger)",
+              "OR 0.26 (0.17-0.39)",
+              "No cumulative LBR difference (OR 0.95)",
+              "None (no transfer)",
+              "Highest-risk patients; combined with agonist trigger"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "type": "teach",
+        "heading": "Cabergoline and Freeze-All: Completing the Prevention Armamentarium",
+        "content": "Cabergoline (dopamine agonist) targets OHSS pathophysiology directly at the VEGF receptor level rather than upstream at hCG. Cabergoline inhibits VEGFR-2 phosphorylation, blocking the downstream vascular permeability that produces the third-space fluid shifts characteristic of OHSS. This mechanism is distinct from other prevention strategies and explains why cabergoline adds incremental benefit even when combined with agonist trigger. The dosing protocol is 0.25-0.5 mg daily, starting on the day of hCG trigger, continued for 8 consecutive days. A systematic review of 7 studies (n=858) demonstrated an RR of 0.38 (95% CI 0.29-0.51) for OHSS development with no impact on pregnancy rates (RR 1.02). In high-risk patients specifically (E2 >4,000, >20 follicles), one RCT showed cabergoline reduced moderate OHSS from 50% to 15% (P=0.04). ASRM rates this Grade A/Strong. A critical board distinction: cabergoline is a prevention strategy started at the time of trigger, not a treatment for established disease -- initiating it after OHSS symptoms develop has limited efficacy because the VEGF-mediated vascular damage is already underway. Freeze-all eliminates late-onset OHSS entirely by preventing pregnancy and the associated endogenous hCG production that sustains and worsens the syndrome through ongoing VEGF stimulation. The evidence base is robust: a multicenter RCT (n=2,157) showed OHSS 0.6% versus 2.0% (P=0.005) with live birth rates of 48.7% versus 50.2% (P=0.50). A meta-analysis of 8 studies (n=4,712) confirmed OHSS OR 0.26 (95% CI 0.17-0.39) with no difference in cumulative ongoing pregnancy (OR 0.95, 95% CI 0.75-1.19). For the highest-risk patients, the optimal strategy combines GnRH agonist trigger with cabergoline and freeze-all -- this triple approach effectively eliminates both early and late OHSS. Several agents are explicitly NOT recommended by ASRM: IV albumin (detrimental pregnancy effect, OR 0.72), coasting as primary strategy, hCG dose reduction as sole prevention, letrozole in the luteal phase (contradictory evidence), luteal GnRH antagonist administration, aspirin (mixed results), glucocorticoids (no significant OHSS reduction), and metformin when used in antagonist protocols."
+      },
+      {
+        "id": "s8",
+        "type": "scenario",
+        "prompt": "A 26-year-old with PCOS is undergoing oocyte retrieval for fertility preservation before chemotherapy. She has 30 follicles on an antagonist protocol, E2 5,100 pg/mL. There is no question of fresh transfer. A colleague suggests adding IV albumin at retrieval to prevent OHSS. What is your response?",
+        "branches": [
+          {
+            "label": "Agree -- IV albumin expands intravascular volume and prevents OHSS",
+            "optimal": false,
+            "feedback": "ASRM explicitly does not recommend IV albumin for OHSS prevention. The evidence is very low quality, and one analysis showed a detrimental effect on pregnancy (OR 0.72). While pregnancy is not relevant here, the OHSS prevention data are unconvincing. This patient needs evidence-based interventions."
+          },
+          {
+            "label": "Decline albumin; use GnRH agonist trigger + cabergoline since this is a freeze-all scenario by default",
+            "optimal": true,
+            "feedback": "Correct. This is a fertility preservation patient -- no transfer will occur, making this an automatic freeze-all. GnRH agonist trigger eliminates OHSS (0% vs. 31% in high-risk RCT, Cochrane OR 0.15) and is especially safe when there is no fresh transfer to compromise. Adding cabergoline (0.25-0.5 mg/day x 8 days from trigger day, RR 0.38) provides additional protection. IV albumin is Grade C with very low quality evidence and should not be used. This triple combination (agonist trigger + cabergoline + freeze-all) is the gold standard for highest-risk patients."
+          },
+          {
+            "label": "Use hCG trigger at a reduced dose (5,000 IU instead of 10,000 IU) to lower the risk",
+            "optimal": false,
+            "feedback": "ASRM explicitly states: do NOT rely on lower hCG dose as primary OHSS prevention (Grade C). The evidence does not support dose reduction as an effective prevention strategy. In a patient with 30 follicles and E2 >5,000, any hCG dose sustains VEGF production for 7-10 days. The agonist trigger eliminates hCG exposure entirely and is the correct choice, especially in a freeze-all scenario where the luteolysis limitation is irrelevant."
+          }
+        ]
+      },
+      {
+        "id": "s9",
+        "type": "summary",
+        "heading": "Key Takeaways: OHSS Prevention Strategy",
+        "content": "Risk stratification is continuous, not a single checkpoint: AMH >3.4 (conservative), >6.95 (75% sensitivity/84% specificity), >10 (>3-fold risk); AFC >24; follicle count >17-19 at trigger (85% sensitivity/77% specificity); E2 >3,500-5,000; PCOS. Five Grade A/Strong prevention strategies: GnRH antagonist protocol (OR 0.61), agonist trigger (OR 0.15), adequate luteal support, cabergoline 0.25-0.5 mg/day x 8 days (RR 0.38), freeze-all (OR 0.26). Antagonist protocol is foundational because it preserves the agonist trigger option. Agonist trigger eliminates OHSS but causes luteolysis (LBR OR 0.47 in fresh) -- requires freeze-all or intensive luteal support. Dual trigger (agonist + hCG 1,500 IU) is the compromise for fresh transfer: OHSS 5% vs. 14%, pregnancy equivalent. IV albumin, coasting, and hCG dose reduction are NOT recommended. Metformin works in agonist protocols only, not antagonist.",
+        "testCards": []
+      }
+    ],
+    "relatedSummaries": [],
+    "citations": []
+  },
+  {
+    "id": "TT-D12-02",
+    "domain": 12,
+    "title": "OHSS Management: From Mild to Critical Care",
+    "estimatedMinutes": 20,
+    "steps": [
+      {
+        "id": "s1",
+        "type": "teach",
+        "heading": "Classification System: Four Tiers That Drive Management",
+        "content": "The OHSS classification system is a board staple that directly determines management intensity. Mild OHSS presents with abdominal distension and discomfort, mild nausea and vomiting, diarrhea, mild dyspnea, and enlarged ovaries. Laboratory values are unremarkable -- this distinction from moderate disease is important because it defines the threshold for active monitoring. Moderate OHSS adds ultrasonographic ascites with hematocrit >41% and WBC >15,000/mL. The transition from mild to moderate is defined by objective laboratory hemoconcentration and imaging findings, not merely worsening symptoms. Severe OHSS features clinical ascites (not just ultrasound-detected), hydrothorax, severe dyspnea, oliguria or anuria, and intractable nausea and vomiting. The laboratory hallmarks of severe disease are hematocrit >45%, WBC >25,000, creatinine clearance <50 mL/min, creatinine >1.6 mg/dL, sodium <135 mEq/L, potassium >5 mEq/L, and elevated liver function tests. Critical OHSS encompasses life-threatening decompensation: hypotension, venous thromboembolism, anuria or acute renal failure, ARDS, arrhythmia, pericardial effusion, massive hydrothorax, sepsis, and weight gain >1 kg per 24 hours. The pathophysiology is unified across all grades: hCG drives ovarian VEGF production, which causes VEGFR-2-mediated capillary leak and third-space fluid accumulation. Intravascular volume depletion leads to hemoconcentration, hypercoagulability, and end-organ hypoperfusion. This is why hCG exposure (exogenous or endogenous from pregnancy) is the central driver and why timing matters: early-onset OHSS (4-7 days post-hCG trigger) reflects exogenous hCG and usually resolves with menses if pregnancy does not occur; late-onset OHSS (>=9 days post-trigger) is driven by endogenous hCG from implantation, tends to be more severe, and follows a prolonged course because the stimulus persists. Board questions frequently test the ability to classify correctly based on specific lab values and clinical findings."
+      },
+      {
+        "id": "s2",
+        "type": "reveal",
+        "heading": "OHSS Classification and Management Matrix",
+        "table": {
+          "columns": [
+            "Grade",
+            "Clinical Features",
+            "Lab Criteria",
+            "Management Setting",
+            "Key Interventions"
+          ],
+          "rows": [
+            [
+              "Mild",
+              "Abdominal distension, mild N/V, diarrhea, mild dyspnea",
+              "No lab alterations",
+              "Outpatient",
+              "Oral hydration, acetaminophen, weight monitoring, warning signs education"
+            ],
+            [
+              "Moderate",
+              "Mild features + US ascites",
+              "Hct >41%, WBC >15,000",
+              "Outpatient with close follow-up (q1-2 days)",
+              "IV crystalloid if hemoconcentrated, serial labs (CBC, BMP, LFTs), antiemetics"
+            ],
+            [
+              "Severe",
+              "Clinical ascites, hydrothorax, severe dyspnea, oliguria, intractable N/V",
+              "Hct >45%, WBC >25,000, Cr >1.6, Na <135, K >5, elevated LFTs",
+              "Inpatient",
+              "IV volume expansion, VTE prophylaxis (LMWH), therapeutic paracentesis"
+            ],
+            [
+              "Critical",
+              "Hypotension, VTE, ARDS, ARF, arrhythmia, pericardial effusion, weight gain >1 kg/24h",
+              "End-organ failure markers",
+              "ICU",
+              "ICU care, thoracentesis, dialysis if needed, extended VTE prophylaxis"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "type": "teach",
+        "heading": "Outpatient Management: Mild and Moderate OHSS",
+        "content": "Mild OHSS is the most common grade and is managed expectantly as an outpatient. Patients are counseled about warning signs requiring escalation: rapid weight gain exceeding 1 kg per 24 hours, increasing abdominal girth, worsening pain, decreased urine output, shortness of breath, or lightheadedness. Daily weight monitoring is the simplest surveillance tool. Oral hydration with electrolyte-containing fluids is encouraged. Hyponatremia risk from excessive free water intake should be discussed -- the dilutional hyponatremia from third-spacing can be worsened by hypotonic fluid intake, so sports drinks or oral rehydration solutions are preferred over plain water. NSAIDs are generally avoided because they compromise renal perfusion in the setting of intravascular depletion through prostaglandin-mediated renal vasoconstriction; acetaminophen is acceptable for pain management. Moderate OHSS requires active monitoring but can often remain outpatient in reliable patients who can be evaluated every 1-2 days. Monitoring includes weight, vital signs, abdominal circumference, laboratory studies (CBC, BMP, LFTs), and ultrasound assessment of ascites volume. When hemoconcentration is documented (Hct >41%), volume expansion with isotonic crystalloid (normal saline or lactated Ringer's) should be initiated. The paradox of OHSS fluid management is that the patient appears volume overloaded (abdominal distension, ascites, peripheral edema) while actually being intravascularly depleted. This is why diuretics are absolutely contraindicated -- they worsen intravascular depletion despite the visible extravascular fluid accumulation and can precipitate renal failure and VTE. Serial hematocrit monitoring guides fluid therapy. The target is reversal of hemoconcentration without overcorrection to hemodilution, which could lower oncotic pressure and paradoxically worsen third-spacing. Antiemetics such as ondansetron help with the nausea and vomiting that limit oral intake and contribute to dehydration."
+      },
+      {
+        "id": "s4",
+        "type": "checkpoint",
+        "prompt": "A patient with moderate OHSS (Hct 43%, ascites on ultrasound) presents to the emergency department with worsening abdominal pain and distension. Her husband notes she has been gaining weight and her urine has been dark and scant. The ED physician plans to give furosemide 40 mg IV to 'reduce the fluid.' What is wrong with this plan?",
+        "reveal": "Diuretics are CONTRAINDICATED in OHSS at any grade. The fundamental pathophysiology is third-space fluid accumulation driven by VEGF-mediated capillary leak. The patient's intravascular space is DEPLETED despite visible ascites and abdominal distension. Administering furosemide will further deplete the already compromised intravascular volume, worsening hemoconcentration (increasing VTE risk), reducing renal perfusion (precipitating acute renal failure), and potentially causing hemodynamic collapse. The correct approach is isotonic crystalloid volume expansion to restore intravascular volume and support renal perfusion (target urine output >=20-30 mL/hour), admission for inpatient management given her worsening symptoms, VTE prophylaxis with LMWH, and consideration of therapeutic paracentesis if clinical ascites is causing respiratory compromise or renal impairment."
+      },
+      {
+        "id": "s5",
+        "type": "teach",
+        "heading": "Inpatient Management: Severe OHSS and Paracentesis",
+        "content": "Severe OHSS requires hospitalization with three pillars of management that address the underlying pathophysiology of intravascular depletion and third-space fluid accumulation. First, carefully titrated intravenous volume expansion restores intravascular volume and renal perfusion. Initial resuscitation uses 1-2 liters of isotonic crystalloid (normal saline or lactated Ringer's), then adjusts to maintain urine output of at least 20-30 mL per hour. An indwelling catheter for hourly urine output monitoring is standard. Overly aggressive crystalloid without colloid support can lower serum albumin and worsen third-spacing through reduced oncotic pressure, so albumin (25% solution, 50-100 g) is added when large-volume paracentesis is performed. Second, thromboprophylaxis with low-molecular-weight heparin (enoxaparin 40 mg daily or equivalent) addresses the hypercoagulable state created by hemoconcentration with hematocrit often exceeding 45-50%, immobility from hospitalization, and estrogen-driven hepatic clotting factor synthesis. VTE is the most dangerous medical complication of severe OHSS, and unlike typical pregnancy-associated VTE that affects the lower extremities, OHSS-associated VTE has a distinctive predilection for upper extremity and cerebral venous locations -- a pattern attributed to the massive hemoconcentration and rostral distribution of the hypercoagulable insult. LMWH should continue throughout hospitalization and for 2-6 weeks after discharge in pregnant patients, as the hypercoagulable state persists while hCG levels remain elevated. Compression stockings and early ambulation are standard adjuncts. Third, therapeutic paracentesis is the key interventional procedure and often the most immediately effective. Transvaginal ultrasound-guided paracentesis is preferred because it provides direct access to pelvic ascites. Benefits are immediate: symptom relief, reduced intra-abdominal pressure improving both renal perfusion and urine output, and improved pulmonary function from reduced diaphragmatic elevation. Large-volume paracentesis (2-4 liters or more per session) may be required, with 25% albumin replacement to maintain oncotic pressure after large-volume drainage. The procedure can be repeated as clinically indicated, sometimes daily in the most severe cases."
+      },
+      {
+        "id": "s6",
+        "type": "scenario",
+        "prompt": "A 29-year-old at 5 weeks gestation (IVF pregnancy, hCG trigger, DET) is admitted with severe OHSS: Hct 48%, WBC 28,000, Cr 1.8, tense ascites, bilateral pleural effusions with dyspnea at rest. She asks if terminating the pregnancy would make her better. How do you manage this conversation and her care?",
+        "branches": [
+          {
+            "label": "Recommend pregnancy termination to remove the hCG stimulus driving OHSS",
+            "optimal": false,
+            "feedback": "Pregnancy termination is NOT indicated solely for OHSS management. While OHSS resolution does track with declining hCG, supportive care (volume resuscitation, paracentesis, VTE prophylaxis) is the appropriate approach. Late-onset pregnancy-associated OHSS resolves as hCG stabilizes, typically over 2-3 weeks. The decision about pregnancy continuation should be made by the patient for reasons beyond OHSS management."
+          },
+          {
+            "label": "Aggressive supportive care: IV crystalloid, LMWH prophylaxis, transvaginal paracentesis, thoracentesis if needed; counsel that OHSS will improve as hCG stabilizes over 2-3 weeks",
+            "optimal": true,
+            "feedback": "Correct. Management focuses on the three pillars: IV volume expansion (target UOP >=20-30 mL/hr), VTE prophylaxis with LMWH (continue for weeks after discharge given pregnancy), and therapeutic paracentesis for symptomatic ascites. Thoracentesis may be required for the pleural effusions causing dyspnea. Counsel that this is late-onset OHSS driven by endogenous pregnancy hCG, which follows a more prolonged course (2-3 weeks or longer) but will improve as hCG levels plateau. Pregnancy termination is NOT indicated for OHSS management. Monitor electrolytes closely (hyponatremia, hyperkalemia), renal function, and liver enzymes."
+          },
+          {
+            "label": "Transfer to ICU immediately and start IV furosemide plus dopamine for renal perfusion",
+            "optimal": false,
+            "feedback": "ICU transfer may be appropriate given her critical features (dyspnea at rest, bilateral pleural effusions, Cr 1.8). However, furosemide is contraindicated -- it worsens intravascular depletion. Renal-dose dopamine (2-5 mcg/kg/min) was historically used for oliguria in OHSS but is no longer routinely recommended. The correct renal perfusion strategy is isotonic crystalloid volume expansion followed by paracentesis, which improves renal function by reducing intra-abdominal pressure."
+          }
+        ]
+      },
+      {
+        "id": "s7",
+        "type": "teach",
+        "heading": "Critical OHSS Complications: VTE, ARDS, and Renal Failure",
+        "content": "Critical OHSS requires ICU-level management for life-threatening complications that can affect virtually every organ system. Venous thromboembolism is the most dangerous medical complication and the leading cause of OHSS-related mortality. The thrombotic risk arises from a convergence of Virchow's triad elements: hemoconcentration with hematocrit exceeding 45% and frequently reaching 55% or higher (stasis and hypercoagulability), immobilization from pain and hospitalization (stasis), and estrogen-mediated hepatic clotting factor synthesis combined with VEGF-driven endothelial activation (endothelial injury). Both venous and arterial events are reported, including DVT, pulmonary embolism, internal jugular vein thrombosis, upper extremity DVT, stroke, and myocardial infarction -- the latter two being highly unusual in reproductive-age women but clearly documented in OHSS. ARDS results from pulmonary capillary leak and massive pleural effusions causing respiratory compromise that may require mechanical ventilation. Thoracentesis is indicated for symptomatic pleural effusions causing significant respiratory compromise; massive hydrothorax unresponsive to paracentesis may rarely require chest tube drainage. Acute renal failure occurs from renal hypoperfusion secondary to intravascular depletion and increased intra-abdominal pressure from tense ascites -- paracentesis often produces immediate and dramatic improvement in urine output by relieving the abdominal compartment pressure on renal veins. Dialysis is needed in refractory cases. Pericardial effusion with tamponade physiology and sepsis are rare but reported critical complications. Electrolyte management must address dilutional hyponatremia from third-spacing, hyperkalemia from hemoconcentration and renal impairment, and hepatic dysfunction with elevated transaminases. Reassurance about timeline is clinically important: early-onset OHSS typically resolves within 7-10 days (by menses in non-pregnant cycles), while late-onset pregnancy-associated OHSS may persist 2-3 weeks or longer as hCG continues to rise during early gestation. The preventive paradigm is paramount: the five Grade A prevention strategies are vastly more effective than any treatment once OHSS has developed. The best management of critical OHSS is to have prevented it entirely."
+      },
+      {
+        "id": "s8",
+        "type": "summary",
+        "heading": "Key Takeaways: OHSS Management",
+        "content": "OHSS classification: Mild (distension, no labs), Moderate (US ascites, Hct >41%, WBC >15K), Severe (clinical ascites, Hct >45%, WBC >25K, Cr >1.6), Critical (VTE, ARDS, ARF). Diuretics are CONTRAINDICATED at every stage -- fluid is extravascular; diuretics deplete intravascular volume. Severe OHSS management triad: IV crystalloid (target UOP >=20-30 mL/hr) + LMWH prophylaxis + transvaginal paracentesis. OHSS-VTE favors upper extremity and cerebral locations (unusual pattern). VTE prophylaxis continues 2-6 weeks post-discharge in pregnant patients. Cabergoline is a prevention agent (started on trigger day), not a treatment for established disease. Pregnancy termination is NOT indicated for OHSS management. Early OHSS resolves in 7-10 days; late-onset (pregnancy-driven) OHSS persists 2-3 weeks or longer. Prevention is vastly superior to treatment.",
+        "testCards": []
+      }
+    ],
+    "relatedSummaries": [],
+    "citations": []
+  },
+  {
+    "id": "TT-D12-03",
+    "domain": 12,
+    "title": "ART Surgical Emergencies: Ovarian Torsion, Hemorrhage, and Ectopic",
+    "estimatedMinutes": 18,
+    "steps": [
+      {
+        "id": "s1",
+        "type": "teach",
+        "heading": "Ovarian Torsion After Ovarian Stimulation",
+        "content": "Ovarian torsion risk is elevated during and after controlled ovarian stimulation because of enlarged, heavy, hypervascular ovaries that create increased rotational momentum around the infundibulopelvic ligament. The highest risk window extends from active stimulation through 2-3 weeks post-retrieval, with particular vulnerability in patients who develop OHSS where ovarian enlargement may exceed 10-12 cm in diameter. The increased ovarian mass and the additional weight of follicular fluid and corpus luteum formation create the mechanical conditions for torsion. Symptoms include acute onset of unilateral lower abdominal or pelvic pain, often accompanied by nausea and vomiting. The pain may be intermittent if torsion-detorsion episodes occur, which can confuse the clinical picture. Diagnosis is supported by Doppler ultrasound demonstrating absent or diminished ovarian blood flow, but the sensitivity of Doppler is imperfect -- torsion can occur intermittently with preserved arterial flow between episodes, producing a falsely reassuring study. The whirlpool sign (twisted vascular pedicle visible on grayscale ultrasound) increases specificity when present but is not always identifiable. In the setting of a hyperstimulated ovary, any acute unilateral pelvic pain should be treated as presumed torsion until proven otherwise, even with a normal Doppler examination. Clinical suspicion must override imaging in this context. The management principle is surgical detorsion via laparoscopy with preservation of the ovary whenever possible, even when the ovary appears compromised. Ovaries that appear dusky, ischemic, or frankly necrotic at surgery frequently recover both morphology and endocrine function after detorsion. Oophorectomy should be reserved for cases where the ovary is clearly nonviable after a period of observation following untwisting, which is rare. Importantly, GnRH agonist trigger with freeze-all may reduce torsion risk compared to hCG trigger because it produces less sustained ovarian enlargement from the shorter duration of LH-like activity, though it does not eliminate the risk entirely since the ovaries are already enlarged from stimulation itself."
+      },
+      {
+        "id": "s2",
+        "type": "scenario",
+        "prompt": "A 32-year-old presents 10 days after oocyte retrieval (27 oocytes retrieved, developing moderate OHSS) with sudden severe right lower quadrant pain, nausea, and vomiting. Doppler ultrasound shows an enlarged right ovary (9 cm) with decreased but present arterial flow. What is your next step?",
+        "branches": [
+          {
+            "label": "Reassure and observe -- Doppler shows flow is present, so torsion is unlikely",
+            "optimal": false,
+            "feedback": "Preserved Doppler flow does NOT exclude torsion. Intermittent torsion-detorsion episodes can maintain arterial flow between episodes, producing a falsely reassuring study. In a patient with a 9 cm hyperstimulated ovary, acute unilateral pain with nausea and vomiting should be treated as torsion until proven otherwise. Observation risks ovarian loss from delayed detorsion."
+          },
+          {
+            "label": "Proceed to diagnostic laparoscopy with plans for detorsion if torsion is confirmed",
+            "optimal": true,
+            "feedback": "Correct. Clinical suspicion in the setting of enlarged hyperstimulated ovaries with acute unilateral pain warrants surgical exploration regardless of Doppler findings. Laparoscopic detorsion with ovarian conservation is the standard approach. Even ischemic-appearing ovaries frequently recover function after detorsion. Oophorectomy should be avoided unless the ovary is clearly nonviable after unwinding. The 9 cm ovary in the context of moderate OHSS places this patient squarely in the high-risk torsion window."
+          },
+          {
+            "label": "Order CT angiography for definitive vascular assessment before deciding on surgery",
+            "optimal": false,
+            "feedback": "CT angiography introduces radiation exposure (concerning if early pregnancy is possible), delays definitive management, and does not substantially improve diagnostic accuracy over clinical judgment in this clinical context. The combination of hyperstimulated ovary, acute unilateral pain, and nausea is sufficient for surgical exploration. Diagnostic laparoscopy is both diagnostic and therapeutic."
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "type": "teach",
+        "heading": "Retrieval-Associated Hemorrhage and Infection",
+        "content": "Oocyte retrieval is performed via transvaginal ultrasound-guided follicular aspiration using a 16-18 gauge needle attached to continuous suction at 100-200 mmHg, typically 34-36 hours after trigger administration under conscious sedation or general anesthesia. Clinically significant hemorrhage complicates 0.1-0.5% of procedures. Most bleeding originates from the ovarian surface vessels punctured during needle aspiration and is self-limited, resorbing spontaneously from the peritoneal cavity over days to weeks. Vaginal fornix bleeding from the needle puncture site occasionally requires vaginal packing or suture ligation under direct visualization. Intraperitoneal hemorrhage requiring blood transfusion occurs in fewer than 0.1% of retrievals. Internal iliac artery injury and retroperitoneal hemorrhage have been reported but are extremely rare and may require interventional radiology or surgical management. Risk factors for significant hemorrhage include inherited or acquired coagulopathies, anticoagulant or antiplatelet use, high number of needle passes through the vaginal fornix, and difficult access anatomy such as endometriomas or posteriorly positioned ovaries requiring traversal of bowel or significant pelvic vessels. Follicular flushing adds no benefit to aspiration alone for oocyte recovery in standard cycles but may be considered when very few follicles are present. Pelvic infection after retrieval (pelvic abscess, tubo-ovarian abscess) occurs at a rate of 0.3-0.6%. Endometrioma aspiration carries a higher infection risk because the endometrioma contents provide a favorable bacterial growth medium, and some practitioners use antibiotic irrigation of the endometrioma cavity or targeted prophylactic antibiotics specifically for these patients. Routine prophylactic antibiotics (typically doxycycline or azithromycin) are commonly administered before all retrievals though the evidence base for universal prophylaxis remains limited. Other rare complications include inadvertent bowel puncture (usually self-healing without intervention), ureteral injury, and anesthetic complications. Importantly, all IVF programs are required by ASRM to maintain a written emergency plan addressing these surgical complications as well as broader emergencies including natural disasters and pandemics (ASRM-PCD-040). The plan must be distributed to all staff, reviewed annually, and practiced annually through simulation."
+      },
+      {
+        "id": "s4",
+        "type": "teach",
+        "heading": "Heterotopic Pregnancy: The Signature ART Complication",
+        "content": "Heterotopic pregnancy -- simultaneous intrauterine and ectopic pregnancy -- is the signature ART complication from a board examination standpoint and one of the highest-yield topics for the ABOG certifying exam. In natural conception, the incidence is vanishingly rare at an estimated 1 in 30,000 pregnancies. After ART, the rate rises dramatically to approximately 1 in 100 to 1 in 500 clinical pregnancies, representing a 60- to 300-fold increase attributable to the transfer of multiple embryos and the higher baseline ectopic rate in the ART population (many patients have tubal factor infertility). Ectopic pregnancy after IVF occurs at an overall rate of 2-5%, driven by retrograde embryo migration through the fallopian tube (which occurs even with intrauterine transfer), underlying tubal pathology (especially hydrosalpinx, which should ideally be removed before transfer), double embryo transfer (higher ectopic risk than single), deep fundal embryo placement, and excessive transfer volume. The clinical trap that board examiners consistently test is this: the presence of a confirmed intrauterine pregnancy does NOT exclude a concurrent ectopic pregnancy after ART. In natural conception, clinicians routinely stop looking once an IUP is confirmed, but this reflex must be overridden in ART pregnancies. Any IVF patient presenting with pelvic pain, adnexal mass, or free peritoneal fluid should be evaluated for heterotopic pregnancy regardless of whether an intrauterine pregnancy has been documented on ultrasound. Management of the ectopic component must preserve the intrauterine pregnancy, which fundamentally changes the treatment algorithm. Laparoscopic salpingectomy is the standard surgical approach for the ectopic component. Ultrasound-guided local injection of potassium chloride (KCl) directly into the ectopic gestational sac is a nonsurgical alternative that avoids general anesthesia. Systemic methotrexate is absolutely contraindicated because it is a folate antagonist that would terminate the viable intrauterine pregnancy along with the ectopic. This distinction between systemic and local therapy is one of the most commonly tested ART complication questions on REI boards."
+      },
+      {
+        "id": "s5",
+        "type": "checkpoint",
+        "prompt": "A patient at 6 weeks after IVF (two blastocysts transferred) has a confirmed intrauterine pregnancy on ultrasound. She now presents with right-sided pelvic pain and vaginal spotting. Ultrasound shows the IUP plus a right adnexal mass with a yolk sac. Quantitative hCG is 18,000 mIU/mL. The consulting physician recommends systemic methotrexate. What is your response?",
+        "reveal": "Systemic methotrexate is CONTRAINDICATED. This is a heterotopic pregnancy -- simultaneous IUP and ectopic -- occurring after DET. Systemic methotrexate would terminate the viable intrauterine pregnancy. The correct management options are: (1) laparoscopic salpingectomy to remove the ectopic while preserving the IUP, which is the standard surgical approach; or (2) ultrasound-guided local injection of KCl directly into the ectopic gestational sac, which avoids general anesthesia. The elevated hCG and presence of a yolk sac in the adnexal mass confirm the ectopic is a living pregnancy, not a corpus luteum. The incidence of heterotopic pregnancy after ART is 1/100 to 1/500 (compared with 1/30,000 natural), so this diagnosis should always be on the differential after IVF, especially with DET. The key board principle: a confirmed IUP does NOT exclude ectopic after ART."
+      },
+      {
+        "id": "s6",
+        "type": "reveal",
+        "heading": "ART Surgical Complication Quick-Reference",
+        "table": {
+          "columns": [
+            "Complication",
+            "Incidence",
+            "Key Diagnostic Feature",
+            "Management",
+            "Board Pearl"
+          ],
+          "rows": [
+            [
+              "Ovarian torsion",
+              "Elevated in stimulated/OHSS ovaries",
+              "Acute unilateral pain +/- decreased Doppler flow",
+              "Laparoscopic detorsion; conserve ovary",
+              "Normal Doppler does NOT exclude torsion"
+            ],
+            [
+              "Retrieval hemorrhage (significant)",
+              "0.1-0.5%",
+              "Post-retrieval pain, falling Hct, free fluid",
+              "Observation vs. laparoscopy; transfusion <0.1%",
+              "Higher risk with endometriomas, coagulopathy"
+            ],
+            [
+              "Pelvic infection post-retrieval",
+              "0.3-0.6%",
+              "Fever, pelvic pain, leukocytosis days post-retrieval",
+              "Antibiotics; drainage if abscess",
+              "Higher risk with endometrioma aspiration"
+            ],
+            [
+              "Heterotopic pregnancy",
+              "1/100-1/500 after ART",
+              "IUP confirmed + adnexal mass/pain",
+              "Salpingectomy or local KCl; NO systemic MTX",
+              "IUP does not exclude ectopic after ART"
+            ],
+            [
+              "Ectopic pregnancy",
+              "2-5% after IVF",
+              "Adnexal mass, no IUP, rising hCG",
+              "Salpingectomy, local MTX, or systemic MTX",
+              "Risk: tubal disease, hydrosalpinx, DET"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "type": "scenario",
+        "prompt": "You are developing your IVF program's emergency plan. ASRM requires specific elements. A new fellow asks whether an emergency plan is really necessary since your clinic has never had a major adverse event. What essential elements must the plan include?",
+        "branches": [
+          {
+            "label": "An emergency plan is optional but best practice; focus on having good malpractice insurance",
+            "optimal": false,
+            "feedback": "ASRM requires ALL IVF programs to implement a written emergency plan (PCD-040, 2021). This is not optional. The plan must be specific to the program's geographic location and address both procedural emergencies and natural disasters/pandemics."
+          },
+          {
+            "label": "A written plan covering personnel/patient safety, cryopreserved specimen protection, treatment continuation/cessation decisions, and records protection; distributed to all staff, reviewed annually, practiced annually",
+            "optimal": true,
+            "feedback": "Correct. The four essential domains are: (1) safety of personnel and patients; (2) preservation of cryopreserved specimens -- liquid nitrogen tanks must be topped off and moved when advance warning exists, with duplicate ownership records at a separate site; (3) continuation or cessation of treatment decisions; and (4) protection of clinic and patient records (backed up at a secure remote location, HIPAA-compliant). The plan must be in writing, distributed to all staff, reviewed annually, and practiced annually. Additional requirements include notifying police about stored human specimens, posting signage with relocation plans, and obtaining informed consent that acknowledges the clinic cannot guarantee specimen viability during disasters."
+          },
+          {
+            "label": "A plan is needed but only for natural disasters relevant to our region",
+            "optimal": false,
+            "feedback": "The plan must address both location-specific disasters (hurricanes, earthquakes, tornadoes) AND universal emergencies (pandemics, fires, floods, power outages, terrorist attacks). COVID-19 reinforced why pandemic planning is essential regardless of location. The plan must also account for loss of ordinary communication methods and scenarios where staff or patients must evacuate."
+          }
+        ]
+      },
+      {
+        "id": "s8",
+        "type": "summary",
+        "heading": "Key Takeaways: ART Surgical Emergencies",
+        "content": "Ovarian torsion: highest risk during stimulation and 2-3 weeks post-retrieval, especially with OHSS. Normal Doppler does not exclude torsion. Laparoscopic detorsion with ovarian conservation is the standard -- even ischemic ovaries frequently recover. Retrieval hemorrhage: clinically significant in 0.1-0.5%; transfusion needed in <0.1%; higher risk with endometriomas and coagulopathies. Pelvic infection: 0.3-0.6%; higher with endometrioma aspiration. Heterotopic pregnancy: 1/100-1/500 after ART (vs. 1/30,000 natural); confirmed IUP does NOT exclude ectopic; systemic methotrexate is contraindicated with viable IUP; use salpingectomy or local KCl. IVF emergency plans are mandatory: four domains (personnel, specimens, treatment, records), written, distributed, reviewed annually, practiced annually.",
+        "testCards": []
+      }
+    ],
+    "relatedSummaries": [],
+    "citations": []
+  },
+  {
+    "id": "TT-D12-04",
+    "domain": 12,
+    "title": "Multiple Pregnancy Prevention: The eSET Evidence and Decision Framework",
+    "estimatedMinutes": 20,
+    "steps": [
+      {
+        "id": "s1",
+        "type": "teach",
+        "heading": "The Scope of the Problem: Epidemiology of Iatrogenic Multiples",
+        "content": "Multiple gestation is the most frequent adverse outcome of infertility treatment, and ASRM states unequivocally that the goal of treatment is for each patient to have one healthy child at a time. The epidemiology frames the scale. Twin births increased 79% from 1 in 53 births (1980) to 1 in 29 (2014), then began declining with a 1% annual reduction and 4% overall decrease by 2018. Higher-order multiples (HOM) surged 400% from fewer than 45 per 100,000 births in 1980 to a peak of 193 per 100,000 in 1998, then declined 52% to 93 per 100,000 by 2018. ART-specific trends mirror this trajectory: IVF twins fell from greater than 30% in 1998 to 9.7% in 2018, and IVF HOM from 7% to 0.2%. The SET rate evolved from below 10% before 2009 to 67.3% in 2018, directly driving these improvements. A commonly tested board principle: most HOM come from ovulation induction and ovarian stimulation with IUI, not from IVF. The relative contributions show twins arise 60% naturally, 21-32% from OI/OS, and 8-16% from ART, while HOM arise 20% naturally, 39-67% from OI/OS, and 13-44% from ART. The incidence of twins from infertility treatment is more than 20 times greater than natural conception; for HOM, more than 100 times higher. Maternal complications escalate steeply: preeclampsia rises from 6% (singleton) to 10-12% (twin) to 25-60% (triplet) to over 60% (quadruplet); delivery before 37 weeks from 10% to 50% to 92% to over 95%. Average birth weight drops from 3,358 g to 2,347 g to 1,687 g. Medical expenses for twins are approximately 5 times singleton costs; for HOM approximately 20 times. Monozygotic twinning occurs at approximately 4 per 1,000 live births regardless of age, race, or parity, with an approximately 2-fold increase with ART independent of the number of embryos transferred."
+      },
+      {
+        "id": "s2",
+        "type": "reveal",
+        "heading": "ASRM/SART Embryo Transfer Limit Table (2021, 8th Iteration)",
+        "table": {
+          "columns": [
+            "Age Group",
+            "Euploid (Cleavage / Blastocyst)",
+            "Other Favorable (Cleavage / Blastocyst)",
+            "Not Euploid/Favorable (Cleavage / Blastocyst)"
+          ],
+          "rows": [
+            [
+              "<35",
+              "1 / 1",
+              "1 / 1",
+              "<=2 / <=2"
+            ],
+            [
+              "35-37",
+              "1 / 1",
+              "1 / 1",
+              "<=3 / <=2"
+            ],
+            [
+              "38-40",
+              "1 / 1",
+              "<=3 / <=2",
+              "<=4 / <=3"
+            ],
+            [
+              "41-42",
+              "1 / 1",
+              "<=4 / <=3",
+              "<=5 / <=3"
+            ],
+            [
+              ">=43 (autologous)",
+              "Insufficient data for specific limits",
+              "Insufficient data",
+              "Insufficient data"
+            ],
+            [
+              "Donor oocytes",
+              "Use DONOR age, not recipient",
+              "Use DONOR age",
+              "Use DONOR age"
+            ],
+            [
+              "Gestational carrier",
+              "SET strongly recommended",
+              "Follow oocyte source age",
+              "Follow oocyte source age"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "type": "teach",
+        "heading": "The eSET Evidence: Euploid and Morphology-Selected",
+        "content": "The evidence for elective single embryo transfer is definitive for euploid embryos and increasingly compelling for morphology-selected blastocysts. Forman et al. conducted the landmark noninferiority RCT comparing euploid eSET to untested double embryo transfer (DET): eSET achieved 60.7% ongoing pregnancy versus 65.1% for DET (noninferiority established), with dramatically reduced multiple pregnancy. This trial established the principle that the marginal benefit of transferring a second embryo is overwhelmingly offset by the risk of multiple gestation. ASRM data from euploid transfers are even more striking: eSET 56% versus DET 57% live birth rate but 0% versus 65% multiple pregnancy rate -- the risk-benefit ratio overwhelmingly favors eSET. The recommendation is unambiguous: single euploid embryo transfer regardless of patient age. For non-euploid embryos, the favorable prognosis definition from the ASRM/SART transfer limits guideline determines whether SET or DET is appropriate. Favorable prognosis requires any one of: surplus embryos available for cryopreservation, prior IVF live birth, vitrified day 5/6 blastocysts, first FET cycle, or euploid embryos. Patients under 35 with favorable prognosis should receive SET even without PGT-A testing. An important population-level metric: nearly half of all ART multiple gestations occur in women under 35 when two fresh or frozen blastocysts are transferred, making this age group the primary target for SET adoption. The 2017 SART data showed 12.4% of successful women under 38 had twin gestation, down from 23% in 2014, directly reflecting the increasing adoption of SET guidelines. The STAR Trial (RCT) evaluated whether PGT-A improves outcomes sufficiently to justify its use primarily as a tool for promoting SET adoption -- it did NOT show improved ongoing pregnancy rates with single euploid blastocyst versus morphology-selected single blastocyst transfer. ASRM concluded that data are insufficient to recommend routine PGT-A purely for increasing SET, though PGT-A may be useful for individual clinical decision-making in patients weighing SET versus DET."
+      },
+      {
+        "id": "s4",
+        "type": "checkpoint",
+        "prompt": "In donor oocyte IVF cycles, what age should determine the number of embryos transferred -- the recipient's age or the donor's age? And what does ASRM recommend about GC (gestational carrier) cycles?",
+        "reveal": "Donor oocyte cycles should use the DONOR's age, not the recipient's age, to determine the number of embryos transferred. The rationale is that oocyte quality (and therefore implantation potential and multiple pregnancy risk) is determined by the age of the oocyte, not the uterus. Since most donors are under 35, this means most donor oocyte cycles should follow the under-35 guidelines: single euploid transfer, or SET for favorable prognosis. For gestational carrier cycles, ASRM strongly recommends single embryo transfer for ALL GC cycles given the health risks of multiple gestation for the carrier. At minimum, age-related limits based on the oocyte source age should be followed. SART data reveal a concerning reality: 78.6% of over 30,000 reviewed GC cycles had more than one embryo transferred, resulting in 34% twins and 2% HOM among 13,380 deliveries. Programs with multiple pregnancy rates well above the SART average may be audited, and persistent noncompliance may result in SART expulsion."
+      },
+      {
+        "id": "s5",
+        "type": "teach",
+        "heading": "OI/OS Strategies: Cancellation Criteria and First-Line Agents",
+        "content": "Because most HOM arise from OI/OS rather than IVF, prevention strategies for non-IVF treatment are equally critical for board preparation and clinical practice. Cycle cancellation is recommended when more than 2 follicles reach 16 mm or 3 or more follicles reach 14 mm in women under 40 years undergoing OI or OS. This recommendation derives from a large retrospective cohort of 50,473 cycles that established clear follicle-number thresholds. In women under 38 with more than 2 follicles of 14 mm or greater, there was no improvement in singleton pregnancy rate but a marked increase in multiple gestation risk, meaning the additional follicles only increase the likelihood of multiples without improving the chance of a singleton. Strict cancellation when more than 3 follicles reached 14 mm limited multiple gestation to only 2%. For women over 40, the calculus shifts: up to 3 follicles maintained multiple gestation below 8% while meaningfully increasing pregnancy odds (aOR 5.76), reflecting the lower per-follicle implantation rate in older patients. Letrozole is preferred over clomiphene citrate as first-line ovulation induction for anovulatory infertility based on Cochrane evidence. Letrozole increased live birth (OR 1.68, 95% CI 1.42-1.99) with NO increase in multiples (OR 0.69, not significant) -- this dual advantage of higher efficacy with lower multiple risk is why letrozole has become the first-line agent. ASRM explicitly states it is NOT recommended to use gonadotropins for ovulatory women utilizing timed intercourse or IUI, because the evidence shows pregnancy increases occur only at gonadotropin doses that simultaneously increase multiple gestation risk. For ovulatory women using donor sperm insemination, natural cycle IUI should be considered first-line: ovarian stimulation increased ongoing multiple gestations from 2.4% to 10.8% in a large cohort of 76,643 IUI cycles. The lowest effective gonadotropin starting dose (37.5-75 IU daily) should be used for anovulatory patients who require gonadotropins despite letrozole, with slow dose increases and careful monitoring targeting monofollicular development."
+      },
+      {
+        "id": "s6",
+        "type": "scenario",
+        "prompt": "A 33-year-old with unexplained infertility is undergoing her third IVF cycle. She has two day-5 blastocysts (not PGT-A tested) and one previous IVF cycle resulted in a chemical pregnancy. She insists on transferring both embryos 'to maximize her chances.' How do you counsel her?",
+        "branches": [
+          {
+            "label": "Transfer both embryos -- she has failed previously and her request is reasonable",
+            "optimal": false,
+            "feedback": "A chemical pregnancy does not constitute failed IVF warranting deviation from guidelines. At age 33 with two blastocysts available, she meets ASRM's favorable prognosis criteria (surplus embryo for cryopreservation is available since she has two). The under-35 favorable prognosis recommendation is SET for both cleavage and blastocyst. Nearly half of all ART multiples occur in women under 35 when two fresh or frozen blastocysts are transferred. DET would approximately double her multiple pregnancy risk without proportionally improving her live birth rate."
+          },
+          {
+            "label": "Recommend SET; explain the transfer table, the favorable prognosis definition, and the cumulative LBR data",
+            "optimal": true,
+            "feedback": "Correct. She is under 35 with blastocysts and meets favorable prognosis criteria (surplus embryo available for cryo). ASRM and SART strongly recommend SET in this situation. The counseling should include: (1) single blastocyst transfer provides similar per-cycle live birth rates to DET with dramatically reduced twin risk; (2) a chemical pregnancy does not negate favorable prognosis; (3) cumulative live birth rates with sequential SET equal or exceed those with DET when accounting for the FET using the second embryo; (4) twins carry real medical risks (preeclampsia 10-12%, delivery <37 weeks 50%, costs 5x singleton). If she deviates from guidelines, the justification must be documented in the record."
+          },
+          {
+            "label": "Compromise and recommend PGT-A first, then transfer whichever embryo is euploid",
+            "optimal": false,
+            "feedback": "While PGT-A might identify a euploid embryo for confident SET, the STAR Trial showed no improved ongoing pregnancy rates with PGT-A single euploid blastocyst versus morphology-selected SET. ASRM states data are insufficient to recommend routine PGT-A purely for increasing SET. The simpler and evidence-supported approach is to transfer one blastocyst based on morphology and cryopreserve the second. PGT-A adds cost, time, and a small embryo loss risk without demonstrated benefit in this scenario."
+          }
+        ]
+      },
+      {
+        "id": "s7",
+        "type": "teach",
+        "heading": "Vanishing Twin, MFPR, and Compliance",
+        "content": "Vanishing twin phenomenon is observed in 12-38% of ART-associated multiples, making it a common occurrence that patients and clinicians must understand. The surviving twin is not unaffected: mean birth weight is approximately 120 g lower (3,204 g versus 3,325 g for singletons), SGA risk increases with an OR of 2.78 (95% CI 1.11-7.14) when the co-twin demise occurs after 8 weeks of gestation, the risk escalates further with later demise (>22 weeks: OR 9.09), and cerebral impairment risk is elevated with a relative risk of 6.1 (95% CI 1.5-8.3). Preterm delivery before 37 weeks is also more common: 13.2% in surviving twins versus 9.0% in true singletons (P<0.001). These data reinforce a critical point: multiple gestation -- even when it ultimately results in a singleton delivery through spontaneous reduction -- carries residual perinatal risk that is not equivalent to a primary singleton pregnancy. Multifetal pregnancy reduction (MFPR) should be performed only in specialized centers and must be regarded as salvage for an adverse outcome, never a planned strategy. The data on benefit are strongest for quadruplets or higher reduced to twins: preterm delivery at less than 28 weeks drops from 9.8% to 2.9% (OR 0.30); preterm at less than 32 weeks from 25.1% to 8.9% (OR 0.36). Triplet reduction to twins also generally improves outcomes but the analysis is more nuanced. ASRM's compliance and enforcement framework includes specific documentation requirements when exceeding recommended transfer limits: patient age, parity, medical conditions, embryo quality, cryopreservation opportunity, overall prognosis, and the counseling provided must all be recorded in the permanent medical record. Programs generating multiple pregnancy rates well above the SART average may be audited, with persistent noncompliance potentially resulting in SART expulsion -- a meaningful institutional consequence. Insurance coverage mandates for IVF are associated with transfer of fewer embryos and lower HOM birth rates, providing a policy lever for population-level outcome improvement."
+      },
+      {
+        "id": "s8",
+        "type": "summary",
+        "heading": "Key Takeaways: Multiple Pregnancy Prevention",
+        "content": "The goal is one healthy child at a time. Single euploid embryo transfer regardless of age. Most HOM come from OI/OS, not IVF (39-67% from OI/OS vs. 13-44% from ART). Embryo transfer limits: 2021 table is the 8th iteration since 1998; euploid = 1 at all ages; favorable prognosis under 35 = 1. Donor oocyte cycles: use donor age. GC cycles: SET strongly recommended (78.6% of GC cycles transfer >1 embryo, yielding 34% twins). OI/OS cancellation criteria (women <40): >2 follicles >=16 mm or >=3 follicles >=14 mm. Letrozole over CC for anovulatory infertility: LBR OR 1.68, no increase in multiples. Do not use gonadotropins for ovulatory women with TIC/IUI. Vanishing twin: SGA OR 2.78 after 8 weeks; cerebral impairment RR 6.1. MFPR is salvage, not strategy. Document deviations; SART may audit and expel.",
+        "testCards": []
+      }
+    ],
+    "relatedSummaries": [],
+    "citations": []
+  },
+  {
+    "id": "TT-D12-05",
+    "domain": 12,
+    "title": "Neonatal Outcomes After ART: What to Counsel Patients",
+    "estimatedMinutes": 18,
+    "steps": [
+      {
+        "id": "s1",
+        "type": "teach",
+        "heading": "ART Singleton Outcomes: Separating the Treatment From the Patient",
+        "content": "Counseling patients about ART-associated neonatal risks requires carefully distinguishing between risks attributable to the ART procedure itself, risks from the underlying infertility or subfertility, and risks from multiple gestation. This three-way distinction is clinically essential because patients frequently ask whether 'the IVF' caused an adverse outcome, when the answer is often more nuanced and the procedure may not be the primary driver. ART singletons have modestly elevated risks compared to spontaneously conceived singletons across multiple perinatal outcomes. Low birth weight (LBW, <2,500 g) occurs in approximately 8-9% of ART singletons versus 6-7% of naturally conceived singletons. Preterm birth (<37 weeks) is similarly elevated at approximately 11-12% versus 9-10%. Very low birth weight (<1,500 g) and very preterm birth (<32 weeks) show smaller absolute increases but are clinically significant given their association with neonatal morbidity. These differences persist even after restricting the analysis strictly to singletons, eliminating the confounding effect of multiple gestation that historically inflated ART outcome statistics. The causal pathways underlying these differences remain debated and likely multifactorial. Subfertility itself is an independent risk factor for adverse obstetric outcomes -- population-based studies of subfertile couples who eventually conceive spontaneously without treatment show elevated preterm birth and LBW rates compared to the general fertile population, suggesting the underlying biological condition rather than its treatment drives at least some of the excess risk. The in vitro culture environment may independently contribute: extended culture to blastocyst stage has been associated with slightly higher birth weight and even macrosomia (large for gestational age) compared with cleavage-stage transfer in some studies, suggesting that culture conditions and media composition influence fetal growth trajectories through epigenetic or metabolic mechanisms. Ovarian stimulation itself, independent of the IVF procedure, may alter endometrial receptivity and early implantation dynamics through supraphysiologic estradiol exposure. Fresh versus frozen embryo transfer outcomes provide additional mechanistic insight, discussed in the next step."
+      },
+      {
+        "id": "s2",
+        "type": "teach",
+        "heading": "Fresh Versus Frozen Transfer: The Perinatal Outcome Paradox",
+        "content": "The comparison between fresh and frozen embryo transfer outcomes has produced one of the more counterintuitive findings in ART research, and understanding the nuance is essential for accurate patient counseling. Frozen embryo transfer (FET) singletons have LOWER rates of low birth weight, preterm birth, and small for gestational age (SGA) compared with fresh transfer singletons. This finding is thought to reflect the detrimental effects of supraphysiologic estradiol levels from ovarian stimulation on endometrial receptivity and early placentation in fresh cycles. The stimulated endometrium may develop altered vascular architecture leading to suboptimal trophoblast invasion and defective spiral artery remodeling. However, FET introduces its own distinct risk profile. FET singletons have HIGHER rates of large for gestational age (LGA) and macrosomia compared with fresh transfer, and some studies demonstrate increased hypertensive disorders of pregnancy (preeclampsia, gestational hypertension). The preeclampsia association is a particularly active area of investigation and may relate to the absence of a corpus luteum in programmed FET cycles using exogenous estrogen and progesterone preparation. The corpus luteum produces vasoactive substances -- particularly relaxin and VEGF -- that appear important for normal maternal cardiovascular adaptation during the first trimester, including appropriate vasodilation and blood volume expansion. When these signals are absent in a programmed cycle without ovulation, the maternal cardiovascular adaptation may be incomplete, predisposing to hypertensive complications. Natural cycle or modified natural cycle FET, which preserves corpus luteum function through spontaneous or triggered ovulation, may mitigate this risk, though large prospective trials directly comparing programmed versus natural cycle FET for hypertensive outcomes are still needed. The net clinical implication is that neither fresh nor frozen transfer is universally superior for perinatal outcomes. Freeze-all strategies are justified for OHSS prevention based on strong evidence (Grade A), but the blanket assumption that frozen transfer is inherently safer than fresh for neonatal outcomes requires careful qualification. The clinical decision should weigh the patient's specific risk profile, particularly OHSS risk, against these nuanced and sometimes directionally opposite outcome differences."
+      },
+      {
+        "id": "s3",
+        "type": "checkpoint",
+        "prompt": "A patient asks: 'I heard that frozen embryo transfer is safer than fresh for the baby. Should we freeze all my embryos even though I am low-risk for OHSS?' How do you counsel her?",
+        "reveal": "The answer is nuanced. FET singletons do have lower rates of LBW, preterm birth, and SGA compared with fresh transfer singletons -- this is the data supporting the 'frozen is safer' narrative. However, FET singletons have HIGHER rates of LGA, macrosomia, and potentially hypertensive disorders of pregnancy (preeclampsia). The preeclampsia association may relate to absent corpus luteum function in programmed FET cycles. For a low-risk patient, freeze-all is not indicated solely on the basis of neonatal outcomes. Freeze-all is an OHSS prevention strategy (Grade A/Strong, OR 0.26 for OHSS) recommended for high-risk patients, not a universal recommendation. For low-risk patients, fresh transfer remains appropriate. If freeze-all is pursued for other reasons, a natural or modified natural cycle FET (preserving corpus luteum) may mitigate the preeclampsia concern."
+      },
+      {
+        "id": "s4",
+        "type": "teach",
+        "heading": "ICSI-Specific Risks and Imprinting Disorders",
+        "content": "ICSI carries specific counseling points distinct from conventional IVF that are frequently tested on boards. The largest population-based cohort addressing this question (over 308,000 births including more than 6,100 from ART, Davies et al.) found ICSI was associated with a birth defect odds ratio of 1.57 (95% CI 1.30-1.90) compared with natural conception. Conventional IVF alone had a non-significantly elevated OR of 1.24 (95% CI 1.09-1.41). The critical distinction: only ICSI -- not conventional IVF alone -- remained significantly elevated after adjustment for confounders including maternal age, parity, and socioeconomic factors. This finding is substantially confounded by the underlying male factor indication for ICSI: men with abnormal semen parameters, particularly severe oligospermia and non-obstructive azoospermia, have higher rates of chromosomal abnormalities, Y-chromosome microdeletions, and other genetic conditions that are independently associated with birth defects in offspring regardless of the method of conception. Separating the contribution of the ICSI procedure itself from the genetic contribution of the sperm donor remains one of the most methodologically challenging questions in ART outcome research. Imprinting disorders have received particular attention in the ART literature because they could plausibly result from epigenetic disruption during in vitro manipulation. Beckwith-Wiedemann syndrome (BWS) and Angelman syndrome may be more common after ART, though absolute risks remain extremely low (BWS: approximately 1 in 4,000 ART births versus 1 in 13,000 in the general population in some registry analyses). The proposed mechanism involves disruption of imprinted gene methylation at critical loci during in vitro culture, ovarian stimulation, or both, but no specific ART technique has been conclusively identified as the primary driver. The clinical significance for counseling is that the absolute risk increase is very small in individual terms. Long-term developmental studies of IVF and ICSI offspring through childhood and adolescence are broadly reassuring: large cohort studies show no clinically significant differences in cognitive development, behavioral outcomes, educational achievement, or growth trajectories, though follow-up beyond the third decade remains limited."
+      },
+      {
+        "id": "s5",
+        "type": "reveal",
+        "heading": "ART Neonatal Risk Comparison Table",
+        "table": {
+          "columns": [
+            "Risk Factor",
+            "Natural Conception (Reference)",
+            "IVF Singleton",
+            "ICSI Singleton",
+            "FET vs. Fresh Transfer"
+          ],
+          "rows": [
+            [
+              "Birth defect OR",
+              "1.0",
+              "1.24 (NS after adjustment)",
+              "1.57 (significant)",
+              "Similar to IVF overall"
+            ],
+            [
+              "LBW (<2,500g)",
+              "6-7%",
+              "8-9% (modestly elevated)",
+              "Similar to IVF",
+              "FET lower LBW than fresh"
+            ],
+            [
+              "Preterm <37 weeks",
+              "9-10%",
+              "11-12% (modestly elevated)",
+              "Similar to IVF",
+              "FET lower PTB than fresh"
+            ],
+            [
+              "LGA / Macrosomia",
+              "Reference",
+              "Slightly elevated with blastocyst culture",
+              "Similar to IVF",
+              "FET HIGHER LGA than fresh"
+            ],
+            [
+              "Preeclampsia",
+              "Reference",
+              "Slightly elevated",
+              "Similar to IVF",
+              "FET may be higher (programmed cycles)"
+            ],
+            [
+              "Imprinting disorders",
+              "BWS ~1/13,000",
+              "BWS ~1/4,000 (some registries)",
+              "Similar to IVF",
+              "Insufficient comparative data"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "type": "scenario",
+        "prompt": "A 37-year-old couple with severe male factor (NOA, testicular sperm extraction) and a successful ICSI pregnancy is seen at 8 weeks. They are anxious about 'increased birth defect risk from ICSI.' How do you counsel them about the ICSI-specific risk and what is confounded?",
+        "branches": [
+          {
+            "label": "Reassure them that ICSI has no additional risks over conventional IVF",
+            "optimal": false,
+            "feedback": "This is inaccurate. The population data do show a statistically significant birth defect OR of 1.57 for ICSI compared with natural conception, while conventional IVF was not significant after adjustment (OR 1.24). Dismissing the data entirely would undermine trust. The correct approach is to contextualize the risk accurately."
+          },
+          {
+            "label": "Explain the 1.57 OR, contextualize that it is confounded by the underlying male factor (men with severe oligospermia/NOA have higher chromosomal abnormalities independently), and note that absolute risk increases are small",
+            "optimal": true,
+            "feedback": "Correct. The ICSI birth defect OR of 1.57 is a real finding from a large population cohort (>308,000 births). However, it is heavily confounded: men requiring ICSI (especially for NOA) have higher rates of chromosomal abnormalities, Y-chromosome microdeletions, and genetic conditions independently associated with birth defects. Separating the procedure's contribution from the sperm donor's genetics is methodologically challenging. The absolute risk increase is small -- if the baseline birth defect rate is approximately 3%, an OR of 1.57 raises it to approximately 4.7%. Reassure them that long-term developmental studies are reassuring and that standard prenatal screening (first-trimester screen, anatomy scan) is appropriate for their pregnancy."
+          },
+          {
+            "label": "Recommend amniocentesis and detailed genetics workup given the increased risk",
+            "optimal": false,
+            "feedback": "Amniocentesis is invasive and carries approximately 0.1-0.3% procedure-related loss risk. The ICSI birth defect OR of 1.57 is modest and largely reflects structural defects (e.g., hypospadias, cardiac) rather than chromosomal aneuploidies that amniocentesis would detect. Standard prenatal screening (cell-free DNA, first-trimester ultrasound, anatomy scan) is appropriate. Amniocentesis should be offered based on standard indications, not solely because of the ICSI history."
+          }
+        ]
+      },
+      {
+        "id": "s7",
+        "type": "teach",
+        "heading": "Repetitive Oocyte Donation: Cumulative Risk Counseling",
+        "content": "Oocyte donors represent a special counseling population regarding cumulative ART complication risk because they undergo ovarian stimulation and retrieval procedures without any direct reproductive benefit to themselves. ASRM (PCD-049, 2020) recommends limiting donors to no more than 6 stimulated cycles based on a formal cumulative risk assessment. The per-cycle severe OHSS rate is 1-2%, substantially reducible with GnRH agonist trigger. The per-cycle rate of acute complications (pelvic infection, significant hemorrhage, ovarian torsion) is less than 0.5%. When these per-cycle risks are accumulated across multiple donations, the cumulative serious adverse event risk after 6 cycles reaches an estimated 8-13%, which ASRM considers the threshold beyond which the risk-benefit ratio becomes unfavorable for an altruistic participant. Long-term cancer risk has been a persistent concern for donors undergoing repeated high-dose gonadotropin stimulation, but the preponderance of epidemiologic data does not demonstrate an association between ovarian stimulation agents and invasive ovarian or breast cancers. Borderline ovarian tumors may show a weak association in some studies, but the data are inconsistent and confounded by nulliparity. Preliminary AMH data suggest that repetitive donation cycles do not measurably decrease donor ovarian reserve, though long-term fertility follow-up data on former donors remain limited. GnRH agonist triggering should be strongly considered for all oocyte donor cycles to minimize OHSS risk, since the donor has no reproductive interest in the cycle (she does not need a fresh transfer) and can be triggered purely for her safety -- this is the ideal clinical scenario for agonist trigger. Psychological screening before acceptance and ongoing counseling should address the potential for ambivalence and regret, which may emerge perioperatively or years to decades later as the donor's own reproductive circumstances change. An increasingly relevant counseling point is the growing risk of loss of anonymity through direct-to-consumer DNA testing services and genealogy databases, which may effectively compromise donor anonymity regardless of initial contractual arrangements. Previous ASRM guidance recommended limiting sperm donors to 25 pregnancies per 800,000-person catchment area to minimize inadvertent consanguinity risk; oocyte donation presents unique challenges because cryopreservation, oocyte banking, and interstate distribution make pregnancy geographic distribution far less predictable."
+      },
+      {
+        "id": "s8",
+        "type": "summary",
+        "heading": "Key Takeaways: Neonatal Outcomes and ART Counseling",
+        "content": "ART singletons have modestly elevated LBW (~8-9% vs. 6-7%) and preterm birth (~11-12% vs. 9-10%); subfertility itself contributes to this excess risk independent of treatment. FET singletons: lower LBW/SGA than fresh BUT higher LGA/macrosomia and possibly preeclampsia (programmed cycles, absent corpus luteum). ICSI birth defect OR: 1.57 (significant); conventional IVF OR: 1.24 (not significant after adjustment). ICSI risk confounded by underlying male factor genetics. Imprinting disorders (BWS, Angelman): absolute risk very low but may be modestly elevated with ART. Long-term child development is reassuring. Freeze-all is for OHSS prevention, not universally superior for neonatal outcomes. Oocyte donors: maximum 6 cycles (cumulative adverse event risk 8-13%); no demonstrated cancer association; GnRH agonist trigger recommended.",
+        "testCards": []
+      }
+    ],
+    "relatedSummaries": [],
+    "citations": []
+  },
+  {
     "id": "TT-D13-01",
     "domain": 13,
     "title": "Amenorrhea Diagnostic Tree: Primary and Secondary",

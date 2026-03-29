@@ -496,6 +496,371 @@
     "citations": []
   },
   {
+    "id": "TS-D02-09",
+    "domain": 2,
+    "title": "Luteal Phase Support: Progesterone Routes, HCG, and Evidence",
+    "subtitle": "Critical determinant of IVF outcome after controlled ovarian stimulation",
+    "readTime": 10,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "Luteal phase support (LPS) is mandatory in IVF cycles because controlled ovarian stimulation fundamentally disrupts the normal corpus luteum-endometrium axis. During COS, multiple corpora lutea form after oocyte retrieval, but the supraphysiologic estradiol and progesterone produced during stimulation exert negative feedback on pituitary LH secretion. This LH suppression, compounded by follicular aspiration removing granulosa cells, leads to premature luteolysis and a shortened, deficient luteal phase. Without supplementation, implantation rates plummet and early pregnancy loss increases dramatically.\n\nThe disruption is most severe after GnRH agonist trigger, where the endogenous LH/FSH surge lasts only 24-36 hours (compared to 7-10 days of LH-like activity from exogenous hCG). ASRM gives a Grade A/Strong recommendation for adequate luteal support when using GnRH agonist trigger with fresh transfer (ASRM-PCD-016). In the absence of intensive LPS after agonist trigger, live birth rates drop by more than half (OR 0.47, 95% CI 0.31-0.70). After standard hCG trigger, LPS remains standard of care, though the corpus luteum is better sustained by hCG's prolonged half-life.\n\nProgesterone is the backbone of LPS, and the three principal routes are vaginal, intramuscular, and oral (specifically oral micronized or dydrogesterone). Each has distinct pharmacokinetics and clinical considerations. Vaginal progesterone achieves high local endometrial concentrations via the uterine first-pass effect despite lower serum levels (typically 10-20 ng/mL), while intramuscular progesterone in oil (50-100 mg daily) achieves higher serum levels (>20 ng/mL) and more reliable systemic absorption. Oral micronized progesterone has historically been considered inferior due to extensive hepatic first-pass metabolism, but dydrogesterone (a retroprogesterone with higher oral bioavailability) has gained traction with RCT evidence. The LOTUS I and II trials (combined n=3,153) demonstrated non-inferiority of oral dydrogesterone 30 mg/day versus micronized vaginal progesterone 600 mg/day for ongoing pregnancy at 12 weeks, with ongoing pregnancy rates of 37.6% versus 35.4% (LOTUS I) and 37.4% versus 33.1% (LOTUS II)."
+      },
+      {
+        "title": "Evidence and Clinical Protocols",
+        "content": "A Cochrane meta-analysis comparing progesterone versus placebo or no treatment in IVF/ICSI showed that progesterone supplementation significantly improves live birth rates (OR 1.77, 95% CI 1.09-2.86), confirming LPS as standard of care rather than optional. The question is no longer whether to supplement but which route and for how long.\n\nVaginal progesterone formulations include micronized progesterone gel (Crinone 8%, 90 mg daily), micronized progesterone inserts (Endometrin 100 mg 2-3 times daily), and compounded micronized progesterone suppositories (200-800 mg daily). Intramuscular progesterone in oil is typically dosed at 50-100 mg daily. Multiple RCTs and meta-analyses have compared vaginal versus intramuscular routes with broadly equivalent live birth rates, though individual patient tolerance varies considerably -- intramuscular injections carry risks of sterile abscess, sciatic nerve injury, and allergic reactions to the oil carrier, while vaginal preparations can cause local irritation, discharge, and patient preference issues.\n\nThe role of hCG as luteal support (500-1,500 IU repeated doses) was historically common but has largely been abandoned due to increased OHSS risk. A Cochrane review found that hCG for LPS versus progesterone was associated with higher OHSS rates without improving pregnancy outcomes.\n\nEstradiol supplementation in addition to progesterone remains controversial. Some protocols add estradiol valerate 2-6 mg daily, particularly after GnRH agonist trigger where both progesterone and estradiol production collapse. Evidence is mixed, with most meta-analyses showing no significant additional benefit of estradiol beyond progesterone alone after standard hCG trigger, though a theoretical rationale exists for agonist trigger cycles.\n\nDuration of LPS is another clinical question. Most centers continue progesterone through 8-10 weeks of gestation (until the luteoplacental shift is complete), though evidence suggests earlier discontinuation at 5-7 weeks may be safe. The corpus luteum remains the primary progesterone source until approximately 7-9 weeks, when placental progesterone production becomes sufficient. In programmed FET cycles (discussed separately), LPS must continue longer because no corpus luteum exists at all.\n\n| Route | Typical Dose | Serum P4 Level | Advantages | Disadvantages |\n|-------|-------------|----------------|------------|---------------|\n| Vaginal micronized | 200-800 mg/day | 10-20 ng/mL | High uterine first-pass, non-invasive | Local irritation, messy discharge |\n| Vaginal gel (Crinone) | 90 mg/day | 10-15 ng/mL | Convenient delivery system | May accumulate vaginally |\n| IM progesterone in oil | 50-100 mg/day | >20 ng/mL | Reliable systemic levels | Pain, sterile abscess, allergic reaction |\n| Oral dydrogesterone | 30 mg/day (10 mg TID) | Low measurable P4 | Convenient, non-inferior (LOTUS I/II) | Not standard in US; hepatic metabolism |\n| Subcutaneous (Prolutex) | 25 mg/day | Comparable to IM | Less painful than IM | Injection site reactions |"
+      }
+    ],
+    "knowCold": [
+      "LPS with progesterone is mandatory in all IVF cycles -- Cochrane shows LBR OR 1.77 vs. no support",
+      "After GnRH agonist trigger without LPS: LBR drops by >50% (OR 0.47, 95% CI 0.31-0.70) (ASRM-PCD-016, Grade A)",
+      "Vaginal progesterone achieves high endometrial levels via uterine first-pass despite lower serum P4 (10-20 ng/mL)",
+      "IM progesterone in oil 50-100 mg daily: serum P4 >20 ng/mL; risk of sterile abscess and nerve injury",
+      "Oral dydrogesterone 30 mg/day non-inferior to vaginal P4 600 mg/day (LOTUS I and II, combined n=3,153)",
+      "hCG for luteal support increases OHSS risk without improving pregnancy -- largely abandoned (Cochrane)",
+      "Dual trigger (agonist + hCG 1,500 IU) protocol requires intensive LPS: P4 100 mg IM daily + E2 6 mg daily",
+      "Luteoplacental shift occurs at 7-9 weeks; most centers continue LPS through 8-10 weeks",
+      "Estradiol supplementation beyond progesterone shows no consistent benefit after hCG trigger (meta-analyses)",
+      "Suboptimal agonist trigger response (LH <15): 5.2% overall, 25% when trigger-day LH undetectable"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Assuming serum progesterone levels must be >20 ng/mL to confirm adequate luteal support on vaginal progesterone.",
+        "truth": "Vaginal progesterone achieves high LOCAL endometrial concentrations via uterine first-pass effect despite lower serum levels (often 10-20 ng/mL). Serum P4 does not reflect endometrial tissue levels with vaginal administration."
+      },
+      {
+        "trap": "Using hCG boluses for luteal support instead of progesterone to 'simplify' the regimen.",
+        "truth": "hCG for LPS is associated with increased OHSS risk without improving pregnancy outcomes. Progesterone (vaginal or IM) is standard of care. hCG as LPS has been largely abandoned."
+      },
+      {
+        "trap": "Stopping progesterone at the positive pregnancy test because 'the embryo is implanted.'",
+        "truth": "The luteoplacental shift does not complete until 7-9 weeks gestation. Premature progesterone withdrawal before this transition can cause pregnancy loss. Most protocols continue through 8-10 weeks."
+      },
+      {
+        "trap": "Believing oral micronized progesterone (Prometrium) is equivalent to oral dydrogesterone for IVF luteal support.",
+        "truth": "Oral micronized progesterone undergoes extensive hepatic first-pass metabolism with poor bioavailability and has not been shown non-inferior for IVF LPS. Dydrogesterone is a retroprogesterone with distinct pharmacokinetics -- the LOTUS trials tested dydrogesterone, not generic oral progesterone."
+      },
+      {
+        "trap": "Assuming all GnRH agonist trigger cycles require freeze-all.",
+        "truth": "Fresh transfer after agonist trigger is possible with intensive luteal support (IM progesterone + estradiol). The freeze-all recommendation is for when adequate LPS cannot be ensured. Dual trigger (agonist + low-dose hCG) is another strategy preserving fresh transfer."
+      },
+      {
+        "trap": "Adding estradiol supplementation to progesterone in all IVF cycles.",
+        "truth": "After standard hCG trigger, meta-analyses show no consistent benefit of adding estradiol to progesterone. Estradiol supplementation has a more rational basis after GnRH agonist trigger where both hormones collapse, but even there evidence is limited."
+      }
+    ],
+    "relatedCards": [],
+    "relatedNumbers": [],
+    "citations": []
+  },
+  {
+    "id": "TS-D02-10",
+    "domain": 2,
+    "title": "Endometrial Preparation for Frozen Embryo Transfer",
+    "subtitle": "Natural cycle versus programmed protocols for FET",
+    "readTime": 9,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "Frozen embryo transfer (FET) now accounts for the majority of IVF transfers in many programs, driven by the widespread adoption of vitrification, PGT-A, and freeze-all strategies for OHSS prevention. The vitrification revolution -- achieving approximately 100% embryo survival and pregnancy rates comparable to or exceeding fresh transfer (ASRM-PCD-042) -- has made endometrial preparation protocols one of the most clinically relevant decisions in modern ART.\n\nThree principal endometrial preparation strategies exist: natural cycle FET, modified natural cycle FET, and programmed (hormone replacement) FET. In a natural cycle FET, the patient's own ovulatory cycle provides the endogenous estradiol for endometrial proliferation and the corpus luteum for progesterone production; transfer is timed to the LH surge or ovulation. Modified natural cycle FET adds an hCG trigger when the lead follicle reaches 17-18 mm, providing more precise timing control while still relying on the corpus luteum. Programmed FET uses exogenous estradiol (oral, transdermal, or vaginal) to proliferate the endometrium in the absence of ovulation, followed by exogenous progesterone to induce secretory transformation; GnRH agonist or antagonist pituitary suppression is sometimes added to prevent breakthrough ovulation.\n\nThe critical distinction for board purposes is that programmed FET cycles have NO corpus luteum. This means the pregnancy is entirely dependent on exogenous progesterone supplementation until the luteoplacental shift completes at 7-9 weeks. If progesterone is discontinued prematurely in a programmed cycle, pregnancy loss is almost certain. By contrast, natural and modified natural cycle FET have an intact corpus luteum, which provides endogenous progesterone support.\n\nMultiple large RCTs have compared natural versus programmed FET protocols. The evidence increasingly favors natural cycle FET for several reasons: comparable or superior live birth rates, lower rates of hypertensive disorders of pregnancy (including preeclampsia), and avoidance of exogenous hormone exposure. The absence of a corpus luteum in programmed cycles has been linked to altered placentation, potentially through the loss of vasoactive substances (relaxin, VEGF) normally produced by the corpus luteum."
+      },
+      {
+        "title": "Clinical Protocols and Emerging Evidence",
+        "content": "For programmed FET, the standard protocol is oral estradiol valerate 4-8 mg daily (or transdermal patches 200-400 mcg) beginning on cycle day 2-3, continued for 12-14 days until the endometrial stripe reaches 7-8 mm on ultrasound. Progesterone is then initiated (vaginal, IM, or combination) and embryo transfer is timed for the appropriate developmental stage: day 3 embryo transfer after 3 full days of progesterone, or blastocyst transfer after 5 full days. The window of implantation timing is narrow -- even 12-hour deviations in progesterone exposure duration can reduce implantation. Serum progesterone on transfer day is increasingly used as a quality check; levels <10 ng/mL on IM progesterone or <8 ng/mL on vaginal may warrant protocol adjustment.\n\nFor natural cycle FET, monitoring consists of serial ultrasound for follicle development and either urinary LH kits or serum LH measurement to detect the LH surge. Transfer is timed relative to the LH surge: blastocyst transfer occurs LH+7 or ovulation+5. The challenge is the unpredictability of the LH surge, which complicates scheduling. Modified natural cycle FET (with hCG trigger at lead follicle 17-18 mm) partially addresses this by fixing the timing.\n\nRecent observational studies and RCTs have raised concern about obstetric outcomes in programmed FET cycles compared to natural cycle FET. Multiple large cohort studies have reported higher rates of preeclampsia (OR 2.0-3.5), hypertensive disorders of pregnancy, large-for-gestational-age infants, and placenta accreta spectrum in programmed cycles. The proposed mechanism centers on the absence of a functioning corpus luteum, which normally secretes relaxin, a vasodilator that modulates systemic vascular resistance and promotes trophoblast invasion. Without corpus luteum-derived relaxin, spiral artery remodeling may be impaired, leading to placental dysfunction.\n\nLetrozole-primed FET is emerging as an alternative that induces ovulation (and thus creates a corpus luteum) while maintaining scheduling flexibility. Letrozole 5 mg for 5 days starting cycle day 2-5, followed by monitoring and hCG trigger, produces a single dominant follicle and corpus luteum. Early comparative data suggest obstetric outcomes may be superior to programmed FET, though large RCTs are pending.\n\n| Protocol | Corpus Luteum | Progesterone Duration | Obstetric Risk Profile | Scheduling |\n|----------|--------------|----------------------|----------------------|------------|\n| Natural cycle | Yes | Through 8-10 weeks | Lowest preeclampsia risk | Unpredictable (LH surge dependent) |\n| Modified natural (hCG trigger) | Yes | Through 8-10 weeks | Low | Better scheduling control |\n| Programmed (HRT) | No | Must continue through 10+ weeks | Higher preeclampsia, LGA | Fully programmable |\n| Letrozole-primed | Yes | Through 8-10 weeks | Likely comparable to natural | Good scheduling control |"
+      }
+    ],
+    "knowCold": [
+      "Programmed FET has NO corpus luteum -- pregnancy is entirely dependent on exogenous progesterone until luteoplacental shift",
+      "Natural/modified natural cycle FET: intact corpus luteum provides endogenous progesterone and relaxin",
+      "Programmed FET is associated with higher preeclampsia risk (OR 2.0-3.5 vs. natural cycle) across multiple cohort studies",
+      "Proposed mechanism: absent corpus luteum means no relaxin production, impaired spiral artery remodeling, defective placentation",
+      "Vitrification achieves ~100% embryo survival; pregnancy rates comparable to or exceeding fresh transfer (ASRM-PCD-042)",
+      "Endometrial thickness target: >=7-8 mm before progesterone initiation in programmed cycles",
+      "Blastocyst transfer timing: LH+7 (natural), or 5 full days of progesterone exposure (programmed)",
+      "Serum P4 on transfer day: levels <10 ng/mL (IM) or <8 ng/mL (vaginal) may predict lower implantation",
+      "Letrozole-primed FET creates a corpus luteum while maintaining scheduling flexibility -- emerging alternative",
+      "Premature progesterone discontinuation in programmed FET before luteoplacental shift = near-certain pregnancy loss"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Selecting programmed FET as default for all patients because of scheduling convenience.",
+        "truth": "Growing evidence links programmed FET (no corpus luteum) to higher preeclampsia and hypertensive disorder rates. Natural or modified natural cycle FET should be considered first, with programmed cycles reserved for anovulatory patients or when scheduling is critical."
+      },
+      {
+        "trap": "Stopping progesterone at the same gestational age in programmed FET as in fresh IVF cycles.",
+        "truth": "Programmed FET cycles have no corpus luteum at all. Progesterone must continue through at least 10 weeks (or longer) to ensure adequate support past the luteoplacental shift. Fresh IVF cycles retain some corpus luteum function."
+      },
+      {
+        "trap": "Timing blastocyst transfer at 3 days of progesterone in a programmed cycle.",
+        "truth": "Blastocyst transfer requires 5 full days of progesterone exposure (equivalent to 5 days post-ovulation). Day 3 embryos require 3 days. Incorrect timing by even 12 hours can reduce implantation rates."
+      },
+      {
+        "trap": "Assuming natural cycle FET requires no luteal support at all.",
+        "truth": "While the corpus luteum provides endogenous progesterone, many centers still add supplemental progesterone to natural cycle FET to optimize the luteal phase. The evidence is mixed, but supplementation is common practice."
+      },
+      {
+        "trap": "Ordering estradiol levels to confirm endometrial readiness in programmed cycles.",
+        "truth": "Endometrial thickness on ultrasound (>=7-8 mm) is the primary criterion for progesterone initiation, not serum estradiol. High estradiol does not guarantee adequate endometrial development, and low estradiol with adequate thickness is acceptable."
+      }
+    ],
+    "relatedCards": [
+      "D02-005",
+      "D02-011",
+      "D02-012",
+      "D02-013",
+      "D02-018"
+    ],
+    "relatedNumbers": [
+      "KN-032",
+      "KN-035",
+      "KN-040",
+      "KN-042"
+    ],
+    "citations": []
+  },
+  {
+    "id": "TS-D02-11",
+    "domain": 2,
+    "title": "Natural Cycle and Minimal Stimulation IVF",
+    "subtitle": "Reducing intervention intensity without sacrificing cumulative outcomes",
+    "readTime": 9,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "Natural cycle IVF retrieves the single oocyte from a spontaneous dominant follicle without exogenous gonadotropins, while modified natural cycle IVF adds a GnRH antagonist to prevent premature ovulation and hCG trigger to time retrieval. Minimal stimulation (mini-IVF) uses clomiphene, letrozole, or low-dose gonadotropins (<=150 IU/day) to develop a small cohort of follicles. These approaches represent the opposite end of the stimulation spectrum from conventional IVF, trading oocyte yield for reduced cost, lower OHSS risk, and less medication burden.\n\nThe ASRM practice guideline on poor responders (ASRM-PCD-059, 2018) is the primary evidence source for this topic. The guideline concludes that clinical pregnancy rates are not substantially different between mild stimulation and conventional IVF in poor responders, and strong consideration should be given to mild protocols due to lower costs. The critical finding is that live birth rates are extremely low in both groups regardless of stimulation intensity -- in poor responders, escalating gonadotropin dose does not improve outcomes.\n\nSpecific trial data support this conclusion. The Youssef non-inferiority trial (n=394 poor responders) showed 150 IU FSH was non-inferior to 450 IU hMG for clinical pregnancy (15.3% vs. 15.5%) with a mean gonadotropin savings of 3,135 IU per cycle. Klinkert (n=52, AFC <5) found ongoing pregnancy rates of 8% with 150 IU versus 4% with 300 IU rFSH (P=0.55). The Lainas trial (n=325) demonstrated that modified natural cycle actually achieved HIGHER live birth rates than high-dose FSH in poor responders (7.5% vs. 3.1%, OR 4.01), with lower cancellation rates (7.5% vs. 16.5%) and dramatically lower gonadotropin use (490 IU vs. 2,826 IU).\n\nCost-effectiveness data from the Ragni trial (n=291) show cost per delivery of EUR 81,294 with clomiphene 150 mg versus EUR 113,107 with 450 IU rFSH, despite similar delivery rates (3% vs. 5%, P=0.77). The cost savings become clinically relevant when considering that poor responders often require multiple cycles."
+      },
+      {
+        "title": "Clinical Applications and Patient Selection",
+        "content": "The Bologna criteria define poor ovarian response as meeting at least two of three criteria: maternal age >=40 years, abnormal ovarian reserve test (AMH <1.1 ng/mL or AFC <5-7), or prior poor response (<=3 oocytes with conventional stimulation). For these patients, the evidence supports that increasing gonadotropin dose beyond 150 IU/day does not improve outcomes and simply increases cost and side effects.\n\nNatural cycle IVF has specific clinical niches beyond poor responders. It is particularly suited to patients who decline gonadotropin injections for personal or religious reasons, patients with contraindications to stimulation (prior hormone-sensitive malignancy), and young patients with adequate ovarian reserve who prefer to avoid OHSS risk entirely. In young good-prognosis patients, cumulative pregnancy rates with repeated natural cycles may approach those of single stimulated cycles, though this requires multiple retrievals.\n\nCancellation rates are the primary limitation of natural and mini-IVF. Premature ovulation leading to canceled retrieval occurs in 10-30% of natural cycles (reduced to ~7% with GnRH antagonist in modified natural cycles). Failure to retrieve an oocyte, failed fertilization, and arrested development each add to the per-cycle attrition. Blastocyst culture is generally not feasible with a single oocyte because there is no embryo selection -- cleavage-stage transfer is often performed instead. ICSI is typically used to maximize fertilization probability with limited oocyte numbers.\n\nMinimal stimulation protocols include: (1) clomiphene citrate 50-100 mg days 2-6 with or without low-dose gonadotropins, (2) letrozole 5 mg days 2-6 with low-dose gonadotropins, and (3) low-dose gonadotropins alone (75-150 IU/day). All use GnRH antagonist for LH surge prevention and hCG trigger. Expected oocyte yield is 2-5, compared to 8-15 with conventional stimulation.\n\n| Protocol | Oocytes | CPR per Cycle | Cancellation | Cost per Cycle |\n|----------|---------|---------------|-------------|----------------|\n| Natural cycle | 0-1 | 5-10% | 15-30% | Lowest |\n| Modified natural (+ antagonist/trigger) | 1 | 7-10% | 7-10% | Low |\n| Mini-IVF (oral + low-dose gonadotropins) | 2-5 | 13-23% | 10-13% | Moderate |\n| Conventional IVF (high-dose) | 8-15 | 15-20% (poor responders) | 2-5% | Highest |"
+      }
+    ],
+    "knowCold": [
+      "Bologna poor response criteria: >=2 of: age >=40, abnormal ORT (AMH <1.1, AFC <5-7), prior <=3 oocytes with conventional protocol",
+      "Youssef non-inferiority RCT (n=394): 150 IU vs. 450 IU -- CPR 15.3% vs. 15.5%; gonadotropin savings 3,135 IU (ASRM-PCD-059)",
+      "Lainas trial (n=325): modified natural LBR 7.5% vs. high-dose FSH 3.1% (OR 4.01) in poor responders",
+      "Cost per delivery: EUR 81,294 (mild) vs. EUR 113,107 (conventional) in poor responders (Ragni, n=291)",
+      "Higher gonadotropin dose (>150 IU/day) does NOT improve outcomes in poor responders (Grade B)",
+      "Modified natural cycle cancellation: 7.5% vs. conventional 16.5% (P=0.02, Lainas)",
+      "Natural cycle IVF: suited for gonadotropin refusal, hormone-sensitive malignancy history, poor responders",
+      "Oral agents + low-dose gonadotropins: OHSS risk dramatically reduced (OR 0.21, Cochrane, ASRM-PCD-016)",
+      "Premature ovulation in unmodified natural cycles: 10-30%; reduced to ~7% with GnRH antagonist"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Increasing gonadotropin dose in a poor responder who yielded 2 oocytes on 150 IU to 'try harder' with 450 IU next cycle.",
+        "truth": "Multiple RCTs show no benefit from dose escalation in poor responders. The Klinkert trial showed 8% ongoing pregnancy at 150 IU vs. 4% at 300 IU. Higher doses increase cost without improving pregnancy rates."
+      },
+      {
+        "trap": "Dismissing natural cycle IVF as having no evidence base.",
+        "truth": "The Lainas RCT (n=325) showed modified natural cycle achieved LBR of 7.5% vs. 3.1% with high-dose FSH in poor responders (OR 4.01), with lower cancellation and dramatically lower cost. ASRM-PCD-059 gives Grade B support."
+      },
+      {
+        "trap": "Recommending natural cycle IVF without GnRH antagonist for LH surge suppression.",
+        "truth": "Unmodified natural cycle IVF has premature ovulation rates of 10-30%, leading to high cancellation. Modified natural cycle (adding antagonist + hCG trigger) reduces cancellation to ~7% and improves scheduling."
+      },
+      {
+        "trap": "Performing blastocyst culture with a single oocyte from natural cycle IVF.",
+        "truth": "With only one oocyte, there is no embryo selection advantage from extended culture and higher risk of having no transfer if the embryo arrests. Cleavage-stage transfer is often preferred to reduce the chance of cycle cancellation after retrieval."
+      },
+      {
+        "trap": "Assuming cumulative pregnancy rates with repeated mini-IVF never approach conventional IVF.",
+        "truth": "In good-prognosis patients, cumulative rates across 3-4 mini-IVF cycles may approximate single conventional cycle outcomes at similar or lower total cost, with substantially less OHSS risk."
+      }
+    ],
+    "relatedCards": [
+      "D02-017",
+      "D02-040",
+      "D02-051"
+    ],
+    "relatedNumbers": [],
+    "citations": []
+  },
+  {
+    "id": "TS-D02-12",
+    "domain": 2,
+    "title": "Assisted Hatching and Embryo Adhesion Compounds",
+    "subtitle": "Two interventions in search of a population that benefits",
+    "readTime": 9,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "Assisted hatching (AH) involves artificial thinning or breaching of the zona pellucida (ZP) to theoretically facilitate embryo hatching and implantation. The technique was first described by Cohen in 1990 and gained widespread adoption based on the biological rationale that in vitro culture may harden the ZP, particularly in older patients. Current practice uses laser photoablation (infrared diode laser, 1,480 nm wavelength) almost exclusively, having replaced historical methods of acidified Tyrode solution and mechanical partial zona dissection.\n\nThe ASRM guideline (ASRM-PCD-027, 2022) provides a definitive assessment: laser-assisted hatching should NOT be routinely recommended for all IVF patients. The evidence for benefit is absent across multiple high-quality data sources. The updated Cochrane review (Carney 2012) of 5 laser-specific RCTs found no improvement in live birth: OR 1.01 (95% CI 0.81-1.26). The highest-quality individual RCT (Sagoskin, n=203 good-prognosis patients) showed virtually identical outcomes: LBR 47% (AH) versus 46% (control), P=0.90.\n\nMore concerning, large database studies consistently show LOWER live birth rates with AH. The SART database (2004-2011) showed significantly reduced LBR in diminished ovarian reserve patients: aOR 0.77 (95% CI 0.71-0.84). The Japan Registry (35,000+ fresh cycles) showed lower LBR: OR 0.87 (95% CI 0.82-0.93). For women >39 with cleavage-stage transfer, AH was associated with markedly lower LBR: OR 0.36 (95% CI 0.19-0.68). In FET cycles, the SART database (151,533+ FET cycles) showed a slight decrease: 34.2% versus 35.4% (P=0.001), with a striking reduction in women >42: 14% versus 30% (P<0.001).\n\nAssisted hatching also increases the risk of monozygotic twinning (MZT) specifically with day 2-3 embryo transfers. The NASS dataset (2003-2012) found aRR 2.16 (95% CI 1.53-3.06) for MZT with AH on day 2-3 transfers, though this effect did NOT persist for day 5-6 blastocyst transfers. A meta-analysis (Busnelli, 16 studies) found OR 1.17 (95% CI 1.09-1.27) for MZT overall, but when restricted to high-quality studies, the association disappeared (OR 1.00, 95% CI 0.81-1.24)."
+      },
+      {
+        "title": "Embryo Adhesion Compounds and Adjuncts",
+        "content": "Embryo adhesion compounds -- primarily hyaluronan-enriched transfer media (EmbryoGlue) -- represent a separate category of embryo transfer adjuncts. Hyaluronan (hyaluronic acid) is a glycosaminoglycan present in the endometrial surface during the implantation window, and exogenous supplementation in transfer media is proposed to enhance embryo-endometrium adhesion. A Cochrane meta-analysis of 17 RCTs (n=3,898) found a small but statistically significant improvement in clinical pregnancy rate (RR 1.12, 95% CI 1.02-1.24) and live birth rate (RR 1.12, 95% CI 1.00-1.26) with hyaluronan-enriched media. However, the effect size is modest, the confidence interval for LBR touches 1.0, and the clinical significance remains debated.\n\nOther adjuncts that have been evaluated and found lacking include: intrauterine injection of hCG before embryo transfer (small positive studies but inconsistent results and no ASRM recommendation), platelet-rich plasma endometrial infusion (no high-quality RCT evidence), and granulocyte colony-stimulating factor (G-CSF) intrauterine infusion (limited primarily to thin endometrium cases, unproven for routine use). None of these have Grade A evidence or ASRM Practice Committee endorsement for routine clinical use.\n\nFor board purposes, the key takeaway across all embryo transfer adjuncts is that the interventions with the strongest evidence base remain ultrasound-guided transfer (LBR OR 1.47), soft catheters (RR 1.36), cervical mucus removal (LBR 33.6% vs. 17.4%), and avoiding bed rest post-transfer (LBR 56.7% vs. 41.6%) -- all from ASRM-PCD-062. AH and adhesion compounds have substantially weaker evidence and carry potential risks (MZT, reduced LBR in specific populations) that outweigh unproven benefits."
+      }
+    ],
+    "knowCold": [
+      "Laser-AH should NOT be routinely recommended (ASRM-PCD-027) -- Cochrane laser LBR OR 1.01 (0.81-1.26): no benefit",
+      "SART database DOR patients: LBR LOWER with AH: aOR 0.77 (95% CI 0.71-0.84)",
+      "Japan Registry (35,000+ fresh): LBR LOWER with AH: OR 0.87 (95% CI 0.82-0.93)",
+      "FET SART (151,533+ cycles): AH associated with slight LBR decrease; women >42: 14% vs. 30% (P<0.001)",
+      "MZT risk with AH on day 2-3 transfers: aRR 2.16 (NASS, 95% CI 1.53-3.06); NOT increased on day 5-6",
+      "Laser AH: infrared diode, 1,480 nm wavelength (replaced Tyrode solution and mechanical methods)",
+      "Hyaluronan-enriched media (EmbryoGlue): Cochrane LBR RR 1.12 (95% CI 1.00-1.26) -- borderline significance",
+      "Strongest ET interventions remain: US guidance (OR 1.47), soft catheter (RR 1.36), mucus removal, no bed rest (ASRM-PCD-062)",
+      "Sagoskin RCT (n=203, good prognosis): LBR 47% AH vs. 46% control (P=0.90)"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Recommending AH for diminished ovarian reserve patients because they 'need every advantage.'",
+        "truth": "SART data show AH LOWERS live birth in DOR (aOR 0.77). In women >39 with cleavage-stage transfer, AH yielded OR 0.36 for LBR. AH harms rather than helps this population."
+      },
+      {
+        "trap": "Believing AH has proven benefit in frozen embryo transfer cycles.",
+        "truth": "ASRM states insufficient data to recommend AH in FET. SART FET data (151,533+ cycles) show a slight LBR decrease with AH (34.2% vs. 35.4%), with dramatic reduction in women >42 (14% vs. 30%)."
+      },
+      {
+        "trap": "Disregarding MZT risk from AH because 'we only do blastocyst transfers.'",
+        "truth": "The increased MZT risk from AH is indeed specific to day 2-3 transfers (aRR 2.16) and does NOT persist with day 5-6 blastocyst transfers. However, cleavage-stage transfer still occurs in many clinical settings."
+      },
+      {
+        "trap": "Using EmbryoGlue and calling it 'evidence-based.'",
+        "truth": "Hyaluronan-enriched media shows a borderline significant LBR improvement (RR 1.12, CI touching 1.0). The effect is small and the evidence quality mixed. It is not an ASRM-recommended standard intervention."
+      },
+      {
+        "trap": "Conflating all embryo transfer adjuncts as equally supported by evidence.",
+        "truth": "US guidance (OR 1.47, Grade A), soft catheter (RR 1.36, Grade A), and no bed rest (56.7% vs. 41.6%, Grade A) have strong evidence. AH, EmbryoGlue, intrauterine hCG, PRP, and G-CSF do not."
+      }
+    ],
+    "relatedCards": [
+      "D02-010",
+      "D02-048"
+    ],
+    "relatedNumbers": [
+      "KN-032",
+      "KN-035",
+      "KN-038",
+      "KN-040"
+    ],
+    "citations": []
+  },
+  {
+    "id": "TS-D02-13",
+    "domain": 2,
+    "title": "In Vitro Maturation (IVM)",
+    "subtitle": "Harvesting immature oocytes and maturing them outside the body",
+    "readTime": 10,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "In vitro maturation (IVM) is the culture of immature oocytes from the germinal vesicle (GV, prophase I) stage through meiosis I to metaphase II (MII) outside the body, enabling fertilization without conventional controlled ovarian stimulation. ASRM (ASRM-PCD-043, 2021) declares IVM no longer experimental, establishing it as an acceptable clinical technique for appropriately selected patients. The primary candidates are women at high risk for OHSS, particularly those with PCOS or polycystic ovarian morphology (PCO-like ovaries), who have high antral follicle counts.\n\nThe fundamental biology of IVM centers on the distinction between nuclear maturation and cytoplasmic maturation. Nuclear maturation -- GV breakdown, resumption of meiosis, first polar body extrusion -- occurs within 36-48 hours in culture. However, nuclear maturation does NOT guarantee developmental competence. Cytoplasmic maturation involves the accumulation of mRNAs, proteins, organelles (mitochondria, cortical granules), and epigenetic modifications necessary for fertilization and embryonic development. The critical limitation of IVM is that oocytes removed before achieving full cytoplasmic maturation have reduced developmental potential, explaining the high attrition from oocyte to blastocyst.\n\nThe chance of a single immature oocyte producing a live birth is only 1.1% -- a number that encapsulates the cumulative losses at each step: maturation failure, fertilization failure, cleavage arrest, and blastocyst arrest. In context, a mature MII oocyte from conventional IVF has approximately a 5-7% chance of producing a live birth. This five-fold difference underscores why IVM requires high oocyte numbers (high AFC) to achieve clinically meaningful pregnancy rates. Oocyte meiotic competence is closely linked to follicular diameter, with human oocytes reaching full size (~100-120 micrometers) at the small antral follicle stage when follicular diameter is only a fraction of its final ovulatory size."
+      },
+      {
+        "title": "Clinical Protocols and Outcomes",
+        "content": "Follicle priming before retrieval is essential for optimizing IVM outcomes. Three priming strategies have been compared in an RCT of 400 women with normal ovaries: combined FSH and hCG priming yielded 26.5% clinical pregnancy rate versus 13.7% (FSH alone), 11.8% (no priming), and 5.4% (hCG alone). ASRM rates this as Grade A evidence, making combined priming the recommended approach. FSH is given for 3-6 days, with retrieval on days 7-10; hCG (10,000 IU) is administered 36 hours before retrieval. With FSH+hCG priming, approximately 20% of recovered oocytes will have already matured in vivo.\n\nOocyte retrieval for IVM uses lower aspiration pressure (80-120 mmHg) than conventional IVF to preserve cumulus-oocyte complexes, with 16-20 gauge needles. Excessive pressure strips cumulus cells, which are critical for oocyte maturation signaling. Lead follicle diameter should generally remain below 10-13 mm; follicles >13 mm are associated with reduced oocyte yield from nondominant follicles due to FSH withdrawal-induced atresia.\n\nFertilization can employ either IVF or ICSI. A sibling oocyte RCT in PCOS patients showed no difference in fertilization rates or blastocyst development between the two methods. However, an important paradox exists: without prior gonadotropin exposure, ICSI achieves higher fertilization (69.3% vs. 37.7%) but LOWER implantation (14.8% vs. 24.2%) and clinical pregnancy (20.0% vs. 34.5%) compared to conventional IVF. This IVM fertilization paradox remains unexplained.\n\nLarge outcome studies in PCOS: 921 women achieved cumulative live birth rate of 33.7% per cycle with FSH+hCG priming. A comparison study (919 women with high AFC) showed IVM 39.3% versus conventional IVF 49.8% cumulative LBR -- lower but clinically acceptable given the dramatically reduced OHSS risk.\n\nVitrification of IVM oocytes is NOT recommended (ASRM Grade B). Survival after vitrification drops to 59.8%, and take-home baby rates fall from 25.9% (fresh) to 8.9% (vitrified). The freeze-all strategy using vitrified IVM EMBRYOS (not oocytes) appears more promising, with miscarriage rates dramatically lower in frozen transfers (4.5%) versus fresh (36.8%).\n\nThe pre-IVM step represents the most promising technical advance. Forskolin and/or C-type natriuretic peptide (CNP) maintain oocytes in GV stage for up to 24 hours, preventing premature meiotic resumption and allowing cytoplasmic maturation to progress. Combined with improved IVM medium containing amphiregulin and FSH, this approach has increased maturation rates and good-quality blastocyst yields. Epigenetic safety data are reassuring: chromosome constitution, DNA methylation, and imprinted gene expression appear normal after pre-IVM/IVM.\n\nIVM also has a role in fertility preservation: oocytes can be retrieved in either follicular or luteal phase (248 breast cancer patients showed no major differences), and IVM of oocytes from thawed ovarian tissue achieves maturity rates of 28.2% (postmenarchal), 15.5% (premenarchal), and 4.9% (<5 years old)."
+      }
+    ],
+    "knowCold": [
+      "IVM is no longer experimental -- ASRM-PCD-043 (2021) declares it an acceptable clinical technique",
+      "Chance of single immature oocyte producing live birth: only 1.1% (vs. ~5-7% for mature MII from conventional IVF)",
+      "Combined FSH+hCG priming is superior: 26.5% CPR vs. 13.7% (FSH), 11.8% (none), 5.4% (hCG alone) -- Grade A (RCT n=400)",
+      "Vitrification of IVM OOCYTES is NOT recommended: take-home baby 8.9% vitrified vs. 25.9% fresh (ASRM Grade B)",
+      "IVM fertilization paradox: ICSI higher fertilization (69.3%) but LOWER implantation (14.8% vs. 24.2%) and CPR vs. IVF",
+      "PCOS cumulative LBR: IVM 33.7% per cycle (921 women); IVM 39.3% vs. IVF 49.8% (919 women with high AFC)",
+      "Lead follicle >13 mm associated with reduced oocyte yield from nondominant follicle atresia",
+      "Aspiration pressure: 80-120 mmHg for IVM (lower than conventional); excessive pressure strips critical cumulus cells",
+      "Pre-IVM step (forskolin/CNP): maintains GV stage up to 24 hours, improves cytoplasmic maturation -- most promising advance",
+      "IVM from thawed ovarian tissue: maturity 28.2% postmenarchal, 15.5% premenarchal, 4.9% <5 years old"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Assuming ICSI is always preferred for IVM oocytes because 'they need help with fertilization.'",
+        "truth": "An RCT in PCOS patients showed no difference between IVF and ICSI for IVM oocytes in fertilization or blastocyst rates. Furthermore, the IVM paradox shows ICSI achieves HIGHER fertilization but LOWER implantation and pregnancy than IVF in IVM."
+      },
+      {
+        "trap": "Vitrifying IVM oocytes as part of a fertility preservation protocol.",
+        "truth": "Vitrification of IVM oocytes is explicitly NOT recommended by ASRM. Take-home baby rate drops from 25.9% to 8.9%. Freeze-all with vitrified IVM embryos is the appropriate strategy."
+      },
+      {
+        "trap": "Performing IVM retrieval when the lead follicle exceeds 13 mm.",
+        "truth": "Lead follicle >13 mm triggers FSH withdrawal, causing atresia of nondominant follicles and reduced oocyte yield. Most IVM protocols aim for lead follicle <=10 mm at retrieval."
+      },
+      {
+        "trap": "Equating nuclear maturation (reaching MII) with developmental competence.",
+        "truth": "Nuclear maturation (GV breakdown, polar body extrusion) is necessary but not sufficient. Cytoplasmic maturation (mRNA accumulation, organelle organization, epigenetic modifications) determines developmental potential and is the primary limitation of IVM."
+      },
+      {
+        "trap": "Dismissing IVM because cumulative LBR is lower than conventional IVF.",
+        "truth": "In PCOS patients, IVM cumulative LBR of 33.7-39.3% is clinically meaningful, especially given near-zero OHSS risk. The trade-off is acceptable for high-risk patients. IVM is not competing with conventional IVF in normal responders."
+      },
+      {
+        "trap": "Using hCG priming alone for IVM without FSH.",
+        "truth": "The RCT of 400 women showed hCG-alone priming yielded only 5.4% CPR -- the WORST of all four groups. Combined FSH+hCG priming at 26.5% was the clear winner (Grade A)."
+      }
+    ],
+    "relatedCards": [],
+    "relatedNumbers": [],
+    "citations": []
+  },
+  {
+    "id": "TS-D02-14",
+    "domain": 2,
+    "title": "Laboratory Quality Metrics and Embryo Grading Systems",
+    "subtitle": "The infrastructure beneath every IVF outcome",
+    "readTime": 10,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "The IVF laboratory is the controlled environment where gametes and embryos spend their most vulnerable developmental period, and laboratory quality is a major determinant of program success. ASRM has published two key documents on laboratory management: the comprehensive guidance (ASRM-PCD-026, 2022) and the management opinion (ASRM-PCD-067, 2014). Together, these establish minimum standards for accreditation, staffing, quality management systems, and performance monitoring.\n\nA critical regulatory distinction for board examinations: embryology laboratories are NOT regulated by CLIA (Clinical Laboratory Improvement Amendments). Instead, IVF programs that are SART members must be accredited by CAP (College of American Pathologists) or TJC (The Joint Commission). In contrast, andrology laboratories performing quantitative semen analysis (concentration, motility, morphology) ARE classified as high-complexity laboratories under CLIA and must obtain a Certificate of Registration. Endocrine laboratories performing hormone assays are moderate-complexity under CLIA. An embryology laboratory director with ONLY embryology certification cannot direct high-complexity andrology testing.\n\nThe ART Laboratory Director (high-complexity) must hold HCLD (High-Complexity Laboratory Director) or embryology lab director certification from the American Board of Bioanalysis (ABB) as of January 1, 2006, plus a minimum of 2 years documented IVF/ART experience including 60 ART procedures under supervision. Off-site laboratory directors must visit a minimum of 4 times yearly per CAP standards and may direct a maximum of 5 non-waived testing laboratories AND 5 embryology laboratories. Employee competency assessment is required after 6 months in the first year, then annually, including direct observation, monitoring, and problem-solving assessment.\n\nA contemporary IVF cycle requires approximately 20 personnel hours (versus historical ~9 hours), reflecting the increased complexity from PGT, vitrification/warming, and quality documentation requirements."
+      },
+      {
+        "title": "Embryo Grading, Culture Conditions, and Performance Metrics",
+        "content": "Embryo grading at the cleavage stage (day 2-3) evaluates cell number, symmetry, and fragmentation. By day 3, an embryo should have 6-8 cells; fewer suggests developmental arrest while significantly more raises concern for abnormal cleavage. Fragmentation is graded on a percentage scale: <10% is favorable, >25% is poor. Multinucleation is noted as a marker of abnormal cell division.\n\nBlastocyst grading uses the Gardner system, which is the standard referenced by ASRM. Three components are scored: (1) expansion grade 1-6 (where 1 = early blastocyst with blastocoel less than half the embryo, 6 = hatched), (2) inner cell mass (ICM) grade A-C (A = tightly packed many cells, B = loosely grouped several cells, C = very few cells), and (3) trophectoderm (TE) grade A-C (A = many cells forming cohesive epithelium, B = few cells forming loose epithelium, C = very few large cells). A 4AA blastocyst is the highest-quality expanded blastocyst. Day 5 and day 6 blastocysts yield equivalent PGT-A outcomes if euploid, but day 7 blastocysts have reduced euploidy (40.5% vs. 54.7%) and markedly reduced implantation (OR 0.28-0.32) per ASRM-PCD-008.\n\nTime-lapse morphokinetic monitoring -- continuous culture observation without removing embryos from the incubator -- has been investigated as an embryo selection tool but has NOT demonstrated consistent improvement in live birth rates in RCTs. ASRM explicitly states that time-lapse imaging is NOT considered standard practice, though it provides valuable research data on early embryo development (ASRM-PCD-026).\n\nLaboratory culture conditions directly impact outcomes. The optimal tri-gas incubator mix is 5-7% CO2, 5% O2, 88-90% N2, with pH target 7.25-7.35. Low-oxygen culture (5% O2) is physiologically appropriate (matching fallopian tube oxygen tension of 2-8%) and improves blastocyst formation: 45.7% versus 35.2% with atmospheric oxygen (P<0.03, ASRM-PCD-056). Laboratory design mandates: dedicated clean air with HEPA, carbon, and permanganate filters; positive air pressure relative to the procedure room; incandescent lighting with dimmer capability (no fluorescent lights, which emit UV harmful to gametes); adjacent procedure room with pass-through window.\n\nKey performance indicators (KPIs) that must be monitored include fertilization rate, embryo degeneration rate post-ICSI, blastulation rate, and cryopreservation survival rate (ASRM-PCD-067). Pregnancy rates should be assessed against national SART/CDC benchmarks. Programs can be audited for high multiple pregnancy rates; persistent noncompliance with embryo transfer guidelines may result in SART expulsion.\n\n| KPI | Typical Benchmark |\n|-----|-------------------|\n| Fertilization rate (IVF) | 60-70% |\n| Fertilization rate (ICSI) | 70-80% |\n| ICSI oocyte degeneration | <5% |\n| Blastulation rate | 40-60% |\n| Vitrification survival | >95% |\n| FET clinical pregnancy rate | Compare to age-stratified SART data |"
+      },
+      {
+        "title": "Staffing and Regulatory Framework",
+        "content": "Staffing requirements scale with cycle volume. For 1-150 cycles, 2-3 embryologists are the minimum; 151-300 cycles require 3-4; 301-600 require 4-5; above 600 cycles, add one embryologist per additional 150 cycles (ASRM-PCD-026). All embryologists must perform a minimum of 20 procedures annually to maintain competency.\n\nThe regulatory framework spans multiple agencies: CLIA (42 CFR 493) governs clinical lab operations; FDA (21 CFR Part 1271) governs human cells, tissues, and cellular/tissue-based products; OSHA (29 CFR 1910.1030 and 1910.1450) governs bloodborne pathogen and chemical hygiene standards. For semen analysis, the WHO Manual 5th edition is the recognized standard protocol; abstinence of 2-7 days is required, with liquefaction at 30-60 minutes at room temperature. Two or more semen analyses over several weeks represent the most accurate assessment.\n\nCryopreservation safety: specimens require dry liquid nitrogen shippers ensuring temperature below -150 degrees C. Alarm systems on LN2 tanks are mandatory, with remote alerting preferred. A disaster preparedness plan is required for all ART laboratories, addressing cryotank rescue, culture specimen contingency, extended power outages, and supply shortages."
+      }
+    ],
+    "knowCold": [
+      "Embryology labs are NOT regulated by CLIA; must be accredited by CAP or TJC if SART member (ASRM-PCD-026)",
+      "Quantitative semen analysis = high-complexity under CLIA; embryology director with only embryology cert CANNOT direct andrology",
+      "HCLD certification from ABB required for ART lab director as of January 1, 2006; must have 60 supervised ART procedures",
+      "Off-site lab director: minimum 4 visits/year (CAP); may direct max 5 non-waived labs AND 5 embryology labs",
+      "Gardner blastocyst grading: expansion (1-6), ICM (A-C), TE (A-C); 4AA = optimal expanded blastocyst",
+      "Low-oxygen culture (5% O2) improves blastocyst formation: 45.7% vs. 35.2% at atmospheric O2 (P<0.03, ASRM-PCD-056)",
+      "Time-lapse morphokinetic monitoring: NOT proven to improve LBR, NOT standard practice (ASRM-PCD-026)",
+      "KPIs: fertilization rate, ICSI degeneration rate, blastulation rate, cryo survival rate (ASRM-PCD-067)",
+      "Staffing: 2-3 embryologists for <=150 cycles; +1 per additional 150 cycles above 600",
+      "Day 7 blastocysts: reduced euploidy (40.5% vs. 54.7%) and implantation (OR 0.28-0.32) -- select day 5/6 when available"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Assuming embryology laboratories require CLIA certification.",
+        "truth": "Embryology labs are NOT classified under CLIA. They require CAP or TJC accreditation for SART members. Only andrology (quantitative SA) and endocrine labs fall under CLIA as high-complexity and moderate-complexity, respectively."
+      },
+      {
+        "trap": "Recommending time-lapse monitoring as the standard for embryo selection.",
+        "truth": "ASRM-PCD-026 explicitly states time-lapse imaging has NOT shown pregnancy rate improvement over standard grading and is NOT standard practice. It remains a research tool for understanding early development."
+      },
+      {
+        "trap": "An embryology-only certified director can oversee quantitative semen analysis.",
+        "truth": "Quantitative semen analysis is high-complexity testing under CLIA, requiring HCLD certification. An embryology-only certification does not qualify for high-complexity test oversight."
+      },
+      {
+        "trap": "Using atmospheric oxygen (20%) for embryo culture because incubators are cheaper.",
+        "truth": "Low-oxygen (5% O2) culture matches fallopian tube physiology and significantly improves blastocyst formation (45.7% vs. 35.2%). Tri-gas incubators with 5% O2 are now the standard recommendation."
+      },
+      {
+        "trap": "Treating a day 7 blastocyst as equivalent to day 5 when selecting for transfer.",
+        "truth": "Day 7 blastocysts have reduced euploidy (40.5% vs. 54.7%) and markedly reduced implantation (OR 0.28-0.32). Day 5 and 6 blastocysts should always be selected first. Day 7 biopsied embryos have the lowest implantation potential."
+      },
+      {
+        "trap": "A single semen analysis is sufficient for male fertility evaluation.",
+        "truth": "WHO and ASRM recommend 2+ semen analyses over several weeks as the most accurate assessment. Semen parameters fluctuate significantly between samples."
+      }
+    ],
+    "relatedCards": [],
+    "relatedNumbers": [
+      "KN-032",
+      "KN-035",
+      "KN-040"
+    ],
+    "citations": []
+  },
+  {
     "id": "TS-D12-01",
     "domain": 12,
     "title": "OHSS Pathophysiology and Classification",
@@ -799,6 +1164,522 @@
       {
         "trap": "Confusing drospirenone generation. It is often listed with third-generation progestins, but it is technically a fourth-generation progestin (spironolactone-derived, anti-androgenic). Both carry slightly higher VTE risk than levonorgestrel.",
         "truth": ""
+      }
+    ],
+    "relatedCards": [],
+    "relatedNumbers": [],
+    "citations": []
+  },
+  {
+    "id": "TS-D12-06",
+    "domain": 12,
+    "title": "OHSS Prevention: Trigger Strategies, Cabergoline, and Freeze-All",
+    "subtitle": "Five Grade A strategies with evidence hierarchy and implementation protocols",
+    "readTime": 10,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "OHSS prevention is organized around five Grade A/Strong recommendations from the 2023 ASRM guideline (PCD-016), supported by Grade B and C adjunctive measures. Mastering the prevention hierarchy -- including the specific evidence behind each strategy, its mechanism of action, and its limitations -- is essential for board performance.\n\nThe first Grade A strategy is using GnRH antagonist protocols over agonist protocols. A large RCT (n=1,050) demonstrated severe OHSS rates of 5.1% with antagonist versus 8.9% with agonist (P=0.02), with no live birth rate difference. A Cochrane meta-analysis (73 RCTs, n=12,212) confirmed an OHSS OR of 0.61 (95% CI 0.51-0.72). The mechanism is multifactorial: antagonist protocols permit GnRH agonist trigger (unavailable in downregulated agonist protocols), allow shorter stimulation duration, and avoid the flare effect.\n\nThe second Grade A strategy -- GnRH agonist trigger for final oocyte maturation -- is the single most effective prevention intervention. In a high-risk RCT (n=66), agonist trigger produced 0% OHSS versus 31% with hCG. In a donor cohort (n=4,052), moderate-severe OHSS was 0% with agonist (n=1,519) versus 0.87% with hCG (n=2,533). The Cochrane analysis (17 RCTs, n=1,847) showed OHSS OR 0.15 in autologous cycles and OR 0.05 in donor cycles. The mechanism centers on the brief, self-limited LH surge induced by agonist activation versus the sustained hCG exposure (half-life ~33 hours) that drives prolonged VEGF production. However, the critical limitation is that agonist trigger alone reduces live birth rates in fresh autologous cycles by more than 50% (OR 0.47, 95% CI 0.31-0.70) due to rapid luteolysis, mandating either freeze-all or intensive luteal support.\n\nSuboptimal agonist response occurs in 5.2% of patients overall, rising to 25% when LH is undetectable on trigger day. Risk factors include lower baseline FSH/LH, irregular menses, and prolonged OCP use. Serum LH should be checked 10-12 hours post-agonist trigger; LH <15 mIU/mL warrants consideration of rescue hCG."
+      },
+      {
+        "title": "Additional Prevention Strategies",
+        "content": "The third Grade A strategy is adequate luteal support when using GnRH agonist trigger with fresh transfer. This overcomes the rapid luteolysis inherent to agonist trigger. Without supplementation, the deficient corpus luteum function drives the >50% LBR reduction. Protocols include intensive progesterone and estradiol supplementation, or the dual trigger approach.\n\nThe dual trigger protocol combines GnRH agonist with low-dose hCG to preserve some corpus luteum function while minimizing OHSS risk. The key RCT (n=190, high-risk patients) used triptorelin 0.4 mg plus hCG 1,500 IU with progesterone 100 mg IM daily and estradiol 6 mg daily, achieving OHSS 5% versus 14% (P=0.047) with equivalent pregnancy rates (51.6% vs. 52.6%). The dual trigger balances safety and efficacy for patients needing fresh transfer who are at elevated but not extreme risk.\n\nThe fourth Grade A strategy is cabergoline, a dopamine agonist that directly inhibits VEGFR-2 phosphorylation, the downstream mediator of OHSS pathophysiology. Dosing is 0.25-0.5 mg/day starting on hCG trigger day for 8 days. The systematic review (7 studies, n=858) showed RR 0.38 (95% CI 0.29-0.51) for OHSS with no pregnancy impact (RR 1.02). Individual RCTs demonstrated moderate OHSS reduction from 43.8% to 20.0% (P=0.04) and from 50% to 15% in high-risk patients (E2 >4,000, >20 follicles, P=0.04).\n\nThe fifth Grade A strategy is freeze-all for high-risk patients. A multicenter RCT (n=2,157) showed OHSS 0.6% versus 2.0% (P=0.005) with equivalent live birth rates (48.7% vs. 50.2%). Meta-analysis (8 studies, n=4,712) confirmed OHSS OR 0.26 (95% CI 0.17-0.39) and cumulative ongoing pregnancy OR 0.95 (95% CI 0.75-1.19). Freeze-all eliminates the endogenous hCG stimulus from implantation, preventing late-onset OHSS entirely.\n\nGrade B interventions include individualized gonadotropin dosing (follitropin delta by AMH/BMI: 50% lower moderate-severe OHSS, OR 0.50), low starting dose 100 IU versus 150 IU (OHSS 5.2% vs. 11.8%, RR 0.44), oral agents plus gonadotropins (OHSS OR 0.21), and metformin in PCOS patients on agonist protocols (RR 0.44, NOT effective in antagonist protocols).\n\nAgents explicitly NOT recommended: IV albumin (detrimental pregnancy effect, OR 0.72), coasting as primary strategy, hCG dose reduction as primary prevention, glucocorticoids in PCOS, luteal GnRH antagonist, aspirin, mifepristone, and myoinositol."
+      }
+    ],
+    "knowCold": [
+      "Five Grade A strategies: (1) antagonist protocol (OR 0.61), (2) agonist trigger (OR 0.15), (3) luteal support with agonist trigger, (4) cabergoline (RR 0.38), (5) freeze-all (OR 0.26)",
+      "Agonist trigger: 0% vs. 31% OHSS in high-risk RCT; BUT reduces LBR >50% (OR 0.47) without luteal support or freeze-all",
+      "Suboptimal agonist response: 5.2% overall; 25% when LH undetectable on trigger day; check LH 10-12h post-trigger",
+      "Dual trigger: triptorelin 0.4mg + hCG 1,500 IU; OHSS 5% vs. 14% (P=0.047); pregnancy equivalent",
+      "Cabergoline: 0.25-0.5 mg/day x 8 days from trigger day; mechanism = VEGFR-2 phosphorylation inhibition; no pregnancy impact",
+      "Freeze-all: OHSS 0.6% vs. 2.0% (multicenter RCT); eliminates late-onset OHSS by removing endogenous hCG stimulus",
+      "Follitropin delta individualized by AMH/BMI: 50% lower moderate-severe OHSS (OR 0.50)",
+      "Low-dose gonadotropins (100 vs. 150 IU): OHSS 5.2% vs. 11.8% (RR 0.44); no LBR difference",
+      "IV albumin NOT recommended: detrimental pregnancy effect (OR 0.72)",
+      "Metformin effective in agonist protocols (RR 0.44) but NOT in antagonist protocols"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Using agonist trigger alone with fresh autologous transfer",
+        "truth": "Without adequate luteal support or freeze-all, agonist trigger reduces LBR by >50% (OR 0.47) due to rapid luteolysis."
+      },
+      {
+        "trap": "Recommending IV albumin as OHSS prevention",
+        "truth": "ASRM rates IV albumin as Grade C with evidence of detrimental pregnancy effect (OR 0.72); it is explicitly not recommended."
+      },
+      {
+        "trap": "Relying on hCG dose reduction as primary OHSS prevention",
+        "truth": "ASRM specifically states: do NOT rely on lower hCG dose as primary prevention strategy (Grade C)."
+      },
+      {
+        "trap": "Prescribing metformin for OHSS prevention in patients on antagonist protocols",
+        "truth": "Metformin reduces OHSS only in agonist protocols (RR 0.44); it is NOT effective in antagonist protocols."
+      },
+      {
+        "trap": "Expecting cabergoline to treat established OHSS",
+        "truth": "Cabergoline is a PREVENTION strategy started on trigger day; it does not reverse established OHSS."
+      },
+      {
+        "trap": "Using coasting as a primary prevention strategy",
+        "truth": "ASRM explicitly recommends against coasting as primary prevention (Grade C); may combine with cabergoline + freeze-all only when other options unavailable."
+      }
+    ],
+    "relatedCards": [
+      "D12-004",
+      "D12-015",
+      "D12-019",
+      "D12-025",
+      "D12-030"
+    ],
+    "relatedNumbers": [
+      "KN-211",
+      "KN-213"
+    ],
+    "citations": []
+  },
+  {
+    "id": "TS-D12-07",
+    "domain": 12,
+    "title": "Late-Onset OHSS: Pathophysiology and Clinical Differences",
+    "subtitle": "Pregnancy-driven OHSS versus early-onset, clinical trajectory, and management implications",
+    "readTime": 8,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "The distinction between early-onset and late-onset OHSS is a board-critical concept because the two entities differ in pathophysiology, clinical severity, duration, and management implications. Early-onset OHSS appears 4-7 days after hCG trigger and is driven by the exogenous hCG bolus; it typically resolves with menses if pregnancy does not occur. Late-onset OHSS manifests at 9 or more days post-trigger and is driven by endogenous hCG produced by the implanting embryo. Late-onset OHSS tends to be more severe and follows a more prolonged course because the stimulus -- pregnancy -- persists and escalates as hCG levels rise exponentially during early gestation.\n\nThe VEGF-mediated pathophysiology is identical in both forms, but the duration and magnitude of VEGF stimulation differ substantially. Exogenous hCG from trigger has a half-life of approximately 33 hours and is cleared within days. Endogenous pregnancy hCG doubles every 48-72 hours during the first trimester, creating sustained and escalating VEGFR-2 activation. This explains why late-onset OHSS often worsens progressively through weeks 5-8 of gestation before gradually improving as hCG levels plateau around weeks 9-10.\n\nClinically, late-onset OHSS is the form most likely to produce severe or critical disease requiring hospitalization, prolonged VTE prophylaxis, repeated paracentesis, and ICU-level care. Patients who conceived after stimulation and develop new or worsening symptoms at 9 or more days post-trigger should be evaluated promptly. The freeze-all strategy specifically targets late-onset OHSS prevention by eliminating the pregnancy hCG stimulus during the vulnerable post-stimulation window. However, freeze-all does not prevent early-onset OHSS, which is driven by the exogenous trigger itself."
+      },
+      {
+        "title": "Clinical Management Distinctions",
+        "content": "Management of late-onset OHSS differs from early-onset in several practical respects. The expected duration is longer: while early-onset OHSS resolves within 7-10 days (by menses), late-onset OHSS may persist for 2-3 weeks or more, with resolution tracking declining hCG levels only after the first trimester hCG plateau. This prolonged course demands sustained monitoring, repeated laboratory assessment, and potentially multiple paracenteses.\n\nVTE prophylaxis is especially important in late-onset OHSS because the hypercoagulable state from hemoconcentration is compounded by the pregnancy-associated hypercoagulable state. LMWH should be administered throughout hospitalization and continued for weeks after discharge in pregnant patients with severe OHSS, as the thrombotic risk persists as long as hCG levels remain elevated. VTE is the most dangerous medical complication of severe OHSS, and both venous (DVT, PE) and arterial (stroke, MI) events have been reported.\n\nA critical counseling point: pregnancy termination is NOT indicated solely for OHSS management. Resolution occurs with declining hCG but the clinical approach is supportive care until natural resolution. The paracentesis protocol is identical to early-onset management: transvaginal ultrasound-guided paracentesis is preferred, with large-volume drainage (2-4 L or more) and albumin replacement (25% albumin, 50-100 g) for oncotic pressure maintenance. Serial procedures may be needed weekly during the severe phase.\n\nThe clinical trajectory of late-onset OHSS follows a predictable pattern that helps guide management expectations:\n\n| Gestational Week | hCG Trajectory | OHSS Severity | Management Intensity |\n|------------------|---------------|---------------|---------------------|\n| 4-5 (onset) | Rising rapidly | Moderate-severe | Close monitoring, consider admission |\n| 5-7 | Doubling q48-72h | Peak severity | Hospitalization, paracentesis, LMWH |\n| 7-9 | Approaching plateau | Gradual improvement | Step down, outpatient monitoring |\n| 9-12 | Plateau/declining | Resolution | Taper LMWH, routine OB care |\n\nDiuretics remain contraindicated in late-onset OHSS for the same reason as early-onset: the fluid is extravascular (third-spaced), and diuretics worsen intravascular depletion. The paradox of visible ascites with intravascular hypovolemia is the central pathophysiologic concept. Isotonic crystalloid remains the first-line resuscitation fluid, titrated to maintain urine output at 20-30 mL/hour or greater."
+      }
+    ],
+    "knowCold": [
+      "Early-onset: 4-7 days post-hCG, exogenous hCG-driven, resolves with menses; Late-onset: >=9 days, pregnancy hCG-driven, more severe",
+      "Late-onset OHSS worsens through weeks 5-8 of gestation; improves as hCG plateaus around weeks 9-10",
+      "Freeze-all prevents late-onset OHSS (eliminates pregnancy hCG) but NOT early-onset (exogenous trigger-driven)",
+      "VTE prophylaxis with LMWH: continue weeks after discharge in pregnant patients; risk persists with elevated hCG",
+      "Pregnancy termination NOT indicated solely for OHSS management -- supportive care until natural resolution",
+      "hCG half-life ~33 hours (exogenous); endogenous hCG doubles every 48-72 hours in early pregnancy",
+      "Late-onset OHSS may persist 2-3 weeks or longer; resolution tracks declining hCG",
+      "Diuretics CONTRAINDICATED: fluid is extravascular (third-spaced); diuretics worsen intravascular depletion"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Assuming freeze-all prevents all OHSS",
+        "truth": "Freeze-all prevents late-onset (pregnancy-driven) OHSS but does NOT prevent early-onset OHSS, which is driven by the exogenous trigger."
+      },
+      {
+        "trap": "Recommending pregnancy termination to resolve severe late-onset OHSS",
+        "truth": "Pregnancy termination is NOT indicated solely for OHSS management; supportive care is the standard approach."
+      },
+      {
+        "trap": "Stopping VTE prophylaxis at hospital discharge in a pregnant patient with severe OHSS",
+        "truth": "LMWH should continue for weeks after discharge because the hypercoagulable state persists as long as hCG remains elevated."
+      },
+      {
+        "trap": "Using diuretics to reduce ascites in late-onset OHSS",
+        "truth": "The fluid is extravascular -- diuretics worsen intravascular depletion and can precipitate renal failure and VTE."
+      },
+      {
+        "trap": "Expecting late-onset OHSS to resolve as quickly as early-onset",
+        "truth": "Early-onset resolves in 7-10 days; late-onset persists 2-3 weeks or longer because the pregnancy hCG stimulus escalates before plateauing."
+      },
+      {
+        "trap": "Treating early and late OHSS as the same entity with different timing",
+        "truth": "They differ in driving stimulus (exogenous vs. endogenous hCG), severity trajectory (self-limiting vs. escalating), and duration."
+      }
+    ],
+    "relatedCards": [],
+    "relatedNumbers": [],
+    "citations": []
+  },
+  {
+    "id": "TS-D12-08",
+    "domain": 12,
+    "title": "Ovarian Torsion in ART: Diagnosis, De-Torsion, and Salvage",
+    "subtitle": "Enlarged stimulated ovaries, diagnostic challenges, and conservative surgical management",
+    "readTime": 8,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "Ovarian torsion is a recognized complication of ovarian stimulation and OHSS, occurring when the enlarged, hypervascular stimulated ovary rotates on its vascular pedicle, compromising venous and eventually arterial blood flow. The risk is elevated in ART cycles because gonadotropin stimulation produces bilateral ovarian enlargement well beyond normal dimensions, increasing the mechanical leverage for rotation. Torsion is more common with moderate-severe OHSS, where the combination of ovarian enlargement and ascites creates conditions favorable for pedicle rotation.\n\nThe incidence of ovarian torsion in IVF cycles is estimated at 0.1-0.2% of stimulated cycles, but the incidence rises substantially in the setting of OHSS. Torsion typically occurs during the luteal phase or early pregnancy when the ovaries are maximally enlarged. The right ovary is affected more frequently than the left due to the absence of the protective sigmoid colon on the right side and the longer right utero-ovarian ligament, though bilateral involvement can occur in the stimulated pelvis.\n\nDiagnosis presents a clinical challenge because the presentation -- acute unilateral pelvic pain, nausea, vomiting, and a palpable adnexal mass -- overlaps substantially with other post-retrieval complications including ovarian hemorrhage, ruptured corpus luteum cyst, and worsening OHSS with localized peritoneal signs. Ultrasound with Doppler is the first-line imaging modality, but the sensitivity for detecting absent blood flow is imperfect in stimulated ovaries because the multiple corpus lutea create complex vascular patterns. A \"whirlpool sign\" (twisted vascular pedicle) is the most specific finding. Importantly, the presence of arterial flow on Doppler does NOT exclude torsion, as venous compromise precedes arterial obstruction in most cases. A high clinical index of suspicion with a low threshold for surgical exploration is essential."
+      },
+      {
+        "title": "Surgical Management and Outcomes",
+        "content": "Conservative management with laparoscopic detorsion is the standard of care for ovarian torsion in ART patients. Oophorectomy should be avoided if possible, particularly in women undergoing fertility treatment where ovarian tissue preservation is paramount. Even ovaries that appear dusky, edematous, or discolored at the time of surgery should be untwisted rather than removed, because gross appearance correlates poorly with viability -- studies have demonstrated functional recovery in the majority of ovaries that appeared nonviable at detorsion.\n\nThe laparoscopic approach requires careful technique given the enlarged, fragile ovaries. Decompression of follicular cysts (aspiration of cyst fluid) before detorsion may reduce the risk of re-torsion by decreasing ovarian volume and mass. Some surgeons perform oophoropexy (shortening of the utero-ovarian ligament or suturing the ovary to the pelvic sidewall) to prevent recurrence, particularly in patients who will continue stimulation or who are pregnant with persistent ovarian enlargement. The evidence for oophoropexy in the ART setting is limited to case series.\n\nRe-torsion rates after detorsion in stimulated ovaries are not well quantified but are estimated at 5-10% in various case series, driven by persistent ovarian enlargement during the luteal phase or early pregnancy. GnRH agonist trigger combined with freeze-all may reduce torsion risk compared to hCG trigger with fresh transfer, because the more rapid regression of ovarian volume after agonist trigger provides a shorter window of vulnerability. However, torsion can occur even with agonist trigger.\n\nTiming of presentation guides the clinical approach. Pre-retrieval torsion (during stimulation) may necessitate urgent retrieval from the affected ovary before detorsion if oocytes are at risk. Post-retrieval torsion (luteal phase) typically presents 3-10 days after retrieval and requires surgical management without oocyte considerations. First-trimester torsion in ART pregnancies presents the additional challenge of managing torsion during early pregnancy with enlarged ovaries and rising hCG levels.\n\nThe key teaching points for boards center on the principles of conservation over resection, the unreliability of gross appearance for viability assessment, the Doppler limitation (flow present does not exclude torsion), and the role of OHSS prevention strategies in reducing torsion incidence."
+      }
+    ],
+    "knowCold": [
+      "Ovarian torsion incidence in IVF: ~0.1-0.2% per stimulated cycle; higher with OHSS",
+      "Right ovary affected more frequently (no sigmoid colon protection, longer utero-ovarian ligament)",
+      "Presence of arterial flow on Doppler does NOT exclude torsion -- venous compromise precedes arterial",
+      "Whirlpool sign (twisted pedicle) is the most specific ultrasound finding",
+      "Conservative management: laparoscopic detorsion is standard; oophorectomy should be avoided",
+      "Dusky/discolored ovaries should still be untwisted -- gross appearance correlates poorly with viability",
+      "Cyst aspiration before detorsion may reduce re-torsion risk by decreasing ovarian volume",
+      "GnRH agonist trigger + freeze-all may reduce torsion risk via faster ovarian volume regression",
+      "Re-torsion rate after detorsion in stimulated ovaries: estimated 5-10%"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Performing oophorectomy for a torsed stimulated ovary that appears dusky at surgery",
+        "truth": "Gross appearance correlates poorly with viability; detorsion with ovarian preservation is the standard. Functional recovery occurs in the majority of cases."
+      },
+      {
+        "trap": "Excluding torsion because Doppler shows arterial flow",
+        "truth": "Venous compromise precedes arterial obstruction; presence of arterial flow does NOT exclude torsion in stimulated ovaries."
+      },
+      {
+        "trap": "Assuming torsion only occurs during OHSS",
+        "truth": "Torsion can occur in any stimulated cycle with enlarged ovaries, even without clinical OHSS, though OHSS increases risk."
+      },
+      {
+        "trap": "Recommending open laparotomy as first-line surgical approach",
+        "truth": "Laparoscopic detorsion is the standard approach; laparotomy is reserved for cases where laparoscopic access is not feasible."
+      },
+      {
+        "trap": "Delaying surgical exploration for serial imaging when clinical suspicion is high",
+        "truth": "A high index of suspicion warrants low threshold for surgical exploration; delayed detorsion risks irreversible ischemic damage."
+      }
+    ],
+    "relatedCards": [
+      "D12-009",
+      "D12-026"
+    ],
+    "relatedNumbers": [],
+    "citations": []
+  },
+  {
+    "id": "TS-D12-09",
+    "domain": 12,
+    "title": "Heterotopic Pregnancy After ART: Incidence and Management",
+    "subtitle": "Combined intrauterine and ectopic gestation, elevated ART incidence, and surgical decision-making",
+    "readTime": 8,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "Heterotopic pregnancy -- the simultaneous occurrence of an intrauterine pregnancy (IUP) and an ectopic pregnancy (EP) -- is a clinical entity whose incidence is dramatically increased by ART. In the general population, heterotopic pregnancy is rare, historically estimated at 1 in 30,000 pregnancies. In ART populations, the incidence rises to approximately 1 in 100 to 1 in 500 pregnancies, representing a 60- to 300-fold increase over the natural conception rate. This elevated incidence reflects the direct placement of multiple embryos into the uterine cavity during transfer, with potential migration of an embryo through the fallopian tube.\n\nRisk factors beyond ART itself include a history of tubal disease, prior ectopic pregnancy, pelvic inflammatory disease, tubal surgery, multiple embryo transfer, and transfer technique (deep fundal placement may reduce migration risk). The transfer of multiple embryos increases the probability that one embryo implants ectopically while another implants in the uterine cavity. The shift toward single embryo transfer (SET) has reduced but not eliminated heterotopic pregnancy, as it can occur even with SET.\n\nThe diagnostic challenge of heterotopic pregnancy is substantial because the presence of the intrauterine pregnancy alters the expected clinical and biochemical markers of ectopic pregnancy. Serial beta-hCG monitoring -- the cornerstone of ectopic pregnancy diagnosis in spontaneous conceptions -- is unreliable in heterotopic pregnancy because the viable IUP drives normal hCG doubling. An appropriately rising hCG level does NOT exclude heterotopic pregnancy in ART patients. Similarly, the presence of an intrauterine gestational sac on ultrasound may create a false sense of security, leading clinicians to stop looking for a concurrent ectopic. Transvaginal ultrasound at 5-6 weeks should include systematic evaluation of both adnexa and the cul-de-sac in all ART pregnancies, not just those with abnormal hCG patterns."
+      },
+      {
+        "title": "Management and Outcomes",
+        "content": "Management of heterotopic pregnancy differs fundamentally from management of isolated ectopic pregnancy because the goal is to treat the ectopic component while preserving the viable intrauterine pregnancy. Methotrexate, the standard medical treatment for ectopic pregnancy, is absolutely contraindicated because it is teratogenic and embryotoxic, and would terminate the desired IUP. Systemic methotrexate is therefore never an option in heterotopic pregnancy.\n\nSurgical management is the primary approach. Laparoscopic salpingectomy or salpingostomy of the ectopic component is performed with careful technique to minimize uterine manipulation and avoid disrupting the intrauterine pregnancy. Salpingectomy (removal of the affected tube) is generally preferred over salpingostomy (incision and drainage with tubal preservation) because it eliminates the risk of persistent ectopic tissue and avoids the need for serial hCG monitoring to confirm resolution -- monitoring that is impossible in the setting of a continuing IUP.\n\nUltrasound-guided aspiration of the ectopic gestation has been reported as an alternative in select cases, particularly for interstitial or cornual ectopics where salpingectomy carries higher surgical risk. Local injection of potassium chloride (KCl) into the ectopic sac under ultrasound guidance has also been described, with the advantage of avoiding general anesthesia and surgical risk to the concurrent IUP. These approaches should be considered when the ectopic location makes surgical access problematic or when surgical risk to the IUP is judged to be excessive.\n\nOutcomes for the surviving intrauterine pregnancy after surgical treatment of the ectopic component are generally favorable. Published series report live birth rates of 60-70% for the IUP after heterotopic pregnancy treatment, with losses primarily attributable to early pregnancy failure unrelated to the surgical intervention. The key prognostic factor is early diagnosis -- delayed diagnosis with tubal rupture increases the risk of hemodynamic instability and emergency intervention, which may compromise the IUP.\n\nThe clinical bottom line for ART providers: maintain a high index of suspicion for heterotopic pregnancy in all ART conceptions, perform systematic adnexal evaluation at first ultrasound, recognize that normal hCG dynamics do not exclude the diagnosis, and understand that surgical management is primary because methotrexate is contraindicated."
+      }
+    ],
+    "knowCold": [
+      "Heterotopic pregnancy incidence: ~1 in 30,000 natural; ~1 in 100-500 ART (60-300-fold increase)",
+      "Normal hCG doubling does NOT exclude heterotopic pregnancy -- the viable IUP drives appropriate hCG rise",
+      "Methotrexate is ABSOLUTELY CONTRAINDICATED in heterotopic pregnancy (would terminate the desired IUP)",
+      "Salpingectomy preferred over salpingostomy: eliminates persistent ectopic risk, avoids serial hCG monitoring (impossible with IUP)",
+      "Systematic adnexal evaluation required at first ultrasound in ALL ART pregnancies",
+      "Live birth rate for IUP after heterotopic treatment: ~60-70% in published series",
+      "SET has reduced but NOT eliminated heterotopic pregnancy risk",
+      "Ultrasound-guided aspiration or KCl injection: alternatives for surgically challenging locations (interstitial, cornual)"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Using methotrexate to treat heterotopic pregnancy",
+        "truth": "Methotrexate is absolutely contraindicated because it would terminate the viable intrauterine pregnancy."
+      },
+      {
+        "trap": "Ruling out heterotopic pregnancy because hCG is doubling normally",
+        "truth": "The intrauterine pregnancy drives normal hCG kinetics; appropriate hCG rise does not exclude a concurrent ectopic."
+      },
+      {
+        "trap": "Stopping imaging evaluation after confirming intrauterine gestational sac in ART pregnancy",
+        "truth": "Systematic evaluation of both adnexa and cul-de-sac is mandatory at first ultrasound in all ART conceptions."
+      },
+      {
+        "trap": "Choosing salpingostomy over salpingectomy in heterotopic pregnancy",
+        "truth": "Salpingectomy is preferred because serial hCG monitoring for persistent ectopic is impossible with a concurrent IUP."
+      },
+      {
+        "trap": "Assuming heterotopic pregnancy cannot occur with single embryo transfer",
+        "truth": "SET reduces but does not eliminate risk; heterotopic pregnancy has been reported with SET."
+      }
+    ],
+    "relatedCards": [
+      "D12-002",
+      "D12-011",
+      "D12-025",
+      "D12-026",
+      "D12-029"
+    ],
+    "relatedNumbers": [],
+    "citations": []
+  },
+  {
+    "id": "TS-D12-10",
+    "domain": 12,
+    "title": "Infection Complications in ART: PID, Abscess, and Prophylaxis",
+    "subtitle": "Post-retrieval infection risk, antibiotic prophylaxis evidence, and abscess management",
+    "readTime": 8,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "Pelvic infection following transvaginal oocyte retrieval is an uncommon but potentially serious complication, with reported incidence ranging from 0.01% to 0.6% of retrieval procedures. The mechanism involves introduction of vaginal flora into the peritoneal cavity through the needle tract during transvaginal ultrasound-guided follicular aspiration. Rarely, bowel flora may be introduced if the needle traverses bowel. Risk factors for post-retrieval infection include endometriosis (particularly endometriomas, which harbor anaerobic bacteria), history of PID, pelvic adhesions that distort anatomy, hydrosalpinx, and technically difficult retrievals requiring multiple needle passes.\n\nThe spectrum of post-retrieval infection ranges from mild endometritis presenting with low-grade fever and pelvic tenderness to tubo-ovarian abscess (TOA) requiring drainage and prolonged intravenous antibiotics. TOA is the most feared infectious complication because it can result in ovarian loss, systemic sepsis, and future infertility from tubal damage. The typical presentation occurs 3-10 days after retrieval with fever, worsening pelvic pain, elevated WBC, and imaging findings of complex adnexal fluid collection. The diagnosis may be confounded by the expected post-retrieval finding of enlarged ovaries with luteal cysts and small amounts of free fluid, making the clinical threshold for concern an important judgment call.\n\nAntibiotic prophylaxis for oocyte retrieval is widely practiced but not uniformly standardized. Most programs administer a single dose of a broad-spectrum antibiotic (commonly doxycycline or azithromycin) at the time of retrieval. The evidence base supporting this practice is limited to observational studies and expert consensus rather than randomized controlled trials. ASRM guidelines address infection as a known retrieval complication requiring preparedness (PCD-040, 2021) but do not mandate a specific prophylaxis regimen. Programs should include pelvic infection in their emergency preparedness planning and ensure that patients are counseled about signs and symptoms warranting urgent evaluation."
+      },
+      {
+        "title": "Clinical Management and Special Populations",
+        "content": "Endometriomas represent a specific high-risk scenario. Aspiration of endometriotic cyst contents during oocyte retrieval introduces the risk of seeding the pelvis with the infected cyst contents. The anaerobic bacterial colonization of endometriomas is well documented, and post-retrieval abscess formation in endometrioma patients has been reported at higher rates than in the general IVF population. Strategies to mitigate this risk include avoiding aspiration of endometriomas during retrieval when possible, using separate needle passes for endometrioma-adjacent follicles, and administering more aggressive antibiotic prophylaxis (extended course rather than single dose) when endometrioma aspiration is unavoidable.\n\nHydrosalpinx is another high-risk condition. The accumulated tubal fluid may become infected during or after retrieval, and pre-existing hydrosalpinx has been associated with reduced implantation rates independent of infection. ASRM recommends salpingectomy or proximal tubal occlusion for hydrosalpinges before IVF, which simultaneously addresses both the fertility-reducing effect and the infection risk.\n\nManagement of post-retrieval infection follows standard gynecologic infection protocols with modifications for the fertility context. Mild endometritis is treated with oral antibiotics (doxycycline and metronidazole or a fluoroquinolone). TOA requires hospitalization, intravenous broad-spectrum antibiotics (cefoxitin plus doxycycline, or clindamycin plus gentamicin), and imaging-guided drainage if the collection is amenable. Surgical drainage (transvaginal ultrasound-guided, CT-guided, or laparoscopic) should be pursued if there is no improvement within 48-72 hours of IV antibiotics or if the abscess is large (>5-8 cm). Ovarian preservation should be attempted when possible, as the abscess wall can often be drained without oophorectomy.\n\nVaginal preparation before retrieval with povidone-iodine or chlorhexidine is practiced at most programs, though evidence for its independent contribution to infection prevention beyond antibiotic prophylaxis is limited. The use of chlorhexidine for vaginal cleansing before retrieval is preferred by some practitioners due to concerns about povidone-iodine embryotoxicity, though the data on this point are mixed and concentrations used for vaginal prep may be insufficient to affect follicular fluid.\n\nThe emergency preparedness plan required by ASRM (PCD-040) should include protocols for post-retrieval infection management, including criteria for hospitalization, imaging protocols, antibiotic formulary, and surgical backup availability."
+      }
+    ],
+    "knowCold": [
+      "Post-retrieval pelvic infection incidence: 0.01-0.6% of oocyte retrievals",
+      "Typical presentation: 3-10 days post-retrieval with fever, worsening pain, elevated WBC, complex adnexal collection",
+      "Endometriomas = high-risk for abscess due to anaerobic bacterial colonization of cyst contents",
+      "Hydrosalpinx increases infection risk; ASRM recommends salpingectomy or proximal occlusion before IVF",
+      "Antibiotic prophylaxis widely practiced but not standardized by RCT evidence",
+      "TOA management: IV antibiotics (cefoxitin + doxycycline or clindamycin + gentamicin) plus drainage if no improvement in 48-72h",
+      "Drainage for TOA: transvaginal US-guided, CT-guided, or laparoscopic; preserve ovary when possible",
+      "Vaginal prep with povidone-iodine or chlorhexidine before retrieval is standard practice"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Attributing all post-retrieval fever and pelvic pain to expected post-procedure changes",
+        "truth": "While mild discomfort and low-grade fever can be normal, progressive symptoms at 3-10 days warrant urgent evaluation for infection."
+      },
+      {
+        "trap": "Aspirating endometriomas during retrieval without recognizing the elevated infection risk",
+        "truth": "Endometriomas harbor anaerobic bacteria; aspiration should be avoided when possible, and extended prophylaxis used when unavoidable."
+      },
+      {
+        "trap": "Performing oophorectomy as first-line treatment for post-retrieval TOA",
+        "truth": "Abscess drainage with ovarian preservation should be attempted when feasible; oophorectomy reserved for refractory cases."
+      },
+      {
+        "trap": "Assuming prophylactic antibiotics eliminate post-retrieval infection risk",
+        "truth": "Prophylaxis reduces but does not eliminate risk; patients must be counseled about warning signs even with prophylaxis."
+      },
+      {
+        "trap": "Ignoring hydrosalpinx as an infection risk factor during IVF planning",
+        "truth": "Hydrosalpinx both reduces implantation and increases infection risk; salpingectomy or proximal occlusion before IVF addresses both."
+      }
+    ],
+    "relatedCards": [],
+    "relatedNumbers": [],
+    "citations": []
+  },
+  {
+    "id": "TS-D12-11",
+    "domain": 12,
+    "title": "Oocyte Retrieval Complications: Hemorrhage, Injury, and Prevention",
+    "subtitle": "Transvaginal aspiration risks, intraperitoneal bleeding, and emergency management",
+    "readTime": 8,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "Transvaginal ultrasound-guided oocyte retrieval is the standard procedure for oocyte collection in IVF, performed under conscious sedation or general anesthesia. The overall serious acute complication rate is less than 0.5% per retrieval (PCD-049, 2020), encompassing hemorrhage, pelvic infection, ovarian torsion, and injury to adjacent structures. Hemorrhagic complications are the most common acute procedural emergency, occurring in an estimated 0.03-0.5% of retrievals depending on the definition used.\n\nThe hemorrhagic spectrum ranges from self-limited vaginal cuff bleeding at the needle puncture site (common, usually managed with direct pressure) to significant intraperitoneal hemorrhage requiring transfusion or surgical intervention (rare). Intraperitoneal bleeding results from injury to ovarian vessels, uterine vessels, or branches of the internal iliac vasculature during needle passage. The enlarged, hypervascular ovaries of stimulated cycles are particularly vulnerable to vascular injury. Risk factors for hemorrhagic complications include PCOS (hypervascular stroma), high follicle counts requiring multiple needle passes, technically difficult anatomy (laterally displaced ovaries, interposed vasculature), coagulopathy, and anticoagulant use.\n\nThe clinical presentation of intraperitoneal hemorrhage after retrieval includes progressive pain disproportionate to expected post-procedural discomfort, tachycardia, hypotension, declining hemoglobin, and increasing free fluid on ultrasound. Mild intraperitoneal bleeding (small free fluid, stable vital signs) is managed conservatively with observation, serial vital signs, and hemoglobin monitoring for 4-6 hours. Significant hemorrhage with hemodynamic instability, dropping hemoglobin, or large hemoperitoneum requires aggressive resuscitation and surgical intervention, typically laparoscopic exploration with cauterization of the bleeding source.\n\nAdditional complications of the retrieval procedure include anesthetic-related events and rare needle injury to adjacent structures. The aspiration needle traverses the vaginal wall, potentially contacting bowel, bladder, ureter, or major vessels depending on ovarian position and pelvic anatomy. Patients with prior pelvic surgery, endometriosis, or pelvic adhesions are at higher risk due to altered anatomy that may place structures in the needle path. ASRM requires all IVF programs to implement written emergency plans addressing complications of oocyte retrieval, including post-retrieval options of embryo transfer, cryopreservation of specimens, or cycle abandonment (PCD-040, 2021)."
+      },
+      {
+        "title": "Specific Injuries and Emergency Preparedness",
+        "content": "Injury to adjacent structures during oocyte retrieval is uncommon but documented. Bowel injury from the aspiration needle can occur when bowel loops overlie or are adherent to the ovary, particularly in patients with prior surgery, endometriosis, or pelvic adhesions. Most needle-tract bowel injuries are self-limited and heal without intervention, but perforation with peritonitis is a rare surgical emergency. Ureteral injury is exceedingly rare given the typical needle trajectory but has been reported in cases of anatomically displaced ovaries. Bladder injury from the needle is also rare and typically self-limited.\n\nVaginal cuff hemorrhage at the puncture site is the most common bleeding complication and is usually controlled with direct pressure (vaginal packing or pressure with the ultrasound probe). Persistent vaginal bleeding may require suture ligation of the vaginal mucosa at the puncture site. In rare cases, an expanding vaginal wall or broad ligament hematoma can develop, presenting as progressive pelvic pain and swelling.\n\nAnesthetic complications during retrieval include respiratory depression from conscious sedation, aspiration risk (patients should be appropriately fasted), allergic reactions, and vasovagal episodes. The emergency plan required by ASRM (PCD-040, 2021) must address post-retrieval options during emergency: embryo transfer, cryopreservation of specimens, or cycle abandonment.\n\nPrevention of retrieval complications centers on technique optimization: careful pre-procedure ultrasound mapping of needle trajectory to identify and avoid visible vasculature, use of color Doppler to identify vessels in the path, limiting needle passes, avoiding unnecessary traversal of non-target structures, and maintaining the needle tip under continuous ultrasound visualization throughout the procedure. Post-procedure monitoring for at least 1-2 hours with vital sign assessment is standard practice.\n\nFor oocyte donors specifically, the cumulative acute complication risk is a key consideration for the 6-cycle limit. With a per-cycle acute complication rate of less than 0.5%, the cumulative risk over 6 cycles remains low in absolute terms, but the ethical obligation to donors who undertake physical risk without personal reproductive benefit makes even small risks significant. ASRM emergency plans must include provisions for emergency management of donor patients who have no ongoing pregnancy to protect."
+      }
+    ],
+    "knowCold": [
+      "Overall serious acute complication rate for oocyte retrieval: <0.5% per procedure",
+      "Hemorrhagic complications: 0.03-0.5% per retrieval; most common acute emergency",
+      "Vaginal cuff bleeding: most common, managed with direct pressure or suture ligation",
+      "Intraperitoneal hemorrhage: progressive pain, tachycardia, hypotension, increasing free fluid on US",
+      "Conservative management: observation 4-6h with serial vitals and hemoglobin for stable patients",
+      "Surgical intervention for hemodynamic instability: laparoscopic exploration with cauterization",
+      "Bowel injury: most needle-tract injuries self-limited; peritonitis from perforation is rare surgical emergency",
+      "Prevention: pre-procedure US mapping, color Doppler for vessel identification, continuous needle tip visualization",
+      "Post-retrieval monitoring: minimum 1-2 hours with vital sign assessment is standard"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Discharging a patient immediately after oocyte retrieval without a monitoring period",
+        "truth": "Post-procedure monitoring for at least 1-2 hours with vital signs is standard practice; delayed hemorrhage can present after apparent stability."
+      },
+      {
+        "trap": "Assuming all post-retrieval pain is expected and does not require evaluation",
+        "truth": "Progressive pain disproportionate to expected discomfort, especially with tachycardia, warrants urgent evaluation for hemorrhage."
+      },
+      {
+        "trap": "Performing laparotomy as first-line for post-retrieval intraperitoneal hemorrhage",
+        "truth": "Laparoscopic exploration is the standard approach for stable patients; laparotomy is reserved for hemodynamically unstable patients or when laparoscopy is insufficient."
+      },
+      {
+        "trap": "Ignoring the need for post-retrieval emergency options in cycle planning",
+        "truth": "ASRM requires emergency plans addressing post-retrieval options: embryo transfer, cryopreservation, or cycle abandonment."
+      },
+      {
+        "trap": "Failing to use color Doppler mapping before retrieval in patients with difficult anatomy",
+        "truth": "Pre-procedure identification of vessels in the needle path reduces hemorrhagic risk, especially in patients with adhesions or laterally displaced ovaries."
+      }
+    ],
+    "relatedCards": [
+      "D12-014",
+      "D12-015",
+      "D12-033"
+    ],
+    "relatedNumbers": [
+      "KN-212",
+      "KN-214"
+    ],
+    "citations": []
+  },
+  {
+    "id": "TS-D12-12",
+    "domain": 12,
+    "title": "Psychological Complications of ART and Failed Cycle Counseling",
+    "subtitle": "Depression, anxiety, grief after treatment failure, and the role of mental health support",
+    "readTime": 8,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "The psychological burden of ART extends across the entire treatment trajectory and represents a genuine clinical complication that is systematically underaddressed in fertility practice. Infertility itself is associated with elevated rates of depression (prevalence 15-45% depending on study methodology) and anxiety (12-40%) compared to the general population, and ART treatment intensifies these psychological stressors through financial strain, physical discomfort, hormonal effects, loss of control, disruption of daily life, and repeated cycles of hope and disappointment.\n\nThe psychological impact of a failed ART cycle -- whether failed fertilization, negative pregnancy test, biochemical pregnancy loss, or clinical miscarriage -- is well documented in the literature. Patients report grief reactions comparable in intensity to other forms of reproductive loss, with the complication that the loss is often invisible to social support networks who may not understand the emotional investment in an IVF cycle. The cumulative psychological toll increases with repeated failed cycles, and treatment discontinuation for psychological reasons is one of the most common reasons couples stop IVF, often before exhausting their medical options.\n\nASRM guidance on psychological evaluation in third-party reproduction provides a framework that has broader application. Mandatory mental health evaluation is required for all gamete donors, gestational carriers, and their partners (PCD-024, 2022), but routine psychological support for ART patients undergoing autologous cycles is recommended rather than mandated. The ASRM Practice Committee has established qualifications for mental health professionals working in fertility settings, and programs are encouraged to integrate psychological services into standard care rather than offering them only as referrals for identified distress."
+      },
+      {
+        "title": "Clinical Framework and Counseling Approaches",
+        "content": "The psychological complications of ART can be organized across the treatment timeline. During stimulation, patients experience anxiety about follicular response, medication side effects (mood lability, bloating, pain), daily injection burden, and the uncertainty of outcome. At retrieval, anxiety focuses on oocyte yield and quality. The fertilization-to-transfer interval generates anxiety about embryo development, and transfer day carries intense emotional weight. The two-week wait between transfer and pregnancy test is consistently reported as the most psychologically distressing phase of the ART cycle. A negative pregnancy test triggers acute grief that may be compounded by the immediate question of whether to proceed with another cycle.\n\nSpecific clinical scenarios requiring heightened psychological attention include: repeated implantation failure (multiple failed transfers with good-quality embryos), recurrent pregnancy loss in ART, diagnosis of poor prognosis or recommendation to consider donor gametes, transition from autologous to donor cycles, cycle cancellation for poor response, and the decision to stop treatment entirely. Each of these represents a grief point that benefits from structured counseling support.\n\nCounseling after failed cycles should address several elements: validation of the grief response, review of medical information with opportunity for questions (often patients cannot process medical explanations immediately after a negative result), discussion of prognosis for subsequent cycles, exploration of alternatives (donor gametes, surrogacy, adoption, child-free living), assessment for clinical depression or anxiety warranting treatment, and a defined timeline for decision-making about next steps. The concept of \"informed consent for emotional risk\" -- proactively counseling patients before treatment about the psychological impact of potential failure -- has been advocated as a way to normalize the grief response and reduce the sense of isolation.\n\nCouples should also receive counseling about the relationship impact of ART. Infertility treatment is associated with sexual dysfunction (reduced libido, avoidance of intercourse, performance anxiety timed with ovulation), communication strain, and differential coping styles between partners. Male partners often report feeling excluded from a treatment process that is physically centered on the female partner, while simultaneously suppressing their own grief to provide support.\n\nThe financial dimension of psychological distress cannot be separated from the clinical picture. ART is expensive, often not covered by insurance, and the financial strain compounds every aspect of the psychological burden. Failed cycles represent both emotional and financial loss, and the decision to continue treatment carries financial risk that itself generates anxiety and conflict."
+      }
+    ],
+    "knowCold": [
+      "Depression prevalence in infertile patients: 15-45%; anxiety: 12-40% (higher than general population)",
+      "The two-week wait (transfer to pregnancy test) is the most psychologically distressing phase of ART",
+      "Treatment discontinuation for psychological reasons is one of the most common reasons couples stop IVF",
+      "Mandatory mental health evaluation: gamete donors, gestational carriers, and their partners",
+      "Psychological support for autologous ART patients: recommended but not mandated by ASRM",
+      "Key counseling scenarios: repeated implantation failure, RPL in ART, poor prognosis, transition to donor, treatment cessation",
+      "Male partners often report feeling excluded from the treatment process and suppressing their own grief",
+      "Post-failure counseling elements: grief validation, medical review, prognosis, alternatives, depression screening, timeline"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Treating psychological distress during ART as a personal rather than clinical concern",
+        "truth": "Psychological complications are a recognized dimension of ART that benefit from structured clinical support and can influence treatment outcomes and discontinuation."
+      },
+      {
+        "trap": "Providing medical explanations immediately after delivering a negative pregnancy result",
+        "truth": "Patients often cannot process medical information during acute grief; schedule a follow-up for medical discussion after initial emotional support."
+      },
+      {
+        "trap": "Screening only the female partner for psychological distress during ART",
+        "truth": "Male partners experience significant psychological impact including grief, exclusion, and relationship strain; both partners should be assessed."
+      },
+      {
+        "trap": "Offering psychological referral only after identifying clinical depression or anxiety",
+        "truth": "Proactive integration of psychological support into standard ART care is recommended; waiting for overt pathology misses preventable distress."
+      },
+      {
+        "trap": "Assuming patients who discontinue treatment have made a fully informed decision",
+        "truth": "Psychological distress is a major driver of treatment discontinuation, often before medical options are exhausted; counseling may help distinguish psychological burnout from medical decision-making."
+      }
+    ],
+    "relatedCards": [],
+    "relatedNumbers": [],
+    "citations": []
+  },
+  {
+    "id": "TS-D12-13",
+    "domain": 12,
+    "title": "Neonatal Outcomes After ART: Birth Weight, Prematurity, and Epigenetics",
+    "subtitle": "ART-conceived children, multiple gestation confounders, and imprinting disorder surveillance",
+    "readTime": 10,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "Neonatal outcomes after ART differ from naturally conceived singletons across several parameters, though disentangling the contributions of the ART procedure itself, the underlying infertility, and multiple gestation is methodologically challenging. The most consistently documented findings are modest increases in preterm birth, low birth weight, and small-for-gestational-age (SGA) status among ART singletons compared to spontaneously conceived singletons, even after controlling for multiple gestation. The magnitude of these differences is clinically relevant but modest in absolute terms.\n\nMultiple gestation remains the dominant driver of adverse neonatal outcomes in ART. ASRM-PCD-028 (2022) provides the definitive comparison data: average birth weight for singletons is 3,358g versus 2,347g for twins versus 1,687g for triplets. Delivery before 37 weeks occurs in 10% of singletons versus 50% of twins versus 92% of triplets. Neonates weighing less than 1,500g represent 1.2% of singletons versus 10.5% of twins versus 37.5% of triplets. The incidence of twins from infertility treatment is greater than 20 times the natural conception rate, and higher-order multiples exceed 100 times the natural rate. The progressive adoption of SET -- from less than 10% before 2009 to 67.3% in 2018 -- has been the single most effective intervention for improving aggregate ART neonatal outcomes.\n\nThe monozygotic twinning rate is approximately 2-fold higher in ART pregnancies compared to natural conception (~4 per 1,000 live births baseline). Blastocyst culture and zona pellucida manipulation (assisted hatching, ICSI, PGT biopsy) have been implicated in this increased rate. Monozygotic twins carry higher complication rates than dizygotic twins, including monochorionic placentation with risks of twin-to-twin transfusion syndrome and selective growth restriction."
+      },
+      {
+        "title": "Singleton Outcomes, Epigenetics, and Long-Term Data",
+        "content": "For ART singletons specifically, a meta-analytic literature shows a relative risk of preterm birth of approximately 1.5-2.0 compared to naturally conceived singletons, and a relative risk of low birth weight (<2,500g) of approximately 1.6-1.8. These risks persist in singleton-only analyses controlling for maternal age, parity, and other confounders, suggesting a contribution from either the ART procedure or the underlying subfertility. Frozen embryo transfer (FET) singletons show higher birth weights and lower SGA rates compared to fresh transfer singletons, but paradoxically higher rates of large-for-gestational-age (LGA) and macrosomia, possibly related to the endometrial environment during a medicated FET cycle.\n\nThe vanishing twin phenomenon confounds singleton outcome analysis. Vanishing twin occurs in 12-38% of ART-resulting multiples. The surviving singleton from a vanishing twin pregnancy shows worse outcomes than a true singleton: mean birth weight approximately 120g lower (3,204g vs. 3,325g), SGA risk OR 2.78 (95% CI 1.11-7.14) when demise occurs after 8 weeks, and increased cerebral impairment risk RR 6.1 (95% CI 1.5-8.3). These outcomes improve the case for SET, as many apparent singletons from double embryo transfer are actually vanishing twin survivors.\n\nEpigenetic concerns in ART-conceived children center on imprinting disorders -- conditions caused by aberrant methylation of imprinted genes. Several case series have reported increased rates of Beckwith-Wiedemann syndrome (BWS, involving IGF2/H19 locus on chromosome 11p15) and possibly Angelman syndrome (UBE3A locus on 15q11-q13) in ART populations. The absolute risk remains very low (BWS incidence approximately 1 in 4,000-5,000 ART births versus 1 in 13,000-15,000 naturally conceived births), but the relative increase has raised questions about whether in vitro culture conditions, ovarian stimulation, or ICSI affect epigenetic reprogramming during early embryo development. The available evidence does not support routine screening of ART-conceived children for imprinting disorders, but clinicians should maintain awareness and investigate if clinical features arise.\n\nLong-term outcome data on ART-conceived children are accumulating but remain limited by the relative youth of the oldest IVF cohorts. Studies through childhood and adolescence have been broadly reassuring regarding growth, cardiovascular health, neurodevelopment, and cancer risk, though subtle differences in cardiovascular parameters (slightly higher blood pressure, vascular stiffness) have been reported in some cohorts. These findings require continued surveillance as ART-conceived populations age into adulthood.\n\n| Outcome | Singleton | Twin | Triplet |\n|---------|-----------|------|---------|\n| Mean birth weight (g) | 3,358 | 2,347 | 1,687 |\n| Delivery <37 weeks (%) | 10 | 50 | 92 |\n| Delivery <32 weeks (%) | 2 | 8 | 26 |\n| Neonates <2,500g (%) | 6.2 | 53.2 | 93.2 |\n| Neonates <1,500g (%) | 1.2 | 10.5 | 37.5 |"
+      }
+    ],
+    "knowCold": [
+      "ART singletons: RR ~1.5-2.0 for preterm birth and ~1.6-1.8 for LBW vs. naturally conceived singletons",
+      "Multiple gestation is the dominant driver: twins 50% preterm, triplets 92% preterm; singletons 10%",
+      "SET adoption: <10% before 2009 to 67.3% in 2018; the most effective neonatal outcome intervention",
+      "Monozygotic twinning ~2-fold higher in ART; associated with blastocyst culture and zona manipulation",
+      "Vanishing twin: 12-38% of ART multiples; surviving singleton has worse outcomes (LBW, SGA OR 2.78, cerebral impairment RR 6.1)",
+      "FET singletons: higher birth weight, lower SGA but paradoxically higher LGA/macrosomia vs. fresh transfer",
+      "Beckwith-Wiedemann syndrome: ~1 in 4,000-5,000 ART vs. 1 in 13,000-15,000 natural (elevated relative risk, low absolute risk)",
+      "Routine screening for imprinting disorders NOT recommended; maintain awareness for clinical features",
+      "Twins from infertility >20x natural rate; HOM >100x natural rate",
+      "Mean birth weight: singletons 3,358g, twins 2,347g, triplets 1,687g"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Attributing all adverse neonatal outcomes in ART to the procedure itself",
+        "truth": "Multiple gestation, underlying infertility, and the vanishing twin phenomenon all confound ART outcome data; separating procedure effects from confounders is difficult."
+      },
+      {
+        "trap": "Assuming FET singletons have universally better outcomes than fresh transfer singletons",
+        "truth": "FET singletons have lower SGA but higher LGA/macrosomia rates; the outcome profile is different, not uniformly better."
+      },
+      {
+        "trap": "Recommending routine screening for Beckwith-Wiedemann syndrome in all ART pregnancies",
+        "truth": "Absolute risk remains very low (~1 in 4,000-5,000); routine screening is not recommended, but clinical vigilance is appropriate."
+      },
+      {
+        "trap": "Ignoring the vanishing twin effect when counseling about singleton outcomes after DET",
+        "truth": "12-38% of DET singletons may be vanishing twin survivors with worse outcomes; this strengthens the case for SET."
+      },
+      {
+        "trap": "Stating that ART-conceived children have established long-term health risks",
+        "truth": "Long-term data through adolescence are broadly reassuring; subtle cardiovascular differences reported but clinical significance uncertain."
+      },
+      {
+        "trap": "Counting multiple gestation medical expenses as comparable to singleton costs",
+        "truth": "Twin costs ~5x singleton; HOM costs ~20x singleton; multiple gestation is the primary driver of ART-related healthcare expenditure."
+      }
+    ],
+    "relatedCards": [],
+    "relatedNumbers": [],
+    "citations": []
+  },
+  {
+    "id": "TS-D12-14",
+    "domain": 12,
+    "title": "Long-Term Safety of Ovarian Stimulation: Cancer Risk Data",
+    "subtitle": "Ovarian, breast, endometrial, and borderline tumor risk after fertility drugs",
+    "readTime": 9,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "The question of whether ovarian stimulation for ART increases long-term cancer risk has been investigated extensively since the 1992 Whittemore meta-analysis first raised concern about ovarian cancer. The current evidence, accumulated over three decades and summarized in ASRM guidance (PCD-049, 2020), is clear on the central point: the preponderance of data does not demonstrate an association between ovarian stimulation agents and invasive ovarian cancer or invasive breast cancer. This conclusion has been reinforced by multiple large cohort studies, registry analyses, and meta-analyses, and represents the consensus position of ASRM, ESHRE, and NICE.\n\nThe methodologic challenges of studying this question are substantial and explain why early studies generated concern that subsequent research has not confirmed. Infertility itself is associated with increased ovarian cancer risk (nulliparity is a known risk factor), creating a confounding variable that is difficult to separate from the effect of fertility drugs. Detection bias (increased medical surveillance in ART patients), ascertainment bias, short follow-up in early studies, and heterogeneous exposure definitions further complicate interpretation. The landmark Dutch IVF cohort studies by van Leeuwen, Brinton, and others provided the large sample sizes and long follow-up needed to address these confounders.\n\nBorderline ovarian tumors (BOTs) represent the one area where a possible association with ovarian stimulation has not been fully excluded. Several cohort studies have reported a modestly elevated risk of BOTs following IVF treatment, with standardized incidence ratios (SIRs) ranging from 1.5 to 4.0 in various analyses. However, BOTs are biologically distinct from invasive ovarian cancer -- they carry excellent prognosis, rarely metastasize, and the clinical significance of a modest increase in an already rare tumor is debated. Detection bias may partially explain the association, as BOTs are sometimes discovered incidentally during ART-related ultrasound surveillance."
+      },
+      {
+        "title": "Cancer-Specific Evidence",
+        "content": "For invasive epithelial ovarian cancer, the Dutch cohort study (>25,000 women with >20-year follow-up) found no increased risk after IVF compared to subfertile women who did not undergo IVF (HR 0.96, 95% CI 0.71-1.30). A similar analysis by Brinton in the US found no association with clomiphene or gonadotropin use after adjusting for reproductive history. The critical confounder is parity: women who achieve pregnancy and delivery through ART have a reduced ovarian cancer risk from pregnancy itself, while those who remain nulliparous retain the elevated baseline risk associated with nulliparity. Studies that adequately control for eventual parity consistently show no independent effect of fertility drugs.\n\nFor breast cancer, multiple large cohort studies have found no overall increased risk. The Dutch cohort reported an SIR of 1.01 (95% CI 0.93-1.09) for breast cancer after IVF. Some studies have reported a slightly elevated risk in specific subgroups (women who began IVF at young ages, or specific stimulation protocols), but these findings have not been consistently replicated and may reflect multiple comparison testing. The current consensus is that ovarian stimulation does not increase breast cancer risk.\n\nFor endometrial cancer, the evidence is more limited but also does not demonstrate increased risk. Short-term exogenous estrogen exposure during stimulation is transient and does not replicate the chronic unopposed estrogen exposure that drives endometrial carcinogenesis. Some studies have reported a modest elevation in endometrial cancer risk in infertile women overall, but this finding is not specific to those who underwent stimulation and likely reflects anovulation-related exposure in the underlying infertile population.\n\nFor other cancers (thyroid, melanoma, colon), scattered reports of modest associations have appeared in individual studies but have not been confirmed in subsequent analyses. The overall cancer risk in IVF-treated women does not appear elevated compared to the general population when appropriate confounders are controlled.\n\nCounseling patients about cancer risk after ovarian stimulation should reflect the evidence: ovarian stimulation does not increase the risk of invasive ovarian or breast cancer based on current evidence with up to 20+ years of follow-up. A possible modest association with borderline ovarian tumors exists but the clinical significance is limited given the excellent prognosis of BOTs. Patients with specific cancer risk factors (BRCA mutations, strong family history) should receive individualized counseling about their baseline risk, which is separate from the stimulation question. For oocyte donors, the cumulative risk of 6 stimulated cycles does not include cancer risk as a documented concern, though long-term surveillance of donor cohorts remains limited.\n\nThe maximum recommended 6 cycles for oocyte donors is based on cumulative acute complication risk (8-13% serious adverse events), not on cancer risk, which has not been demonstrated."
+      }
+    ],
+    "knowCold": [
+      "Preponderance of data does NOT demonstrate association between ovarian stimulation and invasive ovarian or breast cancer",
+      "Dutch IVF cohort (>25,000 women, >20-year follow-up): no increased ovarian cancer risk (HR 0.96, CI 0.71-1.30)",
+      "Breast cancer: SIR 1.01 (95% CI 0.93-1.09) -- no increased risk in largest cohort study",
+      "Borderline ovarian tumors: possible modest association (SIR 1.5-4.0 in various studies) but excellent prognosis",
+      "Nulliparity (not fertility drugs) is the primary ovarian cancer risk factor in infertile populations",
+      "Studies controlling for eventual parity show no independent effect of fertility medications",
+      "Oocyte donor 6-cycle limit based on cumulative acute complication risk (8-13%), NOT cancer risk",
+      "Endometrial cancer: no demonstrated increased risk; transient stimulation estrogen differs from chronic unopposed exposure",
+      "Detection bias (increased surveillance in ART patients) partially explains BOT association"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Telling patients that fertility drugs increase ovarian cancer risk based on the 1992 Whittemore meta-analysis",
+        "truth": "Subsequent large cohort studies with 20+ years of follow-up have not confirmed the early concern; the preponderance of data shows no association."
+      },
+      {
+        "trap": "Conflating borderline ovarian tumors with invasive ovarian cancer in risk counseling",
+        "truth": "BOTs are biologically distinct, carry excellent prognosis, and a possible modest association does not extend to invasive disease."
+      },
+      {
+        "trap": "Attributing the elevated ovarian cancer rate in infertile women to their fertility treatment",
+        "truth": "Nulliparity itself is a known ovarian cancer risk factor; when parity is controlled, no independent drug effect is demonstrated."
+      },
+      {
+        "trap": "Citing cancer risk as the reason for the oocyte donor 6-cycle limit",
+        "truth": "The limit is based on cumulative acute complication risk (8-13%), not on cancer risk, which has not been demonstrated."
+      },
+      {
+        "trap": "Recommending against fertility treatment in women with BRCA mutations because of stimulation cancer risk",
+        "truth": "Ovarian stimulation has not been shown to increase cancer risk in BRCA carriers; these patients should receive individualized counseling about their baseline genetic risk, separate from the stimulation question."
+      },
+      {
+        "trap": "Assuming short-term estrogen elevation during stimulation carries the same risk as chronic unopposed estrogen",
+        "truth": "Transient stimulation-related estrogen exposure is fundamentally different from the chronic anovulatory or exogenous unopposed estrogen that drives endometrial cancer risk."
       }
     ],
     "relatedCards": [],

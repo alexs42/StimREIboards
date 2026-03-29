@@ -413,6 +413,415 @@
     "citations": []
   },
   {
+    "id": "TS-D08-08",
+    "domain": 8,
+    "title": "PGT Biopsy Techniques: Day 3 vs. Trophectoderm and Platform Comparison",
+    "subtitle": "TE Biopsy Preferred, Day 5/6 Over Day 7, NGS as Primary Platform",
+    "readTime": 9,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "The evolution of PGT biopsy technique from cleavage-stage single blastomere removal to trophectoderm biopsy at the blastocyst stage represents one of the most consequential technical advances in reproductive genetics, and ASRM explicitly endorses trophectoderm biopsy as the preferred approach. Understanding why this transition occurred and the specific advantages of each platform is essential for board preparation.\n\nCleavage-stage biopsy (Day 3) removes one or two cells from a 6-8 cell embryo. The critical limitation is that this removes 12.5-25% of the embryonic mass at a stage before cell fate determination -- the biopsied cell could have contributed to either inner cell mass (future embryo) or trophectoderm (future placenta). A multicenter nonselection study demonstrated that trophectoderm biopsy had NO detectable impact on sustained implantation, whereas cleavage-stage biopsy was associated with developmental insult. Furthermore, Day 3 biopsy was historically paired with FISH-based analysis of only 5-10 chromosomes, meaning the majority of the karyotype was not assessed, leading to false-normal results from undetected aneuploidies on untested chromosomes.\n\nTrophectoderm biopsy (Day 5/6) removes 5-10 cells from the outer trophectoderm layer, which represents the extra-embryonic lineage destined to become placenta. This samples a smaller percentage of total embryonic mass and avoids disruption of the inner cell mass. The biopsied cells can be subjected to full 24-chromosome analysis by NGS, SNP microarray, or aCGH, providing information about every chromosome including mosaicism and segmental anomalies that FISH could not detect.\n\nThe day of biopsy introduces a second critical variable. Day 5 and Day 6 blastocysts show no significant differences in clinical outcomes when both are euploid on PGT-A. However, Day 7 blastocysts represent a significantly inferior population: euploidy rate is reduced (40.5% for Day 7 versus 54.7% for Day 5) and live birth rate after transfer is significantly lower (OR 0.28-0.32). ASRM recommends selecting Day 5 and Day 6 embryos over Day 7 when available. Day 7 embryos should not be automatically discarded, but they should be prioritized below Day 5/6 euploid embryos."
+      },
+      {
+        "title": "Testing Platforms and Technical Considerations",
+        "content": "The testing platform comparison is a second layer of board-relevant knowledge. Four platforms have been used clinically:\n\n| Platform | Chromosomes | Mosaicism Detection | Key Advantage | Key Limitation |\n|---|---|---|---|---|\n| FISH | 5-10 | No | Historical only | Misses majority of karyotype |\n| aCGH | 24 | Limited | First 24-chr platform | Replaced by NGS |\n| NGS | 24 | Yes (with thresholds) | Current primary platform, high throughput, simultaneous PGT-M | Lab-dependent mosaic reporting |\n| SNP microarray | 24 | Yes | Detects triploidy/tetraploidy, parental origin | Lower throughput than NGS |\n\nNGS is the current primary platform for PGT-A with a positive predictive value reflected in error rates of 0-2.43% and inconclusive results in 0.86-3.8% of biopsies. NGS enables high-throughput analysis, detection of mosaicism and segmental anomalies, and can be performed simultaneously with PGT-M. SNP microarray offers the unique advantage of detecting triploidy and tetraploidy (which NGS may miss because it measures relative not absolute copy number) and can identify parental origin of aneuploidy (sperm versus egg), with a PPV of 96%.\n\nMultiple vitrification and biopsy cycles present specific technical concerns. Double vitrification with single biopsy yields comparable outcomes to standard single-vitrification protocols (approximately 44-46% implantation). However, double vitrification with double biopsy shows a trend toward reduced implantation (31-50% versus 54% for standard protocols). Embryos warmed for a second biopsy after a no-result finding perform poorly, with none implanting in one study, and second-thaw survival rates are reduced (87.5% versus 98.3% on first thaw).\n\nThe relationship between PGT-A and eSET is clinically definitive. Elective single euploid embryo transfer achieves 56% LBR, virtually identical to double euploid transfer at 57%, but with 0% multiple pregnancy rate versus 65% for DET of euploid embryos. This eliminates any remaining argument for transferring two euploid embryos.\n\nICICS is typically recommended for PGT-M to minimize contamination from cumulus cell DNA and extraneous sperm bound to the zona, which could interfere with single-gene analysis. For PGT-A alone, the need for ICSI is debated, but many programs use ICSI universally when PGT is planned."
+      }
+    ],
+    "knowCold": [
+      "Trophectoderm biopsy preferred over cleavage-stage biopsy (ASRM 2024)",
+      "Day 3 biopsy removes 12.5-25% of embryonic mass before cell fate determination (ASRM 2024)",
+      "TE biopsy had NO detectable impact on sustained implantation (multicenter nonselection study) (ASRM 2024)",
+      "Day 7 euploidy rate: 40.5% vs. 54.7% Day 5; LBR OR 0.28-0.32 (ASRM 2024)",
+      "Day 5 vs. Day 6: no significant outcome differences if euploid (ASRM 2024)",
+      "NGS: current primary platform, 0-2.43% error rate, inconclusive 0.86-3.8% (ASRM 2024)",
+      "SNP microarray: detects triploidy/tetraploidy and parental origin; PPV 96% (ASRM 2024)",
+      "eSET euploid 56% vs. DET euploid 57% LBR; 0% vs. 65% multiple pregnancy rate (ASRM 2024)",
+      "Double vitrification/double biopsy: trend toward reduced implantation (31-50% vs. 54%) (ASRM 2024)",
+      "Second-thaw survival: 87.5% vs. 98.3% first thaw (ASRM 2024)"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Performing cleavage-stage biopsy because it is simpler and earlier",
+        "truth": "Cleavage-stage biopsy removes a larger proportion of embryonic mass, disrupts potential ICM cells, and is associated with developmental insult; ASRM prefers trophectoderm biopsy"
+      },
+      {
+        "trap": "Treating Day 5 and Day 7 euploid embryos as equivalent for transfer priority",
+        "truth": "Day 7 euploid embryos have significantly reduced LBR (OR 0.28-0.32); Day 5/6 should be selected first"
+      },
+      {
+        "trap": "Assuming NGS can detect triploidy",
+        "truth": "NGS measures relative copy number and may miss triploidy/tetraploidy; SNP microarray detects these and also identifies parental origin of aneuploidy"
+      },
+      {
+        "trap": "Transferring two euploid embryos to maximize pregnancy rate",
+        "truth": "eSET euploid (56%) and DET euploid (57%) have equivalent LBR, but DET carries 65% multiple pregnancy rate; eSET is the standard"
+      },
+      {
+        "trap": "Re-biopsying an embryo with no result after warming, expecting equivalent outcomes",
+        "truth": "Embryos warmed for second biopsy perform poorly (none implanted in one study), and second-thaw survival drops to 87.5%"
+      },
+      {
+        "trap": "Citing FISH-era data to support or refute modern PGT-A efficacy",
+        "truth": "FISH tested only 5-10 chromosomes and is historical only; current evidence is based on 24-chromosome platforms (NGS, SNP microarray)"
+      }
+    ],
+    "relatedCards": [
+      "D08-027",
+      "D08-035"
+    ],
+    "relatedNumbers": [],
+    "citations": []
+  },
+  {
+    "id": "TS-D08-09",
+    "domain": 8,
+    "title": "Expanded Carrier Screening: Pan-Ethnic Panels and Residual Risk",
+    "subtitle": "Pan-Ethnic vs. Ethnicity-Based, Residual Risk Concept, ACOG/ACMG Guidance",
+    "readTime": 9,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "Expanded carrier screening (ECS) has fundamentally shifted the approach to preconception genetic testing from ethnicity-based targeted panels to pan-ethnic simultaneous screening of hundreds of conditions simultaneously. Understanding the principles, limitations, and clinical management of carrier screening results is essential for REI board preparation because these results frequently drive PGT-M decisions, donor selection criteria, and reproductive counseling in the fertility clinic.\n\nTraditional ethnicity-based screening targeted specific conditions with high carrier frequencies in defined populations: Tay-Sachs and Canavan disease in Ashkenazi Jewish individuals, sickle cell disease in African Americans, alpha- and beta-thalassemia in Mediterranean and Southeast Asian populations, and cystic fibrosis in Northern European-descent individuals. This approach was effective for well-defined ethnic groups but became increasingly impractical as populations became more admixed, self-identified ethnicity became unreliable as a proxy for genetic ancestry, and many at-risk individuals were missed because they did not fit traditional ethnic categories.\n\nPan-ethnic expanded carrier screening panels typically test for 100-400+ autosomal recessive and X-linked conditions in a single assay, using NGS-based technology. ACOG and ACMG both endorse offering carrier screening to all patients planning pregnancy, regardless of ethnicity. ACOG Committee Opinion 691 recommends that all patients be offered carrier screening for cystic fibrosis, spinal muscular atrophy, and hemoglobinopathies at minimum, with expanded panels offered as an option. ACMG recommends a tiered approach that includes conditions with carrier frequency >=1/200 in any ethnic group.\n\nThe critical concept for board preparation is residual risk. A negative carrier screening result does NOT mean zero risk of being a carrier -- it means that the tested variants were not detected. Because no panel tests every possible mutation in every gene, and rare or novel mutations may not be included, there is always a residual carrier risk after negative screening. Residual risk varies by gene, ethnicity, and panel breadth. For example, the standard CFTR panel detects approximately 90% of carriers in Northern European populations but only 50-70% of carriers in Hispanic or African American populations. The residual carrier risk for CF after a negative expanded panel in a Northern European individual might be 1 in 250, but in a Hispanic individual it could be 1 in 100 or higher."
+      },
+      {
+        "title": "Clinical Management and PGT-M Implications",
+        "content": "When one partner is identified as a carrier of an autosomal recessive condition, the management algorithm depends on the partner's carrier status. If both partners carry pathogenic variants in the same gene, the couple has a 25% chance of an affected child with each pregnancy. Reproductive options include PGT-M, prenatal diagnosis with CVS or amniocentesis, use of donor gametes, adoption, or proceeding with natural conception and postnatal testing. PGT-M is the most common choice for couples identified through carrier screening in the REI setting.\n\nX-linked conditions present a different scenario: a female carrier has a 50% chance of having an affected son with each male conception. PGT-M can test directly for the specific variant, or PGT-A/sex selection can be used to transfer only female embryos (who would be carriers or unaffected). Direct PGT-M is preferred because it preserves the option of transferring unaffected male embryos.\n\nSeveral clinical scenarios are particularly board-relevant:\n\nThe same-gene carrier couple where one variant is a VUS (variant of uncertain significance): PGT-M may be technically feasible but ethically complex because the reproductive risk is uncertain. The variant may eventually be reclassified as benign, meaning the couple may have undergone IVF unnecessarily. ASRM classifies VUS testing under Category 3f -- a less clear indication where careful counseling is essential and most VUS are eventually reclassified as benign.\n\nThe couple where one partner has a negative panel but the other is a carrier of a rare condition: the negative partner still has residual carrier risk. Genetic counseling must explicitly quantify this residual risk. Couples should understand that a negative screening result reduces but does not eliminate the possibility of an affected child.\n\nConsanguineous couples have elevated risk for autosomal recessive conditions beyond what standard panels detect, because they may share rare variants not included on commercial panels. Additional genetic counseling and possibly whole exome sequencing may be warranted.\n\nDonor gamete selection introduces carrier screening into a third-party reproduction context. Most donor programs perform expanded carrier screening on donors and match donors to recipients to avoid same-gene carrier couples. However, the residual risk limitation applies equally to donor screening, and couples should be counseled that carrier-matched donors reduce but do not eliminate the risk of carrier concordance for untested variants.\n\nThe regulatory framework differs from PGT-A: carrier screening is not regulated by ASRM or SART in the same way as IVF outcomes reporting. Commercial laboratories market panels directly to providers and patients, and panel composition varies substantially between companies. The absence of standardization in panel design, variant interpretation, and residual risk communication is an ongoing concern."
+      }
+    ],
+    "knowCold": [
+      "ACOG recommends all patients be offered screening for CF, SMA, and hemoglobinopathies at minimum (ACOG CO 691)",
+      "Residual risk: negative screening does NOT equal zero carrier risk; varies by gene, ethnicity, and panel",
+      "Standard CFTR panel: ~90% detection in Northern European, 50-70% in Hispanic/African American populations",
+      "If both partners carry same-gene pathogenic variants: 25% affected offspring per pregnancy",
+      "X-linked carrier female: 50% affected sons per male conception",
+      "PGT-M Category 3f: VUS testing is ethically complex; most VUS are eventually reclassified as benign (ASRM 2023)",
+      "ASRM PGT-M Category 4a: carrier status without manifestations is NOT an indication for PGT-M (ASRM 2023)",
+      "Pan-ethnic panels test 100-400+ conditions regardless of ethnicity",
+      "ACMG tiered approach: include conditions with carrier frequency >=1/200 in any ethnic group",
+      "Consanguineous couples may share rare variants not included on commercial panels"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Reassuring a couple that a negative carrier screen eliminates risk of having an affected child",
+        "truth": "Residual risk always exists; the magnitude depends on gene, ethnicity, and panel breadth; specific residual risk should be quantified"
+      },
+      {
+        "trap": "Skipping carrier screening because the patient does not belong to a high-risk ethnic group",
+        "truth": "ACOG and ACMG recommend offering carrier screening to all patients regardless of ethnicity; pan-ethnic panels identify at-risk couples missed by ethnicity-based screening"
+      },
+      {
+        "trap": "Offering PGT-M for autosomal recessive carrier status without manifestations when only one partner is a carrier",
+        "truth": "ASRM Category 4a: carrier status alone without disease manifestation is NOT an indication for PGT-M; the recurrence risk is <1%"
+      },
+      {
+        "trap": "Using sex selection to avoid all X-linked conditions when direct PGT-M is available",
+        "truth": "Direct PGT-M is preferred because it preserves the option of transferring unaffected male embryos; sex-based selection unnecessarily eliminates half of potentially transferable embryos"
+      },
+      {
+        "trap": "Assuming all carrier screening panels test the same conditions and variants",
+        "truth": "Panel composition varies substantially between commercial laboratories; there is no standardized panel design"
+      },
+      {
+        "trap": "Applying Northern European CFTR detection rates to a Hispanic patient",
+        "truth": "CFTR detection rates are ethnicity-dependent (90% Northern European vs. 50-70% Hispanic); residual risk is higher in underrepresented populations"
+      }
+    ],
+    "relatedCards": [],
+    "relatedNumbers": [],
+    "citations": []
+  },
+  {
+    "id": "TS-D08-10",
+    "domain": 8,
+    "title": "Chromosomal Translocations: Reciprocal, Robertsonian, and Reproductive Impact",
+    "subtitle": "2-5% of RPL Couples, Rob(13;14) Most Common, IVF/PGT-SR vs. Expectant",
+    "readTime": 9,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "Chromosomal translocations are the most clinically significant structural rearrangements encountered in reproductive medicine, found in 2-5% of couples with recurrent pregnancy loss and carrying implications for both RPL management and IVF/PGT decision-making. The two major categories -- Robertsonian and reciprocal translocations -- differ in their mechanisms, reproductive risks, and clinical management, and both are heavily tested on boards.\n\nRobertsonian translocations involve fusion of two acrocentric chromosomes (13, 14, 15, 21, 22) at or near the centromere, creating a single derivative chromosome with loss of the short arms (which contain only repetitive rDNA sequences, so there is no phenotypic consequence for the carrier). The carrier has 45 chromosomes but a functionally complete genome. The most common Robertsonian translocation is rob(13;14), accounting for approximately 75% of all Robertsonian translocations. During meiosis, a Robertsonian translocation carrier can produce six possible gamete types: normal, balanced carrier, monosomy 13, monosomy 14, trisomy 13, and trisomy 14. Most monosomic and trisomic conceptions result in early miscarriage, but trisomy 13 (Patau syndrome) and trisomy 21 (from rob(14;21) or rob(21;21) carriers) can survive to birth, making these translocations clinically significant beyond RPL.\n\nThe rob(21;21) translocation deserves special attention: because both copies of chromosome 21 are on the derivative chromosome, every viable gamete either carries or lacks the fused chromosome, meaning 100% of liveborn offspring will have trisomy 21 (Down syndrome). This is distinct from rob(14;21), where the empiric risk of liveborn trisomy 21 is approximately 1-2% for male carriers and 10-15% for female carriers -- lower than the theoretical 33% because of preferential segregation and selective loss of trisomic conceptions.\n\nReciprocal translocations involve exchange of segments between two non-homologous chromosomes. Unlike Robertsonian translocations, the breakpoints can occur anywhere in the genome, and the reproductive consequences depend on the specific chromosomes and breakpoints involved. During meiosis, the four translocation chromosomes must form a quadrivalent structure, and the mode of segregation determines the gamete composition. Alternate segregation (2:2) produces balanced gametes; adjacent-1 and adjacent-2 segregation produce unbalanced gametes with partial trisomies and monosomies."
+      },
+      {
+        "title": "Reproductive Management and PGT-SR",
+        "content": "The reproductive management of translocation carriers is a direct board-testing topic because the ASRM data challenge the intuitive assumption that IVF with genetic testing should outperform natural conception.\n\nFor balanced translocation carriers with RPL, ASRM states that IVF/PGD (now PGT-SR) achieves 31-35% live birth rate per cycle compared to 55-74% cumulative live birth rate with natural conception and expectant management. This means that translocation carriers who conceive naturally and accept the risk of recurrent loss still have a higher cumulative probability of taking home a baby than those who pursue IVF with embryo selection. The reason is that most unbalanced conceptions from translocation carriers result in very early losses (often before clinical recognition) due to severe chromosomal imbalance incompatible with development, functioning as a natural filter that eventually allows a balanced or normal conception to succeed.\n\nPGT-SR (preimplantation genetic testing for structural rearrangements) uses NGS or SNP microarray to identify which embryos carry the balanced or normal karyotype versus unbalanced products. The technical challenge is that NGS cannot distinguish a balanced translocation carrier from a karyotypically normal embryo -- both appear to have the correct amount of DNA for each chromosome. Distinguishing these requires SNP-based linkage analysis or karyomapping.\n\nClinical decision-making for translocation carriers should be individualized:\n\n| Factor | Favors Expectant Management | Favors IVF/PGT-SR |\n|---|---|---|\n| Female age | <35 | >38 |\n| Number of prior losses | 2-3 | Multiple with no success |\n| Type of translocation | High natural selection (severe imbalance) | Low natural selection (viable unbalanced possible) |\n| Risk to offspring | Low liveborn risk | Risk of liveborn unbalanced (e.g., rob(14;21) female carrier) |\n| Psychological burden | Tolerable | Intolerable repeated losses |\n| Concurrent infertility | No | Yes |\n\nGenetic counseling for translocation carriers must address several points: the specific translocation and its theoretical versus empiric reproductive risks, the option of natural conception with prenatal diagnosis (CVS or amniocentesis), the option of IVF/PGT-SR with its associated costs and success rates, the option of donor gametes to eliminate the translocation risk entirely, and the inheritance pattern (50% of offspring will be balanced carriers like the parent). All male offspring of Y-autosome translocation carriers have additional concerns about spermatogenic impairment."
+      }
+    ],
+    "knowCold": [
+      "Balanced translocations: 2-5% of RPL couples (ASRM 2012)",
+      "Rob(13;14): most common Robertsonian translocation (~75% of all Robertsonian) (ASRM-PC-082)",
+      "Rob(21;21): 100% of liveborn offspring will have trisomy 21 (all viable gametes carry fused 21;21)",
+      "Rob(14;21) liveborn Down syndrome risk: ~1-2% male carrier, ~10-15% female carrier",
+      "IVF/PGT-SR: 31-35% LBR per cycle vs. 55-74% cumulative LBR with natural conception (ASRM 2012)",
+      "NGS cannot distinguish balanced carrier from karyotypically normal embryo (both have correct DNA amounts)",
+      "Reciprocal translocations: alternate (2:2) segregation = balanced gametes; adjacent = unbalanced",
+      "Robertsonian translocation carriers have 45 chromosomes with functionally complete genome",
+      "Acrocentric chromosomes: 13, 14, 15, 21, 22 (participate in Robertsonian translocations)",
+      "50% of offspring of balanced translocation carriers will themselves be balanced carriers"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Recommending IVF/PGT-SR as first-line for all RPL patients with balanced translocations",
+        "truth": "Cumulative natural conception LBR (55-74%) exceeds per-cycle IVF/PGT-SR LBR (31-35%); expectant management is reasonable for many carriers"
+      },
+      {
+        "trap": "Assuming NGS-based PGT can distinguish balanced carrier embryos from normal karyotype",
+        "truth": "NGS measures relative DNA quantity and cannot differentiate balanced from normal; linkage analysis or karyomapping is required"
+      },
+      {
+        "trap": "Counseling a rob(14;21) carrier that the liveborn Down syndrome risk equals the theoretical 33%",
+        "truth": "Empiric risk is much lower (1-2% for males, 10-15% for females) due to preferential segregation and selective loss"
+      },
+      {
+        "trap": "Missing the distinction between rob(21;21) and rob(14;21)",
+        "truth": "Rob(21;21) carriers have 100% risk of liveborn trisomy 21; rob(14;21) carriers have 1-15% depending on sex of carrier"
+      },
+      {
+        "trap": "Forgetting that Robertsonian translocation carriers have 45 chromosomes",
+        "truth": "The karyotype shows 45 chromosomes because two acrocentric chromosomes are fused into one derivative; this is balanced, not a loss"
+      },
+      {
+        "trap": "Overlooking renal anomaly screening in a patient with vasal agenesis and a translocation workup",
+        "truth": "Unilateral vasal agenesis is associated with ipsilateral renal anomalies in 26-75% of cases; renal ultrasound should be recommended"
+      }
+    ],
+    "relatedCards": [],
+    "relatedNumbers": [],
+    "citations": []
+  },
+  {
+    "id": "TS-D08-11",
+    "domain": 8,
+    "title": "Non-Invasive Prenatal Testing: cfDNA Screening and Limitations",
+    "subtitle": "Placental DNA Not Fetal, Cannot Detect Mosaicism, Amnio Gold Standard After MET",
+    "readTime": 9,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "Non-invasive prenatal testing (NIPT), also called cell-free DNA (cfDNA) screening, has become the most widely used first-trimester genetic screening modality, but its limitations are critically important in the context of PGT-A pregnancies and mosaic embryo transfers. The ASRM Committee Opinion on mosaicism management addresses NIPT directly and board examinees must understand precisely what cfDNA can and cannot detect.\n\nThe biology of cfDNA testing is the foundation. Cell-free fetal DNA circulating in maternal blood originates from apoptosis of cytotrophoblast cells in the placenta -- it is placental DNA, NOT fetal DNA. This distinction is essential because the placenta and fetus can have different chromosomal constitutions, a phenomenon known as confined placental mosaicism (CPM). In a naturally conceived pregnancy, CPM occurs in approximately 1-2% of viable pregnancies. In the context of PGT-A, where the biopsy itself samples trophectoderm (the precursor of placenta), both the PGT-A result and the cfDNA result reflect the same tissue lineage -- the placenta -- and neither necessarily represents the fetal karyotype.\n\ncfDNA screening is NOT designed to detect mosaicism. The technology measures the relative quantity of DNA fragments from each chromosome in maternal blood, looking for a deviation from the expected 50:50 maternal:fetal ratio that would indicate trisomy or monosomy. Low-level mosaicism may produce DNA deviations below the detection threshold, leading to false-negative results. ASRM states explicitly that cfDNA may yield false-negative or false-positive results in PGT-A pregnancies, and it is NOT sufficient as the sole confirmatory test after mosaic embryo transfer.\n\nFor pregnancies conceived after mosaic embryo transfer (MET), ASRM and ACOG recommend that prenatal diagnostic testing be offered to ALL patients. The critical distinction is between screening (cfDNA, first-trimester combined screening, quad screen) and diagnosis (CVS, amniocentesis). Screening tests estimate risk; diagnostic tests provide definitive answers. After MET, the clinical standard is to offer diagnostic testing."
+      },
+      {
+        "title": "Diagnostic Testing After Mosaic Embryo Transfer",
+        "content": "The two diagnostic options differ in timing, tissue sampled, and clinical implications:\n\nChorionic villus sampling (CVS) at 10-13 weeks samples placental tissue (cytotrophoblast and mesenchymal core). Its limitation in the MET context is analogous to the cfDNA limitation: it tests placental cells, the same lineage as the original PGT-A trophectoderm biopsy. CVS may show concordance with the PGT-A mosaic result because both assess the trophoblast lineage. A normal CVS after MET provides some reassurance but does not definitively exclude fetal mosaicism originating from the inner cell mass lineage.\n\nAmniocentesis at >=16 weeks of gestation has a major advantage: it analyzes fetal cells shed into amniotic fluid, providing direct assessment of the fetal karyotype (derived from the inner cell mass lineage). This is the preferred diagnostic modality after MET because it answers the question that matters clinically -- is the fetus chromosomally normal? ASRM highlights this advantage explicitly. Both CVS and amniocentesis carry a small procedural miscarriage risk (approximately 0.1-0.3% for each), which must be weighed against the diagnostic benefit.\n\nAdditional analyses that can be performed on diagnostic specimens include chromosomal microarray (CMA) for copy number variants and segmental anomalies, additional karyotype cell counts beyond the standard 20 to increase sensitivity for low-level mosaicism, FISH for targeted confirmation of specific chromosomes, and UPD studies for imprinted chromosomes.\n\nUniparental disomy (UPD) is a specific concern after MET for embryos mosaic for chromosomes 6, 7, 11, 14, 15, or 20 -- these are the imprinted chromosomes where both copies from a single parent cause clinical disease. Trisomic rescue (loss of the extra chromosome to restore disomy) can leave both remaining copies from one parent, causing UPD. The ACMG recommends prenatal UPD testing after MET involving these chromosomes. Reassuringly, the largest published MET UPD dataset of 38 infants all confirmed biparental inheritance with no cases of UPD, but the sample size is small relative to the potential risk.\n\n| Test | Timing | Tissue | Lineage | Detects Mosaicism | After MET |\n|---|---|---|---|---|---|\n| cfDNA/NIPT | >=10 weeks | Maternal blood (placental DNA) | Trophoblast | No | Not sufficient alone |\n| CVS | 10-13 weeks | Chorionic villi | Trophoblast | Partially | Same lineage as PGT-A |\n| Amniocentesis | >=16 weeks | Amniotic fluid cells | ICM/Fetal | Yes (with expanded counts) | Preferred diagnostic test |\n\nACOG states that prenatal diagnosis should be offered to ALL pregnant individuals, including those with PGT-A pregnancies, and this recommendation is strengthened after MET where the baseline concern for chromosomal discordance is higher than in standard pregnancies."
+      }
+    ],
+    "knowCold": [
+      "cfDNA tests PLACENTAL DNA (cytotrophoblast), NOT fetal DNA (ASRM 2023)",
+      "cfDNA is NOT designed to detect mosaicism; may yield false-negatives after MET (ASRM 2023)",
+      "Amniocentesis (>=16 weeks): direct FETAL cell analysis; preferred diagnostic after MET (ASRM 2023)",
+      "CVS (10-13 weeks): tests placental tissue (same lineage as PGT-A biopsy) (ASRM 2023)",
+      "Prenatal testing should be offered to ALL patients who conceive after MET (ASRM 2023)",
+      "Imprinted chromosomes (UPD concern): 6, 7, 11, 14, 15, 20 (ASRM 2023)",
+      "Largest MET UPD dataset: 38 infants, all biparental inheritance, no UPD (ASRM 2023)",
+      "Confined placental mosaicism (CPM): ~1-2% of viable pregnancies in natural conception",
+      "Fetal aneuploidy after MET: <1% of 2,759 embryos transferred (ASRM 2023)",
+      "ACMG recommends prenatal UPD testing after MET for imprinted chromosomes (ASRM 2023)"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Using a normal cfDNA/NIPT result to reassure an MET patient that the fetus is chromosomally normal",
+        "truth": "cfDNA tests placental DNA, cannot detect mosaicism, and is not sufficient as the sole confirmatory test after MET; offer amniocentesis"
+      },
+      {
+        "trap": "Stating that cfDNA tests fetal DNA",
+        "truth": "cfDNA originates from placental cytotrophoblast apoptosis, not from fetal cells; it reflects the trophoblast lineage"
+      },
+      {
+        "trap": "Choosing CVS over amniocentesis as the preferred diagnostic test after MET",
+        "truth": "CVS samples the same placental lineage as the PGT-A biopsy; amniocentesis provides direct fetal cell analysis and is preferred"
+      },
+      {
+        "trap": "Dismissing UPD risk after MET because the largest dataset shows no cases",
+        "truth": "The dataset of 38 infants is small; UPD remains a theoretical risk for mosaic embryos involving chromosomes 6, 7, 11, 14, 15, 20; ACMG recommends targeted testing"
+      },
+      {
+        "trap": "Declining prenatal diagnostic testing because the PGT-A result was euploid",
+        "truth": "ACOG recommends prenatal diagnosis be offered to ALL pregnant individuals including PGT-A pregnancies; PGT-A has a 0-2.43% error rate"
+      },
+      {
+        "trap": "Confusing confined placental mosaicism with true fetal mosaicism",
+        "truth": "CPM is limited to the placenta (trophoblast lineage); the fetus (ICM lineage) may be chromosomally normal despite abnormal placental cells"
+      }
+    ],
+    "relatedCards": [
+      "D08-005",
+      "D08-031"
+    ],
+    "relatedNumbers": [],
+    "citations": []
+  },
+  {
+    "id": "TS-D08-12",
+    "domain": 8,
+    "title": "Direct-to-Consumer Genetic Testing in Reproductive Medicine",
+    "subtitle": "PGx/Ancestry Tests vs. Clinical Carrier Screening, APOE Interpretation, VUS Challenges",
+    "readTime": 8,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "Direct-to-consumer (DTC) genetic testing has created a new clinical reality for REI practitioners: patients increasingly arrive at fertility consultations with results from 23andMe, AncestryDNA, or other consumer platforms and ask how these findings affect their reproductive planning. The gap between what DTC tests provide and what clinical reproductive genetics requires is substantial, and navigating this gap is a practical and testable skill.\n\nDTC genetic tests broadly fall into three categories relevant to reproductive medicine: ancestry and trait analysis (not clinically useful for reproductive planning), limited health risk assessments (BRCA1/2 founder mutations, APOE status, pharmacogenomics), and raw data that can be processed through third-party interpretation services. None of these are equivalent to clinical-grade carrier screening, and patients who have completed DTC testing should still be offered standard preconception carrier screening.\n\nThe BRCA1/2 testing on consumer platforms illustrates the limitation precisely. Consumer panels typically test only the three Ashkenazi Jewish founder mutations (BRCA1 185delAG, BRCA1 5382insC, BRCA2 6174delT), which account for a high proportion of BRCA mutations in Ashkenazi Jewish individuals but miss the majority of BRCA mutations in other populations. A negative DTC BRCA result in a non-Ashkenazi patient provides essentially no reassurance. Patients with family histories suggestive of hereditary breast/ovarian cancer should be referred for clinical BRCA testing with full gene sequencing and deletion/duplication analysis, not reassured by consumer panel results.\n\nAPOE genotyping raises a different challenge. Consumer platforms report APOE-e4 carrier status, which affects late-onset Alzheimer disease risk (40-65% lifetime risk for e4/e4 homozygotes). When these patients ask whether PGT-M can be performed to avoid transmitting APOE-e4, the answer intersects with the ASRM four-category indication system. ASRM classifies APOE-e4 under Category 3a: low-penetrance susceptibility genes where PGT-M raises more complex ethical questions. The condition has reduced penetrance, late onset, no guaranteed disease, and no current curative treatment but available risk-reduction strategies. PGT-M is not prohibited but requires careful counseling about the distinction between risk factor and disease."
+      },
+      {
+        "title": "Clinical Management of DTC Results",
+        "content": "Variants of uncertain significance (VUS) are a growing challenge driven partly by DTC testing. When patients upload raw DTC data to third-party interpretation services, these services may flag variants that clinical laboratories would report as VUS or not report at all. Patients may present with anxiety about a VUS in a gene associated with a serious condition, requesting PGT-M to avoid transmission. ASRM places VUS testing under Category 3f, noting that most VUS are eventually reclassified as benign. PGT-M for VUS is technically possible but ethically problematic: it requires IVF (with its costs and risks) to address a finding that may have no clinical significance. Genetic counseling should address the uncertainty, recommend clinical confirmation of the variant (DTC raw data interpretation is not equivalent to clinical-grade testing), and discuss the likelihood of benign reclassification.\n\nPseudodeficiency alleles represent another DTC-adjacent issue. Carrier screening panels (both DTC and clinical) may identify pseudodeficiency alleles in genes like HEXA (Tay-Sachs), GAA (Pompe disease), and GALT (galactosemia). Pseudodeficiency alleles cause abnormal enzyme activity on biochemical assays but do NOT cause clinical disease. ASRM Category 4c explicitly states that PGT-M should NOT be offered for pseudodeficiency alleles. The clinical scenario is a couple where one partner carries a true pathogenic variant and the other carries a pseudodeficiency allele in the same gene -- these are NOT a clinically relevant carrier couple, and PGT-M is not indicated.\n\nThe Category 4 contraindications to PGT-M that may arise from DTC or screening results include: autosomal recessive carrier status without manifestations when only one partner is a carrier (Category 4a, recurrence <1%), variant combinations not associated with disease (Category 4b, examples: D444H biotinidase, R229Q NPHS2, Duarte galactosemia, alpha-thalassemia silent carrier, MTHFR), pseudodeficiency alleles (Category 4c), and somatic-only variants identified on tumor testing not confirmed as germline (Category 4d).\n\nThe practical clinical algorithm for patients presenting with DTC results:\n1. Determine what was actually tested (platform, variants, interpretation service)\n2. Do NOT use DTC results as a substitute for clinical carrier screening\n3. If a pathogenic variant was identified: confirm with clinical-grade testing before making reproductive decisions\n4. If a VUS was identified: genetic counseling about uncertainty, clinical confirmation, likely benign reclassification\n5. If APOE or other susceptibility alleles were identified: counsel using ASRM Category 3 framework\n6. Refer to genetic counselor for any result that generates reproductive anxiety"
+      }
+    ],
+    "knowCold": [
+      "DTC testing is NOT equivalent to clinical carrier screening; standard preconception screening should still be offered",
+      "Consumer BRCA panels test only 3 Ashkenazi founder mutations; negative result in non-Ashkenazi is not reassuring",
+      "APOE-e4 for Alzheimer: ASRM Category 3a (low-penetrance susceptibility gene, PGT-M ethically complex) (ASRM 2023)",
+      "VUS: ASRM Category 3f; most are eventually reclassified as benign (ASRM 2023)",
+      "Pseudodeficiency alleles (HEXA, GAA, GALT): ASRM Category 4c, PGT-M NOT indicated (ASRM 2023)",
+      "ASRM Category 4b: variant combinations not associated with disease (D444H biotinidase, R229Q NPHS2, MTHFR, Duarte galactosemia) (ASRM 2023)",
+      "Category 4a: AR carrier status without manifestations, recurrence <1%, PGT-M not indicated (ASRM 2023)",
+      "Category 4d: somatic-only variants not confirmed germline, PGT-M not indicated (ASRM 2023)",
+      "DTC raw data interpretation by third-party services is NOT equivalent to clinical-grade variant interpretation"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Accepting a negative DTC BRCA result as clearance for hereditary breast/ovarian cancer risk in a non-Ashkenazi patient",
+        "truth": "Consumer panels test only 3 Ashkenazi founder mutations and miss the majority of BRCA mutations in other populations; clinical testing with full sequencing is required"
+      },
+      {
+        "trap": "Offering PGT-M for a pseudodeficiency allele identified on carrier screening",
+        "truth": "Pseudodeficiency alleles cause abnormal enzyme assays but no clinical disease; ASRM Category 4c explicitly contraindicates PGT-M"
+      },
+      {
+        "trap": "Proceeding with PGT-M based on a VUS without clinical confirmation and counseling",
+        "truth": "VUS are Category 3f, most are reclassified as benign; DTC raw data must be confirmed with clinical-grade testing; IVF should not be undertaken for a potentially meaningless finding"
+      },
+      {
+        "trap": "Treating MTHFR variants identified on DTC testing as an indication for PGT-M",
+        "truth": "MTHFR variants are ASRM Category 4b (not associated with disease in the PGT-M context); PGT-M is not indicated"
+      },
+      {
+        "trap": "Using DTC ancestry results to determine carrier screening panel selection",
+        "truth": "Self-identified ethnicity and genetic ancestry are imperfect proxies; pan-ethnic expanded carrier screening is recommended regardless of DTC ancestry findings"
+      }
+    ],
+    "relatedCards": [
+      "D08-019"
+    ],
+    "relatedNumbers": [],
+    "citations": []
+  },
+  {
+    "id": "TS-D08-13",
+    "domain": 8,
+    "title": "PGT for HLA Matching: Savior Siblings and Ethical Boundaries",
+    "subtitle": "25% Match Probability, Combined PGT-M + HLA, Embryo Attrition, ASRM Ethics Position",
+    "readTime": 9,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "PGT for HLA matching -- commonly referred to as the savior sibling scenario -- involves selecting embryos that are both unaffected by a genetic condition AND HLA-compatible with an affected existing sibling who needs a hematopoietic stem cell transplant. This is one of the most ethically charged applications of preimplantation genetic testing, and ASRM has addressed it directly in both the PGT-M Committee Opinion and the Ethics Committee opinions.\n\nThe genetics are straightforward but the clinical mathematics are daunting. Each embryo from two parents who are carriers of an autosomal recessive condition has a 75% chance of being unaffected (homozygous normal or carrier) and a 25% chance of being HLA-matched for a full sibling (HLA genes on chromosome 6 are co-dominantly inherited). When these probabilities are combined, the chance that any single embryo is both unaffected AND HLA-matched is approximately 18.75% (75% x 25%). When concurrent PGT-A is performed to screen for aneuploidy, the yield drops further: ASRM notes that 50% of PGT-M unaffected embryos at a mean maternal age of 32.4 years were aneuploid when concurrent PGT-A was performed, meaning only about 9-10% of all embryos may be simultaneously unaffected, HLA-matched, and euploid.\n\nThis progressive attrition creates a central clinical challenge: multiple IVF cycles are typically required to generate enough embryos to identify one that meets all criteria. For conditions where the affected child's disease is progressing, the time required for multiple IVF cycles and cord blood collection may exceed the window of transplant feasibility. Couples must be counseled about realistic expectations, including the possibility that an appropriate embryo may never be identified.\n\nThe clinical conditions most commonly associated with HLA matching include Fanconi anemia, beta-thalassemia major, Diamond-Blackfan anemia, sickle cell disease, severe combined immunodeficiency (SCID), and Wiskott-Aldrich syndrome. In these conditions, the affected child requires allogeneic hematopoietic stem cell transplantation, and an HLA-matched sibling donor offers the best transplant outcomes with the lowest risk of graft-versus-host disease. Cord blood collected at the matched sibling's birth provides a stem cell source that avoids the need for bone marrow harvest from an infant."
+      },
+      {
+        "title": "Ethical Framework and ASRM Position",
+        "content": "The ASRM Ethics Committee addresses the savior sibling question through the lens of four ethical principles: reproductive autonomy, beneficence, nonmaleficence, and the welfare of the future child.\n\nASRM considers PGT-M combined with HLA matching ethically permissible when the procedure is performed with the intent to create a child who is wanted as a member of the family, not solely as a tissue source. The key ethical distinction is between creating a child to be a person and creating a child to be an instrument. ASRM's position is that selecting an HLA-matched embryo does not harm the resulting child (who would not otherwise exist) and benefits both the existing affected child (who receives a matched transplant donor) and the family as a whole. The embryo selection is seen as analogous to natural family planning where parents hope for a matched sibling -- PGT-M merely increases the efficiency.\n\nSeveral ethical concerns receive specific attention:\n\nInstrumentalization of the child: Critics argue that creating a child primarily to serve as a donor reduces the child to a means rather than an end. ASRM counters that parents routinely consider the needs of existing children when planning families, and the selected child will also benefit from being born into a family that wanted them. The critical ethical boundary is that the donor child should not be subjected to invasive procedures beyond cord blood collection without independent ethical review.\n\nDisposition of HLA-mismatched unaffected embryos: Embryos that are unaffected by the genetic condition but not HLA-matched present a disposition dilemma. These are healthy embryos that would be transferred in any other PGT-M context. Discarding them solely because they are not HLA-matched raises concerns about whether embryo value is being determined by instrumental utility. ASRM recommends that couples be counseled about all disposition options including future transfer, donation, or research.\n\nExtension to HLA matching without PGT-M: A more controversial scenario arises when HLA matching is requested without a concurrent monogenic condition -- selecting among healthy embryos solely to match an affected sibling with a condition not caused by a single gene (e.g., leukemia). ASRM considers this ethically permissible but acknowledges greater controversy because IVF with PGT is undertaken purely for HLA selection rather than disease prevention.\n\nThe technical workflow requires simultaneous PGT-M for the monogenic condition and HLA typing of the embryo biopsy, which is performed using linked polymorphic markers across the HLA region on chromosome 6. Some laboratories can perform PGT-M, HLA typing, and PGT-A concurrently from a single trophectoderm biopsy, though this requires sophisticated assay design. Test development timelines for combined PGT-M + HLA are longer than for PGT-M alone and may require samples from both parents, the affected child, and other family members to establish informative haplotypes."
+      }
+    ],
+    "knowCold": [
+      "Each embryo: 25% chance of HLA match for full sibling (ASRM 2023)",
+      "Unaffected + HLA-matched probability: ~18.75% (75% unaffected x 25% HLA match) per embryo",
+      "50% of PGT-M unaffected embryos were aneuploid at mean age 32.4 (concurrent PGT-A data) (ASRM 2024)",
+      "With PGT-A: ~9-10% of embryos may be unaffected + HLA-matched + euploid",
+      "ASRM considers PGT-M + HLA matching ethically permissible when child is wanted as family member (ASRM Ethics)",
+      "Common conditions: Fanconi anemia, beta-thalassemia major, sickle cell disease, Diamond-Blackfan anemia, SCID",
+      "Cord blood from matched sibling avoids bone marrow harvest from infant donor",
+      "HLA matching without concurrent PGT-M (e.g., for leukemia): ethically permissible but more controversial (ASRM Ethics)",
+      "Multiple IVF cycles typically required due to low per-embryo probability",
+      "Donor child should not undergo invasive procedures beyond cord blood collection without independent ethical review"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Quoting 25% as the probability of getting a usable embryo for HLA matching with PGT-M",
+        "truth": "25% is the HLA-match probability alone; combined with 75% unaffected rate the probability is ~18.75%, and with aneuploidy screening it drops to ~9-10%"
+      },
+      {
+        "trap": "Discarding unaffected but HLA-mismatched embryos as a matter of course",
+        "truth": "These are healthy embryos; couples should be counseled about all disposition options including future transfer, donation, or research"
+      },
+      {
+        "trap": "Assuming HLA matching can be performed without family samples",
+        "truth": "Establishing informative haplotypes typically requires DNA from both parents, the affected child, and sometimes other family members"
+      },
+      {
+        "trap": "Claiming PGT for HLA matching is unethical because it instrumentalizes the child",
+        "truth": "ASRM considers it ethically permissible; the key boundary is that the child must be wanted as a family member and should not undergo invasive procedures beyond cord blood collection"
+      },
+      {
+        "trap": "Promising a matched embryo will be found within a single IVF cycle",
+        "truth": "The per-embryo probability of meeting all criteria is ~9-18.75%; multiple cycles are typically needed, and an appropriate embryo may never be identified"
+      },
+      {
+        "trap": "Equating HLA matching with sex selection as ethically equivalent",
+        "truth": "HLA matching has a clear medical justification (lifesaving transplant); ASRM distinguishes this from nonmedical trait selection"
+      }
+    ],
+    "relatedCards": [],
+    "relatedNumbers": [],
+    "citations": []
+  },
+  {
+    "id": "TS-D08-14",
+    "domain": 8,
+    "title": "Mitochondrial Replacement Therapy and Three-Parent IVF",
+    "subtitle": "Maternal Spindle Transfer, Pronuclear Transfer, FDA Prohibition, UK HFEA Approval",
+    "readTime": 8,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "Mitochondrial replacement therapy (MRT), colloquially known as three-parent IVF, represents the frontier of reproductive genetics and is the only technique in assisted reproduction that introduces heritable germline modification. The purpose is to prevent transmission of mitochondrial DNA (mtDNA) disease from mother to child by replacing the mother's mitochondria with those from a healthy donor oocyte while preserving the mother's nuclear DNA. The resulting child has nuclear DNA from both parents and mitochondrial DNA from a third individual -- the mitochondrial donor.\n\nMitochondrial diseases caused by pathogenic mtDNA variants (as distinct from nuclear-encoded mitochondrial protein defects) affect approximately 1 in 5,000-10,000 live births and can cause devastating multisystem disease including encephalopathy, myopathy, cardiomyopathy, seizures, lactic acidosis, and death. Specific conditions include MELAS (mitochondrial encephalomyopathy, lactic acidosis, stroke-like episodes), MERRF (myoclonic epilepsy with ragged red fibers), LHON (Leber hereditary optic neuropathy), and Leigh syndrome. The inheritance pattern is exclusively maternal because mitochondria are present in the oocyte cytoplasm but not transmitted by sperm.\n\nA critical concept is heteroplasmy: the proportion of mutant to wild-type mtDNA molecules within a cell. Cells contain hundreds to thousands of mitochondria, each with multiple copies of mtDNA. When mutant mtDNA exceeds a threshold proportion (typically 60-90% depending on the specific mutation and tissue), cellular oxidative phosphorylation becomes insufficient and disease manifests. Below this threshold, wild-type mitochondria compensate. The threshold effect means that a woman carrying a pathogenic mtDNA variant at a heteroplasmy level below the clinical threshold may be unaffected herself but can transmit varying loads of mutant mtDNA to her children through the mitochondrial bottleneck -- a random sampling event during oogenesis that can dramatically shift the heteroplasmy ratio in either direction between generations.\n\nASRM acknowledges in the PGT-M Committee Opinion that PGT-M for mtDNA variants is not widely available and that the mutant load in a biopsy may not represent the load in the child, because heteroplasmy can shift during embryonic development and differ between tissues. This makes standard PGT-M insufficient for many mtDNA diseases, creating the rationale for MRT as an alternative approach."
+      },
+      {
+        "title": "Techniques, Regulatory Status, and Ethical Considerations",
+        "content": "Two principal MRT techniques have been developed:\n\nMaternal spindle transfer (MST): The meiotic spindle (containing the mother's nuclear chromosomes) is extracted from the mother's oocyte using a micromanipulation pipette and transferred into an enucleated donor oocyte that contains healthy mitochondria. The reconstructed oocyte is then fertilized by the father's sperm. This is performed at the metaphase II stage before fertilization.\n\nPronuclear transfer (PNT): Both the mother's oocyte and a donor oocyte are fertilized. The two pronuclei (maternal and paternal nuclear DNA) are removed from the mother's zygote and transferred into the enucleated donor zygote. This is performed after fertilization at the pronuclear stage.\n\n| Technique | Stage | Procedure | Donor Material |\n|---|---|---|---|\n| Maternal spindle transfer | MII oocyte (pre-fertilization) | Extract spindle, transfer to enucleated donor oocyte, fertilize | Donor oocyte cytoplasm + mitochondria |\n| Pronuclear transfer | Zygote (post-fertilization) | Transfer pronuclei from affected zygote to enucleated donor zygote | Donor zygote cytoplasm + mitochondria |\n\nBoth techniques aim to achieve <1% carryover of maternal mitochondria in the resulting embryo. However, studies have shown that mitochondrial carryover can occur and, in some cases, maternal mtDNA can undergo preferential amplification during development, leading to reversion toward higher mutant loads. This phenomenon, documented in some embryonic stem cell models and in the limited human clinical data, means that MRT does not guarantee complete prevention of mtDNA disease.\n\nThe regulatory environment is the most restrictive of any reproductive technology:\n\nIn the United States, the FDA has authority over MRT as a biological product, and since 2016, a Congressional appropriations rider has prohibited the FDA from accepting or reviewing applications for clinical trials involving heritable genetic modification of human embryos. This effectively prohibits MRT in the US. The prohibition has been renewed annually.\n\nThe United Kingdom became the first country to legalize MRT in 2015 through the Human Fertilisation and Embryology Authority (HFEA), with the first clinical licenses granted in 2017. The UK framework requires case-by-case approval, limits MRT to women with a significant risk of transmitting serious mitochondrial disease, and mandates long-term follow-up of resulting children.\n\nEthical considerations include: the heritable germline modification argument (changes to mtDNA are transmitted to future generations, crossing a line that nuclear PGT-M does not), the three-genetic-parent identity question (though mtDNA contributes <0.1% of total DNA and no nuclear traits), donor anonymity and disclosure to the child, religious objections to the creation and destruction of donor embryos in PNT, and the unknown long-term effects of nuclear-mitochondrial incompatibility when combining nuclear and mitochondrial genomes from different individuals."
+      }
+    ],
+    "knowCold": [
+      "MRT prevents maternal mtDNA disease transmission by replacing oocyte mitochondria with donor mitochondria",
+      "mtDNA disease prevalence: ~1 in 5,000-10,000 live births",
+      "Heteroplasmy threshold for disease: typically 60-90% mutant mtDNA (mutation- and tissue-dependent)",
+      "PGT-M for mtDNA: not widely available; biopsy mutant load may not represent the child (ASRM 2023)",
+      "Maternal spindle transfer: pre-fertilization, spindle extracted from MII oocyte to enucleated donor oocyte",
+      "Pronuclear transfer: post-fertilization, pronuclei from affected zygote to enucleated donor zygote",
+      "US: FDA prohibited from reviewing MRT clinical trial applications (Congressional rider since 2016)",
+      "UK: first country to legalize MRT (2015, HFEA); case-by-case approval; first licenses 2017",
+      "MRT does not guarantee zero maternal mtDNA carryover; preferential amplification of maternal mtDNA documented",
+      "MRT introduces heritable germline modification (mtDNA changes transmitted to future generations)"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Offering MRT as a clinical option to a US-based patient",
+        "truth": "MRT is effectively prohibited in the US; the FDA cannot review applications for heritable genetic modification of human embryos under the current Congressional rider"
+      },
+      {
+        "trap": "Describing MRT as three-parent IVF and implying the child has three contributing parents in a meaningful genetic sense",
+        "truth": "Mitochondrial DNA contributes <0.1% of total DNA and encodes no nuclear traits; the mitochondrial donor provides cytoplasm, not parental characteristics"
+      },
+      {
+        "trap": "Assuming MRT completely eliminates maternal mtDNA from the resulting embryo",
+        "truth": "Mitochondrial carryover occurs at low levels and can undergo preferential amplification; MRT reduces but does not guarantee elimination of mutant mtDNA"
+      },
+      {
+        "trap": "Recommending standard PGT-M as equivalent to MRT for mtDNA disease prevention",
+        "truth": "ASRM states PGT-M for mtDNA is not widely available and biopsy mutant load may not represent the child due to heteroplasmy shifts; MRT addresses a different level of prevention"
+      },
+      {
+        "trap": "Conflating nuclear-encoded mitochondrial diseases with mtDNA-encoded diseases in the MRT discussion",
+        "truth": "MRT addresses only maternally inherited mtDNA variants; nuclear-encoded mitochondrial protein defects follow Mendelian inheritance and are addressed by standard PGT-M"
+      },
+      {
+        "trap": "Claiming pronuclear transfer and maternal spindle transfer are performed at the same developmental stage",
+        "truth": "MST is pre-fertilization (MII oocyte stage); PNT is post-fertilization (pronuclear zygote stage)"
+      }
+    ],
+    "relatedCards": [],
+    "relatedNumbers": [],
+    "citations": []
+  },
+  {
     "id": "TS-D09-01",
     "domain": 9,
     "title": "Oncofertility: Medical Indications, Counseling, and Multidisciplinary Care",
@@ -828,6 +1237,380 @@
     ],
     "relatedCards": [],
     "relatedNumbers": [],
+    "citations": []
+  },
+  {
+    "id": "TS-D09-08",
+    "domain": 9,
+    "title": "Gonadotoxicity Risk Stratification by Drug and Regimen",
+    "subtitle": "Chemotherapy and radiation dose-response relationships driving preservation urgency",
+    "readTime": 9,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "The decision to pursue fertility preservation and the urgency with which it must occur depend on the expected degree of gonadotoxicity from the planned treatment regimen. The 2026 ASRM Committee Opinion (PCD-001) and the 2018 Ethics Committee Opinion (EC-038) both establish that all patients facing treatments posing fertility risk should receive prompt counseling, but the clinical reality is that gonadotoxic risk varies enormously by drug class, cumulative dose, combination protocol, radiation field, and patient age at exposure.\n\nAlkylating agents are the most gonadotoxic chemotherapy class. Cyclophosphamide, ifosfamide, busulfan, melphalan, chlorambucil, and procarbazine directly cross-link DNA in resting oocytes and growing follicles, producing dose-dependent follicular depletion that is frequently irreversible at cumulative doses used in conditioning regimens for bone marrow transplantation. Cyclophosphamide-equivalent dose (CED) scoring provides a standardized metric for comparing regimens: CED above 8,000 mg/m2 carries high risk of premature ovarian insufficiency, while CED below 4,000 mg/m2 carries lower but non-negligible risk. The platinum agents (cisplatin, carboplatin) are intermediate in gonadotoxicity and commonly used in ovarian germ cell tumors and cervical cancer, where preservation counseling must address both the drug effect and the potential need for pelvic radiation or surgery.\n\nAntimetabolites (methotrexate, 5-fluorouracil, cytarabine) and vinca alkaloids (vincristine, vinblastine) are considered lower-risk agents in isolation, though their gonadotoxic potential increases when combined with alkylators. Taxanes (paclitaxel, docetaxel) appear to carry relatively low ovarian toxicity in isolation, and anthracyclines (doxorubicin, epirubicin) have intermediate risk that is additive with alkylating agents. The newer targeted therapies and immunotherapy agents (checkpoint inhibitors, tyrosine kinase inhibitors) have limited long-term fertility data, though early reports suggest lower gonadotoxicity than traditional cytotoxic regimens. Patients receiving these agents still warrant counseling because the data remain immature.\n\nFor male patients, spermatogenesis is exquisitely sensitive to gonadotoxic therapy. Testicular cancer patients treated with cisplatin-based combination chemotherapy (BEP regimen) carry a 1-42% risk of long-term azoospermia depending on cumulative dose and number of cycles. Leydig cells are substantially more resistant than germ cells, preserving testosterone production even when spermatogenesis is ablated. This distinction is clinically important: men may retain normal libido and secondary sexual characteristics while being azoospermic."
+      },
+      {
+        "title": "Radiation Dose Thresholds and Age Modifiers",
+        "content": "Radiation dose-response relationships are among the most precisely defined gonadotoxicity parameters and are tested repeatedly on board examinations. For the adult ovary, damage begins at approximately 2 Gy to the pelvis and ovarian failure becomes likely above 6 Gy. The prepubertal ovary is substantially more resistant, with failure thresholds above 20 Gy, reflecting the larger primordial follicle reserve in younger patients. Total body irradiation (TBI) protocols used in bone marrow transplant conditioning typically deliver 10-14 Gy and carry near-universal risk of ovarian failure in adult women.\n\nFor spermatogenesis, the dose-response is remarkably steep: damage begins at doses as low as 0.1 Gy, with temporary oligospermia occurring at 0.1-0.5 Gy and prolonged or permanent azoospermia above 2 Gy. Recovery is possible after lower doses but may take 2-5 years. Leydig cell function requires much higher doses (above 20 Gy) for clinically significant damage, explaining the preservation of testosterone in most irradiated men.\n\nAge at treatment is the single most powerful modifier of gonadotoxic risk in females. The ovarian reserve decreases naturally with age, so the same absolute follicular depletion from a chemotherapy regimen has a proportionally greater impact on reproductive potential in an older patient. Ovarian transposition (oophoropexy) data illustrate this age effect clearly: patients aged 30 or older had a 71.2% rate of menopause after pelvic radiation with transposition, compared to 26% in patients under 30. The recommended minimum distance from the radiation field edge for transposed ovaries is 4 cm.\n\n| Risk Category | Agents/Regimens | Female Risk | Male Risk |\n|---|---|---|---|\n| High | Alkylators (cyclophosphamide, busulfan, melphalan), TBI, pelvic radiation >6 Gy | POI likely | Prolonged/permanent azoospermia |\n| Intermediate | Platinum agents, anthracyclines + alkylators, abdominal radiation | Dose-dependent POI | Oligospermia, possible recovery |\n| Lower | Antimetabolites alone, vinca alkaloids, taxanes alone | Low POI risk | Usually recoverable |\n| Unknown/Emerging | Checkpoint inhibitors, TKIs, targeted therapy | Insufficient data | Insufficient data |"
+      },
+      {
+        "title": "Clinical Application: Translating Risk to Preservation Strategy",
+        "content": "Risk stratification directly informs the preservation strategy. Patients facing high-risk regimens with CED above 8,000 mg/m2 or pelvic radiation above 6 Gy should be referred urgently for oocyte or embryo cryopreservation, which is the strategy most likely to result in subsequent pregnancy according to ASRM. When time permits (ideally 2 weeks for a stimulation cycle using random-start protocols), controlled ovarian stimulation should be prioritized. Multiple stimulation cycles should be considered to maximize future chances, particularly in older patients or those with diminished reserve.\n\nFor patients who cannot delay treatment, ovarian tissue cryopreservation is an acceptable alternative that is no longer experimental. This approach preserves thousands of follicles simultaneously and is the principal method for prepubertal girls who cannot undergo stimulation. GnRH agonist co-treatment may be offered to breast cancer patients to reduce POI risk, but it should not replace cryopreservation and is not FDA-approved for fertility preservation.\n\nPost-treatment AMH trajectory follows a characteristic pattern: levels increase for 2-3 years before reaching a plateau, and peak oocyte yield during subsequent stimulation occurs at the AMH plateau rather than earlier. This has implications for counseling patients about the optimal timing of post-treatment fertility attempts. Animal data showing increased pregnancy failures and fetal malformations within 3 months of cyclophosphamide exposure support the recommendation to avoid conception for at least 12 months after completing gonadotoxic therapy (preferably 24 months). Long-term offspring studies in cancer survivors remote from therapy show no significant increase in congenital malformations, genetic abnormalities, or malignant neoplasms, which is reassuring for patients contemplating future reproduction."
+      }
+    ],
+    "knowCold": [
+      "Alkylating agents (cyclophosphamide, busulfan, melphalan, procarbazine) are the most gonadotoxic chemotherapy class (ASRM PCD-001, EC-038)",
+      "Radiation -- adult ovary: damage begins at ~2 Gy; failure likely at >6 Gy to pelvis (ASRM PCD-001)",
+      "Radiation -- prepubertal ovary: more resistant; failure at >20 Gy (ASRM PCD-001)",
+      "Radiation -- spermatogenesis: affected at >0.1 Gy; recovery possible over 2-5 years (ASRM EC-038)",
+      "Radiation -- Leydig cells: damage at >20 Gy (much more resistant than germ cells) (ASRM PCD-001)",
+      "Testicular cancer + BEP chemotherapy: 1-42% long-term azoospermia risk (ASRM PCD-001)",
+      "Ovarian transposition: age >=30: 71.2% menopause; age <30: 26% menopause (ASRM PCD-001)",
+      "Ovarian transposition minimum distance from radiation field: 4 cm (ASRM PCD-001)",
+      "COS is the strategy MOST LIKELY to result in subsequent pregnancy per ASRM (PCD-001)",
+      "AMH post-chemo: increasing for 2-3 years before plateau; peak oocyte yield at plateau (ASRM PCD-001)"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Leydig cells require >20 Gy for damage, while spermatogenesis is affected at >0.1 Gy. A man can be azoospermic with normal testosterone after radiation.",
+        "truth": "The 200-fold difference in radiosensitivity between germ cells and Leydig cells explains preserved androgen function despite absent spermatogenesis."
+      },
+      {
+        "trap": "The prepubertal ovary tolerates >20 Gy before failure, while the adult ovary fails above 6 Gy. Do not apply adult thresholds to pediatric patients.",
+        "truth": "The larger primordial follicle pool in prepubertal girls provides a buffer that adult women lack."
+      },
+      {
+        "trap": "GnRH agonist co-treatment is NOT a substitute for oocyte/embryo cryopreservation and is NOT FDA-approved for fertility preservation.",
+        "truth": "It may reduce POI risk in breast cancer patients but should be offered as an adjunct, not the primary strategy."
+      },
+      {
+        "trap": "Taxanes and antimetabolites in isolation carry lower gonadotoxic risk, but their impact increases substantially when combined with alkylating agents.",
+        "truth": "Always assess the total regimen, not individual agents, when counseling patients."
+      },
+      {
+        "trap": "Post-chemotherapy AMH plateau at 2-3 years represents the optimal time for stimulation, not the earliest point of AMH detection.",
+        "truth": "Early post-treatment stimulation yields fewer oocytes because AMH has not yet plateaued."
+      },
+      {
+        "trap": "Targeted therapies and checkpoint inhibitors have insufficient long-term fertility data. Do not reassure patients that these agents are safe for fertility.",
+        "truth": "Counsel about uncertainty and offer preservation when clinically appropriate despite the lower expected risk."
+      }
+    ],
+    "relatedCards": [],
+    "relatedNumbers": [],
+    "citations": []
+  },
+  {
+    "id": "TS-D09-09",
+    "domain": 9,
+    "title": "Fertility Preservation and Gender-Affirming Care",
+    "subtitle": "Preservation options before and during hormonal transition for transgender patients",
+    "readTime": 8,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "Fertility preservation for transgender and gender-diverse individuals represents an increasingly recognized clinical intersection between reproductive medicine and gender-affirming care. The 2026 ASRM Committee Opinion on fertility preservation (PCD-001) explicitly lists gender-affirming care among the medical indications for preservation, and the 2023 Ethics Committee Opinion on planned oocyte cryopreservation (EC-010) affirms that planned oocyte cryopreservation is ethically permissible for transgender men facing gamete loss during transition. These documents establish the ethical and clinical framework for offering preservation to all patients whose treatment trajectory may compromise reproductive potential.\n\nGender-affirming hormone therapy (GAHT) has variable and incompletely understood effects on gonadal function. Exogenous testosterone in transgender men suppresses the hypothalamic-pituitary-ovarian axis, producing amenorrhea and follicular quiescence, but the degree to which prolonged testosterone exposure depletes primordial follicle reserve remains uncertain. Several case series have demonstrated successful ovarian stimulation and oocyte retrieval in transgender men after testosterone discontinuation, with oocyte yields and maturation rates comparable to cisgender women, suggesting that the suppressive effect is at least partially reversible. However, long-term data on ovarian reserve after years of testosterone use are limited, and resumption of menses after testosterone cessation may take weeks to months.\n\nExogenous estrogen and anti-androgens in transgender women suppress spermatogenesis through hypothalamic-pituitary-gonadal axis inhibition. The reversibility of this suppression is variable and depends on duration of therapy, with some individuals showing spermatogenic recovery after hormone cessation while others develop persistent azoospermia. Sperm cryopreservation before initiating estrogen therapy is the recommended approach.\n\nClinical sensitivity is paramount when counseling transgender patients about fertility preservation. The process may involve procedures that conflict with gender identity: oocyte retrieval requires pelvic examination and transvaginal ultrasound-guided aspiration, which may cause gender dysphoria in transgender men, while sperm collection via masturbation may be distressing for transgender women. Providers should use affirming language, offer sedation or alternative collection methods when appropriate, and recognize that some patients will decline preservation for reasons that should be respected without judgment.\n\nThe financial dimension adds complexity. Fertility preservation costs $5,000-$15,000 for oocyte or embryo cryopreservation plus $500-$1,000 per year for storage, with future FET cycles costing approximately $3,000-$5,000. Insurance coverage for fertility preservation in the context of gender-affirming care varies significantly by state and insurer, and many transgender patients face self-pay costs at a time when they may also be bearing expenses for hormonal therapy and surgical interventions. ASRM's position that fertility preservation is medically necessary supports advocacy for coverage that includes gender-affirming indications."
+      },
+      {
+        "title": "Clinical Pathways and Timing Considerations",
+        "content": "The optimal timing for fertility preservation is before initiation of gender-affirming hormone therapy, when gonadal function is at baseline. For transgender men (assigned female at birth), this means oocyte or embryo cryopreservation before testosterone. For transgender women (assigned male at birth), sperm banking before estrogen. This pre-treatment window is the standard recommendation, but it requires careful coordination with the patient's transition timeline and psychological readiness.\n\nFor transgender men already on testosterone who wish to pursue preservation, testosterone must be discontinued to allow resumption of ovarian function. Published protocols typically discontinue testosterone for 2-6 months before initiating controlled ovarian stimulation, with resumption of menses serving as a clinical indicator of axis recovery. Random-start protocols using GnRH antagonist regimens can be employed once follicular activity resumes, minimizing delay. Letrozole co-treatment during stimulation may help manage estradiol levels, which is particularly relevant for patients who find rising estrogen psychologically distressing.\n\nFor transgender women on estrogen who did not bank sperm pre-treatment, cessation of estrogen and anti-androgens may allow spermatogenic recovery, though this is not guaranteed. The timeframe for recovery, if it occurs, is typically 3-6 months but can be longer. If recovery does not occur, testicular sperm extraction (TESE or micro-TESE) may retrieve sperm from residual spermatogenic foci.\n\nAdolescent and prepubertal considerations add complexity. Gender-diverse youth on puberty blockers (GnRH agonists) have arrested gonadal maturation, preventing production of mature gametes. For prepubertal transgender girls, testicular tissue cryopreservation remains investigational and must occur within IRB-approved protocols. For prepubertal transgender boys, ovarian tissue cryopreservation is an option, as it is the principal method for any prepubertal female patient requiring preservation. Pubertal transgender adolescents who have not yet started blockers or GAHT can pursue standard gamete cryopreservation with parental consent and patient assent. Minors require reconsent upon reaching adulthood for any decisions about use of stored gametes.\n\n| Clinical Scenario | Recommended Strategy | Key Consideration |\n|---|---|---|\n| Trans man, pre-testosterone | Oocyte/embryo cryopreservation | Optimal timing; proceed before GAHT |\n| Trans man, on testosterone | Discontinue T 2-6 months; COS after menses resume | Estradiol levels may cause dysphoria; consider letrozole |\n| Trans woman, pre-estrogen | Sperm cryopreservation (multiple specimens) | Standard of care; ideally before any GAHT |\n| Trans woman, on estrogen | Discontinue E; await spermatogenic recovery 3-6 months | Recovery not guaranteed; TESE if needed |\n| Prepubertal trans boy on blockers | Ovarian tissue cryopreservation | No longer experimental; standard for prepubertal |\n| Prepubertal trans girl on blockers | Testicular tissue cryopreservation | Still investigational; IRB protocols only |"
+      }
+    ],
+    "knowCold": [
+      "Gender-affirming care is listed as a medical indication for fertility preservation (ASRM PCD-001)",
+      "Planned OC is ethically permissible for transgender men facing gamete loss during transition (ASRM EC-010)",
+      "Optimal timing: preserve gametes BEFORE initiating gender-affirming hormone therapy",
+      "Trans men on testosterone: discontinue T 2-6 months before COS; oocyte yields may be comparable to cisgender women",
+      "Trans women on estrogen: spermatogenic recovery after E cessation is variable and not guaranteed",
+      "Testicular tissue cryopreservation for prepubertal trans girls: still investigational, IRB-approved protocols only (ASRM PCD-001)",
+      "Ovarian tissue cryopreservation for prepubertal trans boys: acceptable technique, no longer experimental (ASRM PCD-001)",
+      "Minors require reconsent upon reaching adulthood for stored gamete decisions (ASRM PCD-001)"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Testosterone suppresses ovulation but does not necessarily deplete primordial follicle reserve. Successful stimulation after testosterone discontinuation has been demonstrated.",
+        "truth": "Do not counsel transgender men that testosterone permanently destroys fertility. The data suggest at least partial reversibility, though long-term effects remain uncertain."
+      },
+      {
+        "trap": "Testicular tissue cryopreservation for prepubertal transgender girls is investigational. Only sperm cryopreservation (for post-pubertal) is established.",
+        "truth": "Do not conflate ovarian tissue cryopreservation (no longer experimental) with testicular tissue cryopreservation (still investigational)."
+      },
+      {
+        "trap": "Gender-diverse youth on GnRH agonist puberty blockers have arrested gonadal maturation and cannot produce mature gametes while on blockers.",
+        "truth": "Preservation options depend on whether the patient has entered puberty. Blockers started pre-pubertally limit options to tissue cryopreservation."
+      },
+      {
+        "trap": "Rising estradiol levels during ovarian stimulation may cause psychological distress in transgender men undergoing oocyte retrieval.",
+        "truth": "Letrozole co-treatment can mitigate estradiol-related dysphoria and should be considered in this population."
+      },
+      {
+        "trap": "Not all transgender individuals wish to preserve fertility, and declining preservation should be respected without judgment.",
+        "truth": "The obligation is to inform and offer, not to mandate. Document the discussion regardless of the patient's decision."
+      }
+    ],
+    "relatedCards": [
+      "D09-001",
+      "D09-003",
+      "D09-004",
+      "D09-005",
+      "D09-009"
+    ],
+    "relatedNumbers": [
+      "KN-141",
+      "KN-144",
+      "KN-305"
+    ],
+    "citations": []
+  },
+  {
+    "id": "TS-D09-10",
+    "domain": 9,
+    "title": "Oocyte Banking vs. Embryo Banking: Decision Framework",
+    "subtitle": "Comparative advantages, predictive models, and patient autonomy considerations",
+    "readTime": 8,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "The choice between oocyte cryopreservation and embryo cryopreservation is a foundational decision in fertility preservation that hinges on relationship status, reproductive autonomy goals, sperm availability, and the clinical context (medical vs. planned preservation). Both methods are established and no longer experimental, but they carry distinct advantages and limitations that must be weighed in individualized counseling.\n\nEmbryo cryopreservation has the longest track record in ART and offers more predictable success because the viability of the embryo has been assessed before freezing. The number and quality of cryopreserved embryos are stronger predictors of future success than the number of oocytes alone, since embryo formation confirms fertilization capacity, eliminates the attrition step from oocyte to embryo, and allows morphological or even genetic (PGT) assessment. Modern vitrification achieves approximately 100% embryo survival upon warming, with pregnancy rates comparable to or exceeding fresh transfer cycles (ASRM PCD-042).\n\nOocyte cryopreservation preserves reproductive autonomy by allowing the patient to retain sole control over future reproductive decisions without requiring a sperm source at the time of preservation. This is particularly relevant for patients without a partner, those who do not wish to use donor sperm, and situations where legal or ethical concerns about embryo disposition in the event of relationship dissolution or death favor gamete-level rather than embryo-level storage. Vitrification has transformed oocyte cryopreservation outcomes: oocyte survival rates exceed 90% in patients under 35, and LBR per oocyte thawed is approximately 5-7% in that age group (ASRM PCD-001).\n\nThe decision framework becomes more complex in the oncofertility setting, where time constraints may limit the number of stimulation cycles and every oocyte recovered carries greater weight. ASRM guidance states that COS for oocyte or embryo cryopreservation is the strategy most likely to result in subsequent pregnancy, without favoring one over the other. PGT-M may be offered for cancer-predisposing mutations such as BRCA1/2, and combining PGT-M with embryo cryopreservation allows identification of unaffected embryos before cancer treatment. Approximately 40.8% of embryos tested were BRCA-negative in a study of 720 embryos (ASRM PCD-052)."
+      },
+      {
+        "title": "Quantitative Counseling and Storage Considerations",
+        "content": "Age at cryopreservation is the most critical variable for both strategies. The ASRM age-specific estimates for planned oocyte cryopreservation provide a quantitative framework:\n\n| Age at Freeze | Oocyte Survival | LBR per Oocyte Thawed | Oocytes for ~70% Chance of 1 LB |\n|---|---|---|---|\n| <35 | >90% | ~5-7% | 15-20 |\n| 35-37 | >85% | ~3-5% | 20-25 |\n| 38-40 | >80% | ~2-3% | 25-30+ |\n| >40 | 70-80% | ~1-2% | 30-40+ (diminishing returns) |\n\nFor embryo banking, the relevant metric shifts from oocyte number to blastocyst number and quality. A 35-year-old patient with 15 mature oocytes might expect approximately 7-9 blastocysts (assuming 70-80% fertilization, 50-60% blastocyst development), and each euploid blastocyst carries a per-transfer LBR of approximately 50-60%. The embryo pathway eliminates the fertilization and early development attrition steps but introduces dependency on sperm quality.\n\nStorage duration does not affect outcomes for either oocytes or embryos stored via vitrification. No degradation over time has been demonstrated, which is a critical counseling point for planned oocyte cryopreservation. Annual storage costs range from $500-$1,000 per year, and future FET cycles cost approximately $3,000-$5,000 (ASRM PCD-001, EC-038). Consent forms must address disposition in the event of death, divorce or relationship dissolution, and prolonged non-payment of storage fees.\n\nThe Ethics Committee (EC-010) specifically states that planned oocyte cryopreservation should not be marketed as an 'insurance policy' -- the terminology of 'planned oocyte cryopreservation' is preferred over 'social egg freezing' or 'elective OC.' Approximately 25-30 cryopreserved oocytes are needed for a reasonable chance of one child at age 38. Critically, many women who cryopreserve oocytes never return to use them, creating selection bias in outcome data.\n\nThe informed consent process differs between the two strategies. For embryo banking, disposition agreements must address scenarios of divorce, separation, death, and disagreements between partners -- these are among the most litigated issues in reproductive law. For oocyte banking, the patient retains unilateral decisional authority, simplifying the legal framework. Both require discussion of storage duration, annual fees, and posthumous reproduction preferences. In one study of 201 women who underwent planned oocyte cryopreservation, nearly half experienced some regret about their decision, with inadequate information contributing to regret (ASRM EC-010). This finding underscores the importance of comprehensive pre-procedure counseling including clinic-specific success rates and the limitations of current predictive data.\n\nFor patients with hormone-sensitive cancers such as BRCA carriers, embryo banking enables PGT-M to select BRCA-negative embryos before cancer treatment, which is a distinct advantage over oocyte banking when the genetic indication is known. BRCA1 carriers face recommended RRSO at ages 35-40 and BRCA2 carriers at ages 40-45 (ASRM PCD-052), creating a defined reproductive window that informs the urgency of preservation. Ovarian stimulation does not appear to increase breast or ovarian cancer risk, and letrozole co-treatment minimizes estradiol levels for hormone-sensitive patients."
+      }
+    ],
+    "knowCold": [
+      "Embryo cryopreservation: most established method with longest track record; more predictable success (ASRM PCD-001)",
+      "Oocyte cryopreservation: preserves reproductive autonomy; patient retains sole control (ASRM PCD-001)",
+      "Vitrification achieves ~100% embryo survival; oocyte survival >90% in patients <35 (ASRM PCD-042)",
+      "Storage duration does NOT affect outcomes for vitrified oocytes or embryos (ASRM PCD-001, EC-010)",
+      "Age at freeze is the MOST CRITICAL factor for oocyte cryopreservation success (ASRM PCD-034)",
+      "Oocytes for ~70% chance of 1 LB: 15-20 at <35; 20-25 at 35-37; 25-30+ at 38-40 (ASRM PCD-001)",
+      "25-30 oocytes needed for reasonable chance of one child at age 38 (ASRM EC-010)",
+      "PGT-M for BRCA: 40.8% of 720 embryos were BRCA-negative (ASRM PCD-052)",
+      "Cost: $5,000-$15,000+ for preservation plus $500-$1,000/year storage; FET ~$3,000-$5,000 (ASRM EC-038)"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Storage duration does not degrade vitrified oocytes or embryos. A patient's oocytes frozen 10 years ago at age 30 retain the quality of age-30 oocytes.",
+        "truth": "Do not counsel that prolonged storage reduces success rates. The biology is set at the time of cryopreservation."
+      },
+      {
+        "trap": "Embryo cryopreservation offers more predictable success, but oocyte cryopreservation preserves autonomy. Neither is universally superior.",
+        "truth": "The choice depends on relationship status, availability of sperm, autonomy preferences, and whether PGT-M is desired."
+      },
+      {
+        "trap": "Planned oocyte cryopreservation should NOT be marketed as an 'insurance policy' per the ASRM Ethics Committee.",
+        "truth": "The correct framing is that it reduces but does not eliminate age-related fertility decline risk, and outcomes are uncertain."
+      },
+      {
+        "trap": "Many women who cryopreserve oocytes never return to use them. Published outcome data are biased toward the subset who return.",
+        "truth": "Selection bias inflates reported success rates; counsel using the intent-to-treat framework when possible."
+      },
+      {
+        "trap": "In a letrozole co-stimulation protocol for hormone-sensitive cancers, use follicle number rather than estradiol to assess OHSS risk.",
+        "truth": "Estradiol levels are masked by aromatase inhibition and do not reliably predict response in these cycles."
+      }
+    ],
+    "relatedCards": [
+      "D09-001",
+      "D09-004",
+      "D09-007",
+      "D09-019",
+      "D09-034"
+    ],
+    "relatedNumbers": [
+      "KN-141",
+      "KN-155",
+      "KN-156",
+      "KN-161",
+      "KN-162",
+      "KN-163",
+      "KN-305"
+    ],
+    "citations": []
+  },
+  {
+    "id": "TS-D09-11",
+    "domain": 9,
+    "title": "Urgent Fertility Preservation: Random-Start and Dual-Stimulation",
+    "subtitle": "Emergency COS protocols when treatment cannot wait",
+    "readTime": 8,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "Many cancer treatment protocols begin within 2-4 weeks of diagnosis, compressing the fertility preservation window to a timeframe that would preclude conventional early-follicular-phase stimulation. Random-start (also termed immediate-start) protocols and dual-stimulation (duostim) strategies were developed specifically to address this time constraint and have become standard tools in oncofertility practice. The 2026 ASRM Committee Opinion (PCD-001) endorses immediate/random-start COS as producing negligible delays with similar outcomes to conventional protocols.\n\nRandom-start protocols initiate controlled ovarian stimulation with a GnRH antagonist-based regimen without regard to menstrual cycle phase. Whether the patient is in the early follicular, late follicular, or luteal phase at presentation, stimulation begins immediately with gonadotropins and a GnRH antagonist is added when the lead follicle reaches 13-14 mm or estradiol rises above a threshold. The antagonist prevents a premature LH surge regardless of the starting cycle phase. Published data demonstrate that oocyte yield, maturation rate, and fertilization rate are comparable across all starting phases, though luteal-phase starts may require slightly longer stimulation duration.\n\nThe trigger decision in oncofertility carries additional considerations. GnRH agonist trigger is preferred over hCG trigger to minimize OHSS risk, which is particularly important in patients who may be starting chemotherapy shortly after retrieval and cannot tolerate the fluid shifts and coagulopathy associated with severe OHSS. Dual trigger (low-dose hCG plus GnRH agonist) may be used when there is concern about oocyte maturity. When a depot GnRH agonist is planned as part of ovarian suppression during chemotherapy, it should be delayed at least 7-14 days after the retrieval trigger to avoid precipitating OHSS.\n\nDual stimulation (duostim) involves performing two consecutive stimulation cycles within a single menstrual cycle -- typically a follicular-phase stimulation followed by a luteal-phase stimulation -- to maximize oocyte yield in the shortest possible timeframe. This approach may shorten the interval between stimulations compared to waiting for the next menstrual cycle and allows retrieval of two cohorts of oocytes before treatment initiation. Both cohorts produce oocytes of comparable quality, and the total yield from two retrievals provides a meaningful increase in the number of gametes stored."
+      },
+      {
+        "title": "Evidence and Clinical Application",
+        "content": "The evidence supporting random-start protocols comes from multiple retrospective cohort studies and prospective series demonstrating equivalent oocyte competence regardless of cycle-day initiation. A central finding from the oncofertility literature is that 80 patients who returned to use vitrified oocytes after cancer treatment achieved a 35% live birth rate, comparable to planned oocyte cryopreservation outcomes in age-matched cohorts (ASRM PCD-001). This figure validates the entire urgent preservation pathway from random-start stimulation through vitrification to eventual use.\n\nMultiple stimulation cycles should be considered to maximize future pregnancy chances, particularly for patients with anticipated poor response (low AMH, low antral follicle count), advanced reproductive age, or those planning PGT-M for cancer-predisposing mutations. The 2026 ASRM opinion specifically endorses this approach. Duostimulation compresses the timeline: rather than waiting 4-6 weeks between conventional cycles, the second stimulation begins in the luteal phase of the retrieval cycle, with the second retrieval occurring approximately 2 weeks after the first.\n\nIn medically complex patients, additional safety considerations apply. Patients with mediastinal masses or significant cardiovascular comorbidities require anesthesia evaluation and modifications, potentially including a hospital-based retrieval setting rather than an office procedure. Nonvaginal retrieval approaches (transabdominal, transvesical, laparoscopic) may be necessary when vaginal access is compromised. Hematologic concerns including thrombocytopenia and coagulopathy require coordination with the oncology team regarding blood product support and anticoagulation management.\n\nThe stimulation protocol in patients with hormone-sensitive cancers (breast cancer, estrogen-receptor-positive malignancies) adds letrozole co-treatment to maintain physiologic estradiol levels. In letrozole cycles, follicle number rather than estradiol should be used to assess response and OHSS risk because aromatase inhibition masks estradiol levels. Long-term safety data for ovarian stimulation in breast cancer patients are reassuring, with no differences in recurrence or disease-free survival in observational studies (ASRM PCD-001).\n\nFor male patients facing urgent treatment, sperm cryopreservation can typically be accomplished within 24-48 hours. Ideally, multiple specimens are banked before gonadotoxic therapy. Only 20-50% of men actually bank sperm before chemotherapy, representing a significant gap in care delivery that parallels the referral gaps seen in female patients.\n\nA comprehensive fertility preservation program requires a dedicated team with standardized processes: fertility preservation navigator, dedicated referral pathways (single point of access, dedicated email/phone, EHR-enabled urgent referral, weekend/holiday coverage), financial navigation for insurance verification and preauthorization, and mental health support. The infrastructure supporting rapid access is as critical as the stimulation protocol itself, because the primary barrier to fertility preservation in the oncology setting is referral failure and treatment delay rather than any technical limitation of random-start stimulation.\n\nPosttreatment oocyte or embryo cryopreservation may be considered in patients with residual ovarian function, but stimulation during or immediately after gonadotoxic treatment is generally not recommended. A series of 4 hematologic malignancy patients who underwent stimulation between chemotherapy cycles had uniformly poor outcomes: 2 had no follicular development, 1 had no oocytes retrieved, and 1 had low embryo development quality (ASRM PCD-001). The AMH plateau at 2-3 years post-treatment represents the appropriate window for any post-treatment preservation attempts."
+      }
+    ],
+    "knowCold": [
+      "Random-start COS: antagonist-based, started regardless of cycle phase; negligible delay with similar outcomes (ASRM PCD-001)",
+      "Oncofertility oocyte cryopreservation LBR: 35% in 80 patients who returned to use (ASRM PCD-001)",
+      "GnRH agonist trigger preferred in oncofertility to minimize OHSS risk (ASRM PCD-001)",
+      "Delay depot GnRHa at least 7-14 days after retrieval trigger to avoid OHSS (ASRM PCD-001)",
+      "Duostimulation: follicular-phase + luteal-phase COS in same menstrual cycle to maximize yield (ASRM PCD-001)",
+      "Letrozole co-treatment for hormone-sensitive cancers: use follicle number, not estradiol, to assess response (ASRM PCD-001)",
+      "Breast cancer stimulation safety: no difference in recurrence or disease-free survival (ASRM PCD-001)",
+      "Sperm banking before chemotherapy: only 20-50% of men actually bank (ASRM PCD-001)",
+      "Multiple stimulation cycles recommended to maximize future chances (ASRM PCD-001)"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Random-start protocols produce equivalent outcomes regardless of whether stimulation begins in follicular or luteal phase. Do not delay preservation to wait for menses.",
+        "truth": "The GnRH antagonist prevents premature LH surge at any starting phase. Waiting for cycle day 2-3 is unnecessary in urgent settings."
+      },
+      {
+        "trap": "Depot GnRH agonist for ovarian suppression during chemotherapy must be delayed 7-14 days after retrieval trigger to avoid OHSS.",
+        "truth": "Starting the depot agonist too early after hCG or GnRHa trigger can cause or worsen hyperstimulation."
+      },
+      {
+        "trap": "In letrozole co-stimulation cycles, estradiol levels are masked by aromatase inhibition. Using estradiol to assess OHSS risk will underestimate the response.",
+        "truth": "Follicle number and size are the appropriate monitoring parameters in these protocols."
+      },
+      {
+        "trap": "Only 20-50% of men bank sperm before chemotherapy. The referral gap for male preservation is as significant as for female preservation.",
+        "truth": "Sperm banking is rapid, inexpensive, and highly effective -- the barrier is primarily referral failure, not access."
+      },
+      {
+        "trap": "PGT-A is not supported for routine use in IVF. Data do not support adding PGT-A to fertility preservation cycles to improve outcomes.",
+        "truth": "PGT-A reduces available embryo numbers and is not recommended in the preservation setting. PGT-M for cancer-predisposing mutations is appropriate."
+      },
+      {
+        "trap": "Stimulation between chemotherapy cycles has poor outcomes: 2 of 4 patients had no follicular development, 1 had no oocytes, 1 had low embryo development.",
+        "truth": "COS during or immediately after gonadotoxic treatment is generally NOT recommended (ASRM PCD-001)."
+      }
+    ],
+    "relatedCards": [
+      "D09-034"
+    ],
+    "relatedNumbers": [
+      "KN-141"
+    ],
+    "citations": []
+  },
+  {
+    "id": "TS-D09-12",
+    "domain": 9,
+    "title": "Long-Term Cryostorage: Duration, Viability, and Consent",
+    "subtitle": "Storage outcomes, dispositional planning, and ethical-legal considerations",
+    "readTime": 8,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "One of the most common patient concerns in fertility preservation is whether cryopreserved gametes and embryos degrade over time in storage. The evidence is unambiguous: storage duration does not affect outcomes for vitrified oocytes or embryos. ASRM explicitly states that no degradation over time has been demonstrated, and this applies to both oocytes and embryos maintained at -196 degrees C in liquid nitrogen (ASRM PCD-001). At this temperature, biological processes are effectively arrested, and the vitrified state prevents ice crystal formation that could damage cellular structures. The theoretical basis for indefinite stability is that molecular motion ceases below the glass transition temperature, and no chemical or physical degradation pathway operates in this thermodynamic regime.\n\nModern vitrification achieves cooling rates exceeding -10,000 to -50,000 degrees C per minute, transitioning from room temperature to -196 degrees C in under 2 seconds. The warming rate is at least as important as the cooling rate because slow warming allows growth of small intracellular ice crystals by recrystallization, which is the primary mechanism of cryo-damage (ASRM PCD-042). Modern systems achieve approximately 100% embryo survival, and neonatal outcomes from vitrified embryo transfers show no adverse effects compared to fresh embryos in a study of 1,072 children.\n\nNo disease transmission from liquid nitrogen cross-contamination has been reported in human ART, despite experimental demonstration that viral spiking of liquid nitrogen can contaminate vitrification carriers (ASRM PCD-042). Open versus closed vitrification systems show no statistically significant difference in survival, implantation, or clinical pregnancy rates, though a trend toward lower live birth rates with closed systems exists (RR 0.77, 95% CI 0.58-1.03). This trend has not prompted a recommendation to abandon closed systems, which theoretically offer better contamination protection.\n\nThe first successful pregnancy from a cryopreserved oocyte occurred in 1986 using slow-cooling, and oocyte cryopreservation was declassified as experimental by ASRM in 2012. These historical markers are relevant because they establish the maximum duration of clinical experience with oocyte storage at approximately 40 years, though the vast majority of clinical experience with vitrification specifically spans the past 15-20 years."
+      },
+      {
+        "title": "Consent, Disposition, and Ethical-Legal Frameworks",
+        "content": "Dispositional planning for cryopreserved materials is a critical component of the consent process that must be addressed before storage begins. ASRM guidance (PCD-001, EC-038, EC-010) requires that consent forms address multiple scenarios: disposition in the event of the patient's death, posthumous reproduction wishes, storage fee consequences for non-payment, and donation options (to another patient, to research, or discard).\n\nPosthumous reproduction presents particularly complex ethical and legal issues. The Ethics Committee opinion (EC-038) recommends that written advance directives regarding use of stored gametes or embryos in the event of death should be obtained prospectively. Without explicit consent, posthumous use is ethically problematic, and the legal status of posthumous conception varies by jurisdiction. State laws differ significantly regarding the inheritance rights of posthumously conceived children, the authority of survivors to use stored gametes, and the recognition of parental status for deceased individuals.\n\nThe disposition of cryopreserved embryos upon divorce or relationship dissolution has generated substantial case law. Unlike gametes, which remain under the control of the individual who produced them, embryos involve two genetic contributors whose interests may diverge. ASRM has addressed this through counseling recommendations that emphasize prospective agreement on embryo disposition before IVF begins, though courts have sometimes overridden contractual provisions when constitutional reproductive rights are at stake.\n\nFor minors who undergo fertility preservation, reconsent upon reaching adulthood is required for any decisions about use of stored materials (ASRM PCD-001). This creates a custodial gap in which parents or guardians control the stored materials until the patient achieves majority, at which point decisional authority transfers. Storage facilities must have clear policies addressing this transition.\n\nStorage infrastructure reliability is a practical concern. Cryopreservation tanks require monitoring for liquid nitrogen levels, and catastrophic storage failures have occurred at fertility clinics, resulting in loss of irreplaceable gametes and embryos. Quality assurance programs should include continuous temperature monitoring, automated fill systems, backup storage capacity, and disaster preparedness protocols. The ASRM vitrification opinion (PCD-042) mandates a comprehensive outcome database tracking 14 data points from oocytes retrieved through neonatal outcomes, and a strict quality-control program including vendor lot monitoring and operator competency assessment.\n\nThe cost of long-term storage ($500-$1,000 per year) accumulates significantly over decades, and patients should be counseled about this ongoing financial commitment at the time of preservation. Some insurance coverage for oncofertility preservation now extends to storage fees, but coverage varies by state and insurer. Fertility preservation is designated as medically necessary by ASRM, supporting advocacy for comprehensive insurance coverage including long-term storage and subsequent use without prior authorization barriers.\n\nOperator skill is the critical variable in vitrification outcomes. ASRM mandates structured training programs because outcomes are closely related to technical proficiency. Operator metrics documenting competence -- number of oocytes vitrified and percentage surviving without damage -- must be tracked against meaningful benchmarks. Patients considering planned oocyte cryopreservation should be informed about their provider's personal experience with vitrification and warming, and whether they represent the facility's first cohort returning for thawing and transfer (ASRM EC-010). This transparency requirement distinguishes cryostorage from a purely passive process and reminds clinicians that the warming step carries as much technical consequence as the initial vitrification."
+      }
+    ],
+    "knowCold": [
+      "Storage duration does NOT affect outcomes for vitrified oocytes or embryos -- no degradation (ASRM PCD-001)",
+      "Vitrification cooling rate: >-10,000 to -50,000 degrees C/min; transition to -196 degrees C in <2 seconds (ASRM PCD-042)",
+      "Warming rate is AT LEAST as important as cooling rate (recrystallization risk) (ASRM PCD-042)",
+      "Modern vitrification: ~100% embryo survival; neonatal outcomes reassuring in 1,072 children (ASRM PCD-042)",
+      "No disease transmission from LN2 cross-contamination reported in human ART (ASRM PCD-042)",
+      "Open vs. closed systems: no significant difference; trend toward lower LBR with closed (RR 0.77, NS) (ASRM PCD-042)",
+      "First oocyte cryopreservation pregnancy: 1986; oocyte cryo declassified as experimental: 2012 (ASRM PCD-042)",
+      "Posthumous reproduction: written directives should be obtained prospectively (ASRM EC-038)",
+      "Annual storage cost: $500-$1,000/year (ASRM PCD-001)",
+      "Minors require reconsent upon reaching adulthood for stored gamete decisions (ASRM PCD-001)"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Storage duration does NOT degrade vitrified oocytes or embryos. A patient who asks whether eggs frozen 15 years ago are still viable should be reassured.",
+        "truth": "At -196 degrees C, biological processes are arrested. No time-dependent degradation has been demonstrated."
+      },
+      {
+        "trap": "Warming rate is at least as important as cooling rate in vitrification. Slow warming allows recrystallization and cryo-damage.",
+        "truth": "A perfectly vitrified specimen can be destroyed by suboptimal warming technique."
+      },
+      {
+        "trap": "No disease transmission from liquid nitrogen cross-contamination has been reported despite experimental proof of concept. Open systems remain acceptable.",
+        "truth": "The absence of clinical cross-contamination over decades of practice supports the continued use of open systems."
+      },
+      {
+        "trap": "Posthumous reproduction without explicit prospective written consent is ethically problematic regardless of the surviving partner's wishes.",
+        "truth": "Legal status varies by jurisdiction, but ASRM requires prospective written directives."
+      },
+      {
+        "trap": "The trend toward lower LBR with closed vitrification systems (RR 0.77) is NOT statistically significant and has not prompted a recommendation to avoid closed systems.",
+        "truth": "Both open and closed systems are acceptable; the choice should consider laboratory experience and QC data."
+      }
+    ],
+    "relatedCards": [],
+    "relatedNumbers": [],
+    "citations": []
+  },
+  {
+    "id": "TS-D09-13",
+    "domain": 9,
+    "title": "Return to Fertility After Gonadotoxic Therapy",
+    "subtitle": "Recovery assessment, timing of conception, and offspring safety data",
+    "readTime": 9,
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "Assessing and managing the return to fertility after gonadotoxic therapy is a growing clinical challenge as cancer survivorship increases. The approach requires understanding the timeline of gonadal recovery, the appropriate biomarkers for assessing residual reproductive potential, the safe interval for conception after treatment, and the reassuring long-term offspring outcome data.\n\nFor female cancer survivors, ovarian reserve assessment after treatment relies on the same biomarkers used in reproductive endocrinology: AMH, antral follicle count, and FSH/estradiol. AMH is the most informative single marker because it reflects the primordial follicle pool rather than the current cycle's recruited cohort. The post-chemotherapy AMH trajectory follows a characteristic pattern described in the ASRM literature (PCD-001): levels increase progressively for 2-3 years after treatment completion before reaching a plateau. Peak oocyte yield during subsequent controlled ovarian stimulation is highest when AMH has plateaued, not at the earliest point of AMH detectability. This has practical implications for counseling patients about timing: stimulation performed before the AMH plateau will likely yield fewer oocytes than if delayed to the plateau.\n\nResumption of menses is a crude indicator of ovarian recovery and does not reliably predict fertility. A patient may resume regular menstrual cycles while having significantly diminished ovarian reserve, and conversely, amenorrhea does not necessarily indicate complete follicular depletion. The post-treatment menstrual status at 1 year provides a reasonable initial assessment but should be supplemented with quantitative biomarkers.\n\nFor male cancer survivors, post-gonadotoxic semen analysis is the primary assessment tool. ASRM recommends waiting a minimum of 12 months after completing treatment (preferably 24 months) before performing a semen analysis, because spermatogenic recovery may take years even after lower-dose regimens. Testicular cancer patients treated with cisplatin-based chemotherapy have a 1-42% risk of long-term azoospermia, and micro-TESE is available for persistent azoospermia post-treatment with a sperm retrieval rate of approximately 40%. Electroejaculation may be necessary for patients with ejaculatory dysfunction after retroperitoneal surgery and requires general anesthesia unless complete loss of sensation below the umbilicus."
+      },
+      {
+        "title": "Timing of Conception and Offspring Safety",
+        "content": "The safe interval between gonadotoxic therapy completion and conception is a frequent board question. Animal data provide the foundation for conservative recommendations: conceptions within 3 months of cyclophosphamide exposure in mice showed higher pregnancy failure rates and fetal malformations (ASRM PCD-001). Chemotherapy causes DNA abnormalities and oxidative damage in germ cells, and the safe interval for offspring health after human treatment has not been precisely established. Current practice generally recommends avoiding pregnancy for at least 12 months after chemotherapy or radiation, with 24 months preferred, to allow clearance of damaged gametes through normal turnover mechanisms.\n\nThe distinction between sperm and oocyte recovery kinetics matters here. Spermatogonial stem cells undergo continuous mitotic renewal, so a given interval allows replacement of the entire spermatogenic cohort. For oocytes, which do not renew, the concern is whether growing follicles that were exposed to the gonadotoxic agent carry undetected DNA damage into the maturation process. The primordial follicle pool that was quiescent during treatment is generally considered protected from acute mutagenic effects, though data on this are limited.\n\nThe offspring outcome data are fundamentally reassuring. Long-term studies of cancer survivors who conceived remote from therapy show no significant increase in congenital malformations, genetic abnormalities, or malignant neoplasms in offspring (ASRM PCD-001). This includes the Childhood Cancer Survivor Study, which followed thousands of survivors and their children. PGT does not identify mutagenesis from chemotherapy-damaged oocytes or embryos, so PGT-A should not be offered with the expectation that it will screen out treatment-related damage.\n\nPost-treatment fertility preservation may be considered in patients with residual but narrowing ovarian function. However, ASRM cautions that stimulation during or immediately after gonadotoxic treatment is generally not recommended: data from a small series of 4 hematologic malignancy patients showed that 2 had no follicular development, 1 had no oocytes retrieved, and 1 had low embryo development quality (ASRM PCD-001). The AMH plateau at 2-3 years post-treatment represents the optimal window for post-treatment stimulation.\n\nSpecific cancer types carry unique reproductive considerations after treatment. Breast cancer survivors are counseled that ovarian stimulation for pregnancy is reassuring in terms of long-term safety, with no differences in recurrence or disease-free survival in observational studies. Concomitant use of aromatase inhibitors or tamoxifen during stimulation is encouraged in hormone-sensitive tumors. Leukemia survivors who received ovarian tissue transplantation have demonstrated safety: 18 transplants with 9 live births and zero recurrences, as the tissue was removed after preconditioning chemotherapy but before the highly gonadotoxic conditioning regimen (ASRM PCD-001).\n\nThe broader landscape of cancer survivorship fertility includes unique considerations for specific malignancies. Testicular cancer patients may have impaired spermatogenesis at baseline before any treatment, reflecting the underlying testicular dysgenesis that predisposes to malignancy. For these patients, sperm banking ideally occurs before orchiectomy when bilateral disease is suspected, or from the remaining testis before chemotherapy. Back-bench extraction from the affected testis after orchiectomy may be the only viable sperm source in some cases. Surgical sperm retrieval (Onco-TESE) is widely available as an outpatient procedure and may be combined with other oncologic surgery to minimize anesthetic exposure.\n\nFor patients with genetic cancer predisposition syndromes, the return to fertility after risk-reducing surgery has distinct considerations. BRCA1 carriers who undergo RRSO at ages 35-40 and BRCA2 carriers at ages 40-45 experience surgical menopause that is by definition permanent. Fertility must be addressed before RRSO through oocyte or embryo cryopreservation, and the stored gametes represent the patient's only biological reproductive option afterward. PGT-M for the BRCA mutation allows selection of unaffected embryos, with approximately 40.8% of embryos testing BRCA-negative (ASRM PCD-052)."
+      }
+    ],
+    "knowCold": [
+      "AMH post-chemo trajectory: increasing for 2-3 years before plateau; stimulate at plateau for peak yield (ASRM PCD-001)",
+      "Post-gonadotoxic SA timing: minimum 12 months, preferably 24 months after treatment (ASRM PCD-001)",
+      "Avoid pregnancy for at least 12 months after chemotherapy/radiation (preferably 24 months) (ASRM PCD-001)",
+      "Animal data: conceptions within 3 months of cyclophosphamide -- higher pregnancy failure and malformations (ASRM PCD-001)",
+      "Offspring studies remote from therapy: NO significant increase in congenital malformations or neoplasms (ASRM PCD-001)",
+      "Micro-TESE for persistent post-chemo azoospermia: retrieval rate ~40% (ASRM PCD-001)",
+      "PGT does NOT identify mutagenesis from chemotherapy-damaged oocytes/embryos (ASRM PCD-001)",
+      "Breast cancer: stimulation safety reassuring; no differences in recurrence or DFS (ASRM PCD-001)",
+      "Leukemia OTC series: 18 transplants, 9 live births, zero recurrences (ASRM PCD-001)"
+    ],
+    "boardTraps": [
+      {
+        "trap": "Resumption of menses does NOT reliably predict fertility after gonadotoxic therapy. Regular cycles can coexist with severely diminished reserve.",
+        "truth": "Quantitative biomarkers (AMH, AFC, FSH) should supplement menstrual history for accurate assessment."
+      },
+      {
+        "trap": "PGT-A does NOT screen for chemotherapy-induced mutagenesis in oocytes or embryos. It detects aneuploidy, not treatment-related DNA damage.",
+        "truth": "Do not recommend PGT-A as a safety screen for post-chemotherapy gametes."
+      },
+      {
+        "trap": "The AMH plateau at 2-3 years, not the earliest detectable AMH rise, represents the optimal window for post-treatment stimulation.",
+        "truth": "Early post-treatment stimulation yields fewer oocytes because follicular recovery is still incomplete."
+      },
+      {
+        "trap": "Stimulation during or immediately after gonadotoxic treatment is generally NOT recommended. Published cases show poor follicular development and oocyte yield.",
+        "truth": "The 4-patient series had uniformly poor outcomes; AMH plateau timing should guide post-treatment preservation."
+      },
+      {
+        "trap": "Long-term offspring outcome data are reassuring, but the safe conception interval after treatment has not been precisely defined in humans.",
+        "truth": "The 12-24 month recommendation is extrapolated from animal data and gametogenic recovery kinetics."
+      },
+      {
+        "trap": "A man with normal testosterone after pelvic radiation may still be azoospermic. Normal Leydig cell function does not imply intact spermatogenesis.",
+        "truth": "Semen analysis is required regardless of hormonal parameters."
+      }
+    ],
+    "relatedCards": [
+      "D09-009",
+      "D09-011",
+      "D09-013",
+      "D09-022",
+      "D09-026"
+    ],
+    "relatedNumbers": [
+      "KN-141",
+      "KN-146",
+      "KN-154",
+      "KN-155"
+    ],
     "citations": []
   }
 ]
