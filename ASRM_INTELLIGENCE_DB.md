@@ -2,7 +2,7 @@
 ## For ABOG REI Subspecialty Oral/Certifying Exam
 
 **Generated:** 2026-03-27 | **Source:** ASRM Practice Committee Documents (PCD full-text extracts preferred)
-**Total documents synthesized:** 40+ ASRM-PCD and ASRM-EC extracts
+**Total documents synthesized:** 119 current ASRM documents (73 practice + 36 ethics + 10 other, March 2026)
 
 ---
 
@@ -201,7 +201,7 @@
 - Peripheral karyotyping of both parents (balanced translocations in 2-5%)
 - Antiphospholipid antibodies: lupus anticoagulant, anticardiolipin IgG/IgM, anti-beta2-glycoprotein I (prevalence 8-42%, mean 15%)
 - Anatomic assessment (uterine anomalies: 12.6% of RPL vs. 4.3% fertile population)
-- TSH (normal <2.5 mIU/L for RPL, revised downward) + prolactin
+- TSH + prolactin (2024 update: TSH upper limit 4.12 mIU/L per PCD-014; TSH 2.5-4.0 NOT associated with miscarriage; levothyroxine NOT recommended for SCH)
 
 **THE Only Proven Effective Treatment:**
 - Antiphospholipid syndrome: low-dose aspirin + unfractionated heparin BID = **74.3% LBR** (aspirin alone: 42.9%)
@@ -298,7 +298,7 @@
 | RPL definition | 2+ clinical losses | PCD-069 |
 | aPL treatment LBR (aspirin + heparin) | 74.3% | PCD-069 |
 | Septate uterus correction LBR | 83.2% | PCD-069 |
-| TSH cutoff for RPL evaluation | <2.5 mIU/L | PCD-069 |
+| TSH upper limit for RPL evaluation | 4.12 mIU/L (2024; historical <2.5 no longer supported) | PCD-014 |
 | TSH upper limit (nonpregnant, default) | 4.12 mIU/L | PCD-014 |
 | Gonadotropin starting dose (OI) | 37.5-75 IU/day | PCD-051 |
 | Cycle cancellation: follicles >=16 mm | >2 | PCD-051 |
@@ -1127,7 +1127,7 @@ The anchor for the entire system: Final Menstrual Period (FMP) = Stage 0
 1. **Peripheral karyotyping of BOTH parents** -- balanced translocations found in 2-5% of RPL couples
 2. **Antiphospholipid antibody testing**: lupus anticoagulant, anticardiolipin IgG/IgM, anti-beta2-glycoprotein I
 3. **Anatomic assessment**: HSG, sonohysterography, or hysteroscopy
-4. **TSH and prolactin screening** -- RPL TSH cutoff: <2.5 mIU/L (lower than general population 4.0-5.0)
+4. **TSH and prolactin screening** -- TSH upper limit: 4.12 mIU/L per 2024 ASRM guideline (PCD-014); TSH 2.5-4.0 NOT associated with increased miscarriage; levothyroxine NOT recommended for SCH
 5. **Male evaluation for RPL**: karyotype + sperm DNA fragmentation (2+ losses)
 
 ### Antiphospholipid Syndrome -- THE Only Proven Treatable Cause
@@ -1187,7 +1187,7 @@ The anchor for the entire system: Final Menstrual Period (FMP) = Stage 0
 | Parameter | Value | Clinical Significance |
 |-----------|-------|----------------------|
 | RPL definition | >=2 failed clinical pregnancies | Ultrasonographic/histopathologic documentation required |
-| TSH cutoff for RPL | <2.5 mIU/L | Lower than general population cutoff |
+| TSH upper limit for RPL | 4.12 mIU/L (2024 PCD-014) | Historical <2.5 no longer supported; SCH not associated with miscarriage |
 | aPL prevalence in RPL | 8-42% (mean 15%) | Most common treatable cause |
 | Aspirin + heparin LBR | 74.3% | First-line for APS |
 | Aspirin-only LBR | 42.9% | Inferior to combination |
@@ -1641,11 +1641,11 @@ The anchor for the entire system: Final Menstrual Period (FMP) = Stage 0
 
 ---
 
-*Compiled from ASRM Practice Committee Documents (PCD) and Ethics Committee (EC) Opinions. All numbers verified against source extracts. For board preparation, prioritize exact thresholds and the tests/treatments explicitly marked as NOT recommended.*
+*Compiled from ASRM Practice Committee Documents (PCD) and Ethics Committee (EC) Opinions. Numbers are structurally verified against knowledge base summaries; clinical content reviewed in targeted passes (Phases 5, 11, 12). For board preparation, prioritize exact thresholds and the tests/treatments explicitly marked as NOT recommended.*
 # ASRM Intelligence Database -- Part 3 (Domains 11-15 + Appendices)
 ## ABOG REI Board Study Resource
 **Generated:** 2026-03-27 | **Sources:** ASRM Practice Committee Documents (PCD) + Ethics Committee Opinions (EC)
-**Coverage:** 109 current ASRM documents extracted and synthesized
+**Coverage:** 119 current ASRM documents (per manifest, March 2026) extracted and synthesized
 
 ---
 
