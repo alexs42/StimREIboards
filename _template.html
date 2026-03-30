@@ -11,13 +11,13 @@
 /* ============================================================
    THE STIM ROOM — REI Board Study Guide
    Aesthetic: Midnight Brass — scholarly dark library
-   All data is pre-embedded from verified ASRM source documents.
+   Independently authored REI boards study notes and teaching syntheses.
    No external/user input is rendered; esc() sanitizes all content.
    ============================================================ */
 
 /* === RESET === */
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{font-size:16px;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+html{font-size:18px;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 body{font-family:'Figtree',system-ui,sans-serif;line-height:1.6;overflow:hidden;height:100vh;height:100dvh}
 button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
 input{font:inherit;border:none;background:none;color:inherit;outline:none}
@@ -38,7 +38,7 @@ ul,ol{list-style:none}
   --shadow-glow:0 0 20px var(--accent-brass-glow);
   --glass-bg:rgba(22,27,34,0.85);--glass-blur:12px;
   --radius-sm:6px;--radius-md:10px;--radius-lg:16px;--radius-xl:24px;
-  --sidebar-w:264px;--topbar-h:56px;--actionbar-h:72px;
+  --sidebar-w:290px;--topbar-h:60px;--actionbar-h:76px;
   --font-display:'Literata',Georgia,serif;
   --font-body:'Figtree',system-ui,sans-serif;
   --font-mono:'Space Mono','Courier New',monospace;
@@ -92,21 +92,21 @@ h4{font-size:0.95rem;font-weight:600}
 
 /* === SIDEBAR === */
 .sidebar-brand{padding:20px 20px 16px;border-bottom:1px solid var(--border-subtle)}
-.sidebar-brand h1{font-size:1.05rem;font-family:var(--font-display);color:var(--accent-brass);letter-spacing:0}
-.sidebar-brand .brand-sub{font-size:0.75rem;color:var(--text-secondary);margin-top:2px;display:block}
+.sidebar-brand h1{font-size:1.2rem;font-family:var(--font-display);color:var(--accent-brass);letter-spacing:0}
+.sidebar-brand .brand-sub{font-size:0.85rem;color:var(--text-secondary);margin-top:3px;display:block}
 .sidebar-nav{flex:1;overflow-y:auto;padding:12px 0}
 .sidebar-nav::-webkit-scrollbar{width:4px}
 .sidebar-nav::-webkit-scrollbar-thumb{background:var(--border-color);border-radius:2px}
 .nav-section{padding:0 12px;margin-bottom:4px}
-.nav-section-label{font-size:0.6875rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;
-  color:var(--text-muted);padding:12px 8px 6px}
-.nav-item{display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:var(--radius-sm);
-  cursor:pointer;font-size:0.8125rem;color:var(--text-secondary);transition:all 0.15s ease;position:relative}
+.nav-section-label{font-size:0.8rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;
+  color:var(--text-muted);padding:14px 8px 8px}
+.nav-item{display:flex;align-items:center;gap:12px;padding:9px 12px;border-radius:var(--radius-sm);
+  cursor:pointer;font-size:0.9375rem;color:var(--text-secondary);transition:all 0.15s ease;position:relative}
 .nav-item:hover{background:var(--accent-brass-dim);color:var(--text-primary)}
 .nav-item.active{background:var(--accent-brass-dim);color:var(--accent-brass);font-weight:600}
-.nav-item .nav-icon{width:18px;height:18px;flex-shrink:0;display:flex;align-items:center;justify-content:center}
-.nav-item .nav-icon svg{width:16px;height:16px;fill:currentColor}
-.nav-item .nav-badge{margin-left:auto;font-size:0.6875rem;font-family:var(--font-mono);
+.nav-item .nav-icon{width:22px;height:22px;flex-shrink:0;display:flex;align-items:center;justify-content:center}
+.nav-item .nav-icon svg{width:20px;height:20px;fill:currentColor}
+.nav-item .nav-badge{margin-left:auto;font-size:0.8rem;font-family:var(--font-mono);
   background:var(--border-subtle);color:var(--text-muted);padding:1px 6px;border-radius:10px}
 .nav-item.active .nav-badge{background:var(--accent-brass-dim);color:var(--accent-brass)}
 .nav-progress{width:100%;height:2px;background:var(--border-subtle);border-radius:1px;margin-top:3px}
@@ -115,13 +115,13 @@ h4{font-size:0.95rem;font-weight:600}
 
 /* === TOPBAR === */
 .topbar-left{display:flex;align-items:center;gap:12px;min-width:0}
-#breadcrumb{font-size:0.8125rem;color:var(--text-secondary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#breadcrumb{font-size:0.9375rem;color:var(--text-secondary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #breadcrumb .bc-sep{margin:0 6px;opacity:0.4}
 #breadcrumb .bc-current{color:var(--text-primary);font-weight:500}
 .topbar-center{flex:1;max-width:480px;margin:0 auto}
 .search-wrapper{position:relative;width:100%}
-#search-input{width:100%;padding:8px 14px;background:var(--bg-elevated);border:1px solid var(--border-color);
-  border-radius:var(--radius-md);font-size:0.8125rem;transition:border-color 0.2s}
+#search-input{width:100%;padding:10px 16px;background:var(--bg-elevated);border:1px solid var(--border-color);
+  border-radius:var(--radius-md);font-size:0.9375rem;transition:border-color 0.2s}
 #search-input:focus{border-color:var(--accent-brass);box-shadow:0 0 0 3px var(--accent-brass-dim)}
 #search-input::placeholder{color:var(--text-muted)}
 .search-dropdown{position:absolute;top:calc(100% + 4px);left:0;right:0;background:var(--bg-surface);
@@ -145,8 +145,8 @@ h4{font-size:0.95rem;font-weight:600}
 /* === DASHBOARD === */
 .dashboard{max-width:1100px;margin:0 auto}
 .dash-header{margin-bottom:32px}
-.dash-header h2{font-size:1.6rem;margin-bottom:4px}
-.dash-header p{color:var(--text-secondary);font-size:0.9rem}
+.dash-header h2{font-size:1.9rem;margin-bottom:6px}
+.dash-header p{color:var(--text-secondary);font-size:1.05rem}
 .dash-stats{display:flex;gap:16px;margin-bottom:32px;flex-wrap:wrap}
 .stat-card{flex:1;min-width:140px;padding:16px 20px;background:var(--bg-surface);
   border:1px solid var(--border-color);border-radius:var(--radius-md)}
@@ -159,51 +159,51 @@ h4{font-size:0.95rem;font-weight:600}
 .dash-due .due-count{font-family:var(--font-mono);font-size:1.3rem;font-weight:700;color:var(--accent-brass)}
 .dash-section-title{font-family:var(--font-display);font-size:1.1rem;margin-bottom:16px;
   padding-bottom:8px;border-bottom:1px solid var(--border-subtle)}
-.domain-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-bottom:32px}
-.domain-card{padding:16px;background:var(--bg-surface);border:1px solid var(--border-color);
+.domain-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;margin-bottom:32px}
+.domain-card{padding:22px 24px;background:var(--bg-surface);border:1px solid var(--border-color);
   border-radius:var(--radius-md);cursor:pointer;transition:all 0.2s ease;position:relative;overflow:hidden}
 .domain-card:hover{border-color:var(--accent-brass);box-shadow:var(--shadow-glow);transform:translateY(-2px)}
 .domain-card .dc-accent{position:absolute;top:0;left:0;right:0;height:3px}
-.domain-card .dc-icon{width:28px;height:28px;margin-bottom:8px;opacity:0.7}
+.domain-card .dc-icon{width:36px;height:36px;margin-bottom:10px;opacity:0.7}
 .domain-card .dc-icon svg{width:100%;height:100%}
-.domain-card .dc-name{font-size:0.8125rem;font-weight:600;margin-bottom:8px;line-height:1.3}
-.domain-card .dc-meta{display:flex;align-items:center;justify-content:space-between;font-size:0.75rem;color:var(--text-secondary)}
+.domain-card .dc-name{font-size:0.95rem;font-weight:600;margin-bottom:10px;line-height:1.3}
+.domain-card .dc-meta{display:flex;align-items:center;justify-content:space-between;font-size:0.85rem;color:var(--text-secondary)}
 .domain-card .dc-count{font-family:var(--font-mono)}
 
 /* === FLASHCARD VIEW === */
 .flashcard-view{display:flex;flex-direction:column;align-items:center;min-height:calc(100vh - var(--topbar-h) - var(--actionbar-h) - 48px);
   justify-content:center;padding-bottom:var(--actionbar-h)}
-.card-counter{font-size:0.8125rem;color:var(--text-secondary);margin-bottom:16px;font-family:var(--font-mono)}
-.card-filters{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap;justify-content:center}
-.filter-pill{padding:4px 12px;font-size:0.75rem;border:1px solid var(--border-color);border-radius:20px;
+.card-counter{font-size:0.9375rem;color:var(--text-secondary);margin-bottom:20px;font-family:var(--font-mono)}
+.card-filters{display:flex;gap:10px;margin-bottom:24px;flex-wrap:wrap;justify-content:center}
+.filter-pill{padding:6px 16px;font-size:0.875rem;border:1px solid var(--border-color);border-radius:20px;
   cursor:pointer;transition:all 0.15s;color:var(--text-secondary)}
 .filter-pill:hover,.filter-pill.active{border-color:var(--accent-brass);color:var(--accent-brass);background:var(--accent-brass-dim)}
-.card-container{perspective:1200px;width:100%;max-width:680px}
-.card-inner{position:relative;width:100%;min-height:340px;transition:transform 0.55s cubic-bezier(0.4,0,0.2,1);
+.card-container{perspective:1200px;width:100%;max-width:900px}
+.card-inner{position:relative;width:100%;min-height:480px;transition:transform 0.55s cubic-bezier(0.4,0,0.2,1);
   transform-style:preserve-3d;cursor:pointer}
 .card-inner.flipped{transform:rotateY(180deg)}
 .card-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;
   background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-lg);
-  box-shadow:var(--shadow-card);padding:36px 40px;overflow-y:auto}
+  box-shadow:var(--shadow-card);padding:44px 52px;overflow-y:auto}
 .card-face.card-front{display:flex;flex-direction:column;justify-content:center}
 .card-face.card-back{transform:rotateY(180deg)}
-.card-front .card-domain-tag{font-size:0.6875rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;
-  margin-bottom:16px;display:inline-flex;align-items:center;gap:6px}
-.card-front .card-type-badge{font-size:0.625rem;padding:2px 8px;border-radius:10px;
+.card-front .card-domain-tag{font-size:0.8125rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;
+  margin-bottom:20px;display:inline-flex;align-items:center;gap:8px}
+.card-front .card-type-badge{font-size:0.75rem;padding:3px 10px;border-radius:10px;
   background:var(--accent-brass-dim);color:var(--accent-brass);font-weight:600;text-transform:uppercase}
-.card-front .card-stem{font-size:0.9rem;color:var(--text-secondary);line-height:1.65;margin-bottom:20px}
-.card-front .card-question{font-family:var(--font-display);font-size:1.25rem;font-weight:600;line-height:1.4}
-.card-front .card-hint{font-size:0.75rem;color:var(--text-muted);margin-top:auto;padding-top:20px;text-align:center}
-.card-back .back-answer{font-family:var(--font-display);font-size:1.15rem;font-weight:700;
-  color:var(--accent-brass);line-height:1.4;margin-bottom:16px;padding-bottom:16px;border-bottom:1px solid var(--border-subtle)}
-.card-back .back-explanation{font-size:0.875rem;line-height:1.7;margin-bottom:16px;color:var(--text-primary)}
+.card-front .card-stem{font-size:1.05rem;color:var(--text-secondary);line-height:1.7;margin-bottom:24px}
+.card-front .card-question{font-family:var(--font-display);font-size:1.5rem;font-weight:600;line-height:1.45}
+.card-front .card-hint{font-size:0.85rem;color:var(--text-muted);margin-top:auto;padding-top:24px;text-align:center}
+.card-back .back-answer{font-family:var(--font-display);font-size:1.3rem;font-weight:700;
+  color:var(--accent-brass);line-height:1.45;margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid var(--border-subtle)}
+.card-back .back-explanation{font-size:1rem;line-height:1.75;margin-bottom:20px;color:var(--text-primary)}
 .card-back .back-section{margin-bottom:14px}
-.card-back .back-section-title{font-size:0.6875rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;
-  color:var(--text-muted);margin-bottom:6px}
-.back-numbers{display:flex;flex-wrap:wrap;gap:6px}
-.back-number{font-family:var(--font-mono);font-size:0.8rem;padding:3px 10px;
+.card-back .back-section-title{font-size:0.8125rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;
+  color:var(--text-muted);margin-bottom:8px}
+.back-numbers{display:flex;flex-wrap:wrap;gap:8px}
+.back-number{font-family:var(--font-mono);font-size:0.9rem;padding:4px 12px;
   background:var(--accent-brass-dim);color:var(--accent-brass);border-radius:var(--radius-sm);border:1px solid rgba(212,165,116,0.2)}
-.back-pearls{font-size:0.8125rem;color:var(--text-secondary);line-height:1.6}
+.back-pearls{font-size:0.9375rem;color:var(--text-secondary);line-height:1.7}
 .back-pearls li{padding-left:16px;position:relative;margin-bottom:4px}
 .back-pearls li::before{content:'';position:absolute;left:0;top:9px;width:6px;height:6px;
   border-radius:50%;background:var(--accent-brass);opacity:0.5}
@@ -211,6 +211,11 @@ h4{font-size:0.95rem;font-weight:600}
 .citation-tag{font-size:0.75rem;padding:3px 10px;background:rgba(88,166,255,0.08);color:var(--accent-blue);
   border:1px solid rgba(88,166,255,0.2);border-radius:var(--radius-sm);cursor:pointer;transition:all 0.15s}
 .citation-tag:hover{background:rgba(88,166,255,0.15);border-color:var(--accent-blue)}
+.source-citations{margin-top:32px;padding-top:24px;border-top:1px solid var(--border-subtle)}
+.source-citations-title{font-size:0.875rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;
+  color:var(--text-muted);margin-bottom:12px}
+.source-citation-tags{display:flex;flex-wrap:wrap;gap:8px}
+.source-citation-tags .citation-tag{font-size:0.8125rem;padding:6px 14px;line-height:1.4}
 .back-grade{display:inline-block;font-size:0.6875rem;padding:2px 10px;border-radius:10px;
   background:var(--border-subtle);color:var(--text-secondary);margin-top:8px}
 .not-recommended{border-left:3px solid var(--accent-red) !important}
@@ -324,7 +329,7 @@ h4{font-size:0.95rem;font-weight:600}
 
 /* === PROGRESS VIEW === */
 .progress-view{max-width:900px;margin:0 auto}
-.progress-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:20px}
+.progress-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;margin-top:20px}
 .progress-domain{padding:16px;background:var(--bg-surface);border:1px solid var(--border-color);border-radius:var(--radius-md)}
 .progress-domain .pd-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
 .progress-domain .pd-name{font-weight:600;font-size:0.8125rem}
@@ -384,6 +389,7 @@ h4{font-size:0.95rem;font-weight:600}
 .stagger>*:nth-child(15){animation-delay:0.75s}
 
 /* === RESPONSIVE === */
+/* === TABLET (<=1024px): sidebar collapses === */
 @media(max-width:1024px){
   #sidebar{transform:translateX(-100%)}
   #sidebar.open{transform:translateX(0)}
@@ -392,14 +398,122 @@ h4{font-size:0.95rem;font-weight:600}
   .mobile-only{display:flex}
   .sidebar-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.5);z-index:99;display:none}
   .sidebar-overlay.visible{display:block}
+  .card-container{max-width:100%}
+  .hub-grid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+  .hub-tile{padding:24px}
+  .topic-index,.tutor-index{max-width:100%}
+  .topic-reader{max-width:100%}
+  .tutorial-view{max-width:100%}
+  .quiz-view{max-width:100%}
+  .splash-inner{max-width:90%;width:95%}
 }
+/* === SMALL TABLET / LARGE PHONE (<=768px) === */
+@media(max-width:768px){
+  html{font-size:17px}
+  #view-container{padding:18px}
+  .card-face{padding:28px 24px}
+  .card-inner{min-height:400px}
+  .card-front .card-question{font-size:1.3rem}
+  .card-front .card-stem{font-size:1rem}
+  .card-back .back-answer{font-size:1.15rem}
+  .card-back .back-explanation{font-size:0.9375rem}
+  .filter-pill{padding:5px 12px;font-size:0.8125rem}
+  .hub-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+  .hub-tile{padding:20px}
+  .hub-tile-name{font-size:1.1rem}
+  .hub-tile-icon{width:40px;height:40px}
+  .hub-stats{gap:12px}
+  .hub-stats>div{min-width:70px}
+  .domain-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+  .domain-card{padding:16px 18px}
+  .topic-grid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+  .tutor-grid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+  .topic-reader-header h1{font-size:1.4rem}
+  .step-card{padding:20px 22px}
+  .splash-title{font-size:2.6rem}
+  .splash-author{font-size:1.05rem}
+  .splash-tagline{font-size:1.1rem}
+  .splash-enter-btn{padding:14px 40px;font-size:1.1rem}
+  .splash-tour-link{font-size:1rem;padding:8px 24px}
+  .action-btn{width:40px;height:40px}
+  .rating-btn{width:34px;height:34px;font-size:0.75rem}
+}
+/* === PHONE (<=640px) === */
 @media(max-width:640px){
-  #view-container{padding:16px}
-  .card-face{padding:24px}
-  .quiz-card{padding:20px 24px}
-  .domain-grid{grid-template-columns:1fr 1fr}
-  .dash-stats{gap:10px}
-  .stat-card{min-width:0;padding:12px 14px}
+  html{font-size:16px}
+  #view-container{padding:14px}
+  #topbar{padding:0 14px;height:52px}
+  .topbar-center{max-width:100%}
+  #search-input{font-size:0.875rem;padding:8px 12px}
+  .card-face{padding:22px 18px}
+  .card-inner{min-height:340px}
+  .card-front .card-question{font-size:1.15rem}
+  .card-front .card-stem{font-size:0.9375rem}
+  .card-front .card-domain-tag{font-size:0.75rem}
+  .card-back .back-answer{font-size:1.05rem}
+  .card-back .back-explanation{font-size:0.875rem}
+  .filter-pill{padding:4px 10px;font-size:0.75rem}
+  .card-filters{gap:6px;margin-bottom:16px}
+  .quiz-card{padding:20px 18px}
+  .quiz-question{font-size:1.05rem}
+  .domain-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .domain-card{padding:14px 16px}
+  .domain-card .dc-name{font-size:0.85rem}
+  .domain-card .dc-icon{width:28px;height:28px}
+  .hub-grid{grid-template-columns:1fr;gap:12px}
+  .hub-tile{padding:18px;min-height:auto}
+  .hub-tile-icon{width:36px;height:36px;margin-bottom:10px}
+  .hub-tile-name{font-size:1rem}
+  .hub-tile-desc{font-size:0.8125rem}
+  .hub-stats{gap:8px}
+  .hub-stats>div .mono{font-size:1.1rem}
+  .hub-stats>div .small{font-size:0.65rem}
+  .dash-stats{gap:8px}
+  .stat-card{min-width:0;padding:10px 12px}
+  .stat-card .stat-value{font-size:1.2rem}
+  .topic-grid{grid-template-columns:1fr}
+  .tutor-grid{grid-template-columns:1fr}
+  .topic-reader-header h1{font-size:1.25rem}
+  .topic-reader-header .tr-subtitle{font-size:0.9rem}
+  .ts-content{font-size:0.9375rem}
+  .step-card{padding:18px 16px}
+  .step-card h3{font-size:1rem}
+  .step-card .step-content{font-size:0.875rem}
+  .step-progress{gap:2px;flex-wrap:wrap}
+  .step-dot{width:28px;height:28px;font-size:0.7rem}
+  .step-connector{width:16px}
+  .splash-inner{width:96%;padding:32px 0}
+  .splash-sigil{width:72px;height:72px}
+  .splash-title{font-size:2rem}
+  .splash-author{font-size:0.95rem}
+  .splash-inspired{font-size:0.85rem}
+  .splash-tagline{font-size:0.95rem}
+  .splash-legal-wrap{padding:18px 16px}
+  .splash-legal-wrap h3{font-size:0.9rem}
+  .splash-legal-wrap p{font-size:0.85rem}
+  .splash-enter-btn{padding:12px 32px;font-size:1rem}
+  .splash-tour-link{font-size:0.9rem;padding:8px 20px}
+  .splash-actions{gap:12px}
+  .source-citation-tags .citation-tag{font-size:0.75rem;padding:4px 10px}
+  .source-citations-title{font-size:0.8rem}
+  .board-cold,.board-trap{padding:16px}
+  .cross-links{gap:6px}
+  .cross-link{font-size:0.75rem;padding:4px 8px}
+  .action-btn{width:38px;height:38px;font-size:1rem}
+  .action-btn.primary{padding:0 14px;font-size:0.75rem}
+  .rating-btn{width:32px;height:32px;font-size:0.7rem}
+  .rating-label{font-size:0.5625rem}
+  #action-bar{height:64px}
+  .topic-nav{flex-direction:column;gap:8px}
+  .topic-nav .btn{font-size:0.8125rem}
+}
+/* === VERY SMALL PHONE (<=400px) === */
+@media(max-width:400px){
+  html{font-size:15px}
+  .domain-grid{grid-template-columns:1fr}
+  .splash-title{font-size:1.7rem}
+  .card-face{padding:18px 14px}
+  .hub-stats{flex-direction:column;align-items:center}
 }
 
 /* === PRINT === */
@@ -414,14 +528,14 @@ h4{font-size:0.95rem;font-weight:600}
 }
 
 /* === DETAILED STUDY (TOPIC READER) === */
-.topic-index{max-width:900px;margin:0 auto}
-.topic-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin-top:16px}
-.topic-card{padding:18px;background:var(--bg-surface);border:1px solid var(--border-color);border-radius:var(--radius-md);cursor:pointer;transition:all 0.2s}
+.topic-index{max-width:1200px;margin:0 auto}
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;margin-top:16px}
+.topic-card{padding:22px;background:var(--bg-surface);border:1px solid var(--border-color);border-radius:var(--radius-md);cursor:pointer;transition:all 0.2s}
 .topic-card:hover{border-color:var(--accent-brass);transform:translateY(-2px);box-shadow:var(--shadow-glow)}
 .topic-card .tc-domain{font-size:0.6875rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:6px}
-.topic-card .tc-title{font-family:var(--font-display);font-weight:700;font-size:0.95rem;margin-bottom:4px}
-.topic-card .tc-subtitle{font-size:0.8rem;color:var(--text-secondary);margin-bottom:8px}
-.topic-card .tc-meta{display:flex;gap:12px;font-size:0.75rem;color:var(--text-muted)}
+.topic-card .tc-title{font-family:var(--font-display);font-weight:700;font-size:1.05rem;margin-bottom:6px}
+.topic-card .tc-subtitle{font-size:0.875rem;color:var(--text-secondary);margin-bottom:10px}
+.topic-card .tc-meta{display:flex;gap:12px;font-size:0.85rem;color:var(--text-muted)}
 
 .topic-reader{max-width:800px;margin:0 auto;padding-bottom:60px}
 .topic-reader-header{margin-bottom:32px;padding-bottom:20px;border-bottom:1px solid var(--border-subtle)}
@@ -460,13 +574,13 @@ h4{font-size:0.95rem;font-weight:600}
 .topic-nav .btn{font-size:0.8125rem}
 
 /* === TUTOR MODE === */
-.tutor-index{max-width:900px;margin:0 auto}
-.tutor-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-top:16px}
-.tutor-card{padding:18px;background:var(--bg-surface);border:1px solid var(--border-color);border-radius:var(--radius-md);cursor:pointer;transition:all 0.2s}
-.tutor-card:hover{border-color:var(--accent-blue);transform:translateY(-2px)}
-.tutor-card .tutc-title{font-family:var(--font-display);font-weight:700;font-size:0.95rem;margin-bottom:6px}
+.tutor-index{max-width:1200px;margin:0 auto}
+.tutor-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:18px;margin-top:16px}
+.tutor-card{padding:22px;background:var(--bg-surface);border:1px solid var(--border-color);border-radius:var(--radius-md);cursor:pointer;transition:all 0.2s}
+.tutor-card:hover{border-color:var(--accent-blue);transform:translateY(-2px);box-shadow:0 0 20px rgba(88,166,255,0.15)}
+.tutor-card .tutc-title{font-family:var(--font-display);font-weight:700;font-size:1.05rem;margin-bottom:6px}
 .tutor-card .tutc-domain{font-size:0.6875rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:6px}
-.tutor-card .tutc-meta{font-size:0.75rem;color:var(--text-muted)}
+.tutor-card .tutc-meta{font-size:0.85rem;color:var(--text-muted)}
 .tutor-card .tutc-steps{font-family:var(--font-mono);font-size:0.75rem}
 
 .tutorial-view{max-width:720px;margin:0 auto;padding-bottom:60px}
@@ -517,9 +631,138 @@ h4{font-size:0.95rem;font-weight:600}
 .card-mechanism{padding:10px 14px;background:rgba(57,210,192,0.04);border-left:2px solid var(--accent-teal);border-radius:0 var(--radius-sm) var(--radius-sm) 0;margin:10px 0;font-size:0.8rem;line-height:1.5}
 .card-mechanism::before{content:'MECHANISM';display:block;font-size:0.625rem;font-weight:700;letter-spacing:0.06em;color:var(--accent-teal);margin-bottom:4px}
 .citation-seminal{background:rgba(212,165,116,0.1);color:var(--accent-brass);border-color:rgba(212,165,116,0.3)}
+
+/* === SPLASH OVERLAY === */
+#splash-overlay{position:fixed;inset:0;z-index:20000;display:flex;align-items:center;justify-content:center;
+  background:var(--bg-deep);transition:opacity 0.5s ease;overflow-y:auto}
+#splash-overlay.dismissed{opacity:0;pointer-events:none}
+.splash-inner{max-width:800px;width:92%;padding:48px 0;text-align:center}
+.splash-sigil{width:100px;height:100px;margin:0 auto 28px;position:relative}
+.splash-sigil svg{width:100%;height:100%}
+.splash-title{font-family:var(--font-display);font-size:3.4rem;font-weight:800;letter-spacing:-0.03em;
+  color:var(--accent-brass);line-height:1.1;margin-bottom:8px;
+  text-shadow:0 0 40px var(--accent-brass-glow)}
+.splash-author{font-family:var(--font-body);font-size:1.2rem;color:var(--text-secondary);margin-bottom:4px}
+.splash-inspired{font-family:var(--font-body);font-size:1rem;color:var(--text-muted);font-style:italic;margin-bottom:24px}
+.splash-tagline{font-family:var(--font-display);font-size:1.25rem;font-style:italic;color:var(--text-secondary);
+  margin-bottom:40px;line-height:1.5;opacity:0.8;max-width:480px;margin-left:auto;margin-right:auto}
+.splash-divider{width:60px;height:1px;background:var(--accent-brass);margin:0 auto 32px;opacity:0.4}
+.splash-legal-wrap{text-align:left;margin-bottom:36px;padding:24px 28px;background:var(--bg-surface);
+  border:1px solid var(--border-color);border-radius:var(--radius-lg)}
+.splash-legal-wrap h3{font-family:var(--font-display);font-size:1rem;font-weight:700;letter-spacing:0.04em;
+  text-transform:uppercase;color:var(--accent-brass);margin-bottom:10px}
+.splash-legal-wrap p{font-size:0.95rem;line-height:1.7;color:var(--text-secondary);margin-bottom:16px}
+.splash-legal-wrap p:last-child{margin-bottom:0}
+.splash-actions{display:flex;flex-direction:column;align-items:center;gap:16px}
+.splash-enter-btn{padding:16px 56px;font-family:var(--font-display);font-size:1.25rem;font-weight:700;
+  color:var(--bg-deep);background:var(--accent-brass);border-radius:var(--radius-xl);
+  transition:all 0.25s ease;letter-spacing:0.01em;
+  box-shadow:0 0 30px var(--accent-brass-glow),0 4px 12px rgba(0,0,0,0.3)}
+.splash-enter-btn:hover{transform:translateY(-2px) scale(1.02);
+  box-shadow:0 0 50px var(--accent-brass-glow),0 8px 24px rgba(0,0,0,0.4)}
+.splash-tour-link{font-size:1.1rem;color:var(--accent-blue);transition:all 0.2s;
+  padding:10px 32px;border:2px solid var(--accent-blue);border-radius:var(--radius-md);font-weight:600;display:inline-block}
+.splash-tour-link:hover{color:var(--accent-brass);border-color:var(--accent-brass);background:var(--accent-brass-dim);text-decoration:none}
+.splash-theme-toggle{position:fixed;top:20px;right:20px;z-index:20001;width:42px;height:42px;
+  border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.2rem;
+  background:var(--bg-surface);border:1px solid var(--border-color);color:var(--text-secondary);
+  cursor:pointer;transition:all 0.2s ease}
+.splash-theme-toggle:hover{border-color:var(--accent-brass);color:var(--accent-brass);
+  box-shadow:0 0 12px var(--accent-brass-glow)}
+
+/* === STUDY HUB === */
+.study-hub{max-width:1200px;margin:0 auto}
+.hub-header{text-align:center;margin-bottom:36px}
+.hub-header h2{font-size:1.8rem;color:var(--accent-brass);margin-bottom:6px}
+.hub-header p{font-size:0.95rem;color:var(--text-secondary)}
+.hub-stats{display:flex;justify-content:center;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+.hub-stat{display:flex;align-items:baseline;gap:6px;font-size:0.875rem;color:var(--text-secondary)}
+.hub-stat .hs-val{font-family:var(--font-mono);font-size:1.15rem;font-weight:700;color:var(--accent-brass)}
+.hub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px;margin-bottom:40px}
+.hub-tile{padding:32px;background:var(--bg-surface);border:1px solid var(--border-color);border-radius:var(--radius-lg);
+  cursor:pointer;transition:all 0.25s ease;position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:200px}
+.hub-tile::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;transition:height 0.3s ease;background:var(--tile-accent,var(--accent-brass))}
+.hub-tile:hover{border-color:var(--accent-brass);transform:translateY(-3px);
+  box-shadow:0 12px 32px rgba(0,0,0,0.2),var(--shadow-glow)}
+.hub-tile:hover::before{height:4px}
+.hub-tile-icon{width:48px;height:48px;margin-bottom:16px;color:var(--accent-brass);opacity:0.85}
+.hub-tile-icon svg{width:100%;height:100%}
+.hub-tile-name{font-family:var(--font-display);font-size:1.25rem;font-weight:700;margin-bottom:6px;color:var(--text-primary)}
+.hub-tile-badge{font-family:var(--font-mono);font-size:0.8rem;font-weight:700;padding:3px 12px;
+  border-radius:12px;background:var(--accent-brass-dim);color:var(--accent-brass);display:inline-block;margin-bottom:10px}
+.hub-tile-desc{font-size:0.875rem;line-height:1.65;color:var(--text-secondary);flex:1}
+.hub-domains-label{font-family:var(--font-display);font-size:1.1rem;margin-bottom:16px;
+  padding-bottom:8px;border-bottom:1px solid var(--border-subtle);color:var(--text-primary)}
+
+/* === GUIDE VIEW === */
+.guide-view{max-width:800px;margin:0 auto;padding-bottom:60px}
+.guide-header{text-align:center;margin-bottom:40px}
+.guide-header h1{font-size:1.8rem;color:var(--accent-brass);margin-bottom:8px}
+.guide-header p{font-size:0.95rem;color:var(--text-secondary)}
+.guide-step{padding:24px 28px;background:var(--bg-surface);border:1px solid var(--border-color);border-radius:var(--radius-lg);
+  margin-bottom:20px;transition:border-color 0.2s}
+.guide-step:hover{border-color:var(--accent-brass)}
+.guide-step-num{font-family:var(--font-mono);font-size:0.75rem;font-weight:700;color:var(--accent-brass);margin-bottom:6px}
+.guide-step h3{font-size:1.1rem;margin-bottom:8px}
+.guide-step p{font-size:0.875rem;line-height:1.7;color:var(--text-secondary);margin-bottom:12px}
+.guide-step .guide-try{font-size:0.8125rem;font-weight:600;color:var(--accent-blue);cursor:pointer;transition:color 0.15s}
+.guide-step .guide-try:hover{color:var(--accent-brass)}
+.guide-shortcuts{margin-top:32px}
+.guide-shortcuts h3{margin-bottom:16px}
+.guide-shortcut-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.guide-shortcut{display:flex;align-items:center;gap:12px;padding:10px 14px;background:var(--bg-elevated);border-radius:var(--radius-sm)}
+.guide-shortcut kbd{font-family:var(--font-mono);font-size:0.75rem;padding:3px 8px;background:var(--bg-surface);
+  border:1px solid var(--border-color);border-radius:4px;min-width:32px;text-align:center}
+.guide-shortcut span{font-size:0.8125rem;color:var(--text-secondary)}
+
+/* === GAME OVERLAY === */
+#game-overlay{position:fixed;inset:0;z-index:18000;background:#050510;display:none;align-items:center;justify-content:center}
+#game-overlay.active{display:flex}
+#game-canvas{display:block;image-rendering:pixelated}
 </style>
 </head>
 <body>
+<!-- SPLASH TITLE PAGE -->
+<div id="splash-overlay">
+  <button class="splash-theme-toggle" onclick="toggleTheme()" title="Toggle light/dark mode">
+    <span class="theme-icon-dark">&#9788;</span>
+    <span class="theme-icon-light">&#9790;</span>
+  </button>
+  <div class="splash-inner">
+    <div class="splash-sigil">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="36" stroke="currentColor" stroke-width="1.5" opacity="0.3" style="color:var(--accent-brass)"/>
+        <circle cx="40" cy="40" r="24" stroke="currentColor" stroke-width="1" opacity="0.2" style="color:var(--accent-brass)"/>
+        <circle cx="40" cy="40" r="8" fill="currentColor" opacity="0.6" style="color:var(--accent-brass)"/>
+        <line x1="40" y1="4" x2="40" y2="16" stroke="currentColor" stroke-width="1" opacity="0.25" style="color:var(--accent-brass)"/>
+        <line x1="40" y1="64" x2="40" y2="76" stroke="currentColor" stroke-width="1" opacity="0.25" style="color:var(--accent-brass)"/>
+        <line x1="4" y1="40" x2="16" y2="40" stroke="currentColor" stroke-width="1" opacity="0.25" style="color:var(--accent-brass)"/>
+        <line x1="64" y1="40" x2="76" y2="40" stroke="currentColor" stroke-width="1" opacity="0.25" style="color:var(--accent-brass)"/>
+      </svg>
+    </div>
+    <div class="splash-title">Stim Room<br>for the Boards</div>
+    <div class="splash-author">Aleks S &amp; the Agentic Swarm</div>
+    <div class="splash-inspired">Inspired by a request from Liz R.</div>
+    <div class="splash-tagline">&ldquo;remember to bring your towel when hitchhiking through the universe of REI boards&rdquo;</div>
+    <div class="splash-version" id="splash-version" style="font-family:'Space Mono',monospace;font-size:0.75rem;opacity:0.5;margin-top:8px;letter-spacing:0.05em"></div>
+    <div class="splash-divider"></div>
+    <div class="splash-legal-wrap">
+      <h3>Use Notice</h3>
+      <p>This resource contains independently authored study notes, questions, and explanatory materials prepared for personal educational use. It is distributed without charge for personal study and teaching review only. It may not be sold, relicensed, republished, or redistributed as a standalone study product.</p>
+      <h3>Source Materials</h3>
+      <p>This guide cites and links to original source materials for reference. All rights in cited source materials remain with their respective owners. Users should consult the original publications for authoritative wording, context, and updates.</p>
+      <h3>Disclaimer</h3>
+      <p>This is an educational study tool only. It is <strong>not medical advice</strong> and must not be used for clinical decision-making or patient care. The authors and contributors disclaim all responsibility and liability for how this material is used.</p>
+      <p>This resource is an independent study aid and is not affiliated with, endorsed by, or sponsored by ABOG, ACGME, ASRM, the American Medical Association, Elsevier, Fertility and Sterility, or any referenced journal, author, or institution.</p>
+      <p>This resource is provided <strong>&ldquo;as is&rdquo;</strong> without warranty of any kind, express or implied. There is no obligation of support, accuracy guarantee, or fitness for any particular purpose. Use at your own risk.</p>
+    </div>
+    <div class="splash-actions">
+      <button class="splash-enter-btn" onclick="dismissSplash()">Enter the Stim Room</button>
+      <a class="splash-tour-link" href="#/guide" onclick="dismissSplash()">Take the Tour &rarr;</a>
+    </div>
+  </div>
+</div>
+
 <div class="noise-layer"></div>
 <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
@@ -563,10 +806,15 @@ h4{font-size:0.95rem;font-weight:600}
   </div>
 </div>
 
+<!-- EASTER EGG GAME -->
+<div id="game-overlay">
+  <canvas id="game-canvas"></canvas>
+</div>
+
 <script>
 /* ================================================================
    THE STIM ROOM — REI Board Study Guide
-   Single-file app: all data pre-embedded from verified sources.
+   Single-file app: independently authored study notes with cited sources.
    No external user input is rendered. esc() sanitizes all content.
    ================================================================ */
 
@@ -577,6 +825,9 @@ const DEFINITIONS = /*DEFINITIONS_DATA*/[];
 const CITATIONS = /*CITATIONS_DATA*/[];
 const TOPICS = /*TOPICS_DATA*/[];
 const TUTORIALS = /*TUTORIALS_DATA*/[];
+const SEMINAL_CITATIONS = /*SEMINAL_DATA*/[];
+
+const APP_VERSION = 'v0.81-beta';
 
 // ======================== DOMAIN METADATA ========================
 const DOMAINS=[
@@ -643,18 +894,22 @@ function route(){
   const vc=$('view-container'),ab=$('action-bar');
   ab.classList.add('hidden');
   switch(S.view){
-    case'dashboard':renderDashboard(vc);break;
+    case'dashboard':renderStudyHub(vc);break;
+    case'stats':renderDashboard(vc);break;
+    case'guide':renderGuide(vc);break;
     case'flashcards':renderFlashcards(vc,S.domain);ab.classList.remove('hidden');renderActionBar(ab);break;
     case'quiz':renderQuiz(vc,S.domain);break;
     case'drill':renderDrill(vc);break;
     case'reference':renderReference(vc);break;
     case'glossary':renderGlossary(vc);break;
     case'citations':renderCitations(vc,S.domain);break;
+    case'seminal':renderSeminalIndex(vc,S.domain);break;
     case'progress':renderProgress(vc);break;
+    case'frenzy':if(window._launchGame)window._launchGame();break;
     case'topics':renderTopicIndex(vc,S.domain);break;
     case'topic':S.topicId=p[1];renderTopicDetail(vc,S.topicId);break;
-    case'tutor':if(p[1]){S.tutorialId=p[1];renderTutorial(vc,S.tutorialId);}else{renderTutorIndex(vc);}break;
-    default:renderDashboard(vc);
+    case'tutor':if(p[1]){if(S.tutorialId!==p[1])S.tutorialStep=0;S.tutorialId=p[1];renderTutorial(vc,S.tutorialId);}else{renderTutorIndex(vc);}break;
+    default:renderStudyHub(vc);
   }
 }
 window.addEventListener('hashchange',route);
@@ -667,7 +922,7 @@ function buildSidebar(){
   el.textContent='';
   const sections=[
     {label:'Study Modes',items:[
-      {view:'dashboard',icon:'<rect x="3" y="3" width="6" height="6" rx="1"/><rect x="11" y="3" width="6" height="6" rx="1"/><rect x="3" y="11" width="6" height="6" rx="1"/><rect x="11" y="11" width="6" height="6" rx="1"/>',name:'Dashboard',href:'#/'},
+      {view:'dashboard',icon:'<rect x="3" y="3" width="6" height="6" rx="1"/><rect x="11" y="3" width="6" height="6" rx="1"/><rect x="3" y="11" width="6" height="6" rx="1"/><rect x="11" y="11" width="6" height="6" rx="1"/>',name:'Study Hub',href:'#/'},
       {view:'flashcards',icon:'<rect x="3" y="4" width="14" height="12" rx="2"/><path d="M7 9h6M7 12h4" stroke-linecap="round"/>',name:'Flashcards',badge:st.due>0?st.due+' due':'',href:'#/flashcards'},
       {view:'quiz',icon:'<circle cx="10" cy="10" r="7"/><path d="M8 8a2 2 0 113 2c0 1-1 1-1 2M10 14v1" stroke-linecap="round"/>',name:'Quiz Mode',href:'#/quiz'},
       {view:'drill',icon:'<path d="M10 3v14M6 7l4-4 4 4M6 13l4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/>',name:'Speed Drill',href:'#/drill'},
@@ -680,6 +935,7 @@ function buildSidebar(){
       {view:'reference',icon:'<rect x="4" y="4" width="12" height="12" rx="1"/><path d="M8 8h4M8 11h4" stroke-linecap="round"/>',name:'Key Numbers',href:'#/reference'},
       {view:'glossary',icon:'<path d="M4 2h9l3 3v13H4V2z"/><path d="M9 8h4M9 11h2" stroke-linecap="round"/>',name:'Glossary',href:'#/glossary'},
       {view:'citations',icon:'<path d="M4 5h12M4 9h8M4 13h10" stroke-linecap="round"/>',name:'Citations',href:'#/citations'},
+      {view:'seminal',icon:'<path d="M10 2v16M5 6l5-4 5 4M3 10h14" stroke-linecap="round" stroke-linejoin="round"/>',name:'Seminal Papers',badge:SEMINAL_CITATIONS.length?String(SEMINAL_CITATIONS.length):'',href:'#/seminal'},
       {view:'progress',icon:'<path d="M4 16V8M8 16V5M12 16V10M16 16V3" stroke-linecap="round" stroke-width="1.5"/>',name:'Progress',href:'#/progress'}
     ]}
   ];
@@ -707,7 +963,7 @@ function updateSidebar(){document.querySelectorAll('.nav-item').forEach(el=>{el.
   if(v===S.view&&d===S.domain)el.classList.add('active');
   else if(v===S.view&&!d&&!S.domain&&v!=='flashcards')el.classList.add('active');});}
 function updateBreadcrumb(){const bc=$('breadcrumb');
-  const vn={dashboard:'Dashboard',flashcards:'Flashcards',quiz:'Quiz',drill:'Speed Drill',reference:'Key Numbers',glossary:'Glossary',citations:'Citations',progress:'Progress',topics:'Detailed Study',topic:'Topic',tutor:'Tutor Mode'};
+  const vn={dashboard:'Study Hub',stats:'Stats',guide:'Guide',flashcards:'Flashcards',quiz:'Quiz',drill:'Speed Drill',reference:'Key Numbers',glossary:'Glossary',citations:'Citations',seminal:'Seminal Papers',progress:'Progress',topics:'Detailed Study',topic:'Topic',tutor:'Tutor Mode'};
   bc.textContent='';const span=document.createElement('span');span.className='bc-current';span.textContent=vn[S.view]||'Dashboard';bc.appendChild(span);
   if(S.domain){const d=DOMAINS.find(x=>x.id===S.domain);if(d){const sep=document.createElement('span');sep.className='bc-sep';sep.textContent='/';bc.appendChild(sep);
     const ds=document.createElement('span');ds.className='bc-current';ds.style.color=d.color;ds.textContent=d.short;bc.appendChild(ds);}}}
@@ -740,8 +996,10 @@ function doSearch(q){const res=[];
   res.slice(0,12).forEach(r=>{const div=document.createElement('div');div.className='search-result';
     div.addEventListener('click',()=>{searchResults.classList.remove('open');searchInput.value='';
       if(r.type==='Card'){nav('#/flashcards/'+(r.domain||''));setTimeout(()=>goToCard(r.id),100);}
-      else if(r.type==='Number')nav('#/reference');else if(r.type==='Topic')nav('#/topic/'+r.id);
-      else if(r.type==='Tutorial')nav('#/tutor/'+r.id);else nav('#/glossary');});
+      else if(r.type==='Number'){nav('#/reference');setTimeout(()=>{var si=$('ref-search');if(si){si.value=r.title;si.dispatchEvent(new Event('input'));}},100);}
+      else if(r.type==='Topic')nav('#/topic/'+r.id);
+      else if(r.type==='Tutorial')nav('#/tutor/'+r.id);
+      else{nav('#/glossary');setTimeout(()=>{var si=$('glos-search');if(si){si.value=r.title;si.dispatchEvent(new Event('input'));}},100);}});
     const t=document.createElement('div');t.className='sr-type';t.textContent=r.type;div.appendChild(t);
     const ti=document.createElement('div');ti.className='sr-title';ti.textContent=r.title;div.appendChild(ti);
     const ct=document.createElement('div');ct.className='sr-context';ct.textContent=r.ctx;div.appendChild(ct);
@@ -760,7 +1018,7 @@ function renderDashboard(el){
   el.textContent='';
   const d=h('div','dashboard fade-in');
   // Header
-  const hdr=h('div','dash-header');hdr.appendChild(h('h2','','ASRM Board Review'));
+  const hdr=h('div','dash-header');hdr.appendChild(h('h2','','REI Board Review'));
   hdr.appendChild(h('p','','ABOG REI Subspecialty Oral & Certifying Exam Preparation'));d.appendChild(hdr);
   // Stats
   const stats=h('div','dash-stats stagger');
@@ -861,6 +1119,16 @@ function buildCardInner(card){
     if(Array.isArray(card.back.edgeCases)){card.back.edgeCases.forEach(ec=>{const p=document.createElement('p');p.textContent=ec;edge.appendChild(p);});}
     else{edge.appendChild(document.createTextNode(card.back.edgeCases));}back.appendChild(edge);}
   if(card.back.grade)back.appendChild(h('div','back-grade',card.back.grade));
+  // Render cross-links (relatedCards and relatedNumbers)
+  var rcArr=card.back.relatedCards||[];var rnArr=card.back.relatedNumbers||[];
+  if(rcArr.length||rnArr.length){const cl=h('div','cross-links');
+    rcArr.slice(0,6).forEach(function(rid){var rc=CARDS.find(function(c){return c.id===rid;});if(!rc)return;
+      var link=h('span','cross-link cross-link-card',rc.front.question.slice(0,35)+'...');
+      link.addEventListener('click',function(e){e.stopPropagation();nav('#/flashcards/'+rc.domain);setTimeout(function(){goToCard(rid);},100);});cl.appendChild(link);});
+    rnArr.slice(0,4).forEach(function(kid){var kn=KEY_NUMBERS.find(function(k){return k.id===kid;});if(!kn)return;
+      var link=h('span','cross-link cross-link-number',kn.parameter.slice(0,25)+(kn.value?' = '+kn.value:''));
+      link.addEventListener('click',function(e){e.stopPropagation();nav('#/reference');setTimeout(function(){var si=$('ref-search');if(si){si.value=kid;si.dispatchEvent(new Event('input'));}},100);});cl.appendChild(link);});
+    back.appendChild(cl);}
   inner.appendChild(back);return inner;}
 
 function flipCard(){S.flipped=!S.flipped;const ci=$('card-inner');if(ci)ci.classList.toggle('flipped',S.flipped);}
@@ -871,9 +1139,52 @@ function renderCurrentCard(cards){const card=cards[S.cardIndex];if(!card)return;
   container.textContent='';container.appendChild(buildCardInner(card));
   const counter=$('card-counter');if(counter)counter.textContent=(S.cardIndex+1)+' / '+cards.length;}
 function rateCard(q){const cards=getFilteredCards(S.domain);const card=cards[S.cardIndex];
-  if(!card)return;SM2.grade(card.id,q);SM2.recordStudy();nextCard();}
-function goToCard(id){const cards=getFilteredCards(S.domain);const idx=cards.findIndex(c=>c.id===id);
+  if(!card)return;SM2.grade(card.id,q);SM2.recordStudy();checkMilestone(card.domain);nextCard();}
+function goToCard(id){var cards=getFilteredCards(S.domain);var idx=cards.findIndex(c=>c.id===id);
+  if(idx<0){S.cardFilter={mode:'all',type:''};cards=getFilteredCards(S.domain);idx=cards.findIndex(c=>c.id===id);}
   if(idx>=0){S.cardIndex=idx;S.flipped=false;renderCurrentCard(cards);}}
+
+// ======================== MILESTONE CELEBRATION ========================
+function checkMilestone(domain){
+  var key='stimroom_milestones';var done={};
+  try{done=JSON.parse(localStorage.getItem(key))||{};}catch(e){}
+  // Check domain mastery (all cards in this domain mastered)
+  if(domain&&!done['dom_'+domain]){
+    var ds=SM2.getStats(domain);
+    if(ds.total>0&&ds.mastered===ds.total){
+      done['dom_'+domain]=Date.now();localStorage.setItem(key,JSON.stringify(done));
+      var dm=DOMAINS.find(function(d){return d.id===domain;});
+      showMilestoneModal('Domain Mastered!','You\'ve mastered all '+ds.total+' cards in '+(dm?dm.short:'Domain '+domain)+'!');
+      return;
+    }
+  }
+  // Check overall milestones: 25%, 50%, 75%, 100%
+  var ov=SM2.getStats();if(ov.total===0)return;
+  var pct=Math.round(ov.mastered/ov.total*100);
+  [25,50,75,100].forEach(function(t){
+    if(pct>=t&&!done['pct_'+t]){
+      done['pct_'+t]=Date.now();localStorage.setItem(key,JSON.stringify(done));
+      var msgs={25:'Quarter of the way there!',50:'Halfway to mastery!',75:'Three quarters mastered!',100:'Total mastery achieved!'};
+      showMilestoneModal(pct+'% Mastered',msgs[t]+' ('+ov.mastered+'/'+ov.total+' cards)');
+    }
+  });
+}
+function showMilestoneModal(title,msg){
+  var ov=document.createElement('div');ov.style.cssText='position:fixed;inset:0;z-index:15000;background:rgba(0,0,0,0.6);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center';
+  var box=document.createElement('div');box.style.cssText='background:var(--bg-surface);border:2px solid var(--accent-brass);border-radius:12px;padding:40px;max-width:420px;text-align:center;animation:fadeIn 0.4s ease';
+  var ic=document.createElement('div');ic.style.cssText='font-size:3rem;margin-bottom:12px';ic.textContent='\uD83C\uDFC6';box.appendChild(ic);
+  var tt=document.createElement('h2');tt.style.cssText='color:var(--accent-brass);font-family:var(--font-display);margin:0 0 8px';tt.textContent=title;box.appendChild(tt);
+  var p=document.createElement('p');p.style.cssText='color:var(--text-secondary);margin:0 0 24px;font-size:0.9375rem';p.textContent=msg;box.appendChild(p);
+  var btns=document.createElement('div');btns.style.cssText='display:flex;gap:12px;justify-content:center';
+  var play=document.createElement('button');play.style.cssText='padding:10px 24px;border-radius:6px;border:1px solid var(--accent-brass);background:var(--accent-brass);color:#0d1117;font-weight:600;cursor:pointer;font-size:0.875rem';
+  play.textContent='\uD83C\uDFAE Play Fertilization Frenzy!';
+  play.addEventListener('click',function(){document.body.removeChild(ov);if(window._launchGame)window._launchGame();});
+  var skip=document.createElement('button');skip.style.cssText='padding:10px 24px;border-radius:6px;border:1px solid var(--border-color);background:transparent;color:var(--text-secondary);cursor:pointer;font-size:0.875rem';
+  skip.textContent='Keep Studying';skip.addEventListener('click',function(){document.body.removeChild(ov);});
+  btns.appendChild(play);btns.appendChild(skip);box.appendChild(btns);
+  ov.appendChild(box);ov.addEventListener('click',function(e){if(e.target===ov)document.body.removeChild(ov);});
+  document.body.appendChild(ov);
+}
 
 // ======================== ACTION BAR ========================
 function renderActionBar(el){el.textContent='';const inner=h('div','action-bar-inner');
@@ -944,7 +1255,7 @@ function renderQuizQuestion(el){const q=S.quiz.questions[S.quiz.current];const t
 
 function quizAnswer(idx){const q=S.quiz.questions[S.quiz.current];if(q.answered)return;
   q.answered=true;q.selected=idx;q.correct=idx===q.choices.ci;if(q.correct)S.quiz.score++;
-  SM2.grade(q.card.id,q.correct?4:1);SM2.recordStudy();renderQuizQuestion($('view-container'));}
+  SM2.grade(q.card.id,q.correct?4:1);SM2.recordStudy();checkMilestone(q.card.domain);renderQuizQuestion($('view-container'));}
 function quizNext(){S.quiz.current++;if(S.quiz.current>=S.quiz.questions.length){S.quiz.active=false;S.quiz.finished=true;}route();}
 
 function renderQuizResults(el){const q=S.quiz;const pct=Math.round(q.score/q.questions.length*100);
@@ -1076,7 +1387,8 @@ function buildCiteList(items){const list=$('citation-list');if(!list)return;list
     list.appendChild(card);});}
 
 function filterCites(){const q=($('cite-search')?.value||'').toLowerCase();
-  const items=q?CITATIONS.filter(c=>(c.id+' '+c.title+' '+(c.category||'')+' '+c.year).toLowerCase().includes(q)):CITATIONS;
+  var pool=CITATIONS;if(S.domain)pool=pool.filter(c=>c.domains&&c.domains.includes(S.domain));
+  const items=q?pool.filter(c=>(c.id+' '+c.title+' '+(c.category||'')+' '+c.year).toLowerCase().includes(q)):pool;
   buildCiteList(items);}
 
 function showCitationDetail(id){const c=CITATIONS.find(x=>x.id===id);if(!c){showCitation(id);return;}
@@ -1092,7 +1404,7 @@ function showCitationDetail(id){const c=CITATIONS.find(x=>x.id===id);if(!c){show
   if(c.url){const link=document.createElement('a');link.href=c.url;link.target='_blank';link.rel='noopener';
     link.className='small';link.textContent='View on ASRM website \u2197';
     const ld=h('div','');ld.style.marginTop='8px';ld.appendChild(link);modal.appendChild(ld);}
-  if(c.extractFile){const ef=h('div','small muted');ef.style.marginTop='4px';ef.textContent='Extract: '+c.extractFile;modal.appendChild(ef);}
+  /* extractFile removed from public display — internal tooling only */
   if(c.summary){const sum=h('div','');sum.style.cssText='font-size:0.875rem;line-height:1.65;margin:16px 0;padding:16px 0;border-top:1px solid var(--border-subtle)';
     sum.textContent=c.summary;modal.appendChild(sum);}
   if(related.length){modal.appendChild(h('div','small',''+related.length+' flashcard'+(related.length>1?'s':'')+' reference this document'));
@@ -1103,11 +1415,108 @@ function showCitationDetail(id){const c=CITATIONS.find(x=>x.id===id);if(!c){show
       modal.appendChild(row);});}
   showModal(modal);}
 
-function showCitation(id){const c=CITATIONS.find(x=>x.id===id);if(c){showCitationDetail(id);return;}
+function showCitation(id){
+  const c=CITATIONS.find(x=>x.id===id);if(c){showCitationDetail(id);return;}
+  // Try seminal citations
+  const s=SEMINAL_CITATIONS.find(x=>x.id===id);
+  if(s){showSeminalDetail(s);return;}
   const modal=h('div','');const close=h('button','modal-close','\u2715');close.addEventListener('click',closeModal);
   modal.appendChild(close);modal.appendChild(h('h3','',id));
-  modal.appendChild(h('p','muted small','Citation details not found in database. Check SEMINAL_PAPERS/manifest.md.'));
+  modal.appendChild(h('p','muted small','Citation reference — not yet indexed in the database.'));
   showModal(modal);}
+
+function showSeminalDetail(s){
+  const modal=h('div','');const close=h('button','modal-close','\u2715');close.addEventListener('click',closeModal);
+  modal.appendChild(close);
+  modal.appendChild(h('h3','',s.short||s.id));
+  if(s.title){modal.appendChild(h('p','',s.title));}
+  var meta=[];
+  if(s.year)meta.push(String(s.year));
+  if(s.journal)meta.push(s.journal);
+  if(meta.length){modal.appendChild(h('div','small muted',meta.join(' \u2022 ')));}
+  if(s.keyFinding){var kf=h('div','');kf.style.cssText='font-size:0.875rem;line-height:1.65;margin:12px 0;padding:12px;border-left:3px solid var(--accent-brass);background:rgba(212,165,116,0.06);border-radius:0 6px 6px 0';
+    kf.textContent=s.keyFinding;modal.appendChild(kf);}
+  if(s.pmid){var link=document.createElement('a');link.href='https://pubmed.ncbi.nlm.nih.gov/'+s.pmid+'/';
+    link.target='_blank';link.rel='noopener';link.className='small';link.textContent='View on PubMed (PMID: '+s.pmid+') \u2197';
+    var ld=h('div','');ld.style.marginTop='8px';ld.appendChild(link);modal.appendChild(ld);}
+  if(s.domains&&s.domains.length){var domDiv=h('div','');domDiv.style.cssText='margin-top:10px;display:flex;flex-wrap:wrap;gap:6px';
+    s.domains.forEach(function(did){var dm=DOMAINS.find(function(d){return d.id===did;});
+      if(dm){var tag=h('span','citation-tag','D'+String(did).padStart(2,'0')+' '+dm.short);tag.style.cssText='font-size:0.7rem;color:'+dm.color;domDiv.appendChild(tag);}});
+    modal.appendChild(domDiv);}
+  showModal(modal);}
+
+// ======================== SEMINAL PAPERS ========================
+function renderSeminalIndex(el,domain){
+  var items=SEMINAL_CITATIONS;
+  if(domain)items=items.filter(function(s){return s.domains&&s.domains.indexOf(domain)!==-1;});
+  el.textContent='';var v=h('div','citation-view fade-in');
+  v.appendChild(h('h2','','Seminal Papers'));
+  v.appendChild(h('p','muted','Landmark studies cited in ASRM guidelines. '+items.length+' papers'+(domain?' in this domain':'')+'.'));
+  // Domain filter
+  var filterRow=h('div','');filterRow.style.cssText='display:flex;gap:8px;flex-wrap:wrap;margin:16px 0';
+  var allBtn=h('button','btn'+(domain?'':' btn-primary'),'All ('+SEMINAL_CITATIONS.length+')');
+  allBtn.addEventListener('click',function(){nav('#/seminal');});filterRow.appendChild(allBtn);
+  DOMAINS.forEach(function(dm){
+    var cnt=SEMINAL_CITATIONS.filter(function(s){return s.domains&&s.domains.indexOf(dm.id)!==-1;}).length;
+    if(cnt===0)return;
+    var b=h('button','btn'+(domain===dm.id?' btn-primary':''),'D'+String(dm.id).padStart(2,'0')+' ('+cnt+')');
+    b.style.fontSize='0.75rem';
+    b.addEventListener('click',function(){nav('#/seminal/'+dm.id);});filterRow.appendChild(b);
+  });
+  v.appendChild(filterRow);
+  // Search
+  var search=document.createElement('input');search.type='text';search.placeholder='Search seminal papers...';
+  search.className='search-input';search.style.cssText='width:100%;padding:10px 14px;margin-bottom:16px;border:1px solid var(--border-subtle);border-radius:6px;background:var(--bg-surface);color:var(--text-primary);font-size:0.875rem';
+  v.appendChild(search);
+  // Table
+  var tblWrap=h('div','');tblWrap.style.overflowX='auto';
+  var tbl=document.createElement('table');tbl.className='topic-table';tbl.style.width='100%';
+  var thead=document.createElement('tr');
+  ['Citation','Year','Domains','PMID','Key Finding'].forEach(function(col){
+    var th=document.createElement('th');th.textContent=col;th.style.fontSize='0.75rem';thead.appendChild(th);});
+  tbl.appendChild(thead);
+  var tbody=document.createElement('tbody');
+  function renderRows(list){
+    tbody.textContent='';
+    list.forEach(function(s){
+      var tr=document.createElement('tr');tr.style.cursor='pointer';
+      tr.addEventListener('click',function(){showSeminalDetail(s);});
+      // Citation short
+      var td1=document.createElement('td');td1.style.cssText='font-size:0.8125rem;max-width:300px';
+      var tag=h('span','citation-tag citation-seminal',s.id);tag.style.cssText='margin-right:6px;font-size:0.65rem';
+      td1.appendChild(tag);td1.appendChild(document.createTextNode(s.short||s.id));tr.appendChild(td1);
+      // Year
+      var td2=document.createElement('td');td2.style.fontSize='0.8125rem';td2.textContent=s.year||'';tr.appendChild(td2);
+      // Domains
+      var td3=document.createElement('td');td3.style.fontSize='0.7rem';
+      if(s.domains)s.domains.forEach(function(did){
+        var dm=DOMAINS.find(function(d){return d.id===did;});
+        if(dm){var dtag=h('span','',dm.short);dtag.style.cssText='display:inline-block;margin:1px 3px;padding:1px 5px;border-radius:3px;font-size:0.65rem;background:rgba(255,255,255,0.05);color:'+dm.color;td3.appendChild(dtag);}
+      });tr.appendChild(td3);
+      // PMID
+      var td4=document.createElement('td');td4.style.fontSize='0.75rem';
+      if(s.pmid){var a=document.createElement('a');a.href='https://pubmed.ncbi.nlm.nih.gov/'+s.pmid+'/';a.target='_blank';a.rel='noopener';a.textContent=s.pmid;td4.appendChild(a);}
+      tr.appendChild(td4);
+      // Key finding
+      var td5=document.createElement('td');td5.style.cssText='font-size:0.75rem;max-width:300px;opacity:0.8';td5.textContent=(s.keyFinding||'').slice(0,120);tr.appendChild(td5);
+      tbody.appendChild(tr);
+    });
+  }
+  renderRows(items);
+  tbl.appendChild(tbody);tblWrap.appendChild(tbl);v.appendChild(tblWrap);
+  // Search handler
+  search.addEventListener('input',function(){
+    var q=search.value.toLowerCase();
+    if(!q){renderRows(items);return;}
+    renderRows(items.filter(function(s){
+      return (s.short||'').toLowerCase().indexOf(q)!==-1||
+             (s.title||'').toLowerCase().indexOf(q)!==-1||
+             (s.keyFinding||'').toLowerCase().indexOf(q)!==-1||
+             (s.pmid||'').indexOf(q)!==-1;
+    }));
+  });
+  el.appendChild(v);
+}
 
 // ======================== PROGRESS ========================
 function renderProgress(el){const streak=SM2.getStreak();const ov=SM2.getStats();
@@ -1176,6 +1585,81 @@ function toggleBookmark(id){if(!id)return;const key='stimroom_bookmarks';
   if(idx>=0)bm.splice(idx,1);else bm.push(id);localStorage.setItem(key,JSON.stringify(bm));S.bookmarks=bm;}catch(e){}}
 function isBookmarked(id){try{const bm=JSON.parse(localStorage.getItem('stimroom_bookmarks')||'[]');return bm.includes(id);}catch(e){return false;}}
 
+// ======================== CONTENT RENDERER (parses markdown pipe tables) ========================
+function renderContent(text,container){
+  if(!text)return;
+  var lines=text.split('\n');
+  var i=0;
+  while(i<lines.length){
+    // Detect pipe table: line starts with | and has at least 2 |
+    if(lines[i].trim().charAt(0)==='|'&&(lines[i].match(/\|/g)||[]).length>=3){
+      // Collect all consecutive pipe lines
+      var tableLines=[];
+      while(i<lines.length&&lines[i].trim().charAt(0)==='|'){tableLines.push(lines[i]);i++;}
+      // Parse: first line = headers, second line = separator (skip), rest = data
+      if(tableLines.length>=2){
+        var tbl=document.createElement('table');tbl.className='topic-table';
+        var parseRow=function(line){
+          return line.split('|').map(function(c){return c.trim();}).filter(function(c){return c&&!c.match(/^[-:]+$/);});
+        };
+        // Header
+        var hdrs=parseRow(tableLines[0]);
+        var thead=document.createElement('tr');
+        hdrs.forEach(function(hText){var th=document.createElement('th');th.textContent=hText;thead.appendChild(th);});
+        tbl.appendChild(thead);
+        // Skip separator line (index 1)
+        var startIdx=tableLines[1]&&tableLines[1].match(/^[\s|:-]+$/)?2:1;
+        for(var r=startIdx;r<tableLines.length;r++){
+          var cells=parseRow(tableLines[r]);
+          if(cells.length===0)continue;
+          var tr=document.createElement('tr');
+          cells.forEach(function(cText){var td=document.createElement('td');td.textContent=cText;tr.appendChild(td);});
+          tbl.appendChild(tr);
+        }
+        container.appendChild(tbl);
+      }
+    }else{
+      // Regular text paragraph — collect until next blank line or table
+      var paraLines=[];
+      while(i<lines.length&&!(lines[i].trim().charAt(0)==='|'&&(lines[i].match(/\|/g)||[]).length>=3)){
+        paraLines.push(lines[i]);i++;
+        // Break on double newline (blank line)
+        if(i<lines.length&&lines[i].trim()===''){paraLines.push('');i++;break;}
+      }
+      var paraText=paraLines.join('\n').trim();
+      if(paraText){
+        var p=document.createElement('p');p.style.marginBottom='12px';p.textContent=paraText;
+        container.appendChild(p);
+      }
+    }
+  }
+}
+
+// ======================== CITATION SECTION HELPER ========================
+function renderCitationSection(citArr,parentEl){
+  if(!citArr||!citArr.length)return;
+  var sec=h('div','source-citations');
+  sec.appendChild(h('div','source-citations-title','Sources & Citations'));
+  var tags=h('div','source-citation-tags');
+  citArr.forEach(function(cit){
+    var id=typeof cit==='string'?cit:(cit.id||cit.short||'');
+    var lookup=CITATIONS.find(function(c){return c.id===id;});
+    var tag=h('span','citation-tag','');
+    if(lookup){
+      tag.textContent=lookup.title?(lookup.id+': '+lookup.title.slice(0,60)+(lookup.title.length>60?'...':'')):lookup.id;
+      if(lookup.year)tag.textContent+=' ('+lookup.year+')';
+      tag.addEventListener('click',function(){showCitationDetail(lookup.id);});
+    }else{
+      var sem=SEMINAL_CITATIONS.find(function(s){return s.id===id;});
+      if(sem){tag.textContent=(sem.short||sem.id)+(sem.year?' ('+sem.year+')':'');
+        tag.classList.add('citation-seminal');tag.addEventListener('click',function(){showSeminalDetail(sem);});
+      }else{tag.textContent=id.length>70?id.slice(0,67)+'...':id;tag.style.cursor='default';}
+    }
+    tags.appendChild(tag);
+  });
+  sec.appendChild(tags);parentEl.appendChild(sec);
+}
+
 // ======================== TOPIC INDEX ========================
 function renderTopicIndex(el,domain){
   el.textContent='';const v=h('div','topic-index fade-in');
@@ -1236,11 +1720,12 @@ function renderTopicDetail(el,topicId){
   (topic.sections||[]).forEach(function(sec){
     const section=h('div','topic-section');
     section.appendChild(h('h2','',sec.title||''));
-    // Content can be string or array of paragraphs
+    // Content can be string or array of paragraphs — parse markdown pipe tables
     const contentDiv=h('div','ts-content');
     if(Array.isArray(sec.content)){sec.content.forEach(function(para){
-      const p=document.createElement('p');p.style.marginBottom='12px';p.textContent=para;contentDiv.appendChild(p);});}
-    else if(sec.content){contentDiv.textContent=sec.content;}
+      if(typeof para==='string'&&para.includes('|')&&(para.match(/\|/g)||[]).length>=3){renderContent(para,contentDiv);}
+      else{const p=document.createElement('p');p.style.marginBottom='12px';p.textContent=para;contentDiv.appendChild(p);}});}
+    else if(sec.content){renderContent(sec.content,contentDiv);}
     section.appendChild(contentDiv);
     // Tables within sections
     if(sec.table&&sec.table.headers&&sec.table.rows){
@@ -1266,15 +1751,38 @@ function renderTopicDetail(el,topicId){
       const truth=h('div','trap-truth');truth.textContent=item.truth||item.correct||'';ti.appendChild(truth);
       trap.appendChild(ti);});
     v.appendChild(trap);}
-  // Cross-links (related cards and key numbers)
-  var relatedCards=CARDS.filter(function(c){return c.domain===topic.domain;}).slice(0,8);
-  var relatedNumbers=KEY_NUMBERS.filter(function(k){return k.domain===topic.domain;}).slice(0,6);
+  // Citations
+  renderCitationSection(topic.citations,v);
+  // Seminal references for this domain
+  var domSeminals=[];
+  var domCards=CARDS.filter(function(c){return c.domain===topic.domain;});
+  var seenSem={};
+  domCards.forEach(function(c){if(c.back&&c.back.citations)c.back.citations.forEach(function(ci){
+    if(ci.id&&ci.id.startsWith('SEM-')&&!seenSem[ci.id]){seenSem[ci.id]=true;
+      var s=SEMINAL_CITATIONS.find(function(x){return x.id===ci.id;});
+      if(s)domSeminals.push(s);else domSeminals.push({id:ci.id,short:ci.short||ci.id,pmid:ci.pmid||''});}});});
+  if(domSeminals.length){
+    var semSec=h('div','source-citations');semSec.style.marginTop='20px';
+    semSec.appendChild(h('div','source-citations-title','Seminal References'));
+    var semTags=h('div','source-tags');
+    domSeminals.slice(0,15).forEach(function(s){
+      var tag=h('span','citation-tag citation-seminal',s.short||s.id);
+      tag.addEventListener('click',function(){if(s.domains)showSeminalDetail(s);else showCitation(s.id);});
+      semTags.appendChild(tag);});
+    if(domSeminals.length>15){semTags.appendChild(h('span','muted small',' +'+(domSeminals.length-15)+' more'));}
+    semSec.appendChild(semTags);v.appendChild(semSec);}
+  // Cross-links (use topic's curated relatedCards/relatedNumbers, fallback to domain)
+  var rcIds=topic.relatedCards||[];var rnIds=topic.relatedNumbers||[];
+  var relatedCards=rcIds.length?rcIds.map(function(id){return CARDS.find(function(c){return c.id===id;});}).filter(Boolean).slice(0,8)
+    :CARDS.filter(function(c){return c.domain===topic.domain;}).slice(0,8);
+  var relatedNumbers=rnIds.length?rnIds.map(function(id){return KEY_NUMBERS.find(function(k){return k.id===id;});}).filter(Boolean).slice(0,6)
+    :KEY_NUMBERS.filter(function(k){return k.domain===topic.domain;}).slice(0,6);
   if(relatedCards.length||relatedNumbers.length){
     const cl=h('div','cross-links');
     relatedCards.forEach(function(c){const link=h('span','cross-link cross-link-card',c.front.question.slice(0,40)+'...');
       link.addEventListener('click',function(){nav('#/flashcards/'+c.domain);setTimeout(function(){goToCard(c.id);},100);});cl.appendChild(link);});
-    relatedNumbers.forEach(function(k){const link=h('span','cross-link cross-link-number',k.parameter.slice(0,30));
-      link.addEventListener('click',function(){nav('#/reference');});cl.appendChild(link);});
+    relatedNumbers.forEach(function(k){const link=h('span','cross-link cross-link-number',k.parameter.slice(0,30)+(k.value?' = '+k.value:''));
+      link.addEventListener('click',function(){nav('#/reference');setTimeout(function(){var si=$('ref-search');if(si){si.value=k.id;si.dispatchEvent(new Event('input'));}},100);});cl.appendChild(link);});
     v.appendChild(cl);}
   // Navigation to prev/next topic
   var sameTopics=TOPICS.filter(function(t){return t.domain===topic.domain;});
@@ -1344,12 +1852,25 @@ function renderTutorial(el,tutId){
   var stepType=h('div','step-type '+(curStep.type||'teach'));stepType.textContent=(curStep.type||'teach').toUpperCase();
   stepCard.appendChild(stepType);
   if(curStep.title)stepCard.appendChild(h('h3','',curStep.title));
-  // Step content
+  // Step content — parse markdown pipe tables
   var contentDiv=h('div','step-content');
   if(Array.isArray(curStep.content)){curStep.content.forEach(function(para){
-    var p=document.createElement('p');p.style.marginBottom='10px';p.textContent=para;contentDiv.appendChild(p);});}
-  else if(curStep.content){contentDiv.textContent=curStep.content;}
+    if(typeof para==='string'&&para.includes('|')&&(para.match(/\|/g)||[]).length>=3){renderContent(para,contentDiv);}
+    else{var p=document.createElement('p');p.style.marginBottom='10px';p.textContent=para;contentDiv.appendChild(p);}});}
+  else if(curStep.content){renderContent(curStep.content,contentDiv);}
   stepCard.appendChild(contentDiv);
+  // Structured table (reveal steps with table object)
+  if(curStep.table&&curStep.table.columns){
+    if(curStep.heading){stepCard.appendChild(h('h4','reveal-heading',curStep.heading));}
+    var tbl=document.createElement('table');tbl.className='topic-table';
+    var thead=document.createElement('tr');
+    curStep.table.columns.forEach(function(col){var th=document.createElement('th');th.textContent=col;thead.appendChild(th);});
+    tbl.appendChild(thead);
+    curStep.table.rows.forEach(function(row){
+      var tr=document.createElement('tr');
+      row.forEach(function(cell){var td=document.createElement('td');td.textContent=cell;tr.appendChild(td);});
+      tbl.appendChild(tr);});
+    stepCard.appendChild(tbl);}
   // Checkpoint: question + hidden reveal
   if(curStep.type==='checkpoint'&&curStep.prompt){
     var prompt=h('div','checkpoint-prompt',curStep.prompt);stepCard.appendChild(prompt);
@@ -1385,11 +1906,450 @@ function renderTutorial(el,tutId){
     nextBtn.addEventListener('click',function(){S.tutorialStep++;renderTutorial(el,tutId);});stepNav.appendChild(nextBtn);}
   else{var doneBtn=h('button','btn btn-primary','Back to Tutorials');
     doneBtn.addEventListener('click',function(){S.tutorialStep=0;nav('#/tutor');});stepNav.appendChild(doneBtn);}
-  v.appendChild(stepNav);el.appendChild(v);}
+  v.appendChild(stepNav);
+  // Test cards and related summaries
+  var tcArr=curStep.testCards||[];var rsArr=tut.relatedSummaries||[];
+  if(tcArr.length||rsArr.length){var links=h('div','cross-links');
+    if(tcArr.length){links.appendChild(h('span','small muted','Test yourself: '));
+      tcArr.forEach(function(cid){var card=CARDS.find(function(c){return c.id===cid;});if(!card)return;
+        var link=h('span','cross-link cross-link-card',(card.front.question||'').slice(0,35)+'...');
+        link.addEventListener('click',function(){nav('#/flashcards/'+card.domain);setTimeout(function(){goToCard(cid);},100);});links.appendChild(link);});}
+    if(rsArr.length){links.appendChild(h('span','small muted','Related topics: '));
+      rsArr.forEach(function(tid){var ts=TOPICS.find(function(t){return t.id===tid;});if(!ts)return;
+        var link=h('span','cross-link cross-link-card',(ts.title||'').slice(0,35)+'...');
+        link.addEventListener('click',function(){nav('#/topic/'+tid);});links.appendChild(link);});}
+    v.appendChild(links);}
+  // Citations
+  renderCitationSection(tut.citations,v);
+  el.appendChild(v);}
+
+// ======================== SPLASH ========================
+function dismissSplash(){
+  var s=document.getElementById('splash-overlay');
+  if(!s)return;
+  s.classList.add('dismissed');
+  setTimeout(function(){s.style.display='none';},500);
+}
+
+// ======================== STUDY HUB ========================
+function renderStudyHub(el){
+  var st=SM2.getStats(),streak=SM2.getStreak(),due=SM2.getDueCards();
+  el.textContent='';
+  var d=h('div','study-hub fade-in');
+  // Header
+  var hdr=h('div','hub-header');
+  var titleRow=h('div','');titleRow.style.cssText='display:flex;align-items:baseline;gap:12px';
+  titleRow.appendChild(h('h2','','The Stim Room'));
+  var verBadge=h('span','',APP_VERSION);verBadge.style.cssText='font-family:"Space Mono",monospace;font-size:0.7rem;opacity:0.45;letter-spacing:0.04em';
+  titleRow.appendChild(verBadge);
+  hdr.appendChild(titleRow);
+  hdr.appendChild(h('p','','Choose your study mode'));
+  d.appendChild(hdr);
+  // Stats bar
+  var stats=h('div','hub-stats');
+  var pairs=[[st.total,'cards'],[TOPICS.length,'topics'],[TUTORIALS.length,'tutorials'],
+    [st.mastered,'mastered'],[streak.count,'day streak']];
+  if(due.length>0)pairs.push([due.length,'due']);
+  pairs.forEach(function(pair){
+    var s=h('div','hub-stat');
+    s.appendChild(h('span','hs-val',String(pair[0])));
+    s.appendChild(h('span','',pair[1]));
+    stats.appendChild(s);
+  });
+  d.appendChild(stats);
+  // Tile definitions
+  var tileIconSvg=function(iconPath,color){
+    var svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+    svg.setAttribute('viewBox','0 0 20 20');svg.setAttribute('fill','none');
+    svg.setAttribute('stroke',color||'currentColor');svg.setAttribute('stroke-width','1.3');
+    // Build SVG child elements safely from path data
+    var tmp=document.createElement('div');
+    // NOTE: iconPath is a hardcoded source literal, not user input
+    tmp.innerHTML='<svg xmlns="http://www.w3.org/2000/svg">'+iconPath+'</svg>';
+    var srcSvg=tmp.querySelector('svg');
+    while(srcSvg&&srcSvg.firstChild)svg.appendChild(srcSvg.firstChild);
+    return svg;
+  };
+  var tiles=[
+    {name:'Flashcards',href:'#/flashcards',badge:st.total+' cards',accent:'var(--accent-brass)',
+      icon:'<rect x="3" y="4" width="14" height="12" rx="2"/><path d="M7 9h6M7 12h4" stroke-linecap="round"/>',
+      desc:'Spaced repetition with SM-2 algorithm. Expert-level Q&A across 13 card types with mechanistic explanations, board traps, and edge cases.'},
+    {name:'Quiz Mode',href:'#/quiz',badge:'Board-style MCQ',accent:'var(--accent-green)',
+      icon:'<circle cx="10" cy="10" r="7"/><path d="M8 10l2 2 3-4" stroke-linecap="round" stroke-linejoin="round"/>',
+      desc:'Multiple-choice questions with substantive explanations and distractor analysis. Filter by domain.'},
+    {name:'Speed Drill',href:'#/drill',badge:'5 minutes',accent:'var(--accent-orange)',
+      icon:'<circle cx="10" cy="10" r="7"/><path d="M10 6v4l3 2" stroke-linecap="round" stroke-linejoin="round"/>',
+      desc:'Timed key numbers recall. How many clinical cutoffs can you nail in 5 minutes?'},
+    {name:'Detailed Study',href:'#/topics',badge:TOPICS.length+' topics',accent:'var(--accent-blue)',
+      icon:'<path d="M4 4h12M4 8h10M4 12h12M4 16h8" stroke-linecap="round" stroke-width="1.5"/>',
+      desc:'800\u20131500 word deep-dives with Know Cold items, Board Trap callouts, comparison tables, and cross-links.'},
+    {name:'Tutor Mode',href:'#/tutor',badge:TUTORIALS.length+' tutorials',accent:'var(--accent-purple)',
+      icon:'<path d="M10 2L2 7l8 5 8-5-8-5zM2 13l8 5 8-5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+      desc:'Step-by-step guided walkthroughs with checkpoints, branching scenarios, and progressive disclosure.'},
+    {name:'Key Numbers',href:'#/reference',badge:KEY_NUMBERS.length+' cutoffs',accent:'var(--accent-teal)',
+      icon:'<rect x="4" y="4" width="12" height="12" rx="1"/><path d="M8 8h4M8 11h4" stroke-linecap="round"/>',
+      desc:'Searchable clinical cutoffs and thresholds with source citations. The numbers you must know cold.'},
+    {name:'Glossary',href:'#/glossary',badge:DEFINITIONS.length+' definitions',accent:'var(--accent-blue)',
+      icon:'<path d="M4 2h9l3 3v13H4V2z"/><path d="M9 8h4M9 11h2" stroke-linecap="round"/>',
+      desc:'ASRM-sourced definitions filterable by letter. Quick reference for terminology.'},
+    {name:'Citations',href:'#/citations',badge:CITATIONS.length+' sources',accent:'var(--accent-brass)',
+      icon:'<path d="M4 5h12M4 9h8M4 13h10" stroke-linecap="round"/>',
+      desc:'Full ASRM document catalog with summaries and direct links. Organized by domain.'},
+    {name:'Seminal Papers',href:'#/seminal',badge:SEMINAL_CITATIONS.length+' papers',accent:'#d4a574',
+      icon:'<path d="M10 2v16M5 6l5-4 5 4M3 10h14" stroke-linecap="round" stroke-linejoin="round"/>',
+      desc:'Landmark studies cited in ASRM guidelines. Searchable by domain with PubMed links.'},
+    {name:'Progress',href:'#/progress',badge:'Tracking',accent:'var(--accent-green)',
+      icon:'<path d="M4 16V8M8 16V5M12 16V10M16 16V3" stroke-linecap="round" stroke-width="1.5"/>',
+      desc:'Mastery tracking, streak counter, domain breakdown, and study analytics.'}
+  ];
+  // Tile grid
+  var grid=h('div','hub-grid stagger');
+  tiles.forEach(function(t){
+    var tile=h('div','hub-tile');
+    tile.addEventListener('click',function(){nav(t.href);});
+    tile.addEventListener('mouseenter',function(){tile.style.borderColor=t.accent;});
+    tile.addEventListener('mouseleave',function(){tile.style.borderColor='';});
+    var ico=h('div','hub-tile-icon');ico.style.color=t.accent;
+    ico.appendChild(tileIconSvg(t.icon,t.accent));tile.appendChild(ico);
+    tile.appendChild(h('div','hub-tile-name',t.name));
+    var badge=h('span','hub-tile-badge',t.badge);badge.style.color=t.accent;
+    badge.style.background='transparent';badge.style.border='1px solid '+t.accent;
+    tile.appendChild(badge);
+    tile.appendChild(h('div','hub-tile-desc',t.desc));
+    grid.appendChild(tile);
+  });
+  d.appendChild(grid);
+  // Domain quick-access
+  d.appendChild(h('div','hub-domains-label','Domains'));
+  var dGrid=h('div','domain-grid stagger');
+  DOMAINS.forEach(function(dm){
+    var ds=SM2.getStats(dm.id);var pct=ds.total?Math.round(ds.mastered/ds.total*100):0;
+    var card=h('div','domain-card');card.addEventListener('click',function(){nav('#/flashcards/'+dm.id);});
+    var accent=h('div','dc-accent');accent.style.background=dm.color;card.appendChild(accent);
+    var ico=h('div','dc-icon');ico.style.color=dm.color;ico.appendChild(svgIcon(dm.icon,dm.color));card.appendChild(ico);
+    card.appendChild(h('div','dc-name',dm.name));
+    var meta=h('div','dc-meta');meta.appendChild(h('span','dc-count',ds.total+' cards'));
+    var pctSpan=h('span','',pct+'%');pctSpan.style.color=dm.color;meta.appendChild(pctSpan);card.appendChild(meta);
+    var prog=h('div','nav-progress');prog.style.marginTop='8px';
+    var fill=h('div','nav-progress-fill');fill.style.width=pct+'%';fill.style.background=dm.color;
+    prog.appendChild(fill);card.appendChild(prog);dGrid.appendChild(card);
+  });
+  d.appendChild(dGrid);
+  el.appendChild(d);
+}
+
+// ======================== GUIDE ========================
+function renderGuide(el){
+  el.textContent='';
+  var v=h('div','guide-view fade-in');
+  var hdr=h('div','guide-header');
+  hdr.appendChild(h('h1','','Welcome to the Stim Room'));
+  hdr.appendChild(h('p','','A quick tour of everything inside this study guide.'));
+  v.appendChild(hdr);
+  var steps=[
+    {title:'Study Hub',desc:'Your home base. Nine study modes at a glance with live stats showing your cards, mastered count, and study streak. The domain grid below gives quick access to domain-filtered flashcards.',route:'#/'},
+    {title:'Flashcards',desc:'572 expert-level flashcards across 13 card types. Cards use the SM-2 spaced repetition algorithm \u2014 rate each card and it will resurface at optimal intervals. Enhanced card backs show evidence badges, mechanism explanations, board traps, edge cases, and distractor analysis. Filter by domain, type, difficulty, or review status.',route:'#/flashcards'},
+    {title:'Quiz Mode',desc:'Board-style multiple-choice questions drawn from your flashcard pool. Each question includes 3 plausible distractors with explanations for why each is wrong. Filter by domain for focused practice.',route:'#/quiz'},
+    {title:'Speed Drill',desc:'5-minute timed challenge on key clinical numbers. How many cutoffs, thresholds, and criteria can you recall under pressure? Great for a quick warm-up before studying.',route:'#/drill'},
+    {title:'Detailed Study \u2014 The Reading Room',desc:'200 expert-written topic summaries (800\u20131500 words each), organized by domain. Each includes structured sections, comparison tables, amber \u201cKnow Cold\u201d callouts for must-memorize items, and red \u201cBoard Trap\u201d callouts exposing common misconceptions. Cross-link chips let you jump to related flashcards and key numbers.',route:'#/topics'},
+    {title:'Tutor Mode \u2014 The Tutorial Hall',desc:'50 interactive tutorials with progressive disclosure (Basic \u2192 Intermediate \u2192 Advanced). Five step types: Teach (expert content), Checkpoint (question before reveal), Scenario (branching with optimal/suboptimal feedback), Reveal (comparison tables), and Summary (key takeaways with linked test cards).',route:'#/tutor'},
+    {title:'Key Numbers',desc:'313 searchable clinical cutoffs and thresholds with source citations. Every number you\u2019ll need for the boards in one searchable table.',route:'#/reference'},
+    {title:'Glossary',desc:'86 ASRM-sourced definitions filterable by first letter. Quick-reference terminology lookup.',route:'#/glossary'},
+    {title:'Citations',desc:CITATIONS.length+' cited source documents with summaries, year, and category. Plus '+SEMINAL_CITATIONS.length+' seminal papers with PubMed links.',route:'#/citations'},
+    {title:'Progress',desc:'Track your mastery across all 15 domains. See total cards studied, mastery percentage, study streak, and per-domain breakdowns.',route:'#/progress'}
+  ];
+  steps.forEach(function(s,i){
+    var step=h('div','guide-step');
+    step.appendChild(h('div','guide-step-num',(i+1<10?'0':'')+(i+1)));
+    step.appendChild(h('h3','',s.title));
+    step.appendChild(h('p','',s.desc));
+    var tryLink=h('span','guide-try','Try it \u2192');
+    tryLink.addEventListener('click',function(){nav(s.route);});
+    step.appendChild(tryLink);
+    v.appendChild(step);
+  });
+  // Keyboard shortcuts
+  var sc=h('div','guide-shortcuts');
+  sc.appendChild(h('h3','','Keyboard Shortcuts'));
+  var grid=h('div','guide-shortcut-grid');
+  var shortcuts=[
+    ['Space','Flip flashcard'],['1\u20135','Rate card (Again\u2013Easy)'],
+    ['\u2190 \u2192','Previous / Next card'],['j / k','Scroll topics'],
+    ['b','Bookmark topic'],['r','Reveal checkpoint'],
+    ['Esc','Close modal / Exit game'],['? / h','Toggle this guide']
+  ];
+  shortcuts.forEach(function(pair){
+    var item=h('div','guide-shortcut');
+    var kbd=document.createElement('kbd');kbd.textContent=pair[0];
+    item.appendChild(kbd);item.appendChild(h('span','',pair[1]));
+    grid.appendChild(item);
+  });
+  sc.appendChild(grid);v.appendChild(sc);
+  el.appendChild(v);
+}
+
+// ======================== EASTER EGG: FERTILIZATION FRENZY ========================
+(function(){
+  document.addEventListener('keydown',function(e){
+    if((e.ctrlKey||e.metaKey)&&e.altKey&&(e.key==='g'||e.key==='G')){
+      e.preventDefault();launchGame();
+    }
+  });
+  var gameActive=false,animFrame=0,canvas,ctx,GW,GH,scaleFactor=1;
+  var player,projectiles,targets,score,lives,highScore,gunType,frame,spawnTimer,difficulty,gameState;
+  var keys={};
+  var puns=[
+    'Looks like that cycle didn\'t take. Try again?',
+    'The follicles have spoken.',
+    'That transfer didn\'t implant. But hope springs eternal!',
+    'Low responder to gaming stimulation. Increase your dose?',
+    'Beta-hCG: negative. But your high score is ',
+    'Cancelled cycle due to poor response. Hit Enter to restimulate!',
+    'Spontaneous demise of game. Consider donor gametes?',
+    'Failed fertilization. Check your ICSI technique!',
+    'Biochemical pregnancy: briefly positive, then gone.',
+    'Thin lining? Your score couldn\'t implant.'
+  ];
+  function launchGame(){
+    if(gameActive)return;gameActive=true;
+    // dismiss splash if still visible
+    var sp=document.getElementById('splash-overlay');if(sp)sp.style.display='none';
+    canvas=document.getElementById('game-canvas');ctx=canvas.getContext('2d');
+    document.getElementById('game-overlay').classList.add('active');
+    sizeCanvas();
+    window.addEventListener('resize',sizeCanvas);
+    highScore=parseInt(localStorage.getItem('stimroom_highscore')||'0',10);
+    gameState='title';frame=0;
+    document.addEventListener('keydown',gameKeyDown);gameLoop();
+  }
+  function sizeCanvas(){
+    var vw=window.innerWidth,vh=window.innerHeight;
+    var dpr=window.devicePixelRatio||1;
+    // Virtual game world: 800x600
+    GW=800;GH=600;
+    // Scale to fill viewport while maintaining aspect ratio
+    scaleFactor=Math.min(vw/GW,vh/GH);
+    var cw=Math.round(GW*scaleFactor),ch=Math.round(GH*scaleFactor);
+    canvas.width=Math.round(cw*dpr);canvas.height=Math.round(ch*dpr);
+    canvas.style.width=cw+'px';canvas.style.height=ch+'px';
+    ctx.setTransform(dpr*scaleFactor,0,0,dpr*scaleFactor,0,0);
+  }
+  function exitGame(){
+    gameActive=false;cancelAnimationFrame(animFrame);
+    document.getElementById('game-overlay').classList.remove('active');
+    document.removeEventListener('keydown',gameKeyDown);
+    window.removeEventListener('resize',sizeCanvas);
+  }
+  function gameKeyDown(e){
+    keys[e.keyCode]=true;
+    if(e.keyCode===27){exitGame();return;}
+    if(gameState==='title'&&e.keyCode===13){startGame();return;}
+    if(gameState==='gameover'&&e.keyCode===13){gameState='title';return;}
+    if(gameState==='playing'){
+      if(e.keyCode===73)gunType='immune';
+      if(e.keyCode===83)gunType='sperm';
+      if(e.keyCode===32){e.preventDefault();fireProjectile();}
+    }
+  }
+  document.addEventListener('keyup',function(e){keys[e.keyCode]=false;});
+  function startGame(){
+    gameState='playing';player={x:GW/2,y:GH-40,w:20};
+    projectiles=[];targets=[];score=0;lives=3;gunType='sperm';frame=0;spawnTimer=0;difficulty=1;
+  }
+  function fireProjectile(){
+    if(projectiles.length>15)return;
+    projectiles.push({x:player.x,y:player.y-12,type:gunType,vy:-7});
+  }
+  function spawnTarget(){
+    var r=Math.random(),t;
+    if(r<0.38)t={type:'mii',x:30+Math.random()*(GW-60),y:-20,r:14,vy:1.2+difficulty*0.15,color:'#3fb950',pts:10};
+    else if(r<0.66)t={type:'mi',x:30+Math.random()*(GW-60),y:-20,r:13,vy:1.5+difficulty*0.12,color:'#e3b341',pts:-3};
+    else if(r<0.82)t={type:'gv',x:30+Math.random()*(GW-60),y:-20,r:12,vy:1.8+difficulty*0.1,color:'#8b949e',pts:-5};
+    else if(r<0.92)t={type:'endo',x:30+Math.random()*(GW-60),y:-25,r:22,vy:0.6+difficulty*0.08,color:'#6b3a1f',pts:0};
+    else t={type:'hydro',x:30+Math.random()*(GW-60),y:-20,r:16,w:50,vy:0.5+difficulty*0.06,color:'#1f6feb',pts:0};
+    targets.push(t);
+  }
+  function updateGame(){
+    frame++;
+    if(frame%600===0)difficulty+=0.3;
+    if(keys[37]&&player.x>16)player.x-=5;
+    if(keys[39]&&player.x<GW-16)player.x+=5;
+    spawnTimer++;
+    var spawnRate=Math.max(25,70-difficulty*8);
+    if(spawnTimer>=spawnRate){spawnTimer=0;spawnTarget();}
+    for(var i=projectiles.length-1;i>=0;i--){
+      projectiles[i].y+=projectiles[i].vy;
+      if(projectiles[i].y<-10){projectiles.splice(i,1);}
+    }
+    for(var j=targets.length-1;j>=0;j--){
+      var tg=targets[j];tg.y+=tg.vy;
+      if(tg.y>GH+20){
+        if(tg.type==='mii')lives--;
+        targets.splice(j,1);
+        if(lives<=0){endGame();}continue;
+      }
+      for(var k=projectiles.length-1;k>=0;k--){
+        var p=projectiles[k],dx=p.x-tg.x,dy=p.y-tg.y,dist=Math.sqrt(dx*dx+dy*dy);
+        if(dist<tg.r+6){
+          projectiles.splice(k,1);
+          if(tg.type==='mii'||tg.type==='mi'||tg.type==='gv'){
+            score+=(p.type==='sperm')?tg.pts:-2;
+          }else{
+            score+=(p.type==='immune')?15:-20;
+          }
+          targets.splice(j,1);break;
+        }
+      }
+    }
+    if(score<0)score=0;
+  }
+  function endGame(){
+    gameState='gameover';
+    if(score>highScore){highScore=score;localStorage.setItem('stimroom_highscore',String(highScore));}
+  }
+  function drawGame(){
+    ctx.fillStyle='#050510';ctx.fillRect(0,0,GW,GH);
+    ctx.fillStyle='rgba(255,255,255,0.3)';
+    for(var s=0;s<40;s++){ctx.fillRect((s*137+frame*0.2)%GW,(s*251+frame*0.15)%GH,1,1);}
+    if(gameState==='title'){drawTitleScreen();return;}
+    if(gameState==='gameover'){drawGameOver();return;}
+    targets.forEach(function(t){
+      if(t.type==='endo')drawEndometrioma(t.x,t.y,t.r);
+      else if(t.type==='hydro')drawHydrosalpinx(t.x,t.y,t.r);
+      else drawOocyte(t.x,t.y,t.r,t.color,t.type);
+    });
+    projectiles.forEach(function(p){
+      if(p.type==='sperm')drawSpermProjectile(p.x,p.y);
+      else drawImmuneProjectile(p.x,p.y);
+    });
+    drawPlayer(player.x,player.y);drawHUD();
+  }
+  function drawPlayer(x,y){
+    ctx.save();
+    ctx.fillStyle=gunType==='sperm'?'#e6edf3':'#39d2c0';
+    ctx.beginPath();ctx.ellipse(x,y,6,8,0,0,Math.PI*2);ctx.fill();
+    ctx.strokeStyle=gunType==='sperm'?'rgba(230,237,243,0.6)':'rgba(57,210,192,0.5)';
+    ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(x,y+8);
+    for(var i=0;i<20;i++)ctx.lineTo(x+Math.sin((i*0.5+frame*0.15))*4,y+8+i);
+    ctx.stroke();
+    if(gunType==='immune'){ctx.strokeStyle='rgba(57,210,192,0.3)';ctx.lineWidth=2;
+      ctx.beginPath();ctx.arc(x,y,14,0,Math.PI*2);ctx.stroke();}
+    ctx.restore();
+  }
+  function drawOocyte(x,y,r,color,type){
+    ctx.save();
+    ctx.strokeStyle='rgba(212,165,116,0.4)';ctx.lineWidth=type==='gv'?1.5:2.5;
+    ctx.beginPath();ctx.arc(x,y,r+4,0,Math.PI*2);ctx.stroke();
+    ctx.fillStyle=color;ctx.globalAlpha=0.85;
+    ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill();
+    ctx.globalAlpha=1;ctx.fillStyle='#0d1117';
+    ctx.font='bold '+(r>12?'11':'10')+'px "Space Mono",monospace';
+    ctx.textAlign='center';ctx.textBaseline='middle';
+    ctx.fillText(type==='mii'?'MII':type==='mi'?'MI':'GV',x,y);
+    ctx.restore();
+  }
+  function drawEndometrioma(x,y,r){
+    ctx.save();ctx.fillStyle='#6b3a1f';ctx.globalAlpha=0.9;
+    ctx.beginPath();ctx.moveTo(x+r,y);
+    ctx.bezierCurveTo(x+r*1.1,y+r*0.6,x+r*0.5,y+r*1.1,x,y+r);
+    ctx.bezierCurveTo(x-r*0.6,y+r*1.05,x-r*1.1,y+r*0.4,x-r,y);
+    ctx.bezierCurveTo(x-r*0.9,y-r*0.7,x-r*0.3,y-r*1.1,x,y-r);
+    ctx.bezierCurveTo(x+r*0.5,y-r*0.9,x+r*0.9,y-r*0.5,x+r,y);
+    ctx.fill();
+    ctx.fillStyle='#3d1a08';ctx.globalAlpha=0.5;
+    ctx.beginPath();ctx.arc(x-r*0.3,y+r*0.2,r*0.25,0,Math.PI*2);ctx.fill();
+    ctx.beginPath();ctx.arc(x+r*0.2,y-r*0.15,r*0.2,0,Math.PI*2);ctx.fill();
+    ctx.globalAlpha=1;ctx.fillStyle='#d4a574';
+    ctx.font='bold 9px "Space Mono",monospace';ctx.textAlign='center';ctx.textBaseline='middle';
+    ctx.fillText('ENDO',x,y);ctx.restore();
+  }
+  function drawHydrosalpinx(x,y,r){
+    ctx.save();var w=r*2.8,ht=r*1.2;
+    ctx.fillStyle='#1f6feb';ctx.globalAlpha=0.8;
+    ctx.beginPath();ctx.moveTo(x-w/2,y);
+    ctx.bezierCurveTo(x-w/2,y-ht,x-w*0.15,y-ht,x,y-ht*0.8);
+    ctx.bezierCurveTo(x+w*0.15,y-ht,x+w/2,y-ht*0.5,x+w/2,y);
+    ctx.bezierCurveTo(x+w/2,y+ht*0.5,x+w*0.2,y+ht,x,y+ht*0.8);
+    ctx.bezierCurveTo(x-w*0.15,y+ht,x-w/2,y+ht,x-w/2,y);ctx.fill();
+    ctx.fillStyle='rgba(88,166,255,0.3)';
+    ctx.beginPath();ctx.arc(x+w*0.15,y,r*0.5,0,Math.PI*2);ctx.fill();
+    ctx.globalAlpha=1;ctx.fillStyle='#e6edf3';
+    ctx.font='bold 8px "Space Mono",monospace';ctx.textAlign='center';ctx.textBaseline='middle';
+    ctx.fillText('HYDRO',x,y);ctx.restore();
+  }
+  function drawSpermProjectile(x,y){
+    ctx.fillStyle='#e6edf3';ctx.beginPath();ctx.ellipse(x,y,2.5,4,0,0,Math.PI*2);ctx.fill();
+    ctx.strokeStyle='rgba(230,237,243,0.5)';ctx.lineWidth=1;
+    ctx.beginPath();ctx.moveTo(x,y+4);ctx.lineTo(x+Math.sin(frame*0.3)*2,y+10);ctx.stroke();
+  }
+  function drawImmuneProjectile(x,y){
+    ctx.fillStyle='#39d2c0';ctx.beginPath();ctx.arc(x,y,4,0,Math.PI*2);ctx.fill();
+    for(var i=0;i<5;i++){var a=i*Math.PI*2/5+frame*0.05;
+      ctx.beginPath();ctx.arc(x+Math.cos(a)*6,y+Math.sin(a)*6,2,0,Math.PI*2);ctx.fill();}
+  }
+  function drawHUD(){
+    ctx.save();ctx.fillStyle='rgba(13,17,23,0.6)';ctx.fillRect(0,0,GW,36);
+    ctx.fillStyle='#d4a574';ctx.font='bold 14px "Space Mono",monospace';
+    ctx.textAlign='left';ctx.fillText('SCORE: '+score,12,24);
+    ctx.fillStyle='#f85149';ctx.font='16px serif';
+    var lv='';for(var i=0;i<lives;i++)lv+='\u2665 ';ctx.fillText(lv,GW/2-30,24);
+    ctx.fillStyle=gunType==='sperm'?'#e6edf3':'#39d2c0';
+    ctx.font='bold 11px "Space Mono",monospace';ctx.textAlign='right';
+    ctx.fillText('GUN: '+(gunType==='sperm'?'SPERM':'IMMUNE')+' ['+(gunType==='sperm'?'I=switch':'S=switch')+']',GW-12,24);
+    ctx.fillStyle='#8b949e';ctx.font='10px "Space Mono",monospace';
+    ctx.fillText('HI: '+highScore,GW-12,12);ctx.restore();
+  }
+  function drawTitleScreen(){
+    ctx.save();
+    for(var i=0;i<6;i++){var ox=(i*130+frame*0.3)%GW,oy=(i*97+frame*0.2+100)%GH;
+      ctx.globalAlpha=0.15;ctx.strokeStyle='#d4a574';ctx.lineWidth=1.5;
+      ctx.beginPath();ctx.arc(ox,oy,18,0,Math.PI*2);ctx.stroke();}
+    ctx.globalAlpha=1;ctx.fillStyle='#d4a574';ctx.font='bold 32px "Literata",serif';
+    ctx.textAlign='center';ctx.fillText('FERTILIZATION',GW/2,GH/2-80);
+    ctx.fillText('FRENZY',GW/2,GH/2-42);
+    ctx.fillStyle='#8b949e';ctx.font='13px "Figtree",sans-serif';
+    ctx.fillText('A Stim Room Easter Egg',GW/2,GH/2-10);
+    var instr=[
+      '\u2190 \u2192  Move     SPACE  Fire',
+      'S  Sperm gun    I  Immune gun','',
+      'MII (green) = +10    MI (yellow) = -3    GV (gray) = -5',
+      'ENDO & HYDRO: Sperm = -20, Immune = +15',
+      'Miss an MII = lose a life. 3 lives total.','',
+      'Press ENTER to start    ESC to exit'
+    ];
+    ctx.fillStyle='#e6edf3';ctx.font='11px "Space Mono",monospace';
+    instr.forEach(function(line,i){ctx.fillText(line,GW/2,GH/2+30+i*20);});
+    ctx.restore();
+  }
+  function drawGameOver(){
+    ctx.save();ctx.fillStyle='#d4a574';ctx.font='bold 36px "Literata",serif';
+    ctx.textAlign='center';ctx.fillText('GAME OVER',GW/2,GH/2-60);
+    ctx.fillStyle='#e6edf3';ctx.font='bold 20px "Space Mono",monospace';
+    ctx.fillText('Score: '+score,GW/2,GH/2-15);
+    if(score>=highScore&&score>0){ctx.fillStyle='#3fb950';ctx.font='14px "Space Mono",monospace';
+      ctx.fillText('NEW HIGH SCORE!',GW/2,GH/2+15);}
+    else{ctx.fillStyle='#8b949e';ctx.font='12px "Space Mono",monospace';
+      ctx.fillText('High Score: '+highScore,GW/2,GH/2+15);}
+    var punIdx=Math.floor((score+frame)%puns.length);var pun=puns[punIdx];
+    if(pun.indexOf('high score is ')>-1)pun+=highScore;
+    ctx.fillStyle='#d4a574';ctx.font='italic 13px "Literata",serif';
+    ctx.fillText('"'+pun+'"',GW/2,GH/2+55);
+    ctx.fillStyle='#58a6ff';ctx.font='12px "Space Mono",monospace';
+    ctx.fillText('ENTER to try again    ESC to exit',GW/2,GH/2+95);
+    ctx.restore();
+  }
+  function gameLoop(){
+    if(!gameActive)return;
+    if(gameState==='playing')updateGame();
+    drawGame();animFrame=requestAnimationFrame(gameLoop);
+  }
+  window._launchGame=launchGame;
+})();
 
 // ======================== INIT ========================
 document.addEventListener('DOMContentLoaded',function(){SM2.init();buildSidebar();route();
-  const footer=$('sidebar-footer');if(footer){footer.textContent=CARDS.length+' cards \u00b7 '+CITATIONS.length+' sources';}});
+  const footer=$('sidebar-footer');if(footer){footer.textContent=CARDS.length+' cards \u00b7 '+CITATIONS.length+' sources';}
+  var sv=$('splash-version');if(sv){sv.textContent=APP_VERSION+' \u2022 '+CARDS.length+' cards \u2022 '+TOPICS.length+' topics \u2022 '+TUTORIALS.length+' tutorials';}});
 </script>
 </body>
 </html>

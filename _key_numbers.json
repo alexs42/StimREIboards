@@ -199,9 +199,9 @@
   },
   {
     "id": "KN-015",
-    "parameter": "Septate uterus correction LBR",
+    "parameter": "Septate uterus correction LBR (observational)",
     "value": "83.2%",
-    "context": "After hysteroscopic correction in RPL patients",
+    "context": "Observational data (Homer et al. 2000) after hysteroscopic correction in RPL patients. 2024 ASRM (PCD-010): for infertility, resection 'may or may not' increase LBR; for RPL, miscarriage reduction observed (OR 0.45) but no RCT demonstrates live-birth benefit. Shared-decision framework.",
     "source": "ASRM-PCD-069",
     "domain": 1,
     "category": "treatment_outcome",
@@ -213,16 +213,18 @@
   },
   {
     "id": "KN-016",
-    "parameter": "TSH cutoff for RPL evaluation",
-    "value": "<2.5 mIU/L",
-    "context": "Lower than general population cutoff of 4.0-5.0 mIU/L",
-    "source": "ASRM-PCD-069",
+    "parameter": "TSH upper limit for RPL/reproductive evaluation",
+    "value": "4.12 mIU/L",
+    "context": "2024 ASRM SCH guideline (PCD-014): TSH 2.5-4.0 is NOT associated with increased miscarriage; the historical <2.5 target (PCD-069, 2012) is no longer supported. Levothyroxine NOT recommended for SCH.",
+    "source": "ASRM-PCD-014",
     "domain": 1,
     "category": "diagnostic_threshold",
     "tags": [
       "TSH",
       "thyroid",
-      "RPL"
+      "RPL",
+      "SCH",
+      "paradigm shift"
     ]
   },
   {
@@ -940,10 +942,10 @@
   },
   {
     "id": "KN-068",
-    "parameter": "Asian BMI threshold for OGTT in PCOS",
-    "value": ">25 kg/m2",
-    "context": "Lower threshold for OGTT screening in Asian populations",
-    "source": "ASRM-PCD-073",
+    "parameter": "Asian BMI threshold for OGTT in PCOS (superseded)",
+    "value": ">25 kg/m2 (historical; now universal OGTT for all PCOS)",
+    "context": "Older BMI-stratified threshold from Amsterdam consensus. The 2023 guideline recommends 75g OGTT for ALL adults and adolescents with PCOS at diagnosis regardless of BMI",
+    "source": "ASRM-PCD-020",
     "domain": 3,
     "category": "diagnostic_threshold",
     "tags": [
@@ -954,10 +956,10 @@
   },
   {
     "id": "KN-069",
-    "parameter": "Non-Asian BMI threshold for OGTT in PCOS",
-    "value": ">30 kg/m2",
-    "context": "Standard threshold for OGTT screening in PCOS",
-    "source": "ASRM-PCD-073",
+    "parameter": "Non-Asian BMI threshold for OGTT in PCOS (superseded)",
+    "value": ">30 kg/m2 (historical; now universal OGTT for all PCOS)",
+    "context": "Older BMI-stratified threshold from Amsterdam consensus. The 2023 guideline recommends 75g OGTT for ALL adults and adolescents with PCOS at diagnosis regardless of BMI",
+    "source": "ASRM-PCD-020",
     "domain": 3,
     "category": "diagnostic_threshold",
     "tags": [
@@ -1066,16 +1068,17 @@
   },
   {
     "id": "KN-077",
-    "parameter": "GnRH agonist pretreatment OR (IVF for endometriosis)",
+    "parameter": "GnRH agonist pretreatment OR (IVF for endometriosis) — historical signal",
     "value": "4.28",
-    "context": "3-6 months GnRH agonist before IVF in endometriosis",
+    "context": "Reported from 3 small RCTs (165 women total, Sallam 2006 Cochrane); ESHRE 2022 does NOT recommend extended GnRH-agonist pretreatment before ART because live-birth benefit is uncertain. Interpret as historically proposed, not current standard of care.",
     "source": "ASRM-PCD-070",
     "domain": 4,
     "category": "treatment_outcome",
     "tags": [
       "GnRH agonist",
       "endometriosis",
-      "IVF"
+      "IVF",
+      "evidence-uncertain"
     ]
   },
   {
@@ -1094,15 +1097,16 @@
   },
   {
     "id": "KN-079",
-    "parameter": "Uterotubal transport abnormality rate in endometriosis",
+    "parameter": "Uterotubal transport abnormality rate in endometriosis — reported, awaiting confirmation",
     "value": "64% vs. 32% controls",
-    "context": "Abnormal uterotubal transport contributing to subfertility",
+    "context": "From scintigraphic study; ASRM source states this finding 'needs confirmation by others.' Reported but not yet replicated.",
     "source": "ASRM-PCD-070",
     "domain": 4,
     "category": "prevalence",
     "tags": [
       "endometriosis",
-      "uterotubal transport"
+      "uterotubal transport",
+      "awaiting-confirmation"
     ]
   },
   {
@@ -1135,16 +1139,17 @@
   },
   {
     "id": "KN-082",
-    "parameter": "Endometrioma resection threshold before IVF",
-    "value": ">4 cm",
-    "context": "Consider surgical resection before IVF if endometrioma >4 cm",
+    "parameter": "Endometrioma resection threshold before IVF — historical, not current recommendation",
+    "value": ">4 cm (historical)",
+    "context": "ASRM 2012 opinion noted this threshold but also stated surgery does NOT benefit asymptomatic endometrioma patients before IVF and acknowledged no size-outcome studies exist. ESHRE 2022 recommends AGAINST routine endometrioma surgery before ART to improve live birth. Surgery reserved mainly for pain or follicle access concerns.",
     "source": "ASRM-PCD-070",
     "domain": 4,
     "category": "diagnostic_threshold",
     "tags": [
       "endometrioma",
       "surgery",
-      "IVF"
+      "IVF",
+      "historical-threshold"
     ]
   },
   {
@@ -1291,7 +1296,7 @@
     "id": "KN-093",
     "parameter": "POI diagnostic FSH threshold",
     "value": ">25 IU/L",
-    "context": "Two elevated values 4+ weeks apart required for diagnosis",
+    "context": "Single elevated value sufficient for diagnosis; repeat after 4-6 weeks only if diagnostic uncertainty (2025 ASRM/ESHRE guideline)",
     "source": "ASRM-PCD-004",
     "domain": 5,
     "category": "diagnostic_threshold",
@@ -1694,9 +1699,9 @@
   },
   {
     "id": "KN-122",
-    "parameter": "Septate uterus post-repair LBR in RPL",
+    "parameter": "Septate uterus post-repair LBR in RPL (observational)",
     "value": "83.2%",
-    "context": "After hysteroscopic septum correction (range 77.4-90.9%)",
+    "context": "Observational data (Homer et al. 2000, range 77.4-90.9%) after hysteroscopic septum correction. 2024 ASRM (PCD-010): for infertility, resection 'may or may not' increase LBR; for RPL, miscarriage reduction observed (OR 0.45) but no RCT live-birth effect. Shared decision.",
     "source": "ASRM-PCD-069",
     "domain": 7,
     "category": "treatment_outcome",
@@ -3833,7 +3838,7 @@
     "parameter": "De novo mutations per year of paternal age",
     "value": "~1-2 additional per year",
     "context": "40-year-old father ~65 mutations vs. ~25 at age 20",
-    "source": "ASRM-EC-005",
+    "source": "ASRM-EC-004",
     "domain": 14,
     "category": "risk_factor",
     "tags": [
@@ -3873,9 +3878,9 @@
   {
     "id": "KN-278",
     "parameter": "States mandating fertility insurance",
-    "value": "20",
-    "context": "Only 14 mandate IVF specifically",
-    "source": "ASRM-EC-009",
+    "value": "22 + D.C.",
+    "context": "Only 14 mandate IVF specifically. Counts per ASRM/Women in Government (2025); mandate counts change frequently as new legislation passes.",
+    "source": "ASRM-EC-026",
     "domain": 14,
     "category": "ethics_threshold",
     "tags": [

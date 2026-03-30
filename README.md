@@ -1,8 +1,12 @@
-# The Stim Room for the REI Boards
+# Stim Room for the Boards
 
-A comprehensive, interactive study application for **Reproductive Endocrinology and Infertility (REI) fellowship board preparation** (ABOG subspecialty oral/certifying exam), built from systematic review of all current ASRM (American Society for Reproductive Medicine) practice committee documents and ethics committee opinions.
+**Version:** v0.81 (beta) | **Author:** Aleks S & the Agentic Swarm | **Inspired by a request from Liz R.**
 
-**Single-file HTML application** — open `ASRM_STUDY_GUIDE.html` in any browser. No server, no dependencies, no installation.
+> "remember to bring your towel when hitchhiking through the universe of REI boards"
+
+A comprehensive, interactive study application for **Reproductive Endocrinology and Infertility (REI) fellowship board preparation** (ABOG subspecialty oral/certifying exam). Independently authored study notes and teaching syntheses informed by published ASRM guidelines and landmark literature.
+
+**Single-file HTML application** — open `StimREIboards_v0_81.html` in any browser. No server, no dependencies, no installation.
 
 ## What's Inside
 
@@ -13,7 +17,7 @@ A comprehensive, interactive study application for **Reproductive Endocrinology 
 | Interactive Tutorials | 50 | Step-by-step walkthroughs with checkpoints, branching scenarios, and progressive disclosure |
 | Key Numbers | 313 | Searchable clinical cutoffs and thresholds with source citations |
 | Glossary | 86 | ASRM-sourced definitions |
-| Citations | 116 | Full ASRM document catalog with summaries |
+| Citations | 115 | Full ASRM document catalog with summaries |
 
 ### 15 ABOG Domains Covered
 
@@ -33,7 +37,14 @@ A comprehensive, interactive study application for **Reproductive Endocrinology 
 14. Ethics in REI
 15. Practice Management & Laboratory Standards
 
+## Getting Started
+
+On opening, you'll see a **title page** with license and legal information. Click **"Enter the Stim Room"** to reach the **Study Hub** — a dashboard with large tiles for each study mode. New users: click **"Take the Tour"** for a guided walkthrough of the UI.
+
 ## Study Modes
+
+### Study Hub
+Your home base. Nine study mode tiles with live stats (cards, mastered, streak, due). Below: all 15 ABOG domains with progress bars for quick access to domain-filtered flashcards.
 
 ### Flashcards
 Spaced-repetition (SM-2 algorithm) with domain and card-type filtering. Enhanced card backs show:
@@ -77,19 +88,20 @@ Board-style MCQ with substantive explanations. Filter by domain.
 
 ## Source Material
 
-All content is derived from **109 current ASRM documents** (73 practice committee + 36 ethics committee), systematically extracted and verified:
+Study notes are informed by published ASRM practice committee documents, ethics committee opinions, and landmark literature in reproductive medicine. Supporting reference files include:
 
-- **188 structured extracts** in `EXTRACTS/` — each document's key recommendations, clinical pearls, definitions, and seminal references
-- **ASRM Intelligence Database** (`ASRM_INTELLIGENCE_DB.md`) — 2,816-line board study reference organized by ABOG domain
-- **982 seminal paper citations** cataloged in `SEMINAL_PAPERS/manifest.md`, ranked by frequency across guidelines
+- **188 knowledge base summaries** in `knowledgebase/` — independently authored notes on key recommendations, clinical pearls, definitions, and seminal references
+- **Board study reference** (`ASRM_INTELLIGENCE_DB.md`) — 2,816-line teaching synthesis organized by ABOG domain
+- **982 seminal paper citations** cataloged in `SEMINAL_PAPERS/manifest.md`, ranked by frequency across guidelines (with PubMed links where available)
 
 ### Verification
 
-Every clinical number, recommendation, and cross-reference has been programmatically verified against source text:
+Structural cross-references and schema integrity are programmatically verified. Clinical content has been reviewed against source text in targeted passes but not exhaustively line-by-line:
 - Phase 1: 3 extraction verification reports (99%+ accuracy)
 - Phase 2: 30-card spot-check with source text side-by-side (30/30 confirmed)
-- Phase 5: Full cross-reference verification across all 572 cards, 121 topics, and 45 tutorials (843 issues found and repaired programmatically; 1 remaining = D12 coverage gap)
-- Phase 7: Browser testing of all 11 views (0 JS errors)
+- Phase 5: Full structural cross-reference verification across all 572 cards, 200 topics, and 50 tutorials (843 issues found and repaired programmatically)
+- Phase 7: Browser testing of all views including splash, study hub, and guide (0 JS errors)
+- Phase 11: CODEX clinical content review — 7 major findings corrected (RPL thyroid, POI diagnostic, OHSS freeze-all, oocyte counseling, endometriosis CI, citation layer, templated fields)
 
 See `VERIFICATION/` for detailed reports.
 
@@ -98,7 +110,7 @@ See `VERIFICATION/` for detailed reports.
 The study guide is a single HTML file with all data embedded. To rebuild after modifying any JSON data files:
 
 ```bash
-cp _template.html ASRM_STUDY_GUIDE.html && node _build_study_guide.js
+node _build_study_guide.js
 ```
 
 **Requirements:** Node.js (any recent version). No npm dependencies.
@@ -109,8 +121,8 @@ cp _template.html ASRM_STUDY_GUIDE.html && node _build_study_guide.js
 |---------|---------|
 | `_cards_upgraded_{A-E}.json` | 402 expert-upgraded flashcards |
 | `_cards_new_{A-E}.json` | 170 new expert flashcards |
-| `_ts_D*_all.json` (9 files) | 121 topic summaries |
-| `_tut_D*.json` (3 files) | 45 interactive tutorials |
+| `_ts_D*_all.json` (9 files) | 200 topic summaries |
+| `_tut_D*.json` (3 files) | 50 interactive tutorials |
 | `_key_numbers.json` | 313 clinical cutoffs |
 | `_definitions.json` | 86 glossary definitions |
 | `_citations.json` | 116 ASRM document citations |
@@ -133,23 +145,23 @@ cp _template.html ASRM_STUDY_GUIDE.html && node _build_study_guide.js
 - **Callout styling:** Amber (Know Cold), Red (Board Trap), Teal (Mechanism), Purple (Edge Case)
 - **Evidence badges:** Green (A), Blue (B), Gray (C)
 - **Theme toggle:** Persisted in localStorage
-- **Keyboard shortcuts:** j/k (scroll topics), b (bookmark), r (reveal checkpoint)
+- **Keyboard shortcuts:** j/k (scroll topics), b (bookmark), r (reveal checkpoint), Space (flip card), 1-5 (rate card)
+- **Splash page:** Title, license, legal disclaimer on every load
+- **Study Hub:** 9 mode tiles with descriptions, stats bar, domain grid
 
 ## Accessing Source Documents
 
-Source PDFs are not distributed in this repository due to copyright. All ASRM documents are **freely available** at [asrm.org](https://www.asrm.org/practice-guidance/practice-committee-documents/):
+All ASRM documents are **freely available** at [asrm.org](https://www.asrm.org/practice-guidance/practice-committee-documents/):
 
 - **Practice Committee Documents:** https://www.asrm.org/practice-guidance/practice-committee-documents/
 - **Ethics Committee Opinions:** https://www.asrm.org/practice-guidance/ethics-opinions/
 
-Seminal papers can be accessed via PubMed using the PMIDs listed in `SEMINAL_PAPERS/manifest.md`.
-
-The `_catalog_practice.json` and `_catalog_ethics.json` files contain confirmed direct URLs for every source document.
+Seminal papers can be accessed via PubMed using the PMIDs listed in `SEMINAL_PAPERS/manifest.md`. The `_catalog_practice.json` and `_catalog_ethics.json` files contain confirmed direct URLs for every source document.
 
 ## Repository Structure
 
 ```
-ASRM_STUDY_GUIDE.html          <- Open this in a browser
+StimREIboards_v*.html            <- Open this in a browser (versioned)
 _template.html                  <- HTML/CSS/JS without data
 _build_study_guide.js           <- Build script
 _verify_all.js                  <- Verification script
@@ -158,11 +170,12 @@ _repair_all.js                  <- Repair script
 _cards_upgraded_{A-E}.json      <- 402 expert flashcards
 _cards_new_{A-E}.json           <- 170 new flashcards
 _cards_batch_{1-5}.json         <- Original 402 cards (Phase 2, superseded)
-_ts_D*_all.json                 <- 121 topic summaries (9 files)
-_tut_D*.json                    <- 45 tutorials (3 files)
+_ts_D*_all.json                 <- 200 topic summaries (9 files)
+_tut_D*.json                    <- 50 tutorials (3 files)
 _key_numbers.json               <- 313 key numbers
 _definitions.json               <- 86 definitions
-_citations.json                 <- 116 ASRM citations
+_citations.json                 <- 115 ASRM citations
+_seminal_citations.json         <- Seminal paper lookup table
 
 ASRM_INTELLIGENCE_DB.md         <- Board study reference (15 domains, 2816 lines)
 ASRM_MANIFEST.json / .tsv       <- Master catalog of 148 ASRM documents
@@ -170,14 +183,18 @@ _catalog_practice.json           <- 73 practice document URLs
 _catalog_ethics.json             <- 36 ethics opinion URLs
 _catalog_pubmed.json             <- 458 PubMed records
 
-EXTRACTS/                        <- 188 structured markdown extracts
+knowledgebase/                   <- 188 structured knowledge base summaries
 SEMINAL_PAPERS/manifest.md       <- 982 citation manifest
 VERIFICATION/                    <- Verification and spot-check reports
 ```
 
-## License
+## Use Notice
 
-This is a private educational resource. ASRM guidelines are the intellectual property of the American Society for Reproductive Medicine. This project contains structured summaries and study materials derived from those guidelines for personal board preparation use only.
+This resource contains independently authored study notes, questions, and explanatory materials prepared for personal educational use. It is distributed without charge for personal study and teaching review only. It may not be sold, relicensed, republished, or redistributed as a standalone study product.
+
+**Source Materials:** This guide cites and links to original source materials for reference. All rights in cited source materials remain with their respective owners. Users should consult the original publications for authoritative wording, context, and updates.
+
+**Disclaimer:** This is an educational study tool only. It is **not medical advice** and must not be used for clinical decision-making or patient care. The authors and contributors disclaim all responsibility and liability for how this material is used. This resource is an independent study aid and is not affiliated with, endorsed by, or sponsored by ABOG, ACGME, ASRM, the American Medical Association, Elsevier, Fertility and Sterility, or any referenced journal, author, or institution. Provided "as is" without warranty of any kind. Use at your own risk.
 
 ## Author
 

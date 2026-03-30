@@ -479,7 +479,7 @@
             ],
             [
               "Endocrine",
-              "TSH (target <2.5), prolactin",
+              "TSH (upper limit 4.12; old <2.5 target superseded by 2024 PCD-014), prolactin",
               "Antithyroid antibodies (without TSH elevation), routine T4"
             ],
             [
@@ -510,7 +510,7 @@
         "id": "s4",
         "type": "teach",
         "heading": "The TSH Cutoff and Endocrine Assessment",
-        "content": "The RPL endocrine evaluation centers on TSH and prolactin. The TSH target for RPL patients is less than 2.5 mIU/L, which is lower than the general population cutoff of 4.0-5.0 mIU/L. The ASRM guideline presents this as an emerging consensus rather than a definitive threshold, but for board purposes, 2.5 is the number to know. Hyperprolactinemia warrants treatment with bromocriptine, which achieves an 85.7% live birth rate (N=64) compared to 52.4% untreated. This is one of the few RPL treatments with strong outcome data outside of antiphospholipid syndrome. Diabetes status also matters: well-controlled diabetes mellitus is NOT a risk factor for RPL, but uncontrolled diabetes IS associated with increased loss. The board may present a patient with well-managed type 2 diabetes and RPL; the correct answer is that her diabetes is not the cause and the standard RPL workup should proceed. Empiric progesterone supplementation may benefit women with three or more consecutive prior losses, though the evidence is insufficient for sporadic miscarriage. Routine endometrial biopsy is not recommended because it cannot reliably distinguish fertile from infertile women."
+        "content": "The RPL endocrine evaluation centers on TSH and prolactin. CRITICAL 2024 UPDATE: The 2024 ASRM subclinical hypothyroidism guideline (PCD-014) significantly changed thyroid management. The older <2.5 mIU/L RPL target is NO LONGER recommended. Key findings: (1) TSH between 2.5 and 4.0 mIU/L is NOT associated with increased miscarriage risk; (2) levothyroxine treatment for subclinical hypothyroidism has NOT been shown to reduce pregnancy loss or improve live birth outcomes; (3) the current upper limit is 4.12 mIU/L when lab-specific cutoffs are unavailable. The prior evidence for the <2.5 target was driven largely by the Abdel Rahman 2011 study, which was excluded for data integrity concerns. Only overt hypothyroidism (TSH above upper limit with low free T4) warrants treatment. Hyperprolactinemia warrants treatment with bromocriptine, which achieves an 85.7% live birth rate (N=64) compared to 52.4% untreated. Diabetes status also matters: well-controlled diabetes mellitus is NOT a risk factor for RPL, but uncontrolled diabetes IS associated with increased loss. Empiric progesterone supplementation may benefit women with three or more consecutive prior losses, though the evidence is insufficient for sporadic miscarriage. Routine endometrial biopsy is not recommended because it cannot reliably distinguish fertile from infertile women."
       },
       {
         "id": "s5",
@@ -518,19 +518,19 @@
         "prompt": "A 33-year-old woman with three first-trimester losses has a TSH of 3.8 mIU/L and a prolactin of 52 ng/mL (elevated). Her karyotype and her partner's karyotype are normal. aPL antibodies are negative. Sonohysterography is normal. What treatments do you initiate?",
         "branches": [
           {
-            "label": "A: Levothyroxine only, recheck TSH in 6 weeks",
+            "label": "A: Levothyroxine to target TSH <2.5 AND bromocriptine for hyperprolactinemia",
             "optimal": false,
-            "feedback": "Levothyroxine is appropriate for TSH 3.8 (above the 2.5 target), but you are missing the hyperprolactinemia. Elevated prolactin is associated with ovulatory dysfunction and RPL, and bromocriptine treatment achieves 85.7% live birth rate versus 52.4% untreated."
+            "feedback": "The levothyroxine is NOT indicated. Per the 2024 ASRM guideline (PCD-014), TSH 3.8 mIU/L is below the upper limit of 4.12 mIU/L and TSH between 2.5 and 4.0 is NOT associated with increased miscarriage. Levothyroxine for SCH has NOT been shown to reduce pregnancy loss. The older <2.5 target is superseded. However, bromocriptine IS correct for the hyperprolactinemia."
           },
           {
-            "label": "B: Levothyroxine to target TSH <2.5 AND bromocriptine for hyperprolactinemia",
+            "label": "B: Bromocriptine for hyperprolactinemia only; TSH 3.8 does NOT require levothyroxine per 2024 ASRM guideline",
             "optimal": true,
-            "feedback": "Correct. Both endocrine abnormalities require treatment. Levothyroxine should target TSH below 2.5 mIU/L. Bromocriptine corrects the hyperprolactinemia with excellent RPL outcome data (85.7% LBR). Also consider empiric progesterone given three or more consecutive losses."
+            "feedback": "Correct. Per the 2024 ASRM SCH guideline (PCD-014), TSH 3.8 mIU/L is within the normal range (upper limit 4.12 mIU/L). SCH at 2.5-4.0 is NOT associated with increased miscarriage, and levothyroxine for SCH has NOT been shown to reduce pregnancy loss. The prolactin of 52 does require treatment: bromocriptine achieves 85.7% LBR versus 52.4% untreated. Also consider empiric progesterone given three or more consecutive losses."
           },
           {
             "label": "C: No treatment; her TSH is within normal limits and prolactin may be a stress response",
             "optimal": false,
-            "feedback": "Incorrect on both counts. The RPL TSH target is <2.5 mIU/L, not the general population cutoff of 4.0-5.0. Her TSH of 3.8 warrants treatment. A prolactin of 52 is significantly elevated and unlikely to represent a stress artifact. Confirmation with a fasting, resting prolactin may be reasonable, but dismissing it is not."
+            "feedback": "Half right, half wrong. Her TSH of 3.8 IS within normal limits per the 2024 guideline (upper limit 4.12), so no levothyroxine is needed. However, a prolactin of 52 is significantly elevated and unlikely to represent a stress artifact. Bromocriptine treatment is indicated with excellent RPL outcome data (85.7% LBR)."
           }
         ]
       },
@@ -538,7 +538,7 @@
         "id": "s6",
         "type": "teach",
         "heading": "Anatomic Assessment and the Septate Uterus",
-        "content": "Uterine anomalies are found in 12.6% of RPL patients compared to 4.3% in the general fertile population, a nearly threefold increase. The septate uterus commands attention because it is simultaneously the most common anomaly in RPL AND the most treatable. Its pregnancy loss rate is 44.3%, the highest among anomaly types (bicornuate 36.0%, arcuate 25.7%). Hysteroscopic correction of a septate uterus achieves an 83.2% live birth rate (range 77.4-90.9%), making it one of the most gratifying interventions in RPL management. Anatomic assessment should be performed via HSG, sonohysterography, or hysteroscopy. The board-relevant teaching point is the hierarchy: septate (44.3% loss, correctable) versus bicornuate (36.0%, not correctable hysteroscopically) versus arcuate (25.7%, usually no intervention). Distinguishing a septate from a bicornuate uterus is clinically essential because management differs completely. Three-dimensional ultrasound or MRI can differentiate fundal contour (smooth in septate, indented in bicornuate) when clinical imaging is ambiguous."
+        "content": "Uterine anomalies are found in 12.6% of RPL patients compared to 4.3% in the general fertile population, a nearly threefold increase. The septate uterus commands attention because it is simultaneously the most common anomaly in RPL AND the most treatable. Its pregnancy loss rate is 44.3%, the highest among anomaly types (bicornuate 36.0%, arcuate 25.7%). Observational data report an 83.2% live birth rate (range 77.4-90.9%) after hysteroscopic septum correction in RPL patients (Homer et al. 2000). However, the 2024 ASRM guideline (PCD-010) notes that no RCT has demonstrated a live-birth benefit, and septum resection for RPL is framed as a shared decision rather than a categorical recommendation. Anatomic assessment should be performed via HSG, sonohysterography, or hysteroscopy. The board-relevant teaching point is the hierarchy: septate (44.3% loss, correctable) versus bicornuate (36.0%, not correctable hysteroscopically) versus arcuate (25.7%, usually no intervention). Distinguishing a septate from a bicornuate uterus is clinically essential because management differs completely. Three-dimensional ultrasound or MRI can differentiate fundal contour (smooth in septate, indented in bicornuate) when clinical imaging is ambiguous."
       },
       {
         "id": "s7",
@@ -556,7 +556,7 @@
         "id": "s9",
         "type": "summary",
         "heading": "Takeaways",
-        "content": "RPL is defined as 2+ failed clinical (not biochemical) pregnancies. The workup has five components: parental karyotypes, aPL antibodies (3 specific tests), anatomic assessment, TSH (<2.5 target) plus prolactin, and male karyotype plus DNA fragmentation. Up to 50% remain unexplained but carry >50-60% success on next attempt. Six categories of testing are explicitly NOT recommended. Septate uterus is the most common and most treatable anomaly (83.2% LBR post-repair). APS is the only proven treatable cause (aspirin + heparin = 74.3% LBR).",
+        "content": "RPL is defined as 2+ failed clinical (not biochemical) pregnancies. The workup has five components: parental karyotypes, aPL antibodies (3 specific tests), anatomic assessment, TSH (upper limit 4.12 per 2024 PCD-014; old <2.5 target superseded) plus prolactin, and male karyotype plus DNA fragmentation. Up to 50% remain unexplained but carry >50-60% success on next attempt. Six categories of testing are explicitly NOT recommended. Septate uterus is the most common and most treatable anomaly (83.2% LBR post-repair in observational data; no RCT live-birth evidence; shared decision per 2024 ASRM). APS is the only proven treatable cause (aspirin + heparin = 74.3% LBR).",
         "testCards": [
           "D07-001",
           "D07-002",
@@ -1394,18 +1394,18 @@
         "id": "s1",
         "type": "teach",
         "heading": "Ethics, Terminology, and the Age Factor",
-        "content": "Planned oocyte cryopreservation, also called social or elective egg freezing, refers to cryopreservation for non-medical reasons to defer childbearing. ASRM affirmed this as ethically permissible in 2018 and reinforced the position in 2024. The critical distinction from medically indicated fertility preservation is that there is no time pressure from an impending gonadotoxic treatment. Two foundational counseling facts anchor every conversation. First, age at freezing is the most critical factor for future success. The relationship between age at vitrification and per-oocyte live birth rate is steep: approximately 5-7% per oocyte thawed at age less than 35, declining to 3-5% at 35-37, 2-3% at 38-40, and 1-2% at greater than 40 with diminishing returns. Second, storage duration does not affect outcomes. Vitrified oocytes do not degrade over time, meaning a patient who freezes at 32 and uses her eggs at 42 has the success rate of a 32-year-old, not a 42-year-old. ASRM explicitly states that oocyte cryopreservation should NOT be marketed as an insurance policy, because outcomes are not guaranteed and many women never return to use their cryopreserved oocytes."
+        "content": "Planned oocyte cryopreservation, also called social or elective egg freezing, refers to cryopreservation for non-medical reasons to defer childbearing. ASRM affirmed this as ethically permissible in 2018 and reinforced the position in 2024. The critical distinction from medically indicated fertility preservation is that there is no time pressure from an impending gonadotoxic treatment. Two foundational counseling facts anchor every conversation. First, age at freezing is the most critical factor for future success. The relationship between age at vitrification and per-oocyte live birth rate is steep: approximately 5-7% per oocyte thawed at age less than 35, declining to 3-5% at 35-37, 2-3% at 38-40, and 1-2% at greater than 40 with diminishing returns. The age-stratified oocyte targets frequently cited in counseling (15-20, 20-25, 25-30+, 30-40+ by age bracket) derive from modeling studies by Goldman (2017) and Cobo (2018), not from RCTs; ASRM PCD-034 (2021) explicitly states there are no randomized controlled trials to address the number of oocytes needed. Second, storage duration does not affect outcomes. Vitrified oocytes do not degrade over time, meaning a patient who freezes at 32 and uses her eggs at 42 has the success rate of a 32-year-old, not a 42-year-old. ASRM explicitly states that oocyte cryopreservation should NOT be marketed as an insurance policy, because outcomes are not guaranteed and many women never return to use their cryopreserved oocytes."
       },
       {
         "id": "s2",
         "type": "reveal",
-        "heading": "Age-Specific Oocyte Cryopreservation Outcomes",
+        "heading": "Age-Specific Oocyte Cryopreservation Outcomes (Modeling Estimates, Goldman 2017/Cobo 2018)",
         "table": {
           "columns": [
             "Age at Freeze",
             "Oocyte Survival",
             "LBR per Oocyte Thawed",
-            "Oocytes for ~70% Chance of 1 Live Birth"
+            "Modeling Estimate: Oocytes for ~70% Chance of 1 LB"
           ],
           "rows": [
             [
@@ -1443,12 +1443,12 @@
           {
             "label": "A: Eight oocytes is sufficient for a good chance; she can stop here",
             "optimal": false,
-            "feedback": "At age 38-40, the estimated number of oocytes needed for approximately 70% chance of one live birth is 25-30+. Eight oocytes would give her roughly a 20-25% chance. She should be counseled about the gap and offered additional cycles."
+            "feedback": "At age 38-40, modeling estimates (Goldman 2017/Cobo 2018) suggest approximately 25-30+ oocytes for a ~70% chance of one live birth. Eight oocytes would give her a substantially lower probability. She should be counseled about the gap and offered additional cycles, while disclosing that these are modeling-derived estimates with limited predictive precision -- ASRM states there are no RCTs to address the number of oocytes needed."
           },
           {
             "label": "B: Counsel that 25-30+ oocytes are estimated for ~70% chance at her age; recommend considering additional cycles",
             "optimal": true,
-            "feedback": "Correct. At 38-40, per-oocyte LBR is approximately 2-3%, requiring 25-30+ oocytes for a ~70% probability of one live birth. With 8 oocytes from one cycle, she would need 2-3 additional cycles to reach that target, depending on response. Be transparent about the ASRM statement that evidence is insufficient to reliably predict individual live birth rates, but provide the best available estimates. Multiple stimulation cycles should be considered to maximize chances."
+            "feedback": "Correct. At 38-40, per-oocyte LBR is approximately 2-3%, and modeling estimates (Goldman 2017/Cobo 2018) suggest 25-30+ oocytes for a ~70% probability of one live birth. With 8 oocytes from one cycle, she would likely need 2-3 additional cycles to approach that estimate. Be transparent that ASRM PCD-034 states there are no RCTs to address the number of oocytes needed and that evidence is insufficient to reliably predict individual live birth rates. These modeling estimates provide the best available framework for counseling but are not definitive ASRM thresholds."
           },
           {
             "label": "C: At 38 with AMH 1.4, egg freezing has diminishing returns; recommend pursuing conception now instead",
@@ -1479,7 +1479,7 @@
         "id": "s7",
         "type": "summary",
         "heading": "Takeaways",
-        "content": "Social oocyte cryopreservation is ethically permissible (ASRM 2018/2024). Age at freezing is the single most critical factor. Target oocyte numbers: 15-20 at <35, 20-25 at 35-37, 25-30+ at 38-40. Storage duration does not affect quality. Vitrification is standard (cooling >-10,000 deg C/min; warming rate equally important). Should NOT be marketed as insurance. Evidence is insufficient for reliable individual LBR prediction. Cost: $5K-15K per cycle + $500-1K/year storage.",
+        "content": "Social oocyte cryopreservation is ethically permissible (ASRM 2018/2024). Age at freezing is the single most critical factor. Modeling estimates (Goldman 2017/Cobo 2018, not ASRM thresholds) for oocyte numbers: 15-20 at <35, 20-25 at 35-37, 25-30+ at 38-40 -- ASRM PCD-034 states no RCTs address the number needed. Storage duration does not affect quality. Vitrification is standard (cooling >-10,000 deg C/min; warming rate equally important). Should NOT be marketed as insurance. Evidence is insufficient for reliable individual LBR prediction. Cost: $5K-15K per cycle + $500-1K/year storage.",
         "testCards": [
           "D09-006",
           "D09-008",
