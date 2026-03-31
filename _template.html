@@ -1322,7 +1322,7 @@ function renderReference(el){el.textContent='';const v=h('div','reference-view f
   const wrap=h('div','');wrap.id='ref-table-wrap';v.appendChild(wrap);el.appendChild(v);filterRef();}
 
 function filterRef(){const q=($('ref-search')?.value||'').toLowerCase();
-  let items=KEY_NUMBERS;if(q)items=items.filter(k=>(k.parameter+' '+k.value+' '+(k.context||'')+' '+(k.category||'')).toLowerCase().includes(q));
+  let items=KEY_NUMBERS;if(q)items=items.filter(k=>(k.id+' '+k.parameter+' '+k.value+' '+(k.context||'')+' '+(k.category||'')).toLowerCase().includes(q));
   const groups={};items.forEach(k=>{const cat=k.category||'Other';if(!groups[cat])groups[cat]=[];groups[cat].push(k);});
   const wrap=$('ref-table-wrap');if(!wrap)return;wrap.textContent='';
   if(!items.length){wrap.appendChild(h('p','muted','No matching entries.'));return;}
