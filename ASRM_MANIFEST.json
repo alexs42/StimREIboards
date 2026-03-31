@@ -1,5 +1,16 @@
 [
   {
+    "id": "_NOTE",
+    "title": "ID NAMESPACE WARNING: This manifest uses PubMed publication-order IDs. The live app uses _citations.json which uses ASRM website positional-order IDs (aligned with _catalog_ethics.json). Four EC IDs map to DIFFERENT documents across the two files.",
+    "collisions": {
+      "EC-012": { "manifest": "Financial risk-sharing or refund programs", "citations_json": "Telemedical delivery of fertility care" },
+      "EC-031": { "manifest": "Access to fertility services by transgender/nonbinary persons", "citations_json": "Fertility treatment when prognosis is very poor or futile" },
+      "EC-032": { "manifest": "Consideration of the gestational carrier", "citations_json": "Interests, obligations, and rights in gamete and embryo donation" },
+      "EC-033": { "manifest": "Planned oocyte cryopreservation", "citations_json": "Disclosure of sex when incidentally revealed as part of PGT" }
+    },
+    "canonical_authority": "_citations.json (aligned with _catalog_ethics.json). This manifest is a reference catalog only — not consumed by the build script."
+  },
+  {
     "id": "ASRM-EC-001",
     "pmid": "41786404",
     "title": "Compassionate transfer: patient requests for embryo transfer for nonreproductive purposes: an Ethics Committee opinion.",
