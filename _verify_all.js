@@ -229,6 +229,129 @@ tutorials.forEach(tut => {
   });
 });
 
+// ─── 4b. DEFINITIONS ──────────────────────────────────────
+console.log(`Verifying ${definitions.length} definitions...`);
+
+// Source fields may abbreviate several documents, e.g. "ASRM-PCD-012/046" for PCD-012 and PCD-046.
+function expandSourceIds(src) {
+  const s = String(src || '').trim();
+  if (!s) return [];
+  const parts = s.split('/').map(x => x.trim()).filter(Boolean);
+  if (parts.length < 2) return [s];
+  const m = parts[0].match(/^(.*-)(\d+[a-z]?)$/i);
+  if (!m) return [s];
+  return [parts[0], ...parts.slice(1).map(p => (/^\d+[a-z]?$/i.test(p) ? m[1] + p : p))];
+}
+
+definitions.forEach(d => {
+  const id = d.id || '???';
+  if (!/^DEF-\d+$/.test(d.id || '')) issue('MAJOR', 'def-schema', id, `Invalid ID format: "${d.id}"`);
+  if (!d.term) issue('MAJOR', 'def-schema', id, 'Missing term');
+  if (!d.definition) issue('MAJOR', 'def-schema', id, 'Missing definition');
+  if (!d.source) { issue('MINOR', 'def-citation', id, 'No source'); return; }
+  const ids = expandSourceIds(d.source);
+  if (ids.length > 1) issue('MINOR', 'def-citation-compound', id, `Compound source "${d.source}" (the app links ${ids.join(' and ')}); list each document ID separately`);
+  ids.forEach(cid => { if (!citIds.has(cid)) issue('MAJOR', 'def-citation-broken', id, `Source "${cid}" not in _citations.json`); });
+});
+
+// ─── 4c. CITATION CATALOG ─────────────────────────────────
+console.log(`Verifying ${citations.length} citations...`);
+
+const normTitle = s => String(s || '').toLowerCase().replace(/\(\d{4}\)/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const byTitle = new Map();
+const byUrl = new Map();
+citations.forEach(c => {
+  if (!c.domains || !c.domains.length) issue('MINOR', 'citation-schema', c.id, 'Empty domains list (the entry is hidden from every domain filter in the Citations view)');
+  if (c.url && !/^https:\/\//.test(c.url)) issue('MAJOR', 'citation-url', c.id, `URL is not https: ${c.url}`);
+  const t = normTitle(c.title);
+  if (t) byTitle.set(t, [...(byTitle.get(t) || []), c.id]);
+  if (c.url) byUrl.set(c.url, [...(byUrl.get(c.url) || []), c.id]);
+});
+byTitle.forEach(ids => {
+  if (ids.length > 1) issue('MINOR', 'citation-duplicate', ids.join('+'), `Same title under ${ids.length} IDs; confirm they are distinct versions, otherwise merge them`);
+});
+byUrl.forEach((ids, url) => {
+  if (ids.length > 1) issue('MINOR', 'citation-duplicate-url', ids.join('+'), `Same URL under ${ids.length} IDs: ${url}`);
+});
+
+// A card's citation label that shares no word stem with the catalog title of the cited ID usually means
+// the card points at the wrong document. This is a heuristic; review each reported card.
+const LABEL_STOPWORDS = new Set(['asrm', 'committee', 'opinion', 'guideline', 'guidelines', 'practice', 'ethics',
+  'document', 'statement', 'position', 'update', 'updated']);
+const citTitle = new Map(citations.map(c => [c.id, String(c.title || '').toLowerCase()]));
+const sharesStem = (words, title) => words.some(w => title.includes(w.slice(0, 6)));
+const labelWords = s => String(s || '').toLowerCase().replace(/\b(19|20)\d\d\b/g, '')
+  .split(/[^a-z]+/).filter(w => w.length > 3 && !LABEL_STOPWORDS.has(w));
+cards.forEach(c => (c.back?.citations || []).forEach(ci => {
+  if (!ci || !ci.id || !/^ASRM-/.test(ci.id) || !ci.short || !citTitle.has(ci.id)) return;
+  const words = labelWords(ci.short);
+  if (words.length >= 2 && !sharesStem(words, citTitle.get(ci.id))) {
+    issue('MINOR', 'card-citation-label', c.id, `Label "${ci.short}" does not match ${ci.id} ("${citations.find(x => x.id === ci.id).title}")`);
+  }
+}));
+
+// ─── 4d. TUTORIAL STEP CONTENT (fields the app displays) ──
+tutorials.forEach(tut => (tut.steps || []).forEach(s => {
+  const where = `step ${s.id || '?'}`;
+  if ((s.type === 'teach' || s.type === 'summary') && !(s.heading || s.title)) issue('MINOR', 'tut-step', tut.id, `${where}: no heading`);
+  if ((s.type === 'teach' || s.type === 'summary') && !s.content) issue('MAJOR', 'tut-step', tut.id, `${where}: no content`);
+  if ((s.type === 'checkpoint' || s.type === 'scenario') && !s.prompt) issue('MAJOR', 'tut-step', tut.id, `${where}: no prompt`);
+  if (s.type === 'reveal') {
+    if (!s.table || !Array.isArray(s.table.columns) || !Array.isArray(s.table.rows)) {
+      issue('MAJOR', 'tut-step', tut.id, `${where}: reveal step without a table`);
+    } else {
+      s.table.rows.forEach((r, i) => {
+        if (!Array.isArray(r) || r.length !== s.table.columns.length)
+          issue('MINOR', 'tut-table', tut.id, `${where}: row ${i + 1} has ${Array.isArray(r) ? r.length : 'no'} cells for ${s.table.columns.length} columns`);
+      });
+    }
+  }
+  (s.branches || []).forEach((b, i) => { if (!(b.label || b.text)) issue('MAJOR', 'tut-step', tut.id, `${where}: branch ${i + 1} has no label`); });
+}));
+
+// ─── 4e. TOPIC TABLES ─────────────────────────────────────
+topics.forEach(ts => (ts.sections || []).forEach(sec => {
+  if (typeof sec.content !== 'string') return;
+  let columns = null;
+  sec.content.split('\n').forEach(line => {
+    const t = line.trim();
+    if (!t.startsWith('|')) { columns = null; return; }
+    const cells = t.replace(/^\|/, '').replace(/\|$/, '').split('|').map(x => x.trim());
+    if (cells.every(x => /^:?-+:?$/.test(x))) return;   // header separator row
+    if (columns === null) { columns = cells.length; return; }
+    if (cells.length !== columns) issue('MINOR', 'topic-table', ts.id, `Table row has ${cells.length} cells for ${columns} columns: "${t.slice(0, 60)}"`);
+  });
+}));
+
+// ─── 4f. SEMINAL CITATIONS ────────────────────────────────
+const seminal = loadJSON('_seminal_citations.json') || [];
+const semIds = new Set();
+seminal.forEach(s => {
+  if (semIds.has(s.id)) issue('MAJOR', 'seminal-duplicate', s.id, 'Duplicate seminal ID in _seminal_citations.json');
+  semIds.add(s.id);
+});
+cards.forEach(c => (c.back?.citations || []).forEach(ci => {
+  if (ci && ci.id && ci.id.startsWith('SEM-') && !semIds.has(ci.id))
+    issue('MINOR', 'card-seminal-unindexed', c.id, `${ci.id} is not in _seminal_citations.json (the app shows it as not yet indexed)`);
+}));
+
+// ─── 4g. KNOWLEDGE BASE FILE IDS ──────────────────────────
+// The knowledgebase/ notes are not used by the app, but an ID prefix should name the same document as
+// _citations.json. A file name sharing no word stem with the catalog title for its ID is flagged
+// (heuristic); IDs absent from the catalog are listed for information.
+const kbDir = path.join(DIR, 'knowledgebase');
+if (fs.existsSync(kbDir)) {
+  fs.readdirSync(kbDir).filter(f => f.endsWith('.md')).sort().forEach(f => {
+    const m = f.match(/^(ASRM-[A-Z]+-\d+[a-z]?)_(.+)\.md$/);
+    if (!m) return;
+    const [, kid, slug] = m;
+    if (!citTitle.has(kid)) { issue('INFO', 'kb-unindexed', kid, `knowledgebase/${f} uses an ID that is not in _citations.json`); return; }
+    const words = slug.toLowerCase().split('_').filter(w => w.length > 4 && !/\d/.test(w));
+    if (words.length && !sharesStem(words, citTitle.get(kid)))
+      issue('MINOR', 'kb-id-mismatch', kid, `knowledgebase/${f} appears to describe a different document than ${kid} ("${citations.find(x => x.id === kid).title}")`);
+  });
+}
+
 // ─── 5. CROSS-DATA CONSISTENCY ─────────────────────────────
 console.log('Checking cross-data consistency...');
 
@@ -302,18 +425,21 @@ console.log('\n--- SUMMARY BY CATEGORY ---');
 const catSummary = {};
 issues.forEach(i => {
   const key = i.category;
-  if (!catSummary[key]) catSummary[key] = { MAJOR: 0, MINOR: 0 };
+  if (!catSummary[key]) catSummary[key] = { MAJOR: 0, MINOR: 0, INFO: 0 };
   catSummary[key][i.severity]++;
 });
-console.log(`${'Category'.padEnd(30)} MAJOR  MINOR`);
+console.log(`${'Category'.padEnd(30)} MAJOR  MINOR   INFO`);
 Object.entries(catSummary).sort().forEach(([cat, counts]) => {
-  console.log(`${cat.padEnd(30)} ${String(counts.MAJOR).padStart(5)}  ${String(counts.MINOR).padStart(5)}`);
+  console.log(`${cat.padEnd(30)} ${String(counts.MAJOR).padStart(5)}  ${String(counts.MINOR).padStart(5)}  ${String(counts.INFO).padStart(5)}`);
 });
 
-console.log(`\n${'TOTAL'.padEnd(30)} ${String(major.length).padStart(5)}  ${String(minor.length).padStart(5)}`);
+console.log(`\n${'TOTAL'.padEnd(30)} ${String(major.length).padStart(5)}  ${String(minor.length).padStart(5)}  ${String(info.length).padStart(5)}`);
 
 // Write full report to file
 const report = issues.map(i => `${i.severity}\t${i.category}\t${i.itemId}\t${i.msg}`).join('\n');
 fs.writeFileSync(path.join(DIR, 'VERIFICATION/_verify_full_report.tsv'),
   `severity\tcategory\titemId\tmessage\n${report}`);
 console.log('\nFull report written to VERIFICATION/_verify_full_report.tsv');
+
+// A non-zero exit code lets scripts and CI stop on MAJOR issues.
+process.exitCode = major.length ? 1 : 0;

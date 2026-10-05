@@ -12,13 +12,26 @@
  * 6. Tutorial relatedSummaries remapping (94 refs)
  * 7. Topic/Tutorial citation ID extraction from verbose strings
  * 8. D01 section heading→title rename
+ *
+ * This is a one-time migration that has already been applied to the data in this repository. Every
+ * step leaves data that is already in canonical form unchanged, so running it again on the current
+ * data changes nothing (the summary then reports that no file needs changes).
+ *
+ * Usage: node _repair_all.js            dry run: report which files would change, write nothing
+ *        node _repair_all.js --write    apply the changes
  */
 
 const fs = require('fs');
 const path = require('path');
 const DIR = __dirname;
 
+const WRITE = process.argv.includes('--write');
+
+// Results are held in memory until the end, so later steps see earlier steps' output in a dry run too.
+const pending = new Map();
+
 function loadJSON(f) {
+  if (pending.has(f)) return JSON.parse(JSON.stringify(pending.get(f)));
   const fp = path.join(DIR, f);
   if (!fs.existsSync(fp)) return null;
   const data = JSON.parse(fs.readFileSync(fp, 'utf8'));
@@ -29,8 +42,21 @@ function loadJSON(f) {
 }
 
 function saveJSON(f, data) {
-  fs.writeFileSync(path.join(DIR, f), JSON.stringify(data, null, 2));
-  console.log(`  Saved ${f} (${data.length} items)`);
+  pending.set(f, JSON.parse(JSON.stringify(data)));
+}
+
+// Writes (with --write) or lists (dry run) only the files whose content actually changed. The original
+// file's trailing-newline convention is preserved.
+function flush() {
+  const changed = [];
+  for (const [f, data] of pending) {
+    const fp = path.join(DIR, f);
+    const raw = fs.existsSync(fp) ? fs.readFileSync(fp, 'utf8') : null;
+    if (raw !== null && JSON.stringify(JSON.parse(raw)) === JSON.stringify(data)) continue;
+    changed.push(f);
+    if (WRITE) fs.writeFileSync(fp, JSON.stringify(data, null, 2) + (raw && raw.endsWith('\n') ? '\n' : ''));
+  }
+  return changed;
 }
 
 let totalFixes = 0;
@@ -52,7 +78,7 @@ console.log('--- 1. Topic Summary Normalization ---');
 function normalizeBoardTraps(traps) {
   if (!Array.isArray(traps)) return [];
   return traps.map(t => {
-    if (typeof t === 'object' && t.trap) return t; // already correct
+    if (t && typeof t === 'object') return { trap: String(t.trap || t.wrong || ''), truth: String(t.truth || t.correct || '') }; // already structured
     if (typeof t !== 'string') return { trap: String(t), truth: '' };
     let s = t;
     // Strip "Trap: " prefix
@@ -163,8 +189,9 @@ topicFiles.forEach(file => {
       subtitle: t.subtitle || '',
       readTime: t.readTime || 0,
       sections: [],
-      knowCold: [],
-      boardTraps: [],
+      // Keep fields that are already in canonical form; the legacy branches below fill them otherwise.
+      knowCold: Array.isArray(t.knowCold) ? t.knowCold : [],
+      boardTraps: Array.isArray(t.boardTraps) ? normalizeBoardTraps(t.boardTraps) : [],
       relatedCards: t.relatedCards || [],
       relatedNumbers: t.relatedNumbers || [],
       citations: []
@@ -283,8 +310,17 @@ const cardFiles = [
   ...fs.readdirSync(DIR).filter(f => f.match(/^_cards_new_[A-E]\.json$/))
 ].sort();
 
+// New IDs continue after the highest SEM-### already in use, and a PMID that already has an ID keeps
+// it, so a re-run can never assign an ID that belongs to a different paper.
 let seminalIdCounter = 1;
 const seminalIdMap = new Map(); // pmid → SEM-ID for dedup
+[...(loadJSON('_seminal_citations.json') || []),
+ ...cardFiles.flatMap(f => (loadJSON(f) || []).flatMap(c => c.back?.citations || []))].forEach(ci => {
+  const m = /^SEM-(\d+)$/.exec((ci && ci.id) || '');
+  if (!m) return;
+  seminalIdCounter = Math.max(seminalIdCounter, parseInt(m[1], 10) + 1);
+  if (ci.pmid && !seminalIdMap.has(String(ci.pmid))) seminalIdMap.set(String(ci.pmid), ci.id);
+});
 
 cardFiles.forEach(file => {
   const cards = loadJSON(file);
@@ -296,12 +332,12 @@ cardFiles.forEach(file => {
     c.back.citations.forEach(cit => {
       if (cit.id) return; // already has ID
       // Generate synthetic ID
-      if (cit.pmid && seminalIdMap.has(cit.pmid)) {
-        cit.id = seminalIdMap.get(cit.pmid);
+      if (cit.pmid && seminalIdMap.has(String(cit.pmid))) {
+        cit.id = seminalIdMap.get(String(cit.pmid));
       } else {
         const id = `SEM-${String(seminalIdCounter++).padStart(3, '0')}`;
         cit.id = id;
-        if (cit.pmid) seminalIdMap.set(cit.pmid, id);
+        if (cit.pmid) seminalIdMap.set(String(cit.pmid), id);
       }
       if (!cit.seminal) cit.seminal = true;
       fixes++;
@@ -322,8 +358,12 @@ console.log('\n--- 3. Broken Citation ID Fixes ---');
 const citIdFixes = {
   'ASRM-PC-052': 'ASRM-PCD-052',  // Missing PCD prefix
   // ASRM-PC-082 doesn't exist in catalog — add it
-  // ASRM-EC-031 and EC-012 don't exist — add them
+  // ASRM-EC-031 doesn't exist — add it
 };
+// A fix applies only while the old ID is not itself a catalogued document. ASRM-PC-052 has since been
+// added to _citations.json (Diagnostic Evaluation of the Infertile Male), and ASRM-PCD-052 is a
+// different document (Hereditary Gynecologic Cancers), so remapping it now would corrupt citations.
+const shouldRemap = id => Boolean(citIdFixes[id]) && !citIds.has(id);
 
 // Add missing citations to _citations.json
 const missingCitations = [
@@ -350,19 +390,9 @@ const missingCitations = [
     extractFile: '',
     summary: 'Earlier version of futility guidance. Defines futile as <1% LBR per cycle and very poor prognosis as 1-5%. Discusses ethical obligations around treatment refusal and shared decision-making.',
     domains: [14]
-  },
-  {
-    id: 'ASRM-EC-012',
-    title: 'Disposition of Abandoned Embryos',
-    year: 2013,
-    category: 'Ethics Committee',
-    journal: 'Fertil Steril 2013',
-    doi: '',
-    url: 'https://www.asrm.org/practice-guidance/ethics-opinions/',
-    extractFile: '',
-    summary: 'Addresses ethical considerations for embryos deemed abandoned when patients cannot be contacted. Discusses disposition options and clinic obligations.',
-    domains: [14]
   }
+  // ASRM-EC-012 is deliberately not added here. In the canonical ID namespace it is the telemedicine
+  // opinion, which _repair_p1_citations.js defines; an "Abandoned Embryos" entry would be wrong.
 ];
 
 missingCitations.forEach(mc => {
@@ -383,7 +413,7 @@ cardFiles.forEach(file => {
   let fixes = 0;
   cards.forEach(c => {
     (c.back?.citations || []).forEach(cit => {
-      if (citIdFixes[cit.id]) {
+      if (shouldRemap(cit.id)) {
         cit.id = citIdFixes[cit.id];
         fixes++;
         fix('citation ID format');
@@ -399,7 +429,7 @@ cardFiles.forEach(file => {
 // Fix in key numbers
 let knFixes = 0;
 keyNumbers.forEach(kn => {
-  if (citIdFixes[kn.source]) {
+  if (shouldRemap(kn.source)) {
     kn.source = citIdFixes[kn.source];
     knFixes++;
     fix('KN citation format');
@@ -618,8 +648,11 @@ topicFiles.forEach(file => {
 // ═══════════════════════════════════════════════════════════
 // SUMMARY
 // ═══════════════════════════════════════════════════════════
+const changedFiles = flush();
 console.log('\n' + '='.repeat(50));
-console.log(`TOTAL FIXES APPLIED: ${totalFixes}`);
+console.log(`Repair operations run: ${totalFixes}`);
+if (!changedFiles.length) console.log('No data file needs changes.');
+else console.log(`${WRITE ? 'Files changed' : 'Files that would change (run with --write to apply)'}: ${changedFiles.join(', ')}`);
 console.log('='.repeat(50));
-console.log('\nNext: run _verify_all.js to check remaining issues');
-console.log('Then: cp _template.html ASRM_STUDY_GUIDE.html && node _build_study_guide.js\n');
+console.log('\nNext: run node _verify_all.js to check remaining issues');
+console.log('Then: node _build_study_guide.js\n');
