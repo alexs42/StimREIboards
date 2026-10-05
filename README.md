@@ -6,7 +6,7 @@
 
 A comprehensive, interactive study application for **Reproductive Endocrinology and Infertility (REI) fellowship board preparation** (ABOG subspecialty oral/certifying exam). Independently authored study notes and teaching syntheses informed by published ASRM guidelines and landmark literature.
 
-**Single-file HTML application** — open `StimREIboards_v0_81.html` in any browser. No server, no dependencies, no installation.
+**Single-file HTML application** — open `StimREIboards_v0_81.html` in any browser. No server, no dependencies, no installation. Fonts load from Google Fonts when a network connection is available; offline, the browser's fallback fonts are used.
 
 ## What's Inside
 
@@ -47,7 +47,7 @@ On opening, you'll see a **title page** with license and legal information. Clic
 Your home base. Nine study mode tiles with live stats (cards, mastered, streak, due). Below: all 15 ABOG domains with progress bars for quick access to domain-filtered flashcards.
 
 ### Flashcards
-Spaced-repetition (SM-2 algorithm) with domain and card-type filtering. Enhanced card backs show:
+Spaced repetition (SM-2 algorithm) with filters for domain, card type, difficulty level (1 to 4), and review status (All, Due, New, Weak). Weak cards are those that lapsed on their last review or carry a low ease factor. Enhanced card backs show:
 - **Evidence grades** (A/B/C color-coded badges)
 - **Mechanism** — pathophysiology/pharmacology explanations
 - **Board Trap** — common exam mistakes and why they're wrong
@@ -58,7 +58,7 @@ Spaced-repetition (SM-2 algorithm) with domain and card-type filtering. Enhanced
 **13 card types:** clinical vignette, numbers, management, recall, not recommended, yes/no decision, edge case, guideline evolution, pathophysiology, differential, multi-step, complication management, algorithm.
 
 ### Quiz Mode
-Board-style MCQ with substantive explanations. Filter by domain.
+Board-style multiple-choice questions built from each card's authored distractors. The correct option shows the opening sentence of the card's answer (answers written as numbered parts or steps are shown whole), because full answers are much longer than the distractors and would otherwise be recognizable by length. After you respond, the quiz shows the complete answer, the explanation, and each authored distractor with its rationale where one is provided. Filter by domain.
 
 ### Speed Drill
 5-minute timed key numbers recall.
@@ -70,7 +70,7 @@ Board-style MCQ with substantive explanations. Filter by domain.
 - **Know Cold for Boards** — highlighted must-memorize items (amber callouts)
 - **Board Traps** — common misconceptions with corrections (red callouts)
 - Cross-links to flashcards and key numbers
-- Bookmarks (localStorage)
+- Bookmarks, saved in the browser and listed by the Bookmarked filter
 
 ### Tutor Mode — "The Tutorial Hall"
 50 interactive tutorials with progressive disclosure (Basic -> Intermediate -> Advanced):
@@ -83,14 +83,14 @@ Board-style MCQ with substantive explanations. Filter by domain.
 ### Reference Tools
 - **Key Numbers** — 313 searchable cutoffs/thresholds with source citations
 - **Glossary** — A-Z filterable definitions
-- **Citations** — 116 ASRM documents browsable by domain
-- **Progress** — Mastery tracking, streak counter, domain breakdown
+- **Citations** — 115 ASRM documents browsable by domain
+- **Progress** — Mastery tracking, streak counter, domain breakdown, and export of all cards to Anki as a tab-separated file
 
 ## Source Material
 
 Study notes are informed by published ASRM practice committee documents, ethics committee opinions, and landmark literature in reproductive medicine. Supporting reference files include:
 
-- **188 knowledge base summaries** in `knowledgebase/` — independently authored notes on key recommendations, clinical pearls, definitions, and seminal references
+- **184 knowledge base summaries** in `knowledgebase/` — independently authored notes on key recommendations, clinical pearls, definitions, and seminal references
 - **Board study reference** (`ASRM_INTELLIGENCE_DB.md`) — 2,816-line teaching synthesis organized by ABOG domain
 - **982 seminal paper citations** cataloged in `SEMINAL_PAPERS/manifest.md`, ranked by frequency across guidelines (with PubMed links where available)
 
@@ -111,7 +111,10 @@ The study guide is a single HTML file with all data embedded. To rebuild after m
 
 ```bash
 node _build_study_guide.js
+node _verify_all.js
 ```
+
+The build stops without writing the HTML file if a data file is missing or is not valid JSON, or if a data marker is missing from the template. The version number, and therefore the output file name, comes from `APP_VERSION` in `_template.html`. The verifier exits with an error code when it finds MAJOR issues.
 
 **Requirements:** Node.js (any recent version). No npm dependencies.
 
@@ -125,7 +128,7 @@ node _build_study_guide.js
 | `_tut_D*.json` (3 files) | 50 interactive tutorials |
 | `_key_numbers.json` | 313 clinical cutoffs |
 | `_definitions.json` | 86 glossary definitions |
-| `_citations.json` | 116 ASRM document citations |
+| `_citations.json` | 115 ASRM document citations |
 | `_template.html` | HTML/CSS/JS template (no data) |
 | `_build_study_guide.js` | Build script |
 
@@ -133,9 +136,12 @@ node _build_study_guide.js
 
 | Script | Purpose |
 |--------|---------|
-| `_build_study_guide.js` | Loads all JSON, deduplicates, injects into HTML template |
-| `_verify_all.js` | Full cross-reference and structural verification |
-| `_repair_all.js` | Programmatic repair of schema drift and cross-reference issues |
+| `_build_study_guide.js` | Loads all JSON, deduplicates cards, and injects the data into the HTML template; stops on missing or invalid data |
+| `_verify_all.js` | Cross-reference, schema, and consistency checks; writes `VERIFICATION/_verify_full_report.tsv` |
+| `_repair_all.js` | One-time schema and cross-reference migration, already applied. Safe to re-run: it reports what would change and writes only with `--write` |
+| `_repair_p1_citations.js` | One-time citation-namespace correction, already applied. Same dry-run and `--write` behavior |
+| `_fix_d03_structured.js` | One-time extraction of Know Cold and Board Trap items for domain 3 topics, already applied; re-running changes nothing |
+| `_normalize_new_topics.js` | Normalizes newly generated topic files and merges them into the topic data: `node _normalize_new_topics.js [inputDir]` |
 
 ## Design
 
@@ -143,9 +149,9 @@ node _build_study_guide.js
 - **Dark mode:** #0d1117 deep background, #d4a574 brass accents, #58a6ff blue citations
 - **Light mode:** #f8f6f1 cream background, #a07030 brass, #0969da blue
 - **Callout styling:** Amber (Know Cold), Red (Board Trap), Teal (Mechanism), Purple (Edge Case)
-- **Evidence badges:** Green (A), Blue (B), Gray (C)
+- **Evidence badges:** Green (A), Blue (B), Gray (C), Purple (Expert), Brass (Ethics)
 - **Theme toggle:** Persisted in localStorage
-- **Keyboard shortcuts:** j/k (scroll topics), b (bookmark), r (reveal checkpoint), Space (flip card), 1-5 (rate card)
+- **Keyboard shortcuts:** Space (flip card), Left/Right arrows (previous/next card), 1-5 (rate card), j/k (scroll topics), b (bookmark topic), r (reveal checkpoint), / (search), ? or h (open or close the guide), Esc (close a dialog or the game)
 - **Splash page:** Title, license, legal disclaimer on every load
 - **Study Hub:** 9 mode tiles with descriptions, stats bar, domain grid
 
@@ -165,7 +171,7 @@ StimREIboards_v*.html            <- Open this in a browser (versioned)
 _template.html                  <- HTML/CSS/JS without data
 _build_study_guide.js           <- Build script
 _verify_all.js                  <- Verification script
-_repair_all.js                  <- Repair script
+_repair_all.js                  <- One-time repair script (dry run unless --write)
 
 _cards_upgraded_{A-E}.json      <- 402 expert flashcards
 _cards_new_{A-E}.json           <- 170 new flashcards
@@ -183,7 +189,7 @@ _catalog_practice.json           <- 73 practice document URLs
 _catalog_ethics.json             <- 36 ethics opinion URLs
 _catalog_pubmed.json             <- 458 PubMed records
 
-knowledgebase/                   <- 188 structured knowledge base summaries
+knowledgebase/                   <- 184 structured knowledge base summaries
 SEMINAL_PAPERS/manifest.md       <- 982 citation manifest
 VERIFICATION/                    <- Verification and spot-check reports
 ```
