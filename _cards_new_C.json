@@ -15,9 +15,18 @@
       "stem": "A 38-year-old man with type 2 diabetes presents with infertility. Semen volume is 0.3 mL with azoospermia. FSH and testosterone are normal. Physical exam shows normal testes and palpable vasa bilaterally.",
       "question": "What is the most likely diagnosis, and what single test confirms it?",
       "distractors": [
-        "A: Ejaculatory duct obstruction; confirm with transrectal ultrasound showing dilated seminal vesicles (wrong because EDO typically shows low-volume acidic semen; TRUS is not the FIRST diagnostic step when RE is suspected)",
-        "B: Hypogonadotropic hypogonadism causing aspermia; confirm with LH and prolactin levels (wrong because FSH and testosterone are already normal, excluding this diagnosis)",
-        "C: Congenital seminal vesicle agenesis; confirm with pelvic MRI (wrong because this is rare and would not be the first consideration in a diabetic man with low-volume azoospermia)"
+        {
+          "text": "Ejaculatory duct obstruction; confirm with transrectal ultrasound showing dilated seminal vesicles",
+          "why": "EDO typically shows low-volume acidic semen; TRUS is not the FIRST diagnostic step when RE is suspected."
+        },
+        {
+          "text": "Hypogonadotropic hypogonadism causing aspermia; confirm with LH and prolactin levels",
+          "why": "FSH and testosterone are already normal, excluding this diagnosis."
+        },
+        {
+          "text": "Congenital seminal vesicle agenesis; confirm with pelvic MRI",
+          "why": "This is rare and would not be the first consideration in a diabetic man with low-volume azoospermia."
+        }
       ]
     },
     "back": {
@@ -75,9 +84,18 @@
       "stem": "A 35-year-old man with oligoasthenozoospermia (concentration 8 M/mL, motility 30%) and his partner have primary infertility for 18 months with no prior pregnancies.",
       "question": "Is sperm DNA fragmentation (SDF) testing indicated in his initial evaluation?",
       "distractors": [
-        "A: Yes, SDF testing should be part of every abnormal semen analysis workup because it predicts IVF outcomes better than standard parameters (wrong because ASRM/AUA guidelines explicitly do NOT recommend SDF in initial evaluation)",
-        "B: Yes, SDF testing is indicated whenever total motile count is below 10 million (wrong -- no such threshold triggers SDF testing in guidelines)",
-        "C: Yes, but only if he has a varicocele, because SDF is the best predictor of varicocelectomy success (wrong -- SDF is not recommended for varicocele management decisions)"
+        {
+          "text": "Yes, SDF testing should be part of every abnormal semen analysis workup because it predicts IVF outcomes better than standard parameters",
+          "why": "ASRM/AUA guidelines explicitly do NOT recommend SDF in initial evaluation."
+        },
+        {
+          "text": "Yes, SDF testing is indicated whenever total motile count is below 10 million",
+          "why": "No such threshold triggers SDF testing in guidelines."
+        },
+        {
+          "text": "Yes, but only if he has a varicocele, because SDF is the best predictor of varicocelectomy success",
+          "why": "SDF is not recommended for varicocele management decisions."
+        }
       ]
     },
     "back": {
@@ -133,9 +151,18 @@
       "stem": "A 32-year-old man presents with azoospermia, semen volume 0.6 mL, pH 6.2 (acidic), normal FSH, normal testosterone, and palpable vasa bilaterally. Post-ejaculatory urinalysis shows no sperm.",
       "question": "What is the most likely diagnosis, and what is the next diagnostic step?",
       "distractors": [
-        "A: Retrograde ejaculation; repeat post-ejaculatory UA with longer abstinence interval (wrong because post-ejaculatory UA already negative for sperm, ruling out RE)",
-        "B: Primary testicular failure with collection error; order karyotype and Y-microdeletion analysis (wrong because FSH is normal, excluding primary testicular failure)",
-        "C: Bilateral vasal obstruction from prior infection; order vasography to localize the obstruction (wrong because vasa are palpable and vasography is not first-line)"
+        {
+          "text": "Retrograde ejaculation; repeat post-ejaculatory UA with longer abstinence interval",
+          "why": "Post-ejaculatory UA already negative for sperm, ruling out RE."
+        },
+        {
+          "text": "Primary testicular failure with collection error; order karyotype and Y-microdeletion analysis",
+          "why": "FSH is normal, excluding primary testicular failure."
+        },
+        {
+          "text": "Bilateral vasal obstruction from prior infection; order vasography to localize the obstruction",
+          "why": "Vasa are palpable and vasography is not first-line."
+        }
       ]
     },
     "back": {
@@ -193,9 +220,18 @@
       "stem": "A 25-year-old man completed ABVD chemotherapy for Hodgkin lymphoma 18 months ago. He did not bank sperm before treatment. His semen analysis shows azoospermia.",
       "question": "What is the expected timeline for spermatogenic recovery, when should repeat SA be performed, and what is the sperm retrieval rate if he remains azoospermic?",
       "distractors": [
-        "A: Recovery typically occurs within 6 months; repeat SA at 6 months post-treatment; micro-TESE retrieval rate is 80% if still azoospermic (wrong -- recovery takes longer and retrieval rate is lower)",
-        "B: Recovery typically takes 5-7 years; repeat SA annually; micro-TESE retrieval rate is 10% (wrong -- overestimates recovery time and underestimates retrieval rate)",
-        "C: Spermatogenesis is permanently destroyed by ABVD; there is no recovery; proceed directly to micro-TESE now (wrong -- ABVD has moderate gonadotoxicity with recovery expected in most men)"
+        {
+          "text": "Recovery typically occurs within 6 months; repeat SA at 6 months post-treatment; micro-TESE retrieval rate is 80% if still azoospermic",
+          "why": "Recovery takes longer and retrieval rate is lower."
+        },
+        {
+          "text": "Recovery typically takes 5-7 years; repeat SA annually; micro-TESE retrieval rate is 10%",
+          "why": "Overestimates recovery time and underestimates retrieval rate."
+        },
+        {
+          "text": "Spermatogenesis is permanently destroyed by ABVD; there is no recovery; proceed directly to micro-TESE now",
+          "why": "ABVD has moderate gonadotoxicity with recovery expected in most men."
+        }
       ]
     },
     "back": {
@@ -256,9 +292,18 @@
       "stem": "A couple presents with two first-trimester miscarriages. The male partner's karyotype reveals 45,XY,rob(13;14)(q10;q10). His semen analysis shows moderate oligozoospermia.",
       "question": "Explain how this translocation causes both oligozoospermia and recurrent loss. What are the potential offspring outcomes?",
       "distractors": [
-        "A: The translocation deletes essential spermatogenesis genes on chromosomes 13 and 14, causing permanent azoospermia; offspring will always inherit the translocation (wrong -- genes are preserved, not deleted; oligozoospermia not azoospermia)",
-        "B: The translocation is a balanced rearrangement with no clinical significance; the oligozoospermia and losses are coincidental and unrelated (wrong -- Robertsonian translocations are a well-established cause of both impaired spermatogenesis and RPL)",
-        "C: The translocation produces 100% aneuploid sperm through nondisjunction, making natural conception impossible (wrong -- most sperm are balanced or carry the translocation; only a minority are unbalanced)"
+        {
+          "text": "The translocation deletes essential spermatogenesis genes on chromosomes 13 and 14, causing permanent azoospermia; offspring will always inherit the translocation",
+          "why": "Genes are preserved, not deleted; oligozoospermia not azoospermia."
+        },
+        {
+          "text": "The translocation is a balanced rearrangement with no clinical significance; the oligozoospermia and losses are coincidental and unrelated",
+          "why": "Robertsonian translocations are a well-established cause of both impaired spermatogenesis and RPL."
+        },
+        {
+          "text": "The translocation produces 100% aneuploid sperm through nondisjunction, making natural conception impossible",
+          "why": "Most sperm are balanced or carry the translocation; only a minority are unbalanced."
+        }
       ]
     },
     "back": {
@@ -281,7 +326,7 @@
       "citations": [
         {
           "id": "ASRM-PC-082",
-          "short": "Genetic Considerations Related to ICSI 2014",
+          "short": "Genetic Considerations Related to ICSI 2008",
           "grade": "B"
         },
         {
@@ -317,9 +362,18 @@
       "stem": "A 30-year-old bodybuilder presents with azoospermia. He used injectable testosterone enanthate and nandrolone for 3 years but stopped 4 months ago. FSH is 0.3 mIU/mL, LH is 0.2 mIU/mL, testosterone is 180 ng/dL. Testicular volume is 10 mL bilaterally (reduced).",
       "question": "Outline the step-by-step management: (1) what caused the azoospermia, (2) what is the expected recovery timeline, and (3) what treatment can accelerate recovery?",
       "distractors": [
-        "A: Primary testicular failure from direct testicular toxicity of nandrolone; recovery unlikely; proceed to micro-TESE immediately (wrong -- this is hypogonadotropic hypogonadism, not primary failure)",
-        "B: HPG suppression; recovery takes 1-2 weeks after cessation; no treatment needed beyond waiting (wrong -- recovery takes months to over a year)",
-        "C: HPG suppression; recovery may take 6-12+ months; prescribe testosterone replacement to restore normal hormone levels while waiting (wrong -- exogenous testosterone perpetuates the suppression)"
+        {
+          "text": "Primary testicular failure from direct testicular toxicity of nandrolone; recovery unlikely; proceed to micro-TESE immediately",
+          "why": "This is hypogonadotropic hypogonadism, not primary failure."
+        },
+        {
+          "text": "HPG suppression; recovery takes 1-2 weeks after cessation; no treatment needed beyond waiting",
+          "why": "Recovery takes months to over a year."
+        },
+        {
+          "text": "HPG suppression; recovery may take 6-12+ months; prescribe testosterone replacement to restore normal hormone levels while waiting",
+          "why": "Exogenous testosterone perpetuates the suppression."
+        }
       ]
     },
     "back": {
@@ -385,9 +439,18 @@
       "stem": "A 42-year-old man who had a vasectomy 12 years ago remarries and desires fertility. His new partner is 36 years old with a normal fertility evaluation.",
       "question": "Should he undergo vasectomy reversal (VR) or sperm retrieval with IVF/ICSI? What factors determine the choice?",
       "distractors": [
-        "A: IVF/ICSI is always preferred over vasectomy reversal because it has higher per-attempt success rates (wrong -- VR cumulative rates can exceed single IVF cycle rates and is more cost-effective when female partner is young)",
-        "B: Vasectomy reversal is always preferred because it restores natural fertility and avoids IVF risks entirely (wrong -- obstructive interval, female age, and female factors all influence the decision)",
-        "C: Neither is recommended; after 10+ years post-vasectomy, sperm are no longer produced and donor sperm should be used (wrong -- spermatogenesis continues indefinitely; obstruction does not eliminate production)"
+        {
+          "text": "IVF/ICSI is always preferred over vasectomy reversal because it has higher per-attempt success rates",
+          "why": "VR cumulative rates can exceed single IVF cycle rates and is more cost-effective when female partner is young."
+        },
+        {
+          "text": "Vasectomy reversal is always preferred because it restores natural fertility and avoids IVF risks entirely",
+          "why": "Obstructive interval, female age, and female factors all influence the decision."
+        },
+        {
+          "text": "Neither is recommended; after 10+ years post-vasectomy, sperm are no longer produced and donor sperm should be used",
+          "why": "Spermatogenesis continues indefinitely; obstruction does not eliminate production."
+        }
       ]
     },
     "back": {
@@ -437,9 +500,18 @@
       "stem": "A 31-year-old man with non-obstructive azoospermia undergoes micro-TESE. Sperm are successfully retrieved. Three months post-operatively, he reports fatigue, decreased libido, and weight gain. Testosterone is 185 ng/dL (pre-operative: 320 ng/dL).",
       "question": "What complication has occurred, and what is the mechanism?",
       "distractors": [
-        "A: Testicular torsion causing ischemic injury; requires emergent scrotal exploration (wrong -- torsion presents acutely, not 3 months later)",
-        "B: Infection-induced orchitis causing Leydig cell destruction; treat with antibiotics and anti-inflammatory agents (wrong -- orchitis would present earlier with pain and swelling)",
-        "C: Normal post-operative decline that self-resolves within 6 months; no intervention needed (wrong -- this degree of decline is clinically significant and may not self-resolve)"
+        {
+          "text": "Testicular torsion causing ischemic injury; requires emergent scrotal exploration",
+          "why": "Torsion presents acutely, not 3 months later."
+        },
+        {
+          "text": "Infection-induced orchitis causing Leydig cell destruction; treat with antibiotics and anti-inflammatory agents",
+          "why": "Orchitis would present earlier with pain and swelling."
+        },
+        {
+          "text": "Normal post-operative decline that self-resolves within 6 months; no intervention needed",
+          "why": "This degree of decline is clinically significant and may not self-resolve."
+        }
       ]
     },
     "back": {
@@ -498,9 +570,18 @@
       "stem": "A 32-year-old woman with three first-trimester losses has a single positive anticardiolipin IgG at 28 GPL (medium-positive). Lupus anticoagulant and anti-beta2-glycoprotein I are negative. Repeat testing at 6 weeks shows anticardiolipin IgG is now 12 GPL (low-positive).",
       "question": "Does she meet criteria for antiphospholipid syndrome? What is the required confirmatory interval?",
       "distractors": [
-        "A: Yes, a single positive aPL test with RPL is sufficient for diagnosis; proceed with aspirin + heparin immediately (wrong -- requires confirmatory testing at >=12 weeks)",
-        "B: No, and she should never be retested because fluctuating titers indicate a false positive; reassure and offer no treatment (wrong -- aPL titers can fluctuate; persistence at 12+ weeks is what matters)",
-        "C: Yes, because she had two positive results 6 weeks apart; this confirms APS by international consensus criteria (wrong -- the interval must be at least 12 weeks, not 6 weeks)"
+        {
+          "text": "Yes, a single positive aPL test with RPL is sufficient for diagnosis; proceed with aspirin + heparin immediately",
+          "why": "Requires confirmatory testing at >=12 weeks."
+        },
+        {
+          "text": "No, and she should never be retested because fluctuating titers indicate a false positive; reassure and offer no treatment",
+          "why": "APL titers can fluctuate; persistence at 12+ weeks is what matters."
+        },
+        {
+          "text": "Yes, because she had two positive results 6 weeks apart; this confirms APS by international consensus criteria",
+          "why": "The interval must be at least 12 weeks, not 6 weeks."
+        }
       ]
     },
     "back": {
@@ -554,9 +635,18 @@
       "stem": "A 29-year-old woman has had three positive home pregnancy tests (hCG-only, no ultrasound documentation) followed by bleeding at 5-6 weeks. She has never had an ultrasound-confirmed pregnancy.",
       "question": "Does she meet the ASRM definition of RPL? How has this definition evolved, and why is the distinction important?",
       "distractors": [
-        "A: Yes, three biochemical pregnancies meet the ASRM definition of RPL; full workup is indicated (wrong -- ASRM requires clinical, not biochemical, pregnancies)",
-        "B: No, and she should not undergo any RPL evaluation until she has three ultrasound-confirmed losses with documented fetal cardiac activity (wrong -- ASRM does not require cardiac activity; histopathologic or US documentation suffices)",
-        "C: Yes, any pregnancy loss regardless of documentation qualifies; the clinical vs. biochemical distinction was abandoned in 2020 (wrong -- the distinction remains in current guidelines)"
+        {
+          "text": "Yes, three biochemical pregnancies meet the ASRM definition of RPL; full workup is indicated",
+          "why": "ASRM requires clinical, not biochemical, pregnancies."
+        },
+        {
+          "text": "No, and she should not undergo any RPL evaluation until she has three ultrasound-confirmed losses with documented fetal cardiac activity",
+          "why": "ASRM does not require cardiac activity; histopathologic or US documentation suffices."
+        },
+        {
+          "text": "Yes, any pregnancy loss regardless of documentation qualifies; the clinical vs. biochemical distinction was abandoned in 2020",
+          "why": "The distinction remains in current guidelines."
+        }
       ]
     },
     "back": {
@@ -611,9 +701,18 @@
       "stem": "A 34-year-old woman with three first-trimester losses requests 'the full thrombophilia panel' including Factor V Leiden, prothrombin G20210A, protein C, protein S, and antithrombin III testing.",
       "question": "Is routine inherited thrombophilia screening recommended for this RPL patient?",
       "distractors": [
-        "A: Yes, all RPL patients should undergo complete thrombophilia screening because inherited thrombophilias are a leading treatable cause of recurrent loss (wrong -- prospective studies failed to confirm the association)",
-        "B: Yes, but only for Factor V Leiden and prothrombin mutation -- the other tests are unnecessary (wrong -- none of the inherited thrombophilia tests are routine for RPL)",
-        "C: No, but LMWH should be prescribed empirically for all RPL patients regardless of thrombophilia status because it is safe and may help (wrong -- empiric anticoagulation without APS diagnosis is not recommended)"
+        {
+          "text": "Yes, all RPL patients should undergo complete thrombophilia screening because inherited thrombophilias are a leading treatable cause of recurrent loss",
+          "why": "Prospective studies failed to confirm the association."
+        },
+        {
+          "text": "Yes, but only for Factor V Leiden and prothrombin mutation -- the other tests are unnecessary",
+          "why": "None of the inherited thrombophilia tests are routine for RPL."
+        },
+        {
+          "text": "No, but LMWH should be prescribed empirically for all RPL patients regardless of thrombophilia status because it is safe and may help",
+          "why": "Empiric anticoagulation without APS diagnosis is not recommended."
+        }
       ]
     },
     "back": {
@@ -665,9 +764,18 @@
       "stem": "A 35-year-old woman with confirmed APS (persistent lupus anticoagulant + elevated anticardiolipin IgG) and four prior losses is started on low-dose aspirin + unfractionated heparin (5,000 units BID) at 6 weeks gestation. At 28 weeks, she develops a platelet count of 85,000 (baseline 220,000).",
       "question": "What complication must be ruled out, and how should anticoagulation be managed?",
       "distractors": [
-        "A: HELLP syndrome; stop heparin and deliver immediately regardless of gestational age (wrong -- HIT must be considered first; thrombocytopenia alone does not mandate immediate delivery)",
-        "B: Gestational thrombocytopenia; no change in management needed as this is benign (wrong -- gestational thrombocytopenia is a diagnosis of exclusion; HIT must be ruled out in heparin-treated patients)",
-        "C: APS flare causing consumptive coagulopathy; increase the heparin dose to therapeutic levels (wrong -- increasing heparin in the setting of possible HIT is dangerous)"
+        {
+          "text": "HELLP syndrome; stop heparin and deliver immediately regardless of gestational age",
+          "why": "HIT must be considered first; thrombocytopenia alone does not mandate immediate delivery."
+        },
+        {
+          "text": "Gestational thrombocytopenia; no change in management needed as this is benign",
+          "why": "Gestational thrombocytopenia is a diagnosis of exclusion; HIT must be ruled out in heparin-treated patients."
+        },
+        {
+          "text": "APS flare causing consumptive coagulopathy; increase the heparin dose to therapeutic levels",
+          "why": "Increasing heparin in the setting of possible HIT is dangerous."
+        }
       ]
     },
     "back": {
@@ -722,9 +830,18 @@
       "stem": "A 37-year-old woman with two prior first-trimester losses (no POC testing done on either) has a third miscarriage at 8 weeks. The physician offers to send the products of conception for chromosomal analysis.",
       "question": "Is POC cytogenetic testing useful in the RPL workup? What is the most common finding, and how does it guide management?",
       "distractors": [
-        "A: POC testing is mandatory in all RPL patients because it definitively identifies the cause of each individual loss (wrong -- a single aneuploid result explains that loss but does not determine if future losses will have the same cause)",
-        "B: POC testing is not recommended because 100% of RPL losses are chromosomally normal, making the test uninformative (wrong -- approximately 60% of sporadic early losses have chromosomal abnormalities)",
-        "C: POC testing should only be done on the FIRST loss, never on subsequent losses, because the chromosomal finding will be the same each time (wrong -- each loss is an independent event with variable etiology)"
+        {
+          "text": "POC testing is mandatory in all RPL patients because it definitively identifies the cause of each individual loss",
+          "why": "A single aneuploid result explains that loss but does not determine if future losses will have the same cause."
+        },
+        {
+          "text": "POC testing is not recommended because 100% of RPL losses are chromosomally normal, making the test uninformative",
+          "why": "Approximately 60% of sporadic early losses have chromosomal abnormalities."
+        },
+        {
+          "text": "POC testing should only be done on the FIRST loss, never on subsequent losses, because the chromosomal finding will be the same each time",
+          "why": "Each loss is an independent event with variable etiology."
+        }
       ]
     },
     "back": {
@@ -779,9 +896,18 @@
       "stem": "A 30-year-old woman with three consecutive first-trimester losses has completed a full RPL workup: parental karyotypes normal, aPL testing negative (confirmed at 12 weeks), uterine cavity normal on sonohysterography, TSH 1.8, prolactin normal, HbA1c 5.2%.",
       "question": "What is the diagnosis, expected prognosis for the next pregnancy, and what is the single most effective intervention?",
       "distractors": [
-        "A: Unexplained RPL; prognosis is poor (<20% chance of successful next pregnancy); recommend IVF with PGT-A as the most effective intervention (wrong -- prognosis is much better than 20%, and PGT-A is not cost-effective for RPL)",
-        "B: Unexplained RPL; prognosis is moderate (~50-60%); recommend empiric LMWH as the most effective intervention (wrong -- empiric anticoagulation without APS is not recommended)",
-        "C: She does not have RPL because the workup is negative; no further management needed (wrong -- up to 50% of RPL has no identified etiology; this IS unexplained RPL)"
+        {
+          "text": "Unexplained RPL; prognosis is poor (<20% chance of successful next pregnancy); recommend IVF with PGT-A as the most effective intervention",
+          "why": "Prognosis is much better than 20%, and PGT-A is not cost-effective for RPL."
+        },
+        {
+          "text": "Unexplained RPL; prognosis is moderate (~50-60%); recommend empiric LMWH as the most effective intervention",
+          "why": "Empiric anticoagulation without APS is not recommended."
+        },
+        {
+          "text": "She does not have RPL because the workup is negative; no further management needed",
+          "why": "Up to 50% of RPL has no identified etiology; this IS unexplained RPL."
+        }
       ]
     },
     "back": {
@@ -836,9 +962,18 @@
       "stem": "A 28-year-old woman with two second-trimester losses (16 and 18 weeks) is found to have a septate uterus on 3D sonohysterography. She asks about her recurrence risk, whether surgery will help, and how a septate uterus differs from a bicornuate uterus in management.",
       "question": "Outline the step-by-step assessment and management. Include the loss rate by anomaly type, expected post-surgical outcome, and why distinguishing septate from bicornuate matters.",
       "distractors": [
-        "A: Both septate and bicornuate uteri require the same surgical approach (abdominal metroplasty); post-surgical LBR is similar at ~60% for both anomalies (wrong -- septate is corrected hysteroscopically; bicornuate requires abdominal approach if surgery is done at all)",
-        "B: Septate uterus has a lower loss rate than bicornuate; surgery is rarely needed because most pregnancies succeed with progesterone support (wrong -- septate has the HIGHEST loss rate and is the most treatable)",
-        "C: MRI is required to distinguish septate from bicornuate, and if MRI is unavailable, the distinction is unimportant because both are managed conservatively (wrong -- 3D ultrasound can make the distinction, and the management is very different)"
+        {
+          "text": "Both septate and bicornuate uteri require the same surgical approach (abdominal metroplasty); post-surgical LBR is similar at ~60% for both anomalies",
+          "why": "Septate is corrected hysteroscopically; bicornuate requires abdominal approach if surgery is done at all."
+        },
+        {
+          "text": "Septate uterus has a lower loss rate than bicornuate; surgery is rarely needed because most pregnancies succeed with progesterone support",
+          "why": "Septate has the HIGHEST loss rate and is the most treatable."
+        },
+        {
+          "text": "MRI is required to distinguish septate from bicornuate, and if MRI is unavailable, the distinction is unimportant because both are managed conservatively",
+          "why": "3D ultrasound can make the distinction, and the management is very different."
+        }
       ]
     },
     "back": {
@@ -900,9 +1035,18 @@
       "stem": "A colleague argues that vaginal progesterone should be prescribed to ALL women with a history of miscarriage because 'the PRISM trial proved it works.'",
       "question": "What do the PROMISE and PRISM trials actually show about progesterone in RPL, and for which subgroup does ASRM support empiric use?",
       "distractors": [
-        "A: Both trials showed significant LBR improvement with progesterone in all RPL patients; ASRM recommends it for all women with >=1 prior loss (wrong -- the primary endpoints were not significant in either trial for the overall population)",
-        "B: Neither trial showed any benefit whatsoever; progesterone is contraindicated in RPL because it masks symptoms of ectopic pregnancy (wrong -- subgroup analyses showed potential benefit in >=3 losses, and progesterone is not contraindicated)",
-        "C: The PROMISE trial showed benefit but only with intramuscular progesterone, not vaginal; the PRISM trial used the wrong dose (wrong -- both used vaginal micronized progesterone)"
+        {
+          "text": "Both trials showed significant LBR improvement with progesterone in all RPL patients; ASRM recommends it for all women with >=1 prior loss",
+          "why": "The primary endpoints were not significant in either trial for the overall population."
+        },
+        {
+          "text": "Neither trial showed any benefit whatsoever; progesterone is contraindicated in RPL because it masks symptoms of ectopic pregnancy",
+          "why": "Subgroup analyses showed potential benefit in >=3 losses, and progesterone is not contraindicated."
+        },
+        {
+          "text": "The PROMISE trial showed benefit but only with intramuscular progesterone, not vaginal; the PRISM trial used the wrong dose",
+          "why": "Both used vaginal micronized progesterone."
+        }
       ]
     },
     "back": {
@@ -966,9 +1110,18 @@
       "stem": "A patient with unexplained RPL brings literature from an outside clinic recommending intravenous immunoglobulin (IVIG) and peripheral blood NK cell testing.",
       "question": "Are IVIG or circulating NK cell testing recommended for RPL?",
       "distractors": [
-        "A: IVIG is not recommended but NK cell testing is useful for identifying which patients will respond to immunomodulatory therapy (wrong -- NK cell testing is also NOT recommended)",
-        "B: Both are reasonable second-line options after standard workup is negative and supportive care has failed (wrong -- ASRM explicitly recommends against both)",
-        "C: IVIG is effective for secondary RPL (losses after a prior live birth) but not primary RPL (wrong -- IVIG is not recommended for any RPL population)"
+        {
+          "text": "IVIG is not recommended but NK cell testing is useful for identifying which patients will respond to immunomodulatory therapy",
+          "why": "NK cell testing is also NOT recommended."
+        },
+        {
+          "text": "Both are reasonable second-line options after standard workup is negative and supportive care has failed",
+          "why": "ASRM explicitly recommends against both."
+        },
+        {
+          "text": "IVIG is effective for secondary RPL (losses after a prior live birth) but not primary RPL",
+          "why": "IVIG is not recommended for any RPL population."
+        }
       ]
     },
     "back": {
@@ -1019,9 +1172,18 @@
       "stem": "A patient with RPL has anticardiolipin IgG and anti-beta2-glycoprotein I that are both negative. The ordering physician omits lupus anticoagulant testing, stating 'two of three aPL tests are negative, so APS is ruled out.'",
       "question": "Is this reasoning correct? Why is lupus anticoagulant testing particularly important, and what is unique about its methodology?",
       "distractors": [
-        "A: Correct -- if two of three aPL tests are negative, the probability of the third being positive is negligible and testing can be omitted (wrong -- LA is the most clinically significant aPL test and can be positive in isolation)",
-        "B: Incorrect -- LA should be tested, but it is a simple blood test like the other aPL assays and there is no methodological difference (wrong -- LA is a functional coagulation assay, not an ELISA)",
-        "C: Incorrect -- but LA testing requires the patient to be off all anticoagulants for 4 weeks and therefore should be deferred until after the next pregnancy (wrong -- only needs to be off heparin; can be tested non-pregnant)"
+        {
+          "text": "Correct -- if two of three aPL tests are negative, the probability of the third being positive is negligible and testing can be omitted",
+          "why": "LA is the most clinically significant aPL test and can be positive in isolation."
+        },
+        {
+          "text": "Incorrect -- LA should be tested, but it is a simple blood test like the other aPL assays and there is no methodological difference",
+          "why": "LA is a functional coagulation assay, not an ELISA."
+        },
+        {
+          "text": "Incorrect -- but LA testing requires the patient to be off all anticoagulants for 4 weeks and therefore should be deferred until after the next pregnancy",
+          "why": "Only needs to be off heparin; can be tested non-pregnant."
+        }
       ]
     },
     "back": {
@@ -1075,9 +1237,18 @@
       "stem": "An embryologist argues that the STAR trial 'proved PGT-A works for patients aged 35-40' and cites the 51% vs. 37% per-transfer pregnancy rate in that subgroup.",
       "question": "What are the methodological issues with citing this subgroup result as proof of PGT-A efficacy? What was the intent-to-treat result?",
       "distractors": [
-        "A: The subgroup result is valid because it was the primary endpoint; the ITT analysis was the secondary endpoint (wrong -- ITT was the primary analysis and showed no benefit)",
-        "B: The result is invalid because the STAR trial had only 50 patients and was severely underpowered (wrong -- n=661 is a reasonable sample size; the issue is subgroup analysis, not sample size)",
-        "C: The result is confirmed by the China RCT which showed the same benefit in women 35-40 (wrong -- the China RCT showed conventional IVF was noninferior to PGT-A in women 20-37)"
+        {
+          "text": "The subgroup result is valid because it was the primary endpoint; the ITT analysis was the secondary endpoint",
+          "why": "ITT was the primary analysis and showed no benefit."
+        },
+        {
+          "text": "The result is invalid because the STAR trial had only 50 patients and was severely underpowered",
+          "why": "N=661 is a reasonable sample size; the issue is subgroup analysis, not sample size."
+        },
+        {
+          "text": "The result is confirmed by the China RCT which showed the same benefit in women 35-40",
+          "why": "The China RCT showed conventional IVF was noninferior to PGT-A in women 20-37."
+        }
       ]
     },
     "back": {
@@ -1140,9 +1311,18 @@
       "stem": "A couple undergoes IVF with PGT-M for cystic fibrosis. The lab reports an embryo as 'unaffected carrier' based on direct mutation testing. The genetic counselor recommends additional linkage-based confirmation.",
       "question": "What is allele dropout (ADO), why does it threaten direct mutation testing accuracy, and how does linkage analysis mitigate this risk?",
       "distractors": [
-        "A: ADO is the loss of an entire chromosome during biopsy, making PGT-M impossible; linkage analysis uses adjacent chromosome markers to reconstruct the missing information (wrong -- ADO is loss of one allele's amplification, not chromosome loss)",
-        "B: ADO is contamination of the biopsy with maternal DNA; linkage analysis is unnecessary if ICSI is used to prevent contamination (wrong -- ADO is a PCR phenomenon, not contamination; ICSI reduces contamination but not ADO)",
-        "C: ADO occurs when both alleles amplify equally, making it impossible to determine which one carries the mutation; linkage analysis uses parental DNA to determine which allele is mutant (wrong -- ADO is UNEQUAL amplification where one allele fails, not equal amplification)"
+        {
+          "text": "ADO is the loss of an entire chromosome during biopsy, making PGT-M impossible; linkage analysis uses adjacent chromosome markers to reconstruct the missing information",
+          "why": "ADO is loss of one allele's amplification, not chromosome loss."
+        },
+        {
+          "text": "ADO is contamination of the biopsy with maternal DNA; linkage analysis is unnecessary if ICSI is used to prevent contamination",
+          "why": "ADO is a PCR phenomenon, not contamination; ICSI reduces contamination but not ADO."
+        },
+        {
+          "text": "ADO occurs when both alleles amplify equally, making it impossible to determine which one carries the mutation; linkage analysis uses parental DNA to determine which allele is mutant",
+          "why": "ADO is UNEQUAL amplification where one allele fails, not equal amplification."
+        }
       ]
     },
     "back": {
@@ -1169,7 +1349,7 @@
         },
         {
           "id": "ASRM-PC-082",
-          "short": "Genetic Considerations Related to ICSI 2014",
+          "short": "Genetic Considerations Related to ICSI 2008",
           "grade": "B"
         }
       ],
@@ -1201,9 +1381,18 @@
       "stem": "A 39-year-old woman's only remaining embryo after IVF/PGT-A is reported as 'mosaic trisomy 15, 30% abnormal cells.' After extensive counseling, she proceeds with transfer and conceives. Ultrasound at 12 weeks shows normal anatomy.",
       "question": "What prenatal testing is indicated, and why is amniocentesis preferred over NIPT/cfDNA for this specific scenario?",
       "distractors": [
-        "A: No prenatal testing is needed because the <1% fetal aneuploidy rate after MET is reassuring and the 30% mosaicism level is low (wrong -- prenatal testing should be offered to ALL patients who conceive after MET)",
-        "B: NIPT/cfDNA is sufficient because it detects trisomy 15 with high sensitivity and avoids the procedure risk of amniocentesis (wrong -- NIPT analyzes PLACENTAL DNA, not fetal DNA, and may miss true fetal mosaicism or show false results from confined placental mosaicism)",
-        "C: CVS at 10-12 weeks is preferred over amniocentesis because it provides earlier results and analyzes the same trophectoderm lineage that was biopsied during PGT-A (wrong -- CVS samples placental tissue, which may have the same mosaicism as the original biopsy without reflecting the fetal karyotype)"
+        {
+          "text": "No prenatal testing is needed because the <1% fetal aneuploidy rate after MET is reassuring and the 30% mosaicism level is low",
+          "why": "Prenatal testing should be offered to ALL patients who conceive after MET."
+        },
+        {
+          "text": "NIPT/cfDNA is sufficient because it detects trisomy 15 with high sensitivity and avoids the procedure risk of amniocentesis",
+          "why": "NIPT analyzes PLACENTAL DNA, not fetal DNA, and may miss true fetal mosaicism or show false results from confined placental mosaicism."
+        },
+        {
+          "text": "CVS at 10-12 weeks is preferred over amniocentesis because it provides earlier results and analyzes the same trophectoderm lineage that was biopsied during PGT-A",
+          "why": "CVS samples placental tissue, which may have the same mosaicism as the original biopsy without reflecting the fetal karyotype."
+        }
       ]
     },
     "back": {
@@ -1264,9 +1453,18 @@
       "stem": "A 44-year-old woman is using fresh donor oocytes (donor age 25) for IVF. Her clinic routinely performs PGT-A on all IVF cycles.",
       "question": "Is PGT-A indicated in donor oocyte cycles? What does the SART data show?",
       "distractors": [
-        "A: Yes, PGT-A improves outcomes in all IVF cycles regardless of oocyte source (wrong -- SART data shows PGT-A REDUCES LBR in donor cycles)",
-        "B: Yes, because the recipient's age of 44 puts her at high risk for chromosomal abnormalities (wrong -- it is DONOR age, not recipient age, that determines embryo ploidy)",
-        "C: Neutral -- PGT-A neither helps nor harms in donor cycles, so it is a matter of patient preference (wrong -- it is actively harmful by SART data)"
+        {
+          "text": "Yes, PGT-A improves outcomes in all IVF cycles regardless of oocyte source",
+          "why": "SART data shows PGT-A REDUCES LBR in donor cycles."
+        },
+        {
+          "text": "Yes, because the recipient's age of 44 puts her at high risk for chromosomal abnormalities",
+          "why": "It is DONOR age, not recipient age, that determines embryo ploidy."
+        },
+        {
+          "text": "Neutral -- PGT-A neither helps nor harms in donor cycles, so it is a matter of patient preference",
+          "why": "It is actively harmful by SART data."
+        }
       ]
     },
     "back": {
@@ -1320,9 +1518,18 @@
       "stem": "A 32-year-old woman is a BRCA1 mutation carrier with no personal cancer history. Her mother died of ovarian cancer at 52. She requests PGT-M to avoid passing the BRCA1 mutation to her children.",
       "question": "Under the ASRM PGT-M category system, how is this classified? Is PGT-M ethically supported, and what is the key distinction from Category 1 conditions?",
       "distractors": [
-        "A: Category 1 (childhood lethal/severe); PGT-M is straightforward and uncontroversial (wrong -- BRCA1 is Category 2 because cancer risk occurs in adulthood and penetrance is incomplete)",
-        "B: Category 4 (not recommended); PGT-M for BRCA is not ethically supported because carriers may never develop cancer (wrong -- Category 2 conditions are ethically supported per ASRM ethics opinion)",
-        "C: Category 3 (mild/limited risk); PGT-M is ethically questionable and should be discouraged (wrong -- BRCA1 carries substantial lifetime cancer risk and is Category 2)"
+        {
+          "text": "Category 1 (childhood lethal/severe); PGT-M is straightforward and uncontroversial",
+          "why": "BRCA1 is Category 2 because cancer risk occurs in adulthood and penetrance is incomplete."
+        },
+        {
+          "text": "Category 4 (not recommended); PGT-M for BRCA is not ethically supported because carriers may never develop cancer",
+          "why": "Category 2 conditions are ethically supported per ASRM ethics opinion."
+        },
+        {
+          "text": "Category 3 (mild/limited risk); PGT-M is ethically questionable and should be discouraged",
+          "why": "BRCA1 carries substantial lifetime cancer risk and is Category 2."
+        }
       ]
     },
     "back": {
@@ -1350,7 +1557,7 @@
         },
         {
           "id": "ASRM-EC-039",
-          "short": "PGT-M Adult-Onset Conditions Ethics 2018",
+          "short": "PGT-M Adult-Onset Conditions Ethics 2024",
           "grade": "Expert"
         }
       ],
@@ -1381,9 +1588,18 @@
       "stem": "A 28-year-old woman whose father has Huntington disease (HD) does NOT want to know her own HD status. She wants children and asks about preventing HD transmission without learning whether she carries the expansion.",
       "question": "Outline the two nondisclosure PGT approaches for HD, and explain why the patient should not learn ANY cycle outcome details.",
       "distractors": [
-        "A: Only direct testing is possible for HD; the patient must learn her status before PGT-M can be performed (wrong -- two nondisclosure approaches exist specifically for this situation)",
-        "B: The lab simply does not tell the patient the result; standard PGT-M is performed and only unaffected embryos are transferred, but the patient is told how many embryos were available (wrong -- knowing embryo numbers allows statistical inference of carrier status)",
-        "C: The patient's blood sample is not needed; only the affected grandfather's DNA is required for exclusion testing (wrong -- both parental samples and ideally the affected individual's sample are needed)"
+        {
+          "text": "Only direct testing is possible for HD; the patient must learn her status before PGT-M can be performed",
+          "why": "Two nondisclosure approaches exist specifically for this situation."
+        },
+        {
+          "text": "The lab simply does not tell the patient the result; standard PGT-M is performed and only unaffected embryos are transferred, but the patient is told how many embryos were available",
+          "why": "Knowing embryo numbers allows statistical inference of carrier status."
+        },
+        {
+          "text": "The patient's blood sample is not needed; only the affected grandfather's DNA is required for exclusion testing",
+          "why": "Both parental samples and ideally the affected individual's sample are needed."
+        }
       ]
     },
     "back": {
@@ -1411,7 +1627,7 @@
         },
         {
           "id": "ASRM-EC-039",
-          "short": "PGT-M Adult-Onset Conditions Ethics 2018",
+          "short": "PGT-M Adult-Onset Conditions Ethics 2024",
           "grade": "Expert"
         }
       ],
@@ -1440,9 +1656,18 @@
       "stem": "A study reports that 10-20% of Day-5 embryos classified as 'aneuploid' by NGS-based PGT-A may actually contain euploid inner cell mass (ICM) cells.",
       "question": "Explain the biological basis for PGT-A false positives, and why trophectoderm biopsy may not accurately reflect ICM ploidy.",
       "distractors": [
-        "A: False positives are entirely due to laboratory error in sample processing and have nothing to do with embryo biology (wrong -- the major source is biological discordance between TE and ICM)",
-        "B: False positives occur because NGS cannot distinguish trisomy from mosaicism, and all discordant results represent mosaic embryos mislabeled as aneuploid (wrong -- some represent truly euploid embryos with trophectoderm-confined chromosomal errors)",
-        "C: Trophectoderm and ICM always have identical karyotypes because they share the same mitotic lineage from the fertilized oocyte (wrong -- divergence occurs due to mitotic errors in different cell lineages)"
+        {
+          "text": "False positives are entirely due to laboratory error in sample processing and have nothing to do with embryo biology",
+          "why": "The major source is biological discordance between TE and ICM."
+        },
+        {
+          "text": "False positives occur because NGS cannot distinguish trisomy from mosaicism, and all discordant results represent mosaic embryos mislabeled as aneuploid",
+          "why": "Some represent truly euploid embryos with trophectoderm-confined chromosomal errors."
+        },
+        {
+          "text": "Trophectoderm and ICM always have identical karyotypes because they share the same mitotic lineage from the fertilized oocyte",
+          "why": "Divergence occurs due to mitotic errors in different cell lineages."
+        }
       ]
     },
     "back": {
@@ -1502,9 +1727,18 @@
       "stem": "A patient's PGT-A report shows: Embryo A = 'mosaic segmental gain of 6p'; Embryo B = 'mosaic trisomy 8 (whole chromosome, 45% abnormal cells)'; Embryo C = 'mosaic complex (3 chromosomes affected).' No euploid embryos are available.",
       "question": "If the patient wishes to proceed with transfer, which embryo has the most favorable prognosis based on current evidence, and which has the least?",
       "distractors": [
-        "A: Embryo B is most favorable because whole-chromosome mosaicism is better characterized with known outcomes; Embryo A is least favorable because segmental changes are unpredictable (wrong -- segmental mosaicism has HIGHER pregnancy rates than whole-chromosome)",
-        "B: All three have identical prognosis; there is no evidence-based way to rank mosaic embryos (wrong -- current data supports ranking by type and number of chromosomes involved)",
-        "C: Embryo C is most favorable because complex mosaicism suggests robust mitotic activity and embryo viability (wrong -- >=3 mosaic chromosomes REDUCES pregnancy potential)"
+        {
+          "text": "Embryo B is most favorable because whole-chromosome mosaicism is better characterized with known outcomes; Embryo A is least favorable because segmental changes are unpredictable",
+          "why": "Segmental mosaicism has HIGHER pregnancy rates than whole-chromosome."
+        },
+        {
+          "text": "All three have identical prognosis; there is no evidence-based way to rank mosaic embryos",
+          "why": "Current data supports ranking by type and number of chromosomes involved."
+        },
+        {
+          "text": "Embryo C is most favorable because complex mosaicism suggests robust mitotic activity and embryo viability",
+          "why": ">=3 mosaic chromosomes REDUCES pregnancy potential."
+        }
       ]
     },
     "back": {
@@ -1570,9 +1804,18 @@
       "stem": "A couple with three miscarriages is found to have a balanced reciprocal translocation t(4;11)(q21;p15) in the male partner. Their reproductive geneticist recommends IVF with PGT-SR to select balanced/normal embryos.",
       "question": "What does ASRM guidance say about the comparative efficacy of IVF/PGT for balanced translocations vs. natural conception? Outline the counseling points.",
       "distractors": [
-        "A: IVF/PGT-SR is clearly superior and should be the standard recommendation for all translocation carriers with RPL (wrong -- ASRM states insufficient data that IVF/PGD improves outcomes)",
-        "B: Natural conception is always preferred because IVF/PGT-SR cannot detect balanced translocations (wrong -- PGT-SR can distinguish balanced from unbalanced, though not balanced carrier from normal)",
-        "C: IVF/PGT-SR eliminates all miscarriage risk by ensuring only chromosomally normal embryos are transferred (wrong -- per-cycle LBR is lower than cumulative natural conception rates)"
+        {
+          "text": "IVF/PGT-SR is clearly superior and should be the standard recommendation for all translocation carriers with RPL",
+          "why": "ASRM states insufficient data that IVF/PGD improves outcomes."
+        },
+        {
+          "text": "Natural conception is always preferred because IVF/PGT-SR cannot detect balanced translocations",
+          "why": "PGT-SR can distinguish balanced from unbalanced, though not balanced carrier from normal."
+        },
+        {
+          "text": "IVF/PGT-SR eliminates all miscarriage risk by ensuring only chromosomally normal embryos are transferred",
+          "why": "Per-cycle LBR is lower than cumulative natural conception rates."
+        }
       ]
     },
     "back": {
@@ -1633,9 +1876,18 @@
       "stem": "A couple requests PGT-M for spinal muscular atrophy (SMA). Both parents are carriers of SMN1 deletions. The PGT lab explains that SMN1 testing is technically challenging.",
       "question": "Why is SMN1 a 'challenging gene' for PGT-M, and what methodology overcomes this difficulty?",
       "distractors": [
-        "A: SMN1 is challenging because it has thousands of pathogenic variants making probe design impossible; whole-genome sequencing is required (wrong -- most SMA is caused by homozygous deletion of exon 7; the challenge is the pseudogene)",
-        "B: SMN1 is challenging because it is on the X chromosome and X-inactivation makes allele quantification unreliable (wrong -- SMN1 is on chromosome 5, not X-linked)",
-        "C: SMN1 is challenging because the deletion is too small for NGS to detect; only karyotyping can identify it (wrong -- the challenge is SMN2 pseudogene interference, not size of the deletion)"
+        {
+          "text": "SMN1 is challenging because it has thousands of pathogenic variants making probe design impossible; whole-genome sequencing is required",
+          "why": "Most SMA is caused by homozygous deletion of exon 7; the challenge is the pseudogene."
+        },
+        {
+          "text": "SMN1 is challenging because it is on the X chromosome and X-inactivation makes allele quantification unreliable",
+          "why": "SMN1 is on chromosome 5, not X-linked."
+        },
+        {
+          "text": "SMN1 is challenging because the deletion is too small for NGS to detect; only karyotyping can identify it",
+          "why": "The challenge is SMN2 pseudogene interference, not size of the deletion."
+        }
       ]
     },
     "back": {
@@ -1689,9 +1941,18 @@
       "stem": "A patient has two remaining embryos from IVF: one reached blastocyst on Day 5 and one on Day 7. Both are to undergo PGT-A biopsy.",
       "question": "Should the Day 7 blastocyst be biopsied and considered for transfer? What outcomes are expected compared to Day 5?",
       "distractors": [
-        "A: Day 7 blastocysts should not be biopsied; they should be discarded because they never produce pregnancies (wrong -- they CAN produce pregnancies, just at significantly lower rates)",
-        "B: Day 7 blastocysts have the same euploidy rates and outcomes as Day 5; the timing of blastulation does not matter if the embryo is euploid (wrong -- Day 7 euploid embryos have significantly reduced LBR)",
-        "C: Day 7 blastocysts should be biopsied first because their slower development means they are more likely to be mosaic and should be prioritized for testing (wrong -- slower development is associated with lower euploidy, not higher mosaicism specifically)"
+        {
+          "text": "Day 7 blastocysts should not be biopsied; they should be discarded because they never produce pregnancies",
+          "why": "They CAN produce pregnancies, just at significantly lower rates."
+        },
+        {
+          "text": "Day 7 blastocysts have the same euploidy rates and outcomes as Day 5; the timing of blastulation does not matter if the embryo is euploid",
+          "why": "Day 7 euploid embryos have significantly reduced LBR."
+        },
+        {
+          "text": "Day 7 blastocysts should be biopsied first because their slower development means they are more likely to be mosaic and should be prioritized for testing",
+          "why": "Slower development is associated with lower euploidy, not higher mosaicism specifically."
+        }
       ]
     },
     "back": {
@@ -1744,9 +2005,18 @@
       "stem": "A 33-year-old couple undergoes IVF with PGT-M for sickle cell disease. They produce 8 blastocysts. PGT-M identifies 4 unaffected embryos (2 carriers, 2 non-carriers). The lab also performs concurrent PGT-A on the unaffected embryos.",
       "question": "What proportion of PGT-M-unaffected embryos are expected to be aneuploid? Why is this finding clinically important?",
       "distractors": [
-        "A: 10-15% will be aneuploid, similar to the general population rate at age 33; concurrent PGT-A adds minimal value (wrong -- the rate is much higher than expected for age)",
-        "B: 50% will be aneuploid, but this is expected because PGT-M cycles use a different stimulation protocol that increases aneuploidy (wrong -- the stimulation protocol is standard; the high aneuploidy rate reflects the normal IVF embryo aneuploidy rate)",
-        "C: 80-90% will be aneuploid because the PGT-M process itself damages embryos through biopsy, causing secondary chromosome loss (wrong -- biopsy does not cause aneuploidy; the finding reflects pre-existing meiotic errors)"
+        {
+          "text": "10-15% will be aneuploid, similar to the general population rate at age 33; concurrent PGT-A adds minimal value",
+          "why": "The rate is much higher than expected for age."
+        },
+        {
+          "text": "50% will be aneuploid, but this is expected because PGT-M cycles use a different stimulation protocol that increases aneuploidy",
+          "why": "The stimulation protocol is standard; the high aneuploidy rate reflects the normal IVF embryo aneuploidy rate."
+        },
+        {
+          "text": "80-90% will be aneuploid because the PGT-M process itself damages embryos through biopsy, causing secondary chromosome loss",
+          "why": "Biopsy does not cause aneuploidy; the finding reflects pre-existing meiotic errors."
+        }
       ]
     },
     "back": {
@@ -1805,9 +2075,18 @@
       "stem": "A 36-year-old woman has had one fetal death at 14 weeks (normal karyotype) and one delivery at 32 weeks for severe preeclampsia. She has no history of recurrent first-trimester losses. She asks whether she should be tested for APS.",
       "question": "Does she meet the CLINICAL criteria for APS testing? Enumerate the three pregnancy-specific clinical criteria from the international consensus classification.",
       "distractors": [
-        "A: She does not qualify for APS testing because APS requires three or more consecutive first-trimester losses; her losses are second-trimester and obstetric (wrong -- APS clinical criteria include fetal death >10 weeks and premature birth <34 weeks for preeclampsia)",
-        "B: She qualifies only because of the fetal death; the premature delivery for preeclampsia is not part of APS criteria (wrong -- premature birth <34 weeks for severe preeclampsia IS one of the three clinical criteria)",
-        "C: She must have a personal history of deep vein thrombosis to qualify for APS testing; pregnancy complications alone are insufficient (wrong -- pregnancy morbidity alone can satisfy the clinical criteria without prior thrombosis)"
+        {
+          "text": "She does not qualify for APS testing because APS requires three or more consecutive first-trimester losses; her losses are second-trimester and obstetric",
+          "why": "APS clinical criteria include fetal death >10 weeks and premature birth <34 weeks for preeclampsia."
+        },
+        {
+          "text": "She qualifies only because of the fetal death; the premature delivery for preeclampsia is not part of APS criteria",
+          "why": "Premature birth <34 weeks for severe preeclampsia IS one of the three clinical criteria."
+        },
+        {
+          "text": "She must have a personal history of deep vein thrombosis to qualify for APS testing; pregnancy complications alone are insufficient",
+          "why": "Pregnancy morbidity alone can satisfy the clinical criteria without prior thrombosis."
+        }
       ]
     },
     "back": {
@@ -1863,9 +2142,18 @@
       "stem": "A couple with three sons requests IVF with PGT solely for the purpose of selecting a female embryo for 'family balancing.' They have no history of infertility or genetic disease.",
       "question": "What is ASRM's position on nonmedical sex selection via PGT, and what does the SART data show about sex ratios when PGT includes sex selection?",
       "distractors": [
-        "A: ASRM fully endorses nonmedical sex selection as a matter of reproductive autonomy; sex ratios are unaffected (wrong -- ASRM has concerns about nonmedical sex selection and data show skewed ratios)",
-        "B: ASRM prohibits all sex selection including medical indications; PGT labs are not permitted to determine embryo sex (wrong -- sex selection for medical indications like X-linked diseases is accepted)",
-        "C: ASRM has no position on sex selection; it is entirely a clinic-by-clinic decision with no ethical guidance (wrong -- ASRM has published ethics committee opinions on this topic)"
+        {
+          "text": "ASRM fully endorses nonmedical sex selection as a matter of reproductive autonomy; sex ratios are unaffected",
+          "why": "ASRM has concerns about nonmedical sex selection and data show skewed ratios."
+        },
+        {
+          "text": "ASRM prohibits all sex selection including medical indications; PGT labs are not permitted to determine embryo sex",
+          "why": "Sex selection for medical indications like X-linked diseases is accepted."
+        },
+        {
+          "text": "ASRM has no position on sex selection; it is entirely a clinic-by-clinic decision with no ethical guidance",
+          "why": "ASRM has published ethics committee opinions on this topic."
+        }
       ]
     },
     "back": {
@@ -1924,9 +2212,18 @@
       "stem": "A 28-year-old man with T6 spinal cord injury from a motorcycle accident 2 years ago presents with anejaculation. He desires biological children. Penile vibratory stimulation (PVS) has failed on two attempts.",
       "question": "What is the next step for sperm retrieval, and what serious complication must be monitored during the procedure?",
       "distractors": [
-        "A: Proceed directly to micro-TESE because anejaculation in SCI is equivalent to non-obstructive azoospermia (wrong -- spermatogenesis is intact in SCI; the issue is ejaculatory failure, not production failure)",
-        "B: Try intrathecal neostigmine to induce ejaculation; autonomic dysreflexia is not a concern below T6 level (wrong -- AD can occur with lesions at or above T6, which is this patient's level)",
-        "C: Repeat PVS with higher amplitude because SCI patients always respond to PVS if the stimulation is sufficient (wrong -- PVS success rate is ~70-80% for lesions above T10, and some patients genuinely fail)"
+        {
+          "text": "Proceed directly to micro-TESE because anejaculation in SCI is equivalent to non-obstructive azoospermia",
+          "why": "Spermatogenesis is intact in SCI; the issue is ejaculatory failure, not production failure."
+        },
+        {
+          "text": "Try intrathecal neostigmine to induce ejaculation; autonomic dysreflexia is not a concern below T6 level",
+          "why": "AD can occur with lesions at or above T6, which is this patient's level."
+        },
+        {
+          "text": "Repeat PVS with higher amplitude because SCI patients always respond to PVS if the stimulation is sufficient",
+          "why": "PVS success rate is ~70-80% for lesions above T10, and some patients genuinely fail."
+        }
       ]
     },
     "back": {
@@ -1979,9 +2276,18 @@
       "stem": "A woman with RPL is found to have a prolactin level of 62 ng/mL (elevated). TSH is 2.0 mIU/L (normal). She has regular menses and no galactorrhea.",
       "question": "Should hyperprolactinemia be treated in this RPL patient, and what outcome is expected?",
       "distractors": [
-        "A: No treatment needed because she has regular menses, indicating the prolactin elevation is not clinically significant for reproduction (wrong -- even with regular menses, elevated prolactin can affect luteal function and implantation)",
-        "B: Treat with cabergoline first, then bromocriptine if cabergoline fails; expected LBR is ~50% with either agent (wrong -- bromocriptine is the studied agent in RPL with 85.7% LBR)",
-        "C: Obtain pituitary MRI first; do not treat until macroadenoma is excluded because microadenomas do not require treatment (wrong -- treatment is indicated for the RPL regardless of adenoma size)"
+        {
+          "text": "No treatment needed because she has regular menses, indicating the prolactin elevation is not clinically significant for reproduction",
+          "why": "Even with regular menses, elevated prolactin can affect luteal function and implantation."
+        },
+        {
+          "text": "Treat with cabergoline first, then bromocriptine if cabergoline fails; expected LBR is ~50% with either agent",
+          "why": "Bromocriptine is the studied agent in RPL with 85.7% LBR."
+        },
+        {
+          "text": "Obtain pituitary MRI first; do not treat until macroadenoma is excluded because microadenomas do not require treatment",
+          "why": "Treatment is indicated for the RPL regardless of adenoma size."
+        }
       ]
     },
     "back": {
@@ -2035,9 +2341,18 @@
       "stem": "Two patients at different clinics each have an embryo with identical NGS data showing 25% trisomy 21. At Clinic A, the report reads 'mosaic trisomy 21'; at Clinic B, the report reads 'euploid.' The patients compare results and are confused.",
       "question": "How can the same NGS data produce different reports? What does ASRM require clinics to understand about their reference laboratory?",
       "distractors": [
-        "A: One lab made an error; identical data should always produce identical reports (wrong -- reporting thresholds vary legitimately between laboratories)",
-        "B: The difference is due to different NGS platforms producing different resolution; one lab has better technology (wrong -- the NGS DATA is identical; the difference is in REPORTING thresholds)",
-        "C: ASRM does not address laboratory variability because all PGT labs are regulated to report identically (wrong -- ASRM explicitly acknowledges and addresses this variability)"
+        {
+          "text": "One lab made an error; identical data should always produce identical reports",
+          "why": "Reporting thresholds vary legitimately between laboratories."
+        },
+        {
+          "text": "The difference is due to different NGS platforms producing different resolution; one lab has better technology",
+          "why": "The NGS DATA is identical; the difference is in REPORTING thresholds."
+        },
+        {
+          "text": "ASRM does not address laboratory variability because all PGT labs are regulated to report identically",
+          "why": "ASRM explicitly acknowledges and addresses this variability."
+        }
       ]
     },
     "back": {

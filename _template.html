@@ -872,7 +872,7 @@ const TOPICS = /*TOPICS_DATA*/[];
 const TUTORIALS = /*TUTORIALS_DATA*/[];
 const SEMINAL_CITATIONS = /*SEMINAL_DATA*/[];
 
-const APP_VERSION = 'v0.81-beta';
+const APP_VERSION = 'v0.82-beta';
 
 // ======================== SAFE STORAGE ========================
 // localStorage can be unavailable (private browsing, sandboxed frames) or full. Every read and write
@@ -1532,7 +1532,8 @@ function filterRef(){const q=($('ref-search')?.value||'').toLowerCase();
 
 // ======================== GLOSSARY ========================
 // Source fields may name several documents in shorthand, e.g. "ASRM-PCD-012/046" for PCD-012 and PCD-046.
-function expandSourceIds(src){const s=String(src||'').trim();if(!s)return[];
+function expandSourceIds(src){if(Array.isArray(src))return src.map(x=>String(x||'').trim()).filter(Boolean);
+  const s=String(src||'').trim();if(!s)return[];
   const parts=s.split('/').map(x=>x.trim()).filter(Boolean);if(parts.length<2)return[s];
   const m=parts[0].match(/^(.*-)(\d+[a-z]?)$/i);if(!m)return[s];
   return[parts[0]].concat(parts.slice(1).map(p=>/^\d+[a-z]?$/i.test(p)?m[1]+p:p));}
@@ -1616,6 +1617,10 @@ function showCitationDetail(id){const c=CITATIONS.find(x=>x.id===id);if(!c){show
   if(c.url&&/^https?:\/\//i.test(c.url)){const link=document.createElement('a');link.href=c.url;link.target='_blank';link.rel='noopener';
     link.className='small';link.textContent=sourceLinkLabel(c.url);
     const ld=h('div','');ld.style.marginTop='8px';ld.appendChild(link);modal.appendChild(ld);}
+  const ids=h('div','small');ids.style.marginTop='6px';
+  if(c.doi&&!(c.url&&c.url.indexOf(c.doi)>=0)){const a=document.createElement('a');a.href='https://doi.org/'+c.doi;a.target='_blank';a.rel='noopener';a.textContent='DOI: '+c.doi;ids.appendChild(a);}
+  if(c.pmid){if(ids.childNodes.length)ids.appendChild(document.createTextNode(' | '));const pm=document.createElement('a');pm.href='https://pubmed.ncbi.nlm.nih.gov/'+c.pmid+'/';pm.target='_blank';pm.rel='noopener';pm.textContent='PubMed '+c.pmid;ids.appendChild(pm);}
+  if(ids.childNodes.length)modal.appendChild(ids);
   /* extractFile removed from public display — internal tooling only */
   if(c.summary){const sum=h('div','');sum.style.cssText='font-size:0.875rem;line-height:1.65;margin:16px 0;padding:16px 0;border-top:1px solid var(--border-subtle)';
     sum.textContent=c.summary;modal.appendChild(sum);}
@@ -1637,6 +1642,8 @@ function showCitation(id){
   modal.appendChild(h('p','muted small','Citation reference — not yet indexed in the database.'));
   showModal(modal);}
 
+const SOURCE_TYPE_LABELS={book:'Book',statute:'Statute',regulation:'Regulation',report:'Report',manual:'Manual',caselaw:'Court decision',magazine:'Magazine article',journal:'Journal article (no PubMed record)'};
+function sourceTypeLabel(t){return SOURCE_TYPE_LABELS[t]||String(t||'');}
 function showSeminalDetail(s){
   const modal=h('div','');const close=h('button','modal-close','\u2715');close.addEventListener('click',closeModal);
   modal.appendChild(close);
@@ -1645,6 +1652,7 @@ function showSeminalDetail(s){
   var meta=[];
   if(s.year)meta.push(String(s.year));
   if(s.journal)meta.push(s.journal);
+  if(s.sourceType&&!s.pmid)meta.push(sourceTypeLabel(s.sourceType));
   if(meta.length){modal.appendChild(h('div','small muted',meta.join(' \u2022 ')));}
   if(s.keyFinding){var kf=h('div','');kf.style.cssText='font-size:0.875rem;line-height:1.65;margin:12px 0;padding:12px;border-left:3px solid var(--accent-brass);background:rgba(212,165,116,0.06);border-radius:0 6px 6px 0';
     kf.textContent=s.keyFinding;modal.appendChild(kf);}
@@ -1708,6 +1716,7 @@ function renderSeminalIndex(el,domain){
       // PMID
       var td4=document.createElement('td');td4.style.fontSize='0.75rem';
       if(s.pmid){var a=document.createElement('a');a.href='https://pubmed.ncbi.nlm.nih.gov/'+s.pmid+'/';a.target='_blank';a.rel='noopener';a.textContent=s.pmid;td4.appendChild(a);}
+      else if(s.sourceType){td4.textContent=sourceTypeLabel(s.sourceType);td4.style.color='var(--text-muted)';}
       tr.appendChild(td4);
       // Key finding
       var td5=document.createElement('td');td5.style.cssText='font-size:0.75rem;max-width:300px;opacity:0.8';td5.textContent=(s.keyFinding||'').slice(0,120);tr.appendChild(td5);
@@ -2195,7 +2204,7 @@ function renderStudyHub(el){
       desc:'Timed key numbers recall. How many clinical cutoffs can you nail in 5 minutes?'},
     {name:'Detailed Study',href:'#/topics',badge:TOPICS.length+' topics',accent:'var(--accent-blue)',
       icon:'<path d="M4 4h12M4 8h10M4 12h12M4 16h8" stroke-linecap="round" stroke-width="1.5"/>',
-      desc:'800\u20131500 word deep-dives with Know Cold items, Board Trap callouts, comparison tables, and cross-links.'},
+      desc:'500\u20131,000 word deep-dives with Know Cold items, Board Trap callouts, comparison tables, and cross-links.'},
     {name:'Tutor Mode',href:'#/tutor',badge:TUTORIALS.length+' tutorials',accent:'var(--accent-purple)',
       icon:'<path d="M10 2L2 7l8 5 8-5-8-5zM2 13l8 5 8-5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
       desc:'Step-by-step guided walkthroughs with checkpoints, branching scenarios, and progressive disclosure.'},
@@ -2264,7 +2273,7 @@ function renderGuide(el){
     {title:'Flashcards',desc:'572 expert-level flashcards across 13 card types. Cards use the SM-2 spaced repetition algorithm \u2014 rate each card and it will resurface at optimal intervals. Enhanced card backs show evidence badges, mechanism explanations, board traps, edge cases, and distractor analysis. Filter by domain, type, difficulty, or review status.',route:'#/flashcards'},
     {title:'Quiz Mode',desc:'Board-style multiple-choice questions drawn from your flashcard pool. Each question includes 3 plausible distractors with explanations for why each is wrong. Filter by domain for focused practice.',route:'#/quiz'},
     {title:'Speed Drill',desc:'5-minute timed challenge on key clinical numbers. How many cutoffs, thresholds, and criteria can you recall under pressure? Great for a quick warm-up before studying.',route:'#/drill'},
-    {title:'Detailed Study \u2014 The Reading Room',desc:'200 expert-written topic summaries (800\u20131500 words each), organized by domain. Each includes structured sections, comparison tables, amber \u201cKnow Cold\u201d callouts for must-memorize items, and red \u201cBoard Trap\u201d callouts exposing common misconceptions. Cross-link chips let you jump to related flashcards and key numbers.',route:'#/topics'},
+    {title:'Detailed Study \u2014 The Reading Room',desc:'200 expert-written topic summaries (500\u20131,000 words each), organized by domain. Each includes structured sections, comparison tables, amber \u201cKnow Cold\u201d callouts for must-memorize items, and red \u201cBoard Trap\u201d callouts exposing common misconceptions. Cross-link chips let you jump to related flashcards and key numbers.',route:'#/topics'},
     {title:'Tutor Mode \u2014 The Tutorial Hall',desc:'50 interactive tutorials with progressive disclosure (Basic \u2192 Intermediate \u2192 Advanced). Five step types: Teach (expert content), Checkpoint (question before reveal), Scenario (branching with optimal/suboptimal feedback), Reveal (comparison tables), and Summary (key takeaways with linked test cards).',route:'#/tutor'},
     {title:'Key Numbers',desc:'313 searchable clinical cutoffs and thresholds with source citations. Every number you\u2019ll need for the boards in one searchable table.',route:'#/reference'},
     {title:'Glossary',desc:'86 ASRM-sourced definitions filterable by first letter. Quick-reference terminology lookup.',route:'#/glossary'},

@@ -16,9 +16,18 @@
       "stem": "A 26-year-old woman with BMI 21 presents with oligomenorrhea (cycles every 45-60 days) and mild hirsutism. Total testosterone is elevated at 68 ng/dL. Her primary care physician told her she cannot have PCOS because she is not overweight.",
       "question": "Is this assessment correct? What metabolic screening is indicated even in lean PCOS?",
       "distractors": [
-        "Correct -- PCOS is an obesity-driven condition and BMI <25 effectively excludes the diagnosis",
-        "Incorrect -- but lean patients do not require metabolic screening since insulin resistance is BMI-dependent",
-        "Incorrect -- but only fasting glucose is sufficient for metabolic screening in lean patients"
+        {
+          "text": "Correct -- PCOS is an obesity-driven condition and BMI <25 effectively excludes the diagnosis",
+          "why": ""
+        },
+        {
+          "text": "Incorrect -- but lean patients do not require metabolic screening since insulin resistance is BMI-dependent",
+          "why": ""
+        },
+        {
+          "text": "Incorrect -- but only fasting glucose is sufficient for metabolic screening in lean patients",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -81,9 +90,18 @@
       "stem": "A 29-year-old woman with PCOS is undergoing IVF. On day 10 of stimulation, she has 28 follicles >=12 mm, estradiol 5,200 pg/mL. She was on a GnRH antagonist protocol.",
       "question": "What is the most effective OHSS prevention strategy at this point, and why is PCOS the highest-risk group?",
       "distractors": [
-        "Cancel the cycle -- there is no safe way to trigger with this many follicles",
-        "Proceed with hCG trigger at a reduced dose of 5,000 IU and add cabergoline",
-        "Convert to IUI since the follicle count is too high for safe egg retrieval"
+        {
+          "text": "Cancel the cycle -- there is no safe way to trigger with this many follicles",
+          "why": ""
+        },
+        {
+          "text": "Proceed with hCG trigger at a reduced dose of 5,000 IU and add cabergoline",
+          "why": ""
+        },
+        {
+          "text": "Convert to IUI since the follicle count is too high for safe egg retrieval",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -144,9 +162,18 @@
       "stem": "",
       "question": "Explain the concept of 'selective insulin resistance' in PCOS and why hyperinsulinemia worsens hyperandrogenism despite peripheral insulin resistance.",
       "distractors": [
-        "All insulin signaling pathways are equally impaired in PCOS, but compensatory hyperinsulinemia overcomes the resistance in all tissues",
-        "The ovary is inherently resistant to insulin, so hyperinsulinemia has no effect on steroidogenesis",
-        "Insulin resistance in PCOS is limited to hepatic tissue, sparing both muscle and ovary"
+        {
+          "text": "All insulin signaling pathways are equally impaired in PCOS, but compensatory hyperinsulinemia overcomes the resistance in all tissues",
+          "why": ""
+        },
+        {
+          "text": "The ovary is inherently resistant to insulin, so hyperinsulinemia has no effect on steroidogenesis",
+          "why": ""
+        },
+        {
+          "text": "Insulin resistance in PCOS is limited to hepatic tissue, sparing both muscle and ovary",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -213,9 +240,18 @@
       "stem": "A 31-year-old woman with PCOS (BMI 32, oligomenorrhea, elevated testosterone) is trying to conceive. She asks whether metformin will help her get pregnant.",
       "question": "Is metformin indicated for improving fertility outcomes in this patient?",
       "distractors": [
-        "Yes -- metformin is first-line for fertility in obese PCOS patients",
-        "Yes -- metformin combined with letrozole is the standard first-line approach",
-        "No -- but only because metformin requires 6 months to show fertility benefit"
+        {
+          "text": "Yes -- metformin is first-line for fertility in obese PCOS patients",
+          "why": ""
+        },
+        {
+          "text": "Yes -- metformin combined with letrozole is the standard first-line approach",
+          "why": ""
+        },
+        {
+          "text": "No -- but only because metformin requires 6 months to show fertility benefit",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -278,9 +314,18 @@
       "stem": "",
       "question": "Trace the evolution of PCOS diagnostic criteria from NIH 1990 through the 2023 international guideline update. What specific thresholds changed and why?",
       "distractors": [
-        "Rotterdam 2003 narrowed NIH criteria by requiring all three features instead of two",
-        "The 2023 update abandoned Rotterdam and returned to NIH criteria due to overdiagnosis",
-        "The FNPO threshold was lowered from 20 to 12 to capture milder phenotypes"
+        {
+          "text": "Rotterdam 2003 narrowed NIH criteria by requiring all three features instead of two",
+          "why": ""
+        },
+        {
+          "text": "The 2023 update abandoned Rotterdam and returned to NIH criteria due to overdiagnosis",
+          "why": ""
+        },
+        {
+          "text": "The FNPO threshold was lowered from 20 to 12 to capture milder phenotypes",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -348,9 +393,18 @@
       "stem": "",
       "question": "What trial established letrozole as first-line over clomiphene for PCOS ovulation induction, and what were the specific outcomes that drove the guideline change?",
       "distractors": [
-        "The AMIGOS trial of 900 women showed letrozole superiority for unexplained infertility, which was extrapolated to PCOS",
-        "The PPCOS I trial showed letrozole superiority over metformin, which by extension meant superiority over clomiphene",
-        "A Cochrane meta-analysis of 15 small trials showed a modest non-significant trend favoring letrozole"
+        {
+          "text": "The AMIGOS trial of 900 women showed letrozole superiority for unexplained infertility, which was extrapolated to PCOS",
+          "why": ""
+        },
+        {
+          "text": "The PPCOS I trial showed letrozole superiority over metformin, which by extension meant superiority over clomiphene",
+          "why": ""
+        },
+        {
+          "text": "A Cochrane meta-analysis of 15 small trials showed a modest non-significant trend favoring letrozole",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -410,9 +464,18 @@
       "stem": "A 33-year-old woman with PCOS (BMI 35) reports daytime fatigue. Her husband notes loud snoring. She asks if sleep apnea testing is warranted.",
       "question": "Should PCOS patients be screened for obstructive sleep apnea? What is the recommended approach?",
       "distractors": [
-        "No -- OSA is uncommon in premenopausal women and PCOS does not increase the risk",
-        "Yes -- but only with formal polysomnography as the initial test",
-        "Only screen if BMI >40 -- OSA in PCOS is driven entirely by obesity"
+        {
+          "text": "No -- OSA is uncommon in premenopausal women and PCOS does not increase the risk",
+          "why": ""
+        },
+        {
+          "text": "Yes -- but only with formal polysomnography as the initial test",
+          "why": ""
+        },
+        {
+          "text": "Only screen if BMI >40 -- OSA in PCOS is driven entirely by obesity",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -463,9 +526,18 @@
       "stem": "A 34-year-old woman with PCOS has had only 3 menstrual periods in the past year. She is not currently seeking fertility. Endometrial thickness on ultrasound is 14 mm.",
       "question": "Walk through the clinical reasoning: (1) What is her endometrial cancer risk? (2) Is routine endometrial cancer screening recommended? (3) What is the correct prevention strategy? (4) When should endometrial biopsy be considered?",
       "distractors": [
-        "Annual transvaginal ultrasound and CA-125 are recommended for endometrial cancer surveillance in PCOS",
-        "Endometrial biopsy is only indicated if she develops postmenopausal bleeding",
-        "Progestogen withdrawal every 3-6 months is unnecessary if she is using metformin for cycle regulation"
+        {
+          "text": "Annual transvaginal ultrasound and CA-125 are recommended for endometrial cancer surveillance in PCOS",
+          "why": ""
+        },
+        {
+          "text": "Endometrial biopsy is only indicated if she develops postmenopausal bleeding",
+          "why": ""
+        },
+        {
+          "text": "Progestogen withdrawal every 3-6 months is unnecessary if she is using metformin for cycle regulation",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -525,9 +597,18 @@
       "stem": "A 16-year-old girl has oligomenorrhea and elevated testosterone. Her pediatrician ordered an AMH level, which returned at 8.2 ng/mL, and diagnosed PCOS based on hyperandrogenism plus 'elevated AMH as a PCOM surrogate.'",
       "question": "Is AMH validated as a PCOM surrogate in adolescents?",
       "distractors": [
-        "Yes -- AMH is validated at all ages and 8.2 ng/mL is clearly elevated",
-        "Yes -- but only if combined with AFC measurement for confirmation",
-        "No -- but only because the correct adolescent AMH cutoff is >10 ng/mL, not 8.2"
+        {
+          "text": "Yes -- AMH is validated at all ages and 8.2 ng/mL is clearly elevated",
+          "why": ""
+        },
+        {
+          "text": "Yes -- but only if combined with AFC measurement for confirmation",
+          "why": ""
+        },
+        {
+          "text": "No -- but only because the correct adolescent AMH cutoff is >10 ng/mL, not 8.2",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -588,9 +669,18 @@
       "stem": "A 28-year-old woman with well-documented PCOS (Rotterdam phenotype A) tells you she does not need contraception because 'I have PCOS, so I don't ovulate.' She is not currently seeking pregnancy.",
       "question": "Is this assumption safe? What does the evidence show about spontaneous ovulation in PCOS?",
       "distractors": [
-        "Correct -- anovulation in PCOS is complete, and contraception is unnecessary if pregnancy is not desired",
-        "Only partially correct -- she may ovulate once per year at most, so the risk is negligible",
-        "She should use contraception only if she is taking spironolactone for hirsutism"
+        {
+          "text": "Correct -- anovulation in PCOS is complete, and contraception is unnecessary if pregnancy is not desired",
+          "why": ""
+        },
+        {
+          "text": "Only partially correct -- she may ovulate once per year at most, so the risk is negligible",
+          "why": ""
+        },
+        {
+          "text": "She should use contraception only if she is taking spironolactone for hirsutism",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -649,9 +739,18 @@
       "stem": "A 32-year-old woman presents with dyschezia (painful bowel movements) that worsens cyclically, deep dyspareunia, and infertility for 18 months. Pelvic exam reveals a fixed, retroverted uterus with nodularity in the posterior cul-de-sac. Standard transvaginal ultrasound shows a small 2 cm left ovarian cyst but no other findings. CA-125 is 48 U/mL.",
       "question": "What is the most likely diagnosis, and why might standard imaging miss it? What additional evaluation is indicated?",
       "distractors": [
-        "Ovarian cancer with peritoneal carcinomatosis -- CA-125 >35 requires oncology referral",
-        "Pelvic inflammatory disease with tubo-ovarian complex -- treat with antibiotics",
-        "Stage I endometriosis -- standard laparoscopy for diagnosis and treatment"
+        {
+          "text": "Ovarian cancer with peritoneal carcinomatosis -- CA-125 >35 requires oncology referral",
+          "why": ""
+        },
+        {
+          "text": "Pelvic inflammatory disease with tubo-ovarian complex -- treat with antibiotics",
+          "why": ""
+        },
+        {
+          "text": "Stage I endometriosis -- standard laparoscopy for diagnosis and treatment",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -707,9 +806,18 @@
       "stem": "",
       "question": "Describe the molecular and peritoneal mechanisms by which endometriosis impairs fertility even when pelvic anatomy is grossly normal (Stage I/II).",
       "distractors": [
-        "Stage I/II endometriosis impairs fertility solely through tubal obstruction from adhesions",
-        "Endometriosis affects fertility only through ovarian reserve depletion from autoimmune destruction",
-        "The sole mechanism is elevated estrogen from ectopic endometrial tissue, which inhibits ovulation"
+        {
+          "text": "Stage I/II endometriosis impairs fertility solely through tubal obstruction from adhesions",
+          "why": ""
+        },
+        {
+          "text": "Endometriosis affects fertility only through ovarian reserve depletion from autoimmune destruction",
+          "why": ""
+        },
+        {
+          "text": "The sole mechanism is elevated estrogen from ectopic endometrial tissue, which inhibits ovulation",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -766,9 +874,18 @@
       "stem": "A 30-year-old woman with 14 months of unexplained infertility (normal HSG, normal semen analysis, regular ovulation) requests a diagnostic laparoscopy to 'rule out endometriosis' before proceeding with IVF.",
       "question": "Is diagnostic laparoscopy indicated in this patient?",
       "distractors": [
-        "Yes -- endometriosis is present in 25-50% of infertile women, and laparoscopy is the gold standard for diagnosis",
-        "Yes -- finding and treating endometriosis laparoscopically will improve her IVF outcomes",
-        "No -- but only because she should try 6 more months of timed intercourse first"
+        {
+          "text": "Yes -- endometriosis is present in 25-50% of infertile women, and laparoscopy is the gold standard for diagnosis",
+          "why": ""
+        },
+        {
+          "text": "Yes -- finding and treating endometriosis laparoscopically will improve her IVF outcomes",
+          "why": ""
+        },
+        {
+          "text": "No -- but only because she should try 6 more months of timed intercourse first",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -824,9 +941,18 @@
       "stem": "A 36-year-old woman with a 5 cm left ovarian endometrioma is scheduled for IVF. Her AMH is 1.4 ng/mL. Her surgeon recommends excising the endometrioma before IVF to 'optimize outcomes.'",
       "question": "What are the risks of endometrioma excision on ovarian reserve, and is pre-IVF removal indicated in this case?",
       "distractors": [
-        "Always excise endometriomas before IVF -- they reduce egg quality and the surgery will improve AMH",
-        "Never operate on endometriomas -- medical management with GnRH agonist is always preferred",
-        "The size does not matter -- only excise if the endometrioma is symptomatic"
+        {
+          "text": "Always excise endometriomas before IVF -- they reduce egg quality and the surgery will improve AMH",
+          "why": ""
+        },
+        {
+          "text": "Never operate on endometriomas -- medical management with GnRH agonist is always preferred",
+          "why": ""
+        },
+        {
+          "text": "The size does not matter -- only excise if the endometrioma is symptomatic",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -881,9 +1007,18 @@
       "stem": "A 29-year-old with Stage II endometriosis and infertility is started on a 6-month course of leuprolide (GnRH agonist) by her gynecologist 'to treat the endometriosis and improve her chances of conceiving.'",
       "question": "Is medical suppressive therapy appropriate for treating endometriosis-related INFERTILITY (not IVF pretreatment)?",
       "distractors": [
-        "Yes -- suppressing the implants shrinks them and improves natural conception rates",
-        "Yes -- but only if combined with add-back therapy to prevent bone loss",
-        "No -- but GnRH agonist would be appropriate if she were planning IUI instead of natural conception"
+        {
+          "text": "Yes -- suppressing the implants shrinks them and improves natural conception rates",
+          "why": ""
+        },
+        {
+          "text": "Yes -- but only if combined with add-back therapy to prevent bone loss",
+          "why": ""
+        },
+        {
+          "text": "No -- but GnRH agonist would be appropriate if she were planning IUI instead of natural conception",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -939,9 +1074,18 @@
       "stem": "A 34-year-old woman underwent laparoscopic excision of Stage III endometriosis 8 months ago. She now returns with recurrent pelvic pain and has been trying to conceive for 6 months without success. Ultrasound shows a new 3 cm endometrioma on the previously operated ovary.",
       "question": "What are the key considerations regarding repeat surgery vs. proceeding to IVF?",
       "distractors": [
-        "Always repeat surgery for recurrent endometriomas -- excision cures the disease",
-        "Repeat surgery is preferred because the endometrioma will prevent oocyte retrieval",
-        "She should start another 6-month course of GnRH agonist before any further treatment"
+        {
+          "text": "Always repeat surgery for recurrent endometriomas -- excision cures the disease",
+          "why": ""
+        },
+        {
+          "text": "Repeat surgery is preferred because the endometrioma will prevent oocyte retrieval",
+          "why": ""
+        },
+        {
+          "text": "She should start another 6-month course of GnRH agonist before any further treatment",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -998,9 +1142,18 @@
       "stem": "A 37-year-old woman with Stage III endometriosis is considering IVF. She has been reading online that endometriosis patients 'do poorly with IVF' and asks for specific outcome data.",
       "question": "Walk through: (1) How do IVF outcomes compare between endometriosis and tubal factor? (2) Does severity matter? (3) What pretreatment can improve outcomes? (4) How should you counsel her?",
       "distractors": [
-        "IVF outcomes with endometriosis are equivalent to tubal factor when endometriomas are removed first",
-        "Severity does not affect IVF outcomes -- Stage I and Stage IV have identical success rates",
-        "No pretreatment has been shown to improve IVF outcomes in endometriosis"
+        {
+          "text": "IVF outcomes with endometriosis are equivalent to tubal factor when endometriomas are removed first",
+          "why": ""
+        },
+        {
+          "text": "Severity does not affect IVF outcomes -- Stage I and Stage IV have identical success rates",
+          "why": ""
+        },
+        {
+          "text": "No pretreatment has been shown to improve IVF outcomes in endometriosis",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -1057,9 +1210,18 @@
       "stem": "A patient with endometriosis asks whether fertility drugs increase her risk of ovarian cancer, given that endometriosis already carries an elevated ovarian cancer risk.",
       "question": "Does endometriosis increase ovarian cancer risk, and does fertility drug use compound this risk?",
       "distractors": [
-        "No -- endometriosis does not affect ovarian cancer risk, and fertility drugs are completely safe",
-        "Yes to both -- fertility drugs double the endometriosis-related cancer risk, and all treatment should be avoided",
-        "Endometriosis increases risk only for endometrial cancer, not ovarian cancer"
+        {
+          "text": "No -- endometriosis does not affect ovarian cancer risk, and fertility drugs are completely safe",
+          "why": ""
+        },
+        {
+          "text": "Yes to both -- fertility drugs double the endometriosis-related cancer risk, and all treatment should be avoided",
+          "why": ""
+        },
+        {
+          "text": "Endometriosis increases risk only for endometrial cancer, not ovarian cancer",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -1119,9 +1281,18 @@
       "stem": "After laparoscopic surgery for Stage III endometriosis, the surgeon calculates an Endometriosis Fertility Index (EFI) score of 4 out of 10 for a 35-year-old woman. She asks how long she should try naturally before moving to IVF.",
       "question": "What does the EFI predict, and how should this score guide management?",
       "distractors": [
-        "An EFI of 4 is average -- try naturally for 12 months before considering IVF",
-        "The EFI is not validated -- ignore it and proceed based on rASRM staging alone",
-        "An EFI of 4 means 40% chance of natural conception -- wait up to 24 months"
+        {
+          "text": "An EFI of 4 is average -- try naturally for 12 months before considering IVF",
+          "why": ""
+        },
+        {
+          "text": "The EFI is not validated -- ignore it and proceed based on rASRM staging alone",
+          "why": ""
+        },
+        {
+          "text": "An EFI of 4 means 40% chance of natural conception -- wait up to 24 months",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -1174,9 +1345,18 @@
       "stem": "A 33-year-old woman with a history of surgically confirmed Stage II endometriosis conceives spontaneously. She asks whether endometriosis affects her pregnancy.",
       "question": "Walk through: (1) What specific pregnancy complications are increased? (2) Do the risks differ with vs. without ART? (3) What monitoring is appropriate?",
       "distractors": [
-        "Endometriosis has no effect on pregnancy outcomes once conception occurs",
-        "The only increased risk is miscarriage -- all other outcomes are normal",
-        "Risks are only elevated in Stage III/IV, not in Stage I/II disease"
+        {
+          "text": "Endometriosis has no effect on pregnancy outcomes once conception occurs",
+          "why": ""
+        },
+        {
+          "text": "The only increased risk is miscarriage -- all other outcomes are normal",
+          "why": ""
+        },
+        {
+          "text": "Risks are only elevated in Stage III/IV, not in Stage I/II disease",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -1234,9 +1414,18 @@
       "stem": "A 33-year-old woman with regular 28-day cycles presents for preconception counseling. She has no fertility concerns and has never tried to conceive. Day 3 FSH is 6.8 IU/L (normal). However, AMH ordered as 'routine screening' returns at 0.8 ng/mL.",
       "question": "How should this discordance between normal FSH and low AMH be interpreted? What does STRAW+10 say about the earliest detectable change in ovarian reserve?",
       "distractors": [
-        "Normal FSH overrides the low AMH -- reassure her that fertility is preserved",
-        "The AMH is likely a lab error since FSH is normal -- repeat in 3 months",
-        "This represents Stage -2 of the menopausal transition and she should start HRT"
+        {
+          "text": "Normal FSH overrides the low AMH -- reassure her that fertility is preserved",
+          "why": ""
+        },
+        {
+          "text": "The AMH is likely a lab error since FSH is normal -- repeat in 3 months",
+          "why": ""
+        },
+        {
+          "text": "This represents Stage -2 of the menopausal transition and she should start HRT",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -1299,9 +1488,18 @@
       "stem": "A 28-year-old woman is diagnosed with POI (amenorrhea 6 months, FSH 42 IU/L). Her endocrinologist orders TPO antibodies, anti-ovarian antibodies, and 21-hydroxylase autoantibodies as an 'autoimmune panel.'",
       "question": "Which of these autoimmune tests are recommended, and which should NOT be ordered?",
       "distractors": [
-        "All three are recommended as part of the standard POI autoimmune workup",
-        "Only TPO antibodies are recommended -- 21-hydroxylase testing is investigational",
-        "None of these tests are useful -- autoimmune screening in POI is not recommended"
+        {
+          "text": "All three are recommended as part of the standard POI autoimmune workup",
+          "why": ""
+        },
+        {
+          "text": "Only TPO antibodies are recommended -- 21-hydroxylase testing is investigational",
+          "why": ""
+        },
+        {
+          "text": "None of these tests are useful -- autoimmune screening in POI is not recommended",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -1357,9 +1555,18 @@
       "stem": "",
       "question": "How has the diagnostic approach to POI changed between the STRAW+10 (2012) recommendations and the 2025 ASRM/ESHRE guideline? What specific threshold and measurement requirements changed?",
       "distractors": [
-        "The FSH threshold was raised from 25 to 40 IU/L to increase specificity",
-        "AMH replaced FSH as the primary diagnostic test for POI in 2025",
-        "The 2025 guideline now requires three FSH measurements instead of two"
+        {
+          "text": "The FSH threshold was raised from 25 to 40 IU/L to increase specificity",
+          "why": ""
+        },
+        {
+          "text": "AMH replaced FSH as the primary diagnostic test for POI in 2025",
+          "why": ""
+        },
+        {
+          "text": "The 2025 guideline now requires three FSH measurements instead of two",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -1420,9 +1627,18 @@
       "stem": "",
       "question": "Describe the pathophysiology of accelerated follicular depletion leading to diminished ovarian reserve and premature ovarian insufficiency. What determines the rate of follicular atresia?",
       "distractors": [
-        "DOR results from a single gene mutation that halts folliculogenesis at the preantral stage",
-        "Follicular depletion is purely age-dependent and cannot be accelerated by any factor",
-        "DOR occurs only when the initial follicular endowment is abnormally low at birth"
+        {
+          "text": "DOR results from a single gene mutation that halts folliculogenesis at the preantral stage",
+          "why": ""
+        },
+        {
+          "text": "Follicular depletion is purely age-dependent and cannot be accelerated by any factor",
+          "why": ""
+        },
+        {
+          "text": "DOR occurs only when the initial follicular endowment is abnormally low at birth",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -1490,9 +1706,18 @@
       "stem": "A 35-year-old nulliparous woman sees her gynecologist for an annual exam. She is not infertile and has not been trying to conceive. Her gynecologist orders AMH 'to check her fertility' and the result is 0.6 ng/mL. She is told she 'may not be able to have children' and is referred urgently to an REI clinic.",
       "question": "Was AMH appropriate as a fertility screening test in this patient? What does the evidence say about low AMH and natural fertility?",
       "distractors": [
-        "Yes -- AMH <1.0 ng/mL indicates imminent ovarian failure and urgent intervention is needed",
-        "Yes -- AMH is the best predictor of fertility and the referral was appropriate",
-        "No -- AMH should only be drawn on day 3 of the cycle, so this result is invalid"
+        {
+          "text": "Yes -- AMH <1.0 ng/mL indicates imminent ovarian failure and urgent intervention is needed",
+          "why": ""
+        },
+        {
+          "text": "Yes -- AMH is the best predictor of fertility and the referral was appropriate",
+          "why": ""
+        },
+        {
+          "text": "No -- AMH should only be drawn on day 3 of the cycle, so this result is invalid",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -1550,9 +1775,18 @@
       "stem": "Three POI patients ask about hormone replacement: Patient A: 32-year-old with BRCA1 mutation, underwent risk-reducing bilateral salpingo-oophorectomy, no breast cancer history. Patient B: 38-year-old with history of treated stage IA cervical squamous cell carcinoma, now in remission. Patient C: 35-year-old with history of ovarian clear cell carcinoma, status post surgical treatment.",
       "question": "Walk through the HRT recommendation for each patient: (1) Patient A with BRCA1 post-BSO, (2) Patient B with cervical SCC history, (3) Patient C with ovarian clear cell carcinoma history.",
       "distractors": [
-        "HRT is contraindicated in all three due to cancer history",
-        "HRT is recommended for all three because POI health risks outweigh cancer recurrence risks",
-        "Only Patient A can receive HRT; Patients B and C have absolute contraindications"
+        {
+          "text": "HRT is contraindicated in all three due to cancer history",
+          "why": ""
+        },
+        {
+          "text": "HRT is recommended for all three because POI health risks outweigh cancer recurrence risks",
+          "why": ""
+        },
+        {
+          "text": "Only Patient A can receive HRT; Patients B and C have absolute contraindications",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -1606,9 +1840,18 @@
       "stem": "A 38-year-old woman with AMH 0.12 ng/mL (extremely low) requests IVF. The clinic's policy is to decline IVF for patients with AMH <0.2 ng/mL due to 'futility.'",
       "question": "Is it appropriate to deny IVF access based solely on extremely low AMH?",
       "distractors": [
-        "Yes -- AMH <0.2 ng/mL predicts near-zero success, and treatment would be futile",
-        "Yes -- resources should be directed to patients with better prognosis",
-        "No -- but only because this patient should be directed to donor oocytes instead"
+        {
+          "text": "Yes -- AMH <0.2 ng/mL predicts near-zero success, and treatment would be futile",
+          "why": ""
+        },
+        {
+          "text": "Yes -- resources should be directed to patients with better prognosis",
+          "why": ""
+        },
+        {
+          "text": "No -- but only because this patient should be directed to donor oocytes instead",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -1666,9 +1909,18 @@
       "stem": "A 30-year-old woman is diagnosed with POI. Her 25-year-old sister, who is not yet planning pregnancy, asks whether she should be tested and whether anything can be done to prevent POI.",
       "question": "What counseling and testing should be offered to first-degree female relatives of a woman with non-iatrogenic POI?",
       "distractors": [
-        "No testing is needed -- POI is not hereditary",
-        "Start prophylactic OCP immediately to 'preserve' her follicles",
-        "Test AMH only -- if normal, no further workup is needed"
+        {
+          "text": "No testing is needed -- POI is not hereditary",
+          "why": ""
+        },
+        {
+          "text": "Start prophylactic OCP immediately to 'preserve' her follicles",
+          "why": ""
+        },
+        {
+          "text": "Test AMH only -- if normal, no further workup is needed",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -1723,9 +1975,18 @@
       "stem": "A 32-year-old woman with POI asks about using compounded bioidentical hormone therapy instead of FDA-approved HRT, citing concerns about 'synthetic' hormones and cancer risk.",
       "question": "Does the 2025 guideline recommend compounded bioidentical hormones for POI management?",
       "distractors": [
-        "Yes -- bioidentical hormones are preferred over synthetic because they are identical to natural hormones",
-        "Yes -- compounded hormones allow individualized dosing that FDA-approved products cannot achieve",
-        "No -- but only because bioidentical hormones are more expensive than synthetic alternatives"
+        {
+          "text": "Yes -- bioidentical hormones are preferred over synthetic because they are identical to natural hormones",
+          "why": ""
+        },
+        {
+          "text": "Yes -- compounded hormones allow individualized dosing that FDA-approved products cannot achieve",
+          "why": ""
+        },
+        {
+          "text": "No -- but only because bioidentical hormones are more expensive than synthetic alternatives",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -1779,9 +2040,18 @@
       "stem": "A 41-year-old woman with well-documented PCOS (diagnosed at age 24) now has cycles every 28-30 days (previously irregular at 45-90 days). FSH is 14 IU/L and AMH is 1.8 ng/mL. Her gynecologist states she is in 'STRAW Stage -3a because her cycles are shortening and FSH is rising.'",
       "question": "Is STRAW+10 staging appropriate for this patient? What confounding factors exist?",
       "distractors": [
-        "Yes -- her regularizing cycles and rising FSH clearly place her in the menopausal transition",
-        "Yes -- STRAW applies universally to all women regardless of underlying conditions",
-        "No -- but only because her AMH is too high for Stage -3a"
+        {
+          "text": "Yes -- her regularizing cycles and rising FSH clearly place her in the menopausal transition",
+          "why": ""
+        },
+        {
+          "text": "Yes -- STRAW applies universally to all women regardless of underlying conditions",
+          "why": ""
+        },
+        {
+          "text": "No -- but only because her AMH is too high for Stage -3a",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -1841,9 +2111,18 @@
       "stem": "",
       "question": "What are the specific long-term cardiovascular and neurological consequences of untreated POI, and how does estrogen deficiency drive these outcomes?",
       "distractors": [
-        "POI has no cardiovascular consequences if the patient maintains a healthy lifestyle",
-        "Cardiovascular risk in POI is driven solely by dyslipidemia, not estrogen deficiency",
-        "Neurological effects of POI are limited to hot flashes and do not include cognitive decline"
+        {
+          "text": "POI has no cardiovascular consequences if the patient maintains a healthy lifestyle",
+          "why": ""
+        },
+        {
+          "text": "Cardiovascular risk in POI is driven solely by dyslipidemia, not estrogen deficiency",
+          "why": ""
+        },
+        {
+          "text": "Neurological effects of POI are limited to hot flashes and do not include cognitive decline",
+          "why": ""
+        }
       ]
     },
     "back": {
@@ -1898,9 +2177,18 @@
       "stem": "A 30-year-old woman on combined OCP for 4 years has an AMH drawn that returns at 0.9 ng/mL. Her gynecologist diagnoses 'diminished ovarian reserve' and recommends urgent fertility preservation.",
       "question": "What is wrong with this interpretation, and how do hormonal contraceptives affect AMH levels?",
       "distractors": [
-        "The interpretation is correct -- AMH is not affected by OCP use",
-        "AMH on OCP is falsely HIGH, not low -- so her true reserve is even lower",
-        "OCP only affects FSH, not AMH -- the low AMH is real"
+        {
+          "text": "The interpretation is correct -- AMH is not affected by OCP use",
+          "why": ""
+        },
+        {
+          "text": "AMH on OCP is falsely HIGH, not low -- so her true reserve is even lower",
+          "why": ""
+        },
+        {
+          "text": "OCP only affects FSH, not AMH -- the low AMH is real",
+          "why": ""
+        }
       ]
     },
     "back": {

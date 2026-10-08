@@ -43,6 +43,8 @@ const knIds = new Set(keyNumbers.map(k => k.id));
 const citIds = new Set(citations.map(c => c.id));
 const topicIds = new Set(topics.map(t => t.id));
 const defIds = new Set(definitions.map(d => d.id));
+const seminalList = loadJSON('_seminal_citations.json') || [];
+const seminalById = new Map(seminalList.map(s => [s.id, s]));
 
 // ─── Issue collection ─────────────────────────────────────
 const issues = [];
@@ -89,7 +91,9 @@ cards.forEach(c => {
     } else if (cit.id) {
       // Seminal citations (SEM-###) are external papers — not expected in _citations.json
       if (cit.seminal || cit.id.startsWith('SEM-')) {
-        if (!cit.pmid) issue('MINOR', 'card-citation', id, `Seminal citation "${cit.id}" missing PMID`);
+        const semEntry = seminalById.get(cit.id);
+        if (!cit.pmid && !(semEntry && (semEntry.pmid || semEntry.sourceType)))
+          issue('MINOR', 'card-citation', id, `Seminal citation "${cit.id}" has no PubMed ID and no non-journal source type`);
       } else if (!citIds.has(cit.id)) {
         issue('MAJOR', 'card-citation-broken', id, `Citation "${cit.id}" not in _citations.json`);
       }
@@ -234,6 +238,7 @@ console.log(`Verifying ${definitions.length} definitions...`);
 
 // Source fields may abbreviate several documents, e.g. "ASRM-PCD-012/046" for PCD-012 and PCD-046.
 function expandSourceIds(src) {
+  if (Array.isArray(src)) return src.map(x => String(x || '').trim()).filter(Boolean);
   const s = String(src || '').trim();
   if (!s) return [];
   const parts = s.split('/').map(x => x.trim()).filter(Boolean);
@@ -250,7 +255,7 @@ definitions.forEach(d => {
   if (!d.definition) issue('MAJOR', 'def-schema', id, 'Missing definition');
   if (!d.source) { issue('MINOR', 'def-citation', id, 'No source'); return; }
   const ids = expandSourceIds(d.source);
-  if (ids.length > 1) issue('MINOR', 'def-citation-compound', id, `Compound source "${d.source}" (the app links ${ids.join(' and ')}); list each document ID separately`);
+  if (ids.length > 1 && !Array.isArray(d.source)) issue('MINOR', 'def-citation-compound', id, `Compound source "${d.source}" (the app links ${ids.join(' and ')}); list the IDs as an array`);
   ids.forEach(cid => { if (!citIds.has(cid)) issue('MAJOR', 'def-citation-broken', id, `Source "${cid}" not in _citations.json`); });
 });
 
@@ -264,11 +269,11 @@ citations.forEach(c => {
   if (!c.domains || !c.domains.length) issue('MINOR', 'citation-schema', c.id, 'Empty domains list (the entry is hidden from every domain filter in the Citations view)');
   if (c.url && !/^https:\/\//.test(c.url)) issue('MAJOR', 'citation-url', c.id, `URL is not https: ${c.url}`);
   const t = normTitle(c.title);
-  if (t) byTitle.set(t, [...(byTitle.get(t) || []), c.id]);
+  if (t) byTitle.set(t + '|' + (c.year || ''), [...(byTitle.get(t + '|' + (c.year || '')) || []), c.id]);
   if (c.url) byUrl.set(c.url, [...(byUrl.get(c.url) || []), c.id]);
 });
 byTitle.forEach(ids => {
-  if (ids.length > 1) issue('MINOR', 'citation-duplicate', ids.join('+'), `Same title under ${ids.length} IDs; confirm they are distinct versions, otherwise merge them`);
+  if (ids.length > 1) issue('MINOR', 'citation-duplicate', ids.join('+'), `Same title and year under ${ids.length} IDs; confirm they are distinct documents, otherwise merge them`);
 });
 byUrl.forEach((ids, url) => {
   if (ids.length > 1) issue('MINOR', 'citation-duplicate-url', ids.join('+'), `Same URL under ${ids.length} IDs: ${url}`);
@@ -324,7 +329,7 @@ topics.forEach(ts => (ts.sections || []).forEach(sec => {
 }));
 
 // ─── 4f. SEMINAL CITATIONS ────────────────────────────────
-const seminal = loadJSON('_seminal_citations.json') || [];
+const seminal = seminalList;
 const semIds = new Set();
 seminal.forEach(s => {
   if (semIds.has(s.id)) issue('MAJOR', 'seminal-duplicate', s.id, 'Duplicate seminal ID in _seminal_citations.json');
@@ -342,7 +347,9 @@ cards.forEach(c => (c.back?.citations || []).forEach(ci => {
 const kbDir = path.join(DIR, 'knowledgebase');
 if (fs.existsSync(kbDir)) {
   fs.readdirSync(kbDir).filter(f => f.endsWith('.md')).sort().forEach(f => {
-    const m = f.match(/^(ASRM-[A-Z]+-\d+[a-z]?)_(.+)\.md$/);
+    // A letter after the number (ASRM-PCD-008b_...) marks a second note on the same document; a
+    // 'prevYYYY_' slug prefix marks a note on an earlier version that the catalog entry superseded.
+    const m = f.match(/^(ASRM-[A-Z]+-\d+)[a-z]?_(?:prev\d{4}_)?(.+)\.md$/);
     if (!m) return;
     const [, kid, slug] = m;
     if (!citTitle.has(kid)) { issue('INFO', 'kb-unindexed', kid, `knowledgebase/${f} uses an ID that is not in _citations.json`); return; }
