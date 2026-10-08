@@ -1,23 +1,23 @@
 # Stim Room for the Boards
 
-**Version:** v0.81 (beta) | **Author:** Aleks S & the Agentic Swarm | **Inspired by a request from Liz R.**
+**Version:** v0.82 (beta) | **Author:** Aleks S & the Agentic Swarm | **Inspired by a request from Liz R.**
 
 > "remember to bring your towel when hitchhiking through the universe of REI boards"
 
 A comprehensive, interactive study application for **Reproductive Endocrinology and Infertility (REI) fellowship board preparation** (ABOG subspecialty oral/certifying exam). Independently authored study notes and teaching syntheses informed by published ASRM guidelines and landmark literature.
 
-**Single-file HTML application** — open `StimREIboards_v0_81.html` in any browser. No server, no dependencies, no installation. Fonts load from Google Fonts when a network connection is available; offline, the browser's fallback fonts are used.
+**Single-file HTML application** — open `StimREIboards_v0_82.html` in any browser. No server, no dependencies, no installation. Fonts load from Google Fonts when a network connection is available; offline, the browser's fallback fonts are used.
 
 ## What's Inside
 
 | Content | Count | Description |
 |---------|-------|-------------|
 | Flashcards | 572 | Expert-level Q&A across 13 card types, with mechanistic explanations, board traps, edge cases, and distractors |
-| Topic Summaries | 200 | 800-1500 word deep-dives per clinical subdomain, with comparison tables, Know Cold items, and Board Trap callouts |
+| Topic Summaries | 200 | 500-1,000 word deep-dives per clinical subdomain, with comparison tables, Know Cold items, and Board Trap callouts |
 | Interactive Tutorials | 50 | Step-by-step walkthroughs with checkpoints, branching scenarios, and progressive disclosure |
 | Key Numbers | 313 | Searchable clinical cutoffs and thresholds with source citations |
 | Glossary | 86 | ASRM-sourced definitions |
-| Citations | 115 | Full ASRM document catalog with summaries |
+| Citations | 122 | Full ASRM document catalog with summaries, journal citations and PubMed IDs |
 
 ### 15 ABOG Domains Covered
 
@@ -83,7 +83,7 @@ Board-style multiple-choice questions built from each card's authored distractor
 ### Reference Tools
 - **Key Numbers** — 313 searchable cutoffs/thresholds with source citations
 - **Glossary** — A-Z filterable definitions
-- **Citations** — 115 ASRM documents browsable by domain
+- **Citations** — 122 ASRM documents browsable by domain
 - **Progress** — Mastery tracking, streak counter, domain breakdown, and export of all cards to Anki as a tab-separated file
 
 ## Source Material
@@ -100,6 +100,7 @@ Structural cross-references and schema integrity are programmatically verified. 
 - Phase 1: 3 extraction verification reports (99%+ accuracy)
 - Phase 2: 30-card spot-check with source text side-by-side (30/30 confirmed)
 - Phase 5: Full structural cross-reference verification across all 572 cards, 200 topics, and 50 tutorials (843 issues found and repaired programmatically)
+- Phase 6 (v0.82): Bibliographic verification of the citation catalog and seminal references against PubMed; mislabeled, duplicated and phantom entries corrected, every board trap given an explicit misconception and correction, distractors normalized to a single text-and-rationale format, and knowledge-base notes re-keyed to the catalog IDs (see `knowledgebase/INDEX.md`)
 - Phase 7: Browser testing of all views including splash, study hub, and guide (0 JS errors)
 - Phase 11: CODEX clinical content review — 7 major findings corrected (RPL thyroid, POI diagnostic, OHSS freeze-all, oocyte counseling, endometriosis CI, citation layer, templated fields)
 
@@ -128,7 +129,7 @@ The build stops without writing the HTML file if a data file is missing or is no
 | `_tut_D*.json` (3 files) | 50 interactive tutorials |
 | `_key_numbers.json` | 313 clinical cutoffs |
 | `_definitions.json` | 86 glossary definitions |
-| `_citations.json` | 115 ASRM document citations |
+| `_citations.json` | 122 ASRM document citations |
 | `_template.html` | HTML/CSS/JS template (no data) |
 | `_build_study_guide.js` | Build script |
 
@@ -180,7 +181,7 @@ _ts_D*_all.json                 <- 200 topic summaries (9 files)
 _tut_D*.json                    <- 50 tutorials (3 files)
 _key_numbers.json               <- 313 key numbers
 _definitions.json               <- 86 definitions
-_citations.json                 <- 115 ASRM citations
+_citations.json                 <- 122 ASRM citations
 _seminal_citations.json         <- Seminal paper lookup table
 
 ASRM_INTELLIGENCE_DB.md         <- Board study reference (15 domains, 2816 lines)

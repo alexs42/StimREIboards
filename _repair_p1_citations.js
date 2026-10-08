@@ -59,10 +59,10 @@ if (ec012 && !/telemedical delivery/i.test(ec012.title)) {
 const ec013 = findCite('ASRM-EC-013');
 if (ec013 && !/misconduct in third-party/i.test(ec013.title)) {
   console.log(`EC-013: was "${ec013.title}" → Misconduct in Third-Party ART`);
-  ec013.title = 'Misconduct in Third-Party Assisted Reproductive Technology';
+  ec013.title = 'Misconduct in Third-Party Assisted Reproductive Technology by Participants and Nonmedical Professionals or Entities';
   ec013.year = 2023;
-  ec013.journal = 'Fertil Steril 2023;120:709-716';
-  ec013.doi = '10.1016/j.fertnstert.2023.07.016';
+  ec013.journal = 'Fertil Steril 2023;120(4):802-809';
+  ec013.doi = '10.1016/j.fertnstert.2023.07.002';
   ec013.url = catalogUrl(12, 'misconduct in third-party');
   ec013.summary = 'Professionals discovering misconduct in third-party ART should encourage disclosure. Types: donor concealment, identity misrepresentation, gamete misuse. Programs should establish protocols. Ethically permissible to decline continued care when misconduct is discovered.';
   ec013.domains = [11, 14];

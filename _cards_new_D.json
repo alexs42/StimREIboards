@@ -15,9 +15,18 @@
       "stem": "A medical oncologist asks you to explain why alkylating agents are particularly damaging to ovarian function compared to other chemotherapy classes.",
       "question": "What is the mechanism of alkylating agent gonadotoxicity, and why are primordial follicles vulnerable despite being quiescent?",
       "distractors": [
-        "A) Alkylating agents damage only granulosa cells; oocytes are spared due to meiotic arrest (wrong because oocytes themselves undergo apoptosis via DNA damage pathways)",
-        "B) All chemotherapy classes have equal gonadotoxic potential; the effect is purely dose-dependent (wrong because alkylating agents are disproportionately gonadotoxic compared to antimetabolites)",
-        "C) Primordial follicles are resistant to alkylating agents because they are not dividing (wrong because alkylating agents cause DNA crosslinks independent of cell division)"
+        {
+          "text": "Alkylating agents damage only granulosa cells; oocytes are spared due to meiotic arrest",
+          "why": "Oocytes themselves undergo apoptosis via DNA damage pathways."
+        },
+        {
+          "text": "All chemotherapy classes have equal gonadotoxic potential; the effect is purely dose-dependent",
+          "why": "Alkylating agents are disproportionately gonadotoxic compared to antimetabolites."
+        },
+        {
+          "text": "Primordial follicles are resistant to alkylating agents because they are not dividing",
+          "why": "Alkylating agents cause DNA crosslinks independent of cell division."
+        }
       ]
     },
     "back": {
@@ -75,9 +84,18 @@
       "stem": "A 32-year-old breast cancer survivor underwent ovarian tissue cryopreservation at age 24. She now desires pregnancy and is scheduled for orthotopic reimplantation of cryopreserved cortical strips.",
       "question": "What is the expected follicle loss during reimplantation, and how should the primary complication of ischemia-reperfusion injury be managed?",
       "distractors": [
-        "A) Follicle loss is negligible (<5%) with modern techniques; ischemia is not a significant concern (wrong because 50-70% follicle loss is expected)",
-        "B) Heterotopic transplantation to the forearm eliminates ischemia risk and is equally effective (wrong because heterotopic has only 1 reported live birth)",
-        "C) Pre-treatment with high-dose gonadotropins accelerates revascularization (wrong because no evidence supports gonadotropin pre-treatment of the graft)"
+        {
+          "text": "Follicle loss is negligible (<5%) with modern techniques; ischemia is not a significant concern",
+          "why": "50-70% follicle loss is expected."
+        },
+        {
+          "text": "Heterotopic transplantation to the forearm eliminates ischemia risk and is equally effective",
+          "why": "Heterotopic has only 1 reported live birth."
+        },
+        {
+          "text": "Pre-treatment with high-dose gonadotropins accelerates revascularization",
+          "why": "No evidence supports gonadotropin pre-treatment of the graft."
+        }
       ]
     },
     "back": {
@@ -141,9 +159,18 @@
       "stem": "A resident asks about the timeline of ASRM guideline changes regarding ovarian tissue cryopreservation status.",
       "question": "When was ovarian tissue cryopreservation reclassified from experimental to an acceptable technique, and what evidence drove this change?",
       "distractors": [
-        "A) Reclassified in 2012 alongside oocyte cryopreservation based on the same RCTs (wrong because OTC was reclassified much later and based on different evidence)",
-        "B) Reclassified in 2018 after a single large RCT demonstrated superiority over COS (wrong because no RCT exists; reclassification was based on cumulative case series)",
-        "C) Still considered experimental per ASRM 2026 guidelines (wrong because the 2026 guideline explicitly states it is no longer experimental)"
+        {
+          "text": "Reclassified in 2012 alongside oocyte cryopreservation based on the same RCTs",
+          "why": "OTC was reclassified much later and based on different evidence."
+        },
+        {
+          "text": "Reclassified in 2018 after a single large RCT demonstrated superiority over COS",
+          "why": "No RCT exists; reclassification was based on cumulative case series."
+        },
+        {
+          "text": "Still considered experimental per ASRM 2026 guidelines",
+          "why": "The 2026 guideline explicitly states it is no longer experimental."
+        }
       ]
     },
     "back": {
@@ -202,9 +229,18 @@
       "stem": "A 7-year-old girl with Turner syndrome mosaic (45,X/46,XX) has Tanner stage 2 breast development and visible antral follicles on pelvic ultrasound. Her parents request fertility preservation before anticipated ovarian failure.",
       "question": "Is controlled ovarian stimulation feasible in this premenarchal patient, and what has been reported?",
       "distractors": [
-        "A) COS is impossible before menarche; only ovarian tissue cryopreservation is available (wrong because postpubertal premenarchal patients can undergo COS)",
-        "B) COS requires a minimum age of 13 regardless of pubertal development (wrong because no age minimum exists if pubertal markers are present)",
-        "C) IVM from unstimulated ovaries is the first-line approach in this age group (wrong because IVM has very limited success data in this population)"
+        {
+          "text": "COS is impossible before menarche; only ovarian tissue cryopreservation is available",
+          "why": "Postpubertal premenarchal patients can undergo COS."
+        },
+        {
+          "text": "COS requires a minimum age of 13 regardless of pubertal development",
+          "why": "No age minimum exists if pubertal markers are present."
+        },
+        {
+          "text": "IVM from unstimulated ovaries is the first-line approach in this age group",
+          "why": "IVM has very limited success data in this population."
+        }
       ]
     },
     "back": {
@@ -261,9 +297,18 @@
       "stem": "A laboratory director asks you to explain why the warming rate during oocyte thawing is at least as important as the cooling rate during vitrification.",
       "question": "What is devitrification, and why is it the primary cause of cell death during the warming phase?",
       "distractors": [
-        "A) Warming rate is less important because the glass state is thermodynamically stable (wrong because the vitrified state is metastable and prone to crystallization during slow warming)",
-        "B) Devitrification occurs only in slow-freeze protocols, not vitrification (wrong because it occurs during warming of vitrified specimens if warming is too slow)",
-        "C) Osmotic shock from cryoprotectant removal, not ice formation, is the primary risk during warming (wrong because devitrification-induced ice crystal formation is the primary lethal event)"
+        {
+          "text": "Warming rate is less important because the glass state is thermodynamically stable",
+          "why": "The vitrified state is metastable and prone to crystallization during slow warming."
+        },
+        {
+          "text": "Devitrification occurs only in slow-freeze protocols, not vitrification",
+          "why": "It occurs during warming of vitrified specimens if warming is too slow."
+        },
+        {
+          "text": "Osmotic shock from cryoprotectant removal, not ice formation, is the primary risk during warming",
+          "why": "Devitrification-induced ice crystal formation is the primary lethal event."
+        }
       ]
     },
     "back": {
@@ -323,9 +368,18 @@
       "stem": "A 29-year-old G0 woman is diagnosed with ER-positive, HER2-negative breast cancer, stage IIA. Her oncologist says chemotherapy should begin within 4-6 weeks. She desires future fertility and asks about her options. She has a male partner.",
       "question": "Outline the sequential decision-making and timeline for fertility preservation in this patient.",
       "distractors": [
-        "A) Refer to REI after completing chemotherapy, since preservation is only effective post-treatment (wrong because preservation must occur before gonadotoxic therapy)",
-        "B) Proceed directly to IVF without fertility preservation consultation because she has a partner (wrong because embryo cryopreservation IS a preservation strategy requiring REI referral)",
-        "C) Start GnRH agonist immediately and defer all other decisions until chemotherapy is complete (wrong because GnRHa alone is insufficient and must not replace cryopreservation)"
+        {
+          "text": "Refer to REI after completing chemotherapy, since preservation is only effective post-treatment",
+          "why": "Preservation must occur before gonadotoxic therapy."
+        },
+        {
+          "text": "Proceed directly to IVF without fertility preservation consultation because she has a partner",
+          "why": "Embryo cryopreservation IS a preservation strategy requiring REI referral."
+        },
+        {
+          "text": "Start GnRH agonist immediately and defer all other decisions until chemotherapy is complete",
+          "why": "GnRHa alone is insufficient and must not replace cryopreservation."
+        }
       ]
     },
     "back": {
@@ -385,9 +439,18 @@
       "stem": "A 30-year-old woman completed alkylating chemotherapy for Hodgkin lymphoma 8 months ago. She resumes regular menses and her AMH is 1.2 ng/mL (was 3.5 pre-treatment). She asks whether she can try to conceive now.",
       "question": "Should she attempt pregnancy at 8 months post-chemotherapy?",
       "distractors": [
-        "A) Yes, regular menses indicate full ovarian recovery (wrong because menses can resume with very few follicles, and AMH has not plateaued)",
-        "B) No, she must wait until AMH returns to pre-treatment levels (wrong because AMH may never return to baseline; the recommendation is to wait for plateau, not return to baseline)",
-        "C) Yes, but only with IVF to avoid prolonged time-to-conception (wrong because spontaneous conception is acceptable once timing criteria are met)"
+        {
+          "text": "Yes, regular menses indicate full ovarian recovery",
+          "why": "Menses can resume with very few follicles, and AMH has not plateaued."
+        },
+        {
+          "text": "No, she must wait until AMH returns to pre-treatment levels",
+          "why": "AMH may never return to baseline; the recommendation is to wait for plateau, not return to baseline."
+        },
+        {
+          "text": "Yes, but only with IVF to avoid prolonged time-to-conception",
+          "why": "Spontaneous conception is acceptable once timing criteria are met."
+        }
       ]
     },
     "back": {
@@ -439,9 +502,18 @@
       "stem": "A 28-year-old woman had ovarian cortical tissue cryopreserved at age 16 before treatment for acute lymphoblastic leukemia. She is now in long-term remission and desires reimplantation. Her oncologist raises concern about reintroducing leukemic cells.",
       "question": "What is the evidence on cancer cell contamination in ovarian tissue transplantation for hematologic malignancies?",
       "distractors": [
-        "A) Reimplantation is absolutely contraindicated for all hematologic malignancies due to unacceptable contamination risk (wrong because the leukemia data are reassuring)",
-        "B) PCR testing of the cortical tissue reliably excludes contamination (wrong because PCR sensitivity cannot guarantee tissue is free of all malignant cells)",
-        "C) Only allogeneic (donor) tissue transplantation is permissible for leukemia survivors (wrong because autologous transplantation has been performed successfully)"
+        {
+          "text": "Reimplantation is absolutely contraindicated for all hematologic malignancies due to unacceptable contamination risk",
+          "why": "The leukemia data are reassuring."
+        },
+        {
+          "text": "PCR testing of the cortical tissue reliably excludes contamination",
+          "why": "PCR sensitivity cannot guarantee tissue is free of all malignant cells."
+        },
+        {
+          "text": "Only allogeneic (donor) tissue transplantation is permissible for leukemia survivors",
+          "why": "Autologous transplantation has been performed successfully."
+        }
       ]
     },
     "back": {
@@ -498,9 +570,18 @@
       "stem": "A 26-year-old woman with early-stage cervical cancer is planning radical hysterectomy with pelvic radiation. Her surgeon mentions the possibility of uterine transposition as an experimental approach to preserve the uterus.",
       "question": "What is uterine transposition, and what outcomes have been reported?",
       "distractors": [
-        "A) Uterine transposition is another term for ovarian transposition (oophoropexy) (wrong because it involves relocating the uterus, not the ovaries)",
-        "B) Uterine transposition is an established technique with large-series outcomes data (wrong because it is still emerging with very limited data)",
-        "C) The transposed uterus resumes normal function immediately without complications (wrong because cervical ischemia and other complications have been reported)"
+        {
+          "text": "Uterine transposition is another term for ovarian transposition (oophoropexy)",
+          "why": "It involves relocating the uterus, not the ovaries."
+        },
+        {
+          "text": "Uterine transposition is an established technique with large-series outcomes data",
+          "why": "It is still emerging with very limited data."
+        },
+        {
+          "text": "The transposed uterus resumes normal function immediately without complications",
+          "why": "Cervical ischemia and other complications have been reported."
+        }
       ]
     },
     "back": {
@@ -550,9 +631,18 @@
       "stem": "A fellow asks you to explain the embryologic basis for the spectrum of Mullerian anomalies observed clinically.",
       "question": "What are the three sequential steps of Mullerian duct development, and which anomaly category results from failure at each step?",
       "distractors": [
-        "A) Mullerian anomalies result exclusively from genetic defects in Wnt signaling, all arising at a single developmental time point (wrong because they arise from failures at three distinct sequential stages)",
-        "B) Septal resorption occurs first, followed by fusion, followed by elongation (wrong because the order is elongation, fusion, then resorption)",
-        "C) The Wolffian duct has no role in Mullerian development; anomalies arise independently of the mesonephric system (wrong because the Wolffian duct serves as a physical guide for Mullerian duct migration)"
+        {
+          "text": "Mullerian anomalies result exclusively from genetic defects in Wnt signaling, all arising at a single developmental time point",
+          "why": "They arise from failures at three distinct sequential stages."
+        },
+        {
+          "text": "Septal resorption occurs first, followed by fusion, followed by elongation",
+          "why": "The order is elongation, fusion, then resorption."
+        },
+        {
+          "text": "The Wolffian duct has no role in Mullerian development; anomalies arise independently of the mesonephric system",
+          "why": "The Wolffian duct serves as a physical guide for Mullerian duct migration."
+        }
       ]
     },
     "back": {
@@ -611,9 +701,18 @@
       "stem": "A 28-year-old woman with a known unicornuate uterus and noncommunicating rudimentary horn containing functional endometrium presents with severe cyclic pelvic pain. She desires future pregnancy.",
       "question": "What is the recommended management of the rudimentary horn, and what is the catastrophic pregnancy risk?",
       "distractors": [
-        "A) Observe expectantly; the horn will atrophy after menopause (wrong because the horn poses immediate pregnancy and pain risks requiring intervention)",
-        "B) Create a surgical communication between the horn and main cavity to relieve obstruction (wrong because anastomosis has poor outcomes and does not address the pregnancy risk)",
-        "C) Start continuous oral contraceptives to suppress endometrial growth indefinitely (wrong because hormonal suppression does not address the structural risk and may fail)"
+        {
+          "text": "Observe expectantly; the horn will atrophy after menopause",
+          "why": "The horn poses immediate pregnancy and pain risks requiring intervention."
+        },
+        {
+          "text": "Create a surgical communication between the horn and main cavity to relieve obstruction",
+          "why": "Anastomosis has poor outcomes and does not address the pregnancy risk."
+        },
+        {
+          "text": "Start continuous oral contraceptives to suppress endometrial growth indefinitely",
+          "why": "Hormonal suppression does not address the structural risk and may fail."
+        }
       ]
     },
     "back": {
@@ -667,9 +766,18 @@
       "stem": "A colleague trained before 2021 asks what changed in the Mullerian anomaly classification system.",
       "question": "What are the key differences between the 1988 AFS classification and the 2021 ASRM MAC system?",
       "distractors": [
-        "A) The MAC system eliminated the septate uterus category (wrong because septate uterus is MAC category 6)",
-        "B) The MAC system removed the need for imaging, relying solely on physical exam (wrong because imaging is central to MAC diagnosis)",
-        "C) The AFS system already included cervical and vaginal anomalies (wrong because the AFS system only classified uterine anomalies)"
+        {
+          "text": "The MAC system eliminated the septate uterus category",
+          "why": "Septate uterus is MAC category 6."
+        },
+        {
+          "text": "The MAC system removed the need for imaging, relying solely on physical exam",
+          "why": "Imaging is central to MAC diagnosis."
+        },
+        {
+          "text": "The AFS system already included cervical and vaginal anomalies",
+          "why": "The AFS system only classified uterine anomalies."
+        }
       ]
     },
     "back": {
@@ -694,9 +802,10 @@
           "grade": "Expert"
         },
         {
-          "short": "AFS Classification 1988",
+          "short": "American Fertility Society classifications, Fertil Steril 1988;49:944-55",
           "seminal": true,
-          "id": "SEM-039"
+          "id": "SEM-039",
+          "pmid": "3371491"
         }
       ],
       "grade": "Expert",
@@ -726,9 +835,18 @@
       "stem": "A 33-year-old G1P0 at 34 weeks gestation presents with sudden severe abdominal pain and hemodynamic instability. She had a laparoscopic myomectomy 2 years ago for a 6 cm intramural fibroid requiring deep myometrial entry.",
       "question": "What is the most likely diagnosis, and how should post-myomectomy pregnancies be managed to prevent this complication?",
       "distractors": [
-        "A) Placental abruption unrelated to myomectomy; prior surgery does not affect pregnancy risk (wrong because uterine rupture at the myomectomy scar is the primary concern)",
-        "B) Uterine torsion from adhesions; treat with detorsion (wrong because this presentation is classic for uterine rupture)",
-        "C) Degenerating fibroid recurrence causing pain; manage with analgesics (wrong because hemodynamic instability indicates a surgical emergency)"
+        {
+          "text": "Placental abruption unrelated to myomectomy; prior surgery does not affect pregnancy risk",
+          "why": "Uterine rupture at the myomectomy scar is the primary concern."
+        },
+        {
+          "text": "Uterine torsion from adhesions; treat with detorsion",
+          "why": "This presentation is classic for uterine rupture."
+        },
+        {
+          "text": "Degenerating fibroid recurrence causing pain; manage with analgesics",
+          "why": "Hemodynamic instability indicates a surgical emergency."
+        }
       ]
     },
     "back": {
@@ -782,17 +900,26 @@
       "stem": "A 36-year-old woman undergoing IVF has a single 4 cm intramural fibroid that does NOT distort the uterine cavity on saline infusion sonography.",
       "question": "Should myomectomy precede IVF for this non-cavity-distorting fibroid?",
       "distractors": [
-        "A) Yes, all fibroids >3 cm should be removed before IVF (wrong because size alone is not the criterion; cavity distortion is)",
-        "B) Yes, the only RCT shows benefit for intramural fibroids <=4 cm (wrong because the Casini RCT showed NO benefit for intramural or subserosal <=4 cm)",
-        "C) Myomectomy is mandatory before any ART cycle (wrong because non-cavity-distorting fibroids generally do not warrant surgery)"
+        {
+          "text": "Yes, all fibroids >3 cm should be removed before IVF",
+          "why": "Size alone is not the criterion; cavity distortion is."
+        },
+        {
+          "text": "Yes, the only RCT shows benefit for intramural fibroids <=4 cm",
+          "why": "The Casini RCT reported NO benefit for intramural or subserosal <=4 cm, and that trial has since been retracted."
+        },
+        {
+          "text": "Myomectomy is mandatory before any ART cycle",
+          "why": "Non-cavity-distorting fibroids generally do not warrant surgery."
+        }
       ]
     },
     "back": {
-      "answer": "No. Myomectomy is generally NOT advised for non-cavity-distorting fibroids to improve pregnancy outcomes (Grade C -- insufficient evidence). The only RCT (Casini et al., 181 women, solitary myoma <=4 cm) showed NO pregnancy improvement for intramural or subserosal myomectomy.",
-      "explanation": "The critical decision point per ASRM is whether the myoma distorts the uterine cavity. For cavity-distorting fibroids (submucosal or intramural with submucosal component), myomectomy may be considered (Grade B). For non-cavity-distorting fibroids, the evidence is insufficient to recommend surgery. Myomectomy may be reasonable if severe distortion of pelvic architecture impedes access to ovaries for oocyte retrieval. No large RCT has demonstrated clear benefit of myomectomy for intramural fibroids without submucosal component. Surgery also introduces adhesion risk (>90% open, >=70% laparoscopic) and requires a recovery interval before pregnancy.",
+      "answer": "No. Myomectomy is generally NOT advised for non-cavity-distorting fibroids to improve pregnancy outcomes (Grade C -- insufficient evidence). The only RCT (Casini et al., 181 women, solitary myoma <=4 cm) showed NO pregnancy improvement for intramural or subserosal myomectomy; that trial has since been retracted, so the recommendation rests on the absence of reliable evidence of benefit.",
+      "explanation": "The critical decision point per ASRM is whether the myoma distorts the uterine cavity. For cavity-distorting fibroids (submucosal or intramural with submucosal component), myomectomy may be considered (Grade B). For non-cavity-distorting fibroids, the evidence is insufficient to recommend surgery. Myomectomy may be reasonable if severe distortion of pelvic architecture impedes access to ovaries for oocyte retrieval. No large RCT has demonstrated clear benefit of myomectomy for intramural fibroids without submucosal component. Surgery also introduces adhesion risk (>90% open, >=70% laparoscopic) and requires a recovery interval before pregnancy. The Casini et al. 2006 trial is listed in PubMed as a retracted publication, so its results should not be cited as evidence.",
       "mechanism": "Cavity-distorting fibroids impair fertility through mechanical disruption of implantation (endometrial compression, altered contractility, impaired blood flow at the implantation site). Non-cavity-distorting fibroids may affect fertility through paracrine mechanisms (altered growth factor expression), but this effect is debated and not supported by RCT evidence.",
       "keyNumbers": [
-        "Casini RCT: 181 women, solitary <=4 cm, NO benefit for intramural/subserosal",
+        "Casini RCT (now retracted): 181 women, solitary <=4 cm, reported NO benefit for intramural/subserosal",
         "Non-cavity-distorting myomectomy evidence: Grade C (insufficient)",
         "Cavity-distorting myomectomy evidence: Grade B (fair)"
       ],
@@ -809,9 +936,10 @@
           "grade": "C"
         },
         {
-          "short": "Casini et al. J Minim Invasive Gynecol 2006",
+          "short": "Casini ML et al. Gynecol Endocrinol 2006;22:106-9 (retracted)",
           "seminal": true,
-          "id": "SEM-040"
+          "id": "SEM-040",
+          "pmid": "16603437"
         }
       ],
       "grade": "C",
@@ -843,9 +971,18 @@
       "stem": "A surgical resident asks why some patients develop dense adhesions while others do not after identical procedures.",
       "question": "What is the critical pathophysiologic event that determines whether a fibrinous exudate becomes a permanent adhesion versus being resorbed?",
       "distractors": [
-        "A) Adhesion formation is genetically predetermined and independent of surgical technique (wrong because surgical trauma severity and tissue handling strongly influence adhesion formation)",
-        "B) Permanent adhesions form when collagen deposition occurs in the first 3 hours after surgery (wrong because fibroblast invasion occurs after the fibrinolytic window closes at ~72 hours)",
-        "C) Peritoneal closure reliably prevents adhesion formation by restoring anatomic barriers (wrong because peritoneal non-closure actually has lower adhesion rates)"
+        {
+          "text": "Adhesion formation is genetically predetermined and independent of surgical technique",
+          "why": "Surgical trauma severity and tissue handling strongly influence adhesion formation."
+        },
+        {
+          "text": "Permanent adhesions form when collagen deposition occurs in the first 3 hours after surgery",
+          "why": "Fibroblast invasion occurs after the fibrinolytic window closes at ~72 hours."
+        },
+        {
+          "text": "Peritoneal closure reliably prevents adhesion formation by restoring anatomic barriers",
+          "why": "Peritoneal non-closure actually has lower adhesion rates."
+        }
       ]
     },
     "back": {
@@ -900,9 +1037,18 @@
       "stem": "A 34-year-old woman with bilateral hydrosalpinges is scheduled for bilateral salpingectomy before IVF. She is concerned the surgery will damage her ovarian reserve.",
       "question": "Does salpingectomy impair ovarian reserve or IVF outcomes?",
       "distractors": [
-        "A) Yes, bilateral salpingectomy significantly reduces AMH and AFC (wrong because the preponderance of evidence shows no impact)",
-        "B) Only unilateral salpingectomy is safe; bilateral should be avoided (wrong because bilateral is recommended when both tubes are affected)",
-        "C) Salpingectomy reduces ovarian reserve by approximately 30% (wrong because no significant reduction has been documented)"
+        {
+          "text": "Yes, bilateral salpingectomy significantly reduces AMH and AFC",
+          "why": "The preponderance of evidence shows no impact."
+        },
+        {
+          "text": "Only unilateral salpingectomy is safe; bilateral should be avoided",
+          "why": "Bilateral is recommended when both tubes are affected."
+        },
+        {
+          "text": "Salpingectomy reduces ovarian reserve by approximately 30%",
+          "why": "No significant reduction has been documented."
+        }
       ]
     },
     "back": {
@@ -955,9 +1101,18 @@
       "stem": "A 29-year-old woman with unexplained infertility undergoes HSG showing bilateral proximal tubal blockage. She has no history of PID. Her partner's semen analysis is normal.",
       "question": "Outline the step-by-step management algorithm for apparent bilateral proximal tubal blockage.",
       "distractors": [
-        "A) Proceed directly to IVF since bilateral tubal blockage is confirmed (wrong because 60% of HSG-diagnosed proximal blockage is false positive)",
-        "B) Perform diagnostic laparoscopy as the immediate next step (wrong because repeat testing or cannulation should precede laparoscopy)",
-        "C) Start empiric doxycycline and repeat HSG in 6 months (wrong because the false-positive rate warrants prompt repeat testing, not delayed antibiotic therapy)"
+        {
+          "text": "Proceed directly to IVF since bilateral tubal blockage is confirmed",
+          "why": "60% of HSG-diagnosed proximal blockage is false positive."
+        },
+        {
+          "text": "Perform diagnostic laparoscopy as the immediate next step",
+          "why": "Repeat testing or cannulation should precede laparoscopy."
+        },
+        {
+          "text": "Start empiric doxycycline and repeat HSG in 6 months",
+          "why": "The false-positive rate warrants prompt repeat testing, not delayed antibiotic therapy."
+        }
       ]
     },
     "back": {
@@ -1019,9 +1174,18 @@
       "stem": "A 32-year-old woman with MRKH syndrome is 6 months post-deceased-donor uterus transplant within an IRB-approved protocol. She has cryopreserved embryos and asks about embryo transfer timing and the risks she faces.",
       "question": "What are the major complications of uterus transplantation, and how is rejection monitored?",
       "distractors": [
-        "A) Rejection is monitored by serum creatinine levels as in renal transplant (wrong because cervical punch biopsy, not serology, is the monitoring method)",
-        "B) Immunosuppression is discontinued after successful embryo implantation (wrong because immunosuppression continues throughout pregnancy and until hysterectomy)",
-        "C) The transplanted uterus is left in situ permanently after delivery (wrong because eventual hysterectomy is planned to allow discontinuation of immunosuppression)"
+        {
+          "text": "Rejection is monitored by serum creatinine levels as in renal transplant",
+          "why": "Cervical punch biopsy, not serology, is the monitoring method."
+        },
+        {
+          "text": "Immunosuppression is discontinued after successful embryo implantation",
+          "why": "Immunosuppression continues throughout pregnancy and until hysterectomy."
+        },
+        {
+          "text": "The transplanted uterus is left in situ permanently after delivery",
+          "why": "Eventual hysterectomy is planned to allow discontinuation of immunosuppression."
+        }
       ]
     },
     "back": {
@@ -1048,9 +1212,9 @@
           "grade": "Expert"
         },
         {
-          "short": "Brannstrom et al. 2015",
+          "short": "Brannstrom et al. Lancet 2015",
           "seminal": true,
-          "id": "SEM-041"
+          "id": "SEM-113"
         }
       ],
       "grade": "Expert",
@@ -1081,9 +1245,18 @@
       "stem": "A 35-year-old woman who had Filshie clip tubal ligation 5 years ago desires another pregnancy. She has no other infertility factors.",
       "question": "Is tubal anastomosis superior to IVF for this patient?",
       "distractors": [
-        "A) IVF is always superior to tubal reversal regardless of age (wrong because anastomosis has higher cumulative delivery rate than IVF in women <37)",
-        "B) Tubal reversal is obsolete since IVF success rates have improved (wrong because anastomosis remains superior in young women)",
-        "C) The type of sterilization method does not affect reversal outcomes (wrong because clip sterilization preserves more tubal length, improving reversal success)"
+        {
+          "text": "IVF is always superior to tubal reversal regardless of age",
+          "why": "Anastomosis has higher cumulative delivery rate than IVF in women <37."
+        },
+        {
+          "text": "Tubal reversal is obsolete since IVF success rates have improved",
+          "why": "Anastomosis remains superior in young women."
+        },
+        {
+          "text": "The type of sterilization method does not affect reversal outcomes",
+          "why": "Clip sterilization preserves more tubal length, improving reversal success."
+        }
       ]
     },
     "back": {
@@ -1143,9 +1316,18 @@
       "stem": "A 30-year-old woman with two first-trimester losses is found to have a septate uterus (septum 2.2 cm, angle 70 degrees) on 3D ultrasound. She has no other identified cause for RPL.",
       "question": "Should hysteroscopic septum resection (metroplasty) be performed before her next pregnancy attempt?",
       "distractors": [
-        "A) No, septate uterus does not affect pregnancy outcomes (wrong because septate uterus is associated with high miscarriage rates)",
-        "B) Metroplasty requires laparotomy with uterine reconstruction (wrong because hysteroscopic resection is the standard approach)",
-        "C) Wait for 3 losses before intervening since 2 losses may be coincidental (wrong because established septate uterus with RPL is an indication for resection)"
+        {
+          "text": "No, septate uterus does not affect pregnancy outcomes",
+          "why": "Septate uterus is associated with high miscarriage rates."
+        },
+        {
+          "text": "Metroplasty requires laparotomy with uterine reconstruction",
+          "why": "Hysteroscopic resection is the standard approach."
+        },
+        {
+          "text": "Wait for 3 losses before intervening since 2 losses may be coincidental",
+          "why": "Established septate uterus with RPL is an indication for resection."
+        }
       ]
     },
     "back": {
@@ -1203,9 +1385,18 @@
       "stem": "A couple requests use of the intended mother's 28-year-old sister as a directed (identified) oocyte donor. During screening, the sister discloses that their brother (first-degree relative to the donor) has been diagnosed with autism spectrum disorder.",
       "question": "Per ASRM guidelines, should this donor be excluded?",
       "distractors": [
-        "A) No, ASD in a sibling is not a contraindication since the donor herself is unaffected (wrong because a first-degree relative with ASD is an exclusion criterion)",
-        "B) Exclude only if the donor has a confirmed genetic variant associated with ASD (wrong because ASD in a first-degree relative is sufficient for exclusion regardless of genetic testing)",
-        "C) Proceed with standard screening only; mental health history of relatives is not relevant (wrong because family psychiatric history is specifically evaluated per ASRM)"
+        {
+          "text": "No, ASD in a sibling is not a contraindication since the donor herself is unaffected",
+          "why": "A first-degree relative with ASD is an exclusion criterion."
+        },
+        {
+          "text": "Exclude only if the donor has a confirmed genetic variant associated with ASD",
+          "why": "ASD in a first-degree relative is sufficient for exclusion regardless of genetic testing."
+        },
+        {
+          "text": "Proceed with standard screening only; mental health history of relatives is not relevant",
+          "why": "Family psychiatric history is specifically evaluated per ASRM."
+        }
       ]
     },
     "back": {
@@ -1255,9 +1446,18 @@
       "stem": "A male sperm donor discloses that he had sexual contact with another male 3 years ago. The clinic coordinator asks whether he is eligible to donate.",
       "question": "What is the current FDA deferral period for males who have sex with males, and how has this policy evolved?",
       "distractors": [
-        "A) Permanent deferral, unchanged since the original blood supply regulations (wrong because the period was reduced from permanent to 5 years)",
-        "B) 12-month deferral, matching the current blood donation policy (wrong because tissue donation uses 5 years, not 12 months)",
-        "C) No deferral period; the policy was eliminated based on NAAT testing sensitivity (wrong because a 5-year deferral remains in effect for reproductive tissue donation)"
+        {
+          "text": "Permanent deferral, unchanged since the original blood supply regulations",
+          "why": "The period was reduced from permanent to 5 years."
+        },
+        {
+          "text": "12-month deferral, matching the current blood donation policy",
+          "why": "Tissue donation uses 5 years, not 12 months."
+        },
+        {
+          "text": "No deferral period; the policy was eliminated based on NAAT testing sensitivity",
+          "why": "A 5-year deferral remains in effect for reproductive tissue donation."
+        }
       ]
     },
     "back": {
@@ -1319,9 +1519,18 @@
       "stem": "A gestational carrier at 30 weeks with a donor egg pregnancy develops severe preeclampsia with HELLP syndrome. The intended parents want to continue the pregnancy to improve neonatal outcomes.",
       "question": "How should this obstetric emergency be managed, and what is the ethical framework governing the carrier's medical decisions?",
       "distractors": [
-        "A) The intended parents have legal authority over pregnancy continuation decisions (wrong because the gestational carrier has sole medical decision-making authority during pregnancy)",
-        "B) The REI physician managing the GC cycle makes the delivery decision (wrong because the obstetrician caring for the carrier makes acute management decisions)",
-        "C) The legal agreement specifying pregnancy terms takes precedence over medical judgment (wrong because contracts cannot override medical decision-making for the carrier's health)"
+        {
+          "text": "The intended parents have legal authority over pregnancy continuation decisions",
+          "why": "The gestational carrier has sole medical decision-making authority during pregnancy."
+        },
+        {
+          "text": "The REI physician managing the GC cycle makes the delivery decision",
+          "why": "The obstetrician caring for the carrier makes acute management decisions."
+        },
+        {
+          "text": "The legal agreement specifying pregnancy terms takes precedence over medical judgment",
+          "why": "Contracts cannot override medical decision-making for the carrier's health."
+        }
       ]
     },
     "back": {
@@ -1375,9 +1584,18 @@
       "stem": "A sperm bank director asks how to operationalize the ASRM limit on sperm donor births.",
       "question": "What is the current ASRM sperm donor birth limit, what is the denominator, and what is the rationale?",
       "distractors": [
-        "A) Maximum 10 births per donor nationwide (wrong because the limit is 25 per 800,000 population)",
-        "B) Maximum 25 families per donor with no geographic denominator (wrong because the population denominator is critical to the formula)",
-        "C) No specific limit exists; individual programs decide (wrong because ASRM specifies 25 births per 800,000 population)"
+        {
+          "text": "Maximum 10 births per donor nationwide",
+          "why": "The limit is 25 per 800,000 population."
+        },
+        {
+          "text": "Maximum 25 families per donor with no geographic denominator",
+          "why": "The population denominator is critical to the formula."
+        },
+        {
+          "text": "No specific limit exists; individual programs decide",
+          "why": "ASRM specifies 25 births per 800,000 population."
+        }
       ]
     },
     "back": {
@@ -1430,9 +1648,18 @@
       "stem": "A couple asks about traveling to a country where gestational surrogacy is legal and significantly less expensive. Their home state prohibits compensated surrogacy. They ask whether ASRM considers cross-border reproductive care ethical.",
       "question": "What is the ASRM Ethics Committee position on cross-border reproductive care, and what safeguards should be applied?",
       "distractors": [
-        "A) ASRM prohibits cross-border reproductive care because it circumvents domestic regulations (wrong because ASRM considers it ethically permissible with safeguards)",
-        "B) Patients have an absolute right to seek care wherever they choose with no provider obligations (wrong because providers have ethical obligations to ensure non-exploitation)",
-        "C) ASRM endorses specific countries for surrogacy based on regulatory quality (wrong because ASRM does not endorse specific jurisdictions)"
+        {
+          "text": "ASRM prohibits cross-border reproductive care because it circumvents domestic regulations",
+          "why": "ASRM considers it ethically permissible with safeguards."
+        },
+        {
+          "text": "Patients have an absolute right to seek care wherever they choose with no provider obligations",
+          "why": "Providers have ethical obligations to ensure non-exploitation."
+        },
+        {
+          "text": "ASRM endorses specific countries for surrogacy based on regulatory quality",
+          "why": "ASRM does not endorse specific jurisdictions."
+        }
       ]
     },
     "back": {
@@ -1484,9 +1711,18 @@
       "stem": "An IVF clinic has 15 cryopreserved embryos from a couple who divorced 4 years ago. Despite multiple contact attempts, neither party has responded regarding disposition. Annual storage fees are unpaid.",
       "question": "Can the clinic dispose of or donate these embryos unilaterally?",
       "distractors": [
-        "A) Yes, after 1 year of non-contact, the clinic may dispose of embryos at its discretion (wrong because ASRM recommends a more structured process with multiple contact attempts and legal review)",
-        "B) The embryos belong to the clinic and can be used for research or donated to other patients (wrong because embryos belong to the patients, not the clinic)",
-        "C) Only a court order can authorize disposition of abandoned embryos (wrong because while judicial determination may be needed, the ethics guidance outlines a pre-judicial process)"
+        {
+          "text": "Yes, after 1 year of non-contact, the clinic may dispose of embryos at its discretion",
+          "why": "ASRM recommends a more structured process with multiple contact attempts and legal review."
+        },
+        {
+          "text": "The embryos belong to the clinic and can be used for research or donated to other patients",
+          "why": "Embryos belong to the patients, not the clinic."
+        },
+        {
+          "text": "Only a court order can authorize disposition of abandoned embryos",
+          "why": "While judicial determination may be needed, the ethics guidance outlines a pre-judicial process."
+        }
       ]
     },
     "back": {
@@ -1544,9 +1780,18 @@
       "stem": "A 52-year-old woman and her 60-year-old husband request donor oocyte IVF. Both are healthy with no medical contraindications to pregnancy. The couple asks whether any age-related restrictions apply.",
       "question": "Does ASRM set age limits for intended parents using third-party reproduction, and what ethical considerations apply?",
       "distractors": [
-        "A) ASRM sets a firm upper age limit of 50 for all ART patients (wrong because ASRM does not set a firm cutoff but recommends careful counseling and risk assessment)",
-        "B) No age-related considerations apply when using donor oocytes since the oocyte quality is from a young donor (wrong because maternal obstetric risk and parental age/offspring welfare concerns persist)",
-        "C) The male partner's age is irrelevant when donor oocytes are used (wrong because advanced paternal age carries independent risks for offspring)"
+        {
+          "text": "ASRM sets a firm upper age limit of 50 for all ART patients",
+          "why": "ASRM does not set a firm cutoff but recommends careful counseling and risk assessment."
+        },
+        {
+          "text": "No age-related considerations apply when using donor oocytes since the oocyte quality is from a young donor",
+          "why": "Maternal obstetric risk and parental age/offspring welfare concerns persist."
+        },
+        {
+          "text": "The male partner's age is irrelevant when donor oocytes are used",
+          "why": "Advanced paternal age carries independent risks for offspring."
+        }
       ]
     },
     "back": {
@@ -1601,9 +1846,18 @@
       "stem": "A 24-year-old transgender woman (assigned male at birth) on estrogen and spironolactone for 3 years requests fertility preservation. She has not cryopreserved gametes prior to hormone therapy.",
       "question": "What fertility preservation options exist after prolonged feminizing hormone therapy, and does ASRM support access?",
       "distractors": [
-        "A) Fertility preservation is impossible after 3 years of feminizing hormones; the window has closed permanently (wrong because spermatogenesis may recover after hormone cessation)",
-        "B) ASRM has no specific guidance on fertility services for transgender persons (wrong because EC-029, 2021 specifically addresses this)",
-        "C) Testosterone suppression permanently destroys spermatogonial stem cells (wrong because stem cells may survive and repopulate after hormone cessation)"
+        {
+          "text": "Fertility preservation is impossible after 3 years of feminizing hormones; the window has closed permanently",
+          "why": "Spermatogenesis may recover after hormone cessation."
+        },
+        {
+          "text": "ASRM has no specific guidance on fertility services for transgender persons",
+          "why": "EC-029, 2021 specifically addresses this."
+        },
+        {
+          "text": "Testosterone suppression permanently destroys spermatogonial stem cells",
+          "why": "Stem cells may survive and repopulate after hormone cessation."
+        }
       ]
     },
     "back": {
@@ -1659,9 +1913,18 @@
       "stem": "A couple requests use of a directed (identified) sperm donor -- the intended father's brother. The clinic asks whether a 6-month quarantine is required.",
       "question": "Is a 6-month sperm quarantine required for directed (identified) donors?",
       "distractors": [
-        "A) Yes, all donors require identical 6-month quarantine regardless of donor type (wrong because directed donors have a different quarantine recommendation)",
-        "B) No quarantine is needed for any sperm donor because NAAT testing is sufficient (wrong because nondirected donors require 6-month quarantine)",
-        "C) Directed donors require 12-month quarantine because of the personal relationship (wrong because ASRM recommends >35 days, not 12 months)"
+        {
+          "text": "Yes, all donors require identical 6-month quarantine regardless of donor type",
+          "why": "Directed donors have a different quarantine recommendation."
+        },
+        {
+          "text": "No quarantine is needed for any sperm donor because NAAT testing is sufficient",
+          "why": "Nondirected donors require 6-month quarantine."
+        },
+        {
+          "text": "Directed donors require 12-month quarantine because of the personal relationship",
+          "why": "ASRM recommends >35 days, not 12 months."
+        }
       ]
     },
     "back": {
@@ -1723,9 +1986,18 @@
       "stem": "During a laparotomy myomectomy, the surgeon plans to apply Interceed (oxidized regenerated cellulose) to the uterine serosal surface before closure. There is mild oozing from the myomectomy bed.",
       "question": "What critical requirement must be met before Interceed application, and what happens if it is not?",
       "distractors": [
-        "A) Interceed works equally well in the presence of blood; hemostasis is not a prerequisite (wrong because Interceed is completely ineffective when saturated with blood)",
-        "B) Adding heparin to Interceed enhances its effectiveness in the presence of blood (wrong because adding heparin provides NO additional benefit per ASRM)",
-        "C) Interceed is only approved for laparoscopic use and cannot be used at laparotomy (wrong because it is FDA-approved for laparotomy)"
+        {
+          "text": "Interceed works equally well in the presence of blood; hemostasis is not a prerequisite",
+          "why": "Interceed is completely ineffective when saturated with blood."
+        },
+        {
+          "text": "Adding heparin to Interceed enhances its effectiveness in the presence of blood",
+          "why": "Adding heparin provides NO additional benefit per ASRM."
+        },
+        {
+          "text": "Interceed is only approved for laparoscopic use and cannot be used at laparotomy",
+          "why": "It is FDA-approved for laparotomy."
+        }
       ]
     },
     "back": {
@@ -1780,9 +2052,18 @@
       "stem": "A 33-year-old woman sees a social media advertisement from a fertility clinic marketing planned oocyte cryopreservation as 'fertility insurance' with a guarantee of future pregnancy.",
       "question": "Is this marketing language consistent with ASRM ethics guidance?",
       "distractors": [
-        "A) Yes, 'fertility insurance' is an appropriate metaphor since oocytes provide backup fertility (wrong because ASRM specifically states it should NOT be marketed as insurance)",
-        "B) Yes, as long as the advertisement includes the clinic's success rates (wrong because even with success rates, the insurance metaphor is misleading)",
-        "C) Marketing of planned oocyte cryopreservation is prohibited entirely by ASRM (wrong because marketing is permitted; only the misleading 'insurance' framing is proscribed)"
+        {
+          "text": "Yes, 'fertility insurance' is an appropriate metaphor since oocytes provide backup fertility",
+          "why": "ASRM specifically states it should NOT be marketed as insurance."
+        },
+        {
+          "text": "Yes, as long as the advertisement includes the clinic's success rates",
+          "why": "Even with success rates, the insurance metaphor is misleading."
+        },
+        {
+          "text": "Marketing of planned oocyte cryopreservation is prohibited entirely by ASRM",
+          "why": "Marketing is permitted; only the misleading 'insurance' framing is proscribed."
+        }
       ]
     },
     "back": {
@@ -1807,8 +2088,8 @@
           "grade": "C"
         },
         {
-          "id": "ASRM-EC-033",
-          "short": "Planned Oocyte Cryopreservation Ethics 2018",
+          "id": "ASRM-EC-010",
+          "short": "Planned Oocyte Cryopreservation Ethics 2024",
           "grade": "Expert"
         }
       ],
@@ -1840,9 +2121,18 @@
       "stem": "A 30-year-old woman with right-sided hydrosalpinx and left tubal patency is referred for fertility management. She has no other infertility factors.",
       "question": "How should hydrosalpinx severity be assessed, and what management algorithm applies based on prognosis?",
       "distractors": [
-        "A) All hydrosalpinges require salpingectomy before IVF regardless of severity (wrong because mild hydrosalpinges in good candidates may be treated with surgery to restore natural fertility)",
-        "B) Hydrosalpinx severity cannot be classified and all carry the same prognosis (wrong because the classification into good and poor prognosis directly guides management)",
-        "C) Unilateral hydrosalpinx does not affect IVF outcomes since the contralateral tube is normal (wrong because even unilateral hydrosalpinx reduces IVF pregnancy rates)"
+        {
+          "text": "All hydrosalpinges require salpingectomy before IVF regardless of severity",
+          "why": "Mild hydrosalpinges in good candidates may be treated with surgery to restore natural fertility."
+        },
+        {
+          "text": "Hydrosalpinx severity cannot be classified and all carry the same prognosis",
+          "why": "The classification into good and poor prognosis directly guides management."
+        },
+        {
+          "text": "Unilateral hydrosalpinx does not affect IVF outcomes since the contralateral tube is normal",
+          "why": "Even unilateral hydrosalpinx reduces IVF pregnancy rates."
+        }
       ]
     },
     "back": {
@@ -1903,13 +2193,22 @@
       "stem": "Intended parents who used donor sperm ask their REI physician whether they should tell their child about the donor conception.",
       "question": "Does ASRM recommend disclosure of donor conception to offspring?",
       "distractors": [
-        "A) ASRM takes no position on disclosure, leaving it entirely to parental discretion (wrong because ASRM ethics guidance supports disclosure)",
-        "B) ASRM requires disclosure as a condition of treatment (wrong because ASRM supports but does not mandate disclosure)",
-        "C) Disclosure is recommended only if the child develops a genetic condition (wrong because ASRM supports proactive, not reactive, disclosure)"
+        {
+          "text": "ASRM takes no position on disclosure, leaving it entirely to parental discretion",
+          "why": "ASRM ethics guidance supports disclosure."
+        },
+        {
+          "text": "ASRM requires disclosure as a condition of treatment",
+          "why": "ASRM supports but does not mandate disclosure."
+        },
+        {
+          "text": "Disclosure is recommended only if the child develops a genetic condition",
+          "why": "ASRM supports proactive, not reactive, disclosure."
+        }
       ]
     },
     "back": {
-      "answer": "Yes. ASRM Ethics Committee (EC-030, 2019) supports informing offspring of their conception via gamete or embryo donation. Disclosure is encouraged but not mandated. The rationale includes the child's interest in knowing genetic heritage, the practical impossibility of maintaining secrecy in the era of consumer DNA testing, and the psychological evidence that early disclosure correlates with better family adjustment.",
+      "answer": "Yes. ASRM Ethics Committee (EC-035, 2018) supports informing offspring of their conception via gamete or embryo donation. Disclosure is encouraged but not mandated. The rationale includes the child's interest in knowing genetic heritage, the practical impossibility of maintaining secrecy in the era of consumer DNA testing, and the psychological evidence that early disclosure correlates with better family adjustment.",
       "explanation": "The ASRM position has evolved from neutrality toward active encouragement of disclosure. Key arguments favoring disclosure: (1) autonomy -- offspring have an interest in knowing their genetic origins, (2) medical relevance -- genetic family history informs healthcare decisions, (3) inevitability -- consumer DNA testing makes accidental discovery likely, and disclosure by parents is psychologically preferable to accidental discovery, (4) relationship quality -- families that disclose early report better parent-child communication. The terminology change from 'anonymous' to 'nonidentified' donor reflects the reality that anonymity cannot be guaranteed.",
       "mechanism": "Psychological research on adoptees and donor-conceived individuals shows that late or accidental discovery of genetic origins is associated with feelings of betrayal, identity disruption, and loss of trust in parents. Early disclosure (preschool age) is associated with matter-of-fact integration of the information into the child's identity narrative.",
       "keyNumbers": [
@@ -1923,8 +2222,8 @@
       "edgeCases": "In some cultures, donor conception carries significant stigma, creating tension between the psychological recommendation for disclosure and cultural context. ASRM acknowledges this complexity while maintaining its supportive position.",
       "citations": [
         {
-          "id": "ASRM-EC-030",
-          "short": "Informing Offspring of Donor Conception 2019",
+          "id": "ASRM-EC-035",
+          "short": "Informing Offspring of Donor Conception 2018",
           "grade": "Expert"
         },
         {
