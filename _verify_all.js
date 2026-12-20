@@ -434,6 +434,40 @@ if (fs.existsSync(kbDir)) {
   });
 }
 
+// ─── 4i. QUIZ OPTIONS AND DISPLAYED TEXT (added in v0.99) ─
+{
+  const endsStop = x => /[.]$/.test(String(x || '').trim());
+  let keyLongest = 0, counted = 0;
+  cards.forEach(c => {
+    const key = String(c.front?.correctChoice || '').trim(), d = (c.front?.distractors || []).map(x => String(typeof x === 'object' ? x.text : x).trim());
+    if (!key || d.length < 3) return;
+    counted++;
+    if (/^(yes|no)[.!]?$/i.test(key)) issue('MAJOR', 'quiz-key', c.id, `Keyed option is the bare word "${key}"`);
+    if (/(\.\.\.|\u2026)$/.test(key)) issue('MAJOR', 'quiz-key', c.id, 'Keyed option is cut off (ends in an ellipsis)');
+    if (d.some(x => x.toLowerCase() === key.toLowerCase())) issue('MAJOR', 'quiz-key', c.id, 'Keyed option is identical to a distractor');
+    if (endsStop(key) && d.every(x => !endsStop(x))) issue('MINOR', 'quiz-key', c.id, 'Keyed option is the only option that ends in a full stop');
+    const mean = d.reduce((n, x) => n + x.length, 0) / d.length;
+    if (key.length < mean * 0.35) issue('MINOR', 'quiz-key', c.id, `Keyed option (${key.length} characters) is much shorter than its distractors (mean ${Math.round(mean)})`);
+    if (d.every(x => x.length < key.length)) keyLongest++;
+  });
+  // By chance the keyed option would be the longest of four in about a quarter of cards.
+  const share = counted ? keyLongest / counted : 0;
+  if (share > 0.4) issue('MINOR', 'quiz-key', 'ALL', `The keyed option is the longest of the four in ${Math.round(share * 100)}% of cards (25% expected by chance)`);
+
+  // Text that should not reach a learner: editorial tags, and one paragraph pasted onto many cards.
+  const shipped = [['card', cards], ['topic', topics], ['tutorial', tutorials], ['number', keyNumbers], ['definition', definitions]];
+  shipped.forEach(([kind, arr]) => arr.forEach(a => { const n = (JSON.stringify(a).match(/\[VERIFY/g) || []).length; if (n) issue('MINOR', 'editorial-tag', a.id, `${n} "[VERIFY" tag(s) are shown to the learner`); }));
+  ['boardTrap', 'edgeCases'].forEach(field => {
+    const groups = new Map();
+    cards.forEach(c => { const v = String(c.back?.[field] || '').trim(); if (v) groups.set(v, [...(groups.get(v) || []), c.id]); });
+    groups.forEach((ids, text) => { if (ids.length >= 5) issue('MINOR', 'boilerplate', ids[0], `The same ${field} text is on ${ids.length} cards: "${text.slice(0, 70)}..."`); });
+  });
+  // A board trap whose "truth" starts in lower case is one sentence that was split in two.
+  topics.forEach(ts => (ts.boardTraps || []).forEach((b, i) => {
+    if (b && typeof b.truth === 'string' && /^[a-z(]/.test(b.truth.trim())) issue('MINOR', 'topic-trap-split', ts.id, `Board trap ${i + 1}: the truth text starts in mid-sentence ("${b.truth.trim().slice(0, 40)}...")`);
+  }));
+}
+
 // ─── 5. CROSS-DATA CONSISTENCY ─────────────────────────────
 console.log('Checking cross-data consistency...');
 

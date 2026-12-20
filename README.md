@@ -1,25 +1,28 @@
 # Stim Room for the Boards
 
-**Version:** v0.81 (beta) | **Author:** Aleks S & the Agentic Swarm | **Inspired by a request from Liz R.**
+**Version:** v0.99 (beta) | **Author:** Aleks S & the Agentic Swarm | **Inspired by a request from Liz R.**
 
 > "remember to bring your towel when hitchhiking through the universe of REI boards"
 
 A comprehensive, interactive study application for **Reproductive Endocrinology and Infertility (REI) fellowship board preparation** (ABOG subspecialty oral/certifying exam). Independently authored study notes and teaching syntheses informed by published ASRM guidelines and landmark literature.
 
-**Single-file HTML application** — open `StimREIboards_v0_81.html` in any browser. No server, no dependencies, no installation.
+**Single-file HTML application** — open `StimREIboards_v0_99.html` in any browser. No server, no dependencies, no installation.
 
 ## What's Inside
 
 | Content | Count | Description |
 |---------|-------|-------------|
-| Flashcards | 572 | Expert-level Q&A across 13 card types, with mechanistic explanations, board traps, edge cases, and distractors |
-| Topic Summaries | 200 | 800-1500 word deep-dives per clinical subdomain, with comparison tables, Know Cold items, and Board Trap callouts |
+| Flashcards | 622 | Board-style Q&A across 13 card types, with mechanistic explanations, board traps, edge cases, and quiz distractors |
+| Topic Summaries | 200 | Summaries of roughly 700 to 1,700 words per clinical subdomain, with comparison tables, Know Cold items, and Board Trap callouts |
 | Interactive Tutorials | 50 | Step-by-step walkthroughs with checkpoints, branching scenarios, and progressive disclosure |
 | Key Numbers | 313 | Searchable clinical cutoffs and thresholds with source citations |
-| Glossary | 86 | ASRM-sourced definitions |
-| Citations | 115 | Full ASRM document catalog with summaries |
+| Glossary | 86 | Definitions, each with its source document |
+| Guideline citations | 142 | ASRM (111) and ESHRE (31) documents with summaries, DOI and PubMed links; newer editions flagged |
+| Seminal papers | 210 | Landmark papers with PubMed-verified citations and key findings |
 
-### 15 ABOG Domains Covered
+### 15 Study Domains
+
+The 15 domains are this guide's own grouping of the material. They are not an ABOG classification.
 
 1. Infertility Evaluation & Management
 2. ART (IVF, ICSI, PGT, Cryopreservation)
@@ -44,7 +47,7 @@ On opening, you'll see a **title page** with license and legal information. Clic
 ## Study Modes
 
 ### Study Hub
-Your home base. Nine study mode tiles with live stats (cards, mastered, streak, due). Below: all 15 ABOG domains with progress bars for quick access to domain-filtered flashcards.
+Your home base. Ten study mode tiles with live stats (cards, mastered, streak, due). Below: all 15 domains with progress bars for quick access to domain-filtered flashcards.
 
 ### Flashcards
 Spaced-repetition (SM-2 algorithm) with domain and card-type filtering. Enhanced card backs show:
@@ -90,18 +93,22 @@ Board-style MCQ with substantive explanations. Filter by domain.
 
 Study notes are informed by published ASRM practice committee documents, ethics committee opinions, and landmark literature in reproductive medicine. Supporting reference files include:
 
-- **188 knowledge base summaries** in `knowledgebase/` — independently authored notes on key recommendations, clinical pearls, definitions, and seminal references
-- **Board study reference** (`ASRM_INTELLIGENCE_DB.md`) — 2,816-line teaching synthesis organized by ABOG domain
+- **426 knowledge base notes** in `knowledgebase/` (ASRM documents, ESHRE guidelines and seminal papers) — independently authored notes on key recommendations, clinical pearls, definitions, and seminal references
+- **Board study reference** (`ASRM_INTELLIGENCE_DB.md`) — teaching synthesis organized by study domain
 - **982 seminal paper citations** cataloged in `SEMINAL_PAPERS/manifest.md`, ranked by frequency across guidelines (with PubMed links where available)
 
 ### Verification
 
-Structural cross-references and schema integrity are programmatically verified. Clinical content has been reviewed against source text in targeted passes but not exhaustively line-by-line:
-- Phase 1: 3 extraction verification reports (99%+ accuracy)
-- Phase 2: 30-card spot-check with source text side-by-side (30/30 confirmed)
-- Phase 5: Full structural cross-reference verification across all 572 cards, 200 topics, and 50 tutorials (843 issues found and repaired programmatically)
-- Phase 7: Browser testing of all views including splash, study hub, and guide (0 JS errors)
-- Phase 11: CODEX clinical content review — 7 major findings corrected (RPL thyroid, POI diagnostic, OHSS freeze-all, oocyte counseling, endometriosis CI, citation layer, templated fields)
+**Checked by program on every build** (`node _verify_all.js`, which exits non-zero on any MAJOR finding): the schema, every cross-reference, that each citation ID opens an entry, that each card's citation label agrees with the entry its ID opens, the format and uniqueness of PubMed IDs and DOIs, quiz-option defects, and editorial tags left in displayed text.
+
+**Checked against outside sources on 2026-12-20:** every seminal-paper PubMed ID against PubMed, and the DOI, year and link of every guideline entry against Crossref, PubMed and asrm.org. The records used are in `VERIFICATION/p19_seminal_pubmed.json` and `VERIFICATION/p19_guideline_metadata.json`.
+
+**Not done:** the clinical content has been reviewed against source text in targeted passes, not line by line. Open items in v0.99:
+
+- Nine source documents have a newer ASRM edition, flagged in the app. The cards and topics written from the older editions, including recurrent pregnancy loss (2026 opinion), have not been re-derived.
+- 104 cards have no board trap after generic filler text was removed.
+- In several domains the keyed quiz option is still the longest of the four more often than chance.
+- Key findings of seminal papers, other than the 26 that were rewritten, have not been checked figure by figure against the papers.
 
 See `VERIFICATION/` for detailed reports.
 
@@ -119,8 +126,8 @@ node _build_study_guide.js
 
 | File(s) | Content |
 |---------|---------|
-| `_cards_upgraded_{A-E}.json` | 402 expert-upgraded flashcards |
-| `_cards_new_{A-E}.json` | 170 new expert flashcards |
+| `_cards_upgraded_{A-E}.json` | 402 upgraded flashcards |
+| `_cards_new_{A-E}.json` | 220 newer flashcards |
 | `_ts_D*_all.json` (9 files) | 200 topic summaries |
 | `_tut_D*.json` (3 files) | 50 interactive tutorials |
 | `_key_numbers.json` | 313 clinical cutoffs |
@@ -167,15 +174,16 @@ _build_study_guide.js           <- Build script
 _verify_all.js                  <- Verification script
 _repair_all.js                  <- Repair script
 
-_cards_upgraded_{A-E}.json      <- 402 expert flashcards
-_cards_new_{A-E}.json           <- 170 new flashcards
+_cards_upgraded_{A-E}.json      <- 402 upgraded flashcards
+_cards_new_{A-E}.json           <- 220 newer flashcards
 _cards_batch_{1-5}.json         <- Original 402 cards (Phase 2, superseded)
 _ts_D*_all.json                 <- 200 topic summaries (9 files)
 _tut_D*.json                    <- 50 tutorials (3 files)
 _key_numbers.json               <- 313 key numbers
 _definitions.json               <- 86 definitions
-_citations.json                 <- 115 ASRM citations
-_seminal_citations.json         <- Seminal paper lookup table
+_citations.json                 <- 142 guideline citations (ASRM + ESHRE)
+_seminal_citations.json         <- 210 seminal papers
+_repair_p19_*.js                <- v0.98-v0.99 repairs (dry run by default; --write applies)
 
 ASRM_INTELLIGENCE_DB.md         <- Board study reference (15 domains, 2816 lines)
 ASRM_MANIFEST.json / .tsv       <- Master catalog of 148 ASRM documents
@@ -183,7 +191,7 @@ _catalog_practice.json           <- 73 practice document URLs
 _catalog_ethics.json             <- 36 ethics opinion URLs
 _catalog_pubmed.json             <- 458 PubMed records
 
-knowledgebase/                   <- 188 structured knowledge base summaries
+knowledgebase/                   <- 426 knowledge base notes
 SEMINAL_PAPERS/manifest.md       <- 982 citation manifest
 VERIFICATION/                    <- Verification and spot-check reports
 ```
