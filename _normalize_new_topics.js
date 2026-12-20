@@ -4,8 +4,8 @@
  * Also populates cross-references (relatedCards, relatedNumbers, citations)
  * programmatically via keyword matching.
  *
- * Usage: node _normalize_new_topics.js
- * Input: /tmp/ts_output/ts_new_{A-F}.json
+ * Usage: node _normalize_new_topics.js [inputDir]
+ * Input: <inputDir>/ts_new_{A-F}.json (inputDir defaults to /tmp/ts_output)
  * Output: Updated _ts_D*_all.json files
  */
 
@@ -46,7 +46,7 @@ keyNumbers.forEach(k => {
 });
 
 // ─── Load new topics from agents ─────────────────────────
-const inputDir = '/tmp/ts_output';
+const inputDir = process.argv[2] || '/tmp/ts_output';
 const agentFiles = ['ts_new_A.json', 'ts_new_B.json', 'ts_new_C.json',
                     'ts_new_D.json', 'ts_new_E.json', 'ts_new_F.json'];
 
@@ -126,7 +126,10 @@ allNew.forEach(t => {
   t.boardTraps = t.boardTraps.map(bt => {
     if (typeof bt === 'string') {
       issues++;
-      return { trap: bt, truth: '' };
+      // Same convention as _repair_all.js: an optional "Trap: " prefix, then "trap -- truth".
+      const s = bt.replace(/^Trap:\s*/, '');
+      const sep = s.indexOf(' -- ');
+      return sep > 0 ? { trap: s.slice(0, sep).trim(), truth: s.slice(sep + 4).trim() } : { trap: s.trim(), truth: '' };
     }
     return { trap: bt.trap || '', truth: bt.truth || '' };
   });
@@ -179,7 +182,9 @@ console.log(`Normalization fixes applied: ${issues}`);
 // ─── Merge into existing topic files ─────────────────────
 // Map domains to their target files
 const domainFileMap = {
+  1: '_ts_D01_all.json',
   2: '_ts_D02_D12_all.json',
+  3: '_ts_D03_all.json',
   4: '_ts_D04_D05_all.json',
   5: '_ts_D04_D05_all.json',
   6: '_ts_D06_D07_all.json',
@@ -189,6 +194,7 @@ const domainFileMap = {
   10: '_ts_D10_D11_all.json',
   11: '_ts_D10_D11_all.json',
   12: '_ts_D02_D12_all.json',
+  13: '_ts_D13_all.json',
   14: '_ts_D14_D15_all.json',
   15: '_ts_D14_D15_all.json'
 };
