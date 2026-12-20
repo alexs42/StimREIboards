@@ -747,14 +747,14 @@
             "feedback": "A standard hCG trigger in this patient carries unacceptable OHSS risk. She has AMH >6.95, AFC >24, >17-19 follicles at trigger, E2 approaching 4,000 pg/mL, and PCOS. In the landmark high-risk RCT, hCG trigger produced 31% OHSS versus 0% with agonist trigger. Close monitoring does not prevent OHSS once hCG has been administered -- the sustained 7-10 day LH-like activity drives VEGF production regardless of monitoring."
           },
           {
-            "label": "Dual trigger (triptorelin 0.4 mg + hCG 1,500 IU) with intensive luteal support for fresh transfer",
-            "optimal": true,
-            "feedback": "This is the best compromise between OHSS prevention and fresh transfer. The dual trigger protocol (triptorelin 0.4 mg + hCG 1,500 IU, 35 hours before retrieval) with intensive luteal support (progesterone 100 mg IM daily + estradiol 6 mg daily) reduced OHSS from 14% to 5% (P=0.047) while maintaining comparable pregnancy rates (51.6% versus 52.6%) in a high-risk RCT (n=190). However, it requires acknowledging that the safest approach in a patient with this many risk factors would be agonist-only trigger with freeze-all. The dual trigger represents a calculated concession to her preference for fresh transfer."
+            "label": "GnRH agonist trigger with hCG 1,500 IU 35 hours later and intensive luteal support for fresh transfer",
+            "optimal": false,
+            "feedback": "This regimen permits fresh transfer but is not the best choice for this patient. The protocol (triptorelin, then hCG 1,500 IU 35 hours after the trigger) with intensive luteal support (progesterone 100 mg IM daily + estradiol valerate 6 mg daily) reduced OHSS from 14% to 5% (P=0.047) while maintaining comparable pregnancy rates (51.6% versus 52.6%) in a high-risk RCT (n=190). However, it requires acknowledging that the safest approach in a patient with this many risk factors would be agonist-only trigger with freeze-all. Low-dose hCG after the agonist trigger represents a calculated concession to her preference for fresh transfer."
           },
           {
             "label": "GnRH agonist trigger alone (leuprolide 1 mg) with freeze-all",
-            "optimal": false,
-            "feedback": "GnRH agonist trigger with freeze-all is the safest option and would be correct if the question did not specify her desire for fresh transfer. This approach substantially reduces OHSS risk (0% versus 31% in one high-risk RCT; Cochrane OR 0.15), though OHSS is not absolutely eliminated across all populations. Given her specific preference, the dual trigger offers a middle path. That said, if counseling reveals she prioritizes safety, agonist trigger with freeze-all is the gold-standard prevention strategy and should always be discussed."
+            "optimal": true,
+            "feedback": "GnRH agonist trigger with freeze-all is the safest option and the best answer for a patient with PCOS, 24 follicles >=11 mm and E2 of 3,800 pg/mL whose wish for fresh transfer is qualified by \"if possible.\" Agonist trigger substantially reduces OHSS risk (0% versus 31% in one high-risk RCT; Cochrane OR 0.15), though OHSS is not absolutely eliminated across all populations, and freeze-all minimizes the risk of late-onset OHSS. If she still wants a fresh transfer after counseling, agonist trigger with low-dose hCG rescue offers a middle path with residual OHSS risk."
           }
         ]
       },
@@ -792,11 +792,11 @@
               "High-risk with freeze-all; oocyte donors"
             ],
             [
-              "Dual trigger (agonist + hCG 1,000-1,500 IU)",
+              "Agonist trigger + hCG 1,500 IU 35h later",
               "OHSS 5% vs. 14% (P=0.047)",
               "Pregnancy 51.6% vs. 52.6% (NS)",
-              "Intensive: P4 100mg IM + E2 6mg daily",
-              "High-risk desiring fresh transfer"
+              "Intensive: P4 100mg IM + E2 valerate 6mg daily",
+              "If fresh transfer is pursued after OHSS risk assessment"
             ],
             [
               "Cabergoline adjunct (any trigger)",
@@ -847,7 +847,7 @@
         "id": "s9",
         "type": "summary",
         "heading": "Key Takeaways: OHSS Prevention Strategy",
-        "content": "Risk stratification is continuous, not a single checkpoint: AMH >3.4 (conservative), >6.95 (75% sensitivity/84% specificity), >10 (>3-fold risk); AFC >24; follicle count >17-19 at trigger (85% sensitivity/77% specificity); E2 >3,500-5,000; PCOS. Five Grade A/Strong prevention strategies: GnRH antagonist protocol (OR 0.61), agonist trigger (OR 0.15), adequate luteal support, cabergoline 0.25-0.5 mg/day x 8 days (RR 0.38), freeze-all (OR 0.26). Antagonist protocol is foundational because it preserves the agonist trigger option. Agonist trigger substantially reduces OHSS (OR 0.15) but causes luteolysis (LBR OR 0.47 in fresh) -- requires freeze-all or intensive luteal support. Dual trigger (agonist + hCG 1,500 IU) is the compromise for fresh transfer: OHSS 5% vs. 14%, pregnancy equivalent. IV albumin, coasting, and hCG dose reduction are NOT recommended. Metformin works in agonist protocols only, not antagonist.",
+        "content": "Risk stratification is continuous, not a single checkpoint: AMH >3.4 (conservative), >6.95 (75% sensitivity/84% specificity), >10 (>3-fold risk); AFC >24; follicle count >17-19 at trigger (85% sensitivity/77% specificity); E2 >3,500-5,000; PCOS. Five Grade A/Strong prevention strategies: GnRH antagonist protocol (OR 0.61), agonist trigger (OR 0.15), adequate luteal support, cabergoline 0.25-0.5 mg/day x 8 days (RR 0.38), freeze-all (OR 0.26). Antagonist protocol is foundational because it preserves the agonist trigger option. Agonist trigger substantially reduces OHSS (OR 0.15) but causes luteolysis (LBR OR 0.47 in fresh) -- requires freeze-all or intensive luteal support. Agonist trigger with hCG 1,500 IU 35h later is the compromise for fresh transfer: OHSS 5% vs. 14%, pregnancy equivalent. IV albumin, coasting, and hCG dose reduction are NOT recommended. Metformin works in agonist protocols only, not antagonist.",
         "testCards": []
       }
     ],

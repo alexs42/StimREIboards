@@ -1,0 +1,956 @@
+[
+  {
+    "n": 1,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D02-037",
+    "verdict": "CONFIRMED",
+    "old": "but requires freeze-all because fresh transfer after agonist trigger has lower LBR (OR 0.47) due to rapid luteolysis. If the patient strongly prefers a fresh transfer, the dual trigger option (agonist + low-dose hCG 1,500 IU) allows fresh transfer with OHSS of only 5% versus 14% with standard trigger, but requires intensive luteal support with progesterone 100 mg IM daily and estradiol 6 mg daily",
+    "new": "but freeze-all is preferred because fresh transfer after agonist trigger has lower LBR (OR 0.47) due to rapid luteolysis. If the patient strongly prefers a fresh transfer, agonist trigger followed by low-dose hCG (1,500 IU 35 hours after the trigger) allows fresh transfer with OHSS of 5% versus 14% with a 5,000 IU hCG trigger, but requires intensive luteal support with progesterone 100 mg IM daily and estradiol valerate 6 mg daily",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "authorNew": "agonist trigger followed by low-dose hCG (1,500 IU 35 hours after the trigger) allows fresh transfer with OHSS of 5% versus 14% with a 5,000 IU hCG trigger, but requires intensive luteal support with progesterone 100 mg IM daily and estradiol valerate 6 mg daily",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Codex: once the fresh-transfer option also begins with an agonist trigger, \"requires freeze-all\" contradicts it. Two words changed (\"freeze-all is preferred\"); the rest is the author's text, which agy accepted."
+    }
+  },
+  {
+    "n": 2,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D02-038",
+    "verdict": "CONFIRMED",
+    "old": "Describe the dual trigger protocol and its OHSS rate compared to standard hCG trigger.",
+    "new": "In the RCT of 190 high-risk patients (>18 follicles over 11 mm) that compared a GnRH agonist trigger for fresh transfer with a 5,000 IU hCG trigger, when was low-dose hCG given in the agonist arm, and what were the OHSS rates?",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "authorNew": "Describe the protocol of GnRH agonist trigger with low-dose hCG luteal rescue and its OHSS rate compared to standard hCG trigger.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers found that the first rewording gave the answer away, and converged in the second round on options built as timing (with the trigger / 35 hours later) crossed with result (5% vs. 14% / 0% vs. 31%, the latter from the separate 66-patient trial)."
+    }
+  },
+  {
+    "n": 3,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D02-038",
+    "verdict": "CONFIRMED",
+    "old": "Dual trigger pairs a GnRH agonist with standard-dose hCG and is used mainly to improve pregnancy rather than lower OHSS.",
+    "new": "1,500 IU hCG was given together with the triptorelin trigger; OHSS rates were 5% vs. 14%.",
+    "why": "Distractor reworded so that the four options still describe the same regimen as the corrected question; it stays wrong (the hCG dose is low, and the aim is OHSS reduction).",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "authorNew": "The agonist trigger is followed by standard-dose hCG at retrieval, mainly to improve pregnancy rather than lower OHSS.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers found that the first rewording gave the answer away, and converged in the second round on options built as timing (with the trigger / 35 hours later) crossed with result (5% vs. 14% / 0% vs. 31%, the latter from the separate 66-patient trial)."
+    }
+  },
+  {
+    "n": 4,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D02-038",
+    "verdict": "CONFIRMED",
+    "old": "Dual trigger uses a GnRH agonist alone, with fresh transfer favored because luteolysis is no longer a concern.",
+    "new": "1,500 IU hCG was given 35 hours after the triptorelin trigger; OHSS rates were 0% vs. 31%.",
+    "why": "Distractor reworded to match the corrected question; it stays wrong (luteolysis is the reason hCG and intensive luteal support are added).",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "authorNew": "The agonist trigger is used alone, with fresh transfer favored because luteolysis is no longer a concern.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers found that the first rewording gave the answer away, and converged in the second round on options built as timing (with the trigger / 35 hours later) crossed with result (5% vs. 14% / 0% vs. 31%, the latter from the separate 66-patient trial)."
+    }
+  },
+  {
+    "n": 5,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D02-038",
+    "verdict": "CONFIRMED",
+    "old": "Dual trigger is preferred for every antagonist cycle because it consistently outperforms standard hCG for live birth and OHSS.",
+    "new": "1,500 IU hCG was given together with the triptorelin trigger; OHSS rates were 0% vs. 31%.",
+    "why": "Distractor reworded to match the corrected question; it stays wrong.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "authorNew": "The regimen is preferred for every antagonist cycle because it consistently outperforms standard hCG for live birth and OHSS.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers found that the first rewording gave the answer away, and converged in the second round on options built as timing (with the trigger / 35 hours later) crossed with result (5% vs. 14% / 0% vs. 31%, the latter from the separate 66-patient trial)."
+    }
+  },
+  {
+    "n": 6,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D02-038",
+    "verdict": "CONFIRMED",
+    "old": "Dual trigger pairs triptorelin 0.4 mg with 1,500 IU hCG plus intensive luteal support, lowering OHSS to about 5% with similar pregnancy rates.",
+    "new": "1,500 IU hCG was given 35 hours after the triptorelin trigger; OHSS rates were 5% vs. 14%.",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "authorNew": "Triptorelin 0.4 mg is followed 35 hours later by 1,500 IU hCG plus intensive luteal support, lowering OHSS to about 5% with similar pregnancy rates.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers found that the first rewording gave the answer away, and converged in the second round on options built as timing (with the trigger / 35 hours later) crossed with result (5% vs. 14% / 0% vs. 31%, the latter from the separate 66-patient trial). The ASRM guideline prints triptorelin 0.4 mg; Codex quotes the trial's Methods (Elgindy 2018, Hum Reprod 33:1079, p. 1081) as 0.3 mg; agy could not open the paper and neither could I. The dose is therefore omitted, which is true under both documents."
+    }
+  },
+  {
+    "n": 7,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D02-038",
+    "verdict": "CONFIRMED",
+    "old": "Dual trigger: triptorelin 0.4 mg + hCG 1,500 IU 35h post-trigger + progesterone 100 mg IM daily + E2 6 mg daily. OHSS: 5% vs. 14% with standard trigger (P=.047).",
+    "new": "Agonist trigger with hCG luteal rescue: triptorelin, then hCG 1,500 IU 35h post-trigger + progesterone 100 mg IM daily + E2 valerate 6 mg daily. OHSS: 5% vs. 14% with a 5,000 IU hCG trigger (P=.047).",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "authorNew": "Agonist trigger with hCG luteal rescue: triptorelin 0.4 mg, then hCG 1,500 IU 35h post-trigger + progesterone 100 mg IM daily + E2 valerate 6 mg daily. OHSS: 5% vs. 14% with a 5,000 IU hCG trigger (P=.047).",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "The ASRM guideline prints triptorelin 0.4 mg; Codex quotes the trial's Methods (Elgindy 2018, Hum Reprod 33:1079, p. 1081) as 0.3 mg; agy could not open the paper and neither could I. The dose is therefore omitted, which is true under both documents."
+    }
+  },
+  {
+    "n": 8,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D02-038",
+    "verdict": "CONFIRMED",
+    "old": "The dual trigger is a compromise allowing fresh transfer while reducing OHSS risk. It combines the OHSS-protective effect of the agonist with a reduced hCG dose to maintain adequate luteal support. However, it is NOT as protective as agonist-only + freeze-all (0% OHSS).",
+    "new": "Agonist trigger followed by low-dose hCG is a compromise allowing fresh transfer while reducing OHSS risk. It combines the OHSS-protective effect of the agonist with a reduced hCG dose, given 35 hours after the trigger, to maintain adequate luteal support. It is distinct from a dual trigger, in which low-dose hCG is given together with the agonist. However, it is NOT as protective as agonist-only + freeze-all.",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger. One sentence is added to state the distinction, and the 0% figure is tied to the trial it comes from (0 of 34 vs. 10 of 32).",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "authorNew": "Agonist trigger followed by low-dose hCG is a compromise allowing fresh transfer while reducing OHSS risk. It combines the OHSS-protective effect of the agonist with a reduced hCG dose, given 35 hours after the trigger, to maintain adequate luteal support. It is distinct from a dual trigger, in which low-dose hCG is given together with the agonist; the 5% vs. 14% result does not come from that regimen. However, it is NOT as protective as agonist-only + freeze-all (0% OHSS in the high-risk RCT).",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "agy: the 0% figure (0 of 34 vs. 10 of 32) is from a fresh-transfer trial with intensive luteal support (Engmann 2008), so it cannot be attached to agonist-only + freeze-all. The author conceded; the parenthetical is removed. Both reviewers agreed on this text."
+    }
+  },
+  {
+    "n": 9,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D02-038",
+    "verdict": "CONFIRMED",
+    "old": "Key numbers to memorize: Dual trigger OHSS: 5% vs. 14% (P=.047)",
+    "new": "Key numbers to memorize: Agonist trigger + hCG 1,500 IU at 35h: OHSS 5% vs. 14% (P=.047)",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "authorNew": "Key numbers to memorize: Agonist trigger + hCG 1,500 IU at 35h OHSS: 5% vs. 14% (P=.047)",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Colon moved so that the label reads as in the key-number list (Codex: \"35h OHSS\" was ambiguous)."
+    }
+  },
+  {
+    "n": 10,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D02-038",
+    "verdict": "CONFIRMED",
+    "old": "Dual trigger OHSS: 5% vs. 14% (P=.047)",
+    "new": "Agonist trigger + hCG 1,500 IU at 35h: OHSS 5% vs. 14% (P=.047)",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 11,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D02-038",
+    "verdict": "CONFIRMED",
+    "old": "Dual trigger hCG: 1,500 IU",
+    "new": "Luteal rescue hCG: 1,500 IU, 35h after agonist trigger",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 12,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D02-038",
+    "verdict": "CONFIRMED",
+    "old": "Dual trigger is less protective than agonist + freeze-all but allows fresh transfer",
+    "new": "Agonist trigger with low-dose hCG rescue is less protective than agonist + freeze-all but allows fresh transfer",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 13,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D02-038",
+    "verdict": "CONFIRMED",
+    "old": "The dual trigger harnesses complementary mechanisms: the GnRH agonist induces an endogenous LH/FSH surge for physiologic oocyte maturation, while the low-dose hCG (1,500 IU, roughly one-fifth of standard 10,000 IU) provides",
+    "new": "The regimen harnesses complementary mechanisms: the GnRH agonist induces an endogenous LH/FSH surge for physiologic oocyte maturation, while the low-dose hCG given 35 hours later (1,500 IU, 15% of a standard 10,000 IU dose) provides",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger. 1,500 IU is 15% of 10,000 IU, not one-fifth.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 14,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D02-038",
+    "verdict": "CONFIRMED",
+    "old": "The 5.2% risk of suboptimal agonist response occurs when pituitary GnRH receptor desensitization (from prolonged antagonist use or low baseline gonadotropins) prevents an adequate endogenous LH surge, leaving only the low-dose hCG component for oocyte maturation.",
+    "new": "The 5.2% risk of suboptimal agonist response occurs when hypothalamic-pituitary suppression (associated with low baseline FSH and LH, low trigger-day LH, irregular menses, or prolonged OCP use) prevents an adequate endogenous LH surge; hCG given 35 hours later comes too late to complete oocyte maturation.",
+    "why": "In the trial regimen the hCG is given 35 hours after the trigger, so it cannot serve as a back-up for oocyte maturation. That reasoning belongs to a simultaneous dual trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "The investigators reported a 5.2% rate of suboptimal response overall and found it was correlated with lower FSH and LH levels at baseline as well as lower LH levels on the day of the GnRH agonist trigger. [...] In addition, irregular menses and prolonged oral contraceptive pill use were also reported to be associated with a suboptimal response to a GnRH agonist trigger or cotrigger."
+    },
+    "authorNew": "prevents an adequate endogenous LH surge; hCG given 35 hours later comes too late to complete oocyte maturation.",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers: the first half of the sentence was also wrong. ASRM lists low baseline FSH and LH, low LH on the day of trigger, irregular menses and prolonged oral contraceptive use; it does not list antagonist exposure, and an antagonist does not desensitize the receptor."
+    }
+  },
+  {
+    "n": 15,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D02-038",
+    "verdict": "CONFIRMED",
+    "old": "wants a fresh transfer and asks about the dual trigger. The protocol (triptorelin 0.4 mg + hCG 1,500 IU) reduced OHSS",
+    "new": "wants a fresh transfer and asks about agonist trigger with low-dose hCG rescue. The protocol (triptorelin, then hCG 1,500 IU 35 hours later) reduced OHSS",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "authorNew": "wants a fresh transfer and asks about agonist trigger with low-dose hCG rescue. The protocol (triptorelin 0.4 mg, then hCG 1,500 IU 35 hours later) reduced OHSS",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "The ASRM guideline prints triptorelin 0.4 mg; Codex quotes the trial's Methods (Elgindy 2018, Hum Reprod 33:1079, p. 1081) as 0.3 mg; agy could not open the paper and neither could I. The dose is therefore omitted, which is true under both documents."
+    }
+  },
+  {
+    "n": 16,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D02-038",
+    "verdict": "CONFIRMED",
+    "old": "a suboptimal LH response to the agonist component (LH <15",
+    "new": "a suboptimal LH response to the agonist (LH <15",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> REJECT",
+      "decision": "rejected",
+      "note": "Both reviewers in the second round: \"the agonist component\" is not wrong, since the agonist is a component of the sequential regimen too. Original stands."
+    }
+  },
+  {
+    "n": 17,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D02-038",
+    "verdict": "CONFIRMED",
+    "old": "If the agonist component fails, the 1,500 IU hCG alone may be insufficient for complete oocyte maturation of a large cohort.",
+    "new": "If the agonist trigger fails, hCG given 35 hours later comes too late to complete oocyte maturation.",
+    "why": "In the trial regimen the hCG is given 35 hours after the trigger, so it cannot complete oocyte maturation after a failed agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 18,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D12-025",
+    "verdict": "CONFIRMED",
+    "old": "The dual trigger (agonist + low-dose hCG 1,500 IU) is a compromise that balances OHSS prevention with fresh transfer feasibility: OHSS 5% vs. 14% (P=0.047) with comparable pregnancy rates.",
+    "new": "Agonist trigger followed by low-dose hCG (1,500 IU 35 hours after the trigger) with intensive luteal support is a compromise that balances OHSS prevention with fresh transfer feasibility: OHSS 5% vs. 14% (P=0.047) with comparable pregnancy rates.",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 19,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D12-025",
+    "verdict": "CONFIRMED",
+    "old": "Dual trigger: OHSS 5% vs. 14% (P=0.047)",
+    "new": "Agonist trigger + hCG 1,500 IU at 35h: OHSS 5% vs. 14% (P=0.047)",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 20,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D12-025",
+    "verdict": "CONFIRMED",
+    "old": "The dual trigger is a compromise: agonist + 1,500 IU hCG balances OHSS prevention and fresh transfer viability",
+    "new": "Agonist trigger with 1,500 IU hCG 35 hours later is a compromise that balances OHSS prevention and fresh transfer viability",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 21,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D12-025",
+    "verdict": "CONFIRMED",
+    "old": "For the dual trigger, the hCG dose must be carefully titrated",
+    "new": "For low-dose hCG added to an agonist trigger, the hCG dose must be carefully titrated",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 22,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TS-D02-01",
+    "verdict": "CONFIRMED",
+    "old": "Dual trigger combines agonist (triptorelin 0.4 mg) with low-dose hCG (1,000-1,500 IU) to obtain both the LH surge and some hCG-mediated luteal support. An RCT (n=190) in high-risk patients showed OHSS 5% (dual) vs. 14% (hCG alone), P=0.047, with equivalent pregnancy rates (51.6% vs. 52.6%). Dual trigger requires intensive luteal support: progesterone 100 mg IM daily plus estradiol 6 mg daily.",
+    "new": "Dual trigger combines the agonist with low-dose hCG (1,000 IU in the RCT ASRM cites) at the time of trigger to obtain both the LH surge and some hCG-mediated luteal support; alternatively, the low-dose hCG is given after the trigger. An RCT (n=190) in high-risk patients using triptorelin followed by hCG 1,500 IU 35 hours later showed OHSS 5% vs. 14% (hCG 5,000 IU trigger), P=0.047, with comparable pregnancy rates (51.6% vs. 52.6%). That regimen included intensive luteal support: progesterone 100 mg IM daily plus estradiol valerate 6 mg daily.",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger. The dual-trigger RCT that ASRM cites used 1,000 IU hCG with the agonist; 1,500 IU is the dose given after the trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 89 patients comparing dual trigger (addition of 1,000 IU hCG) at the time of GnRH agonist trigger (leuprolide acetate 1 mg) to adjuvant 1,500 IU hCG at the time of oocyte retrieval after the GnRH agonist trigger [...] found no significant differences between the 2 groups in mild and moderate OHSS (3.8% vs. 9.7%) [...] and live birth rates (53.8% vs. 61.3%)"
+    },
+    "authorNew": "Dual trigger combines the agonist with low-dose hCG (1,000 IU in the RCT ASRM cites) at the time of trigger to obtain both the LH surge and some hCG-mediated luteal support; alternatively, the low-dose hCG is given after the trigger. An RCT (n=190) in high-risk patients using triptorelin 0.4 mg followed by hCG 1,500 IU 35 hours later showed OHSS 5% vs. 14% (hCG 5,000 IU trigger), P=0.047, with equivalent pregnancy rates (51.6% vs. 52.6%). That regimen included intensive luteal support: progesterone 100 mg IM daily plus estradiol valerate 6 mg daily.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "The ASRM guideline prints triptorelin 0.4 mg; Codex quotes the trial's Methods (Elgindy 2018, Hum Reprod 33:1079, p. 1081) as 0.3 mg; agy could not open the paper and neither could I. The dose is therefore omitted, which is true under both documents. \"Equivalent\" becomes \"comparable\", the guideline's own word; the trial did not test equivalence (Codex)."
+    }
+  },
+  {
+    "n": 23,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TS-D02-01",
+    "verdict": "CONFIRMED",
+    "old": "Dual Trigger High-Risk RCT: OHSS 5% vs. 14% (P=0.047); pregnancy 51.6% vs. 52.6%",
+    "new": "Agonist Trigger + hCG 1,500 IU at 35h High-Risk RCT: OHSS 5% vs. 14% (P=0.047); pregnancy 51.6% vs. 52.6%",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 24,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TS-D02-01",
+    "verdict": "CONFIRMED",
+    "old": "Dual trigger protocol: triptorelin 0.4 mg + hCG 1,500 IU; OHSS 5% vs. 14%",
+    "new": "Agonist trigger with hCG rescue: triptorelin, then hCG 1,500 IU 35h later; OHSS 5% vs. 14%",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "authorNew": "Agonist trigger with hCG rescue: triptorelin 0.4 mg, then hCG 1,500 IU 35h later; OHSS 5% vs. 14%",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "The ASRM guideline prints triptorelin 0.4 mg; Codex quotes the trial's Methods (Elgindy 2018, Hum Reprod 33:1079, p. 1081) as 0.3 mg; agy could not open the paper and neither could I. The dose is therefore omitted, which is true under both documents."
+    }
+  },
+  {
+    "n": 25,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TS-D02-09",
+    "verdict": "CONFIRMED",
+    "old": "Dual trigger (agonist + hCG 1,500 IU) protocol requires intensive LPS: P4 100 mg IM daily + E2 6 mg daily",
+    "new": "Agonist trigger with hCG 1,500 IU 35h later was studied with intensive LPS: P4 100 mg IM daily + E2 valerate 6 mg daily",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 26,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TS-D12-01",
+    "verdict": "CONFIRMED",
+    "old": "| Dual trigger for high responders | Probably NOT recommended | Listed as option with OHSS 5% vs 14% |",
+    "new": "| Dual trigger for high responders | Probably NOT recommended | Low-dose hCG at or after agonist trigger: pregnancy rates not compromised (Grade B); OHSS 5% vs 14% with 1,500 IU 35h after trigger |",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "There is moderate evidence that pregnancy rates in fresh autologous transfer cycles are not compromised when a GnRH agonist trigger is used in combination with low-dose hCG at the time of trigger (dual trigger), at the time of egg retrieval, or during the luteal phase, compared with a traditional hCG-only trigger. (Grade B)"
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 27,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TS-D12-06",
+    "verdict": "CONFIRMED",
+    "old": "The key RCT (n=190, high-risk patients) used triptorelin 0.4 mg plus hCG 1,500 IU with progesterone 100 mg IM daily and estradiol 6 mg daily",
+    "new": "The key RCT (n=190, high-risk patients) gave the hCG after the trigger rather than with it: triptorelin, then hCG 1,500 IU 35 hours later, with progesterone 100 mg IM daily and estradiol valerate 6 mg daily",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "authorNew": "The key RCT (n=190, high-risk patients) gave the hCG after the trigger rather than with it: triptorelin 0.4 mg, then hCG 1,500 IU 35 hours later, with progesterone 100 mg IM daily and estradiol valerate 6 mg daily",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "The ASRM guideline prints triptorelin 0.4 mg; Codex quotes the trial's Methods (Elgindy 2018, Hum Reprod 33:1079, p. 1081) as 0.3 mg; agy could not open the paper and neither could I. The dose is therefore omitted, which is true under both documents."
+    }
+  },
+  {
+    "n": 28,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TS-D12-06",
+    "verdict": "CONFIRMED",
+    "old": "The dual trigger balances safety and efficacy for patients needing fresh transfer",
+    "new": "Low-dose hCG at or after an agonist trigger balances safety and efficacy for patients needing fresh transfer",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "There is moderate evidence that pregnancy rates in fresh autologous transfer cycles are not compromised when a GnRH agonist trigger is used in combination with low-dose hCG at the time of trigger (dual trigger), at the time of egg retrieval, or during the luteal phase, compared with a traditional hCG-only trigger. (Grade B)"
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> REJECT",
+      "decision": "rejected",
+      "note": "Both reviewers in the second round: once record 27 separates the trial from the dual trigger, this qualitative sentence about a true dual trigger quotes no trial figure and is defensible. Original stands."
+    }
+  },
+  {
+    "n": 29,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TS-D12-06",
+    "verdict": "CONFIRMED",
+    "old": "Dual trigger: triptorelin 0.4mg + hCG 1,500 IU; OHSS 5% vs. 14% (P=0.047); pregnancy equivalent",
+    "new": "Agonist trigger + hCG rescue: triptorelin, then hCG 1,500 IU 35h later; OHSS 5% vs. 14% (P=0.047); pregnancy equivalent",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "authorNew": "Agonist trigger + hCG rescue: triptorelin 0.4mg, then hCG 1,500 IU 35h later; OHSS 5% vs. 14% (P=0.047); pregnancy equivalent",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "The ASRM guideline prints triptorelin 0.4 mg; Codex quotes the trial's Methods (Elgindy 2018, Hum Reprod 33:1079, p. 1081) as 0.3 mg; agy could not open the paper and neither could I. The dose is therefore omitted, which is true under both documents."
+    }
+  },
+  {
+    "n": 30,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TS-D03-09",
+    "verdict": "CONFIRMED",
+    "old": "Dual trigger (GnRH agonist plus low-dose hCG) is an emerging approach: RCT (n=190, high-risk patients): triptorelin 0.4 mg + hCG 1,500 IU resulted in",
+    "new": "Low-dose hCG with or after a GnRH agonist trigger is an emerging approach: RCT (n=190, high-risk patients): triptorelin followed by hCG 1,500 IU 35 hours later resulted in",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "authorNew": "Low-dose hCG with or after a GnRH agonist trigger is an emerging approach: RCT (n=190, high-risk patients): triptorelin 0.4 mg followed by hCG 1,500 IU 35 hours later resulted in",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "The ASRM guideline prints triptorelin 0.4 mg; Codex quotes the trial's Methods (Elgindy 2018, Hum Reprod 33:1079, p. 1081) as 0.3 mg; agy could not open the paper and neither could I. The dose is therefore omitted, which is true under both documents."
+    }
+  },
+  {
+    "n": 31,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TT-D02-01",
+    "verdict": "CONFIRMED",
+    "old": "retains some OHSS risk (5% vs. 14% in one RCT)",
+    "new": "retains some OHSS risk",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "authorNew": "retains some OHSS risk (5% vs. 14% in one RCT that gave 1,500 IU hCG 35 hours after an agonist trigger)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "The branch describes a true dual trigger, so the 35-hour trial's figures do not belong in it (both reviewers). agy would substitute the cohort figure ASRM cites for dual trigger (8% vs. 0%); Codex would delete. Decided: delete, because that cohort used 1,000 IU and the branch specifies 1,500 IU."
+    }
+  },
+  {
+    "n": 32,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TT-D02-01",
+    "verdict": "CONFIRMED",
+    "old": "Dual trigger (agonist + hCG 1,500) balances OHSS reduction with fresh transfer viability.",
+    "new": "Low-dose hCG with or after an agonist trigger balances OHSS reduction with fresh transfer viability.",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "There is moderate evidence that pregnancy rates in fresh autologous transfer cycles are not compromised when a GnRH agonist trigger is used in combination with low-dose hCG at the time of trigger (dual trigger), at the time of egg retrieval, or during the luteal phase, compared with a traditional hCG-only trigger. (Grade B)"
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> REJECT",
+      "decision": "rejected",
+      "note": "Both reviewers in the second round: the summary describes the simultaneous option of step 4 and attributes no trial result to it. Original stands."
+    }
+  },
+  {
+    "n": 33,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TT-D02-04",
+    "verdict": "CONFIRMED",
+    "old": "Dual trigger used successfully",
+    "new": "Agonist trigger with low-dose hCG rescue and intensive luteal support",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 34,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TT-D03-04",
+    "verdict": "CONFIRMED",
+    "old": "The dual trigger (agonist plus low-dose hCG 1,500 IU) offers a middle ground for PCOS patients who prefer fresh transfer",
+    "new": "Agonist trigger followed by low-dose hCG (1,500 IU 35 hours later) with intensive luteal support offers a middle ground for PCOS patients who prefer fresh transfer",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 35,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TT-D12-01",
+    "verdict": "CONFIRMED",
+    "old": "Dual trigger (triptorelin 0.4 mg + hCG 1,500 IU) with intensive luteal support for fresh transfer",
+    "new": "GnRH agonist trigger with hCG 1,500 IU 35 hours later and intensive luteal support for fresh transfer",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "authorNew": "GnRH agonist trigger (triptorelin 0.4 mg) with hCG 1,500 IU 35 hours later and intensive luteal support for fresh transfer",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "The ASRM guideline prints triptorelin 0.4 mg; Codex quotes the trial's Methods (Elgindy 2018, Hum Reprod 33:1079, p. 1081) as 0.3 mg; agy could not open the paper and neither could I. The dose is therefore omitted, which is true under both documents."
+    }
+  },
+  {
+    "n": 36,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TT-D12-01",
+    "verdict": "CONFIRMED",
+    "old": "This is the best compromise between OHSS prevention and fresh transfer. The dual trigger protocol (triptorelin 0.4 mg + hCG 1,500 IU, 35 hours before retrieval) with intensive luteal support (progesterone 100 mg IM daily + estradiol 6 mg daily)",
+    "new": "This regimen permits fresh transfer but is not the best choice for this patient. The protocol (triptorelin, then hCG 1,500 IU 35 hours after the trigger) with intensive luteal support (progesterone 100 mg IM daily + estradiol valerate 6 mg daily)",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger. The app also reverses the timing: the hCG was given 35 hours after the trigger, not 35 hours before retrieval.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "authorNew": "This protocol (triptorelin 0.4 mg, then hCG 1,500 IU 35 hours after the trigger) with intensive luteal support (progesterone 100 mg IM daily + estradiol valerate 6 mg daily)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "First sentence changed because the branch is no longer marked as the best answer (see the two flag records at the end). The ASRM guideline prints triptorelin 0.4 mg; Codex quotes the trial's Methods (Elgindy 2018, Hum Reprod 33:1079, p. 1081) as 0.3 mg; agy could not open the paper and neither could I. The dose is therefore omitted, which is true under both documents."
+    }
+  },
+  {
+    "n": 37,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TT-D12-01",
+    "verdict": "CONFIRMED",
+    "old": "The dual trigger represents a calculated concession",
+    "new": "Low-dose hCG after the agonist trigger represents a calculated concession",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 38,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TT-D12-01",
+    "verdict": "CONFIRMED",
+    "old": "GnRH agonist trigger with freeze-all is the safest option and would be correct if the question did not specify her desire for fresh transfer. This approach substantially reduces OHSS risk (0% versus 31% in one high-risk RCT; Cochrane OR 0.15), though OHSS is not absolutely eliminated across all populations. Given her specific preference, the dual trigger offers a middle path. That said, if counseling reveals she prioritizes safety, agonist trigger with freeze-all is the gold-standard prevention strategy and should always be discussed.",
+    "new": "GnRH agonist trigger with freeze-all is the safest option and the best answer for a patient with PCOS, 24 follicles >=11 mm and E2 of 3,800 pg/mL whose wish for fresh transfer is qualified by \"if possible.\" Agonist trigger substantially reduces OHSS risk (0% versus 31% in one high-risk RCT; Cochrane OR 0.15), though OHSS is not absolutely eliminated across all populations, and freeze-all minimizes the risk of late-onset OHSS. If she still wants a fresh transfer after counseling, agonist trigger with low-dose hCG rescue offers a middle path with residual OHSS risk.",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ESHRE guideline: ovarian stimulation for IVF/ICSI, update 2025",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "A GnRH agonist trigger is recommended for final oocyte maturation in women at risk of OHSS combined with a freeze-all strategy to minimise the risk of severe OHSS. [updated] [...] A freeze-all strategy is recommended to minimise the risk of late-onset OHSS. [updated]"
+    },
+    "authorNew": "Given her specific preference, agonist trigger with low-dose hCG rescue offers a middle path.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Feedback rewritten for the branch now marked as the best answer. Both reviewers asked for the switch in the second round, citing the ESHRE 2025 recommendation."
+    }
+  },
+  {
+    "n": 39,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TT-D12-01",
+    "verdict": "CONFIRMED",
+    "old": "Dual trigger (agonist + hCG 1,000-1,500 IU)",
+    "new": "Agonist trigger + hCG 1,500 IU 35h later",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 40,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TT-D12-01",
+    "verdict": "CONFIRMED",
+    "old": "Dual trigger (agonist + hCG 1,500 IU) is the compromise for fresh transfer: OHSS 5% vs. 14%, pregnancy equivalent.",
+    "new": "Agonist trigger with hCG 1,500 IU 35h later is the compromise for fresh transfer: OHSS 5% vs. 14%, pregnancy equivalent.",
+    "why": "The 5% vs. 14% result comes from an RCT that gave 1,500 IU hCG 35 hours after a triptorelin trigger, as luteal support. The app attributes it to a dual trigger, which ASRM defines as low-dose hCG given at the time of the agonist trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 41,
+    "finding": "D02-F009, D12-F003",
+    "asset": "DEF-029",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "The definition (GnRH agonist + low-dose hCG simultaneously) agrees with ASRM and is the correct anchor for the term; no change.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "There is moderate evidence that pregnancy rates in fresh autologous transfer cycles are not compromised when a GnRH agonist trigger is used in combination with low-dose hCG at the time of trigger (dual trigger), at the time of egg retrieval, or during the luteal phase, compared with a traditional hCG-only trigger. (Grade B)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 42,
+    "finding": "D12-F021",
+    "asset": "TT-D12-01",
+    "apply": false,
+    "verdict": "LEFT FOR THE D12 PACKET",
+    "why": "Whether the fresh-transfer branch should remain the preferred answer for this patient (24 follicles >=11 mm) is a separate judgment (ASRM trial population vs. ESHRE 2025 advice for high responders). This packet corrects only the description of the regimen.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 43,
+    "finding": "D12-F021",
+    "asset": "TT-D12-01",
+    "verdict": "CONFIRMED",
+    "op": "set",
+    "path": "steps[3].branches[1].optimal",
+    "from": true,
+    "to": false,
+    "why": "The patient is at high risk (PCOS, AMH 8.3 ng/mL, AFC 28, 24 follicles >=11 mm, estradiol 3,800 pg/mL) and wants fresh transfer only \"if possible\". ESHRE 2025 recommends agonist trigger combined with freeze-all for women at risk; the fresh-transfer regimen is a concession, not the best answer.",
+    "source": {
+      "doc": "ESHRE guideline: ovarian stimulation for IVF/ICSI, update 2025",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "A GnRH agonist trigger is recommended for final oocyte maturation in women at risk of OHSS combined with a freeze-all strategy to minimise the risk of severe OHSS. [updated] [...] A freeze-all strategy is recommended to minimise the risk of late-onset OHSS. [updated]"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Both reviewers asked for the switch in the second round (Codex in the first)."
+    }
+  },
+  {
+    "n": 44,
+    "finding": "D12-F021",
+    "asset": "TT-D12-01",
+    "verdict": "CONFIRMED",
+    "op": "set",
+    "path": "steps[3].branches[2].optimal",
+    "from": false,
+    "to": true,
+    "why": "Agonist trigger with freeze-all becomes the branch marked as the best answer.",
+    "source": {
+      "doc": "ESHRE guideline: ovarian stimulation for IVF/ICSI, update 2025",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "A GnRH agonist trigger is recommended for final oocyte maturation in women at risk of OHSS combined with a freeze-all strategy to minimise the risk of severe OHSS. [updated] [...] A freeze-all strategy is recommended to minimise the risk of late-onset OHSS. [updated]"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Pair of the record above."
+    }
+  },
+  {
+    "n": 45,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TT-D12-01",
+    "verdict": "CONFIRMED",
+    "old": "High-risk desiring fresh transfer",
+    "new": "If fresh transfer is pursued after OHSS risk assessment",
+    "why": "The \"best candidate\" cell made a high-risk patient's preference sufficient to choose hCG rescue, which the corrected step 4 no longer teaches.",
+    "source": {
+      "doc": "ESHRE guideline: ovarian stimulation for IVF/ICSI, update 2025",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "A GnRH agonist trigger is recommended for final oocyte maturation in women at risk of OHSS combined with a freeze-all strategy to minimise the risk of severe OHSS. [updated] [...] A freeze-all strategy is recommended to minimise the risk of late-onset OHSS. [updated]"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Raised by both reviewers; agy's wording."
+    }
+  },
+  {
+    "n": 46,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TS-D02-09",
+    "verdict": "PARTLY",
+    "old": "| hCG 1,500 IU for LPS | NOT recommended (Strong, upgraded) |",
+    "new": "| hCG 1,500 IU for LPS after hCG trigger | NOT recommended (Strong, upgraded) |",
+    "why": "ESHRE limits this recommendation to hCG-triggered cycles. Unqualified, the row contradicts the corrected statement on 1,500 IU after an agonist trigger in the same topic.",
+    "source": {
+      "doc": "ESHRE guideline: ovarian stimulation for IVF/ICSI, update 2025",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "In hCG triggered ovarian stimulation cycles, hCG as luteal phase support in standard dosages of 1500 IU is not recommended."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Raised by both reviewers."
+    }
+  },
+  {
+    "n": 47,
+    "finding": "D02-F009, D12-F003",
+    "asset": "D02-038",
+    "verdict": "PARTLY",
+    "old": "when supplemented with progesterone 100 mg IM and estradiol 6 mg daily.",
+    "new": "when supplemented with progesterone 100 mg IM and estradiol valerate 6 mg daily.",
+    "why": "The trial used estradiol valerate 6 mg, as the corrected answer of the same card now says.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Raised by both reviewers."
+    }
+  },
+  {
+    "n": 48,
+    "finding": "D02-F009, D12-F003",
+    "asset": "TT-D12-01",
+    "verdict": "PARTLY",
+    "old": "Intensive: P4 100mg IM + E2 6mg daily",
+    "new": "Intensive: P4 100mg IM + E2 valerate 6mg daily",
+    "why": "The trial used estradiol valerate 6 mg, as the corrected feedback of the same tutorial now says.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "An RCT of 190 women at high risk for OHSS (>18 follicles over 11 mm) undergoing GnRH antagonist stimulation cycles compared GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) vs. hCG trigger (5,000 IU) with luteal support [...] found comparable pregnancy rates (51.6% vs. 52.6%; P = .88) along with a significant reduction in OHSS (5% vs. 14%; P = .047)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Raised by both reviewers."
+    }
+  }
+]

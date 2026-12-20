@@ -1,12 +1,12 @@
 # Stim Room for the Boards
 
-**Version:** v0.99 (beta) | **Author:** Aleks S & the Agentic Swarm | **Inspired by a request from Liz R.**
+**Version:** v0.99.1 (beta) | **Author:** Aleks S & the Agentic Swarm | **Inspired by a request from Liz R.**
 
 > "remember to bring your towel when hitchhiking through the universe of REI boards"
 
 A comprehensive, interactive study application for **Reproductive Endocrinology and Infertility (REI) fellowship board preparation** (ABOG subspecialty oral/certifying exam). Independently authored study notes and teaching syntheses informed by published ASRM guidelines and landmark literature.
 
-**Single-file HTML application** — open `StimREIboards_v0_99.html` in any browser. No server, no dependencies, no installation.
+**Single-file HTML application** — open `StimREIboards_v0_99_1.html` in any browser. No server, no dependencies, no installation.
 
 ## What's Inside
 
@@ -103,7 +103,9 @@ Study notes are informed by published ASRM practice committee documents, ethics 
 
 **Checked against outside sources on 2026-12-20:** every seminal-paper PubMed ID against PubMed, and the DOI, year and link of every guideline entry against Crossref, PubMed and asrm.org. The records used are in `VERIFICATION/p19_seminal_pubmed.json` and `VERIFICATION/p19_guideline_metadata.json`.
 
-**Not done:** the clinical content has been reviewed against source text in targeted passes, not line by line. Open items in v0.99:
+**Corrections reviewed item by item (from v0.99.1):** the findings that the December 2026 audit rated critical are being worked through one domain at a time. Each is checked against the text of the source document, corrected with the smallest change that makes it right, and challenged by two independent reviewers before it is applied. The applied corrections, with the source passage and both reviewers' verdicts for each, are in `VERIFICATION/p20_edits/`; its README lists what has been done so far.
+
+**Not done:** the clinical content has been reviewed against source text in targeted passes, not line by line. Open items:
 
 - Nine source documents have a newer ASRM edition, flagged in the app. The cards and topics written from the older editions, including recurrent pregnancy loss (2026 opinion), have not been re-derived.
 - 104 cards have no board trap after generic filler text was removed.
@@ -184,6 +186,7 @@ _definitions.json               <- 86 definitions
 _citations.json                 <- 142 guideline citations (ASRM + ESHRE)
 _seminal_citations.json         <- 210 seminal papers
 _repair_p19_*.js                <- v0.98-v0.99 repairs (dry run by default; --write applies)
+_apply_content_edits.js         <- applies the reviewed correction packets in VERIFICATION/p20_edits/ (dry run by default)
 
 ASRM_INTELLIGENCE_DB.md         <- Board study reference (15 domains, 2816 lines)
 ASRM_MANIFEST.json / .tsv       <- Master catalog of 148 ASRM documents
