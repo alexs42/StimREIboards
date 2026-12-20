@@ -326,6 +326,7 @@ h4{font-size:0.95rem;font-weight:600}
 .citation-card .cc-id{font-family:var(--font-mono);font-size:0.75rem;color:var(--accent-brass)}
 .citation-card .cc-title{font-weight:600;margin:4px 0}
 .citation-card .cc-meta{font-size:0.75rem;color:var(--text-secondary)}
+.citation-card .cc-id.eshre{color:#2ea043}
 
 /* === PROGRESS VIEW === */
 .progress-view{max-width:900px;margin:0 auto}
@@ -633,10 +634,10 @@ h4{font-size:0.95rem;font-weight:600}
 .citation-seminal{background:rgba(212,165,116,0.1);color:var(--accent-brass);border-color:rgba(212,165,116,0.3)}
 
 /* === SPLASH OVERLAY === */
-#splash-overlay{position:fixed;inset:0;z-index:20000;display:flex;align-items:center;justify-content:center;
+#splash-overlay{position:fixed;inset:0;z-index:20000;display:flex;align-items:flex-start;justify-content:center;
   background:var(--bg-deep);transition:opacity 0.5s ease;overflow-y:auto}
 #splash-overlay.dismissed{opacity:0;pointer-events:none}
-.splash-inner{max-width:800px;width:92%;padding:48px 0;text-align:center}
+.splash-inner{max-width:800px;width:92%;padding:48px 0;text-align:center;margin:auto}
 .splash-sigil{width:100px;height:100px;margin:0 auto 28px;position:relative}
 .splash-sigil svg{width:100%;height:100%}
 .splash-title{font-family:var(--font-display);font-size:3.4rem;font-weight:800;letter-spacing:-0.03em;
@@ -827,7 +828,7 @@ const TOPICS = /*TOPICS_DATA*/[];
 const TUTORIALS = /*TUTORIALS_DATA*/[];
 const SEMINAL_CITATIONS = /*SEMINAL_DATA*/[];
 
-const APP_VERSION = 'v0.81-beta';
+const APP_VERSION = 'v0.96-beta';
 
 // ======================== DOMAIN METADATA ========================
 const DOMAINS=[
@@ -1225,8 +1226,16 @@ function startQuiz(){const domain=parseInt($('quiz-domain').value)||null;const c
   S.quiz={active:true,finished:false,domain,questions:pool.map(card=>({card,choices:genChoices(card),answered:false,correct:false,selected:-1})),
     current:0,score:0};route();}
 
-function genChoices(card){const correct=card.back.answer;const same=CARDS.filter(c=>c.domain===card.domain&&c.id!==card.id);
-  const dist=shuffle(same).slice(0,3).map(c=>c.back.answer);while(dist.length<3)dist.push('None of the above');
+function genChoices(card){
+  const correct=card.front.correctChoice||card.back.answer.split(/[.!]\s/)[0]+'.';
+  let dist=[];
+  if(card.front.distractors&&card.front.distractors.length>=3){
+    dist=card.front.distractors.slice(0,3).map(d=>typeof d==='object'?d.text:d);
+  }
+  if(dist.length<3){const same=CARDS.filter(c=>c.domain===card.domain&&c.id!==card.id);
+    const extra=shuffle(same).slice(0,3-dist.length).map(c=>c.front.correctChoice||c.back.answer.split(/[.!]\s/)[0]+'.');
+    dist.push(...extra);}
+  while(dist.length<3)dist.push('None of the above');
   const choices=shuffle([correct,...dist.slice(0,3)]);return{choices,ci:choices.indexOf(correct)};}
 
 function renderQuizQuestion(el){const q=S.quiz.questions[S.quiz.current];const total=S.quiz.questions.length;
@@ -1366,7 +1375,7 @@ function filterGlos(){const q=($('glos-search')?.value||'').toLowerCase();
 // ======================== CITATIONS ========================
 function renderCitations(el,domain){let items=CITATIONS;
   if(domain)items=items.filter(c=>c.domains&&c.domains.includes(domain));
-  el.textContent='';const v=h('div','citation-view fade-in');v.appendChild(h('h2','','ASRM Document Citations'));
+  el.textContent='';const v=h('div','citation-view fade-in');v.appendChild(h('h2','','Guideline Citations (ASRM + ESHRE)'));
   const search=h('div','ref-search');const inp=document.createElement('input');inp.type='text';inp.id='cite-search';
   inp.placeholder='Search by title, ID, or year...';inp.addEventListener('input',filterCites);search.appendChild(inp);v.appendChild(search);
   const filters=h('div','card-filters');filters.style.marginBottom='16px';
@@ -1382,7 +1391,7 @@ function buildCiteList(items){const list=$('citation-list');if(!list)return;list
   if(!items.length){list.appendChild(h('p','muted','No citations loaded.'));return;}
   items.forEach(c=>{const card=h('div','citation-card');
     card.addEventListener('click',()=>showCitationDetail(c.id));
-    card.appendChild(h('div','cc-id',c.id));card.appendChild(h('div','cc-title',c.title));
+    card.appendChild(h('div','cc-id'+(c.id&&c.id.startsWith('ESHRE-')?' eshre':''),c.id));card.appendChild(h('div','cc-title',c.title));
     card.appendChild(h('div','cc-meta',(c.category||'')+' | '+(c.year||'')+' '+(c.journal?'| '+c.journal:'')));
     list.appendChild(card);});}
 
@@ -1402,7 +1411,7 @@ function showCitationDetail(id){const c=CITATIONS.find(x=>x.id===id);if(!c){show
   const meta=h('div','small muted');meta.style.marginTop='4px';
   meta.textContent=(c.category||'')+' | '+(c.year||'')+' '+(c.journal?'| '+c.journal:'');modal.appendChild(meta);
   if(c.url){const link=document.createElement('a');link.href=c.url;link.target='_blank';link.rel='noopener';
-    link.className='small';link.textContent='View on ASRM website \u2197';
+    link.className='small';link.textContent=(c.id&&c.id.startsWith('ESHRE-')?'View on ESHRE website':c.url&&c.url.includes('doi.org')?'View paper (DOI)':'View on ASRM website')+' \u2197';
     const ld=h('div','');ld.style.marginTop='8px';ld.appendChild(link);modal.appendChild(ld);}
   /* extractFile removed from public display — internal tooling only */
   if(c.summary){const sum=h('div','');sum.style.cssText='font-size:0.875rem;line-height:1.65;margin:16px 0;padding:16px 0;border-top:1px solid var(--border-subtle)';
@@ -2055,7 +2064,7 @@ function renderGuide(el){
     {title:'Tutor Mode \u2014 The Tutorial Hall',desc:'50 interactive tutorials with progressive disclosure (Basic \u2192 Intermediate \u2192 Advanced). Five step types: Teach (expert content), Checkpoint (question before reveal), Scenario (branching with optimal/suboptimal feedback), Reveal (comparison tables), and Summary (key takeaways with linked test cards).',route:'#/tutor'},
     {title:'Key Numbers',desc:'313 searchable clinical cutoffs and thresholds with source citations. Every number you\u2019ll need for the boards in one searchable table.',route:'#/reference'},
     {title:'Glossary',desc:'86 ASRM-sourced definitions filterable by first letter. Quick-reference terminology lookup.',route:'#/glossary'},
-    {title:'Citations',desc:CITATIONS.length+' cited source documents with summaries, year, and category. Plus '+SEMINAL_CITATIONS.length+' seminal papers with PubMed links.',route:'#/citations'},
+    {title:'Citations',desc:CITATIONS.length+' ASRM + ESHRE guideline documents with summaries, year, and category. Plus '+SEMINAL_CITATIONS.length+' seminal papers with PubMed links.',route:'#/citations'},
     {title:'Progress',desc:'Track your mastery across all 15 domains. See total cards studied, mastery percentage, study streak, and per-domain breakdowns.',route:'#/progress'}
   ];
   steps.forEach(function(s,i){

@@ -57,7 +57,7 @@ function loadGlob(pattern) {
     .filter(Boolean);
 }
 
-const APP_VERSION = 'v0.81-beta';
+const APP_VERSION = 'v0.96-beta';
 
 // Derive output filename from version: "v0.81-beta" → "StimREIboards_v0_81.html"
 const versionSlug = APP_VERSION.replace(/^v/, '').replace(/-.*$/, '').replace(/\./g, '_');

@@ -310,6 +310,62 @@
 | Folic acid preconception | >=400 mcg daily | PCD-029 |
 | Fertile window | 6-day interval ending on ovulation | PCD-029 |
 
+#### ESHRE Guideline Highlights -- Unexplained Infertility
+
+**Relevant ESHRE Documents:**
+| ID | Title | Year |
+|----|-------|------|
+| ESHRE-GL-009 | Unexplained Infertility | 2023 |
+
+**Key Board Points from ESHRE (GL-009):**
+
+**Definition and Prevalence:**
+- UI = failure to conceive after **>=12 months** of regular unprotected intercourse with normal standard fertility investigations (SA, ovulation assessment, tubal patency)
+- Affects **22-28%** of infertile couples
+- Spontaneous conception rate (untreated): **2-4%** per cycle; approximately **50%** within 3 years for good-prognosis couples
+
+**The Hunault Prognostic Model (ESHRE-endorsed, board gold):**
+- Incorporates: female age, duration of infertility, primary vs. secondary, referral status, sperm motility
+- If 1-year predicted probability of spontaneous conception **>30%**: expectant management is appropriate
+- This is more conservative than ASRM's approach, which tends toward earlier treatment initiation
+
+**Treatment Algorithm (ESHRE 2023):**
+1. **Good prognosis** (age <35-37, duration <3 years, Hunault score >30%): Expectant management 6-12 months
+2. **Intermediate prognosis**: IUI + OS (gonadotropins preferred) x 3-6 cycles
+3. **Poor prognosis** (age >=38, duration >3 years, or failed IUI): IVF/ICSI
+4. **Age >=40**: Consider direct IVF without obligatory IUI trial
+
+**ICSI for Unexplained Infertility -- NOT Recommended (Strong, Low quality):**
+- Large RCT (Dang et al. 2021, n=1,064): IVF vs. ICSI comparable LBR (RR 1.11, 95% CI 0.93-1.32)
+- ICSI adds **8.3%** higher cost per treatment without benefit
+- ICSI is appropriate ONLY when concurrent male factor or PGT requirement exists
+
+**Number of IUI Cycles Before IVF:**
+- **3-6 IUI (+/- OS) cycles** recommended before proceeding to IVF
+- Cumulative LBR plateaus after approximately 6 cycles
+- No mandatory waiting period for age >=38-40 -- direct IVF may be appropriate
+
+**Investigations NOT Recommended for UI:**
+- Sperm DNA fragmentation testing
+- Endometrial receptivity assays (ERA)
+- Peripheral or uterine NK cell testing
+- Cytokine profiling (Th1/Th2), HLA compatibility testing
+- Microbiome profiling, oxidative stress markers
+- Routine diagnostic laparoscopy
+
+**OS Alone (Without IUI):** NOT recommended as treatment for UI (Strong, Low quality)
+
+**ESHRE vs ASRM Comparison -- Unexplained Infertility:**
+| Topic | ESHRE 2023 | ASRM Position |
+|-------|-----------|---------------|
+| Definition | >=12 months, standard workup negative | Same, but more emphasis on 6-month evaluation for age >=35 |
+| Expectant management | Strongly endorsed for good prognosis (Hunault >30%) | Less emphasis; more treatment-oriented |
+| Prognostic models | Hunault model formally endorsed | Less formal integration |
+| IUI cycles before IVF | 3-6 cycles | Often 3 cycles, then IVF |
+| ICSI for UI | NOT recommended (Strong) | Not routinely recommended |
+| SDF testing | NOT recommended | Not routinely recommended |
+| ERA | NOT recommended | Not recommended |
+
 ---
 
 ## Domain 2: Assisted Reproductive Technology (IVF, ICSI, PGT, Cryopreservation)
@@ -552,6 +608,207 @@
 | Low-oxygen culture (5%) blastocyst formation | 45.7% vs. 35.2% | PCD-056 |
 | Day 7 blastocyst implantation | OR 0.28-0.32 (reduced) | PCD-008 |
 
+#### ESHRE Guideline Highlights -- ART/IVF
+
+**Relevant ESHRE Documents:**
+| ID | Title | Year | Status |
+|----|-------|------|--------|
+| ESHRE-GL-001 | Ovarian Stimulation for IVF/ICSI — 2025 Update | 2025 | **Current** (121 recommendations) |
+| ESHRE-GL-002 | Ovarian Stimulation for IVF/ICSI | 2020 | Superseded by GL-001 |
+| ESHRE-GL-010 | Number of Embryos to Transfer | 2024 | Current |
+| ESHRE-GL-011 | Recurrent Implantation Failure | 2023 | Current |
+| ESHRE-GL-012 | Add-Ons in Reproductive Medicine | 2023 | Current |
+| ESHRE-GL-017 | Managing Chromosomal Mosaicism | 2022 | Current |
+
+**A. Ovarian Stimulation (ESHRE-GL-001, 2025 — 121 recommendations, expands from 84 in GL-002):**
+
+**Protocol Selection -- GnRH Antagonist Remains First-Line (Strong, High quality):**
+- GnRH antagonist protocol recommended over GnRH agonist for the GENERAL IVF/ICSI population (Strong, High — Liu et al. 2023: RR 0.95 for LBR, RR 0.84 for OHSS)
+- **Fixed antagonist protocol probably recommended over flexible** (Conditional, Moderate — Venetis et al. 2023 NMA: RR 0.76 ongoing PR with flexible). Board trap: fixed start day 5-6, NOT waiting for 12-14mm follicle.
+- If GnRH agonist used: long protocol still preferred over short/ultrashort (Strong, Moderate — Siristatidis 2025 Cochrane)
+- **Progestin protocol now probably equally recommended** to GnRH analogues for freeze-all cycles (Conditional — reversed from 2020's "probably not recommended"; Chen 2024 RCT: CLBR 54.6% vs 48.5% NS)
+
+**Response-Stratified Gonadotropin Dosing (2025 update):**
+| Predicted Response | Starting Dose | Protocol | Key Change from 2020 |
+|---|---|---|---|
+| High responder | **100 to <150 IU** | Antagonist | NEW explicit dose range (was just "low dose") |
+| Normal responder | 150-225 IU | Antagonist (fixed start) | No change |
+| Low responder | 150-300 IU (max 300) | Antagonist or agonist | No change; >300 IU still NOT recommended (Strong) |
+
+- **COCP pre-treatment is NOT recommended** (Strong) + NEW **5-day washout GPP** if COCP used for scheduling
+- **Follitropin delta = follitropin alpha/beta** (Strong, NEW — 3 RCTs, 2682 women)
+- Recombinant FSH and hMG remain equally recommended (Strong, High)
+
+**Adjuvant Therapies -- Systematically Rejected (2025 reinforced):**
+| Agent | Population | ESHRE 2025 | Change from 2020 |
+|-------|-----------|------------|------------------|
+| Metformin | PCOS + antagonist | **Downgraded to Conditional** | Was Strong NOT; one positive RCT (Hussein 2021: 38.1% vs 27.5% LBR) |
+| Growth hormone | Normal responders | **NOT recommended (Strong, NEW)** | Mourad 2025 RCT: 32% vs 33% LBR |
+| Growth hormone | Low responders | Probably NOT recommended (Conditional) | Unchanged; umbrella review OR 1.80 but underpowered |
+| Growth hormone | PCOS | **NOT recommended (Strong, NEW)** | Gong 2020: no benefit |
+| **Myo-inositol** | **PCOS** | **Probably NOT recommended (NEW)** | Showell 2018 Cochrane: no LBR benefit |
+| **Myo-inositol** | **Non-PCOS** | **NOT recommended (Strong, NEW)** | Lisi 2012: fewer MII oocytes |
+| **Myo-inositol** | **Low responders** | **NOT recommended (Strong, NEW)** | Two negative RCTs |
+| Testosterone | Low responders | Probably NOT recommended (Conditional) | Unchanged |
+| DHEA | Low responders | Probably NOT recommended (Conditional) | Unchanged |
+| Aspirin | General IVF | NOT recommended (Strong) | Unchanged |
+
+**Triggering (2025 updates):**
+- Recombinant hCG and urinary hCG equally effective (Strong, Moderate)
+- **5,000 IU** hCG probably recommended over 10,000 IU in agonist protocols (Conditional)
+- **Dual trigger (agonist + hCG) probably NOT recommended** for normal responders (Conditional, unchanged)
+- **Trigger-day progesterone >0.8 ng/mL** probably recommends measurement for fresh ET (Conditional, NEW): OR 0.72 for LBR at 0.8-1.1 ng/mL, OR 0.62 at 1.5-1.75 ng/mL (Venetis 2013 MA, 55,199 cycles). Board pearl: effect is endometrial, NOT oocyte quality — freeze-all resolves it.
+
+**Luteal Phase Support:**
+- Progesterone recommended (Strong); dydrogesterone probably recommended (Conditional)
+- Addition of oestradiol: probably NOT recommended (Conditional)
+- **hCG 1500 IU NOT recommended** as luteal support in hCG-triggered cycles (Strong, upgraded from 2020)
+
+**DuoStim (2025 upgrade):**
+- **DuoStim can be used for oocyte/embryo accumulation** in freeze-all settings (Strong — upgraded from research-only/GPP in 2020)
+- BISTIM trial (Massin 2023): DuoStim vs 2 conventional cycles — no superiority but confirmed feasibility
+- Cancellation rate for luteal stimulation: ~39% (Boudry 2024)
+- NOT for routine clinical use outside accumulation strategy
+
+**ESHRE 2025 vs ASRM — Key Differences:**
+| Topic | ESHRE 2025 (GL-001) | ASRM Position |
+|-------|---------------------|---------------|
+| Fixed vs flexible antagonist | Fixed probably recommended (Conditional) | Not specifically addressed |
+| Progestin protocol | Probably equally recommended for freeze-all | Not specifically addressed |
+| Myo-inositol | NOT recommended (3 recs, Strong) | Not specifically addressed |
+| Follitropin delta | Equal to alpha/beta (Strong) | Not specifically addressed |
+| Trigger-day progesterone | Probably recommend measuring (NEW) | Elevation associated with poorer outcomes |
+| DuoStim | Strong rec for accumulation | Addressed mainly in oncofertility |
+| OHSS follicle threshold | >=19 follicles >=11mm | >=17-19 follicles >=10-11mm |
+| Dopamine agonists for OHSS | Recommended for hCG-triggered cycles (Strong, NEW) | Cabergoline reduces OHSS (RR 0.38) |
+
+**Key Board Fact:** Only **8 of 61 (13.1%)** evidence-based recommendations supported by moderate-quality evidence; **NONE** based on high-quality interventional evidence. The OS field operates almost entirely on low or very low quality data.
+
+**B. Embryo Transfer Numbers (ESHRE-GL-010, 2024 -- eSET Is Universal Standard):**
+
+**Central Recommendation: eSET should be the standard procedure whenever more than one embryo is available. No clinical or embryological factor justifies DET instead of eSET.**
+
+**Absolute Indications for eSET (DET NEVER appropriate):**
+- Donor oocyte cycles (Strong, Moderate quality)
+- Donated embryo transfers (Strong, Very Low quality)
+- Gestational carrier pregnancies (Strong, Very Low quality)
+
+**Factors That Do NOT Justify DET:**
+| Factor | ESHRE Recommendation |
+|--------|---------------------|
+| Female age (any, including >=38) | eSET regardless (Strong) |
+| Previous ART failures | eSET (Strong) |
+| Duration of infertility | eSET (Strong) |
+| Low ovarian response | eSET (GPP) |
+| Endometrial characteristics | eSET (Strong) |
+| Blastocyst quality (fresh or vitrified) | eSET (Strong) |
+| Time-lapse morphokinetics | eSET (Strong) |
+| PGT-A results | eSET (Strong) |
+
+- CLBR with eSET is NOT inferior to DET when all embryos used across fresh + frozen cycles
+- Transfer of >2 embryos: NOT recommended in any patient (Strong)
+- Ectopic pregnancy risk increases up to **20-fold** with number of embryos transferred
+- Transfer for intent to reduce: NOT recommended (Strong)
+
+**ESHRE vs ASRM on Embryo Transfer Limits:**
+| Topic | ESHRE 2024 | ASRM-PCD-049 |
+|-------|-----------|-------------|
+| Age >=38 | eSET still recommended | DET allowed (up to 2 blastocyst for 38-40) |
+| Age >40 | eSET recommended | Up to 3 cleavage/2 blastocyst |
+| Donor oocytes | eSET mandatory | eSET strongly recommended |
+| >2 embryos | Never (Strong) | Limited circumstances (age >42, non-euploid) |
+
+**C. ART Add-Ons Traffic Light Summary (ESHRE-GL-012 -- Know Cold for Boards):**
+
+**GREEN (Recommended):**
+| Add-on | Population | Key Statistic |
+|--------|-----------|---------------|
+| Hyaluronic acid (HA) in transfer media | All IVF | RR 1.21 (1.1-1.70); NNT=14; 10 RCTs, n=4,066 |
+| AOA with calcium ionophore | Complete fertilization failure, <30% fertilization, globozoospermia | OR 2.65 (1.53-4.60); 14 studies |
+| PDE inhibitors (PTX/theophylline) | Total asthenozoospermia from non-axonemal defects | PTX: 73.3% vs. 60% CPR (p=0.04) |
+
+**YELLOW (Can Be Considered):**
+| Add-on | Population |
+|--------|-----------|
+| Microfluidics for sperm selection | Male factor ICSI (1 RCT: 59.4% vs. 35.9% LBR, n=128) |
+| Screening hysteroscopy | RIF patients only |
+
+**RED (NOT Recommended):**
+| Add-on | Key Statistic |
+|--------|---------------|
+| PGT-A routine use | Yan 2021: 77.2% vs. 81.8% conventional (noninferior) |
+| Endometrial scratching | OR 1.12 (0.98-1.28); 37 RCTs, n=8,786 |
+| Assisted hatching | OR 1.09 (0.92-1.29); 14 RCTs, n=2,849 |
+| Time-lapse imaging (for LBR) | OR 0.91 (0.67-1.23); 3 RCTs, n=826 |
+| ICSI for non-male factor | RR 1.11 (0.93-1.32); Dang 2021, n=1,064 |
+| GM-CSF culture media | OR 1.19 (0.93-1.52); 2 RCTs, n=1,432 |
+| Immunomodulation (IVIG, Intralipid, PBMCs, anti-TNF) | Lack evidence; serious safety concerns |
+| Endometrial receptivity tests (ERA) | Largest RCT (n=767): no LBR improvement |
+| NK cell testing | No standardized reference ranges |
+| Glucocorticoids | OR 1.08 (n=310); no benefit |
+| Antioxidants | Very low quality, inconsistent |
+| PRP (intrauterine or intraovarian) | No RCTs for intraovarian |
+| Growth factor culture media (GM-CSF) | May cause aberrant NANOG expression |
+| Elective freeze-all (routine) | cLBR not superior; HDP risk increased (OR 2.15) |
+
+**Freeze-All Safety Data (Board Trap):**
+- cLBR: **57-63%** freeze-all vs. **58%** fresh ET (no superiority for routine use)
+- HDP risk: OR **2.15** (95% CI 1.42-3.25)
+- LGA risk: OR **1.96** (95% CI 1.51-2.55)
+- Higher mean birthweight: **+127g**
+- Freeze-all is appropriate for OHSS prevention, endometrial pathology, PGT -- NOT for routine use
+
+**D. Recurrent Implantation Failure (ESHRE-GL-011 -- First Dedicated RIF Definition):**
+
+**Individualized RIF Definition Based on Cumulative 60% Implantation Probability:**
+| Embryo Status | Age <35 | Age 35-39 | Age >=40 |
+|--------------|---------|-----------|---------|
+| Unknown euploidy | After 3 ETs | After 4 ETs | After 6 ETs |
+| Euploid (PGT-A) | After 2 ETs | After 2 ETs | After 2 ETs |
+
+- Mathematical basis: 1 - (1-PR)^n > 60% triggers RIF investigation
+- Example: 36-year-old, PR per ET ~25.9% -- after 4 ETs cumulative 69.9%, intervene for RIF
+
+**RIF Investigations -- Traffic Light:**
+- **GREEN**: Re-assess lifestyle factors, endometrial thickness, APA/APS panel
+- **ORANGE**: Karyotyping (both partners), 3D US/hysteroscopy, chronic endometritis (CE), thyroid, progesterone levels, vitamin D
+- **RED**: Microbiome profiling, NK cell testing (peripheral or uterine), cytokine levels, HLA-C compatibility, mtDNA content, sperm DNA fragmentation
+
+**Chronic Endometritis -- Important "Orange" Finding:**
+- Cured CE vs. persistent CE: OR **5.33** for LBR/OPR
+- Diagnose via CD138+ immunostaining, treat with doxycycline, confirm cure, then proceed with ET
+
+**RIF Interventions -- NOT Recommended:**
+- Endometrial scratching (OR 1.12, 95% CI 0.98-1.28; 37 RCTs, n=8,786)
+- IVIG, Intralipid, PRP, intrauterine hCG, G-CSF, autologous PBMC infusion, LMWH
+- Assisted hatching: no LBR benefit
+- GnRH agonist + aromatase inhibitor pre-treatment
+
+**E. Mosaicism Management (ESHRE-GL-017):**
+
+**Mosaic Embryo Transfer Outcomes (Viotti et al. 2021, n=1,000):**
+| Outcome | Mosaic Embryo | Euploid Embryo |
+|---------|---------------|----------------|
+| LBR | **37.0%** | **52.3%** |
+| Miscarriage | **20.4%** | **8.6%** |
+
+**Mosaicism Cut-Off Definitions:**
+| Classification | Abnormal Cell % | Clinical Implication |
+|----------------|----------------|---------------------|
+| Euploid | <=20% | Technical noise threshold |
+| Low-range mosaic | 20-50% | Transfer acceptable; LBR similar to euploid in non-selection studies |
+| High-range mosaic | >50% | Insufficient data for transfer recommendations |
+| Aneuploid | >=80% | Not recommended for transfer |
+
+**Critical Board Points on Mosaicism:**
+- It is **NOT acceptable** to discard low-range mosaic embryos (ESHRE explicit position)
+- Re-biopsy of mosaic embryos is **NOT recommended** (concordance only 42.6%)
+- A new stimulation cycle is **NOT recommended** when low-range mosaics are available
+- Low-range mosaicism in a clinical TE biopsy does **NOT** represent an indication for invasive prenatal diagnosis
+- A purely euploid TE biopsy result does **NOT** prevent mosaicism in the pregnancy
+- **TE-ICM concordance**: 0/148 low-grade mosaics confirmed in ICM (Capalbo et al. 2021)
+- Report terminology should use "putative mosaic" or "suggestive of mosaicism" -- avoid exact percentages
+
 ---
 
 ## Domain 3: Polycystic Ovary Syndrome (PCOS)
@@ -792,6 +1049,77 @@ Ovarian/adrenal tumors, CAH (17-OHP screening), Cushing syndrome, severe insulin
 | Antepartum hemorrhage OR | 1.76 | PCD-070 |
 | Endometriosis-related ovarian cancer risk | SRR 1.93 | PCD-007 |
 
+#### ESHRE Guideline Highlights -- Endometriosis
+
+**Relevant ESHRE Documents:**
+| ID | Title | Year |
+|----|-------|------|
+| ESHRE-GL-003 | Endometriosis | 2022 (3rd edition) |
+
+**Key Board Points from ESHRE (GL-003, 109 Recommendations):**
+
+**Diagnostic Paradigm Shift -- Laparoscopy Demotion (Board Trap):**
+- Diagnostic laparoscopy is **NO LONGER the initial gold standard**
+- Tiered approach: (1) clinical suspicion, (2) clinical exam + imaging (TVUS or MRI), (3) empirical medical treatment (CHC or progestogens), (4) laparoscopy ONLY if empirical treatment fails
+- **Negative histology does NOT rule out endometriosis** (Strong, Low quality)
+- **CA-125 is NOT recommended** for diagnosis or monitoring (Strong, Low quality)
+- **Biomarkers NOT recommended** for diagnosis (Strong, Low quality)
+
+**Pain Management Hierarchy:**
+| Line | Treatment | Evidence |
+|------|-----------|----------|
+| First-line | NSAIDs (weak evidence) + CHC or progestogens (Strong) | LNG-IUS 52mg recommended (Strong, Moderate) |
+| Second-line | GnRH agonists with mandatory add-back therapy (Strong) | GnRH antagonists (elagolix, linzagolix, relugolix) -- NEW 2022 (Weak, Moderate) |
+| Second/third-line | Aromatase inhibitors (refractory pain only) | MUST combine with OCP/progestogen/GnRH agonist in premenopausal women (Strong) |
+
+**Infertility -- Key ESHRE Positions:**
+1. **Hormonal suppression does NOT improve fertility** (Strong, Low quality). Do NOT prescribe ovarian suppression to enhance pregnancy.
+2. **Postoperative hormonal suppression** does NOT enhance pregnancy rates (Strong, Moderate quality)
+3. **Endometrioma surgery before ART: NOT routinely recommended** (Strong, Moderate quality). Likely negative impact on ovarian reserve with no demonstrated LBR benefit. **This is a KEY ESHRE vs ASRM divergence.**
+4. **GnRH agonist ultralong pre-treatment before ART: NOT recommended** (Strong, Very Low quality). Major change from 2013 guideline.
+5. **Endometriosis Fertility Index (EFI):** formally endorsed to guide post-surgical decisions (natural conception vs. ART)
+6. **Pregnancy is NOT treatment**: do NOT advise patients to become pregnant to treat endometriosis (Strong, Very Low quality)
+
+**Endometrioma Surgery:**
+- Cystectomy preferred over drainage/electrocoagulation (Strong, Low quality)
+- CO2 laser vaporization acceptable alternative (Weak, Very Low quality)
+- Caution to minimize ovarian damage is paramount (Strong, Very Low quality)
+- **Postoperative recurrence prevention**: LNG-IUS (52mg) or combined OCP for **>=18-24 months** (Strong, Moderate quality)
+
+**Cancer Risk (ESHRE Board Numbers):**
+| Cancer | General Population | Endometriosis |
+|--------|-------------------|---------------|
+| Ovarian | 1.3/100 | **2.5/100** |
+| Breast | 12.8/100 | 13.3/100 |
+| Thyroid | 1.3/100 | 1.8/100 |
+| Colorectal | Same risk | Same risk |
+| Cervical | -- | Lower risk |
+
+- Absolute increases are small; do NOT perform cancer screening beyond standard guidelines
+- Hormonal contraceptives do NOT increase malignancy risk in endometriosis (Strong, Very Low quality)
+
+**NOT Recommended for Improving Natural Conception in Endometriosis:**
+- Pentoxifylline (Strong)
+- Letrozole (outside ovulation induction context) (Strong)
+- Anti-inflammatory drugs alone for fertility (Strong)
+- GnRH agonist pre-ART ultralong protocol (Strong)
+
+**Special Populations:**
+- **Adolescents**: CHC/progestogens first-line; GnRH agonists with add-back up to 1 year (second-line)
+- **Menopause**: Combined estrogen-progestogen HRT recommended; estrogen-only AVOIDED due to malignant transformation risk (Strong, Moderate quality)
+- **Asymptomatic incidental finding**: do NOT routinely excise/ablate, do NOT prescribe medication (Strong, Very Low quality)
+
+**ESHRE vs ASRM Key Divergences -- Endometriosis:**
+| Topic | ESHRE 2022 | ASRM Position |
+|-------|-----------|---------------|
+| Endometrioma surgery before ART | NOT recommended (Strong) | Historically 4cm threshold (now caveated) |
+| GnRH agonist pre-ART (ultralong) | NOT recommended (Strong) | Historically proposed, uncertain benefit |
+| Diagnostic laparoscopy | Second-line after imaging + empirical Rx | More traditional reliance on surgical diagnosis |
+| GnRH antagonists for pain | Second-line option (Weak) | Limited specific guidance |
+| Pentoxifylline/letrozole for natural conception | NOT recommended (Strong) | Not specifically addressed |
+| EFI | Formally endorsed for post-surgical decisions | Referenced but less formally integrated |
+| Excision vs. ablation | Excision preferred (Weak) | Excision preferred |
+
 ---
 
 ## Domain 5: Diminished Ovarian Reserve & Ovarian Aging
@@ -973,6 +1301,58 @@ The anchor for the entire system: Final Menstrual Period (FMP) = Stage 0
 | Earliest detectable change (STRAW) | Stage -3b: low AMH/AFC, normal FSH | PCD-072 |
 | Smoking: AMH reduction | 44% lower | PCD-015 |
 | Smoking: earlier menopause | 1-4 years | PCD-015 |
+
+#### ESHRE Guideline Highlights -- Poor Responders and Ovarian Stimulation
+
+**Relevant ESHRE Documents:**
+| ID | Title | Year | Status |
+|----|-------|------|--------|
+| ESHRE-GL-001 | Ovarian Stimulation for IVF/ICSI — 2025 Update (Poor Responder Recs) | 2025 | **Current** |
+
+**Key Board Points from ESHRE 2025 (GL-001, Poor Responder Sections):**
+
+**Protocol Selection for Poor Responders:**
+- GnRH antagonists and GnRH agonists are **equally recommended** (Conditional, Moderate quality) -- unlike normal/high responders where antagonist is first-line
+- **Gonadotropin dose >300 IU is NOT recommended** for predicted poor responders (Strong, Very Low quality). Board trap: higher doses do NOT improve outcomes.
+- Starting dose: **150-300 IU** (upper end of range, but do NOT exceed 300 IU)
+- Clomiphene citrate CAN be combined with gonadotropins for poor responders (Strong, equally recommended)
+
+**Adjuvant Therapies for Poor Responders -- Systematically Rejected:**
+| Agent | ESHRE Recommendation | Evidence Quality |
+|-------|---------------------|-----------------|
+| Growth hormone | Probably NOT recommended | Conditional, Moderate |
+| Testosterone pretreatment | Probably NOT recommended | Conditional, High (Nagels Cochrane 2015) |
+| DHEA | Probably NOT recommended | Conditional, High |
+| Aspirin | NOT recommended | Strong, High (Siristatidis Cochrane 2016) |
+| Sildenafil | NOT recommended | Strong, Very Low |
+
+**Double Stimulation (DuoStim) — ESHRE 2025 upgrade:**
+- **DuoStim can be used for oocyte/embryo accumulation** in freeze-all settings (Strong — upgraded from research-only in 2020)
+- BISTIM trial (Massin 2023): no superiority over 2 conventional cycles but confirmed feasibility
+- Can be considered for **urgent fertility preservation** (Weak, Low quality)
+- Cancellation rate for luteal stimulation: ~39% (Boudry 2024)
+
+**Random-Start Stimulation:**
+- Probably NOT recommended for general IVF population (Conditional, Very Low quality)
+- Acceptable for **urgent oncofertility** cases
+- NEW (2025): explicit warning about OHSS risk from concurrent spontaneous conception during random-start
+
+**A Poor Response to OS Alone is NOT a Reason to Cancel a Cycle** (Strong, Very Low quality)
+
+**Modified Natural Cycle (ESHRE 2025):**
+- Probably NOT routinely recommended over conventional stimulation for low responders (Conditional)
+- In women with **very low ovarian reserve**, clinicians could choose modified natural cycle (GPP)
+
+**ESHRE 2025 vs ASRM -- Poor Responders:**
+| Topic | ESHRE 2025 (GL-001) | ASRM Position |
+|-------|---------------------|---------------|
+| Max dose >300 IU | NOT recommended (Strong, carried forward) | No specific ceiling stated |
+| GH for poor responders | Probably NOT recommended (Conditional) | Insufficient evidence |
+| GH for normal responders | **NOT recommended (Strong, NEW)** — Mourad 2025: 32% vs 33% | Not addressed |
+| Testosterone | Probably NOT recommended (Conditional) | Insufficient evidence |
+| DuoStim | **Strong rec for accumulation** (upgraded from research-only) | No formal position |
+| Modified natural cycle | GPP for very low reserve (NEW) | Not addressed |
+| Cancel for poor response alone | NOT a reason to cancel | Not specifically addressed |
 
 ---
 
@@ -1202,6 +1582,90 @@ The anchor for the entire system: Final Menstrual Period (FMP) = Stage 0
 | Bromocriptine LBR (hyperprolactinemia) | 85.7% | vs. 52.4% untreated |
 | PGT-A time to pregnancy (RPL) | 6.5 months | vs. 3.0 months expectant |
 
+#### ESHRE Guideline Highlights -- Recurrent Pregnancy Loss
+
+**Relevant ESHRE Documents:**
+| ID | Title | Year |
+|----|-------|------|
+| ESHRE-GL-004 | Recurrent Pregnancy Loss (2023 Update) | 2023 |
+
+**Key Board Points from ESHRE (GL-004, 65 Recommendations):**
+
+**Definition Difference (Board High-Yield):**
+- ESHRE: RPL = **>=2 pregnancy losses before 24 weeks** (regardless of consecutiveness, including biochemical)
+- ASRM: traditionally >=3 consecutive (moving toward >=2)
+
+**Miscarriage Risk by Number of Prior Losses:**
+| Prior Losses | Recurrence Risk |
+|-------------|-----------------|
+| 0 | ~10-12% |
+| 1 | **14%** |
+| 2 | **26%** |
+| 3 | **28%** |
+| >=4 | ~30-40% |
+
+**Miscarriage Risk by Maternal Age:**
+| Age | Miscarriage Rate |
+|-----|-----------------|
+| 20-29 | **12%** |
+| 30-34 | **15%** |
+| 35-39 | **25%** |
+| 40-44 | **51%** |
+| >=45 | ~75-93% |
+
+**Workup -- Recommended:**
+- Parental karyotype (conditional); POC karyotype (conditional, by array CGH -- NOT conventional karyotype which has high culture failure)
+- Uterine cavity: TVUS (3D preferred) first-line, hysteroscopy if abnormal
+- APS panel: lupus anticoagulant + anticardiolipin IgG/IgM + anti-beta2-glycoprotein I IgG/IgM (must be positive on two occasions **>=12 weeks apart** per Sydney criteria)
+- Thyroid function; HbA1c if risk factors
+
+**Workup -- NOT Recommended:**
+- **Routine inherited thrombophilia screen** (Factor V Leiden, prothrombin G20210A, protein C/S, antithrombin III) -- Strong, Low quality
+- NK cell testing (peripheral or uterine)
+- Sperm DNA fragmentation testing
+- HLA testing, cytokine profiling
+- Endometrial receptivity testing, progesterone levels
+
+**Treatment Summary:**
+| Condition | Treatment | Evidence |
+|-----------|-----------|----------|
+| APS-positive RPL | Aspirin 75-100mg + prophylactic LMWH | Strong, Moderate |
+| Unexplained RPL | Vaginal progesterone **400mg BID** from positive test to 16 weeks | Strong, Moderate (PRISM) |
+| Overt hypothyroidism | Levothyroxine | Strong, Moderate |
+| Subclinical hypothyroidism | Levothyroxine may be considered | Conditional, Low |
+| Uterine septum | Hysteroscopic resection (shared decision) | Conditional (TRUST trial: no LBR benefit) |
+
+**PRISM Trial (Landmark Reference):**
+- n=4,153; vaginal micronized progesterone 400mg BID vs. placebo, positive test to 16 weeks
+- Overall: LBR 75% vs. 72% -- NOT significant
+- **Pre-specified subgroup (>=3 prior losses): LBR 72% vs. 57%** (adjusted RR 1.28, 95% CI 1.08-1.51) -- significant
+- This is the basis for ESHRE recommending progesterone in RPL
+
+**NOT Recommended for RPL:**
+- LMWH for unexplained RPL (Strong, Moderate -- ALIFE2, SPIN, HABENOX trials: no benefit)
+- IVIG (Strong, Very Low quality)
+- Intralipid (Conditional, Very Low quality)
+- NK cell testing (Strong, Very Low quality)
+- Prednisolone/steroids (Conditional, Low quality)
+- Metformin for miscarriage prevention in PCOS-RPL (Strong, Low quality)
+- PGT-A for RM without genetic cause: NOT recommended
+
+**Thrombophilia -- ESHRE vs ASRM Critical Divergence:**
+| Topic | ESHRE 2023 | ASRM Position |
+|-------|-----------|---------------|
+| Inherited thrombophilia testing | NOT recommended routinely (Strong) | More permissive of FVL/prothrombin testing |
+| LMWH for inherited thrombophilia + RPL | NOT recommended (ALIFE2, SPIN) | Not recommended |
+| APS testing | Recommended (same as ASRM) | Recommended |
+
+**ESHRE vs ASRM -- RPL Key Divergences:**
+| Topic | ESHRE 2023 | ASRM Position |
+|-------|-----------|---------------|
+| RPL definition | >=2 losses (any type) | Traditionally >=3 consecutive (evolving) |
+| TSH threshold | Upper limit of normal (~4.0-4.12) | Updated to 4.12 per 2024 PCD-014 |
+| Progesterone for unexplained RPL | Vaginal P4 400mg BID (PRISM) -- recommended | More cautious adoption |
+| Septum resection | Conditional (TRUST trial: no LBR benefit) | Shared-decision per 2024 guideline |
+| Luteal phase deficiency | Abandoned as diagnostic entity for RPL | Not proven as independent entity (PCD-035) |
+
 ---
 
 # DOMAIN 8: REPRODUCTIVE GENETICS & PGT
@@ -1337,6 +1801,101 @@ The anchor for the entire system: Final Menstrual Period (FMP) = Stage 0
 | Imprinted chromosomes | 6, 7, 11, 14, 15, 20 | UPD concern with MET |
 | eSET euploid multiple rate | 0% | vs. 65% DET euploid |
 | Sex ratio with PGT sex selection | 164 | vs. normal 105 |
+
+#### ESHRE Guideline Highlights -- Reproductive Genetics & PGT
+
+**Relevant ESHRE Documents:**
+| ID | Title | Year |
+|----|-------|------|
+| ESHRE-GL-013 | PGT Consortium -- Organisation of PGT | 2020 |
+| ESHRE-GL-014 | PGT Consortium -- Polar Body and Embryo Biopsy | 2020 |
+| ESHRE-GL-015 | PGT Consortium -- Detection of Monogenic Disorders | 2020 |
+| ESHRE-GL-016 | PGT Consortium -- Structural and Numerical Aberrations | 2020 |
+| ESHRE-GL-017 | Managing Chromosomal Mosaicism | 2022 |
+
+**Key Board Points from ESHRE PGT Consortium (GL-013 through GL-017):**
+
+**A. Organisation and Quality Standards (GL-013):**
+- Overall PGT misdiagnosis rates: **1-3%** -- must be disclosed in informed consent
+- Prenatal diagnosis should be offered to ALL women pregnant after PGT (including amniocentesis, CVS, or NIPT)
+- **Exclusion testing** preferred over direct testing with non-disclosure for late-onset disorders (e.g., Huntington disease)
+- **7 critical labelling/witnessing steps** in biopsy-to-transfer workflow
+- ISO 15189 accreditation recommended; EQA participation (GenQA) recommended
+- Selection of embryos based on sex for social reasons is **NOT acceptable** (ESHRE explicit position; ASRM Ethics: "not recommended" but acknowledged)
+
+**HLA Typing Success Probabilities (Board Gold):**
+| Scenario | Probability of Transferable Embryo |
+|----------|-----------------------------------|
+| HLA typing only | **25%** (1 in 4) |
+| HLA + excluding autosomal recessive or X-linked recessive | **18.8%** (3 in 16) |
+| HLA + excluding autosomal dominant | **12.5%** (1 in 8) |
+
+**B. Biopsy Strategies (GL-014):**
+
+**Biopsy Stage Comparison:**
+| Feature | Polar Body | Cleavage (Day 3) | Trophectoderm (Day 5-7) |
+|---------|-----------|------------------|------------------------|
+| Cells removed | PB1 + PB2 | 1 blastomere | 5-10 TE cells |
+| DNA source | Maternal only (indirect) | Embryonic (single cell) | Embryonic (multi-cell) |
+| ADO rates | Higher | Higher | Lower |
+| Mosaicism | Not assessable | Not assessable (single cell) | Can be inferred (TE may not represent ICM) |
+| Impact on embryo | Non-invasive to embryo | Removes ~12.5% of 8-cell mass | Removes <5% of total mass |
+| Regulatory role | Permitted where embryo biopsy banned (Germany, Austria, Switzerland) | Widely permitted | Predominant method worldwide |
+
+- **ICSI is the recommended insemination method** for all PGT (avoids cumulus cell and sperm DNA contamination)
+- **1 blastomere** removal at Day 3 is standard; 2-blastomere biopsy significantly reduces blastocyst formation
+- TE biopsy: **5-10 cells** optimal; fewer increases amplification failure; more does not improve accuracy
+- **Day 7 biopsy**: acceptable but euploidy rates lower (**40.5%**)
+- Biopsy temperature: **37 degrees C**; drops to <35 degrees C can disrupt meiotic spindle
+- Biopsy success rate benchmark: **91.3%** diagnosis rate from 254,820 biopsies (ESHRE PGD Consortium)
+- Tubing rate benchmark: **95%** (DNA detected after amplification)
+
+**C. PGT-M Technical Standards (GL-015):**
+
+**Quality Thresholds for Targeted Amplification:**
+| Parameter | Target | Acceptable |
+|-----------|--------|-----------|
+| Amplification efficiency per locus | **>95%** | >90% (add more markers) |
+| ADO rate per locus | **<5%** | <10% (add more markers) |
+| Accuracy for known genotype samples | **>99%** | >99% |
+| Validation samples required | **50** single/few-cell samples | Per new test |
+
+- Minimum **2 informative STR markers** flanking the gene on each side
+- Markers within **1-2 Mb** flanking region typical
+- **Two independent observers** must analyze results; discrepancies adjudicated by third observer
+- **Mitochondrial DNA PGT**: heteroplasmy **<18%** has >95% likelihood of being unaffected; PGT not indicated for homoplasmy
+- mtDNA PGT: cleavage-stage biopsy recommended (blastomere loads representative at this stage)
+
+**D. Structural and Numerical Aberrations -- Platforms (GL-016):**
+
+**Platform Comparison:**
+| Feature | FISH | aCGH | NGS |
+|---------|------|------|-----|
+| Chromosomes analyzed | Limited to probes | All 24 | All 24 |
+| Resolution | Probe-dependent | 5-10 Mb | Lab-validated |
+| Mosaicism detection | Not possible (single cell) | Lower sensitivity | Better dynamic range |
+| UPD detection | No | No | No (without genotyping) |
+| Simultaneous PGT-M | No | No | Yes (unique advantage) |
+| Turnaround time | 4-48 hours | 24 hours | >=12 hours |
+
+- **FISH is NOT recommended for PGT-A** -- only a subset of chromosomes tested (Strong)
+- **Mosaicism detection lower limit**: **20-30%** for both aCGH and NGS
+- DNA concentration after WGA: minimum **20-50 ng/microlitre** for aCGH and NGS
+- NGS read alignment: **70-80%** expected; lower suggests contamination
+- **Chromosomes at risk for UPD** in rearrangement carriers: **6, 7, 11, 14, 15, 20**
+- **SNP arrays CAN distinguish** balanced carriers from normal diploid embryos (added value over aCGH/NGS)
+- Neither FISH, aCGH, nor NGS can distinguish normal karyotype from balanced translocation
+
+**ESHRE vs ASRM -- PGT Key Divergences:**
+| Topic | ESHRE Position | ASRM Position |
+|-------|---------------|---------------|
+| PGT-A for RM | NOT recommended without genetic cause | More nuanced; SART data shows age-dependent benefit |
+| Exclusion testing (Huntington) | Preferred over direct testing | Supported but less procedurally detailed |
+| HLA typing probabilities | Codified: 25%, 18.8%, 12.5% | Not codified with same specificity |
+| Sex selection | NOT acceptable | Ethics Committee: "not recommended" |
+| Accreditation framework | ISO 15189/GenQA | CAP/CLIA |
+| ADO quality threshold | <5% target, <10% acceptable | Not quantified in guidelines |
+| mtDNA PGT <18% threshold | Detailed protocol | Not addressed in equivalent detail |
 
 ---
 
@@ -1490,6 +2049,66 @@ The anchor for the entire system: Final Menstrual Period (FMP) = Stage 0
 | Oocytes needed <35 for ~70% LB | 15-20 | For counseling |
 | Oocytes needed 38-40 for ~70% LB | 25-30+ | For counseling |
 
+#### ESHRE Guideline Highlights -- Female Fertility Preservation
+
+**Relevant ESHRE Documents:**
+| ID | Title | Year |
+|----|-------|------|
+| ESHRE-GL-006 | Female Fertility Preservation | 2020 |
+
+**Key Board Points from ESHRE (GL-006, 78 Recommendations):**
+
+**OTC Age and Reserve Cutoffs (Board High-Yield):**
+- **OTC should NOT be offered**: AMH **<0.5 ng/mL** or AFC **<5** -- unfavorable risk/benefit (Weak)
+- **OTC efficacy questionable**: above **36 years** of age (current evidence suggests reduced efficacy)
+- **Slow-freezing is standard** for OTC; vitrification of tissue is research-only (Strong, Very Low quality)
+- OTT (autotransplantation) at orthotopic site recommended to restore fertility (Strong, Low quality)
+- Evaluate residual neoplastic cells before OTT (Strong, Very Low quality)
+- OTT NOT recommended when ovary is involved by malignancy (Strong, Very Low quality)
+
+**GnRH Agonist for Ovarian Protection -- The ONLY High-Quality Evidence in FP:**
+- **Premenopausal breast cancer**: Strong, HIGH quality recommendation (the ONLY high-quality recommendation in entire guideline)
+- Based on: POEMS trial, PROMISE-GIM6, pooled analyses
+- GnRH agonist should **NOT replace cryopreservation** (Strong, Moderate quality)
+- **Non-breast malignancies**: NOT routinely offered -- evidence for ovarian reserve/fertility benefit is uncertain (Strong, Very Low quality)
+- Autoimmune diseases (SLE + cyclophosphamide): may be considered (Weak, Low quality)
+
+**Stimulation Protocols for FP:**
+- GnRH antagonist preferred for urgent FP (safety, speed, GnRHa trigger available) (Strong, Very Low quality)
+- Random-start: acceptable for urgent cases (Weak, Moderate quality)
+- DuoStim: can be considered for urgent FP (Weak, Low quality)
+- Letrozole co-treatment: recommended for estrogen-sensitive diseases (breast cancer) (GPP)
+
+**IVM (In Vitro Maturation):**
+- Regarded as an innovative (not established) FP procedure (Strong, Very Low quality)
+- Requires specific expertise; only when oocyte cryo needed and stimulation not feasible
+- Ex vivo IVM after extraction: experimental (Weak, Very Low quality)
+
+**Pregnancy After Cancer:**
+| Factor | Recommendation | Evidence |
+|--------|---------------|----------|
+| Interval post-chemo | **>=1 year** before attempting pregnancy | Strong, Very Low |
+| Breast cancer + ER status | Pregnancy safe regardless of ER status | Strong, Moderate |
+| Breast cancer pregnancy risks | Higher preterm birth + low birthweight | Strong, Moderate |
+| Tamoxifen | Stop **>=3 months** before conception | GPP |
+| Thyroid cancer post-radioiodine | Safe; no increased birth defects | Strong, Low |
+| Radiation to uterus | Higher risk complications; high-risk care needed | Strong, Very Low |
+
+**Transgender Men:**
+- GnRH antagonist protocols feasible after testosterone cessation (Weak, Very Low quality)
+- OTC can be offered during gender reassignment surgery (GPP)
+- Consider letrozole to reduce estrogenic symptoms (GPP)
+
+**ESHRE vs ASRM -- Fertility Preservation Key Divergences:**
+| Topic | ESHRE 2020 | ASRM-PCD-001 (2026) |
+|-------|-----------|---------------------|
+| OTC candidacy cutoffs | AMH <0.5/AFC <5: probably not offer; >36yr questionable | No specific AMH/age cutoff |
+| OTC technique | Slow-freeze standard; vitrification research-only | Both established |
+| GnRH agonist evidence grade | Strong, HIGH quality (breast cancer only) | Recognizes as off-label; no formal grade |
+| Transgender FP | Explicit recommendations | Brief mention |
+| Social egg freezing | Covered (fully inform) | Covered (recommend) |
+| Insurance advocacy | Brief mention (European variability) | Strong advocacy for mandate |
+
 ---
 
 # DOMAIN 10: REPRODUCTIVE SURGERY & UTERINE ANOMALIES
@@ -1638,6 +2257,71 @@ The anchor for the entire system: Final Menstrual Period (FMP) = Stage 0
 | Uterus transplant mean GA | 35 weeks 1 day | Preterm but viable |
 | Uterus transplant recipient BMI max | <=30 | Exclusion criterion |
 | Uterus transplant recipient age max | 45 | Upper limit |
+
+#### ESHRE Guideline Highlights -- Mullerian Anomaly Classification
+
+**Relevant ESHRE Documents:**
+| ID | Title | Year |
+|----|-------|------|
+| ESHRE-GL-026 | ESHRE/ESGE Classification of Female Genital Tract Congenital Anomalies (CONUTA) | 2013 |
+
+**Key Board Points from ESHRE (GL-026 -- DELPHI Consensus, ~90 European Experts):**
+
+**ESHRE/ESGE Classification System (Replaces AFS 1988):**
+
+**Uterine Main Classes:**
+| Class | Name | Definition | Key Sub-classes |
+|-------|------|-----------|----------------|
+| U0 | Normal uterus | Fundal indentation NOT exceeding 50% of wall thickness | -- |
+| U1 | Dysmorphic uterus | Normal outer contour, abnormal cavity shape | U1a: T-shaped; U1b: Infantilis; U1c: Others |
+| U2 | Septate uterus | Normal outer contour + internal indentation **>50%** of wall thickness | U2a: Partial; U2b: Complete |
+| U3 | Bicorporeal uterus | External fundal indentation **>50%** of wall thickness | U3a: Partial; U3b: Complete; U3c: Bicorporeal septate |
+| U4 | Hemi-uterus | Unilateral development | U4a: With rudimentary cavity; U4b: Without |
+| U5 | Aplastic uterus | Absence of developed cavity | U5a: With rudimentary horn; U5b: Without (MRKH = U5b/V4) |
+| U6 | Unclassified | Rare or combined anomalies | -- |
+
+**Cervical Sub-Classes (Independent):** C0 (Normal) -- C1 (Septate) -- C2 (Double) -- C3 (Unilateral aplasia) -- C4 (Aplasia)
+
+**Vaginal Sub-Classes (Independent):** V0 (Normal) -- V1 (Longitudinal non-obstructing septum) -- V2 (Longitudinal obstructing septum) -- V3 (Transverse septum/imperforate hymen) -- V4 (Aplasia)
+
+**Critical Differentiating Criteria (Board Trap):**
+| Question | Answer |
+|----------|--------|
+| U0 (normal) vs. U2 (septate) | Septate requires indentation **>50%** of wall thickness AND normal outer contour |
+| U2 (septate) vs. U3 (bicorporeal) | Septate: NORMAL outer contour; Bicorporeal: ABNORMAL outer contour with external indentation >50% |
+| "Arcuate uterus" | **NO LONGER a separate class** in ESHRE/ESGE -- classified as U0 (normal) or U1c (dysmorphic) |
+| U3 (bicorporeal) vs. AFS "bicornuate" + "didelphys" | ESHRE U3 combines both -- same embryological defect (fusion failure) at different degrees |
+| U1a (T-shaped) vs. AFS Class VII | U1a captures T-shaped cavity without requiring DES exposure |
+
+**Deformity Defined by PROPORTIONS, Not Absolute Numbers:**
+- The 50% wall thickness threshold is the key discriminating measurement
+- Internal indentation <50% = U0 (normal) or U1c (minor dysmorphic)
+- Internal indentation >50% with normal outer contour = U2 (septate)
+- External indentation >50% = U3 (bicorporeal)
+
+**Key Innovations Over AFS System:**
+1. Normal uterus class (U0) included -- enables isolated cervical/vaginal anomaly classification
+2. "Arcuate" eliminated as separate class -- replaced by measurable criteria
+3. "Bicornuate" and "didelphys" combined into single U3 (bicorporeal) class
+4. Independent cervical (C0-C4) and vaginal (V0-V4) classification
+5. Dysmorphic class (U1) captures T-shaped and infantilis uteri
+6. Anatomy-based (not embryology-based) primary classification
+
+**Prevalence:**
+- Congenital female genital tract malformations: **4-7%** of the general population
+
+**ESHRE vs ASRM/AFS Classification Comparison:**
+| Feature | ESHRE/ESGE (2013) | AFS (1988) / ASRM |
+|---------|------------------|-------------------|
+| Basis | Anatomy (uterus as key organ) | Embryology (developmental defect) |
+| Normal uterus class | U0 included | Not included |
+| Arcuate uterus | Eliminated (U0 or U1c) | Class VI (arcuate) |
+| Septate definition | Internal indentation >50% wall thickness + normal outer contour | Septum present; no proportional criterion |
+| Bicornuate + didelphys | Combined into U3 (bicorporeal) | Separate classes (III and IV) |
+| Cervical classification | Independent C0-C4 | Not independently classified |
+| Vaginal classification | Independent V0-V4 | Not independently classified |
+| DES-related (T-shaped) | U1a (no DES exposure required) | Class VII (DES-related) |
+| Consensus method | DELPHI (82-94.4% agreement) | Expert committee |
 
 ---
 
@@ -1900,6 +2584,51 @@ The anchor for the entire system: Final Menstrual Period (FMP) = Stage 0
 | Cabergoline dose | 0.25-0.5 mg/day x 8 days |
 | Critical weight gain threshold | >1 kg/24 hours |
 | Suboptimal LH response rate | 5.2% |
+
+#### ESHRE Guideline Highlights -- OHSS Prevention
+
+**Relevant ESHRE Documents:**
+| ID | Title | Year | Status |
+|----|-------|------|--------|
+| ESHRE-GL-001 | Ovarian Stimulation for IVF/ICSI — 2025 Update (Part G: OHSS) | 2025 | **Current** |
+
+**Key Board Points from ESHRE 2025 (GL-001, Part G — OHSS Prevention):**
+
+**ESHRE 2025 OHSS Prevention Hierarchy:**
+1. **GnRH agonist trigger** for final oocyte maturation in at-risk patients (Strong)
+2. **Freeze-all strategy** to "minimise" late-onset OHSS risk (Strong — wording softened from 2020's "eliminate")
+3. **Dopamine agonists recommended** for early OHSS with hCG trigger (Strong, NEW — reversed 2020 position)
+4. **GnRH agonist trigger preferred** over coasting strategy (GPP, carried forward)
+5. Risk assessment for high response advised prior to starting OS (GPP)
+
+**Key Thresholds (2025 update):**
+- **>=19 follicles >=11mm** in GnRH agonist cycles: OHSS preventive measures required (Strong — changed from >=18 in 2020; based on Griesinger 2016: ROC-AUC 0.73, 62.3% sensitivity/75.6% specificity)
+- **Reduced hCG dose of 5,000 IU** probably recommended over 10,000 IU (Conditional, carried forward)
+- **GnRH agonist trigger dose**: triptorelin **0.1-0.4 mg** (GPP)
+- **hCG 1500 IU NOT recommended** as luteal support in hCG-triggered cycles (Strong, upgraded from 2020)
+
+**GnRH Agonist Trigger -- Critical Board Points:**
+- GnRH agonist trigger with **fresh transfer + conventional luteal support is NOT recommended** (Strong, carried forward)
+- If agonist trigger used for OHSS prevention: **freeze-all is the preferred strategy**
+- Dual trigger (agonist + hCG): probably NOT recommended for predicted normal responders (Conditional)
+- In agonist trigger freeze-all cycles: NOT recommended to measure E2/P4/LH on trigger day (Strong, NEW — no discriminatory value)
+
+**Protocol Selection for High Responders (2025):**
+- GnRH antagonist protocol is recommended (Strong)
+- Starting dose: **100 to <150 IU** (Conditional, NEW explicit range)
+- Delayed-start OS probably NOT recommended to decrease OHSS risk (Conditional, NEW)
+- Progestin protocol probably equally recommended for freeze-all (Conditional, NEW)
+
+**ESHRE 2025 vs ASRM -- OHSS Prevention:**
+| Topic | ESHRE 2025 (GL-001) | ASRM-PCD-016 (2023) |
+|-------|---------------------|---------------------|
+| Agonist trigger + fresh transfer | NOT recommended (Strong) | GnRHa trigger substantially reduces OHSS (OR 0.15) |
+| Freeze-all wording | "Minimise" OHSS risk (softened from 2020) | "Substantially reduces OHSS risk" |
+| Dopamine agonists | **Recommended for hCG-triggered cycles (Strong, NEW)** | Cabergoline reduces OHSS (RR 0.38) |
+| Follicle threshold | **>=19 follicles >=11mm** (updated from 18) | >17-19 follicles >=10-11 mm |
+| hCG dose reduction | 5,000 IU over 10,000 IU (Conditional) | Both doses acceptable |
+| Progestin protocol for OHSS | Probably equally recommended for freeze-all (NEW) | Not addressed |
+| hCG 1500 IU luteal support | NOT recommended (Strong, upgraded) | Not specifically addressed |
 
 ---
 
@@ -2438,6 +3167,91 @@ The anchor for the entire system: Final Menstrual Period (FMP) = Stage 0
 | Biopsy coding embryo threshold | 5 |
 | HCLD certification effective date | January 1, 2006 |
 | REI board certification effective date | January 1, 2000 |
+
+#### ESHRE Guideline Highlights -- Laboratory KPIs and ART Add-Ons Evidence
+
+**Relevant ESHRE Documents:**
+| ID | Title | Year |
+|----|-------|------|
+| ESHRE-GL-020 | Vienna Consensus: ART Laboratory Performance Indicators | 2017 |
+| ESHRE-GL-012 | Good Practice Recommendations on Add-Ons in Reproductive Medicine | 2023 |
+
+**A. Vienna Consensus KPIs (GL-020 -- BOARD HIGH-YIELD, Know Cold):**
+
+**Reference Population:** Female patients <40 years, own fresh oocytes, ejaculated sperm, routine IVF/ICSI, excluding PGT cycles.
+
+**Complete KPI Table (12 Key Performance Indicators):**
+| KPI | Calculation | Competency | Benchmark |
+|-----|------------|------------|-----------|
+| ICSI damage rate | (damaged or degenerated / all MII injected) x 100 | **<=10%** | **<=5%** |
+| ICSI normal fertilization rate | (2PN+2PB / MII oocytes injected) x 100 | **>=65%** | **>=80%** |
+| IVF normal fertilization rate | (2PN+2PB / COCs inseminated) x 100 | **>=60%** | **>=75%** |
+| Failed fertilization rate (IVF) | (cycles with no fertilization / stimulated IVF cycles) x 100 | **<5%** | -- |
+| Cleavage rate (Day 2) | (cleaved embryos / 2PN oocytes) x 100 | **>=95%** | **>=99%** |
+| Day 2 development rate | (4-cell embryos / normally fertilized oocytes) x 100 | **>=50%** | **>=80%** |
+| Day 3 development rate | (8-cell embryos / normally fertilized oocytes) x 100 | **>=45%** | **>=70%** |
+| Blastocyst development rate | (blastocysts Day 5 / normally fertilized oocytes) x 100 | **>=40%** | **>=60%** |
+| Successful biopsy rate | (biopsies with DNA detected / biopsies performed) x 100 | **>=90%** | **>=95%** |
+| Blastocyst cryosurvival rate | (blastocysts intact / blastocysts warmed) x 100 | **>=90%** | **>=99%** |
+| Implantation rate (cleavage) | (gestational sacs / embryos transferred) x 100 | **>=25%** | **>=35%** |
+| Implantation rate (blastocyst) | (gestational sacs / blastocysts transferred) x 100 | **>=35%** | **>=60%** |
+
+**Performance Indicators (5 PIs):**
+| PI | Competency | Benchmark |
+|----|-----------|-----------|
+| Sperm motility post-preparation (IVF/IUI) | **90%** | **>=95%** |
+| IVF polyspermy rate | **<6%** | -- |
+| 1PN rate (IVF) | **<5%** | -- |
+| 1PN rate (ICSI) | **<3%** | -- |
+| Good blastocyst development rate | **>=30%** | **>=40%** |
+
+**Reference Indicators (2 RIs):**
+| RI | Benchmark |
+|----|-----------|
+| Oocyte recovery rate (% of follicles) | **80-95%** |
+| MII proportion at ICSI | **75-90%** |
+
+**Observation Timing (Istanbul Consensus):**
+| Assessment | Timing |
+|-----------|--------|
+| Fertilization check (2PN) | **17 +/- 1 hour** post-insemination |
+| Day 2 embryo (4-cell) | **44 +/- 1 hour** post-insemination |
+| Day 3 embryo (8-cell) | **68 +/- 1 hour** post-insemination |
+| Day 5 blastocyst | **116 +/- 2 hours** post-insemination |
+
+**Critical Board Points from Vienna Consensus:**
+- **LBR is NOT recommended as a laboratory KPI** -- too many non-laboratory variables
+- Implantation rate defined by gestational **sacs**, not fetal hearts
+- Only **~5%** of collected oocytes eventually result in a live birth
+- **Giant oocytes** should NOT be injected -- risk of digynic triploidy
+- Data collection for KPIs should ideally be performed **monthly**; minimum dataset **30 cases**
+- Each **36% increase** in blastocoel expansion grade increases LBR in fresh blastocyst transfer
+- Each **10% increase** in re-expansion after thawing increases LBR by **39%**
+- PGT cycles and any selection beyond morphology should be **excluded** from KPI calculations
+
+**B. ART Add-Ons Evidence Grading (GL-012) -- Why Most Add-Ons Fail:**
+- Of 42 recommendations on 27 add-ons, **NONE** supported by high-quality evidence; only **4** by moderate-quality
+- **80%** of clinicians offer additional preconception treatments without evidence basis
+- Only **3 add-ons** received any positive recommendation: HA in transfer media, AOA for fertilization failure/globozoospermia, PDE inhibitors for total asthenozoospermia
+- Key driver: cumulative delivery rate per aspiration ~**32.3%** (meaning ~68% of cycles fail), creating commercial pressure to "do something"
+
+**Evidence Grading Framework for Add-Ons (Board Concept):**
+| Tier | Criteria | Example |
+|------|----------|---------|
+| Recommended | Evidence of benefit + safety data | HA in transfer media (RR 1.21, NNT=14) |
+| Can be considered | Some positive evidence, needs more data | Microfluidics (1 RCT positive) |
+| Currently not recommended | May change with evidence | PGT-A routine (ongoing debate) |
+| Not recommended | No benefit and/or safety concerns | IVIG (aseptic meningitis, renal failure, thromboembolism) |
+
+**ESHRE vs ASRM/SART -- Laboratory Standards:**
+| Topic | ESHRE/Alpha Vienna 2017 | ASRM/SART Position |
+|-------|------------------------|-------------------|
+| Standardized lab KPIs | 12 KPIs + 5 PIs + 2 RIs (first international consensus) | No equivalent consensus document |
+| Blastocyst development benchmark | >=60% (from 2PN) | Not benchmarked at national level |
+| ICSI damage rate benchmark | <=5% | Not benchmarked by consensus |
+| Cryosurvival benchmark | >=99% | Not benchmarked by consensus |
+| Accreditation | ISO 15189/GenQA | CAP/CLIA |
+| Implantation rate definition | Gestational sacs / embryos transferred | Similar; SART uses clinical pregnancy/LBR per cycle |
 
 ---
 

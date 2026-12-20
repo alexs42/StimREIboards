@@ -1,7 +1,7 @@
 # Genetic Considerations Related to Intracytoplasmic Sperm Injection (ICSI): A Committee Opinion
 
-**ASRM ID:** ASRM-PC-082 | **PMID:** 24055049 | **Year:** 2014 | **Category:** Practice Committee
-**DOI:** 10.1016/j.fertnstert.2013.08.027
+**ASRM ID:** ASRM-PC-082 | **PMID:** 24268353 | **Year:** 2014 | **Category:** Practice Committee
+**DOI:** 10.1016/j.fertnstert.2013.09.023
 **Source URL:** https://www.asrm.org/practice-guidance/practice-committee-documents/genetic-considerations-related-to-intracytoplasmic-sperm-injection-icsi/
 **Citation:** Practice Committee of the American Society for Reproductive Medicine; Practice Committee of the Society for Assisted Reproductive Technology. Fertil Steril. 2014;101(1):27-35.
 
