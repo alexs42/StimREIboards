@@ -1,4 +1,6 @@
 # Prevalence and predictors of risk for type 2 diabetes mellitus and impaired glucose tolerance in polycystic ovary syndrome: a prospective, controlled study in 254 affected women
+
+> **Correction 2026-12-20:** the citation for SEM-064 is Legro RS et al. J Clin Endocrinol Metab 1999;84:165-9 (PubMed ID 9920077; "Prevalence and predictors of risk for type 2 diabetes mellitus and impaired glucose tolerance in polycystic ovary syndrome: a prospective, controlled study in 254 affected women"). It was stored as "Legro et al. JCE&M 2004" with PubMed ID 14764763, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **Seminal ID:** SEM-064 | **PMID:** 14764763 | **Year:** 2004 | **Journal:** J Clin Endocrinol Metab
 **Coverage:** abstract-enriched
 **Abstract Status:** The local PMID lookup for 14764763 resolved to an unrelated glucocorticoid receptor stress-response paper in `SEMINAL_PAPERS/abstracts/batch_1.txt`; no matching local abstract for this assigned study was identified, so this extract is derived from the batch `keyFinding` only.

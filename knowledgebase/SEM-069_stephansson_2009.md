@@ -1,4 +1,6 @@
 # Endometriosis, assisted reproduction technology, and risk of adverse pregnancy outcome
+
+> **Correction 2026-12-20:** the citation for SEM-069 is Stephansson O et al. Hum Reprod 2009;24:2341-7 (PubMed ID 19439428; "Endometriosis, assisted reproduction technology, and risk of adverse pregnancy outcome"). It was stored as "Stephansson et al. Hum Reprod 2009" with PubMed ID 19541587, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-069 | **PMID:** 19439428 | **Year:** 2009 | **Category:** Seminal Paper
 **DOI:** 10.1093/humrep/dep186 | **Journal:** Human Reproduction
 **Coverage:** full-text

@@ -1,5 +1,7 @@
 # In Vitro Fertilization with Preimplantation Genetic Screening
 
+> **Correction 2026-12-20:** the citation for SEM-009 is Mastenbroek S et al. N Engl J Med 2007;357:9-17 (PubMed ID 17611204; "In vitro fertilization with preimplantation genetic screening"). It was stored as "Mastenbroek S et al. N Engl J Med 2007;357:9" with PubMed ID 17626057, which is a different article. This note was already written from the corrected record.
+
 **SEM ID:** SEM-009 | **Batch PMID:** 17626057 | **Verified PMID:** 17611204 | **Year:** 2007 | **Category:** Seminal Paper
 **Coverage:** abstract-enriched
 **Source URL:** https://pubmed.ncbi.nlm.nih.gov/17611204/

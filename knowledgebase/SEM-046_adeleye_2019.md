@@ -1,4 +1,6 @@
 # Semen Parameters Among Transgender Women With a History of Hormonal Treatment
+
+> **Correction 2026-12-20:** the citation for SEM-046 is Adeleye AJ et al. Urology 2019;124:136-141 (PubMed ID 30312673; "Semen Parameters Among Transgender Women With a History of Hormonal Treatment"). It was stored as "Adeleye A et al. Urology 2019;124:136" with PubMed ID 31037172, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-046 | **PMID:** 30312673 | **Year:** 2019 | **Category:** Seminal Paper
 **DOI:** 10.1016/j.urology.2018.10.005 | **Journal:** Urology
 **Coverage:** abstract-enriched

@@ -1,4 +1,6 @@
 # Association between Prenatal Exposure to Antiretroviral Therapy and Birth Defects: an Analysis by Type of Antiretroviral Therapy
+
+> **Correction 2026-12-20:** the citation for SEM-002 is Abdel Rahman AH et al. Endocr Pract 2010;16:792-7 (PubMed ID 20350920; "Improved in vitro fertilization outcomes after treatment of subclinical hypothyroidism in infertile women"). It was stored as "Abdel Rahman et al. JAMA 2011 [EXCLUDED]" with PubMed ID 22262378, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **Seminal ID:** SEM-002 | **PMID:** 22262378 [VERIFY: batch-assigned PMID resolves to an unrelated orthopedics article; the identifiable REI-relevant Abdel Rahman trial is PMID 20350920] | **Year:** 2011 [VERIFY: identifiable trial published 2010 with a 2011 correction] | **Journal:** JAMA [VERIFY: identifiable trial was published in Endocr Pract]
 **Coverage:** abstract-enriched
 **Abstract Status:** Assignment metadata conflict. The batch key finding and local REI materials clearly refer to Abdel Rahman's small IVF/subclinical hypothyroidism trial, not the batch-listed title/PMID pairing.

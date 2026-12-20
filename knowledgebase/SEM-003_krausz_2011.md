@@ -1,4 +1,6 @@
 # Krausz et al., Hum Reprod Update 2011
+
+> **Correction 2026-12-20:** the citation for SEM-003 is Krausz C et al. Andrology 2014;2:5-19 (PubMed ID 24357628; "EAA/EMQN best practice guidelines for molecular diagnosis of Y-chromosomal microdeletions: state-of-the-art 2013"). It was stored as "Krausz C et al. Hum Reprod Update 2011;17:495" with PubMed ID 21672902, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **Seminal ID:** SEM-003 | **PMID:** 21672902 [VERIFY: batch-assigned PMID is not the recoverable guideline paper; the accessible EAA/EMQN best-practice guideline is PMID 24357628] | **Year:** 2011 [VERIFY: recoverable paper was published in 2014 and summarizes the 2013 state of the art] | **Journal:** Hum Reprod [VERIFY: recoverable guideline appeared in Andrology]
 **Coverage:** abstract-enriched
 **Abstract Status:** The batch citation points to an earlier Krausz review/guideline lineage. The recoverable primary text used here is the EAA/EMQN best-practice document that captures the same board-critical laboratory and prognostic principles.

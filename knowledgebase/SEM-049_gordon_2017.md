@@ -1,4 +1,6 @@
 # Functional Hypothalamic Amenorrhea: An Endocrine Society Clinical Practice Guideline
+
+> **Correction 2026-12-20:** the citation for SEM-049 is Gordon CM et al. J Clin Endocrinol Metab 2017;102:1413-1439 (PubMed ID 28368518; "Functional Hypothalamic Amenorrhea: An Endocrine Society Clinical Practice Guideline"). It was stored as "Gordon CM et al. J Clin Endocrinol Metab 2017;102:3615-27" with PubMed ID 28938401, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-049 | **PMID:** 28368518 | **Year:** 2017 | **Category:** Seminal Paper
 **DOI:** 10.1210/jc.2017-00131 | **Journal:** The Journal of Clinical Endocrinology and Metabolism
 **Coverage:** full-text

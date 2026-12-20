@@ -1,4 +1,6 @@
 # Association between the number of eggs and live birth in IVF treatment: an analysis of 400,135 treatment cycles
+
+> **Correction 2026-12-20:** the citation for SEM-168 is Sunkara SK et al. Hum Reprod 2011;26:1768-74 (PubMed ID 21558332; "Association between the number of eggs and live birth in IVF treatment: an analysis of 400 135 treatment cycles"). It was stored as "Sunkara SK et al. Hum Reprod Update 2011;17:741-9" with PubMed ID 21628302, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **SEM ID:** SEM-168 | **PMID:** 21628302 | **Year:** 2011 | **Journal:** Hum Reprod Update
 **Citation:** Sunkara SK et al. Hum Reprod Update 2011;17:741-9
 Coverage: abstract-enriched

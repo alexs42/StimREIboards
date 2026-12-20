@@ -1,5 +1,7 @@
 # Minimum standards for practices offering assisted reproductive technologies: a committee opinion
 
+> **Correction 2026-12-20:** the citation for SEM-149 is ASRM, SART and SRBT Practice Committees. Fertil Steril 2021;115:578-582 (PubMed ID 33568271; "Minimum standards for practices offering assisted reproductive technologies: a committee opinion"). It was stored as "ASRM Practice Committee. Fertil Steril 2016;105:e11" with PubMed ID 26777735, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
+
 **Citation:** ASRM Practice Committee, Fertil Steril 2016;105:e11
 **PMID:** 26777735
 **SEM-ID:** SEM-149

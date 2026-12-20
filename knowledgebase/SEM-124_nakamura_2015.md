@@ -1,4 +1,6 @@
 # Treatment of infertility in women with polycystic ovary syndrome: approach to clinical practice
+
+> **Correction 2026-12-20:** SEM entry withdrawn. The citation stored for it ("Nakamura BN et al. Fertil Steril 2015;104:724", PubMed ID 26049051) could not be matched to any publication, so the entry was removed from the study guide. Do not rely on this note.
 **ID:** SEM-124 | **PMID:** 26049051 [VERIFY: assigned PMID resolves to an unrelated Fertil Steril granulosa-cell/CoQ10 study] | **Year:** 2015 | **Category:** Seminal Paper
 **DOI:** [VERIFY: assignment is internally inconsistent; the assigned PMID carries DOI 10.1016/j.fertnstert.2015.05.023, whereas the title-matched PubMed record is PMID 26602525 with DOI 10.6061/clinics/2015(11)09] | **Journal:** Fertil Steril [VERIFY]
 **Coverage:** abstract-enriched

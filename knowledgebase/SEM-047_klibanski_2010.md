@@ -1,4 +1,6 @@
 # Clinical Practice. Prolactinomas
+
+> **Correction 2026-12-20:** the citation for SEM-047 is Klibanski A. N Engl J Med 2010;362:1219-26 (PubMed ID 20357284; "Clinical practice. Prolactinomas"). It was stored as "Molitch ME. N Engl J Med 2010;362:1219-26" with PubMed ID 20357283, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-047 | **PMID:** 20357284 | **Year:** 2010 | **Category:** Seminal Paper
 **DOI:** 10.1056/NEJMcp0912025 | **Journal:** The New England Journal of Medicine
 **Coverage:** full-text

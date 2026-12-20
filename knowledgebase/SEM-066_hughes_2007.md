@@ -1,4 +1,6 @@
 # Surgical treatment for endometriosis (Cochrane review)
+
+> **Correction 2026-12-20:** the citation for SEM-066 is Hughes E et al. Cochrane Database Syst Rev 2007;(3):CD000155 (PubMed ID 17636607; "Ovulation suppression for endometriosis"). It was stored as "Hughes et al. Cochrane 2007" with PubMed ID 17636843, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **Seminal ID:** SEM-066 | **PMID:** 17636843 | **Year:** 2007 | **Journal:** Cochrane Database Syst Rev
 **Coverage:** abstract-enriched
 **Abstract Status:** The local PMID lookup for 17636843 resolved to an unrelated nasal saline review in `SEMINAL_PAPERS/abstracts/batch_1.txt`; no matching local abstract for this assigned study was identified, so this extract is derived from the batch `keyFinding` only.

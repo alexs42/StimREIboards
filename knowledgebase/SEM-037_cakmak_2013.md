@@ -1,4 +1,6 @@
 # Effective Method for Emergency Fertility Preservation: Random-start Controlled Ovarian Stimulation
+
+> **Correction 2026-12-20:** the citation for SEM-037 is Cakmak H et al. Fertil Steril 2013;100:1673-80 (PubMed ID 23987516; "Effective method for emergency fertility preservation: random-start controlled ovarian stimulation"). It was stored as "Cakmak et al. Fertil Steril 2013" with PubMed ID 23548938, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-037 | **PMID:** 23987516 | **Year:** 2013 | **Category:** Seminal Paper
 **DOI:** 10.1016/j.fertnstert.2013.07.1992 | **Journal:** Fertility and Sterility
 **Coverage:** full-text

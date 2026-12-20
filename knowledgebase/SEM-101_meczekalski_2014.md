@@ -1,4 +1,6 @@
 # Functional hypothalamic amenorrhea and its influence on women's health
+
+> **Correction 2026-12-20:** the citation for SEM-101 is Meczekalski B et al. J Endocrinol Invest 2014;37:1049-56 (PubMed ID 25201001; "Functional hypothalamic amenorrhea and its influence on women's health"). It was stored as "Meczekalski B et al. Gynecol Endocrinol 2014;30:303" with PubMed ID 24517945, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 | **ID:** SEM-101 | **PMID:** 24517945 | **Year:** 2014 | **Category:** Seminal Paper | **Coverage:** abstract-enriched |
 
 ## Summary

@@ -2,7 +2,7 @@
 
 | Field | Detail |
 |-------|--------|
-| **ASRM ID** | ASRM-EC-017 |
+| **ASRM ID** | ASRM-PCD-025 (filed as ASRM-EC-017 until 2026-12-20) |
 | **Year** | 2022 |
 | **Category** | Ethics Committee Opinion (Joint Practice and Ethics Committee) |
 | **Source URL** | https://www.asrm.org/practice-guidance/ethics-opinions/updated-terminology-for-gamete-and-embryo-donors-directed-identied-to-replace-known-and-nonidentied-to-replace-anonymous-a-committee-opinion-2002/ |

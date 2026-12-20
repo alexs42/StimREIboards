@@ -1,5 +1,7 @@
 # Relative weight, weight change and risk of anovulatory infertility (1994)
 
+> **Correction 2026-12-20:** the citation for SEM-114 is Rich-Edwards JW et al. Am J Obstet Gynecol 1994;171:171-7 (PubMed ID 8030695; "Adolescent body mass index and infertility caused by ovulatory disorder"). It was stored as "Rich-Edwards JW et al. Am J Epidemiol 1994;140:1045" with PubMed ID 7985649, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
+
 **SEM-ID:** SEM-114  
 **PMID:** 7985649  
 **Authors:** Rich-Edwards JW et al.  

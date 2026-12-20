@@ -1,5 +1,7 @@
 # Dopamine Agonist Cabergoline Reduces Hemoconcentration and Ascites in Hyperstimulated Women Undergoing Assisted Reproduction
 
+> **Correction 2026-12-20:** the citation for SEM-018 is Alvarez C et al. J Clin Endocrinol Metab 2007;92:2931-7 (PubMed ID 17456571; "Dopamine agonist cabergoline reduces hemoconcentration and ascites in hyperstimulated women undergoing assisted reproduction"). It was stored as "Alvarez RM et al. Fertil Steril 2007;87:1468-70" with PubMed ID 18947693, which is a different article. This note was already written from the corrected record.
+
 **SEM ID:** SEM-018 | **Batch PMID:** 18947693 | **Verified PMID:** 17456571 | **Year:** 2007 | **Category:** Seminal Paper
 **Coverage:** abstract-enriched
 **Source URL:** https://pubmed.ncbi.nlm.nih.gov/17456571/

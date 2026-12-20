@@ -1,4 +1,6 @@
 # Randomized Study of Laparoscopic Surgery and Expectant Management for Mild Endometriosis and Infertility
+
+> **Correction 2026-12-20:** the citation for SEM-065 is Marcoux S et al. N Engl J Med 1997;337:217-22 (PubMed ID 9227926; "Laparoscopic surgery in infertile women with minimal or mild endometriosis. Canadian Collaborative Group on Endometriosis"). It was stored as "Marcoux et al. NEJM 1997" with PubMed ID 9227928, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **Seminal ID:** SEM-065 | **PMID:** 9227928 | **Year:** 1997 | **Journal:** N Engl J Med
 **Coverage:** abstract-enriched
 **Abstract Status:** The local PMID lookup for 9227928 resolved to an unrelated coronary artery disease paper in `SEMINAL_PAPERS/abstracts/batch_1.txt`; no matching local abstract for this assigned study was identified, so this extract is derived from the batch `keyFinding` only.

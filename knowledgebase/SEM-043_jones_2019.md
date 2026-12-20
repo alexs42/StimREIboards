@@ -1,4 +1,6 @@
 # Quantifying the Risk of Undetected HIV, Hepatitis B Virus, or Hepatitis C Virus Infection in Public Health Service Increased Risk Donors
+
+> **Correction 2026-12-20:** the citation for SEM-043 is Jones JM et al. Am J Transplant 2019;19:2583-2593 (PubMed ID 30980600; "Quantifying the risk of undetected HIV, hepatitis B virus, or hepatitis C virus infection in Public Health Service increased risk donors"). It was stored as "Jones et al. Am J Transplant 2019" with PubMed ID 32151950, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-043 | **PMID:** 30980600 | **Year:** 2019 | **Category:** Seminal Paper
 **DOI:** 10.1111/ajt.15393 | **Journal:** American Journal of Transplantation
 **Coverage:** abstract-enriched

@@ -1,4 +1,6 @@
 # Fertility Preservation in Women--A Practical Guide to Preservation Techniques and Therapeutic Strategies in Breast Cancer, Hodgkin's Lymphoma and Borderline Ovarian Tumours by the FertiPROTEKT Network
+
+> **Correction 2026-12-20:** the citation for SEM-035 is Donnez J, Dolmans MM. N Engl J Med 2017;377:1657-1665 (PubMed ID 29069558; "Fertility Preservation in Women"). It was stored as "Donnez & Dolmans. Fertil Steril 2017" with PubMed ID 28778424, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-035 | **PMID:** 21431846 | **Year:** 2011 | **Category:** Seminal Paper
 **DOI:** 10.1007/s00404-011-1874-1 | **Journal:** Archives of Gynecology and Obstetrics
 **Coverage:** full-text

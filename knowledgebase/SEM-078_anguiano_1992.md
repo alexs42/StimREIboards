@@ -1,5 +1,7 @@
 Coverage: abstract-enriched
 
+> **Correction 2026-12-20:** the citation for SEM-078 is Anguiano A et al. JAMA 1992;267:1794-7 (PubMed ID 1545465; "Congenital bilateral absence of the vas deferens. A primarily genital form of cystic fibrosis"). It was stored as "Anguiano A et al. JAMA 1992;267:1794" with PubMed ID 1279539, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
+
 # SEM-078
 Citation: Anguiano A et al. Congenital bilateral absence of the vas deferens: CFTR mutation analysis and genetic counseling. JAMA. 1992.
 PMID (batch): 1279539

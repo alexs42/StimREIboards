@@ -1,4 +1,6 @@
 # The Effects of Chemotherapy and Radiotherapy on Spermatogenesis in Humans
+
+> **Correction 2026-12-20:** the citation for SEM-029 is Meistrich ML. Fertil Steril 2013;100:1180-6 (PubMed ID 24012199; "Effects of chemotherapy and radiotherapy on spermatogenesis in humans"). It was stored as "Meistrich ML. J Natl Cancer Inst 2013;105:1219" with PubMed ID 23486552, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-029 | **PMID:** 24012199 | **Year:** 2013 | **Category:** Seminal Paper
 **DOI:** 10.1016/j.fertnstert.2013.08.010 | **Journal:** Fertility and Sterility
 **Coverage:** full-text

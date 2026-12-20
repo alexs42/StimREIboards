@@ -1,5 +1,7 @@
 # Predicting Age of Ovarian Failure after Radiation to a Field that Includes the Ovaries
 
+> **Correction 2026-12-20:** the citation for SEM-028 is Wallace WH et al. Int J Radiat Oncol Biol Phys 2005;62:738-44 (PubMed ID 15936554; "Predicting age of ovarian failure after radiation to a field that includes the ovaries"). It was stored as "Wallace & Kelsey. Hum Reprod 2005" with PubMed ID 15695311, which is a different article. This note was already written from the corrected record.
+
 **SEM ID:** SEM-028 | **Batch PMID:** 15695311 | **Verified PMID:** 15936554 | **Year:** 2005 | **Category:** Seminal Paper
 **Coverage:** abstract-enriched
 **Source URL:** https://pubmed.ncbi.nlm.nih.gov/15936554/

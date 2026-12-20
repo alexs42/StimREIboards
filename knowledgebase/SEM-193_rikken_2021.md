@@ -1,4 +1,6 @@
 # Septum resection versus expectant management in women with a septate uterus: an international, open-label, randomised controlled trial (TRUST)
+
+> **Correction 2026-12-20:** the citation for SEM-193 is Rikken JFW et al. Hum Reprod 2021;36:1260-1267 (TRUST trial) (PubMed ID 33793794; "Septum resection versus expectant management in women with a septate uterus: an international multicentre open-label randomized controlled trial"). It was stored as "Rikken JFW et al. N Engl J Med 2021;385:2123-33" with PubMed ID 34874631, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-193 | **PMID:** 34874631 | **Year:** 2021 | **Category:** Seminal Paper
 **DOI:** [VERIFY: assigned metadata conflict prevented source-verified DOI extraction] | **Journal:** N Engl J Med
 **Coverage:** abstract-enriched [VERIFY: assigned PMID, journal issue, and pagination resolve locally to an unrelated ovarian cancer trial; no title-matched abstract was recoverable in the batch files]

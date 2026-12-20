@@ -1,5 +1,7 @@
 Coverage: abstract-enriched
 
+> **Correction 2026-12-20:** the citation for SEM-080 is Bonduelle M et al. Hum Reprod 2002;17:671-94 (PubMed ID 11870121; "Neonatal data on a cohort of 2889 infants born after ICSI (1991-1999) and of 2995 infants born after IVF (1983-1999)"). It was stored as "Bonduelle M et al. Hum Reprod 2002;17:3005" with PubMed ID 12042253, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
+
 # SEM-080
 Citation: Bonduelle M et al. Hum Reprod. 2002.
 PMID (batch): 12042253

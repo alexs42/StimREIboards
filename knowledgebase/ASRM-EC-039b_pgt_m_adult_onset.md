@@ -1,5 +1,5 @@
 # Use of Preimplantation Genetic Testing for Monogenic Adult-Onset Conditions: an Ethics Committee Opinion
-**ASRM ID:** ASRM-EC-007 | **Year:** 2024 | **Category:** Ethics Committee
+**ASRM ID:** ASRM-EC-039 (filed as ASRM-EC-007 until 2026-12-20) | **Year:** 2024 | **Category:** Ethics Committee
 **Source URL:** https://www.asrm.org/practice-guidance/ethics-opinions/use-of-preimplantation-genetic-testing-for-monogenic-adult-onset-conditions-an-ethics-committee-opinion/
 **Citation:** Fertil Steril 2024;122:607-611
 

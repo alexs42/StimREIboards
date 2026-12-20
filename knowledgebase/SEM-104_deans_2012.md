@@ -1,4 +1,6 @@
 # MRKH syndrome: a review of the literature
+
+> **Correction 2026-12-20:** the citation for SEM-104 is Deans R et al. Clin Endocrinol (Oxf) 2012;76:894-8 (PubMed ID 22211628; "Timing of gonadectomy in adult women with complete androgen insensitivity syndrome (CAIS): patient preferences and clinical evidence"). It was stored as "Deans R et al. Fertil Steril 2012;97:1269" with PubMed ID 22542990, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 | **ID:** SEM-104 | **PMID:** 22542990 | **Year:** 2012 | **Category:** Seminal Paper | **Coverage:** abstract-enriched |
 
 ## Summary

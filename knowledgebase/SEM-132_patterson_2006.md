@@ -1,4 +1,6 @@
 # Children of Lesbian and Gay Parents
+
+> **Correction 2026-12-20:** the citation for SEM-132 is Patterson CJ. Child Dev 1992;63:1025-42 (PubMed ID 1446541; "Children of lesbian and gay parents"). It was stored as "Patterson CJ. Child Dev 2006;77:1025" with PubMed ID 17144695, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-132 | **PMID:** 17144695 | **Year:** 2006 | **Category:** Seminal Paper
 **DOI:** [VERIFY] 10.1111/j.1467-8721.2006.00444.x appears in a downstream local reference list | **Journal:** [VERIFY] batch metadata lists Child Dev; a downstream local citation lists Current Directions in Psychological Science
 **Coverage:** abstract-enriched [VERIFY: the assigned PMID and local abstract batch map to an unrelated chemistry paper, so this extract is grounded in batch metadata, `SEMINAL_PAPERS/manifest.md`, and downstream REI documents in this repo]

@@ -1,5 +1,7 @@
 Coverage: abstract-enriched
 
+> **Correction 2026-12-20:** the citation for SEM-081 is DeBaun MR et al. Am J Hum Genet 2003;72:156-60 (PubMed ID 12439823; "Association of in vitro fertilization with Beckwith-Wiedemann syndrome and epigenetic alterations of LIT1 and H19"). It was stored as "DeBaun MR et al. Am J Hum Genet 2003;72:156" with PubMed ID 12539044, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
+
 # SEM-081
 Citation: DeBaun MR et al. Am J Hum Genet. 2003.
 PMID (batch): 12539044

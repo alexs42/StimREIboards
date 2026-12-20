@@ -1,5 +1,7 @@
 # Detailed Investigation into the Cytogenetic Constitution and Pregnancy Outcome of Replacing Mosaic Blastocysts Detected with the Use of High-Resolution Next-Generation Sequencing
 
+> **Correction 2026-12-20:** the citation for SEM-011 is Munné S et al. Fertil Steril 2017;108:62-71.e8 (PubMed ID 28579407; "Detailed investigation into the cytogenetic constitution and pregnancy outcome of replacing mosaic blastocysts detected with the use of high-resolution next-generation sequencing"). It was stored as "Munne S et al. Fertil Steril 2017;107:1085" with PubMed ID 28390690, which is a different article. This note was already written from the corrected record.
+
 **SEM ID:** SEM-011 | **Batch PMID:** 28390690 | **Verified PMID:** 28579407 | **Year:** 2017 | **Category:** Seminal Paper
 **Coverage:** abstract-enriched
 **Source URL:** https://pubmed.ncbi.nlm.nih.gov/28579407/

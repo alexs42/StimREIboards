@@ -1,4 +1,6 @@
 # The effect of endometriosis on in vitro fertilization outcome: a meta-analysis
+
+> **Correction 2026-12-20:** the citation for SEM-068 is Barnhart K et al. Fertil Steril 2002;77:1148-55 (PubMed ID 12057720; "Effect of endometriosis on in vitro fertilization"). It was stored as "Barnhart et al. Fertil Steril 2002" with PubMed ID 12137853, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **Seminal ID:** SEM-068 | **PMID:** 12137853 | **Year:** 2002 | **Journal:** Fertil Steril
 **Coverage:** abstract-enriched
 **Abstract Status:** The local PMID lookup for 12137853 resolved to an unrelated renal cell carcinoma paper in `SEMINAL_PAPERS/abstracts/batch_1.txt`; no matching local abstract for this assigned study was identified, so this extract is derived from the batch `keyFinding` only.

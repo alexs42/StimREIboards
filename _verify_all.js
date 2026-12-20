@@ -382,6 +382,58 @@ if (fs.existsSync(kbDir)) {
   });
 }
 
+// ─── 4h. CITATION IDENTITY (added in v0.98) ───────────────
+// These checks exist because v0.96 passed every earlier check while 82 seminal PubMed IDs pointed at
+// unrelated papers and several card citations opened a different document from the one they named.
+{
+  const pmidOk = v => /^\d{1,9}$/.test(String(v == null ? '' : v).trim());
+  // Seminal entries: a real PubMed ID with a check date, or no ID and a source type.
+  const pmidSeen = new Map();
+  seminalList.forEach(s => {
+    const p = String(s.pmid == null ? '' : s.pmid).trim();
+    if (p === '') { if (!s.sourceType) issue('MAJOR', 'seminal-identity', s.id, 'No PubMed ID and no sourceType (book, statute, report ...)'); }
+    else if (!pmidOk(p)) issue('MAJOR', 'seminal-identity', s.id, `PubMed ID "${p}" is not a number`);
+    else {
+      if (!s.pmidChecked) issue('MINOR', 'seminal-identity', s.id, `PubMed ID ${p} has no pmidChecked date (it was never confirmed against PubMed)`);
+      if (pmidSeen.has(p)) issue('MAJOR', 'seminal-identity', s.id, `PubMed ID ${p} is also used by ${pmidSeen.get(p)}`); else pmidSeen.set(p, s.id);
+    }
+    if (/\[EXCLUDED\]|\[VERIFY/i.test(String(s.short || '') + String(s.title || ''))) issue('MINOR', 'seminal-identity', s.id, 'Editorial tag left in the citation text');
+    if (!s.title || /et al\.?,/.test(s.title)) issue('MINOR', 'seminal-identity', s.id, 'Title field does not hold the article title');
+  });
+  // Card citations: an ID on every citation, and the stored label must agree with the entry the ID opens.
+  const STOPW = new Set('a an the of and in for to on with by from asrm eshre committee opinion guideline guidelines practice ethics document statement position update updated evidence based recommendations'.split(' '));
+  const ABBR = { cos: 'ovarian stimulation', mac: 'mullerian anomalies classification', poi: 'premature ovarian insufficiency', ohss: 'ovarian hyperstimulation syndrome', rpl: 'recurrent pregnancy loss',
+    vte: 'venous thromboembolism', icsi: 'intracytoplasmic sperm injection', pgt: 'preimplantation genetic testing', rei: 'reproductive endocrinology infertility', ivm: 'in vitro maturation', lpd: 'luteal phase deficiency' };
+  const words = t => new Set(String(t || '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).map(w => ABBR[w] || w).join(' ').split(/\s+/)
+    .filter(w => w.length > 2 && !STOPW.has(w) && !/^(19|20)\d\d$/.test(w)).map(w => w.replace(/(ies|s)$/, '')));
+  const citById = new Map(citations.map(c => [c.id, c]));
+  cards.forEach(c => (c.back?.citations || []).forEach(ci => {
+    if (!ci.id) { issue('MAJOR', 'card-citation-identity', c.id, `Citation "${ci.short || ''}" has no ID, so the app cannot open it`); return; }
+    if (/^SEM-/.test(ci.id)) {
+      const s = seminalById.get(ci.id); if (!s) return;   // reported above as an orphan
+      if (ci.short !== s.short) issue('MAJOR', 'card-citation-identity', c.id, `${ci.id} is labelled "${ci.short}" on the card but is "${s.short}" in _seminal_citations.json`);
+      return;
+    }
+    const g = citById.get(ci.id); if (!g) return;        // reported above as a broken citation
+    const label = String(ci.short || '');
+    const A = words(label), B = words(g.title + ' ' + String(g.summary || '').slice(0, 200));
+    let hit = 0; A.forEach(w => { if ([...B].some(x => x === w || (w.length > 4 && x.startsWith(w.slice(0, 5))))) hit++; });
+    if (A.size && hit / A.size < 0.34) issue('MAJOR', 'card-citation-identity', c.id, `${ci.id} is labelled "${label}" but opens "${g.title}"`);
+    const y = label.match(/\b(19|20)\d{2}\b/);
+    if (y && g.year && +y[0] !== g.year) issue('MAJOR', 'card-citation-identity', c.id, `${ci.id} is labelled with the year ${y[0]} but the entry is dated ${g.year}`);
+  }));
+  // Guideline table: one entry per DOI, a journal reference that agrees with the year, no local file paths.
+  const doiSeen = new Map();
+  citations.forEach(c => {
+    if (c.doi) { if (doiSeen.has(c.doi)) issue('MAJOR', 'citation-identity', c.id, `DOI ${c.doi} is also used by ${doiSeen.get(c.doi)}`); else doiSeen.set(c.doi, c.id); }
+    const jy = String(c.journal || '').match(/\b(19|20)\d{2}\b/);
+    if (jy && c.year && Math.abs(+jy[0] - c.year) > 1) issue('MAJOR', 'citation-identity', c.id, `Year ${c.year} disagrees with the journal reference "${c.journal}"`);
+    if (c.pmid != null && !pmidOk(c.pmid)) issue('MAJOR', 'citation-identity', c.id, `PubMed ID "${c.pmid}" is not a number`);
+    if ('extractFile' in c) issue('MINOR', 'citation-identity', c.id, 'extractFile is a local path and must not be shipped');
+    if (c.supersededBy && !(c.supersededBy.title && c.supersededBy.url)) issue('MINOR', 'citation-identity', c.id, 'supersededBy needs a title and a url');
+  });
+}
+
 // ─── 5. CROSS-DATA CONSISTENCY ─────────────────────────────
 console.log('Checking cross-data consistency...');
 

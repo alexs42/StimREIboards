@@ -1,4 +1,6 @@
 # Children born through reproductive donation: a longitudinal study of psychological adjustment
+
+> **Correction 2026-12-20:** the citation for SEM-202 is Golombok S et al. J Child Psychol Psychiatry 2013;54:653-60 (PubMed ID 23176601; "Children born through reproductive donation: a longitudinal study of psychological adjustment"). It was stored as "Golombok S et al. Child Dev 2013;84:443-58" with PubMed ID 24033323, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-202 | **PMID:** 24033323 | **Year:** 2013 | **Category:** Seminal Paper
 **DOI:** [VERIFY: assigned local XML resolves to a different Golombok Child Development article] | **Journal:** Child Dev
 **Coverage:** full-text [VERIFY: `SEMINAL_PAPERS/xml/SEM-202_24033323.xml` opens to an unrelated article title rather than the assigned reproductive-donation follow-up]

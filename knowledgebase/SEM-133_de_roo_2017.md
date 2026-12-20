@@ -1,5 +1,7 @@
 # De Roo C et al. Reprod Biomed Online 2017;34:557-66
 
+> **Correction 2026-12-20:** the citation for SEM-133 is De Roo C et al. Reprod Biomed Online 2017;34:557-566 (PubMed ID 28372892; "Ovarian tissue cryopreservation in female-to-male transgender people: insights into ovarian histology and physiology after prolonged androgen treatment"). It was stored as "De Roo C et al. Reprod Biomed Online 2017;34:557" with PubMed ID 29751407, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
+
 **Citation:** De Roo et al., Reprod Biomed Online 2017;34:557-66
 **PMID:** 29751407
 **SEM-ID:** SEM-133

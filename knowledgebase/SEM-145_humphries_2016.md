@@ -1,5 +1,7 @@
 # Humphries LA et al. Am J Obstet Gynecol 2016;214:212.e1-17
 
+> **Correction 2026-12-20:** the citation for SEM-145 is Humphries LA et al. Am J Obstet Gynecol 2016;214:212.e1-212.e17 (PubMed ID 26363483; "Influence of race and ethnicity on in vitro fertilization outcomes: systematic review"). It was stored as "Humphries LA et al. Am J Obstet Gynecol 2016;214:212.e1" with PubMed ID 28812570, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
+
 **Citation:** Humphries et al., Am J Obstet Gynecol 2016;214:212.e1-17
 **PMID:** 28812570
 **SEM-ID:** SEM-145

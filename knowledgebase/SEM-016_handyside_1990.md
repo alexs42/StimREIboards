@@ -1,5 +1,7 @@
 # Pregnancies from Biopsied Human Preimplantation Embryos Sexed by Y-Specific DNA Amplification
 
+> **Correction 2026-12-20:** the citation for SEM-016 is Handyside AH et al. Nature 1990;344:768-70 (first PGD) (PubMed ID 2330030; "Pregnancies from biopsied human preimplantation embryos sexed by Y-specific DNA amplification"). It was stored as "Handyside AH et al. Nature 1990;344:768 (first PGD)" with PubMed ID 1970322, which is a different article. This note was already written from the corrected record.
+
 **SEM ID:** SEM-016 | **Batch PMID:** 1970322 | **Verified PMID:** 2330030 | **Year:** 1990 | **Category:** Seminal Paper
 **Coverage:** abstract-enriched
 **Source URL:** https://pubmed.ncbi.nlm.nih.gov/2330030/

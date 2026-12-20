@@ -1,5 +1,7 @@
 # Criteria for number of embryos to transfer: a committee opinion
 
+> **Correction 2026-12-20:** the citation for SEM-142 is ASRM and SART Practice Committees. Fertil Steril 2013;99:44-46 (PubMed ID 23095140; "Criteria for number of embryos to transfer: a committee opinion"). It was stored as "ASRM/SART Practice Committees. Fertil Steril 2013;99:37" with PubMed ID 23083924, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
+
 **Citation:** ASRM/SART Practice Committees, Fertil Steril 2013;99:37
 **PMID:** 23083924
 **SEM-ID:** SEM-142

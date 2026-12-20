@@ -1,4 +1,6 @@
 # The Androgen Excess and PCOS Society criteria for the polycystic ovary syndrome: the complete task force report
+
+> **Correction 2026-12-20:** the citation for SEM-063 is Azziz R et al. J Clin Endocrinol Metab 2006;91:4237-45 (PubMed ID 16940456; "Positions statement: criteria for defining polycystic ovary syndrome as a predominantly hyperandrogenic syndrome: an Androgen Excess Society guideline"). It was stored as "Azziz et al. JCE&M 2006" with PubMed ID 16595577, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **Seminal ID:** SEM-063 | **PMID:** 16595577 | **Year:** 2006 | **Journal:** J Clin Endocrinol Metab
 **Coverage:** abstract-enriched
 **Abstract Status:** The local PMID lookup for 16595577 resolved to an unrelated plant signaling paper in `SEMINAL_PAPERS/abstracts/batch_1.txt`; no matching local abstract for this assigned study was identified, so this extract is derived from the batch `keyFinding` only.

@@ -1,4 +1,6 @@
 # Fallopian Tube Catheterization in the Treatment of Proximal Tubal Obstruction: A Systematic Review and Meta-analysis
+
+> **Correction 2026-12-20:** the citation for SEM-004 is De Silva PM et al. Hum Reprod 2017;32:836-852 (PubMed ID 28184438; "Fallopian tube catheterization in the treatment of proximal tubal obstruction: a systematic review and meta-analysis"). It was stored as "De Silva PM et al. Hum Reprod 2017;32:836-52" with PubMed ID 29025019, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-004 | **PMID:** 28184438 | **Year:** 2017 | **Category:** Seminal Paper
 **DOI:** 10.1093/humrep/dex022 | **Journal:** Human Reproduction
 **Coverage:** full-text

@@ -1,4 +1,6 @@
 # Assisted Hatching on Assisted Conception (in vitro fertilisation (IVF) and intracytoplasmic sperm injection (ICSI))
+
+> **Correction 2026-12-20:** the citation for SEM-012 is Carney SK et al. Cochrane Database Syst Rev 2012;(12):CD001894 (PubMed ID 23235584; "Assisted hatching on assisted conception (in vitro fertilisation (IVF) and intracytoplasmic sperm injection (ICSI)"). It was stored as "Carney SK et al. Cochrane 2012" with PubMed ID 23997878, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-012 | **PMID:** 23235584 | **Year:** 2012 | **Category:** Seminal Paper
 **DOI:** 10.1002/14651858.CD001894.pub5 | **Journal:** Cochrane Database of Systematic Reviews
 **Coverage:** full-text

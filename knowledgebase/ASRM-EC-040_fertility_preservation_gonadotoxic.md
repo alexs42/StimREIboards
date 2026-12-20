@@ -1,5 +1,5 @@
 # Fertility Preservation and Reproduction in Patients Facing Gonadotoxic Therapies or Gonadectomy: an Ethics Committee Opinion
-**ASRM ID:** ASRM-EC-002 | **Year:** 2026 | **Category:** Ethics Committee
+**ASRM ID:** ASRM-EC-040 (filed as ASRM-EC-002 until 2026-12-20) | **Year:** 2026 | **Category:** Ethics Committee
 **Source URL:** https://www.asrm.org/practice-guidance/ethics-opinions/fertility-preservation-and-reproduction-in-patients-facing-gonadotoxic-therapies-or-gonadectomy-an-ethics-committee-opinion-2026/
 **Citation:** Fertil Steril 2026;125(2):260-266. DOI: 10.1016/j.fertnstert.2025.12.002
 

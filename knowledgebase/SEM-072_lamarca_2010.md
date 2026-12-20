@@ -1,4 +1,6 @@
 # Anti-Mullerian hormone (AMH) as a predictive marker in assisted reproductive technology (ART)
+
+> **Correction 2026-12-20:** the citation for SEM-072 is La Marca A et al. Hum Reprod Update 2010;16:113-30 (PubMed ID 19793843; "Anti-Mullerian hormone (AMH) as a predictive marker in assisted reproductive technology (ART)"). It was stored as "La Marca et al. Hum Reprod Update 2010" with PubMed ID 19884592, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-072 | **PMID:** 19793843 | **Year:** 2010 | **Category:** Seminal Paper
 **DOI:** 10.1093/humupd/dmp036 | **Journal:** Human Reproduction Update
 **Coverage:** full-text

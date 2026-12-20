@@ -1,4 +1,6 @@
 # Live births after single blastocyst transfer with or without preimplantation genetic screening: a systematic review and meta-analysis
+
+> **Correction 2026-12-20:** the citation for SEM-060 is Papanikolaou EG et al. N Engl J Med 2006;354:1139-46 (PubMed ID 16540614; "In vitro fertilization with single blastocyst-stage versus single cleavage-stage embryos"). It was stored as "Papanikolaou EG et al. Hum Reprod 2006;21:145-50" with PubMed ID 16267079, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **Seminal ID:** SEM-060 | **PMID:** 16267079 | **Year:** 2006 | **Journal:** Hum Reprod
 **Coverage:** abstract-enriched
 **Abstract Status:** The local PMID lookup for 16267079 resolved to an unrelated Bioinformatics paper in `SEMINAL_PAPERS/abstracts/batch_1.txt`; no matching local abstract for this assigned study was identified, so this extract is derived from the batch `keyFinding` only.

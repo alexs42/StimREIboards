@@ -1,4 +1,6 @@
 # Histological dating of timed endometrial biopsy tissue is not related to fertility status
+
+> **Correction 2026-12-20:** the citation for SEM-055 is Coutifaris C et al. Fertil Steril 2004;82:1264-72 (PubMed ID 15533340; "Histological dating of timed endometrial biopsy tissue is not related to fertility status"). It was stored as "Coutifaris C et al. N Engl J Med 2004;351:2262" with PubMed ID 15028824, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **Seminal ID:** SEM-055 | **PMID:** 15028824 | **Year:** 2004 | **Journal:** N Engl J Med
 **Coverage:** abstract-enriched
 **Abstract Status:** The local PMID lookup for 15028824 resolved to an unrelated pancreatic cancer paper in `SEMINAL_PAPERS/abstracts/batch_1.txt`; no matching local abstract for this assigned study was identified, so this extract is derived from the batch `keyFinding` only.

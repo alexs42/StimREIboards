@@ -1,4 +1,6 @@
 # Effectiveness of Bilateral Tubotubal Anastomosis in a Large Outpatient Population
+
+> **Correction 2026-12-20:** the citation for SEM-042 is Berger GS et al. Hum Reprod 2016;31:1120-5 (PubMed ID 26980770; "Effectiveness of bilateral tubotubal anastomosis in a large outpatient population"). It was stored as "Berger GS et al. Hum Reprod 2016" with PubMed ID 27927843, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-042 | **PMID:** 26980770 | **Year:** 2016 | **Category:** Seminal Paper
 **DOI:** 10.1093/humrep/dew038 | **Journal:** Human Reproduction
 **Coverage:** full-text

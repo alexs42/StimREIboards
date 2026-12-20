@@ -1,5 +1,7 @@
 # Management of Asherman Syndrome (2014)
 
+> **Correction 2026-12-20:** the citation for SEM-198 is Conforti A et al. Reprod Biol Endocrinol 2013;11:118 (PubMed ID 24373209; "The management of Asherman syndrome: a review of literature"). It was stored as "Conforti A et al. Reprod Biomed Online 2014;29:441-53" with PubMed ID 25246120, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
+
 **Authors:** Conforti A et al.  
 **Journal:** Reprod Biomed Online  
 **PMID:** 25246120  

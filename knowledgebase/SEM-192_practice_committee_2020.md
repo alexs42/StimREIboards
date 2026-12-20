@@ -1,4 +1,6 @@
 # Carrier screening for genetic conditions
+
+> **Correction 2026-12-20:** SEM entry withdrawn. The citation stored for it ("Practice Committee ASRM. Fertil Steril 2020;114:265-75", PubMed ID 32622659) could not be matched to any publication, so the entry was removed from the study guide. Do not rely on this note.
 **ID:** SEM-192 | **PMID:** 32622659 | **Year:** 2020 | **Category:** Seminal Paper
 **DOI:** [VERIFY: not recoverable from the assigned local source] | **Journal:** Fertil Steril
 **Coverage:** abstract-enriched [VERIFY: assigned PMID 32622659 resolves locally to an unrelated Fertil Steril comment, and no title-matched abstract was recoverable in the batch files]

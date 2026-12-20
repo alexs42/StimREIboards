@@ -1,4 +1,6 @@
 # ASRM Ethics Committee: Ethics in Embryo Research (2021)
+
+> **Correction 2026-12-20:** the citation for SEM-129 is ASRM Ethics in Embryo Research Task Force. Fertil Steril 2020;113:270-294 (PubMed ID 32106974; "Ethics in embryo research: a position statement by the ASRM Ethics in Embryo Research Task Force and the ASRM Ethics Committee"). It was stored as "ASRM Ethics Committee. Fertil Steril 2021;116:1259" with PubMed ID N/A, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-129 | **PMID:** N/A | **Year:** 2021 | **Category:** Professional Standard
 **Coverage:** reference-only
 

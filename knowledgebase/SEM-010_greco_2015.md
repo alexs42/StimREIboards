@@ -1,5 +1,7 @@
 # Healthy Babies after Intrauterine Transfer of Mosaic Aneuploid Blastocysts
 
+> **Correction 2026-12-20:** the citation for SEM-010 is Greco E et al. N Engl J Med 2015;373:2089-90 (first mosaic embryo transfers) (PubMed ID 26581010; "Healthy Babies after Intrauterine Transfer of Mosaic Aneuploid Blastocysts"). It was stored as "Greco E et al. N Engl J Med 2015;373:2089 (first mosaic transfers)" with PubMed ID 26260813, which is a different article. This note was already written from the corrected record.
+
 **SEM ID:** SEM-010 | **Batch PMID:** 26260813 | **Verified PMID:** 26581010 | **Year:** 2015 | **Category:** Seminal Paper
 **Coverage:** abstract-enriched
 **Source URL:** https://pubmed.ncbi.nlm.nih.gov/26581010/
