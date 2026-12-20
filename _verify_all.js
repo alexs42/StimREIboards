@@ -43,6 +43,8 @@ const knIds = new Set(keyNumbers.map(k => k.id));
 const citIds = new Set(citations.map(c => c.id));
 const topicIds = new Set(topics.map(t => t.id));
 const defIds = new Set(definitions.map(d => d.id));
+const seminals = loadJSON('_seminal_citations.json') || [];
+const semMap = new Map(seminals.map(s => [s.id, s]));
 
 // ─── Issue collection ─────────────────────────────────────
 const issues = [];
@@ -90,9 +92,18 @@ cards.forEach(c => {
       // Seminal citations (SEM-###) are external papers — not expected in _citations.json
       if (cit.seminal || cit.id.startsWith('SEM-')) {
         if (!cit.pmid) issue('MINOR', 'card-citation', id, `Seminal citation "${cit.id}" missing PMID`);
+        const canon = semMap.get(cit.id);
+        if (!canon) {
+          issue('MAJOR', 'card-sem-orphan', id, `Seminal "${cit.id}" not in _seminal_citations.json`);
+        } else if (cit.pmid && canon.pmid && canon.pmid !== 'N/A' && cit.pmid !== canon.pmid) {
+          issue('MAJOR', 'card-sem-pmid', id, `Seminal "${cit.id}" PMID mismatch: card=${cit.pmid} canonical=${canon.pmid}`);
+        }
       } else if (!citIds.has(cit.id)) {
         issue('MAJOR', 'card-citation-broken', id, `Citation "${cit.id}" not in _citations.json`);
       }
+    } else if (cit.seminal && cit.pmid) {
+      // Inline seminal citation without canonical SEM-ID — valid pattern for papers not in _seminal_citations.json
+      issue('INFO', 'card-citation', id, `Citation[${i}] is inline seminal (PMID ${cit.pmid}, no SEM-ID)`);
     } else {
       issue('MAJOR', 'card-citation', id, `Citation[${i}] has no id field`);
     }
@@ -109,9 +120,21 @@ cards.forEach(c => {
     else if (!knIds.has(ref)) issue('MAJOR', 'card-xref-kn', id, `relatedNumbers "${ref}" not in _key_numbers.json`);
   });
 
-  // Distractors (should have 3 for quiz mode)
+  // Distractors (should have 3 for quiz mode, all plain strings, NBME-compliant)
   const distractors = c.front?.distractors || [];
-  if (distractors.length < 3) issue('MINOR', 'card-distractor', id, `Only ${distractors.length} distractors (need 3)`);
+  if (distractors.length < 3) issue('MAJOR', 'card-distractor', id, `Only ${distractors.length} distractors (need 3)`);
+  distractors.forEach((d, i) => {
+    if (typeof d !== 'string') issue('MAJOR', 'card-distractor-type', id, `Distractor[${i}] is ${typeof d}, not string`);
+    else {
+      if (/^[A-Da-d][:.)]\s/.test(d)) issue('MAJOR', 'card-distractor-prefix', id, `Distractor[${i}] has letter prefix`);
+      if (/\(wrong\b/i.test(d)) issue('MAJOR', 'card-distractor-explain', id, `Distractor[${i}] contains "(wrong..." explanation`);
+      if (d.length > 200) issue('MINOR', 'card-distractor-long', id, `Distractor[${i}] is ${d.length} chars (>200)`);
+      if (d.length < 15) issue('MINOR', 'card-distractor-short', id, `Distractor[${i}] is only ${d.length} chars (<15)`);
+    }
+  });
+  // correctChoice field (concise MCQ answer)
+  if (!c.front?.correctChoice) issue('MINOR', 'card-correctChoice', id, 'Missing front.correctChoice');
+  else if (c.front.correctChoice.length > 200) issue('MINOR', 'card-correctChoice', id, `correctChoice is ${c.front.correctChoice.length} chars (>200)`);
 
   // New expert fields
   if (!c.back?.mechanism) issue('MINOR', 'card-expert', id, 'Missing mechanism');
@@ -157,7 +180,7 @@ topics.forEach(ts => {
   // Citations — only flag ASRM-prefixed IDs as broken; external refs are informational
   (ts.citations || []).forEach((cit, i) => {
     const citStr = typeof cit === 'string' ? cit : (cit?.id || '');
-    if (citStr.match(/^ASRM-/)) {
+    if (citStr.match(/^(ASRM|ESHRE)-/)) {
       if (!citIds.has(citStr)) issue('MAJOR', 'topic-citation-broken', id, `Citation "${citStr}" not in _citations.json`);
     } else if (citStr) {
       issue('INFO', 'topic-citation-external', id, `External citation: "${citStr.slice(0,60)}"`);
@@ -221,7 +244,7 @@ tutorials.forEach(tut => {
   // Citations — only flag ASRM-prefixed IDs as broken; external refs are informational
   (tut.citations || []).forEach((cit, i) => {
     const citStr = typeof cit === 'string' ? cit : (cit?.id || '');
-    if (citStr.match(/^ASRM-/)) {
+    if (citStr.match(/^(ASRM|ESHRE)-/)) {
       if (!citIds.has(citStr)) issue('MAJOR', 'tut-citation-broken', id, `Citation "${citStr}" not in _citations.json`);
     } else if (citStr) {
       issue('INFO', 'tut-citation-external', id, `External citation: "${citStr.slice(0,60)}"`);

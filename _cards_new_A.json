@@ -15,10 +15,11 @@
       "stem": "A 28-year-old G0 with regular cycles and no infertility history presents for preconception counseling. An AMH drawn at her annual exam returns at 0.4 ng/mL. Her AFC is 6. She asks whether she should freeze her eggs immediately.",
       "question": "How should you counsel this patient regarding her low AMH in the context of untested fertility? Should ovarian reserve markers be used to recommend planned oocyte cryopreservation?",
       "distractors": [
-        "Recommend immediate egg freezing because AMH <1 ng/mL predicts inability to conceive (EAGER trial showed low AMH predicts similar cumulative pregnancy rates in non-infertile women)",
-        "Refer directly for IVF because she has diminished ovarian reserve (DOR markers predict oocyte yield, not reproductive potential -- she is not infertile)",
-        "Reassure completely and dismiss AMH as meaningless (low AMH is clinically relevant for IVF dosing and may warrant expedited family planning counseling, though it should not be used as a fertility test)"
-      ]
+        "Use low AMH below 1 ng/mL to diagnose reduced natural fertility and recommend immediate egg freezing",
+        "Use normal AMH to delay pregnancy because ovarian reserve testing predicts reproductive lifespan better than age",
+        "Use low AFC to start IVF early because poor oocyte yield predicts low natural conception chances in the next year"
+      ],
+      "correctChoice": "Do not use low AMH or AFC to diagnose infertility or recommend egg freezing in women with untested fertility"
     },
     "back": {
       "answer": "Do NOT use ovarian reserve markers as a fertility test in women with untested fertility. Do NOT use markers to recommend planned oocyte cryopreservation. Counsel that AMH and AFC predict oocyte yield but are poor independent predictors of reproductive potential (pregnancy/live birth). The EAGER trial showed that low AMH (<1 ng/mL) resulted in similar cumulative pregnancy rates in non-infertile women.",
@@ -45,7 +46,8 @@
         {
           "short": "Steiner AZ et al. (EAGER trial), JAMA 2017",
           "seminal": true,
-          "id": "SEM-001"
+          "id": "SEM-001",
+          "pmid": "29049585"
         }
       ],
       "grade": "A",
@@ -75,10 +77,11 @@
       "stem": "An REI colleague tells a fellow that all women with TSH >2.5 mIU/L who are trying to conceive should be started on levothyroxine before IVF, citing the historical standard of care.",
       "question": "What changed in the ASRM 2024 SCH guideline, and why did prior meta-analyses showing treatment benefit collapse?",
       "distractors": [
-        "The 2024 guideline lowered the threshold further to TSH >2.0 mIU/L (the guideline RAISED the actionable threshold to 4.12 mIU/L and recommended against treatment)",
-        "New RCTs demonstrated levothyroxine improves IVF live birth rates (three high-quality RCTs showed NO neurodevelopmental benefit, and treatment has NOT been proven to reduce pregnancy loss)",
-        "The paradigm shifted because thyroid antibodies were found to be the real driver, not TSH (the guideline also recommends AGAINST screening for thyroid antibodies in asymptomatic infertility patients)"
-      ]
+        "Use a default TSH upper limit of 2.5 mIU/L and start levothyroxine before IVF to reduce miscarriage",
+        "Use a default TSH upper limit of 3.0 mIU/L and treat only thyroid-antibody positive patients before fertility treatment",
+        "Use a default TSH upper limit of 4.12 mIU/L but still treat SCH routinely because the pooled benefit remained robust"
+      ],
+      "correctChoice": "Use a default TSH upper limit of 4.12 mIU/L and avoid routine levothyroxine for SCH when trying to conceive"
     },
     "back": {
       "answer": "The 2024 ASRM guideline recommends a default TSH upper limit of 4.12 mIU/L (not 2.5), states that SCH is NOT associated with increased miscarriage risk, that TSH 2.5-4.0 mIU/L is NOT associated with miscarriage, and recommends AGAINST treating SCH with levothyroxine in women desiring pregnancy. Prior meta-analyses were driven by the Abdel Rahman et al. (2011) study, which was excluded for significant data integrity concerns (effect sizes 4-8x larger than other trials). The Cochrane review also excluded it for high risk of error.",
@@ -137,10 +140,11 @@
       "stem": "A 34-year-old man presents with severe oligozoospermia (2 million/mL), normal FSH, normal testosterone, and normal testis size bilaterally.",
       "question": "Is Y-chromosome microdeletion testing indicated in this patient?",
       "distractors": [
-        "No, Y-microdeletion testing is only indicated for azoospermic men, not oligospermic men (testing is indicated for severe oligozoospermia <5 million/mL)",
-        "Yes, but only after karyotype returns normal (both should be ordered simultaneously with severe oligospermia)",
-        "No, because normal FSH and testis size suggest obstructive pathology where Y-microdeletions are irrelevant (normal volume/FSH with oligospermia does not exclude non-obstructive causes; the indication is concentration-based)"
-      ]
+        "Order Y-chromosome microdeletion testing only when FSH is elevated because concentration alone does not trigger testing",
+        "Order CFTR testing instead of Y-microdeletion because normal testis size suggests obstructive azoospermia",
+        "Order Y-chromosome microdeletion testing only for azoospermia because severe oligozoospermia still predicts retrieval"
+      ],
+      "correctChoice": "Order Y-chromosome microdeletion testing with karyotype for sperm concentration below 5 million per mL"
     },
     "back": {
       "answer": "Yes. Y-chromosome microdeletion testing is indicated for azoospermia OR severe oligozoospermia (<5 million/mL). This patient's concentration of 2 million/mL meets the threshold. It should be ordered alongside karyotype. The result directly affects prognosis: AZFa or AZFb deletions predict no sperm retrieval, while AZFc deletions have at least 50% retrieval success with micro-TESE.",
@@ -199,10 +203,11 @@
       "stem": "A 31-year-old G0 undergoes HSG showing bilateral proximal tubal obstruction. She has regular cycles, normal ovarian reserve, and a normal semen analysis from her partner. She is distraught and asks whether IVF is her only option.",
       "question": "What is the false-positive rate for HSG-diagnosed proximal tubal blockage, and what is the next step?",
       "distractors": [
-        "HSG false-positive rate for proximal blockage is only 10%; proceed to laparoscopic assessment (the false-positive rate is 60%, not 10%)",
-        "The bilateral finding is definitive; proceed directly to IVF (60% of apparent proximal blockage on HSG resolves spontaneously or is patent on repeat testing)",
-        "Order chlamydia antibody testing to differentiate true from false obstruction (chlamydia antibody testing has sensitivity of 40-50% for distal disease; it does not help characterize proximal blockage)"
-      ]
+        "Treat bilateral proximal blockage on a single HSG as definitive tubal infertility and counsel IVF immediately",
+        "Treat bilateral proximal blockage on one HSG as an indication for laparoscopy because repeat HSG adds little",
+        "Treat bilateral proximal blockage on a single HSG as likely cervical artifact and simply repeat semen analysis first"
+      ],
+      "correctChoice": "Treat bilateral proximal blockage on one HSG as possibly false-positive in 60% and repeat HSG or cannulate before IVF"
     },
     "back": {
       "answer": "60% of patients with apparent proximal tubal blockage on HSG show tubal patency on repeat HSG performed approximately one month later, or on subsequent laparoscopy. The next step is to repeat the HSG in one month or proceed directly to selective tubal cannulation. Do not rush to IVF based on a single HSG showing proximal obstruction.",
@@ -262,10 +267,11 @@
       "stem": "A 26-year-old female athlete with hypothalamic amenorrhea (WHO Type I anovulation) is undergoing gonadotropin ovulation induction. Monitoring shows 4 follicles >14 mm and the physician considers using a GnRH agonist trigger instead of hCG to reduce OHSS risk.",
       "question": "Is a GnRH agonist trigger appropriate for this patient?",
       "distractors": [
-        "Yes, GnRH agonist trigger is always preferred over hCG when multiple follicles are present (GnRH agonist trigger is contraindicated in WHO Type I patients due to inadequate pituitary LH stores)",
-        "Yes, but use a dual trigger protocol combining agonist with low-dose hCG (the fundamental problem remains -- agonist trigger requires endogenous LH stores which this patient lacks)",
-        "No, because she only has 4 follicles which does not meet OHSS risk criteria (the correct answer is no, but not because of follicle count -- it is because GnRH agonist trigger requires endogenous pituitary LH stores, which are absent in hypogonadotropic hypogonadism)"
-      ]
+        "Use GnRH agonist trigger in WHO type I anovulation because low endogenous LH makes the pituitary more responsive",
+        "Use GnRH agonist trigger in WHO type I anovulation whenever there are more than 3 follicles to eliminate OHSS risk",
+        "Use GnRH agonist trigger in WHO type I anovulation if trigger-day LH exceeds 5 IU/L because that confirms reserve"
+      ],
+      "correctChoice": "Avoid GnRH agonist trigger in WHO type I anovulation because an unprimed pituitary cannot mount an adequate LH surge"
     },
     "back": {
       "answer": "No. GnRH agonist trigger is contraindicated in WHO Type I (hypogonadotropic hypogonadism) because these patients lack adequate pituitary LH stores. The agonist trigger works by inducing an endogenous LH surge from the pituitary, which requires intact GnRH receptor signaling and gonadotropin reserves. In hypothalamic amenorrhea, the pituitary has not been primed by endogenous GnRH pulsatility, so the agonist cannot elicit a sufficient LH surge.",
@@ -324,10 +330,11 @@
       "stem": "A 33-year-old woman undergoing IVF has a 10-pack-year smoking history. She quit 6 months ago. Her partner continues to smoke at home.",
       "question": "What is the pathophysiologic mechanism by which smoking increases ectopic pregnancy risk, and does passive smoke exposure have reproductive consequences comparable to active smoking?",
       "distractors": [
-        "Smoking increases ectopic risk through direct tubal scarring, and passive smoke is clinically insignificant (the mechanism is through ciliary dysfunction and oocyte pickup impairment, not scarring; passive smoke produces reproductive consequences as great as active smoking)",
-        "The ectopic risk is primarily through thrombotic effects on the tubal vasculature, and passive smoke only affects respiratory outcomes (the mechanism involves ciliary beat frequency and cumulus complex pickup; passive smoke clinical pregnancy rates are comparable to active smokers)",
-        "Smoking causes tubal infection leading to ectopic risk, and she should be fully protected since she quit 6 months ago (the mechanism is functional, not infectious; ectopic risk normalizes 10 years post-cessation, not immediately)"
-      ]
+        "Smoking raises ectopic risk mainly by thickening cervical mucus, and passive smoke has only minimal reproductive effects",
+        "Smoking raises ectopic risk mainly by worsening embryo quality, and passive smoke matters only for male semen parameters",
+        "Smoking raises ectopic risk through uterine hypercontractility, and passive smoke harms IVF less than active smoking"
+      ],
+      "correctChoice": "Smoking slows fimbrial pickup and tubal ciliary beating, raising ectopic risk; passive smoke harms fertility similarly"
     },
     "back": {
       "answer": "Smoking increases ectopic pregnancy risk through inhibition of oocyte-cumulus complex pickup by the fimbriae and reduced ciliary beat frequency in the fallopian tube, impairing tubal transport. The ectopic OR is 3.5 (95% CI 1.4-8.6) for heavy smokers (>20 cigarettes/day). Critically, passive smoke exposure produces reproductive consequences as great as active smoking, with clinical pregnancy rates comparable to active smokers.",
@@ -382,10 +389,11 @@
       "stem": "Step 1: A 39-year-old G0 presents with 8 months of infertility. Evaluation shows normal ovulation, patent tubes on HSG, AFC 10, AMH 1.8 ng/mL, and normal semen analysis. She is diagnosed with unexplained infertility.\n\nStep 2: You initiate letrozole-IUI for 3 cycles. All three fail.\n\nStep 3: She asks whether to try gonadotropin-IUI next or proceed directly to IVF.",
       "question": "At each step, what is the evidence-based recommendation? What trial data support your recommendation at Step 3 specifically for women >=38?",
       "distractors": [
-        "Step 1: Begin with timed intercourse with clomiphene (NOT recommended -- CC with TI is not better than expectant management for unexplained infertility)",
-        "Step 3: Proceed to gonadotropin-IUI for 3 cycles before IVF (the FASTT trial and age-specific data show women >=38 benefit from immediate IVF over gonadotropin-IUI)",
-        "Step 3: Continue oral agent IUI for 3 more cycles given her adequate ovarian reserve (3-4 cycles of oral-IUI is the recommended course before escalation; continuing adds time without improved cumulative outcome at her age)"
-      ]
+        "Diagnose infertility only after 12 months at age 39, then begin gonadotropin-IUI before any oral-agent cycles",
+        "Diagnose infertility after 6 months at age 39, then continue oral-agent IUI until 6 failed cycles before IVF",
+        "Diagnose infertility after 6 months at age 39, then insert gonadotropin-IUI between oral-agent IUI and IVF"
+      ],
+      "correctChoice": "Diagnose infertility after 6 months at age 39, try 3-4 cycles of oral-agent IUI, then move directly to IVF"
     },
     "back": {
       "answer": "Step 1: Appropriate -- unexplained infertility diagnosis at 6+ months for age >=35 with completed evaluation. Step 2: Oral agent-IUI (CC or letrozole) for 3-4 cycles is correct first-line. Step 3: Proceed directly to IVF, bypassing gonadotropin-IUI. For women >=38, data show immediate IVF is superior: LBR 31.4% vs. CC-IUI 15.7% vs. FSH-IUI 13.5% after 2 cycles. The FASTT trial demonstrated that an accelerated protocol (skipping gonadotropin-IUI and going directly from oral-IUI to IVF) shortened time to pregnancy by 3 months (8 vs. 11 months, HR 1.25, P=0.045) without reducing cumulative pregnancy rates.",
@@ -414,7 +422,8 @@
         {
           "short": "Reindollar et al. (FASTT trial), Fertil Steril 2010",
           "seminal": true,
-          "id": "SEM-005"
+          "id": "SEM-005",
+          "pmid": "19531445"
         }
       ],
       "grade": "A",
@@ -446,10 +455,11 @@
       "stem": "A 32-year-old G3P0 with three consecutive first-trimester losses presents for RPL evaluation. She has no personal or family history of thrombotic events. A colleague suggests ordering a full thrombophilia panel including Factor V Leiden, prothrombin gene mutation, protein C, protein S, and antithrombin III in addition to antiphospholipid antibodies.",
       "question": "Is routine inherited thrombophilia screening recommended for recurrent pregnancy loss?",
       "distractors": [
-        "Yes, all women with RPL should have complete thrombophilia testing because inherited thrombophilias double miscarriage risk (prospective cohorts have failed to confirm the association seen in retrospective case-control studies)",
-        "Yes, because anticoagulation therapy for thrombophilia-positive RPL patients improves live birth rates (RCTs of LMWH for inherited thrombophilia-associated RPL have NOT shown benefit)",
-        "No, but only because treatment is contraindicated in pregnancy (treatment is not contraindicated; heparin is safe in pregnancy. The issue is that screening is not recommended because even positive results do not lead to proven effective therapy)"
-      ]
+        "Order routine inherited thrombophilia screening in all RPL patients because factor V Leiden explains many early losses",
+        "Order routine inherited thrombophilia screening after two losses if antiphospholipid antibodies are negative",
+        "Order routine inherited thrombophilia screening before uterine imaging because results guide anticoagulation"
+      ],
+      "correctChoice": "Do not order routine inherited thrombophilia screening for RPL without a personal or strong family history of VTE"
     },
     "back": {
       "answer": "No. Routine thrombophilia screening is NOT recommended for RPL. ASRM states that prospective cohort studies have failed to confirm the association between inherited thrombophilias and recurrent pregnancy loss that was suggested by earlier retrospective case-control studies. Furthermore, even when thrombophilias are identified, anticoagulation therapy has not been proven to improve outcomes in RPL patients without antiphospholipid syndrome.",
@@ -504,10 +514,11 @@
       "stem": "A 36-year-old man with low testosterone (220 ng/dL) and oligozoospermia (8 million/mL) was started on exogenous testosterone replacement by his PCP for fatigue and low libido. He presents 4 months later with azoospermia.",
       "question": "Why does exogenous testosterone suppress spermatogenesis, and what alternatives should have been used?",
       "distractors": [
-        "Testosterone directly damages Sertoli cells, causing irreversible germinal aplasia (the mechanism is HPG axis suppression, not direct toxicity; it is typically reversible upon discontinuation)",
-        "Testosterone decreases estrogen levels needed for spermatogenesis (testosterone increases aromatization to estrogen; the mechanism is suppression of FSH and intratesticular testosterone via negative feedback)",
-        "Exogenous testosterone competes with dihydrotestosterone at the androgen receptor in the testis (the mechanism is central, not peripheral -- negative feedback on hypothalamic GnRH and pituitary gonadotropins)"
-      ]
+        "Exogenous testosterone raises intratesticular testosterone but lowers motility; add IUI rather than changing therapy",
+        "Exogenous testosterone suppresses only FSH, so spermatogenesis recovers if LH remains normal and libido improves",
+        "Exogenous testosterone supports Sertoli function above 300 ng/dL, so azoospermia means obstruction"
+      ],
+      "correctChoice": "Exogenous testosterone suppresses GnRH, LH, and FSH; use clomiphene, hCG, or an aromatase inhibitor instead"
     },
     "back": {
       "answer": "Exogenous testosterone suppresses the hypothalamic-pituitary-gonadal axis through negative feedback, reducing GnRH pulsatility, FSH, and LH secretion. Without LH stimulation, Leydig cell intratesticular testosterone (which must be 50-100x higher than serum levels for spermatogenesis) plummets. Without FSH, Sertoli cell support of spermatogenesis fails. Alternatives include SERMs (clomiphene, tamoxifen), aromatase inhibitors, and hCG -- all of which raise endogenous testosterone while preserving or enhancing gonadotropin secretion.",
@@ -567,10 +578,11 @@
       "stem": "A 34-year-old undergoing her second IVF cycle has a visible hydrosalpinx on transvaginal ultrasound. Her first IVF cycle with 2 good-quality blastocysts transferred resulted in a chemical pregnancy only. She is concerned that salpingectomy will damage her already borderline ovarian reserve (AMH 1.1 ng/mL).",
       "question": "Is salpingectomy indicated, and does it impair ovarian reserve?",
       "distractors": [
-        "Salpingectomy is unnecessary because the hydrosalpinx effect is overstated (hydrosalpinges reduce IVF pregnancy, implantation, and delivery rates by approximately 50%; salpingectomy is Grade A recommended)",
-        "Salpingectomy should be avoided because it significantly reduces AMH and antral follicle count (the preponderance of evidence shows salpingectomy does NOT impair ovarian reserve or stimulation parameters)",
-        "Aspiration of the hydrosalpinx at egg retrieval is equivalent to salpingectomy (aspiration is superior to no intervention but inferior to salpingectomy, which remains the gold standard)"
-      ]
+        "Avoid salpingectomy for ultrasound-visible hydrosalpinx because AMH near 1 ng/mL predicts reserve loss",
+        "Perform hydrosalpinx aspiration at transfer because it matches salpingectomy while better preserving ovarian response",
+        "Delay salpingectomy until two failed IVF cycles because hydrosalpinges lower implantation only in severe tubal disease"
+      ],
+      "correctChoice": "Perform salpingectomy for ultrasound-visible hydrosalpinx before IVF; it improves outcomes without harming reserve"
     },
     "back": {
       "answer": "Yes. Salpingectomy is indicated for surgically irreparable hydrosalpinx prior to IVF -- this is a Grade A recommendation. Salpingectomy does NOT impair ovarian reserve. The preponderance of evidence shows no difference in stimulation parameters or IVF outcomes after salpingectomy. Hydrosalpinges visible on ultrasound reduce IVF pregnancy, implantation, and delivery rates by approximately 50%.",
@@ -629,10 +641,11 @@
       "stem": "A 30-year-old man with 18 months of infertility has a normal semen analysis. Physical exam reveals no palpable varicocele. A scrotal ultrasound, ordered by his PCP, shows a left-sided subclinical varicocele with reflux on Valsalva.",
       "question": "Is varicocele repair indicated for this patient?",
       "distractors": [
-        "Yes, any varicocele with documented reflux should be repaired (subclinical varicoceles detected only on imaging should NOT be repaired per AUA/ASRM guidelines)",
-        "Yes, because varicocele repair may improve future fertility potential even with normal SA (no benefit has been demonstrated for repair of subclinical varicoceles)",
-        "No, but routine scrotal ultrasound was appropriate as part of male infertility evaluation (routine scrotal ultrasound is NOT recommended for initial male infertility evaluation per AUA/ASRM)"
-      ]
+        "Repair an ultrasound-only varicocele with normal semen because reflux on Valsalva confirms a treatable fertility lesion",
+        "Repair any left-sided varicocele before 2 years of infertility because earlier ligation prevents later semen decline",
+        "Repair an ultrasound-only varicocele with normal semen only after adding DNA fragmentation to confirm oxidative stress"
+      ],
+      "correctChoice": "Do not repair an ultrasound-only varicocele with normal semen; reserve repair for palpable lesions with abnormal semen"
     },
     "back": {
       "answer": "No. Do NOT operate on subclinical (imaging-only) varicoceles -- no benefit has been demonstrated. Varicocele repair is indicated only for clinically palpable varicoceles in men with abnormal semen parameters who are in couples with otherwise unexplained infertility. Furthermore, routine scrotal ultrasound is NOT recommended as part of the initial male infertility evaluation per AUA/ASRM guidelines.",
@@ -684,10 +697,11 @@
       "stem": "A 36-year-old woman with BMI 42 kg/m2 and 2 years of anovulatory infertility is referred for IVF after failing letrozole and metformin. Your clinic has a BMI cutoff of 40 for IVF treatment. She asks if weight loss before IVF will improve her live birth rate.",
       "question": "What does ASRM say about BMI cutoffs for ART access, and does pre-IVF weight loss improve live birth rates in ovulatory women?",
       "distractors": [
-        "ASRM endorses a BMI cutoff of 40 for IVF based on safety and efficacy data (no society-wide BMI threshold for ART exists; obesity should NOT be sole criterion for denying treatment)",
-        "Pre-IVF weight loss consistently improves LBR in all populations (pre-IVF weight loss has NOT improved LBR in ovulatory women in RCTs)",
-        "Obese women have equivalent euploid miscarriage rates to non-obese women, so obesity mainly affects oocyte retrieval logistics (euploid miscarriage rate in obese women is 46-58% vs. 34-37% in non-obese, suggesting endometrial/implantation effects)"
-      ]
+        "Use BMI 40 as a universal ART contraindication because ASRM endorses a society-wide safety cutoff",
+        "Require pre-IVF weight loss in all obese women because live birth improves once BMI falls below 35",
+        "Use obesity alone to delay ART because miscarriage risk falls only after bariatric surgery and a 12-18 month wait"
+      ],
+      "correctChoice": "Do not use obesity alone to deny ART, and do not promise pre-IVF weight loss will raise live birth in ovulatory women"
     },
     "back": {
       "answer": "ASRM states that obesity should NOT be the sole criterion for denying treatment access, and no society-wide BMI threshold for ART exists. Pre-IVF weight loss has NOT improved live birth rates in ovulatory women. However, obesity increases miscarriage risk (OR 1.31, 95% CI 1.18-1.46), recurrent miscarriage risk (OR 1.75), and euploid miscarriage rate (46-58% vs. 34-37% in non-obese). Bariatric surgery patients should defer pregnancy a minimum of 12-18 months post-procedure.",
@@ -740,10 +754,11 @@
       "stem": "A 29-year-old G4P0 with four consecutive first-trimester losses is found to have a partial septate uterus and a balanced reciprocal translocation (carrier) on karyotype. She asks whether IVF with PGT for the translocation should be her next step.",
       "question": "For RPL patients who are balanced translocation carriers, is IVF/PGT recommended over natural conception? Should the septate uterus be addressed first?",
       "distractors": [
-        "IVF/PGT is the standard recommendation for all balanced translocation RPL carriers (ASRM states that cumulative natural conception LBR of 55-74% exceeds IVF/PGT LBR of 31-35% per cycle)",
-        "The septate uterus is incidental and does not need correction since the translocation explains the losses (the septate uterus has a 44.3% loss rate and should be corrected; the dual pathology makes this complex)",
-        "Correct the septum but proceed directly to IVF/PGT to address both problems simultaneously (correcting the septum is appropriate, but natural conception may be reasonable given the high cumulative LBR for translocation carriers)"
-      ]
+        "Start IVF with PGT immediately because balanced translocation carriers have higher cumulative live birth with ART",
+        "Start IVF with PGT first and defer septum resection because uterine anomalies matter less than translocation risk",
+        "Observe the septum and continue natural conception because partial septa do not drive recurrent loss"
+      ],
+      "correctChoice": "Correct the septate uterus first, then favor natural conception over routine IVF with PGT for balanced translocation RPL"
     },
     "back": {
       "answer": "Address the septate uterus first with hysteroscopic metroplasty -- it is the most common uterine anomaly, the most treatable, and has a loss rate of 44.3% (post-correction LBR 83.2% in observational data, Homer et al. 2000; no RCT live-birth benefit demonstrated; shared decision per 2024 ASRM). For the balanced translocation, IVF/PGT is NOT routinely recommended over natural conception: cumulative natural conception LBR is 55-74% versus 31-35% per IVF/PGT cycle. After septum correction, expectant management with natural conception is reasonable, with IVF/PGT reserved if losses continue.",
@@ -800,10 +815,11 @@
       "stem": "PGT-A adoption in the US increased from 14% of IVF cycles in 2014 to 44% in 2019. A patient asks whether universal PGT-A is the standard of care.",
       "question": "What is the current ASRM position on routine PGT-A for all IVF patients, and what key RCT data drove this conclusion? How does the evidence differ for donor oocyte cycles specifically?",
       "distractors": [
-        "ASRM recommends routine PGT-A for all patients given its increasing adoption and improved per-transfer rates (ASRM explicitly states routine PGT-A CANNOT be recommended for all IVF patients)",
-        "The China RCT showed PGT-A was superior to conventional IVF (the China RCT showed conventional IVF was NONINFERIOR: LBR 81.8% vs. 77.2%)",
-        "PGT-A improves donor oocyte cycle outcomes (SART data show PGT-A is associated with REDUCED LBR in donor cycles: OR 0.65)"
-      ]
+        "Routine PGT-A is supported for all IVF patients because per-transfer gains translate into higher cumulative live birth.",
+        "Routine PGT-A is most strongly supported in donor-oocyte cycles because biopsy loss is offset by the high euploid rate.",
+        "Routine PGT-A is primarily recommended for advanced paternal age and isolated male factor because aneuploidy originates largely from sperm."
+      ],
+      "correctChoice": "Routine PGT-A is not supported for all IVF patients; donor-oocyte cycles show worse live birth with PGT-A, while benefit is limited to select older patients."
     },
     "back": {
       "answer": "ASRM 2024: routine PGT-A for all IVF patients CANNOT be recommended. The STAR trial (n=661, ages 25-40) showed no ITT difference (41.8% vs. 43.5%) with a post-hoc benefit only in women 35-40. The China RCT (n=1,212, ages 20-37) showed conventional IVF was noninferior (LBR 81.8% vs. 77.2%). For donor oocyte cycles, the evidence argues AGAINST PGT-A: SART data show reduced LBR with PGT-A (OR 0.65, 95% CI 0.53-0.80, P<0.001). PGT-A is also NOT recommended for advanced paternal age alone or male factor alone.",
@@ -833,7 +849,7 @@
         {
           "short": "Yan et al. (China RCT) 2021",
           "seminal": true,
-          "pmid": "35480164",
+          "pmid": "34818479",
           "id": "SEM-008"
         },
         {
@@ -873,10 +889,11 @@
       "stem": "Step 1: A 38-year-old completes IVF and PGT-A. Of 5 blastocysts biopsied, results are: 1 euploid, 2 aneuploid (trisomy 21, monosomy 16), and 2 mosaic (one low-level monosomy 4, one complex mosaic with 3 chromosomes involved).\n\nStep 2: The euploid embryo is transferred and fails to implant. She asks about transferring a mosaic embryo.\n\nStep 3: She becomes pregnant after transfer of the low-level monosomy 4 mosaic embryo. What prenatal testing is indicated?",
       "question": "At each step, how do you counsel and manage this patient, particularly regarding the mosaic embryo hierarchy, transfer decision, and post-transfer prenatal testing?",
       "distractors": [
-        "Step 2: Mosaic embryos should never be transferred; recommend a new IVF cycle (mosaic embryos CAN be transferred with appropriate counseling; ASRM requires clinics to have a written policy on mosaic management)",
-        "Step 3: cfDNA (NIPT) is sufficient for prenatal testing after mosaic transfer (cfDNA is NOT designed to detect mosaicism because it analyzes placental DNA; amniocentesis is preferred)",
-        "Step 2: Transfer the complex mosaic first since all mosaic embryos have equal potential (>=3 mosaic chromosomes reduces pregnancy potential; lower percentage mosaicism and segmental aneuploidies have higher pregnancy rates)"
-      ]
+        "Prioritize the complex 3-chromosome mosaic, transfer it before any single-chromosome mosaic, and follow with cfDNA after conception.",
+        "Prioritize the low-level mosaic, but transfer can proceed only if cfDNA is planned instead of invasive testing after conception.",
+        "Prioritize any monosomy and trisomy equally, transfer without a written policy once euploids fail, and use CVS as the preferred follow-up."
+      ],
+      "correctChoice": "Prioritize the low-level single-chromosome mosaic, consider transfer after euploid failure with counseling, and use amniocentesis rather than cfDNA after conception."
     },
     "back": {
       "answer": "Step 1: The mosaic embryos should be ranked -- the low-level monosomy 4 is preferable (lower % mosaicism, single chromosome, non-imprinted). The complex mosaic with 3 chromosomes has reduced pregnancy potential. Step 2: After euploid transfer failure, mosaic transfer is appropriate with genetic counseling. Clinics MUST have a written policy on mosaic embryo management. Counsel on the <1% fetal aneuploidy rate from 2,759 transferred mosaic embryos, but also the >2x SAB rate versus euploid. Step 3: Amniocentesis is the preferred prenatal test after mosaic embryo transfer. cfDNA (NIPT) is NOT designed to detect mosaicism because it analyzes placental (trophoblast-derived) DNA, which is the same tissue that was biopsied and found mosaic.",
@@ -944,10 +961,11 @@
       "stem": "A 40-year-old with diminished ovarian reserve (AMH 0.5 ng/mL, AFC 4) retrieves only 3 oocytes during her IVF cycle. The embryologist asks whether ICSI should be performed on all oocytes given the low yield, to maximize fertilization.",
       "question": "Is ICSI indicated for low oocyte yield without male factor? What about for advanced maternal age?",
       "distractors": [
-        "Yes, ICSI should always be used with low oocyte yield to maximize fertilization of each oocyte (ICSI for low oocyte yield does NOT improve LBR; SART DOR analysis showed ICSI LBR 20.4% vs. IVF 21.9%)",
-        "Yes, because at age 40, ICSI improves live birth rates (ICSI for advanced maternal age does NOT improve LBR; fertilization was similar at 64% vs. 67%, LBR 11.9% IVF vs. 9.6% ICSI)",
-        "No, but the NNT to prevent fertilization failure is only 5, making it cost-effective (the NNT is 33, not 5 -- meaning 33 unnecessary ICSI procedures to prevent one fertilization failure)"
-      ]
+        "ICSI is indicated for low oocyte yield because every oocyte must be protected from fertilization failure, even with normal semen.",
+        "ICSI is indicated for advanced maternal age because oocyte aging lowers zona penetration and live birth improves with microinjection.",
+        "ICSI is indicated for both low yield and advanced age, because the higher fertilization rate reliably offsets lower ovarian reserve."
+      ],
+      "correctChoice": "ICSI is not indicated for low oocyte yield or advanced maternal age alone; reserve it for prior fertilization failure or specific male-factor settings."
     },
     "back": {
       "answer": "No. ICSI for low oocyte yield does NOT improve live birth outcomes. A DOR-specific SART analysis showed ICSI LBR of 20.4% versus conventional IVF 21.9% (P=0.002, ICSI actually lower). ICSI for advanced maternal age also does NOT improve LBR (fertilization 64% vs. 67%, LBR 11.9% IVF vs. 9.6% ICSI). The overall NNT to prevent one fertilization failure is 33 -- meaning 33 unnecessary ICSI procedures for each failure prevented.",
@@ -1004,10 +1022,11 @@
       "stem": "During embryo transfer, the embryologist inspects the catheter and reports that the embryo is retained in the catheter tip. The patient is upset and the team is unsure whether to reload and re-transfer.",
       "question": "What is the incidence of retained embryo, what is the management, and what is the effect on outcomes?",
       "distractors": [
-        "Retained embryo occurs in 10-15% of transfers and requires a new embryo (the incidence is <3%, and the SAME embryo should be immediately re-transferred)",
-        "The retained embryo should be discarded and another embryo thawed for transfer (immediate re-transfer of the same embryo produces equivalent outcomes)",
-        "Wait 30 minutes to allow the uterus to relax before attempting re-transfer (immediate re-transfer is recommended; there is no evidence that delay improves outcomes)"
-      ]
+        "Retained embryo occurs in about 10% of transfers and usually warrants cancelling the cycle to avoid traumatic re-passage.",
+        "Retained embryo occurs rarely, but repeat transfer lowers implantation enough that a new embryo is preferred when available.",
+        "Retained embryo occurs mainly after difficult transfers and should be followed by bed rest because repeat passage increases expulsion risk."
+      ],
+      "correctChoice": "Retained embryo occurs in fewer than 3% of transfers and should be re-transferred immediately without expecting worse outcomes."
     },
     "back": {
       "answer": "Retained embryo occurs in <3% of transfers. Immediate re-transfer of the same embryo produces equivalent outcomes to uncomplicated transfers. The catheter should be quickly reloaded with the retained embryo and transferred without delay. This does not require additional endometrial preparation or a new embryo.",
@@ -1064,10 +1083,11 @@
       "stem": "A patient asks why her IVF program uses 5% oxygen incubators instead of atmospheric oxygen (20%), and whether growing embryos to blastocyst stage changes the sex ratio of resulting pregnancies.",
       "question": "What is the evidence for low-oxygen culture in IVF, and does blastocyst culture alter the sex ratio?",
       "distractors": [
-        "Atmospheric oxygen is preferred because it more closely mimics in vivo conditions (the fallopian tube and uterus have oxygen tension of 2-8%, much lower than atmospheric 20%; low-oxygen culture improves blastocyst formation)",
-        "Blastocyst culture does not affect sex ratio (standard insemination blastocyst transfer produces 56.8% male offspring; ICSI shows the opposite)",
-        "Low-oxygen culture has no effect on blastocyst formation rates (low-oxygen 5% significantly improves blastocyst formation: 45.7% vs. 35.2%, P<0.03)"
-      ]
+        "Culture at atmospheric oxygen is physiologic for embryos, and blastocyst culture does not meaningfully alter sex ratio.",
+        "Culture at 5% oxygen mainly benefits poor-prognosis cleavage transfers, and sex-ratio shifts are driven by PGT-A rather than culture.",
+        "Culture at 5% oxygen reduces blastocyst formation by limiting oxidative metabolism, while ICSI and standard IVF have the same sex-ratio pattern."
+      ],
+      "correctChoice": "Culture at 5% oxygen improves blastocyst formation, and blastocyst culture shifts sex ratio toward males with standard insemination while ICSI shifts it the opposite way."
     },
     "back": {
       "answer": "Low-oxygen culture (5%) significantly improves blastocyst formation: 45.7% versus 35.2% (P<0.03) with atmospheric oxygen (20%). The reproductive tract maintains 2-8% oxygen, making 5% culture more physiologic. Blastocyst culture does alter the sex ratio: standard insemination produces 56.8% male offspring, while ICSI produces the opposite (decreased male ratio). This is attributed to sex-differential survival during extended culture.",
@@ -1122,10 +1142,11 @@
       "stem": "An IVF lab director proposes implementing routine laser-assisted hatching for all embryo transfers, citing older literature showing implantation improvement. A fellow asks about the current evidence.",
       "question": "What does current evidence show for laser-assisted hatching effect on live birth rate, and what are the specific concerns for DOR patients and monozygotic twinning?",
       "distractors": [
-        "Laser-AH improves LBR and is recommended for poor-prognosis patients (Cochrane shows laser-AH LBR OR 1.01; SART data show LOWER LBR in DOR patients with AH)",
-        "AH increases MZT risk with blastocyst transfers (MZT risk is increased only with day 2-3 transfers, NOT day 5-6)",
-        "AH is outdated technology replaced by PGT biopsy techniques (AH is still performed but should NOT be routinely recommended based on current evidence)"
-      ]
+        "Laser-assisted hatching improves live birth in poor-prognosis and DOR patients, with monozygotic twinning risk spread evenly across all stages.",
+        "Laser-assisted hatching is most useful in blastocyst transfer because the twinning signal is confined to cleavage-stage embryos.",
+        "Laser-assisted hatching should be added to frozen transfers routinely because zona hardening explains the lower live birth without hatching."
+      ],
+      "correctChoice": "Laser-assisted hatching does not improve live birth, may lower live birth in DOR, and raises monozygotic twinning risk mainly with day 2-3 transfer."
     },
     "back": {
       "answer": "Laser-assisted hatching should NOT be routinely recommended. Cochrane meta-analysis: laser-AH LBR OR 1.01 (95% CI 0.81-1.26) -- no benefit. In DOR patients specifically, SART Database analysis showed LBR was LOWER with AH: aOR 0.77 (95% CI 0.71-0.84). Japan Registry confirmed: LBR lower with AH (OR 0.87, 95% CI 0.82-0.93). MZT risk is increased with day 2-3 transfers (aRR 2.16, 95% CI 1.53-3.06) but NOT with day 5-6 blastocyst transfers.",
@@ -1184,10 +1205,11 @@
       "stem": "A 41-year-old patient with 2 euploid embryos after PGT-A insists on transferring both simultaneously, arguing that her age makes this medically necessary for a reasonable chance of pregnancy.",
       "question": "What are the current embryo transfer number limits for euploid embryos regardless of age, and what are the consequences of persistent noncompliance for IVF programs?",
       "distractors": [
-        "Transfer 2 euploid embryos for patients >40 to compensate for age-related decline (the limit is 1 euploid embryo regardless of age -- the euploid status already addresses aneuploidy risk)",
-        "Programs that exceed transfer limits face only voluntary reporting requirements (persistent noncompliance with ASRM/SART transfer guidelines may lead to SART expulsion and public reporting consequences)",
-        "Transfer limits only apply to fresh cycles, not frozen (transfer limits apply to all cycles including FET)"
-      ]
+        "Transfer one euploid embryo only in women under 35; older patients may receive two before a program is considered noncompliant.",
+        "Transfer two euploid embryos after age 38 because age-based limits still apply even when embryos are chromosomally screened.",
+        "Transfer one euploid embryo unless the clinic accepts twin risk, because SART tracks outcomes but does not sanction repeated over-transfer."
+      ],
+      "correctChoice": "Transfer one euploid embryo regardless of age; programs with persistent noncompliance can face audit and possible SART expulsion."
     },
     "back": {
       "answer": "For euploid embryos: transfer 1, regardless of patient age. This is the ASRM/SART guideline across all age groups (<35, 35-37, 38-40, 41-42). The rationale is that euploid status already selects for chromosomal competence, making additional embryos unnecessary for implantation potential and carrying significant multiple gestation risk. eSET with euploid achieves 56% LBR versus 57% with DET, but with 0% multiple pregnancy versus 65%. Programs may be audited for high multiple rates, and persistent noncompliance may result in possible SART expulsion.",
@@ -1248,10 +1270,11 @@
       "stem": "A patient asks about the safety of her frozen embryos stored in liquid nitrogen for 5 years. She is concerned about contamination between samples, damage from long-term storage, and whether there is a storage time limit.",
       "question": "What are the critical physics of vitrification, does LN2 cross-contamination pose a clinical risk, and is there a time limit for cryopreserved embryo viability?",
       "distractors": [
-        "Cooling rate is the only critical parameter in vitrification (warming rate is at least as important as cooling rate for embryo survival)",
-        "LN2 cross-contamination between samples is a documented cause of disease transmission in human ART (no disease transmission from LN2 cross-contamination has been reported in human ART)",
-        "Embryo viability declines significantly after 5 years of storage (no time-dependent degradation has been demonstrated; embryos stored for >20 years have produced live births)"
-      ]
+        "Successful vitrification depends mainly on slow warming after ultrarapid cooling, because gradual thaw prevents osmotic injury.",
+        "Successful vitrification depends on closed storage because human LN2 cross-contamination has caused documented ART infections.",
+        "Successful vitrification preserves embryos only for a limited biologic interval, because viability declines despite storage at minus 196 C."
+      ],
+      "correctChoice": "Successful vitrification depends on ultrarapid cooling and especially rapid warming; no human LN2 transmission or biologic time limit for embryo viability is proven."
     },
     "back": {
       "answer": "Vitrification achieves cooling rates of -10,000 to -50,000 degrees C/min, reaching -196 degrees C in <2 seconds. The warming rate is at least as important as the cooling rate for embryo survival -- rapid warming prevents ice crystal formation during thawing. No disease transmission from LN2 cross-contamination has been reported in human ART. Modern vitrification achieves approximately 100% embryo survival with pregnancy rates comparable to or exceeding fresh transfer. There is no demonstrated time limit for viability: cryopreserved at -196 degrees C, all biological activity ceases.",
@@ -1312,10 +1335,11 @@
       "stem": "A 7-year-old girl with newly diagnosed acute lymphoblastic leukemia requires immediate chemotherapy starting in 48 hours. Her oncologist asks the REI team about fertility preservation options.",
       "question": "What is the principal fertility preservation method for prepubertal girls, and what is its current experimental status per ASRM 2026?",
       "distractors": [
-        "GnRH agonist co-treatment during chemotherapy is the recommended method for prepubertal patients (GnRH agonists reduce POI risk in postpubertal patients but are not the principal method for prepubertal girls who have not entered puberty)",
-        "Oocyte cryopreservation with random-start stimulation can be performed urgently (prepubertal girls cannot undergo ovarian stimulation -- they have no gonadotropin-responsive follicles)",
-        "Ovarian tissue cryopreservation remains experimental and should not be offered outside clinical trials (as of ASRM 2026, ovarian tissue cryopreservation is NO LONGER EXPERIMENTAL and is an acceptable technique)"
-      ]
+        "Oocyte cryopreservation is the principal option for prepubertal girls because cortical tissue banking remains research only.",
+        "GnRH agonist co-treatment is the principal option for prepubertal girls because ovarian tissue transplantation is contraindicated in children.",
+        "Embryo cryopreservation is the principal option for prepubertal girls once random-start stimulation is used."
+      ],
+      "correctChoice": "Ovarian tissue cryopreservation is the principal option for prepubertal girls and is no longer experimental."
     },
     "back": {
       "answer": "Ovarian tissue cryopreservation is the principal method for prepubertal girls. As of the ASRM 2026 guideline, it is NO LONGER EXPERIMENTAL and is considered an acceptable technique. Ovarian tissue is harvested laparoscopically, cortical strips are cryopreserved, and they can be autotransplanted after cancer treatment. Outcomes: 37% pregnancy rate, 28% LBR, >70% ovarian function resumption at mean 19 weeks post-transplant. For postpubertal patients, COS for oocyte/embryo cryopreservation remains most likely to result in pregnancy. Random-start COS allows stimulation to begin immediately regardless of cycle phase.",
@@ -1377,10 +1401,11 @@
       "stem": "A 30-year-old woman requests PGT-M for Huntington disease. Her father is affected but she does not want to know her own carrier status. She asks whether testing is possible without revealing her results.",
       "question": "What are the two approaches to nondisclosure PGT for Huntington disease, and what is the role of linkage analysis in PGT-M?",
       "distractors": [
-        "Nondisclosure PGT is not possible because the lab must know the patient's status to test embryos (two nondisclosure approaches exist: direct nondisclosure testing and exclusion-based testing)",
-        "PGT-M uses direct mutation detection only, without need for family samples (linkage analysis is the gold standard for PGT-M, requiring family DNA samples and markers flanking the mutation)",
-        "PGT-M for Huntington is a Category 4 indication (not recommended) given the adult-onset nature (Huntington is a Category 2 indication -- serious adult-onset conditions are supported for PGT-M)"
-      ]
+        "Use only direct mutation testing, because linkage analysis adds little once the HTT repeat expansion is known.",
+        "Use exclusion testing only after maternal carrier status is disclosed, because nondisclosure protocols cannot preserve patient ignorance.",
+        "Use PGT-A rather than linkage-based PGT-M, because embryo ploidy is the main determinant of Huntington transmission risk."
+      ],
+      "correctChoice": "Use either direct nondisclosure or exclusion PGT, and rely on linkage analysis to overcome allele dropout in PGT-M."
     },
     "back": {
       "answer": "Two approaches exist for nondisclosure PGT in Huntington disease: (1) Direct nondisclosure: the lab tests embryos for the HTT CAG repeat expansion and reports only transfer suitability (affected vs. unaffected) without revealing the patient's carrier status; if she is not a carrier, all embryos are unaffected and she learns nothing. (2) Exclusion-based: embryos inheriting the at-risk grandparent's chromosome are discarded regardless of whether they carry the expansion, avoiding direct mutation testing entirely. Linkage analysis is the gold standard for PGT-M because it overcomes allele dropout by using polymorphic markers flanking the mutation to track chromosome inheritance.",
@@ -1439,10 +1464,11 @@
       "stem": "A 35-year-old is 6 weeks pregnant after transfer of 2 blastocysts. She presents with right lower quadrant pain and vaginal spotting. Transvaginal ultrasound shows an intrauterine gestational sac with cardiac activity AND an adnexal mass with a ring of fire sign on Doppler.",
       "question": "What is this diagnosis, what is the estimated incidence after IVF with double embryo transfer, and how does management differ from a standard ectopic pregnancy?",
       "distractors": [
-        "This is a standard ectopic pregnancy; treat with methotrexate (methotrexate is CONTRAINDICATED because it would destroy the viable intrauterine pregnancy)",
-        "The incidence of heterotopic pregnancy after IVF is the same as spontaneous conception (~1/30,000) (IVF dramatically increases the rate; estimates range from 1/100 to 1/500 after ART)",
-        "Expectant management is appropriate since the intrauterine pregnancy may be viable (the ectopic component requires urgent surgical management to prevent rupture)"
-      ]
+        "Diagnose standard tubal ectopic pregnancy; treat with methotrexate because the intrauterine gestation rules out a second implantation.",
+        "Diagnose heterotopic pregnancy; manage expectantly because IVF-related ectopics regress once the intrauterine pregnancy is confirmed.",
+        "Diagnose heterotopic pregnancy; treat with uterine evacuation and systemic methotrexate to resolve both implantation sites simultaneously."
+      ],
+      "correctChoice": "Diagnose heterotopic pregnancy; manage surgically because methotrexate is contraindicated when a viable intrauterine pregnancy is present."
     },
     "back": {
       "answer": "This is a heterotopic pregnancy -- simultaneous intrauterine and ectopic pregnancies. The incidence after IVF (especially with multiple embryo transfer) is dramatically elevated: estimated 1/100 to 1/500 versus approximately 1/30,000 in spontaneous conception. Management differs critically from standard ectopic: methotrexate is ABSOLUTELY CONTRAINDICATED because it would harm the viable intrauterine pregnancy. Treatment is laparoscopic salpingectomy or salpingostomy of the ectopic component with careful preservation of the intrauterine pregnancy. The intrauterine pregnancy continues to delivery in a majority of cases when the ectopic is managed surgically.",
@@ -1499,10 +1525,11 @@
       "stem": "After IVF stimulation, a 39-year-old patient has 3 blastocysts biopsied on day 5, 2 biopsied on day 6, and 1 morula that reaches blastocyst on day 7. The embryologist asks whether to biopsy and include the day 7 blastocyst for PGT-A.",
       "question": "Should day 7 blastocysts be biopsied for PGT-A? What do the data show for day 7 implantation potential?",
       "distractors": [
-        "Day 7 blastocysts have equivalent euploidy and implantation rates to day 5 (day 7 euploidy rate is reduced: 40.5% vs. 54.7%; implantation is significantly lower: OR 0.28-0.32)",
-        "Day 7 blastocysts should never be biopsied or cryopreserved (ASRM recommends selecting day 5 and day 6 over day 7 WHEN AVAILABLE, but day 7 biopsy may be reasonable when few embryos exist)",
-        "Day 7 blastocysts have no implantation potential and should be discarded (they have reduced but non-zero potential; OR 0.28-0.32 still represents meaningful pregnancy rates in some contexts)"
-      ]
+        "Biopsy day 7 blastocysts routinely because euploid day 7 embryos perform like day 5-6 embryos once chromosomal status is known.",
+        "Avoid biopsy of any day 7 blastocyst because delayed blastulation makes all day 7 embryos clinically nonviable.",
+        "Biopsy day 7 blastocysts before day 6 embryos because later expansion predicts stronger self-selection against aneuploidy."
+      ],
+      "correctChoice": "Biopsy day 7 blastocysts only when embryo inventory is limited, because day 7 embryos have lower euploidy and implantation than day 5-6 embryos."
     },
     "back": {
       "answer": "Day 7 blastocysts should be biopsied only when limited embryo inventory necessitates it. ASRM recommends selecting day 5 and day 6 blastocysts over day 7 when available. Day 7 data: reduced euploidy rate (40.5% vs. 54.7% for day 5), significantly reduced implantation and LBR (OR 0.28-0.32). For this 39-year-old with 5 blastocysts already biopsied on days 5-6, the day 7 embryo provides limited additional value but is worth biopsying if the patient has few euploid results from the day 5-6 cohort.",
@@ -1554,10 +1581,11 @@
       "stem": "An IVF program is considering implementing in vitro maturation (IVM) for PCOS patients to avoid stimulation-related OHSS. The embryologist asks whether ICSI should be used for all IVM oocytes, citing higher fertilization rates.",
       "question": "What is the IVM-ICSI paradox, and which insemination method produces better clinical outcomes for IVM oocytes?",
       "distractors": [
-        "ICSI is universally preferred for IVM oocytes because it improves both fertilization and pregnancy rates (ICSI improves fertilization but produces LOWER implantation and pregnancy rates with IVM oocytes)",
-        "Conventional IVF and ICSI produce identical outcomes with IVM oocytes (there is a clear paradox: ICSI gives 69.3% vs. 37.7% fertilization, but conventional IVF gives higher implantation 24.2% vs. 14.8% and pregnancy 34.5% vs. 20.0%)",
-        "IVM oocytes cannot be fertilized by conventional IVF due to absent cumulus cells (IVM oocytes can be fertilized by conventional IVF and it produces better implantation/pregnancy outcomes)"
-      ]
+        "ICSI improves fertilization of IVM oocytes and remains the preferred insemination method because those gains carry through to live birth.",
+        "ICSI and conventional IVF yield similar fertilization of IVM oocytes, so insemination choice mainly depends on male-factor status.",
+        "Conventional IVF improves pregnancy with IVM oocytes because it also outperforms ICSI for fertilization."
+      ],
+      "correctChoice": "ICSI improves fertilization of IVM oocytes, but conventional IVF gives better implantation and pregnancy outcomes."
     },
     "back": {
       "answer": "The IVM-ICSI paradox: ICSI produces significantly higher fertilization rates (69.3% vs. 37.7%) but LOWER implantation (14.8% vs. 24.2%) and clinical pregnancy rates (20.0% vs. 34.5%) compared to conventional IVF for IVM oocytes. Despite the intuitive logic of maximizing fertilization, conventional IVF appears to produce better clinical outcomes with IVM.",
@@ -1618,10 +1646,11 @@
       "stem": "A fellow asks why cabergoline (a dopamine agonist) prevents OHSS, given that dopamine seems unrelated to ovarian hyperstimulation.",
       "question": "What is the central molecular pathway driving OHSS pathophysiology, and how does cabergoline interrupt it?",
       "distractors": [
-        "OHSS is caused by prostaglandin-mediated inflammation, and cabergoline acts as an anti-inflammatory (the primary driver is VEGF-mediated vascular permeability, not prostaglandins; cabergoline acts through VEGFR-2 phosphorylation)",
-        "OHSS results from direct hCG ovarian toxicity, and cabergoline blocks hCG receptors (hCG triggers the cascade but the effector is VEGF; cabergoline does not block hCG receptors)",
-        "Cabergoline reduces prolactin, which indirectly reduces ovarian stimulation (the mechanism is through dopamine receptor-mediated inhibition of VEGFR-2 phosphorylation, independent of prolactin)"
-      ]
+        "Recognize prolactin excess as the capillary-leak pathway; cabergoline prevents OHSS by lowering prolactin secretion.",
+        "Recognize direct hCG endothelial toxicity as the leak pathway; cabergoline prevents OHSS by blocking ovarian hCG receptors.",
+        "Recognize prostaglandin inflammation as the leak pathway; cabergoline prevents OHSS by suppressing cyclooxygenase activity."
+      ],
+      "correctChoice": "Recognize hCG-driven VEGF from luteinized granulosa cells as the capillary-leak pathway; cabergoline blocks VEGFR-2 phosphorylation."
     },
     "back": {
       "answer": "OHSS is driven by hCG-triggered VEGF overexpression from luteinized granulosa cells. VEGF increases vascular permeability through VEGFR-2 (KDR/Flk-1) activation, causing massive fluid shifts from the intravascular space into third-space compartments (ascites, pleural effusion). Cabergoline works through an unexpected mechanism: dopamine receptor 2 (D2R) activation on endothelial cells directly inhibits VEGFR-2 phosphorylation, blocking the downstream permeability cascade without affecting luteogenesis or pregnancy rates.",
@@ -1681,10 +1710,11 @@
       "stem": "A 28-year-old PCOS patient develops severe OHSS 10 days after embryo transfer (Hct 48%, WBC 28,000, ascites, bilateral pleural effusions, weight gain 3 kg in 24 hours). On day 3 of hospitalization, she develops sudden left arm pain and pallor with diminished radial pulse.",
       "question": "What is the thrombotic risk profile in severe OHSS, and why might this patient have an arterial rather than venous thrombotic event?",
       "distractors": [
-        "OHSS causes only venous thrombosis; this must be an unrelated event (OHSS causes BOTH venous and arterial thrombosis; arterial events account for a significant minority of OHSS-associated thrombotic complications)",
-        "Arterial thrombosis in OHSS occurs through the same mechanism as venous thrombosis (arterial and venous mechanisms differ: arterial events result primarily from hemoconcentration-induced hyperviscosity, while venous events involve stasis + hypercoagulability)",
-        "Thromboprophylaxis is not indicated for OHSS because it interferes with pregnancy (anticoagulation prophylaxis IS indicated in severe OHSS and does not adversely affect pregnancy)"
-      ]
+        "Recognize severe OHSS as a venous-only thrombosis state; arterial limb ischemia should prompt a separate embolic workup.",
+        "Recognize severe OHSS as an arterial-only thrombosis state once hematocrit exceeds 45%, so LMWH prophylaxis offers little value.",
+        "Recognize severe OHSS thrombosis as caused mainly by platelet consumption, making anticoagulation unsafe during pregnancy."
+      ],
+      "correctChoice": "Recognize severe OHSS as both venous and arterial thrombosis risk; extreme hemoconcentration and hyperviscosity can cause arterial limb ischemia."
     },
     "back": {
       "answer": "Severe OHSS creates a profound hypercoagulable state through multiple mechanisms: hemoconcentration (Hct >45%) increases blood viscosity, third-space fluid shifts cause intravascular volume depletion and stasis, estrogen excess upregulates clotting factors (fibrinogen, vWF, Factor VIII), and immobilization from illness compounds venous stasis. OHSS causes BOTH venous and arterial thrombosis. Arterial events (stroke, limb ischemia) occur through extreme hemoconcentration and hyperviscosity that can trigger thrombosis in the higher-flow arterial system. This patient's Hct of 48% and weight gain of 3 kg/24h indicate critical-grade OHSS with massive hemoconcentration.",
@@ -1741,10 +1771,11 @@
       "stem": "Step 1: A 26-year-old PCOS patient on an antagonist protocol has 22 follicles >=12 mm and E2 of 4,800 pg/mL on day of trigger decision.\n\nStep 2: You elect a GnRH agonist trigger. Post-retrieval, 28 oocytes are obtained. The patient wants a fresh embryo transfer.\n\nStep 3: The patient returns at day 9 post-retrieval with increasing abdominal distension, Hct 43%, and mild ascites on ultrasound despite the agonist trigger.",
       "question": "At each step, what are the evidence-based management decisions? Why can late-onset OHSS still occur after an agonist trigger?",
       "distractors": [
-        "Step 1: Use hCG trigger with freeze-all since that eliminates OHSS risk (freeze-all reduces but does not eliminate OHSS if hCG trigger is used; agonist trigger is preferred for this high-risk patient)",
-        "Step 2: Fresh transfer is safe after agonist trigger because OHSS has been eliminated (fresh transfer after agonist trigger WITHOUT intensive luteal support has lower LBR: OR 0.47; and pregnancy-driven hCG can still trigger late-onset OHSS)",
-        "Step 3: This cannot be OHSS because an agonist trigger was used (late-onset OHSS can still occur if conception occurs, because endogenous pregnancy hCG drives the same VEGF cascade)"
-      ]
+        "Choose hCG trigger plus freeze-all because avoiding pregnancy eliminates both early and late OHSS after the trigger.",
+        "Choose fresh transfer after agonist trigger because luteolysis lowers OHSS risk while preserving live birth without extra support.",
+        "Choose another diagnosis on day 9, because late OHSS cannot occur once an agonist trigger has replaced hCG exposure."
+      ],
+      "correctChoice": "Choose agonist trigger plus cabergoline, strongly favor freeze-all, and remember pregnancy after fresh transfer can still cause late OHSS."
     },
     "back": {
       "answer": "Step 1: GnRH agonist trigger is correct for this high-risk patient (22 follicles, E2 >4,800, PCOS). Also start cabergoline 0.5 mg/day for 8 days. Step 2: STRONGLY recommend freeze-all. Fresh transfer after agonist trigger has lower LBR (OR 0.47) due to rapid luteolysis, AND if she conceives, endogenous pregnancy hCG can trigger late-onset OHSS. If she insists on fresh transfer, intensive luteal support is mandatory (progesterone IM + E2). Step 3: This is late-onset OHSS driven by pregnancy hCG. Even with an agonist trigger, a conception restarts the hCG-VEGF cascade. Manage with hydration, monitoring, and consider paracentesis if symptoms worsen.",
@@ -1803,10 +1834,11 @@
       "stem": "A 31-year-old is 3 days post-egg retrieval with 18 oocytes obtained. She presents to the ED with sudden-onset right lower quadrant pain, nausea, and vomiting. Ultrasound shows a 10 cm right ovary with absent arterial flow on Doppler. She may be pregnant from a fresh transfer.",
       "question": "What is the diagnosis and recommended surgical approach, given that she may have an early pregnancy and stimulated ovaries?",
       "distractors": [
-        "Perform right oophorectomy given the absent flow and enlarged ovary (detorsion with ovarian conservation is the preferred approach; ovarian viability is often preserved even with absent Doppler flow)",
-        "Manage conservatively with pain control since IVF patients commonly have large ovaries (absent arterial flow on Doppler with acute pain is an emergency requiring surgical intervention)",
-        "Laparotomy is required because laparoscopy cannot safely manage a 10 cm ovary (laparoscopic detorsion is feasible and preferred even for large ovaries; it minimizes adhesion formation)"
-      ]
+        "Perform oophorectomy because absent arterial flow after stimulation predicts irreversible necrosis and poor corpus luteum function.",
+        "Perform observation with serial Dopplers, because enlarged post-retrieval ovaries commonly lose detectable flow without torsion.",
+        "Perform laparotomy rather than laparoscopy, because a 10 cm stimulated ovary cannot be safely detorsed minimally invasively."
+      ],
+      "correctChoice": "Perform laparoscopic detorsion with ovarian conservation for post-IVF torsion, even when Doppler flow is absent and pregnancy is possible."
     },
     "back": {
       "answer": "This is ovarian torsion, a recognized complication of ovarian stimulation and OHSS. The recommended surgical approach is laparoscopic detorsion with ovarian conservation. Oophorectomy should be avoided: even ovaries with absent Doppler flow and dark/ischemic appearance at surgery frequently recover function after detorsion. In a potentially pregnant post-IVF patient, the ovary is especially critical -- it houses the corpus luteum that supports the pregnancy. Progesterone supplementation should continue. Handle the ovary gently to avoid rupturing stimulated follicles/cysts.",
@@ -1862,10 +1894,11 @@
       "stem": "A 32-year-old Black woman with PCOS develops moderate OHSS after IVF (Hct 42%, ascites on ultrasound, 15 follicles at trigger). Her colleague, a 32-year-old White woman with the same follicle count, developed only mild symptoms. The first patient's OHSS progresses to severe grade over 48 hours.",
       "question": "What do the data show about racial disparities in OHSS severity, and what other demographic risk factors beyond ovarian response modify OHSS risk?",
       "distractors": [
-        "There are no racial disparities in OHSS incidence; all risk is follicle-count-dependent (Black women have significantly higher OHSS risk: any OHSS OR 1.88, severe OHSS OR 2.93 vs. White women)",
-        "Age >40 decreases OHSS risk because older patients have lower response (age >40 increases the risk of life-threatening complications among those who develop severe OHSS)",
-        "Hispanic women have higher OHSS rates than White women (Hispanic women actually have lower OHSS rates: OR 0.79)"
-      ]
+        "Recognize follicle count as the only meaningful OHSS predictor; racial differences disappear once AFC and estradiol are matched.",
+        "Recognize age over 40 as lowering both OHSS incidence and complication severity because ovarian response is diminished.",
+        "Recognize Hispanic ethnicity as a stronger OHSS risk factor than Black race, especially when PCOS is present."
+      ],
+      "correctChoice": "Recognize higher OHSS risk in Black women and lower risk in Hispanic women; age over 40 raises complication severity more than incidence."
     },
     "back": {
       "answer": "Significant racial disparities exist: Black women have any-OHSS OR 1.88 and severe OHSS OR 2.93 versus White women. Hispanic women have lower risk (OR 0.79). Age >40 does not increase the overall incidence of OHSS but increases the risk of life-threatening complications among those who develop severe OHSS. These demographic modifiers operate independently of traditional ovarian response markers (AMH, AFC, follicle count, E2).",
@@ -1919,10 +1952,11 @@
       "stem": "A 30-year-old with PCOS (AMH 8.5 ng/mL, BMI 24) is about to start her first IVF cycle. The standard starting dose at your clinic is 225 IU FSH/day. The attending asks whether the dose should be individualized based on her risk profile.",
       "question": "Is individualized gonadotropin dosing recommended for OHSS prevention, and what evidence supports lower starting doses?",
       "distractors": [
-        "Standard doses (225 IU) are recommended for all patients to ensure adequate response (individualized dosing based on ovarian reserve IS recommended; lower doses reduce OHSS without compromising LBR)",
-        "Dose individualization has no evidence base and is based only on clinical judgment (follitropin delta individualized by AMH/BMI showed 50% lower moderate-severe OHSS; lower fixed doses also effective)",
-        "Adding oral agents to gonadotropins increases OHSS risk (oral agents COMBINED with gonadotropins actually reduce OHSS: OR 0.21 vs. gonadotropins alone)"
-      ]
+        "Use fixed 225 IU starts in PCOS because aggressive early recruitment reduces later OHSS and shortens stimulation.",
+        "Use individualized dosing only after the first IVF cycle fails, because baseline AMH and BMI do not predict OHSS reliably.",
+        "Use oral agents only after gonadotropin failure, because combining them with IVF stimulation raises rather than lowers OHSS."
+      ],
+      "correctChoice": "Use individualized FSH dosing in high-risk patients; 100 to 150 IU starts and AMH/BMI-based algorithms lower OHSS without hurting live birth."
     },
     "back": {
       "answer": "Yes, individualized gonadotropin dosing is recommended for OHSS prevention (Grade B). Multiple approaches are supported: (1) Follitropin delta individualized by AMH/BMI produced 50% lower moderate-severe OHSS versus follitropin alpha. (2) Low starting dose (100 IU/day) versus standard (150 IU/day): OHSS 5.2% vs. 11.8% (RR 0.44) with no LBR difference. (3) Oral agents (letrozole/clomiphene) combined with lower gonadotropin doses: OHSS OR 0.21 versus gonadotropins alone. For this patient with AMH 8.5 (>3-fold risk threshold) and PCOS, a starting dose of 100-150 IU is appropriate.",
@@ -1978,10 +2012,11 @@
       "stem": "A 29-year-old with severe OHSS is admitted on day 8 post-retrieval. Initial labs: Hct 47%, WBC 26,000, Cr 1.8 mg/dL, Na 132 mEq/L, K 5.4 mEq/L, albumin 2.1 g/dL. She has tense ascites, 2L pleural effusion, and oliguria (150 mL/12 hours). She is now tachycardic (HR 110) and hypotensive (BP 88/52).",
       "question": "Classify the severity, outline the stepped management approach, and identify the lab parameters that indicate critical-grade disease.",
       "distractors": [
-        "This is moderate OHSS requiring outpatient management with oral hydration (this is critical OHSS: Cr >1.6, Na <135, K >5, oliguria, hypotension, tachycardia -- requires ICU-level care)",
-        "Aggressive IV normal saline at 250 mL/hr will correct the hemoconcentration (overly aggressive crystalloid administration without addressing the capillary leak will worsen third-spacing; albumin infusion and paracentesis are needed)",
-        "Therapeutic paracentesis is contraindicated because it may rupture enlarged ovaries (ultrasound-guided paracentesis is indicated for tense ascites with respiratory compromise or renal impairment; it is safe with proper technique)"
-      ]
+        "Treat this as moderate OHSS with outpatient fluids and daily weights, because ascites and leukocytosis are expected after retrieval.",
+        "Treat this with aggressive crystalloids alone, because albumin and paracentesis worsen intravascular depletion in capillary leak.",
+        "Treat this with albumin instead of paracentesis, because oncotic support alone will relieve oliguria, dyspnea, and pleural effusion."
+      ],
+      "correctChoice": "Treat this as critical OHSS with ICU care, IV albumin, ultrasound-guided paracentesis, LMWH, strict I/O, and daily labs."
     },
     "back": {
       "answer": "This is critical-grade OHSS. Critical indicators: Cr >1.6 (1.8), Na <135 (132), K >5 (5.4), hypotension, tachycardia, oliguria. Management: (1) ICU admission with continuous monitoring. (2) IV albumin 25% followed by crystalloid to restore intravascular volume (albumin draws third-space fluid back into the vasculature). (3) Ultrasound-guided paracentesis for tense ascites (immediate symptomatic relief, improves renal perfusion by reducing abdominal compartment pressure). (4) Thromboprophylaxis with LMWH. (5) Strict I/O monitoring with Foley catheter. (6) Correct electrolytes: hyperkalemia (K 5.4) may require emergent treatment if ECG changes present. (7) Thoracentesis only if respiratory compromise. (8) Daily labs (Hct, Cr, electrolytes, LFTs). (9) Consider pregnancy termination discussion if life-threatening and refractory to maximal medical management.",
@@ -2041,10 +2076,11 @@
       "stem": "During morning rounds for a high-risk IVF patient with E2 >5,000 pg/mL and 20 follicles, a senior physician suggests coasting (withholding gonadotropins for 2-3 days before trigger) as the primary OHSS prevention strategy.",
       "question": "Is coasting recommended as a primary OHSS prevention strategy?",
       "distractors": [
-        "Yes, coasting reduces E2 and follicle count, effectively preventing OHSS (ASRM states do NOT use coasting as primary strategy; it is Grade C with inconsistent evidence)",
-        "Coasting should be combined with IV albumin for maximum protection (IV albumin has detrimental pregnancy effect: OR 0.72; ASRM recommends against it)",
-        "No, but aspirin is a reasonable alternative primary prevention (aspirin has mixed results for OHSS prevention and is NOT recommended)"
-      ]
+        "Reserve coasting as the standard first-line response to E2 above 5,000 pg/mL because it best lowers both follicle burden and VEGF drive.",
+        "Reserve coasting with prophylactic IV albumin because the combination is more effective than agonist trigger plus freeze-all.",
+        "Reserve aspirin instead of coasting, because aspirin is the preferred primary OHSS prevention in antagonist cycles."
+      ],
+      "correctChoice": "Reserve coasting for rare backup situations; it is not a primary OHSS prevention strategy."
     },
     "back": {
       "answer": "No. ASRM states: do NOT use coasting as a primary OHSS prevention strategy (Grade C). Coasting may be combined with cabergoline and freeze-all when other options are unavailable, but it is not a first-line approach. Multiple other agents are also NOT recommended as primary OHSS prevention: IV albumin (detrimental pregnancy effect OR 0.72), aspirin (mixed results), mifepristone, inositol, glucocorticoids, luteal letrozole (contradictory evidence), and luteal GnRH antagonist (most studies negative). hCG dose reduction should also NOT be relied upon as primary prevention.",
@@ -2100,10 +2136,11 @@
       "stem": "A 33-year-old on an antagonist protocol with AMH 9.2 ng/mL receives a GnRH agonist trigger (leuprolide 1 mg). She had been on OCP for 6 weeks prior to stimulation. Twelve hours post-trigger, the lab reports LH 8 IU/L (expected >15). At retrieval 36 hours post-trigger, only 2 of 20 aspirated follicles contain mature oocytes.",
       "question": "What happened, what are the risk factors for suboptimal agonist trigger response, and how should this have been prevented?",
       "distractors": [
-        "This is empty follicle syndrome caused by a manufacturing defect in the GnRH agonist (this is suboptimal agonist response due to inadequate pituitary LH stores; the prolonged OCP use suppressed the pituitary)",
-        "The agonist dose was too low; standard dose is 4 mg (standard leuprolide dose is 1-4 mg; the dose was appropriate -- the problem is pituitary suppression, not dose)",
-        "LH of 8 IU/L is adequate for oocyte maturation (LH <15 IU/L 12 hours post-agonist trigger indicates suboptimal response; adequate response requires LH >15)"
-      ]
+        "Recognize empty follicle syndrome from a defective agonist vial; the prolonged OCP exposure is incidental to the retrieval failure.",
+        "Recognize inadequate agonist dose as the problem; leuprolide 1 mg is below the accepted trigger dose for IVF maturation.",
+        "Recognize LH 8 IU/L as sufficient trigger evidence; prevention would have required only more intensive luteal progesterone support."
+      ],
+      "correctChoice": "Recognize suboptimal agonist trigger response from pituitary suppression; prolonged OCP use and post-trigger LH 8 IU/L should prompt rescue planning."
     },
     "back": {
       "answer": "This is a suboptimal agonist trigger response. The GnRH agonist failed to induce an adequate LH surge because the pituitary's gonadotropin stores were depleted by prolonged OCP use (6 weeks). The risk of suboptimal response (LH <15 post-trigger) is 5.2% overall but rises to 25% when LH is undetectable on trigger day. Risk factors include: lower baseline FSH/LH, LH <15 on trigger day, irregular menses, and prolonged OCP use. Prevention: check LH on the day of trigger; if low, consider adding a rescue hCG dose (dual trigger) or converting to hCG trigger with appropriate OHSS prevention.",
@@ -2158,10 +2195,11 @@
       "stem": "A patient undergoes single blastocyst transfer and is found to have a monochorionic-diamniotic twin pregnancy at her 7-week ultrasound. She asks how this is possible with a single embryo transfer.",
       "question": "What is the mechanism and incidence of monozygotic twinning (MZT) after IVF, and which ART procedures modify MZT risk?",
       "distractors": [
-        "MZT after IVF occurs at the same rate as spontaneous MZT (~0.4%) and is not influenced by laboratory procedures (MZT rate after ART is elevated: 2.09-2.8% overall, significantly higher than spontaneous)",
-        "Blastocyst transfer reduces MZT risk compared to cleavage-stage transfer (blastocyst transfer is associated with a small absolute increase in MZT: 2.09% to 2.8%)",
-        "Assisted hatching increases MZT risk at all developmental stages (AH increases MZT with day 2-3 transfers: aRR 2.16, but NOT with day 5-6 blastocyst transfers)"
-      ]
+        "Explain that a second embryo likely implanted unnoticed; single-embryo transfer eliminates clinically meaningful twin risk after IVF.",
+        "Explain that blastocyst transfer protects against MZT; the main procedural risk comes from cleavage-stage culture alone.",
+        "Explain that assisted hatching increases MZT equally in cleavage and blastocyst transfers because zona manipulation has the same effect."
+      ],
+      "correctChoice": "Explain that one embryo split into monozygotic twins; ART raises MZT, and risk rises with blastocyst culture and cleavage-stage assisted hatching."
     },
     "back": {
       "answer": "Monozygotic twinning (MZT) occurs when a single embryo splits into two genetically identical individuals. MZT rate after ART is elevated compared to spontaneous conception (2.09-2.8% vs. ~0.4%). Contributing ART factors: (1) Blastocyst culture is associated with a small increase (2.09% to 2.8%). (2) Assisted hatching increases MZT with cleavage-stage (day 2-3) transfers (aRR 2.16, 95% CI 1.53-3.06) but NOT with blastocyst transfers. (3) ICSI may contribute through zona manipulation. The monochorionic-diamniotic presentation indicates splitting occurred 4-8 days post-fertilization, consistent with the blastocyst stage.",
@@ -2221,10 +2259,11 @@
       "stem": "A BRCA1 carrier who completed fertility treatment 5 years ago asks whether her prior use of clomiphene for 6 cycles and gonadotropins for 2 IVF cycles increased her cancer risk.",
       "question": "Is fertility treatment associated with increased cancer risk in BRCA carriers? What are the specific concerns with prolonged clomiphene use?",
       "distractors": [
-        "BRCA carriers should avoid all fertility drugs due to clearly elevated cancer risk (ASRM states fertility treatment is NOT associated with increased cancer risk in BRCA carriers)",
-        "Clomiphene at any dose or duration is safe with no cancer associations (clomiphene cumulative dose >2,000 mg or >7 cycles is associated with endometrial cancer RR 1.69)",
-        "Gonadotropins significantly increase breast cancer risk (gonadotropins are NOT associated with increased risk of invasive ovarian, breast, endometrial, thyroid, colon, or cervical cancer)"
-      ]
+        "Advise BRCA carriers to avoid gonadotropins because ovarian stimulation clearly increases breast and ovarian cancer risk",
+        "Advise BRCA carriers that any clomiphene exposure raises endometrial cancer risk, so 6 cycles already exceeds safety",
+        "Advise BRCA carriers that IVF is safe but clomiphene is contraindicated at any dose because BRCA amplifies uterine risk"
+      ],
+      "correctChoice": "Reassure BRCA carriers that ART has no proven cancer signal; clomiphene concern begins after over 7-10 cycles or 2000 mg"
     },
     "back": {
       "answer": "BRCA carriers: fertility treatment is NOT associated with increased cancer risk. This patient can be reassured. However, prolonged clomiphene use (cumulative dose >2,000 mg or >7-10 cycles) is associated with endometrial cancer RR 1.69 regardless of BRCA status. Her 6 cycles of clomiphene is below the concerning threshold. Gonadotropins are NOT associated with increased risk of invasive ovarian, breast, endometrial, thyroid, colon, or cervical cancer. Ovarian cancer: there may be a small increase (~3 more cases per 100,000 person-years) confounded by underlying infertility, endometriosis, and nulliparity. Breast cancer: NO increased risk with ART.",
@@ -2277,10 +2316,11 @@
       "stem": "A medical student asks why ovarian tissue cryopreservation was classified as experimental for so long and what evidence led to the 2026 reclassification.",
       "question": "What milestone evidence led to ovarian tissue cryopreservation's reclassification from experimental to accepted practice, and what is the role of GnRH agonists as an alternative?",
       "distractors": [
-        "A single large RCT demonstrated superiority over oocyte cryopreservation (no head-to-head RCT exists; reclassification was based on accumulated case series showing >130 live births and predictable outcomes)",
-        "GnRH agonists fully replace ovarian tissue cryopreservation for fertility preservation (GnRH agonists reduce POI risk but should NOT replace oocyte/embryo cryopreservation or ovarian tissue cryopreservation)",
-        "The reclassification occurred because ovarian tissue cryopreservation now has higher success rates than oocyte cryopreservation (COS for oocyte/embryo cryopreservation remains most likely to result in pregnancy; tissue cryopreservation has distinct advantages for prepubertal patients and those without time for stimulation)"
-      ]
+        "Ovarian tissue cryopreservation became accepted once random-start stimulation proved infeasible, and GnRH agonists can replace cryopreservation when urgent.",
+        "Ovarian tissue cryopreservation remains experimental despite reported births, so GnRH agonists are the preferred primary fertility-preservation method.",
+        "Ovarian tissue cryopreservation became accepted only for adults, whereas GnRH agonists are the definitive method for children and adolescents."
+      ],
+      "correctChoice": "Ovarian tissue cryopreservation became accepted after accumulating live births and function-restoration data; GnRH agonists are adjuncts, not replacements, during chemotherapy."
     },
     "back": {
       "answer": "Key milestones leading to reclassification: (1) Donnez et al. 2004: first live birth from transplanted cryopreserved ovarian tissue. (2) Accumulated worldwide experience: >130 live births from tissue transplantation with consistent outcomes (37% pregnancy rate, 28% LBR, >70% ovarian function resumption). (3) The 2026 ASRM guideline formally reclassified it as an acceptable (no longer experimental) technique. GnRH agonists during chemotherapy may reduce POI risk (POEMS trial, Moore et al. 2015: preserved ovarian function in breast cancer) but should NOT replace oocyte/embryo cryopreservation as the primary method.",
@@ -2349,10 +2389,11 @@
       "stem": "Step 1: A 29-year-old with PCOS (AMH 12.4 ng/mL, AFC 38) is about to start her first IVF cycle.\n\nStep 2: Stimulation is planned.\n\nStep 3: On day of trigger, she has 24 follicles >=12 mm and E2 of 5,200 pg/mL.\n\nStep 4: Post-retrieval (30 oocytes), she is being managed.",
       "question": "At each step, what prevention strategies should be implemented? List the five Grade A/Strong OHSS prevention strategies and their evidence.",
       "distractors": [
-        "Step 1: No action needed until stimulation response is known (pre-cycle risk assessment based on AMH/AFC should guide protocol selection BEFORE stimulation begins)",
-        "Step 2: Use a GnRH agonist long protocol for better follicular synchronization (GnRH antagonist protocol is Grade A recommended over agonist for OHSS prevention: OR 0.61)",
-        "Step 4: Metformin should be started now as prevention (metformin is NOT effective for OHSS prevention in antagonist protocols; it works only in agonist protocols)"
-      ]
+        "Start with standard-dose agonist stimulation, then reduce hCG dose at trigger and add metformin after retrieval if needed.",
+        "Start with observation until day-of-trigger response is known, because precycle AMH and AFC do not change prevention planning.",
+        "Start with agonist trigger alone, because once hCG is avoided neither cabergoline nor freeze-all adds meaningful protection."
+      ],
+      "correctChoice": "Start with risk stratification and antagonist stimulation, then use agonist trigger, cabergoline, and freeze-all in this high responder."
     },
     "back": {
       "answer": "Step 1 (Pre-cycle): Risk-stratify using AMH >10 (>3-fold risk) and AFC >24 (8.6% vs. 2.2% OHSS). Select antagonist protocol (Grade A, OR 0.61). Consider low-dose gonadotropin start (100 IU, RR 0.44 for OHSS) or oral agent co-stimulation (OR 0.21). Step 2 (Stimulation): Monitor closely; individualized dosing with AMH/BMI (follitropin delta: 50% less OHSS). Step 3 (Trigger): GnRH agonist trigger (Grade A, 0% vs. 31% OHSS). Start cabergoline 0.5 mg/day for 8 days (Grade A, RR 0.38). Plan freeze-all (Grade A, OR 0.26). Step 4 (Post-retrieval): Confirm freeze-all. Ensure adequate luteal support only if fresh transfer insisted upon (Grade A). Monitor for late-onset OHSS if pregnancy in fresh cycle.\n\nThe five Grade A strategies: (1) GnRH antagonist over agonist protocol, (2) GnRH agonist trigger, (3) Adequate luteal support with agonist trigger, (4) Cabergoline starting trigger day x 8 days, (5) Freeze-all for high-risk patients.",
@@ -2397,6 +2438,721 @@
         "KN-064",
         "KN-065",
         "KN-066"
+      ]
+    }
+  },
+  {
+    "id": "D02-057",
+    "domain": 2,
+    "subdomain": "ESHRE COS 2025 — Progestin Protocol",
+    "difficulty": 4,
+    "type": "guideline_evolution",
+    "tags": [
+      "ESHRE",
+      "2025",
+      "COS",
+      "progestin",
+      "PPOS",
+      "pituitary-suppression",
+      "freeze-all"
+    ],
+    "front": {
+      "stem": "A 33-year-old predicted high responder is scheduled for IVF with planned freeze-all for PGT-A. The clinic uses a progestin protocol (oral MPA throughout stimulation) for pituitary suppression instead of a GnRH antagonist. She asks whether this approach is supported by current guidelines.",
+      "question": "How did ESHRE's position on progestin protocols for pituitary suppression change between 2020 and 2025, and what is the critical clinical limitation?",
+      "distractors": [
+        "Progestin suppression stayed discouraged in 2025 because oral agents remain inferior to GnRH analogues in all COS settings.",
+        "Progestin suppression became preferred in 2025 for both fresh and freeze-all cycles because endometrial advancement is clinically negligible.",
+        "Progestin suppression became strongly recommended in 2025 only for antagonist fresh-transfer cycles, replacing agonist downregulation."
+      ],
+      "correctChoice": "Progestin suppression moved from discouraged in 2020 to conditionally acceptable in 2025, but only for cycles planned as freeze-all."
+    },
+    "back": {
+      "answer": "ESHRE reversed its position: the 2020 guideline stated progestin for LH suppression was 'probably NOT recommended'; the 2025 update upgraded progestin to 'probably equally recommended to GnRH analogues' in freeze-all cycles (Conditional, very low quality). The critical limitation is that progestin protocols are ONLY feasible when fresh transfer is not intended (PGT, fertility preservation, oocyte donation, planned cryopreservation), because oral progestins advance endometrial receptivity.",
+      "explanation": "This is one of the most significant shifts in the 2025 ESHRE update. Three large 2024 RCTs drove the reversal: Chen et al. (784 high responders, CLBR 54.6% vs 48.5%, NS), Ye et al. (348 normal reserve, CLBR 55.7% vs 52.9%, NS), and Cai et al. (484 suboptimal responders, non-inferiority design, CLBR 44.4% vs 48.9%, NS). ESHRE also clarified nomenclature: 'PPOS' (progestin-primed ovarian stimulation) is a misnomer — the correct term is 'progestin protocol for pituitary suppression.' Safety data from a meta-analysis of 4 retrospective cohorts (15,382 PPOS vs 1,352 antagonist cycles, Zolfaroli 2020) showed no increased congenital malformation risk (OR 0.92, 95% CI 0.63-1.34). ASRM has not specifically addressed progestin protocols in their OS guidelines.",
+      "mechanism": "Oral progestins (typically MPA 10 mg/day or dydrogesterone 20 mg/day) suppress the pituitary LH surge through negative feedback on the hypothalamic GnRH pulse generator. Unlike GnRH antagonists, which competitively block pituitary GnRH receptors, progestins act upstream at the hypothalamic level. However, systemic progesterone simultaneously advances endometrial glandular and stromal differentiation, creating embryo-endometrium asynchrony that precludes successful fresh embryo implantation.",
+      "boardTrap": "The trap is two-fold: (1) citing the outdated 2020 ESHRE position that progestin protocols were 'not recommended' — this was reversed in 2025; (2) assuming progestin protocols can be used with fresh transfer. Always pair progestin protocols with a freeze-all strategy.",
+      "edgeCases": "In oocyte donor cycles, progestin protocols offer a practical advantage: donors are not undergoing embryo transfer, so the endometrial effect is irrelevant, and the simpler oral medication regimen (no injections for pituitary suppression) improves compliance. This is explicitly noted as a feasible application in the 2025 guideline.",
+      "citations": [
+        {
+          "id": "ESHRE-GL-001",
+          "short": "ESHRE COS 2025",
+          "grade": "B"
+        },
+        {
+          "id": "ESHRE-GL-002",
+          "short": "ESHRE COS 2020"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D02-004",
+        "D02-005",
+        "D02-043"
+      ],
+      "relatedNumbers": [
+        "KN-062"
+      ]
+    }
+  },
+  {
+    "id": "D02-058",
+    "domain": 2,
+    "subdomain": "ESHRE COS 2025 — Fixed vs Flexible Antagonist",
+    "difficulty": 4,
+    "type": "yes_no_decision",
+    "tags": [
+      "ESHRE",
+      "2025",
+      "COS",
+      "GnRH-antagonist",
+      "fixed-protocol",
+      "flexible-protocol"
+    ],
+    "front": {
+      "stem": "Your IVF program uses a flexible GnRH antagonist protocol, starting cetrorelix when the lead follicle reaches 14 mm. An REI fellow reviewing the 2025 ESHRE COS guideline questions whether this is optimal.",
+      "question": "Does ESHRE 2025 recommend the fixed GnRH antagonist protocol over the flexible protocol? What is the magnitude of the difference?",
+      "distractors": [
+        "ESHRE 2025 treats fixed and flexible antagonist protocols as interchangeable because fewer injections with flexible start offset any efficacy gap.",
+        "ESHRE 2025 favors the flexible antagonist protocol because delaying antagonist until lead-follicle growth improves synchronization and live birth.",
+        "ESHRE 2025 reserves the fixed antagonist protocol for high-OHSS-risk patients, while the flexible protocol is preferred for routine stimulation."
+      ],
+      "correctChoice": "ESHRE 2025 favors the fixed antagonist protocol over the flexible approach because ongoing pregnancy is lower with flexible initiation."
+    },
+    "back": {
+      "answer": "Yes. ESHRE 2025 introduces a new Conditional recommendation (moderate quality) that the fixed GnRH antagonist protocol is probably recommended over the flexible protocol. A systematic review and network meta-analysis (Venetis et al. 2023, 6 RCTs, 907 participants) showed significantly lower ongoing pregnancy rate with the flexible protocol (RR 0.76, 95% CI 0.62-0.94). ASRM has not specifically addressed this comparison.",
+      "explanation": "The fixed antagonist protocol initiates GnRH antagonist on a pre-set stimulation day (typically day 5 or 6), while the flexible protocol delays antagonist start until the leading follicle reaches 12-14 mm. The Venetis et al. 2023 network meta-analysis synthesized 6 RCTs and found a clinically meaningful 24% relative reduction in ongoing pregnancy rate with the flexible approach. The proposed mechanism involves premature LH exposure during the interval between follicle recruitment and antagonist initiation in flexible protocols, potentially affecting oocyte quality or endometrial receptivity. This is the first time any major guideline society has taken a position on this comparison, making it a high-yield board topic where ESHRE provides guidance that ASRM has not addressed.",
+      "mechanism": "In the flexible protocol, the interval between gonadotropin start and antagonist initiation allows endogenous LH to rise as follicles mature. This premature LH exposure may trigger partial luteinization of granulosa cells before the dominant cohort reaches maturity, compromising oocyte developmental competence. The fixed protocol pre-empts this by initiating antagonist before significant endogenous LH activity, maintaining a more physiologically controlled hormonal environment during the critical mid-follicular phase.",
+      "boardTrap": "The board may present the flexible protocol as advantageous because it uses fewer antagonist injections — this is true but clinically irrelevant given the 24% lower ongoing pregnancy rate. Cost savings from fewer antagonist doses do not offset inferior reproductive outcomes.",
+      "edgeCases": "In patients with very slow follicular development (e.g., poor responders reaching 14 mm after day 8-9), the fixed protocol may result in unnecessarily prolonged antagonist exposure. Some clinicians modify the fixed protocol start to day 6 rather than day 5 in anticipated slow responders, though this adaptation has not been studied in RCTs.",
+      "citations": [
+        {
+          "id": "ESHRE-GL-001",
+          "short": "ESHRE COS 2025",
+          "grade": "B"
+        },
+        {
+          "id": "ESHRE-GL-002",
+          "short": "ESHRE COS 2020"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D02-004",
+        "D02-005"
+      ],
+      "relatedNumbers": [
+        "KN-062"
+      ]
+    }
+  },
+  {
+    "id": "D02-059",
+    "domain": 2,
+    "subdomain": "ESHRE COS 2025 — Follitropin Delta",
+    "difficulty": 3,
+    "type": "yes_no_decision",
+    "tags": [
+      "ESHRE",
+      "2025",
+      "COS",
+      "follitropin-delta",
+      "gonadotropins",
+      "individualized-dosing"
+    ],
+    "front": {
+      "stem": "A pharmaceutical representative promotes follitropin delta as a superior FSH preparation because its unique glycosylation pattern and individualized AMH+weight-based dosing algorithm provide better outcomes than conventional follitropin alpha/beta.",
+      "question": "Does ESHRE 2025 support the claim that follitropin delta is superior to follitropin alpha/beta? What is the evidence basis?",
+      "distractors": [
+        "ESHRE 2025 considers follitropin delta superior because its individualized dosing algorithm improves live birth across responders.",
+        "ESHRE 2025 discourages follitropin delta because its different pharmacokinetics reduce oocyte yield compared with alpha and beta.",
+        "ESHRE 2025 reserves follitropin delta for poor responders only, because equivalence was shown only in low-reserve populations."
+      ],
+      "correctChoice": "ESHRE 2025 considers follitropin delta and follitropin alpha or beta equivalent; superiority has not been shown."
+    },
+    "back": {
+      "answer": "No. ESHRE 2025 concludes that follitropin delta and follitropin alpha/beta are equally recommended for ovarian stimulation (Strong recommendation, very low quality evidence). This is a new 2025 recommendation — follistropin delta was not addressed in the 2020 edition. Three RCTs totaling 2,682 women (evaluated via Komiya, Nelson, and Palomba 2024 systematic reviews) showed no superiority of either preparation.",
+      "explanation": "Follitropin delta (Rekovelle) has a unique glycosylation pattern resulting from production in a human retinal cell line (PER.C6) rather than Chinese hamster ovary (CHO) cells used for follitropin alpha/beta. This confers a longer half-life and different receptor binding kinetics, enabling a fixed-dose algorithm based on AMH and body weight rather than clinician-selected dosing. However, no RCT has directly compared individualized follitropin delta dosing against individually titrated follitropin alpha/beta — the existing trials compared algorithm-dosed follitropin delta against conventionally dosed follitropin alpha. The 2025 ESHRE guideline therefore cannot conclude superiority for either and recommends equivalence. ASRM has not specifically addressed follitropin delta in their guidelines.",
+      "mechanism": "Follitropin delta's distinct N-linked glycosylation (produced in human PER.C6 cells vs CHO cells) results in a different sialic acid composition, reducing renal clearance and prolonging serum half-life. The dosing algorithm (based on AMH and body weight) aims to individualize the starting dose to achieve a target oocyte yield of 8-12, reducing both under- and over-response. Despite these pharmacokinetic differences, the biological endpoint (FSH receptor activation on granulosa cells, driving follicular steroidogenesis and growth) is identical.",
+      "boardTrap": "Do not confuse pharmacokinetic differences (half-life, clearance) with clinical outcome differences (LBR). Follitropin delta has measurably different pharmacokinetics but equivalent clinical outcomes. The board may test whether you can distinguish mechanism-level novelty from outcome-level equivalence.",
+      "edgeCases": "A significant limitation is that the individualized dosing algorithm for follitropin delta has only been validated within its own registration trials. Clinics that routinely individualize follitropin alpha/beta doses based on AFC and AMH (rather than using fixed doses) may already achieve similar tailoring. The equivalence conclusion applies to protocol-level outcomes, not necessarily to individual dose optimization.",
+      "citations": [
+        {
+          "id": "ESHRE-GL-001",
+          "short": "ESHRE COS 2025",
+          "grade": "B"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D02-002",
+        "D02-003"
+      ],
+      "relatedNumbers": [
+        "KN-003"
+      ]
+    }
+  },
+  {
+    "id": "D02-060",
+    "domain": 2,
+    "subdomain": "ESHRE COS 2025 — Myo-Inositol Rejection",
+    "difficulty": 3,
+    "type": "yes_no_decision",
+    "tags": [
+      "ESHRE",
+      "2025",
+      "COS",
+      "myo-inositol",
+      "PCOS",
+      "adjunct-therapy",
+      "add-ons"
+    ],
+    "front": {
+      "stem": "A 30-year-old with PCOS undergoing IVF asks about myo-inositol supplementation. She read online that it improves egg quality and IVF outcomes. Her friend with unexplained infertility also wants to try it.",
+      "question": "What does the 2025 ESHRE COS guideline recommend regarding myo-inositol for women undergoing IVF? How does the recommendation strength differ by population?",
+      "distractors": [
+        "ESHRE 2025 recommends myo-inositol for PCOS but not for non-PCOS women, because insulin-signaling benefits translate into higher live birth.",
+        "ESHRE 2025 recommends myo-inositol mainly for low responders, because mitochondrial effects improve mature oocyte yield.",
+        "ESHRE 2025 gives myo-inositol an amber add-on rating for all IVF patients because the evidence is promising but incomplete."
+      ],
+      "correctChoice": "ESHRE 2025 does not recommend myo-inositol for IVF outcomes in PCOS, low responders, or non-PCOS women."
+    },
+    "back": {
+      "answer": "ESHRE 2025 issues 3 new negative recommendations: (1) myo-inositol is probably NOT recommended for PCOS (Conditional, very low quality); (2) NOT recommended for low responders (Strong, moderate quality); (3) NOT recommended for non-PCOS women (Strong, moderate quality). The key evidence is the Showell 2018 Cochrane showing no LBR difference with myo-inositol vs folic acid in PCOS (OR 2.42, 95% CI 0.75-7.83, only 84 women). For non-PCOS women, Lisi 2012 showed fewer MII oocytes with myo-inositol. ESHRE states there is 'no biological rationale' for myo-inositol in non-PCOS and low responder populations.",
+      "explanation": "This is a high-yield board topic because myo-inositol is heavily marketed directly to patients, yet no major guideline society recommends it. The PCOS recommendation is Conditional (not Strong) because of a theoretical biological rationale — inositol mediates insulin signaling and could theoretically reduce hyperandrogenism — but the clinical evidence is profoundly underpowered (84 women in the Cochrane). The wide confidence interval (0.75-7.83) means the point estimate of OR 2.42 is statistically meaningless. For non-PCOS women and low responders, the recommendation is Strong because there is neither biological rationale nor clinical evidence. ASRM has not specifically addressed myo-inositol in IVF. ESHRE's add-ons guideline (GL-012) also does not separately evaluate myo-inositol, making the COS 2025 the definitive source.",
+      "mechanism": "Myo-inositol is a precursor of phosphatidylinositol, which participates in the PI3K/Akt signaling cascade downstream of the insulin receptor. In PCOS, where insulin resistance drives hyperandrogenism, the theoretical rationale is that supplemental myo-inositol could restore insulin sensitivity and secondarily improve follicular steroidogenesis. However, this intracellular signaling rationale has not translated into measurable clinical benefit in IVF outcomes. The lack of effect likely reflects that systemic oral supplementation does not meaningfully alter intrafollicular inositol concentrations.",
+      "boardTrap": "The trap is confusing 'biological rationale exists' with 'clinical benefit demonstrated.' Myo-inositol has a plausible mechanism in PCOS through insulin signaling, but plausibility is not evidence. The board expects you to distinguish theoretical pathways from proven clinical outcomes.",
+      "edgeCases": "In the context of PCOS management outside of IVF (e.g., menstrual regularity, metabolic parameters), some evidence supports myo-inositol supplementation. The ESHRE 2025 negative recommendations are specific to IVF/ICSI outcomes (LBR, oocyte yield). Do not extrapolate the IVF-specific rejection to all clinical contexts.",
+      "citations": [
+        {
+          "id": "ESHRE-GL-001",
+          "short": "ESHRE COS 2025",
+          "grade": "B"
+        },
+        {
+          "id": "ESHRE-GL-012",
+          "short": "ESHRE Add-Ons 2023"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D02-043",
+        "D02-044"
+      ],
+      "relatedNumbers": []
+    }
+  },
+  {
+    "id": "D02-061",
+    "domain": 2,
+    "subdomain": "ESHRE COS 2025 — DuoStim Upgrade",
+    "difficulty": 4,
+    "type": "guideline_evolution",
+    "tags": [
+      "ESHRE",
+      "2025",
+      "COS",
+      "DuoStim",
+      "double-stimulation",
+      "freeze-all",
+      "fertility-preservation"
+    ],
+    "front": {
+      "stem": "A 39-year-old oncology patient with newly diagnosed breast cancer needs urgent fertility preservation. Her oncologist allows a 4-week window before chemotherapy. The REI team considers DuoStim (two stimulations within one menstrual cycle) to maximize oocyte yield.",
+      "question": "How did the ESHRE recommendation for DuoStim change between 2020 and 2025? Is there a limitation discovered in the supporting RCTs?",
+      "distractors": [
+        "DuoStim remained research-only in 2025 because no randomized data were available beyond case series.",
+        "DuoStim became recommended in 2025 because randomized trials proved it superior to two conventional cycles for live birth.",
+        "DuoStim became recommended for fresh-transfer cycles because luteal stimulation improves endometrial receptivity and embryo yield together."
+      ],
+      "correctChoice": "DuoStim moved from research-only to recommended for accumulation when fresh transfer is not planned, but trials showed time efficiency rather than superiority and high luteal-phase cancellation."
+    },
+    "back": {
+      "answer": "ESHRE upgraded DuoStim from research-only/GPP (2020) to a Strong recommendation (moderate quality, 2025) for oocyte/embryo accumulation when fresh transfer is not planned. This is based on 3 RCTs: Massin 2023 (BISTIM trial, poor responders), Cerrillo 2023, and Boudry 2024. The key limitation: these RCTs showed DuoStim is NOT superior to two conventional cycles — it showed equivalence. Also, the cancellation rate for the second (luteal phase) stimulation was notably high (39% in Boudry 2024).",
+      "explanation": "DuoStim sequences two stimulation cycles within one menstrual cycle: a conventional follicular-phase stimulation followed by a luteal-phase stimulation, with approximately 2 weeks between oocyte retrievals. The clinical value is time compression — particularly important for oncofertility patients with narrow treatment windows before gonadotoxic chemotherapy. The 2025 upgrade reflects that RCT data now confirm safety and feasibility, though not superiority. The high luteal-phase cancellation rate (39% in Boudry) is clinically significant and should be discussed with patients: DuoStim does not guarantee a successful second retrieval. ASRM addresses DuoStim primarily in oncofertility guidelines but has not issued the same level of formal recommendation for elective use.",
+      "mechanism": "The biological basis for DuoStim rests on the 'wave theory' of follicular recruitment. Follicles can be recruited in waves throughout the menstrual cycle, not only in the early follicular phase. After a follicular-phase retrieval depletes the dominant cohort, a new wave of antral follicles becomes recruitable during the luteal phase. Exogenous gonadotropins rescue these follicles from atresia. The resulting oocytes are comparable in quality to follicular-phase oocytes, with similar fertilization and blastulation rates, though this remains an area of active study.",
+      "boardTrap": "Do not state DuoStim is 'better' than two conventional cycles — the RCTs show equivalence, not superiority. The board tests whether you understand that DuoStim's advantage is time efficiency, not outcome improvement. Also note the 39% second-stimulation cancellation rate when counseling patients.",
+      "edgeCases": "DuoStim is contraindicated in patients planning fresh transfer (luteal-phase endometrium is non-receptive) and should be used cautiously in patients with very low ovarian reserve where the second wave may not recruit sufficient follicles. For the oncofertility patient in the stem, if only a 2-week window is available, a single random-start stimulation may be more practical than attempting DuoStim with its risk of second-cycle cancellation.",
+      "citations": [
+        {
+          "id": "ESHRE-GL-001",
+          "short": "ESHRE COS 2025",
+          "grade": "B"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D02-045",
+        "D02-046"
+      ],
+      "relatedNumbers": []
+    }
+  },
+  {
+    "id": "D02-062",
+    "domain": 2,
+    "subdomain": "ESHRE COS 2025 — COCP Washout",
+    "difficulty": 3,
+    "type": "numbers",
+    "tags": [
+      "ESHRE",
+      "2025",
+      "COS",
+      "COCP",
+      "pretreatment",
+      "washout",
+      "scheduling"
+    ],
+    "front": {
+      "stem": "A 31-year-old is using combined oral contraceptive pills (COCP) for IVF cycle scheduling in an antagonist protocol with planned fresh embryo transfer. The clinic wants to start gonadotropins the day after her last active pill.",
+      "question": "What does ESHRE 2025 recommend regarding COCP pretreatment and washout in GnRH antagonist protocols?",
+      "distractors": [
+        "Use COCP pretreatment routinely in antagonist cycles because deeper pituitary suppression improves early follicular recruitment.",
+        "Use COCP pretreatment only with no washout, because delaying gonadotropins after pills reduces synchronization and live birth.",
+        "Use COCP pretreatment only in agonist long protocols and antagonist fresh cycles alike, because ESHRE applies the same scheduling rule to both."
+      ],
+      "correctChoice": "Avoid COCP pretreatment in antagonist FSH cycles; if used for scheduling before fresh transfer, allow at least a 5-day washout."
+    },
+    "back": {
+      "answer": "ESHRE 2025 states: (1) COCP pretreatment is NOT recommended in GnRH antagonist protocols with FSH-alone stimulation because of reduced efficacy (Strong, moderate quality); (2) if COCP is used for scheduling purposes, a minimum 5-day washout period should be applied before starting stimulation in fresh transfer cycles (GPP, new in 2025). The rationale is that residual COCP-induced pituitary suppression impairs early follicular response to exogenous FSH.",
+      "explanation": "COCP pretreatment was historically used for cycle scheduling convenience (batching retrievals, coordinating with PGT labs). However, meta-analytic evidence shows reduced efficacy in antagonist protocols with FSH stimulation. The mechanism involves residual suppression of pituitary gonadotropin secretion after COCP discontinuation, particularly affecting the FSH-dependent early follicular recruitment window. The 2025 ESHRE update restricts the negative recommendation to 'FSH alone' stimulation — leaving open the possibility that hMG-containing protocols might partially overcome the suppression via exogenous LH activity. The 5-day washout GPP is new and reflects expert consensus on the minimum interval for adequate pituitary recovery. ASRM generally discourages COCP pretreatment in antagonist protocols but has not specified a washout interval.",
+      "mechanism": "COCPs contain ethinyl estradiol and a progestin, which suppress the hypothalamic-pituitary-ovarian axis via negative feedback. After discontinuation, the pituitary requires time to resume endogenous FSH secretion. During this recovery interval, the early antral follicle cohort does not receive the combined endogenous + exogenous FSH drive needed for optimal multifollicular recruitment. A 5-day washout allows restoration of pituitary sensitivity, enabling exogenous gonadotropins to act on a normally primed follicular cohort.",
+      "boardTrap": "The board may present COCP pretreatment as routine 'cycle scheduling' and ask whether any washout is needed. The answer is: ideally avoid COCP in antagonist protocols entirely, but if used for scheduling, enforce a 5-day minimum washout before gonadotropin start.",
+      "edgeCases": "In GnRH agonist long protocols (where pituitary suppression is the goal), COCP pretreatment does not carry the same negative signal because the agonist will independently suppress and then down-regulate the pituitary. The ESHRE negative recommendation is specific to antagonist protocols with FSH-alone stimulation.",
+      "citations": [
+        {
+          "id": "ESHRE-GL-001",
+          "short": "ESHRE COS 2025",
+          "grade": "B"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D02-004",
+        "D02-005"
+      ],
+      "relatedNumbers": []
+    }
+  },
+  {
+    "id": "D02-063",
+    "domain": 2,
+    "subdomain": "ESHRE COS 2025 — Trigger-Day Progesterone",
+    "difficulty": 4,
+    "type": "numbers",
+    "tags": [
+      "ESHRE",
+      "2025",
+      "COS",
+      "progesterone",
+      "trigger-day",
+      "premature-luteinization",
+      "fresh-transfer"
+    ],
+    "front": {
+      "stem": "On the day of hCG trigger, a patient's serum progesterone returns at 1.3 ng/mL. She has 14 mature follicles and the embryology team expects 3-4 good blastocysts. The clinic plans a fresh day-5 transfer.",
+      "question": "What does ESHRE 2025 recommend regarding trigger-day progesterone measurement, and what is the threshold associated with decreased live birth rates?",
+      "distractors": [
+        "Measure trigger-day progesterone in every cycle, and use 0.8 ng/mL as an absolute mandate for freeze-all regardless of embryo or patient factors.",
+        "Measure trigger-day progesterone mainly to assess oocyte quality, because elevated values impair nuclear maturation more than endometrial timing.",
+        "Measure trigger-day progesterone only when using agonist trigger with planned freeze-all, because fresh-transfer cycles are less affected by elevation."
+      ],
+      "correctChoice": "Measure trigger-day progesterone in fresh-transfer cycles; levels around 0.8 ng/mL or higher warn of lower live birth but are not an absolute freeze-all cutoff."
+    },
+    "back": {
+      "answer": "ESHRE 2025 introduces a new Conditional recommendation to measure serum progesterone on the day of final oocyte maturation in fresh transfer cycles. The Venetis et al. 2013 meta-analysis (55,199 fresh ET cycles) showed a dose-dependent decrease in LBR: OR 0.72 at 0.8-1.1 ng/mL, OR 0.64 at 1.2-1.4 ng/mL, and OR 0.62 at 1.5-1.75 ng/mL. At 1.3 ng/mL, this patient faces approximately a 36% reduction in odds of live birth if a fresh transfer is performed. However, ESHRE advises that the freeze-all decision should incorporate other factors (oocyte number, embryo quality) — it is not an absolute threshold.",
+      "explanation": "This is a new clinical pathway introduced in the 2025 update. The mechanism is endometrial advancement: elevated progesterone on trigger day indicates premature partial luteinization of granulosa cells, which exposes the endometrium to progesterone earlier than intended. This creates embryo-endometrium asynchrony — the endometrium is 'ahead' of the embryo in its receptivity window. Critically, the progesterone elevation does NOT impair oocyte quality — when these embryos are frozen and transferred into a subsequent cycle with properly prepared endometrium, pregnancy rates are comparable. This is why freeze-all resolves the problem. ESHRE also specifies that in GnRH agonist trigger freeze-all cycles, measuring progesterone/E2/LH on trigger day is explicitly NOT recommended — these levels have no discriminatory value when fresh transfer is not planned.",
+      "mechanism": "Premature progesterone elevation reflects LH-dependent luteinization of granulosa cells before intended final oocyte maturation. Even in antagonist protocols with adequate LH suppression, paracrine factors and the sheer number of granulosa cells in hyperstimulated ovaries can produce clinically significant progesterone secretion. This progesterone acts on endometrial progesterone receptors, advancing stromal decidualization and glandular secretory transformation by 1-2 days relative to embryo development stage, narrowing the implantation window.",
+      "boardTrap": "Two traps: (1) stating that elevated trigger-day progesterone damages oocyte quality — it does NOT; the mechanism is exclusively endometrial; (2) applying the 0.8 ng/mL threshold as an absolute mandate for freeze-all. ESHRE frames it as shared decision-making, not a binary cutoff.",
+      "edgeCases": "In antagonist protocols with GnRH agonist trigger and planned freeze-all, ESHRE explicitly recommends AGAINST measuring trigger-day progesterone (Strong) because there is no fresh transfer planned and the serum levels have no predictive value for frozen cycle outcomes. The progesterone measurement recommendation applies only to fresh transfer intent.",
+      "citations": [
+        {
+          "id": "ESHRE-GL-001",
+          "short": "ESHRE COS 2025",
+          "grade": "B"
+        },
+        {
+          "id": "ASRM-PCD-007",
+          "short": "ASRM IVF Guideline"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D02-008",
+        "D02-043"
+      ],
+      "relatedNumbers": []
+    }
+  },
+  {
+    "id": "D02-064",
+    "domain": 2,
+    "subdomain": "ESHRE COS 2025 — Growth Hormone Rejection",
+    "difficulty": 3,
+    "type": "yes_no_decision",
+    "tags": [
+      "ESHRE",
+      "2025",
+      "COS",
+      "growth-hormone",
+      "adjunct-therapy",
+      "poor-responders",
+      "PCOS"
+    ],
+    "front": {
+      "stem": "A 42-year-old poor responder is on her third IVF cycle. After two cycles yielding only 2-3 oocytes each, she asks about adding growth hormone (GH) co-treatment to improve her response. Her AMH is 0.3 ng/mL.",
+      "question": "What does ESHRE 2025 recommend regarding adjuvant growth hormone for IVF? How does the recommendation differ by patient population?",
+      "distractors": [
+        "ESHRE 2025 recommends growth hormone for poor responders because meta-analysis signals are strong enough to outweigh small trial size.",
+        "ESHRE 2025 recommends growth hormone for normal responders with repeated implantation failure because its live-birth benefit is established.",
+        "ESHRE 2025 limits growth hormone use to PCOS because insulin resistance makes that group the most evidence-based target."
+      ],
+      "correctChoice": "ESHRE 2025 does not recommend growth hormone for normal responders or PCOS and probably not for poor responders."
+    },
+    "back": {
+      "answer": "ESHRE 2025 issues three population-specific negative recommendations: (1) GH for normal responders is NOT recommended (Strong, very low quality); (2) GH for poor responders is probably NOT recommended (Conditional, very low quality); (3) GH for women with PCOS is NOT recommended (Strong, moderate quality). The largest RCT for normal responders (Mourad 2025, 288 women) showed 32% vs 33% LBR (NS). For poor responders, despite the Liu 2025 umbrella review showing OR 1.80 for LBR, studies were underpowered and definitions heterogeneous.",
+      "explanation": "The 2025 update replaced the single 2020 GH recommendation with three population-stratified recommendations, reflecting a more granular evidence assessment. For normal responders, the Mourad 2025 RCT (the largest to date, 288 women) definitively showed no benefit. For PCOS, the Gong 2020 RCT showed no benefit. The poor responder recommendation is notably Conditional rather than Strong — the GDG acknowledged the OR 1.80 signal from meta-analysis but judged that heterogeneous poor-responder definitions (Bologna, POSEIDON groups 3-4, clinic-specific criteria) and underpowered individual RCTs prevented a confident conclusion. This nuance is board-testable: GH has the weakest negative recommendation (Conditional) in the population where it is most commonly used (poor responders).",
+      "mechanism": "Growth hormone acts via GH receptors on granulosa cells and through local hepatic IGF-1 production. IGF-1 amplifies FSH signaling by enhancing FSH receptor expression and potentiating aromatase activity (CYP19A1). In theory, this synergistic effect should improve follicular recruitment and steroidogenesis in women with limited antral follicle reserve. The disconnect between biological plausibility and clinical outcomes may reflect that poor responders' fundamental problem is primordial follicle depletion, not inadequate FSH signal transduction.",
+      "boardTrap": "The board may cite the OR 1.80 for GH in poor responders from meta-analysis and ask if GH should be offered. The correct answer is that ESHRE rates this as 'probably not recommended' despite the positive signal, because the evidence is underpowered and heterogeneous. Know the distinction between a promising signal and a validated recommendation.",
+      "edgeCases": "Some POSEIDON group 4 patients (older age + low reserve) may represent a subgroup where GH has biological plausibility beyond the general poor responder population. However, no subgroup analysis has demonstrated benefit, and ESHRE does not carve out an exception. Individual clinician judgment may apply, but it cannot be cited as guideline-supported.",
+      "citations": [
+        {
+          "id": "ESHRE-GL-001",
+          "short": "ESHRE COS 2025",
+          "grade": "B"
+        },
+        {
+          "id": "ESHRE-GL-012",
+          "short": "ESHRE Add-Ons 2023"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D02-043",
+        "D02-044",
+        "D02-045"
+      ],
+      "relatedNumbers": []
+    }
+  },
+  {
+    "id": "D02-065",
+    "domain": 2,
+    "subdomain": "ESHRE Add-Ons 2023 — Hyaluronic Acid",
+    "difficulty": 3,
+    "type": "clinical_vignette",
+    "tags": [
+      "ESHRE",
+      "2023",
+      "add-ons",
+      "hyaluronic-acid",
+      "embryo-transfer",
+      "NNT"
+    ],
+    "front": {
+      "stem": "During an IVF program quality improvement meeting, the embryology team proposes switching to high-concentration hyaluronic acid (HA) enriched transfer media. They cite ESHRE's 2023 add-ons guideline. The medical director asks for the evidence basis and whether this is the only add-on with a general 'Recommended' rating.",
+      "question": "What is the ESHRE recommendation for hyaluronic acid in transfer media, and what are the key efficacy numbers?",
+      "distractors": [
+        "Use hyaluronic acid transfer media only in poor-prognosis patients because the live-birth benefit disappears in routine IVF.",
+        "Use hyaluronic acid transfer media only in frozen blastocyst transfers because cleavage-stage and fresh cycles show no benefit.",
+        "Use hyaluronic acid transfer media as a promising but unrecommended add-on because ESHRE classifies it amber rather than green."
+      ],
+      "correctChoice": "Use hyaluronic acid transfer media; it is the add-on broadly recommended for IVF and improves live birth with an NNT near 14."
+    },
+    "back": {
+      "answer": "Hyaluronic acid in transfer media is RECOMMENDED for the general IVF population (the only add-on with this broad recommendation). The Cochrane meta-analysis (Heymann 2020, 26 RCTs, 6,704 women) showed increased LBR with high-concentration HA (RR 1.21, 95% CI 1.10-1.70; 10 RCTs, n=4,066; I2=33%). The NNT is 14. The effect is consistent across cleavage and blastocyst stage, fresh and frozen transfers, and good and poor prognosis patients. Monitoring of multiple pregnancy rates is advised.",
+      "explanation": "Of the 27 add-ons evaluated in the ESHRE 2023 good practice recommendations, only 4 received any positive recommendation — and HA in transfer media is the sole intervention rated 'Recommended' for the general IVF population without subgroup restriction. The other three positive recommendations are all restricted to specific indications: AOA for complete fertilization failure/globozoospermia (Recommended), PDE inhibitors for total asthenozoospermia (Recommended for specific indication), and microfluidics for sperm selection (Can be considered). The NNT of 14 means that for every 14 patients whose transfer uses high-concentration HA media, one additional live birth is expected. This is a sobering perspective on the general state of IVF add-ons: the most broadly recommended intervention provides a modest absolute benefit, and everything else is either not recommended or restricted to narrow populations.",
+      "mechanism": "Hyaluronic acid is a glycosaminoglycan naturally present in follicular fluid and the endometrial extracellular matrix. High-concentration HA in transfer media is hypothesized to mimic the physiological embryo-endometrial interface by: (1) increasing medium viscosity to reduce embryo expulsion after transfer; (2) facilitating embryo adhesion through CD44 receptor-mediated binding on trophectoderm cells; (3) promoting decidualization signaling. The effect is concentration-dependent — only high-concentration HA formulations showed benefit in the Cochrane analysis.",
+      "boardTrap": "The board may list multiple add-ons and ask which one ESHRE recommends for the general IVF population. The answer is HA in transfer media — not PGT-A (not recommended for routine use), not endometrial scratching (not recommended), and not time-lapse (not recommended for improving LBR). Know the traffic light classification.",
+      "edgeCases": "ESHRE advises monitoring multiple pregnancy rates with HA transfer media. The theoretical concern is that improved implantation efficiency could increase monozygotic twinning if the HA-mediated adhesion signal affects zona pellucida mechanics. This has not been demonstrated in the available data but is flagged as a monitoring consideration.",
+      "citations": [
+        {
+          "id": "ESHRE-GL-012",
+          "short": "ESHRE Add-Ons 2023",
+          "grade": "A"
+        },
+        {
+          "id": "ESHRE-GL-010",
+          "short": "ESHRE Embryo Transfer 2024"
+        }
+      ],
+      "grade": "A",
+      "relatedCards": [
+        "D02-043",
+        "D02-044"
+      ],
+      "relatedNumbers": []
+    }
+  },
+  {
+    "id": "D02-066",
+    "domain": 2,
+    "subdomain": "ESHRE Add-Ons & Embryo Transfer — Freeze-All Safety",
+    "difficulty": 4,
+    "type": "edge_case",
+    "tags": [
+      "ESHRE",
+      "2023",
+      "add-ons",
+      "freeze-all",
+      "elective",
+      "HDP",
+      "LGA",
+      "obstetric-risk"
+    ],
+    "front": {
+      "stem": "A 35-year-old with unexplained infertility, 12 retrieved oocytes, and 4 good-quality blastocysts requests elective freeze-all for her first IVF cycle. She has no OHSS risk factors, no PGT indication, and normal endometrial appearance on trigger day. She read that frozen transfers have better outcomes.",
+      "question": "What does ESHRE's add-ons guideline (2023) say about elective freeze-all, and what obstetric safety signals should be disclosed?",
+      "distractors": [
+        "Use elective freeze-all routinely because cumulative live birth is higher and obstetric risk is lower than with fresh transfer.",
+        "Use elective freeze-all in high and standard responders alike because frozen transfer eliminates hypertensive risk from COS.",
+        "Use elective freeze-all mainly to improve implantation in all patients, because the add-ons guideline rates it green for routine clinical use."
+      ],
+      "correctChoice": "Do not use elective freeze-all routinely; reserve it for specific indications and disclose higher hypertensive-disorder and LGA risk after frozen transfer."
+    },
+    "back": {
+      "answer": "ESHRE's add-ons guideline rates elective freeze-all as 'Currently NOT recommended for routine clinical use.' The Cochrane meta-analysis (Zaat 2021, 8 RCTs, n=4,712) showed cumulative LBR is not superior to fresh ET (OR 1.08, 95% CI 0.95-1.22). Critical safety signals: frozen ET is associated with higher risk of hypertensive disorders of pregnancy (HDP: OR 2.15, 95% CI 1.42-3.25; 3 RCTs, n=3,940), large-for-gestational age (LGA: OR 1.96, 95% CI 1.51-2.55), and higher mean birthweight (+127g). Freeze-all is appropriate only for specific indications: OHSS prevention, endometrial pathology, and PGT.",
+      "explanation": "This is a critical board topic where patient expectations diverge from evidence. Many patients assume frozen transfers are inherently superior — driven by selection-biased retrospective data showing higher per-transfer pregnancy rates (healthier embryos are selected for vitrification). However, the RCT data comparing elective freeze-all to fresh transfer show no cumulative LBR advantage. The obstetric safety signals are biologically plausible: frozen ET in HRT-mediated cycles lacks a corpus luteum. The corpus luteum produces relaxin, which promotes maternal vascular adaptation (endothelial vasodilatation, renal vasodilation). Without these signals, inadequate spiral artery remodeling may drive HDP. The LGA association may reflect altered placental nutrient transport in the absence of corpus luteum-derived regulatory factors. Time-to-pregnancy is also longer with freeze-all (median 86 vs 28 days).",
+      "mechanism": "The HDP risk in frozen ET relates to the absence of a corpus luteum in programmed FET cycles. The corpus luteum secretes relaxin, VEGF, and other vasoactive peptides that promote first-trimester maternal cardiovascular adaptation — including increased cardiac output, decreased systemic vascular resistance, and renal vasodilation. In HRT-programmed frozen ET, the exogenous estrogen and progesterone support the endometrium but do not replicate corpus luteum paracrine functions, potentially impairing trophoblast-driven spiral artery remodeling and increasing HDP risk.",
+      "boardTrap": "The board may present elective freeze-all as advantageous based on higher per-transfer pregnancy rates. The correct response is to distinguish per-transfer efficiency (which favors frozen, due to embryo selection) from cumulative outcomes per started cycle (no difference). Always mention the HDP (OR 2.15) and LGA (OR 1.96) safety signals.",
+      "edgeCases": "Modified natural cycle FET (where a corpus luteum is present) may mitigate the HDP risk associated with programmed FET, though this has not been confirmed in adequately powered RCTs. If a patient has pre-existing hypertension or risk factors for pre-eclampsia, the HDP signal from freeze-all should weigh more heavily in the shared decision.",
+      "citations": [
+        {
+          "id": "ESHRE-GL-012",
+          "short": "ESHRE Add-Ons 2023",
+          "grade": "A"
+        },
+        {
+          "id": "ESHRE-GL-010",
+          "short": "ESHRE Embryo Transfer 2024"
+        }
+      ],
+      "grade": "A",
+      "relatedCards": [
+        "D02-008",
+        "D12-002",
+        "D12-010"
+      ],
+      "relatedNumbers": [
+        "KN-064"
+      ]
+    }
+  },
+  {
+    "id": "D12-034",
+    "domain": 12,
+    "subdomain": "ESHRE COS 2025 — OHSS Threshold Change",
+    "difficulty": 4,
+    "type": "numbers",
+    "tags": [
+      "ESHRE",
+      "2025",
+      "COS",
+      "OHSS",
+      "follicle-threshold",
+      "prevention"
+    ],
+    "front": {
+      "stem": "A predicted high responder on GnRH agonist long protocol has 18 follicles measuring >=11 mm on her day-9 ultrasound. The fellow preparing for boards recalls that ESHRE changed the OHSS prevention threshold between 2020 and 2025.",
+      "question": "What is the updated ESHRE 2025 follicle threshold for implementing OHSS preventive measures, and what data drove the change?",
+      "distractors": [
+        "Use 18 follicles measuring at least 11 mm as the 2025 threshold, because ESHRE kept the 2020 count and only clarified size.",
+        "Use 19 follicles of any size as the 2025 threshold, because the update removed the 11 mm requirement from the older guideline.",
+        "Use serum estradiol above 5,000 pg/mL as the 2025 threshold, because ESHRE replaced follicle counting with biochemical prediction."
+      ],
+      "correctChoice": "Use 19 follicles measuring at least 11 mm as the 2025 ESHRE trigger for preventive action, replacing the 2020 cutoff of 18."
+    },
+    "back": {
+      "answer": "ESHRE 2025 updated the OHSS prevention threshold in GnRH agonist cycles from >=18 follicles (2020) to >=19 follicles of >=11 mm (2025). The change is based on Griesinger et al. 2016, a retrospective analysis of the Engage, Ensure, and Trust trials, which showed that 19 follicles of >=11 mm predicted moderate-severe OHSS with 62.3% sensitivity and 75.6% specificity (ROC-AUC 0.73). The 2025 version also explicitly specifies the >=11 mm size criterion, which was implicit but unstated in the 2020 edition.",
+      "explanation": "This is a subtle but board-testable change with two components: the count increment (18 to 19) and the explicit size specification (>=11 mm). The Griesinger 2016 analysis pooled data from three phase III trials (Engage, Ensure, Trust) to determine the optimal follicle threshold for predicting moderate-severe OHSS. At 19 follicles >=11 mm, the ROC-AUC was 0.73, with a balance of sensitivity (62.3%) and specificity (75.6%) that minimized both over-treatment (unnecessary prevention in low-risk patients) and under-treatment (missed prevention in high-risk patients). Importantly, the recommended primary OHSS preventive measure is cancelling the final oocyte maturation trigger entirely — not merely switching to GnRH agonist trigger. This represents a more aggressive prevention stance than ASRM, which does not specify a comparable follicle count threshold in a single guideline document.",
+      "mechanism": "OHSS pathophysiology centers on VEGF-mediated capillary leak driven by hCG stimulation of granulosa-lutein cells. The number of follicles directly correlates with the total mass of luteinized granulosa cells and thus VEGF secretion capacity. The >=11 mm size specification captures follicles that have sufficient granulosa cell mass to contribute meaningfully to post-trigger VEGF production — smaller follicles (<11 mm) have fewer granulosa cells and contribute less to the aggregate VEGF burden. The threshold of 19 represents the inflection point where aggregate luteinized tissue mass exceeds the physiological capacity for VEGF clearance.",
+      "boardTrap": "Memorize both elements: >=19 AND >=11 mm. A board question may give a patient with 19 follicles measuring 10-11 mm mixed sizes — you need to count only those >=11 mm. Also note: the recommended first-line prevention is cancelling trigger entirely, not just switching to agonist trigger.",
+      "edgeCases": "This threshold applies specifically to GnRH agonist cycles. In GnRH antagonist cycles, a separate GPP states that withholding GnRH agonist triggering may still be considered in women with 'extremely high ovarian response' — no specific follicle count is given for antagonist cycles because the GnRH agonist trigger itself substantially reduces OHSS risk.",
+      "citations": [
+        {
+          "id": "ESHRE-GL-001",
+          "short": "ESHRE COS 2025",
+          "grade": "B"
+        },
+        {
+          "id": "ESHRE-GL-002",
+          "short": "ESHRE COS 2020"
+        },
+        {
+          "id": "ASRM-PCD-016",
+          "short": "ASRM OHSS Prevention 2023"
+        }
+      ],
+      "grade": "B",
+      "relatedCards": [
+        "D12-004",
+        "D12-005",
+        "D12-006"
+      ],
+      "relatedNumbers": [
+        "KN-062",
+        "KN-063"
+      ]
+    }
+  },
+  {
+    "id": "D12-035",
+    "domain": 12,
+    "subdomain": "ESHRE COS 2025 — Dopamine Agonist Reversal",
+    "difficulty": 4,
+    "type": "guideline_evolution",
+    "tags": [
+      "ESHRE",
+      "2025",
+      "COS",
+      "dopamine-agonist",
+      "cabergoline",
+      "OHSS-prevention"
+    ],
+    "front": {
+      "stem": "An REI attending tells the fellow that dopamine agonists (cabergoline) should NOT be used for OHSS prevention because the 2020 ESHRE guideline said they are not recommended. The fellow recently reviewed the 2025 update.",
+      "question": "How did ESHRE's recommendation on dopamine agonists for OHSS prevention change between 2020 and 2025? In which clinical scenario are they now recommended?",
+      "distractors": [
+        "Recommend against dopamine agonists in 2025 because ESHRE kept the 2020 position unchanged across all trigger strategies.",
+        "Recommend dopamine agonists only with agonist trigger, because their role is to prevent luteolysis rather than hCG-driven early OHSS.",
+        "Recommend dopamine agonists for both early and late OHSS prevention in any stimulation protocol, including pregnancy-driven disease."
+      ],
+      "correctChoice": "Recommend dopamine agonists in 2025 to reduce early OHSS, especially when final oocyte maturation uses hCG."
+    },
+    "back": {
+      "answer": "ESHRE reversed its position: the 2020 guideline stated dopamine agonists (cabergoline, albumin) were NOT recommended as additional measures when GnRH agonist trigger was used (GPP). The 2025 update introduces a new Strong recommendation (moderate quality) that dopamine agonists ARE recommended to decrease early OHSS risk, particularly in patients receiving hCG for final oocyte maturation. This applies specifically to the early OHSS pathway mediated by exogenous hCG, not late OHSS mediated by endogenous pregnancy hCG.",
+      "explanation": "This reversal reflects the recognition that the 2020 negative recommendation addressed a different clinical context (dopamine agonists after GnRH agonist trigger, where OHSS risk is already minimal). The 2025 recommendation targets the higher-risk scenario: patients who receive hCG trigger (because they are in an agonist protocol, or because the clinician judges GnRH agonist trigger insufficient for oocyte maturation). In these hCG-triggered cycles, cabergoline (typically 0.25-0.5 mg/day starting on trigger day for 8 days) acts through the VEGF pathway to reduce capillary permeability. The ESHRE wording change from 'not recommended when GnRH agonist trigger used' (2020) to 'recommended particularly in patients receiving hCG' (2025) is a nuanced but clinically important distinction that the board may test.",
+      "mechanism": "Dopamine agonists (cabergoline) act via dopamine receptor type 2 (D2R) on vascular endothelial cells. VEGF signaling in OHSS requires phosphorylation of VEGFR-2 (KDR), which is partly dependent on VEGFR-2 association with D2R in a membrane signaling complex. Cabergoline activates D2R, promoting internalization of this complex and reducing VEGFR-2 phosphorylation. This attenuates VEGF-mediated capillary leak — the central pathophysiological event in OHSS — without affecting VEGF's essential role in corpus luteum function or embryo implantation.",
+      "boardTrap": "The trap is applying the 2020 statement ('dopamine agonists not recommended') without recognizing that it specifically addressed GnRH agonist trigger cycles. The 2025 positive recommendation targets hCG-triggered cycles. Know WHICH clinical scenario each recommendation applies to.",
+      "edgeCases": "In patients who receive a dual trigger (GnRH agonist + low-dose hCG), the role of dopamine agonists is unclear. ESHRE 2025 states dual trigger is 'probably NOT recommended for high responders' (Conditional), so the dopamine agonist question should not typically arise in this context. If a clinician chooses dual trigger despite the recommendation, adding cabergoline would be a reasonable extrapolation from the hCG-trigger recommendation but lacks specific guideline support.",
+      "citations": [
+        {
+          "id": "ESHRE-GL-001",
+          "short": "ESHRE COS 2025",
+          "grade": "A"
+        },
+        {
+          "id": "ASRM-PCD-016",
+          "short": "ASRM OHSS Prevention 2023"
+        }
+      ],
+      "grade": "A",
+      "relatedCards": [
+        "D12-004",
+        "D12-005",
+        "D12-008",
+        "D12-033"
+      ],
+      "relatedNumbers": [
+        "KN-065",
+        "KN-066"
+      ]
+    }
+  },
+  {
+    "id": "D12-036",
+    "domain": 12,
+    "subdomain": "ESHRE COS 2025 — Freeze-All Wording Evolution",
+    "difficulty": 4,
+    "type": "guideline_evolution",
+    "tags": [
+      "ESHRE",
+      "2025",
+      "COS",
+      "freeze-all",
+      "OHSS",
+      "late-onset",
+      "wording"
+    ],
+    "front": {
+      "stem": "During an OHSS morbidity review, the department chair states that freeze-all 'eliminates' the risk of late-onset OHSS. A fellow preparing for boards questions the precision of this language, citing recent ESHRE guideline wording changes.",
+      "question": "How did ESHRE change the language around freeze-all and OHSS prevention between 2020 and 2025? Why does this distinction matter clinically?",
+      "distractors": [
+        "Counsel that freeze-all eliminates OHSS completely once embryos are cryopreserved, regardless of trigger type or spontaneous conception.",
+        "Counsel that the wording change is purely editorial, so it should not alter how residual OHSS risk is explained to patients.",
+        "Counsel that freeze-all is no longer recommended for OHSS prevention because newer outcome data favor fresh transfer in high responders."
+      ],
+      "correctChoice": "Counsel that freeze-all minimizes or substantially reduces late OHSS, but does not guarantee zero risk or prevent trigger-related early OHSS."
+    },
+    "back": {
+      "answer": "ESHRE refined its freeze-all OHSS language from 'eliminate' (2020) to 'minimise' (2025) the risk of late-onset OHSS. This reflects the clinical reality that late-onset OHSS can still occur after freeze-all, particularly when hCG trigger was used (the exogenous hCG sustains luteinization for its 24-36 hour half-life, and early pregnancy-independent OHSS can develop in the days following retrieval). ASRM uses 'substantially reduces' rather than 'eliminates.' The underlying recommendation remains Strong: freeze-all IS recommended for OHSS prevention, but patients should be counseled that it does not guarantee zero risk.",
+      "explanation": "This seemingly semantic distinction has practical consequences for patient counseling and medicolegal documentation. If a clinician documents that freeze-all 'eliminates' OHSS and the patient subsequently develops early-onset OHSS from the hCG trigger exposure, the documentation is inaccurate. The 2025 ESHRE wording acknowledges that the physiological cascade initiated by hCG trigger (VEGF upregulation, granulosa-lutein cell proliferation) begins before any freeze-all decision takes effect — the freeze-all prevents late-onset OHSS mediated by endogenous pregnancy hCG, not early-onset OHSS from the trigger itself. GnRH agonist trigger combined with freeze-all approaches maximal prevention, but even this combination cannot reduce the risk to absolute zero in patients with extremely high ovarian response.",
+      "mechanism": "Late-onset OHSS (>9 days post-trigger) is mediated by endogenous hCG from the implanting trophoblast, which restimulates VEGF production from luteinized granulosa cells. Freeze-all eliminates this pathway by preventing pregnancy. Early-onset OHSS (3-7 days post-trigger) is mediated by the exogenous trigger dose itself — this pathway is not affected by freeze-all. The wording change from 'eliminate' to 'minimise' captures this temporal distinction: freeze-all addresses the late pathway but not the early pathway.",
+      "boardTrap": "Never state that freeze-all 'eliminates' OHSS on a board exam. Both ESHRE (2025, 'minimise') and ASRM ('substantially reduces') use qualified language. The combined strategy of GnRH agonist trigger + freeze-all approaches but does not guarantee zero OHSS risk.",
+      "edgeCases": "In the rare scenario where a patient undergoes freeze-all but conceives spontaneously from a concurrent natural ovulation (documented in random-start cycle case reports, ESHRE 2025 adds a specific warning about this), the endogenous pregnancy hCG would trigger late-onset OHSS despite the freeze-all strategy. This is why ESHRE 2025 newly warns about OHSS risk from spontaneous conception during random-start cycles.",
+      "citations": [
+        {
+          "id": "ESHRE-GL-001",
+          "short": "ESHRE COS 2025",
+          "grade": "A"
+        },
+        {
+          "id": "ASRM-PCD-016",
+          "short": "ASRM OHSS Prevention 2023"
+        }
+      ],
+      "grade": "A",
+      "relatedCards": [
+        "D12-002",
+        "D12-004",
+        "D12-010",
+        "D12-033"
+      ],
+      "relatedNumbers": [
+        "KN-064"
+      ]
+    }
+  },
+  {
+    "id": "D12-037",
+    "domain": 12,
+    "subdomain": "ESHRE COS 2025 — hCG Luteal Support Contraindicated",
+    "difficulty": 3,
+    "type": "yes_no_decision",
+    "tags": [
+      "ESHRE",
+      "2025",
+      "COS",
+      "hCG",
+      "luteal-support",
+      "OHSS-risk",
+      "1500-IU"
+    ],
+    "front": {
+      "stem": "After retrieving 16 oocytes from an hCG-triggered cycle, the clinic's standard luteal support protocol includes intramuscular progesterone plus hCG 1,500 IU boosters on days 3 and 6 post-retrieval. The fellow asks whether this is appropriate given the patient's moderate response.",
+      "question": "What does ESHRE 2025 recommend regarding hCG at standard doses (1,500 IU) for luteal phase support in hCG-triggered cycles?",
+      "distractors": [
+        "Avoid progesterone-only support after hCG trigger, because 1,500 IU boosters are the preferred way to sustain the corpus luteum.",
+        "Avoid withholding 1,500 IU hCG in poor or moderate responders, because ESHRE still conditionally recommends boosters after hCG trigger.",
+        "Avoid concern about OHSS from luteal hCG, because risk is determined only by the trigger dose and not by post-retrieval exposure."
+      ],
+      "correctChoice": "Avoid 1,500 IU hCG luteal boosters after an hCG trigger; use progesterone-based luteal support without additional hCG."
+    },
+    "back": {
+      "answer": "ESHRE 2025 states that hCG as luteal phase support in standard dosages (1,500 IU) is NOT recommended in hCG-triggered cycles (Strong recommendation, moderate quality). This was upgraded from a Conditional recommendation in 2020 to a Strong recommendation in 2025. The rationale is that additional hCG exposure after an already hCG-triggered cycle increases OHSS risk through sustained VEGF stimulation without improving pregnancy or live birth rates. Progesterone alone is the recommended luteal support.",
+      "explanation": "In hCG-triggered IVF cycles, the trigger dose (typically 5,000-10,000 IU or 250 mcg recombinant hCG) already provides potent and prolonged corpus luteum stimulation due to hCG's 24-36 hour half-life. Adding 1,500 IU booster doses extends the exogenous hCG exposure window, maintaining VEGF-driven capillary leak potential during the critical 3-7 day post-trigger period when early-onset OHSS develops. Meta-analytic data show that progesterone-only luteal support achieves equivalent pregnancy rates without this risk. The upgrade from Conditional (2020) to Strong (2025) reflects the growing consensus that the risk-benefit ratio for hCG luteal support is definitively unfavorable. ASRM has not specifically addressed this dose-level recommendation but generally favors progesterone for luteal support.",
+      "mechanism": "The hCG trigger dose initiates granulosa cell luteinization, converting them to lutein cells that produce progesterone and VEGF. The long hCG half-life (24-36 hours vs 20 minutes for LH) sustains this stimulation for days. Additional hCG boluses at 1,500 IU extend the VEGF production window by restimulating lutein cells as the trigger hCG is clearing. This creates a 'second wave' of VEGF-mediated capillary permeability increase, precisely during the window when early-onset OHSS manifests. Exogenous progesterone bypasses this cascade entirely, providing endometrial support without VEGF stimulation.",
+      "boardTrap": "The board may present hCG luteal support as standard practice and ask if it is appropriate. Always clarify the trigger type first: in hCG-triggered cycles, additional hCG for luteal support is NOT recommended (Strong). This is different from the separate question of hCG trigger dose, where 5,000 IU is probably recommended over 10,000 IU.",
+      "edgeCases": "In GnRH agonist-triggered cycles (where no exogenous hCG is given at trigger), the question of hCG for luteal support is different — some clinicians use low-dose hCG (1,000-1,500 IU) 35 hours post-GnRH agonist trigger as rescue luteal support. However, ESHRE does not specifically recommend this practice, and the OHSS risk in patients who required GnRH agonist trigger (typically high responders) makes any hCG exposure potentially dangerous.",
+      "citations": [
+        {
+          "id": "ESHRE-GL-001",
+          "short": "ESHRE COS 2025",
+          "grade": "A"
+        },
+        {
+          "id": "ASRM-PCD-016",
+          "short": "ASRM OHSS Prevention 2023"
+        }
+      ],
+      "grade": "A",
+      "relatedCards": [
+        "D12-004",
+        "D12-005",
+        "D02-004"
+      ],
+      "relatedNumbers": [
+        "KN-063"
       ]
     }
   }

@@ -14,10 +14,11 @@
       "stem": "A 32-year-old G0 woman is diagnosed with ER-positive breast cancer and will begin chemotherapy in 3 weeks. She desires future fertility.",
       "question": "What is the fertility preservation strategy MOST LIKELY to result in subsequent pregnancy?",
       "distractors": [
-        "GnRH agonist cotreatment alone during chemotherapy",
-        "Ovarian tissue cryopreservation without COS",
-        "Expectant management with post-chemotherapy AMH monitoring"
-      ]
+        "GnRH agonist cotreatment during chemotherapy is the best standalone strategy for preserving future fertility",
+        "Ovarian tissue cryopreservation should replace stimulation even when a 3-week treatment window is available",
+        "Post-chemotherapy AMH monitoring should guide fertility planning before any preservation procedure is attempted"
+      ],
+      "correctChoice": "Controlled ovarian stimulation with oocyte or embryo cryopreservation offers the highest chance of later pregnancy"
     },
     "back": {
       "answer": "Controlled ovarian stimulation (COS) for oocyte or embryo cryopreservation is the strategy most likely to result in subsequent pregnancy.",
@@ -43,13 +44,13 @@
           "short": "Oktay et al. JCO 2005",
           "seminal": true,
           "pmid": "16172455",
-          "id": "SEM-075"
+          "id": "SEM-073"
         },
         {
           "short": "Loren et al. JCO 2013 (ASCO Update)",
           "seminal": true,
           "pmid": "23715580",
-          "id": "SEM-106"
+          "id": "SEM-090"
         }
       ],
       "grade": "Expert",
@@ -80,10 +81,11 @@
       "stem": "A radiation oncologist asks about gonadal radiation dose thresholds for counseling a patient scheduled for pelvic radiation.",
       "question": "What are the radiation dose thresholds for ovarian failure in adults, prepubertal females, spermatogenesis, and Leydig cell damage?",
       "distractors": [
-        "Adult ovary: >10 Gy, Prepubertal ovary: >30 Gy, Spermatogenesis: >2 Gy, Leydig cells: >10 Gy",
-        "Adult ovary: >2 Gy, Prepubertal ovary: >6 Gy, Spermatogenesis: >1 Gy, Leydig cells: >5 Gy",
-        "All gonadal tissues share a uniform threshold of >6 Gy for permanent damage"
-      ]
+        "Adult ovary >10 Gy; prepubertal ovary >30 Gy; spermatogenesis >2 Gy; Leydig cells >10 Gy",
+        "Adult ovary >2 Gy; prepubertal ovary >6 Gy; spermatogenesis >1 Gy; Leydig cells >5 Gy",
+        "Adult ovary >6 Gy; prepubertal ovary >10 Gy; spermatogenesis >2 Gy; Leydig cells >2 Gy"
+      ],
+      "correctChoice": "Adult ovary ~2/>6 Gy; prepubertal ovary >20 Gy; spermatogenesis >0.1 Gy; Leydig cells >20 Gy"
     },
     "back": {
       "answer": "Adult ovary: damage begins at ~2 Gy, failure likely at >6 Gy. Prepubertal ovary: more resistant, failure at >20 Gy. Spermatogenesis: affected at >0.1 Gy. Leydig cells: damage at >20 Gy.",
@@ -149,10 +151,11 @@
       "stem": "A 29-year-old woman with newly diagnosed Hodgkin lymphoma requires immediate chemotherapy and cannot delay for COS.",
       "question": "What alternative fertility preservation technique is appropriate, and what are the expected outcomes?",
       "distractors": [
-        "GnRH agonist cotreatment alone to protect the ovaries",
-        "IVM of immature oocytes harvested at the time of diagnostic laparoscopy",
-        "Bilateral oophorectomy with whole-ovary cryopreservation"
-      ]
+        "GnRH agonist cotreatment alone is the preferred alternative when stimulation cannot be completed",
+        "Immature oocyte retrieval with IVM offers pregnancy outcomes equivalent to ovarian tissue cryopreservation",
+        "Bilateral oophorectomy with whole-ovary cryopreservation maximizes follicle yield while preserving safety"
+      ],
+      "correctChoice": "Ovarian tissue cryopreservation is an established option when chemotherapy cannot wait for COS"
     },
     "back": {
       "answer": "Ovarian tissue cryopreservation (OTC) is appropriate. It is no longer experimental and is an acceptable technique per ASRM 2026.",
@@ -221,10 +224,11 @@
       "stem": "A 34-year-old breast cancer patient declines oocyte cryopreservation but asks about GnRH agonist cotreatment as a sole fertility preservation strategy.",
       "question": "Is GnRH agonist treatment alone an acceptable fertility preservation strategy?",
       "distractors": [
-        "Yes, the POEMS trial proved GnRHa preserves fertility",
-        "Yes, if the patient is under 35 with normal ovarian reserve",
-        "Yes, but only for ER-negative breast cancer patients"
-      ]
+        "GnRH agonist alone is an acceptable first-line strategy because POEMS showed more post-treatment pregnancies",
+        "GnRH agonist alone is acceptable in women under 35 because normal reserve offsets its lower efficacy",
+        "GnRH agonist alone is acceptable for ER-negative disease because estrogen suppression is irrelevant there"
+      ],
+      "correctChoice": "GnRH agonist may be adjunctive but should not replace oocyte or embryo cryopreservation"
     },
     "back": {
       "answer": "No. GnRH agonist cotreatment should NOT replace oocyte or embryo cryopreservation as a fertility preservation strategy.",
@@ -256,7 +260,7 @@
           "short": "Del Mastro et al. JAMA 2011",
           "seminal": true,
           "pmid": "22147712",
-          "id": "SEM-107"
+          "id": "SEM-091"
         }
       ],
       "grade": "Expert",
@@ -286,10 +290,11 @@
       "stem": "A 6-year-old girl with acute lymphoblastic leukemia will undergo total body irradiation before bone marrow transplant. Her parents ask about fertility preservation.",
       "question": "What fertility preservation option is available for this prepubertal patient?",
       "distractors": [
-        "Low-dose COS with oocyte vitrification using a pediatric protocol",
-        "GnRH agonist administration to protect the ovaries during radiation",
-        "No options are available; fertility preservation requires puberty"
-      ]
+        "Low-dose ovarian stimulation with oocyte vitrification is the preferred option before total-body irradiation",
+        "GnRH agonist suppression provides ovarian protection because the prepubertal axis is already quiescent",
+        "No fertility-preservation intervention is available until pubertal maturation or menarche has occurred"
+      ],
+      "correctChoice": "Ovarian tissue cryopreservation is the established fertility-preservation option for a prepubertal girl"
     },
     "back": {
       "answer": "Ovarian tissue cryopreservation is the principal method for prepubertal girls. Testicular tissue cryopreservation for prepubertal boys remains investigational.",
@@ -321,7 +326,7 @@
           "short": "Green et al. Fertil Steril 2009 (CCSS)",
           "seminal": true,
           "pmid": "19652068",
-          "id": "SEM-108"
+          "id": "SEM-092"
         }
       ],
       "grade": "Expert",
@@ -352,10 +357,11 @@
       "stem": "A 30-year-old BRCA1 carrier asks about timing of risk-reducing surgery and whether she can test embryos for the mutation.",
       "question": "What is the recommended RRSO timing for BRCA1 vs. BRCA2 carriers, and what are PGT-M results for BRCA?",
       "distractors": [
-        "BRCA1: RRSO ages 40-45; BRCA2: RRSO ages 45-50",
-        "BRCA1 and BRCA2: RRSO at age 35 for both",
-        "Salpingectomy alone at age 35, oophorectomy deferred indefinitely"
-      ]
+        "BRCA1 RRSO at 40-45 and BRCA2 at 45-50; PGT-M is not routinely feasible for BRCA",
+        "BRCA1 and BRCA2 both undergo RRSO at age 35; PGT-M adds no clinical value for BRCA",
+        "Bilateral salpingectomy at age 35 with indefinite oophorectomy delay provides equivalent risk reduction"
+      ],
+      "correctChoice": "BRCA1 RRSO at 35-40 and BRCA2 at 40-45; PGT-M for BRCA is available"
     },
     "back": {
       "answer": "BRCA1: RRSO ages 35-40. BRCA2: RRSO ages 40-45, both upon completion of childbearing. PGT-M for BRCA is available.",
@@ -389,7 +395,7 @@
           "short": "Oktay et al. JCO 2005",
           "seminal": true,
           "pmid": "16172455",
-          "id": "SEM-075"
+          "id": "SEM-073"
         }
       ],
       "grade": "B",
@@ -421,10 +427,11 @@
       "stem": "",
       "question": "What is the current standard of care for oocyte and embryo cryopreservation, and what are the key technical parameters?",
       "distractors": [
-        "Slow programmable freezing with DMSO cryoprotectant",
-        "Rapid cooling with glycerol-based solutions at -80 degrees C",
-        "Flash-freezing in liquid nitrogen without cryoprotectant"
-      ]
+        "Slow programmable freezing with gradual thawing remains the preferred method for oocytes and embryos",
+        "Rapid cooling alone determines survival because warming rate has little effect after successful vitrification",
+        "Direct liquid-nitrogen immersion without concentrated cryoprotectants best prevents ice-crystal injury"
+      ],
+      "correctChoice": "Vitrification with ultra-rapid cooling and equally rapid warming is the standard for oocytes and embryos"
     },
     "back": {
       "answer": "Vitrification (rapid cooling) has replaced slow cooling as the standard of care for cryopreservation of human oocytes and embryos.",
@@ -457,7 +464,7 @@
           "short": "Chen. Lancet 1986",
           "seminal": true,
           "pmid": "2878274",
-          "id": "SEM-109"
+          "id": "SEM-093"
         }
       ],
       "grade": "Expert",
@@ -487,10 +494,11 @@
       "stem": "A 36-year-old single woman asks about elective (social) oocyte cryopreservation and how many oocytes she would need.",
       "question": "How many oocytes are needed by age group for approximately 70% chance of at least one live birth?",
       "distractors": [
-        "10 oocytes regardless of age",
-        "Age <35: 5-8; Age 35-37: 8-12; Age 38-40: 12-15; Age >40: 15-20",
-        "The number is unpredictable; no counseling targets exist"
-      ]
+        "Age <35: 5-8; age 35-37: 8-12; age 38-40: 12-15; age >40: 15-20 oocytes",
+        "Age <35: 10-12; age 35-37: 10-12; age 38-40: 10-12; age >40: 10-12 oocytes",
+        "Age <35: 12-15; age 35-37: 15-18; age 38-40: 18-22; age >40: 22-25 oocytes"
+      ],
+      "correctChoice": "Age <35: 15-20; age 35-37: 20-25; age 38-40: 25-30+; age >40: 30-40+ oocytes"
     },
     "back": {
       "answer": "Age <35: 15-20 oocytes. Age 35-37: 20-25. Age 38-40: 25-30+. Age >40: 30-40+ with diminishing returns. Note: these targets derive from predictive modeling (Goldman et al. 2017, Cobo et al. 2018), not directly from ASRM guidelines.",
@@ -521,7 +529,7 @@
           "short": "Cobo et al. Fertil Steril 2010",
           "seminal": true,
           "pmid": "19342012",
-          "id": "SEM-110"
+          "id": "SEM-094"
         }
       ],
       "grade": "B",
@@ -552,10 +560,11 @@
       "stem": "A 25-year-old man with testicular cancer is scheduled for orchiectomy followed by chemotherapy. He asks about sperm banking and future fertility.",
       "question": "What is the recommended approach for male fertility preservation, and when should semen analysis be repeated post-treatment?",
       "distractors": [
-        "Bank sperm after orchiectomy but before chemotherapy only",
-        "No need to bank; spermatogenesis always recovers after testicular cancer treatment",
-        "Wait 6 months post-chemotherapy then perform semen analysis"
-      ]
+        "Bank semen only after orchiectomy because preoperative samples are less useful than postoperative collection",
+        "Bank semen only if baseline analysis is normal, then repeat semen analysis at 6 months after chemotherapy",
+        "Defer banking because most men recover spermatogenesis after treatment and can be assessed later"
+      ],
+      "correctChoice": "Bank multiple semen samples before orchiectomy or chemotherapy; repeat semen analysis no earlier than 12 months"
     },
     "back": {
       "answer": "Sperm banking is the standard of care. Ideally bank multiple specimens before gonadotoxic therapy, including before orchiectomy. Post-treatment SA: minimum 12 months, preferably 24 months after treatment.",
@@ -620,10 +629,11 @@
       "stem": "A 28-year-old woman requires pelvic radiation for cervical cancer and asks about ovarian transposition.",
       "question": "What are the outcomes of ovarian transposition by age, and what is the recommended distance from the radiation field?",
       "distractors": [
-        "Distance: 2 cm; menopausal rates are similar across all ages",
-        "Distance: 10 cm; Age <30: 10% menopausal; Age >=30: 40% menopausal",
-        "Distance: 4 cm; Age <30: 50% menopausal; Age >=30: 80% menopausal"
-      ]
+        "Transpose ovaries 2 cm from the field; menopause rates remain similar regardless of age at radiation",
+        "Transpose ovaries 10 cm from the field; menopause occurs in 10% under 30 and 40% at 30 or older",
+        "Transpose ovaries 4 cm from the field; menopause occurs in 50% under 30 and 80% at 30 or older"
+      ],
+      "correctChoice": "Transpose ovaries at least 4 cm from the field; menopause occurs in 26% under 30 and 71.2% at 30 or older"
     },
     "back": {
       "answer": "Recommended distance from radiation field: 4 cm. Age <30: 26% became menopausal. Age >=30: 71.2% became menopausal.",
@@ -681,10 +691,11 @@
       "stem": "A 33-year-old woman completed cyclophosphamide-based chemotherapy 4 months ago. Her AMH is rising. She asks about undergoing COS now.",
       "question": "Is stimulation during or immediately after gonadotoxic treatment recommended? When is the optimal time?",
       "distractors": [
-        "Yes, rising AMH indicates recovered ovarian function and COS should begin immediately",
-        "Yes, but only with a natural cycle IVF approach to minimize medication exposure",
-        "No, but the optimal time is 6 months post-treatment when the uterus has recovered"
-      ]
+        "Proceed with stimulation once AMH begins rising because this marks recovery of a safe oocyte cohort",
+        "Proceed with natural-cycle retrieval within 6 months because medication exposure, not oocyte damage, drives risk",
+        "Defer stimulation only until menses resume because endometrial recovery determines the proper waiting period"
+      ],
+      "correctChoice": "Defer stimulation until ovarian recovery plateaus, usually 2-3 years after chemotherapy, rather than during early recovery"
     },
     "back": {
       "answer": "Stimulation during or immediately after gonadotoxic treatment is generally NOT recommended. Optimal oocyte yield occurs when AMH plateaus, typically 2-3 years post-chemotherapy.",
@@ -711,7 +722,7 @@
           "short": "Green et al. Fertil Steril 2009 (CCSS)",
           "seminal": true,
           "pmid": "19652068",
-          "id": "SEM-108"
+          "id": "SEM-092"
         }
       ],
       "grade": "Expert",
@@ -741,10 +752,11 @@
       "stem": "",
       "question": "What is ASRM's position on fertility preservation counseling and insurance coverage?",
       "distractors": [
-        "Fertility preservation is elective and should not require insurance coverage",
-        "Counseling is recommended but only for patients under 35",
-        "Coverage should require prior authorization to ensure appropriate utilization"
-      ]
+        "Provide counseling only to young nulliparous patients and require case-by-case prior authorization for coverage",
+        "Provide counseling when patients request it and classify fertility preservation as elective rather than necessary",
+        "Provide counseling after oncology staging is complete and require prior authorization before any preservation cycle"
+      ],
+      "correctChoice": "Provide prompt counseling to all patients facing fertility-threatening treatment, with coverage as medically necessary and no prior authorization"
     },
     "back": {
       "answer": "ALL patients facing fertility-threatening treatments should receive PROMPT counseling. Fertility preservation is medically necessary and should be covered by insurance without prior authorization.",
@@ -771,7 +783,7 @@
           "short": "Lee et al. JCO 2006 (ASCO Guideline)",
           "seminal": true,
           "pmid": "16651642",
-          "id": "SEM-084"
+          "id": "SEM-082"
         }
       ],
       "grade": "Expert",
@@ -801,10 +813,11 @@
       "stem": "A 22-year-old woman with acute myeloid leukemia is undergoing preconditioning chemotherapy before bone marrow transplant. She had ovarian tissue cryopreserved after initial chemo. She asks about the risk of cancer recurrence from transplanted tissue.",
       "question": "What is the evidence regarding cancer cell contamination after OTC in leukemia patients?",
       "distractors": [
-        "OTC is contraindicated in leukemia due to high contamination risk",
-        "Reimplantation requires a 5-year disease-free interval before it is safe",
-        "PCR screening of cortical tissue eliminates the recurrence risk"
-      ]
+        "Reimplantation in leukemia remains contraindicated because graft-related recurrence risk is unacceptably high",
+        "Reimplantation in leukemia is safe only after a 5-year disease-free interval regardless of harvest timing",
+        "Reimplantation in leukemia is safe once PCR screening is negative because testing eliminates contamination risk"
+      ],
+      "correctChoice": "Reimplantation after preconditioning chemotherapy has reported 18 transplants, 9 live births, and zero leukemia recurrences"
     },
     "back": {
       "answer": "Leukemia: 18 transplants of ovarian tissue, 9 live births, and ZERO recurrence cases when tissue was removed after preconditioning chemotherapy.",
@@ -861,10 +874,11 @@
       "stem": "A 30-year-old woman diagnosed with breast cancer is on cycle day 18. She is referred for fertility preservation with only 2 weeks before chemotherapy starts.",
       "question": "Can COS be started immediately regardless of cycle day? What protocol is used?",
       "distractors": [
-        "No, COS must start on cycle day 2-3 for optimal outcomes",
-        "Yes, but outcomes are significantly worse than conventional-start protocols",
-        "Yes, but only if the patient is in the follicular phase"
-      ]
+        "Delay stimulation until cycle day 2-3 because luteal-start cycles produce fewer mature oocytes and worse outcomes",
+        "Begin random-start stimulation only in the follicular phase because luteal-phase cohorts are not clinically usable",
+        "Use a long GnRH agonist down-regulation protocol because urgent cycles require maximal synchronization"
+      ],
+      "correctChoice": "Begin antagonist-based random-start stimulation immediately in any cycle phase, with outcomes comparable to conventional starts"
     },
     "back": {
       "answer": "Yes. Immediate/random-start COS uses antagonist-based protocols without regard to menstrual cycle phase, with negligible delay and similar outcomes to conventional start.",
@@ -920,10 +934,11 @@
       "stem": "A couple undergoing embryo cryopreservation before the wife's chemotherapy asks whether PGT-A should be performed on all embryos to select the best ones for future use.",
       "question": "Should PGT-A be routinely performed on embryos created for fertility preservation?",
       "distractors": [
-        "Yes, PGT-A maximizes the chance of a viable pregnancy from limited embryos",
-        "Yes, but only for patients over 35 to screen for aneuploidy",
-        "Yes, PGT-A identifies chemotherapy-induced DNA damage in embryos"
-      ]
+        "Perform routine PGT-A because selecting euploid embryos maximizes the value of a limited preservation cycle",
+        "Perform routine PGT-A after chemotherapy because euploid screening identifies treatment-related DNA damage",
+        "Perform routine PGT-A only in women over 35 because biopsy does not reduce embryo supply in urgent cycles"
+      ],
+      "correctChoice": "Avoid routine PGT-A for fertility-preservation embryos because it reduces embryo availability and misses chemotherapy mutagenesis"
     },
     "back": {
       "answer": "No. Data do NOT support routine use of PGT-A in IVF, and PGT-A reduces available embryo numbers, which is particularly harmful in the fertility preservation setting.",
@@ -978,10 +993,11 @@
       "stem": "A 38-year-old woman with Lynch syndrome (MSH2 mutation) has completed childbearing. She asks about risk-reducing surgery.",
       "question": "What risk-reducing surgery is recommended for Lynch syndrome, and what cancer risks does it address?",
       "distractors": [
-        "Bilateral salpingo-oophorectomy alone (same as BRCA)",
-        "Salpingectomy alone with endometrial surveillance",
-        "Risk-reducing surgery is not recommended for Lynch syndrome"
-      ]
+        "Recommend bilateral salpingo-oophorectomy alone because Lynch prophylaxis follows the same model as BRCA",
+        "Recommend salpingectomy with endometrial surveillance because most Lynch gynecologic risk arises in the tubes",
+        "Recommend surveillance alone because prophylactic gynecologic surgery is not indicated for Lynch syndrome"
+      ],
+      "correctChoice": "Recommend total hysterectomy with bilateral salpingo-oophorectomy after childbearing because Lynch increases endometrial and ovarian risk"
     },
     "back": {
       "answer": "Total hysterectomy and bilateral salpingo-oophorectomy (THBSO) is recommended upon completion of childbearing, especially after age 40.",
@@ -1033,10 +1049,11 @@
       "stem": "A laboratory director asks about the safety of open vs. closed vitrification systems regarding disease transmission and outcomes.",
       "question": "What does the evidence show about open vs. closed vitrification systems and liquid nitrogen cross-contamination risk?",
       "distractors": [
-        "Open systems have significantly higher contamination risk and should be abandoned",
-        "Closed systems have significantly better pregnancy rates",
-        "Open systems require separate LN2 tanks for each patient sample"
-      ]
+        "Prefer closed systems because open carriers have documented human ART disease transmission from LN2 exposure",
+        "Prefer open systems because closed carriers consistently achieve higher live-birth and implantation rates",
+        "Segregate each patient into dedicated LN2 tanks because shared storage makes open vitrification unsafe"
+      ],
+      "correctChoice": "Expect similar outcomes with open and closed vitrification; no human ART disease transmission from LN2 has been reported"
     },
     "back": {
       "answer": "No statistically significant difference in survival, implantation, or clinical pregnancy rates. A trend toward lower LBR with closed systems (RR 0.77) is concerning but not significant. No disease transmission from LN2 cross-contamination has been reported in human ART.",
@@ -1092,10 +1109,11 @@
       "stem": "A 28-year-old BRCA1 carrier without personal breast cancer history asks about using oral contraceptive pills for birth control and cancer risk reduction.",
       "question": "What is the evidence regarding OCPs and cancer risk in BRCA carriers?",
       "distractors": [
-        "OCPs are contraindicated in all BRCA carriers due to breast cancer risk",
-        "OCPs have no effect on cancer risk in BRCA carriers",
-        "OCPs increase ovarian cancer risk in BRCA carriers"
-      ]
+        "Avoid OCPs in all BRCA carriers because breast-cancer risk clearly outweighs any ovarian benefit",
+        "Use OCPs only for contraception because they do not meaningfully change ovarian or breast cancer risk",
+        "Avoid OCPs because they increase ovarian cancer risk in BRCA carriers despite suppressing ovulation"
+      ],
+      "correctChoice": "Use OCPs with counseling because they lower ovarian cancer risk in BRCA carriers while breast-risk impact remains uncertain"
     },
     "back": {
       "answer": "OCPs reduce ovarian cancer risk in BRCA carriers (SRR 0.50, 95% CI 0.33-0.75). The impact on breast cancer risk remains indeterminate.",
@@ -1146,10 +1164,11 @@
       "stem": "",
       "question": "What are the relative advantages of embryo cryopreservation vs. oocyte cryopreservation for fertility preservation?",
       "distractors": [
-        "Oocyte cryopreservation is superior in all metrics",
-        "Embryo cryopreservation is the only established method; oocyte cryo is still experimental",
-        "The two methods have identical outcomes and considerations"
-      ]
+        "Choose oocyte cryopreservation because it outperforms embryo cryopreservation in both success and reliability",
+        "Choose embryo cryopreservation because oocyte vitrification remains experimental in modern fertility preservation",
+        "Choose either method interchangeably because embryo and oocyte cryopreservation have identical implications"
+      ],
+      "correctChoice": "Choose embryo cryopreservation for the longest track record or oocyte cryopreservation to preserve sole reproductive control"
     },
     "back": {
       "answer": "Embryo cryopreservation is the most established method with the longest track record and more predictable success. Oocyte cryopreservation preserves reproductive autonomy (patient retains sole control).",
@@ -1180,7 +1199,7 @@
           "short": "Cobo et al. Fertil Steril 2010",
           "seminal": true,
           "pmid": "19342012",
-          "id": "SEM-110"
+          "id": "SEM-094"
         }
       ],
       "grade": "Expert",
@@ -1210,10 +1229,11 @@
       "stem": "A 19-year-old woman with a large mediastinal mass from Hodgkin lymphoma is referred for fertility preservation. The anesthesia team raises concerns about airway safety during oocyte retrieval.",
       "question": "What safety considerations apply for fertility preservation in medically complex patients?",
       "distractors": [
-        "Fertility preservation is contraindicated with a mediastinal mass",
-        "Only ovarian tissue cryopreservation under local anesthesia is safe",
-        "The procedure should be performed under spinal anesthesia only"
-      ]
+        "Proceed with standard ambulatory transvaginal retrieval because mediastinal masses do not change anesthesia planning",
+        "Restrict preservation to ovarian tissue cryopreservation under local anesthesia because retrieval sedation is unsafe",
+        "Schedule spinal anesthesia for all retrievals because neuraxial blockade removes mediastinal mass risk"
+      ],
+      "correctChoice": "Obtain formal anesthesia evaluation and consider hospital-based or alternative retrieval approaches for mediastinal masses"
     },
     "back": {
       "answer": "Patients with mediastinal masses require anesthesia evaluation for cardiovascular and airway risks. Modifications may include hospital setting, alternative retrieval approaches (abdominal, transvesical, laparoscopic), and PALS certification for pediatric patients.",
@@ -1259,10 +1279,11 @@
       "stem": "A 35-year-old BRCA1 carrier asks whether risk-reducing salpingectomy alone (without oophorectomy) is sufficient to manage her cancer risk while preserving ovarian function.",
       "question": "Does risk-reducing salpingectomy alone adequately reduce cancer risk in BRCA carriers?",
       "distractors": [
-        "Yes, 80% of BRCA-associated cancers originate in the fallopian tube, so salpingectomy is sufficient",
-        "Yes, salpingectomy provides equivalent risk reduction to RRSO",
-        "Yes, salpingectomy reduces both ovarian and breast cancer risk"
-      ]
+        "Offer salpingectomy alone as equivalent to RRSO because most BRCA cancers originate in the distal tube",
+        "Offer salpingectomy alone as definitive management because it lowers both ovarian and breast cancer risk",
+        "Offer salpingectomy alone as standard care while deferring oophorectomy indefinitely to preserve hormones"
+      ],
+      "correctChoice": "Avoid salpingectomy alone as definitive risk reduction because it does not eliminate ovarian risk or lower breast-cancer risk"
     },
     "back": {
       "answer": "No. Risk-reducing salpingectomy alone does NOT eliminate ovarian cancer risk and does NOT decrease breast cancer risk. RRSO remains the standard of care.",
@@ -1314,10 +1335,11 @@
       "stem": "A 26-year-old woman with PCOS is diagnosed with cancer requiring urgent chemotherapy. There is no time for full COS.",
       "question": "What is the role of in vitro maturation (IVM) in fertility preservation?",
       "distractors": [
-        "IVM has equivalent LBR to conventional IVF and should replace COS in all urgent cases",
-        "IVM is only available in experimental settings and is not clinically applicable",
-        "IVM requires 2 weeks of gonadotropin priming before retrieval"
-      ]
+        "Use IVM as first-line preservation because it provides live-birth rates equivalent to conventional IVF",
+        "Use IVM only in research protocols because it has no current clinical role in urgent fertility preservation",
+        "Use IVM after 2 weeks of gonadotropin priming because immature oocytes cannot be collected without it"
+      ],
+      "correctChoice": "Use IVM when urgent timing or contraindications preclude full stimulation, recognizing lower live-birth rates than IVF"
     },
     "back": {
       "answer": "IVM collects immature oocytes from small follicles after minimal or no stimulation and matures them in vitro. It is an emerging strategy with lower pregnancy and live birth rates compared to traditional IVF.",
@@ -1342,7 +1364,7 @@
           "short": "Chian et al. Fertil Steril 2000",
           "seminal": true,
           "pmid": "11091815",
-          "id": "SEM-111"
+          "id": "SEM-095"
         }
       ],
       "grade": "Expert",
@@ -1371,10 +1393,11 @@
       "stem": "",
       "question": "What is ASRM's ethical position on planned (social) oocyte cryopreservation?",
       "distractors": [
-        "Planned oocyte cryopreservation is ethically impermissible",
-        "It is ethically permissible and should be actively promoted to all women",
-        "ASRM has not issued a position on planned oocyte cryopreservation"
-      ]
+        "Reject planned oocyte cryopreservation as ethically impermissible because age-related infertility is not medical",
+        "Promote planned oocyte cryopreservation routinely because early banking should be encouraged for all women",
+        "Defer ethical counseling because ASRM has not issued guidance on planned oocyte cryopreservation"
+      ],
+      "correctChoice": "Offer planned oocyte cryopreservation as ethically permissible, but counsel that it should not be marketed as fertility insurance"
     },
     "back": {
       "answer": "Planned oocyte cryopreservation is ethically permissible (ASRM 2018, reinforced 2024). It should NOT be marketed as an 'insurance policy.'",
@@ -1428,10 +1451,11 @@
       "stem": "A 32-year-old woman with rectal cancer will receive pelvic radiation. Ovarian transposition is planned. She asks whether the uterus can also be protected.",
       "question": "What is the evidence for uterine transposition as a fertility preservation strategy?",
       "distractors": [
-        "Uterine transposition is an established technique with robust data supporting its use",
-        "The uterus is radioresistant and does not require transposition",
-        "Uterine transposition requires hysterectomy and reimplantation"
-      ]
+        "Describe uterine transposition as established standard care supported by large series and low complication rates",
+        "Describe the uterus as sufficiently radioresistant that pelvic radiation does not justify transposition",
+        "Describe uterine transposition as hysterectomy followed by later uterine reimplantation after radiation"
+      ],
+      "correctChoice": "Describe uterine transposition as an emerging, experimental approach that moves the uterus to the upper abdomen during radiation"
     },
     "back": {
       "answer": "Uterine transposition is an emerging technique that decreases uterine radiation side effects for pelvic cancers by fixing the uterus to the anterior abdominal wall fascia and transposing it to the upper abdomen.",
@@ -1483,10 +1507,11 @@
       "stem": "A 31-year-old G0 with ER-positive invasive ductal breast carcinoma is referred for COS before chemotherapy. Her oncologist asks about estradiol exposure during stimulation.",
       "question": "What COS protocol minimizes estradiol exposure for hormone-sensitive cancers?",
       "distractors": [
-        "Natural cycle IVF without any medication to avoid hormonal exposure",
-        "Standard long GnRH agonist protocol with high-dose gonadotropins",
-        "Clomiphene citrate alone as a low-stimulation approach"
-      ]
+        "Use natural-cycle IVF because avoiding gonadotropins is the only reliable way to limit estrogen exposure",
+        "Use a long GnRH agonist protocol with standard estradiol monitoring because letrozole masks recruitment",
+        "Use clomiphene alone because aromatase inhibition eliminates the need for multifollicular stimulation"
+      ],
+      "correctChoice": "Use letrozole plus gonadotropins and assess OHSS risk by follicle number rather than estradiol level"
     },
     "back": {
       "answer": "Letrozole + gonadotropin protocol minimizes estradiol levels. Use follicle number (not estradiol) to assess OHSS risk because estradiol levels are suppressed by the aromatase inhibitor.",
@@ -1516,7 +1541,7 @@
           "short": "Oktay et al. JCO 2005",
           "seminal": true,
           "pmid": "16172455",
-          "id": "SEM-075"
+          "id": "SEM-073"
         }
       ],
       "grade": "Expert",
@@ -1545,10 +1570,11 @@
       "stem": "A 29-year-old G0 with grade 1 endometrial cancer confined to the endometrium (stage IA) wishes to preserve fertility before definitive treatment.",
       "question": "Is fertility-sparing management possible for early-stage gynecologic malignancies?",
       "distractors": [
-        "No, all gynecologic cancers require immediate definitive surgery",
-        "Only ovarian cancer can be managed conservatively",
-        "Fertility-sparing management is only available for cervical cancer"
-      ]
+        "Offer fertility-sparing management only for ovarian cancer because uterine and cervical disease need surgery",
+        "Offer fertility-sparing management only for cervical cancer because endometrial disease cannot be conservative",
+        "Offer no fertility-sparing management because gynecologic malignancy precludes conservative treatment"
+      ],
+      "correctChoice": "Offer fertility-sparing management in carefully selected early cervical, endometrial, ovarian, and borderline tumors"
     },
     "back": {
       "answer": "Yes. Conservative treatment of reproductive malignancies includes fertility-sparing surgery for cervical, endometrial, and ovarian cancer and borderline tumors, plus initial medical therapy for endometrial disease.",
@@ -1594,10 +1620,11 @@
       "stem": "",
       "question": "What pathology protocol is used for RRSO specimens, and what is the rate of occult malignancy?",
       "distractors": [
-        "Standard gross sectioning with random sampling; occult rate: <1%",
-        "SEE-FIM protocol with 5-mm intervals; occult rate: 2-3%",
-        "Frozen section analysis only; occult rate: 5%"
-      ]
+        "Use standard gross sectioning with random sampling because occult malignancy at RRSO is usually below 1%",
+        "Use SEE-FIM with 5-mm intervals because occult malignancy at RRSO is typically only 2-3%",
+        "Use frozen-section assessment alone because it captures most occult tubal lesions at RRSO"
+      ],
+      "correctChoice": "Use SEE-FIM with 2-mm serial sections of the fimbria; occult malignancy at RRSO is reported up to 10%"
     },
     "back": {
       "answer": "SEE-FIM protocol: serial sectioning at 2-millimeter intervals, extensively examining the fimbriated end. Occult malignancy rate at RRSO: up to 10%.",
@@ -1647,10 +1674,11 @@
       "stem": "A hospital administrator asks about the requirements for establishing a comprehensive fertility preservation program.",
       "question": "What are the required components of a comprehensive fertility preservation program per ASRM?",
       "distractors": [
-        "Only an REI physician and ART laboratory are required",
-        "A fertility navigator is optional; all programs need is an EHR referral pathway",
-        "Comprehensive programs are only required at NCI-designated cancer centers"
-      ]
+        "Build a program around an REI physician and ART lab alone because other services can be arranged case by case",
+        "Build a program around EHR referrals alone because a navigator, weekend access, and financial counseling are optional",
+        "Build a program only at tertiary cancer centers because community hospitals are not expected to create FP pathways"
+      ],
+      "correctChoice": "Build a multidisciplinary FP program with navigator, rapid referral, EHR alerts, financial access, lab support, and QI"
     },
     "back": {
       "answer": "Required components: fertility preservation team with standardized processes, key personnel (REI, urology, navigator, nursing, ART/andrology lab, financial navigation, mental health, genetic counselor, MFM, legal/ethics), patient identification via EHR alerts, single-point referral access with weekend coverage, financial support, and quality improvement mechanisms.",
@@ -1701,10 +1729,11 @@
       "stem": "",
       "question": "List the 9 categories of the ASRM Mullerian Anomalies Classification (MAC) 2021 system.",
       "distractors": [
-        "The MAC system has 7 categories identical to the 1988 AFS",
-        "There are 5 categories: agenesis unicornuate bicornuate septate didelphys",
-        "MAC 2021 only classifies uterine anomalies without vaginal anomalies"
-      ]
+        "Use 7 AFS uterine categories and handle cervical or vaginal defects outside the classification",
+        "Use ESHRE U0-U6 uterine classes as the current ASRM framework for Mullerian anomalies",
+        "Use 8 MAC categories by folding complex anomalies into the nearest uterine class"
+      ],
+      "correctChoice": "Use 9 MAC 2021 categories spanning uterine, cervical, vaginal, and complex anomalies"
     },
     "back": {
       "answer": "1. Mullerian agenesis (MRKH), 2. Cervical agenesis, 3. Unicornuate uterus, 4. Uterus didelphys, 5. Bicornuate uterus, 6. Septate uterus, 7. Longitudinal vaginal septum, 8. Transverse vaginal septum, 9. Complex anomalies.",
@@ -1761,10 +1790,11 @@
       "stem": "A 29-year-old woman with recurrent pregnancy loss undergoes 3D ultrasound showing an internal uterine indentation.",
       "question": "What are the diagnostic criteria for septate uterus per the MAC 2021 classification?",
       "distractors": [
-        "Septum >2 cm from fundal midline with angle >90 degrees",
-        "Any internal indentation regardless of depth or angle",
-        "Bicornual line distance >4 cm with notch depth >1.5 cm"
-      ]
+        "Define septate uterus as a normal outer contour with internal indentation >50% of wall thickness",
+        "Define septate uterus as fundal indentation >1 cm with an intercornual angle >90 degrees",
+        "Define septate uterus as an indentation <1 cm from the bicornual line if the angle is <90 degrees"
+      ],
+      "correctChoice": "Define septate uterus as septum >1 cm from the bicornual line with a leading edge angle <90 degrees"
     },
     "back": {
       "answer": "Septate uterus: endometrial septum length >1 cm from the bicornual line AND leading edge angle <90 degrees.",
@@ -1821,10 +1851,11 @@
       "stem": "A 16-year-old girl is diagnosed with a unilateral obstructed Mullerian anomaly.",
       "question": "What is the rate of associated renal anomalies in Mullerian anomalies, and what screening is required?",
       "distractors": [
-        "Renal anomalies are rare (<5%) and screening not routinely indicated",
-        "Only bilateral obstructed anomalies require renal screening",
-        "Renal anomalies occur in 10% of agenesis and 20% of obstructed"
-      ]
+        "Perform renal imaging only for obstructed anomalies because nonobstructive defects rarely involve the urinary tract",
+        "Perform renal imaging only for MRKH because fusion anomalies have little association with renal defects",
+        "Perform renal imaging only when urinary symptoms are present because silent renal defects are uncommon"
+      ],
+      "correctChoice": "Perform renal imaging for every Mullerian anomaly; risk is substantial in MRKH and highest with unilateral obstruction"
     },
     "back": {
       "answer": "Screen for renal anomalies in ALL patients with Mullerian anomalies. Mullerian agenesis: ~40% incidence. Unilateral obstructed anomalies: ipsilateral renal agenesis in up to 95%.",
@@ -1873,10 +1904,11 @@
       "stem": "A 34-year-old G0 with unexplained infertility has a 4-cm intramural fibroid with a submucosal component distorting the cavity on SHG.",
       "question": "Should myomectomy be offered? What is the critical decision point?",
       "distractors": [
-        "No, fibroids never cause infertility",
-        "Yes, all fibroids >3 cm should be removed before fertility treatment",
-        "Myomectomy should only be considered after 3 failed IVF cycles"
-      ]
+        "Offer myomectomy for any fibroid >3-4 cm even when the endometrial cavity remains normal",
+        "Offer myomectomy only after repeated IVF failure because pre-ART resection does not alter fertility",
+        "Offer expectant management for intramural fibroids with submucosal extension because only pure submucosal lesions matter"
+      ],
+      "correctChoice": "Offer myomectomy when the fibroid distorts the cavity; cavity distortion, not size alone, drives the decision"
     },
     "back": {
       "answer": "Yes. The critical decision point is whether the myoma distorts the uterine cavity. Cavity-distorting myomas (intramural with submucosal component or submucosal): myomectomy may be considered to improve pregnancy rates (Grade B).",
@@ -1927,10 +1959,11 @@
       "stem": "A 36-year-old woman undergoing IVF has a bilateral hydrosalpinx visible on ultrasound. Her first IVF cycle failed.",
       "question": "How do hydrosalpinges affect IVF outcomes, and what is the recommended management?",
       "distractors": [
-        "Hydrosalpinges improve IVF by providing additional fluid",
-        "Only bilateral hydrosalpinges affect IVF; unilateral is insignificant",
-        "Aspiration at retrieval is the gold standard"
-      ]
+        "Treat only bilateral hydrosalpinges because a unilateral hydrosalpinx does not meaningfully affect IVF results",
+        "Treat hydrosalpinx with ultrasound-guided aspiration at retrieval because it matches salpingectomy outcomes",
+        "Treat hydrosalpinx after another failed cycle because pre-IVF surgery does not improve implantation or delivery"
+      ],
+      "correctChoice": "Treat hydrosalpinx before IVF because even unilateral disease roughly halves success; salpingectomy is preferred"
     },
     "back": {
       "answer": "Hydrosalpinges reduce IVF pregnancy, implantation, and delivery rates by approximately 50%. Even unilateral hydrosalpinx reduces IVF pregnancy rates. Salpingectomy is the gold standard and restores rates to normal levels.",
@@ -1988,10 +2021,11 @@
       "stem": "A 30-year-old G0 undergoes HSG showing bilateral proximal tubal blockage. She has no other infertility factors and wishes to conceive naturally.",
       "question": "What is the false-positive rate for proximal blockage on HSG, and what is the treatment of choice?",
       "distractors": [
-        "10% false-positive; IVF is treatment of choice for all proximal blockage",
-        "30% false-positive; surgical resection and anastomosis preferred",
-        "80% false-positive; no treatment needed"
-      ]
+        "Proceed directly to IVF because bilateral proximal occlusion on one HSG is usually definitive tubal-factor infertility",
+        "Proceed to microsurgical resection and reanastomosis because proximal obstruction responds poorly to cannulation",
+        "Proceed to expectant management alone because most proximal occlusions open spontaneously without further evaluation"
+      ],
+      "correctChoice": "Repeat HSG or perform tubal cannulation because apparent bilateral proximal occlusion is often spasm on HSG"
     },
     "back": {
       "answer": "60% of apparent proximal blockage on HSG is false-positive (patent on repeat testing). Tubal cannulation is the treatment of choice for proximal tubal obstruction in young women with no other significant infertility factors.",
@@ -2016,7 +2050,7 @@
         {
           "short": "Dreyer et al. NEJM 2017",
           "seminal": true,
-          "pmid": "29963288",
+          "pmid": "28520519",
           "id": "SEM-056"
         },
         {
@@ -2057,10 +2091,11 @@
       "stem": "A 33-year-old P3 woman requests tubal ligation reversal. She asks about success rates compared to IVF.",
       "question": "What are the pregnancy rates for microsurgical tubal anastomosis, and how do they compare to IVF by age?",
       "distractors": [
-        "IVF always superior regardless of age",
-        "Reversal rates 30-40% with no age dependence",
-        "Age <37: identical outcomes for reversal and IVF"
-      ]
+        "Favor IVF until age 40 because tubal reversal rarely exceeds IVF outcomes in younger women",
+        "Favor tubal anastomosis only under age 30 because outcomes become equivalent to IVF by the mid-30s",
+        "Favor either approach equally at all ages because delivery rates depend only on residual tubal length"
+      ],
+      "correctChoice": "Favor tubal anastomosis in women <37, with higher cumulative delivery than IVF; the advantage disappears after 37"
     },
     "back": {
       "answer": "Microsurgical anastomosis pooled pregnancy rates: 65-68%. Age <37: cumulative delivery rate 72% (anastomosis) vs. 52% (IVF). No difference for age >37. Age <30: 88% pregnancy rate.",
@@ -2121,10 +2156,11 @@
       "stem": "A patient asks about the risk of adhesion-related complications after her planned open myomectomy.",
       "question": "What are the key epidemiologic data on postoperative adhesions in gynecologic surgery?",
       "distractors": [
-        "Adhesions affect <10% of laparotomy patients",
-        "Adhesions are the second most common cause of SBO after hernias",
-        "Open myomectomy adhesion rate is 30-40%"
-      ]
+        "Expect adhesions in a minority after laparotomy because postoperative SBO is usually caused by hernias rather than bands",
+        "Expect laparoscopy to prevent clinically meaningful adhesions because open surgery is the main determinant of scarring",
+        "Expect adhesion readmissions to be rare because most postoperative bands remain asymptomatic for life"
+      ],
+      "correctChoice": "Expect adhesions after laparotomy: most patients form them, and adhesion disease drives many later SBOs and readmissions"
     },
     "back": {
       "answer": "~1/3 of open abdominal/pelvic surgery patients are readmitted within 10 years for adhesion-related conditions. Up to 94% develop adhesions after laparotomy. Adhesions are the most common cause of postoperative SBO (74%).",
@@ -2179,10 +2215,11 @@
       "stem": "After laparoscopic myomectomy, a surgeon asks about using anti-adhesion barriers and peritoneal instillation agents to prevent adhesions.",
       "question": "Which agents are NOT effective for adhesion prevention, and what is the evidence for barriers?",
       "distractors": [
-        "Dextran 70 is the gold standard",
-        "Heparin irrigation is recommended after all gynecologic surgeries",
-        "Icodextrin 4% has Grade A evidence"
-      ]
+        "Use dextran 70 lavage as the most effective adhesion-prevention agent after gynecologic surgery",
+        "Use routine heparin or crystalloid instillation because fluid agents outperform physical barriers",
+        "Use antibiotic or steroid lavage because anti-inflammatory irrigation is the most evidence-based strategy"
+      ],
+      "correctChoice": "Avoid dextran, heparin irrigation, crystalloids, and steroid lavage; use meticulous technique, with barriers offering limited benefit"
     },
     "back": {
       "answer": "NOT effective: anti-inflammatory agents (dexamethasone, promethazine), dextran 70, crystalloid solutions (NS, LR +/- heparin/corticosteroids), heparin irrigation, antibiotic lavage. Barriers have limited evidence: Seprafilm reduces adhesions but not SBO; Interceed reduces adhesions 50-60% but requires complete hemostasis.",
@@ -2234,10 +2271,11 @@
       "stem": "A 28-year-old G0 undergoes laparoscopy showing a unilateral mildly dilated tube (<3 cm) with thin pliable walls, lush mucosa, and limited filmy adhesions. The contralateral tube is normal.",
       "question": "What is the prognosis for distal tubal repair in this patient, and what procedure should be offered?",
       "distractors": [
-        "Poor prognosis; proceed to IVF",
-        "Good prognosis; recommend salpingectomy then IVF",
-        "Fair prognosis; recommend 3-month oral antibiotics"
-      ]
+        "Offer immediate IVF because any hydrosalpinx predicts poor outcomes from distal tubal reconstruction",
+        "Offer salpingectomy followed by IVF because a tube under 3 cm still carries negligible chance of natural conception",
+        "Offer prolonged antibiotics because filmy peri-tubal adhesions usually reflect ongoing infection rather than structural damage"
+      ],
+      "correctChoice": "Offer laparoscopic neosalpingostomy or fimbrioplasty because mild unilateral distal disease has a good fertility prognosis"
     },
     "back": {
       "answer": "Good prognosis. Laparoscopic neosalpingostomy/fimbrioplasty should be offered. Expected IUP rate: 58-77%, ectopic rate: 2-8%.",
@@ -2263,7 +2301,7 @@
           "short": "Boer-Meisel et al. 1986",
           "seminal": true,
           "pmid": "3729380",
-          "id": "SEM-112"
+          "id": "SEM-096"
         }
       ],
       "grade": "B",
@@ -2297,10 +2335,11 @@
       "stem": "",
       "question": "What are the key facts about uterus transplantation for absolute uterine factor infertility?",
       "distractors": [
-        "First birth in the US in 2010",
-        "UFI affects 10-15% of infertile women",
-        "Can be done outside research protocols"
-      ]
+        "Recognize uterus transplant as standard clinical care for infertility, with the first live birth reported in 2010",
+        "Recognize uterus transplant as a common option because uterine factor infertility affects about 10-15% of infertile women",
+        "Recognize uterus transplant as definitive treatment that can be offered outside research protocols once embryos are created"
+      ],
+      "correctChoice": "Recognize uterus transplant as an IRB-only option for absolute uterine factor infertility, first live birth reported in 2014"
     },
     "back": {
       "answer": "First successful birth: Gothenburg, Sweden, 2014. UFI affects 1-5% of reproductive-aged infertile women. Must occur within IRB-approved protocols. 11 deliveries at 2018 publication: mean GA 35 weeks 1 day, mean BW 2.5 kg, no birth defects.",
@@ -2326,8 +2365,8 @@
         {
           "short": "Brannstrom et al. Lancet 2015",
           "seminal": true,
-          "pmid": "25612945",
-          "id": "SEM-113"
+          "pmid": "25301505",
+          "id": "SEM-041"
         }
       ],
       "grade": "Expert",
@@ -2362,10 +2401,11 @@
       "stem": "A 35-year-old G0 with a 3-cm subserosal fibroid and unexplained infertility asks whether myomectomy would improve her chances of pregnancy.",
       "question": "Is myomectomy recommended for non-cavity-distorting myomas to improve fertility?",
       "distractors": [
-        "Yes, all fibroids >2 cm should be removed",
-        "Subserosal fibroids compress the ovary",
-        "Yes, but only via robotic-assisted laparoscopy"
-      ]
+        "Recommend myomectomy for any fibroid above 2-3 cm because size alone predicts reduced fecundity",
+        "Recommend myomectomy for subserosal fibroids because ovarian compression is a common infertility mechanism",
+        "Recommend robotic myomectomy before fertility treatment because surgical approach, not cavity distortion, determines benefit"
+      ],
+      "correctChoice": "Avoid myomectomy for non-cavity-distorting myomas when the goal is improved fertility; benefit is unproven"
     },
     "back": {
       "answer": "No. Myomectomy is generally NOT advised for non-cavity-distorting myomas to improve pregnancy outcomes (Grade C -- insufficient evidence). It may be reasonable if severe anatomic distortion impedes oocyte retrieval.",
@@ -2416,10 +2456,11 @@
       "stem": "",
       "question": "What proportion of female factor infertility is due to tubal disease, and what are the key diagnostic test characteristics?",
       "distractors": [
-        "Tubal disease causes 5-10% of female factor",
-        "Tubal disease causes 50-60%",
-        "25-35%, and MRI is the standard first-line test"
-      ]
+        "Estimate tubal disease in under 10% of female factor infertility and use MRI as first-line tubal testing",
+        "Estimate tubal disease in over half of female factor infertility and use laparoscopy as the routine first study",
+        "Estimate tubal disease primarily from positive Chlamydia serology and defer HSG when antibody testing is negative"
+      ],
+      "correctChoice": "Estimate tubal disease in about one-quarter to one-third of female factor infertility and use HSG as first-line testing"
     },
     "back": {
       "answer": "Tubal disease accounts for 25-35% of female factor infertility, with more than half due to salpingitis. HSG is the standard first-line test.",
@@ -2444,7 +2485,7 @@
         {
           "short": "Dreyer et al. NEJM 2017",
           "seminal": true,
-          "pmid": "29963288",
+          "pmid": "28520519",
           "id": "SEM-056"
         }
       ],
@@ -2478,10 +2519,11 @@
       "stem": "A resident asks whether laparoscopic surgery always produces fewer adhesions than laparotomy.",
       "question": "Does laparoscopy necessarily result in fewer adhesions than laparotomy?",
       "distractors": [
-        "Yes, laparoscopy always produces fewer adhesions",
-        "Pneumoperitoneum prevents adhesion formation",
-        "Smaller incisions eliminate de novo adhesion risk"
-      ]
+        "Assume laparoscopy yields fewer adhesions by itself because pneumoperitoneum suppresses peritoneal scarring",
+        "Assume laparoscopy prevents de novo adhesions because smaller incisions eliminate operative-site trauma",
+        "Assume laparotomy and laparoscopy differ only in wound pain because adhesion formation is genetically fixed"
+      ],
+      "correctChoice": "Do not assume laparoscopy prevents adhesions; the extent of tissue injury matters more than the incision size"
     },
     "back": {
       "answer": "No. Laparoscopy does NOT necessarily result in fewer adhesions than laparotomy. The extent of tissue injury, not the surgical approach, is the determining factor.",
@@ -2532,10 +2574,11 @@
       "stem": "A 38-year-old woman with a large bilateral hydrosalpinx is being prepared for IVF. Dense pelvic adhesions from prior surgeries make salpingectomy technically risky.",
       "question": "What alternatives to salpingectomy exist for hydrosalpinx management before IVF?",
       "distractors": [
-        "No alternatives; salpingectomy is the only option",
-        "Oral antibiotics can resolve hydrosalpinges",
-        "Aspiration alone is equivalent to salpingectomy"
-      ]
+        "Use no alternative because salpingectomy is mandatory before IVF even when dissection is unsafe",
+        "Use oral antibiotics because most hydrosalpinges resolve without surgery before the next IVF cycle",
+        "Use retrieval-day aspiration as definitive treatment because it produces IVF outcomes comparable to salpingectomy"
+      ],
+      "correctChoice": "Use proximal tubal occlusion when salpingectomy is risky; sclerotherapy or retrieval-day aspiration are lesser alternatives"
     },
     "back": {
       "answer": "Alternatives: proximal tubal occlusion (effective, 2 RCTs), sclerotherapy (ethanol instillation), and aspiration at oocyte retrieval. Hierarchy: salpingectomy > sclerotherapy > aspiration > no intervention.",
@@ -2559,7 +2602,7 @@
           "short": "Chua et al. Cochrane 2017",
           "seminal": true,
           "pmid": "29990033",
-          "id": "SEM-114"
+          "id": "SEM-097"
         }
       ],
       "grade": "B",
@@ -2592,10 +2635,11 @@
       "stem": "A 29-year-old G0 with confirmed bilateral proximal tubal blockage (confirmed on repeat HSG) and no other infertility factors undergoes fluoroscopic tubal cannulation. The left tube is successfully cannulated but the right tube cannot be opened.",
       "question": "What are the expected outcomes after tubal cannulation, and what does failed cannulation imply?",
       "distractors": [
-        "Failed cannulation requires surgical resection",
-        "Failed cannulation is benign; tube opens spontaneously",
-        "Unilateral has same rate as bilateral"
-      ]
+        "Expect near-normal fertility after cannulation, and repeat the procedure indefinitely when one tube cannot be opened",
+        "Expect failed cannulation to reflect transient spasm, so proceed with timed intercourse rather than IVF",
+        "Expect unilateral cannulation to have the same prognosis as persistent bilateral obstruction because one tube is insufficient"
+      ],
+      "correctChoice": "Expect modest fertility after successful cannulation, but treat failed cannulation as pathologic proximal disease and favor IVF"
     },
     "back": {
       "answer": "Tubal cannulation pooled LBR: 22% (95% CI 18-26%). Bilateral obstruction pregnancy rate: 27% (23-32%). Failed cannulation: 93% showed salpingitis isthmica nodosa, chronic salpingitis, or obliterative fibrosis; IVF is preferred.",
@@ -2655,10 +2699,11 @@
       "stem": "A 32-year-old woman with MRKH syndrome asks about eligibility for uterus transplantation.",
       "question": "What are the recipient inclusion and exclusion criteria for uterus transplantation?",
       "distractors": [
-        "Any infertile woman is eligible",
-        "Age limit 50; BMI limit 35",
-        "Embryos not required; IVF done after transplant"
-      ]
+        "Require only infertility and age under 50, with embryo creation delayed until after transplantation",
+        "Require UFI and adequate ovarian reserve, but allow active smoking and BMI up to 35 for transplant candidacy",
+        "Require absent uterus plus donor availability, while hypertension or diabetes remain acceptable if embryos exist"
+      ],
+      "correctChoice": "Require UFI, age 18-45, BMI <=30, nonsmoking status, and cryopreserved embryos before uterus transplant"
     },
     "back": {
       "answer": "Inclusion: absent/nonfunctional uterus, age 18-45, adequate cryopreserved embryos, nonsmoker, BMI <=30. Exclusion: age >45, HTN, DM, serious systemic illness, smoker within 3 months, prior malignancy (except early cervical), HIV, BMI >30.",
@@ -2684,8 +2729,8 @@
         {
           "short": "Brannstrom et al. Lancet 2015",
           "seminal": true,
-          "pmid": "25612945",
-          "id": "SEM-113"
+          "pmid": "25301505",
+          "id": "SEM-041"
         }
       ],
       "grade": "Expert",
@@ -2720,10 +2765,11 @@
       "stem": "A 32-year-old G1P0 with one prior miscarriage has a 2-cm submucosal fibroid identified on SHG. She is undergoing infertility evaluation.",
       "question": "What is the evidence for hysteroscopic myomectomy for submucosal fibroids and fertility outcomes?",
       "distractors": [
-        "No evidence supports improvement",
-        "Grade A evidence shows doubling of LBR",
-        "Only indicated for fibroids >5 cm"
-      ]
+        "Offer no resection because submucosal fibroids have not shown any improvement in fertility outcomes",
+        "Offer resection because multicenter RCTs show a clear live-birth benefit strong enough for Grade A evidence",
+        "Offer resection only when the submucosal fibroid exceeds 5 cm because smaller lesions do not affect fertility"
+      ],
+      "correctChoice": "Offer hysteroscopic myomectomy for submucosal fibroids because evidence supports better pregnancy rates, though only at Grade B"
     },
     "back": {
       "answer": "Hysteroscopic myomectomy for submucosal fibroids: 43.3% pregnancy rate vs. 27.2% controls (Grade B). Systematic review: clinical pregnancy improvement vs. myomas in situ (RR 2.03, CI 1.08-3.82).",
@@ -2774,10 +2820,11 @@
       "stem": "A 36-year-old woman with chronic pelvic pain and mild pelvic adhesions from a prior appendectomy requests laparoscopic adhesiolysis to improve pain and fertility.",
       "question": "Is surgical adhesiolysis recommended for pain improvement or fertility enhancement?",
       "distractors": [
-        "Yes, reliably improves both pain and fertility",
-        "Yes for pain but not fertility",
-        "Yes if performed robotically"
-      ]
+        "Perform adhesiolysis for chronic pelvic pain because even filmy adhesions improve symptoms after laparoscopic division",
+        "Perform adhesiolysis for infertility because restoring peritoneal anatomy reliably improves fecundity",
+        "Perform robotic adhesiolysis because the sham-controlled trials showing no benefit applied only to conventional laparoscopy"
+      ],
+      "correctChoice": "Avoid adhesiolysis for mild pelvic adhesions when the goal is pain relief or fertility improvement; evidence shows no benefit"
     },
     "back": {
       "answer": "No. There is no data supporting surgical adhesiolysis to improve pain, infertility, or prevent bowel obstruction. For mild adhesions, laparoscopic lysis is no better than sham surgery (RCT).",
@@ -2828,10 +2875,11 @@
       "stem": "A 41-year-old P3 with prior tubal ligation (Hulka clip) asks whether she should pursue tubal reversal or IVF.",
       "question": "At what age does the advantage of tubal reversal over IVF disappear, and what determines the choice?",
       "distractors": [
-        "Age 30 is the cutoff",
-        "Age 40 is the cutoff; reversal always better below 40",
-        "No age difference; depends only on tubal length"
-      ]
+        "Prefer reversal until age 30 because IVF overtakes surgery throughout the mid-30s",
+        "Prefer reversal until age 40 because cumulative delivery remains superior to IVF across the entire decade",
+        "Prefer either approach at any age because tubal length alone determines success more than maternal age"
+      ],
+      "correctChoice": "Prefer reversal over IVF before age 37; after 37 outcomes converge, and IVF becomes more cost-effective after 40"
     },
     "back": {
       "answer": "Age <37: tubal anastomosis is superior (72% vs. 52% cumulative delivery rate). Age >37: no significant difference between reversal and IVF. Cost-effectiveness: anastomosis more costly than IVF ONLY in women >40.",
@@ -2891,10 +2939,11 @@
       "stem": "A 16-year-old girl presents with primary amenorrhea. Examination reveals absent vagina and MRI confirms absent uterus with normal ovaries. Renal ultrasound shows a solitary left kidney.",
       "question": "What is the diagnosis, and what are the reproductive options?",
       "distractors": [
-        "Complete androgen insensitivity syndrome (46,XY)",
-        "Transverse vaginal septum; surgical correction restores fertility",
-        "Cervical agenesis (MAC Category 2)"
-      ]
+        "Diagnose complete androgen insensitivity and evaluate for inguinal testes rather than uterine-factor infertility options",
+        "Diagnose transverse vaginal septum and offer septum resection because a normal uterus is usually present above the obstruction",
+        "Diagnose cervical agenesis and plan reconstructive uterovaginal surgery as the main route to future pregnancy"
+      ],
+      "correctChoice": "Diagnose MRKH syndrome and offer gestational carrier or IRB-protocol uterus transplant using her own oocytes"
     },
     "back": {
       "answer": "Mayer-Rokitansky-Kuster-Hauser (MRKH) syndrome (MAC Category 1: Mullerian agenesis). Reproductive options: gestational carrier with her own oocytes, or uterus transplantation within IRB-approved protocols.",
@@ -2948,10 +2997,11 @@
       "stem": "A 33-year-old G3P0 with recurrent pregnancy loss has a 5-cm intramural fibroid distorting the cavity.",
       "question": "What is the evidence that myomectomy reduces miscarriage rates?",
       "distractors": [
-        "Grade A evidence from multiple RCTs",
-        "No data exist on myomectomy and miscarriage",
-        "Myomectomy increases miscarriage due to scarring"
-      ]
+        "Interpret miscarriage reduction as established Grade A evidence because multiple RCTs confirm a live-birth benefit",
+        "Interpret miscarriage data as absent because surgery has not been studied for fibroid-associated pregnancy loss",
+        "Interpret postoperative miscarriage risk as higher because myomectomy scars consistently worsen implantation"
+      ],
+      "correctChoice": "Interpret miscarriage benefit after myomectomy as observational and inconsistent; randomized evidence has not shown clear improvement"
     },
     "back": {
       "answer": "Retrospective data show miscarriage may decrease from 63.6% preoperative to 7.1% postoperative (laparoscopic myomectomy, P=.007). Abdominal: 60% to 20% (P=.06, not significant). An RCT of submucosal myomas showed 38.5% vs. 50% (NS).",
@@ -3003,10 +3053,11 @@
       "stem": "",
       "question": "What is the critical requirement for Interceed (oxidized regenerated cellulose) to be effective as an anti-adhesion barrier?",
       "distractors": [
-        "Complete peritoneal closure before application",
-        "Application within 1 hour of surgery",
-        "Concurrent heparin administration"
-      ]
+        "Apply Interceed after partial hemostasis because its cellulose matrix remains effective in a mildly bloody field",
+        "Apply Interceed with heparin irrigation because anticoagulation improves the barrier's performance",
+        "Apply Interceed only after peritoneal closure because exposed serosa reduces its anti-adhesion effect"
+      ],
+      "correctChoice": "Apply Interceed only after complete hemostasis because blood saturation makes the barrier ineffective"
     },
     "back": {
       "answer": "Interceed requires COMPLETE hemostasis to be effective. It is ineffective when saturated with blood.",
@@ -3056,10 +3107,11 @@
       "stem": "A 35-year-old woman is concerned that salpingectomy for hydrosalpinx will damage her ovarian reserve before IVF.",
       "question": "Does salpingectomy for hydrosalpinx impair ovarian reserve?",
       "distractors": [
-        "Yes, salpingectomy reduces AMH by 30-40%",
-        "Mesosalpinx blood supply is shared with ovary so removal always damages perfusion",
-        "Data conflicting; proximal occlusion should always be preferred"
-      ]
+        "Avoid salpingectomy because mesosalpinx dissection predictably lowers AMH and oocyte yield",
+        "Avoid bilateral salpingectomy because only unilateral surgery preserves enough ovarian perfusion for IVF",
+        "Avoid salpingectomy because proximal tubal occlusion is preferred whenever reserve preservation is the concern"
+      ],
+      "correctChoice": "Reassure patients that salpingectomy for hydrosalpinx does not meaningfully reduce ovarian reserve before IVF"
     },
     "back": {
       "answer": "No. Salpingectomy does NOT impair ovarian reserve based on the preponderance of evidence. No difference in gonadotropin dose, duration, peak E2, oocytes retrieved, or embryo quality.",
@@ -3108,10 +3160,11 @@
       "stem": "A 26-year-old G1P0 with a prior ectopic pregnancy undergoes MRI revealing a unicornuate uterus with a noncommunicating rudimentary horn containing functional endometrium.",
       "question": "What is the MAC 2021 classification, and what are the clinical implications of a noncommunicating rudimentary horn?",
       "distractors": [
-        "MAC Category 5 (Bicornuate); observation appropriate",
-        "MAC Category 6 (Septate); hysteroscopic resection",
-        "MAC Category 4 (Didelphys); no intervention"
-      ]
+        "Classify this as MAC category 4 didelphys with expectant management because the obstructed horn does not threaten fertility",
+        "Classify this as MAC category 5 bicornuate uterus and offer abdominal unification rather than horn excision",
+        "Classify this as MAC category 6 septate uterus and treat the cavity hysteroscopically"
+      ],
+      "correctChoice": "Classify this as MAC category 3 unicornuate uterus with a noncommunicating functional horn, warranting excision and renal imaging"
     },
     "back": {
       "answer": "MAC Category 3: Unicornuate uterus with noncommunicating rudimentary horn. Clinical risks: endometriosis from retrograde menstruation, ectopic pregnancy in the rudimentary horn (risk of rupture), and cyclic pain.",
@@ -3159,10 +3212,11 @@
       "stem": "A 31-year-old woman has a negative Chlamydia antibody test. Her gynecologist asks what this means for tubal disease risk.",
       "question": "What is the clinical significance of a negative Chlamydia antibody test in the context of tubal factor infertility evaluation?",
       "distractors": [
-        "Negative test rules out tubal disease",
-        "Negative test has no clinical value",
-        "Negative test means HSG not needed"
-      ]
+        "Interpret a negative Chlamydia antibody test as excluding tubal disease, making HSG unnecessary",
+        "Interpret a negative Chlamydia antibody test as clinically useless, so tubal risk mirrors the background population",
+        "Interpret a negative Chlamydia antibody test as evidence against any tubal testing unless prior PID is documented"
+      ],
+      "correctChoice": "Interpret a negative Chlamydia antibody test as somewhat reassuring, but still proceed with HSG when tubal evaluation is needed"
     },
     "back": {
       "answer": "A negative Chlamydia antibody test indicates <15% likelihood of tubal pathology. It has limited sensitivity (40-50% for distal disease) and NPV of 80-90%.",
@@ -3212,10 +3266,11 @@
       "stem": "A 37-year-old woman with a 4-cm intramural fibroid not distorting the cavity is starting IVF. She asks if the fibroid should be removed first.",
       "question": "Does myomectomy for non-cavity-distorting fibroids improve ART outcomes?",
       "distractors": [
-        "Yes, all fibroids >3 cm should be removed before IVF",
-        "Intramural fibroids reduce oocyte quality",
-        "The fibroid will grow during stimulation"
-      ]
+        "Delay ART for myomectomy whenever an intramural fibroid exceeds 3-4 cm, even if the cavity is normal",
+        "Delay ART because non-cavity-distorting fibroids mainly impair oocyte quality rather than implantation",
+        "Delay ART because ovarian stimulation predictably enlarges intramural fibroids enough to lower IVF success"
+      ],
+      "correctChoice": "Do not delay ART for myomectomy when an intramural fibroid does not distort the cavity; benefit remains unproven"
     },
     "back": {
       "answer": "No strong evidence supports myomectomy for non-cavity-distorting fibroids to improve ART outcomes (Grade C). Myomectomy does not impair reproductive outcomes following ART (Grade B), but the benefit of removing non-cavity-distorting fibroids is unproven.",
@@ -3266,10 +3321,11 @@
       "stem": "",
       "question": "Describe the timeline of adhesion formation after surgical injury and the primary preventive strategy.",
       "distractors": [
-        "Adhesions form over weeks and cannot be prevented",
-        "Permanent adhesions form within 6 hours",
-        "Adhesion formation requires bacteria"
-      ]
+        "Recognize adhesions as a late complication forming over weeks, so intraoperative prevention has little value",
+        "Recognize permanent adhesions as established within 6 hours, making fibrinolysis an unimportant determinant",
+        "Recognize postoperative infection as the main prerequisite for adhesions, so antibiotics are the primary preventive strategy"
+      ],
+      "correctChoice": "Recognize fibrin forms within hours and must be lysed within 72 hours; prevention depends on meticulous microsurgical technique"
     },
     "back": {
       "answer": "Fibrinous exudates form within 3 hours. Most are broken down by fibrinolysis within 72 hours. Permanent adhesions form when fibroblasts and blood vessels invade. Primary prevention: microsurgical principles + minimally invasive approach.",
@@ -3320,10 +3376,11 @@
       "stem": "",
       "question": "What are the ASRM-recommended age limits for oocyte and sperm donors?",
       "distractors": [
-        "Oocyte: 18-40; Sperm: 18-50",
-        "Oocyte: 25-38; Sperm: 25-45",
-        "No age limits exist"
-      ]
+        "Oocyte donors must be 21-34 with exclusion above 34; sperm donors should also be younger than 35",
+        "Oocyte donors are acceptable from 18-40; sperm donors may donate until age 50 without extra review",
+        "Oocyte donors should be 25-38; sperm donors should be at least 25 to ensure maturity"
+      ],
+      "correctChoice": "Oocyte donors are preferably 21-34; sperm donors are legal adults, ideally at least 21"
     },
     "back": {
       "answer": "Oocyte donors: preferably 21-34 years. <21 requires mental health evaluation. >34 must disclose age to recipient regarding cytogenetic risks. Sperm donors: legal adult, ideally >=21; <21 requires mental health evaluation.",
@@ -3379,10 +3436,11 @@
       "stem": "",
       "question": "What are the ASRM limits on the number of oocyte donation cycles per donor and sperm donor births?",
       "distractors": [
-        "Oocytes: 10 cycles; Sperm: 50 per million",
-        "Oocytes: 3 cycles; Sperm: 10 per 500,000",
-        "No limits exist"
-      ]
+        "Limit oocyte donors to 10 stimulated cycles and sperm donors to 25 births per 1 million population",
+        "Limit oocyte donors to 6 stimulated cycles and sperm donors to 25 births nationwide",
+        "Limit oocyte donors to 3 stimulated cycles and sperm donors to 10 births per 500,000 population"
+      ],
+      "correctChoice": "Limit oocyte donors to 6 stimulated cycles and sperm donors to 25 births per 800,000 population"
     },
     "back": {
       "answer": "Oocytes: maximum 6 stimulated cycles per donor. Sperm: no more than 25 births per donor per 800,000 population.",
@@ -3441,10 +3499,11 @@
       "stem": "",
       "question": "What are the quarantine requirements for sperm and oocyte donation?",
       "distractors": [
-        "Both require 6-month quarantine",
-        "Sperm 3 months; oocytes 1 month",
-        "Neither requires quarantine"
-      ]
+        "Quarantine all sperm and oocyte donations for 6 months with repeat infectious disease testing",
+        "Quarantine all sperm donations for 3 months and oocyte donations for more than 35 days",
+        "Quarantine nondirected sperm for 35 days, directed sperm not at all, and oocytes for 6 months"
+      ],
+      "correctChoice": "Quarantine nondirected sperm for 6 months, directed sperm for more than 35 days, and oocytes not at all"
     },
     "back": {
       "answer": "Sperm (nondirected): 6-month quarantine with repeat infectious disease testing. Sperm (directed): ASRM recommends >35 days quarantine with repeat testing (not FDA-required). Oocytes: quarantine NOT required by FDA (neither nondirected nor directed).",
@@ -3502,10 +3561,11 @@
       "stem": "",
       "question": "What infectious disease testing is required by FDA for ALL genetic contributors (gamete donors), and which tests are sperm-only?",
       "distractors": [
-        "HIV, HBV, and HCV only; no sperm-specific tests",
-        "Same panel for both with no differences",
-        "FDA does not mandate specific tests"
-      ]
+        "Test all donors for CT/GC, HBV, HCV, HIV, syphilis, HTLV-I/II, and CMV with no sperm-only additions",
+        "Test all donors for HBV, HCV, HIV, and syphilis; reserve CT/GC and West Nile only for sperm donors",
+        "Test all donors for CT/GC, HBV, HCV, HIV, syphilis, and CMV; reserve HTLV-I/II only for oocyte donors"
+      ],
+      "correctChoice": "Test all donors for CT/GC, HBV, HCV, HIV, syphilis, and West Nile; add HTLV-I/II and CMV only for sperm"
     },
     "back": {
       "answer": "All donors: Chlamydia (NAAT), Gonorrhea (NAAT), Hepatitis B (surface Ag + core Ab IgG/IgM + NAAT), Hepatitis C (Ab or NAAT), HIV-1/2 (Ab + group O Ab + NAAT), Syphilis (RPR/treponemal), West Nile Virus (NAAT). Sperm ONLY: HTLV-I/II, CMV IgM/IgG.",
@@ -3557,10 +3617,11 @@
       "stem": "A potential sperm donor reports a tattoo obtained 8 months ago at a non-sterile facility and a trip to England lasting 4 months in 1993.",
       "question": "What are the relevant FDA deferral periods for these risk factors?",
       "distractors": [
-        "Tattoo: 6 months; UK: 5-year deferral",
-        "Tattoo: 24 months; UK: no deferral",
-        "Both expired; donor is eligible"
-      ]
+        "Defer 6 months after a nonsterile tattoo and 5 years for 3 or more months in the UK from 1980-1996",
+        "Defer 12 months after a nonsterile tattoo and 12 months for any UK residence before 1996",
+        "Defer 24 months after a nonsterile tattoo and impose no deferral for remote UK residence"
+      ],
+      "correctChoice": "Defer 12 months after a nonsterile tattoo and permanently for 3 or more months in the UK from 1980-1996"
     },
     "back": {
       "answer": "Non-sterile tattoo/piercing: 12-month deferral. UK residence 1980-1996 with 3+ months cumulative: permanent deferral for vCJD risk. This donor is permanently ineligible.",
@@ -3618,10 +3679,11 @@
       "stem": "",
       "question": "What genetic screening is mandatory for ALL gamete donors, and what type of panel is preferred?",
       "distractors": [
-        "Only CF is mandatory; panel type at discretion",
-        "Whole exome sequencing required",
-        "Screening optional for high-risk ethnicities only"
-      ]
+        "Screen every donor for CF alone and tailor any added testing to self-reported ethnicity",
+        "Screen every donor with whole-exome sequencing instead of targeted carrier screening",
+        "Screen every donor for CF, SMA, and Fragile X only and reserve hemoglobinopathy testing for selected ethnic groups"
+      ],
+      "correctChoice": "Screen every donor for CF, SMA, and hemoglobinopathies and use pan-ethnic expanded panels"
     },
     "back": {
       "answer": "Mandatory: cystic fibrosis carrier status, spinal muscular atrophy carrier status, thalassemia/hemoglobinopathy carrier status. Pan-ethnic expanded carrier panels are recommended over ethnicity-based panels.",
@@ -3670,10 +3732,11 @@
       "stem": "A 28-year-old potential oocyte donor has a first-degree relative with schizophrenia. She has no personal psychiatric history.",
       "question": "Should this donor be excluded? What are the genetic exclusion criteria for gamete donors?",
       "distractors": [
-        "Only personal history is relevant",
-        "Case-by-case; schizophrenia in relative not exclusionary",
-        "Exclude only if TWO first-degree relatives affected"
-      ]
+        "Exclude donors only for a personal history of schizophrenia, bipolar disorder, or major depression",
+        "Exclude donors only when two first-degree relatives have a serious mental illness",
+        "Exclude donors only after genetic testing confirms a high-risk pathogenic psychiatric variant"
+      ],
+      "correctChoice": "Exclude donors with serious mental illness in themselves or a first-degree relative, including schizophrenia"
     },
     "back": {
       "answer": "Yes, exclude. Serious mental illness (bipolar, schizophrenia, schizoaffective, major depression) in the donor OR a first-degree relative is an exclusion criterion.",
@@ -3719,10 +3782,11 @@
       "stem": "",
       "question": "What are the ASRM-recommended selection criteria for a gestational carrier?",
       "distractors": [
-        "Age 18-50; no parity requirement",
-        "Age 25-40; parity >=2; max 2 cesareans",
-        "No specific criteria exist"
-      ]
+        "Select carriers aged 18-50 with no prior delivery requirement if medical screening is normal",
+        "Select carriers aged 25-40 with at least 2 prior births and no more than 2 cesareans",
+        "Select carriers of any age if they have one prior pregnancy and strong social support"
+      ],
+      "correctChoice": "Select carriers aged 21-45 with at least 1 uncomplicated term birth, no more than 5 deliveries, and no more than 3 cesareans"
     },
     "back": {
       "answer": "Age 21-45 preferred (>45 with informed consent). Parity: >=1 term uncomplicated pregnancy, <=5 total deliveries, <=3 cesarean deliveries. No current psychoactive medication. Stable family environment with adequate support.",
@@ -3775,10 +3839,11 @@
       "stem": "",
       "question": "What is the updated ASRM terminology for gamete and embryo donors as of 2022?",
       "distractors": [
-        "Open replaces known and closed replaces anonymous",
-        "Genetic contributor replaces all donor terminology",
-        "No terminology changes made"
-      ]
+        "Use 'open' instead of 'known' donor and 'closed' instead of 'anonymous' donor",
+        "Use 'genetic contributor' for all donors and retire directed or anonymous terminology",
+        "Use 'identified' instead of 'known' donor and 'open-identity' instead of 'anonymous' donor"
+      ],
+      "correctChoice": "Use 'directed (identified)' instead of 'known' donor and 'nonidentified' instead of 'anonymous' donor"
     },
     "back": {
       "answer": "'Directed (identified)' replaces 'known' donor. 'Nonidentified' replaces 'anonymous' donor.",
@@ -3826,10 +3891,11 @@
       "stem": "A couple with excess cryopreserved embryos asks whether they can sell them to another couple.",
       "question": "What is ASRM's position on embryo sale and compensation?",
       "distractors": [
-        "Sale permitted up to ,000 per embryo",
-        "Ethically permissible if both parties consent",
-        "Prohibited by federal law"
-      ]
+        "Allow negotiated embryo prices if both parties give informed written consent",
+        "Allow fixed embryo compensation as long as it stays below typical oocyte donor fees",
+        "Allow embryo donation only if the donating couple waives all shipping and storage reimbursement"
+      ],
+      "correctChoice": "Allow only administrative cost reimbursement; embryo sale and donor compensation are unacceptable"
     },
     "back": {
       "answer": "Selling embryos is ethically unacceptable. Donors should receive NO compensation for embryos. No facility owner/operator/director/employee may serve as oocyte donor.",
@@ -3878,10 +3944,11 @@
       "stem": "A sperm donor tests positive for syphilis on screening. The intended parents still wish to proceed.",
       "question": "Can embryos from FDA-'ineligible' contributors be transferred? What is the management?",
       "distractors": [
-        "No, ineligible tissue must be destroyed",
-        "Yes, but only after 12-month deferral",
-        "Yes, without any additional requirements"
-      ]
+        "Transfer embryos from ineligible contributors only after a 12-month quarantine and repeat FDA screening",
+        "Transfer embryos from ineligible contributors without extra documentation if intended parents accept the risk",
+        "Transfer embryos from ineligible contributors only after donor eligibility is restored by a negative retest"
+      ],
+      "correctChoice": "Transfer embryos from ineligible contributors only with labeling, informed consent, and GC counseling when applicable"
     },
     "back": {
       "answer": "Yes. 'Ineligible' does NOT mean excluded. Embryos from ineligible contributors CAN be transferred with: appropriate labeling + verbal consent from both intended parents and gestational carrier. For syphilis/gonorrhea/chlamydia: treat, retest, and defer 3 months post-treatment.",
@@ -3935,10 +4002,11 @@
       "stem": "A couple and their gestational carrier are ready to begin treatment. The GC's lawyer has not yet been retained.",
       "question": "What legal requirements must be met before treatment can begin in a GC arrangement?",
       "distractors": [
-        "Agreements can be completed after transfer",
-        "Same attorney can represent both parties",
-        "Verbal agreement sufficient"
-      ]
+        "Obtain a signed surrogate agreement before transfer, but legal counsel may be added after ovarian stimulation",
+        "Obtain one attorney for all parties, plus verbal consent, before beginning embryo transfer medications",
+        "Obtain clinic consent forms only, because the physician determines parentage and transfer limits"
+      ],
+      "correctChoice": "Obtain independent counsel, a fully executed agreement, a legal clearance letter, and informed consent before any treatment"
     },
     "back": {
       "answer": "Independent legal counsel is required for EACH participant/couple. A fully executed legal agreement + legal clearance letter + informed consent must be in place before ANY treatment (no later than IVF cycle initiation).",
@@ -3984,10 +4052,11 @@
       "stem": "A CMV-seronegative woman wants to use sperm from a CMV-seropositive donor. She asks about the risk to her future baby.",
       "question": "Is CMV-seropositive donor sperm permissible for a seronegative recipient? What is the newborn infection risk?",
       "distractors": [
-        "No, contraindicated for seronegative recipients",
-        "Risk is 10-15% and sperm washing eliminates it",
-        "CMV testing is not part of donor screening"
-      ]
+        "Use CMV-seropositive sperm only for seropositive recipients because it is contraindicated for seronegative recipients",
+        "Use CMV-seropositive sperm freely because sperm washing eliminates transmission risk to the fetus",
+        "Use CMV-seropositive sperm only after the donor's CMV IgM and IgG become permanently negative"
+      ],
+      "correctChoice": "Use CMV-seropositive sperm with seropositive recipients or after informed consent from seronegative recipients; newborn risk is about 1%"
     },
     "back": {
       "answer": "Yes, CMV-seropositive sperm is permissible if the female partner is also seropositive OR after informed consent from a seronegative woman. Associated newborn CMV infection risk: ~1% with no significant illness or abnormality reported.",
@@ -4036,19 +4105,20 @@
       "stem": "",
       "question": "What standardized psychological testing is required for gestational carriers, and what are the key rejection criteria?",
       "distractors": [
-        "Only clinical interview required",
-        "Beck Depression Inventory is the required test",
-        "Evaluation recommended but not mandatory"
-      ]
+        "Require a clinical interview alone and reject carriers only for active substance use during screening",
+        "Require a Beck Depression Inventory and reject carriers only for current suicidal ideation",
+        "Require counseling sessions alone and reject carriers only for prior surrogacy disputes"
+      ],
+      "correctChoice": "Require empirically validated testing such as PAI or MMPI and reject carriers with coercion, psychiatric illness, or psychoactive medication"
     },
     "back": {
-      "answer": "Standardized testing: PAI (Personality Assessment Inventory) or MMPI (Minnesota Multiphasic Personality Inventory). Key rejection criteria: inadequate cognitive function, financial/emotional coercion, abnormal psych evaluation, current psychoactive medication, substance disorders, history of major depression/bipolar/psychosis.",
-      "explanation": "Additional rejection criteria include: untreated abuse history, interpersonal instability, inability to emotionally separate from the child, failure to exhibit altruistic commitment, history of conflict with authority, motivation to use compensation for own infertility. Re-evaluation is required if >24 months since prior evaluation.",
+      "answer": "Standardized, empirically validated psychological testing (e.g., PAI or MMPI) is required. Key rejection criteria: inadequate cognitive function, financial/emotional coercion, abnormal psych evaluation, current psychoactive medication, substance disorders, history of major depression/bipolar/psychosis.",
+      "explanation": "Additional rejection criteria include: untreated abuse history, interpersonal instability, inability to emotionally separate from the child, failure to exhibit altruistic commitment, history of conflict with authority, motivation to use compensation for own infertility. Re-evaluation is required with any new surrogacy contract, or if >12 months since prior evaluation.",
       "keyNumbers": [
-        "Re-evaluation threshold: >24 months since prior evaluation"
+        "Re-evaluation threshold: >12 months since prior evaluation (or any new contract)"
       ],
       "pearls": [
-        "PAI or MMPI -- not just a clinical interview; standardized testing is MANDATORY",
+        "Standardized empirically validated testing (e.g., PAI, MMPI) -- not just a clinical interview; standardized testing is MANDATORY",
         "Coercion assessment includes financial, personal, familial, and dual relationships",
         "Substance disorders or >=2 first-degree relatives with substance disorders is also a relative exclusion"
       ],
@@ -4060,7 +4130,7 @@
       ],
       "grade": "Expert",
       "mechanism": "PAI and MMPI include validity scales detecting response bias (social desirability, symptom exaggeration, inconsistency) unavailable from clinical interview alone. MMPI uses a normative database of >2,600 individuals. PAI uses both normative and clinical samples.",
-      "boardTrap": "Accepting clinical interview alone as sufficient screening. Standardized testing (PAI or MMPI) is MANDATORY, not optional.",
+      "boardTrap": "Accepting clinical interview alone as sufficient screening. Standardized, empirically validated testing (e.g., PAI or MMPI) is MANDATORY, not optional.",
       "edgeCases": "Substance disorders or >=2 first-degree relatives with substance disorders is a relative exclusion criterion.",
       "relatedCards": [
         "D11-008",
@@ -4087,10 +4157,11 @@
       "stem": "A 25-year-old potential oocyte donor is found to be a carrier for G6PD deficiency on expanded carrier screening.",
       "question": "Should this oocyte donor be excluded based on X-linked carrier status?",
       "distractors": [
-        "Yes, all X-linked carriers must be excluded",
-        "G6PD deficiency can cause severe neonatal hemolysis",
-        "Case-by-case evaluation with genetic counseling"
-      ]
+        "Accept no X-linked carrier oocyte donors because male offspring would be affected half the time",
+        "Accept G6PD carrier oocyte donors only after PGT-M is required for every resulting embryo",
+        "Accept X-linked carrier oocyte donors case by case, because carrier status alone is not an exclusion"
+      ],
+      "correctChoice": "Accept G6PD carrier oocyte donors as an exception, while excluding most other X-linked carrier donors"
     },
     "back": {
       "answer": "No. G6PD deficiency is a specific exception. X-linked condition carrier oocyte donors should generally be excluded, but exceptions are made for G6PD deficiency and Fragile X intermediate alleles.",
@@ -4136,10 +4207,11 @@
       "stem": "",
       "question": "What are the record retention requirements for gamete and embryo donor records?",
       "distractors": [
-        "FDA: 5 years; ASRM: 20 years",
-        "FDA: 25 years; ASRM: 25 years",
-        "No specific requirements exist"
-      ]
+        "Retain donor records for 5 years, with optional extension only if a genetic disorder is reported later",
+        "Retain donor records for 25 years because permanent storage is not part of standard donor practice",
+        "Retain donor records only until the youngest resulting child reaches age 18"
+      ],
+      "correctChoice": "Retain donor records for at least 10 years and preserve donor medical and genetic information permanently"
     },
     "back": {
       "answer": "FDA: minimum 10 years for donor records (some states require longer). ASRM: permanent records recommended. Programs should permanently store donor medical and genetic information.",
@@ -4188,10 +4260,11 @@
       "stem": "A 34-year-old woman with Asherman syndrome status post multiple D&Cs has a thin, scarred endometrium unresponsive to estrogen therapy. She has normal ovarian function and multiple cryopreserved embryos.",
       "question": "Is she a candidate for a gestational carrier? What are the indications for GC use?",
       "distractors": [
-        "No, GC only for absent uterus",
-        "No, she should get uterus transplant",
-        "Yes, but only after 5 failed IVF cycles"
-      ]
+        "Offer a gestational carrier only for congenital or acquired absence of the uterus",
+        "Offer a gestational carrier only after at least 5 failed IVF transfers with good-quality embryos",
+        "Offer a gestational carrier only when ovarian failure prevents use of the intended mother's oocytes"
+      ],
+      "correctChoice": "Offer a gestational carrier for irreparable Asherman syndrome, absent uterus, major uterine disease, or pregnancy contraindications"
     },
     "back": {
       "answer": "Yes. Irreparable Asherman syndrome is an indication for GC. Other indications: absent uterus (congenital or acquired), significant uterine anomaly, absolute medical/psychological contraindication to pregnancy, serious condition exacerbated by pregnancy, biologic inability (single male, male couple), and multiple unexplained IVF failures.",
@@ -4239,10 +4312,11 @@
       "stem": "An oocyte donor completing her 6th cycle asks whether she can donate again. She is concerned about long-term cancer risk.",
       "question": "Should she donate beyond 6 cycles, and what is the evidence on cancer risk from ovarian stimulation?",
       "distractors": [
-        "Yes, if AMH remains above 2.0 and no OHSS history",
-        "The 6-cycle limit only applies to donors under 30",
-        "No established cycle limit exists"
-      ]
+        "Stop oocyte donation only if AMH falls or severe OHSS occurs, because no cycle cap is recommended",
+        "Stop oocyte donation after 10 stimulated cycles, because cancer risk rises mainly beyond that threshold",
+        "Stop oocyte donation after 6 cycles because repeated stimulation clearly increases invasive ovarian cancer risk"
+      ],
+      "correctChoice": "Stop oocyte donation after 6 stimulated cycles; current evidence does not show higher invasive ovarian or breast cancer risk"
     },
     "back": {
       "answer": "No. Donors should be limited to no more than 6 stimulated cycles based on cumulative risk. The preponderance of data does NOT demonstrate an association between ovarian stimulation agents and invasive ovarian or breast cancers.",
@@ -4295,10 +4369,11 @@
       "stem": "An IVF nurse at a fertility clinic volunteers to be a gestational carrier for a couple treated at the same clinic.",
       "question": "Is this arrangement permissible under ASRM guidelines?",
       "distractors": [
-        "Yes, if the nurse provides informed consent",
-        "Yes, if she works in a different department",
-        "Yes, but only for directed arrangements"
-      ]
+        "Bar only physicians and owners, but allow nurses or other staff to serve as gestational carriers",
+        "Bar employees only from nondirected arrangements, but allow directed arrangements with informed consent",
+        "Bar employees only when they work in the same department as the intended parents' care team"
+      ],
+      "correctChoice": "Bar practice employees from serving as gestational carriers or intended parents within that practice"
     },
     "back": {
       "answer": "No. No practice owner/operator/director/employee may serve as a gestational carrier or intended parent within that practice. No facility owner/operator/director/employee may serve as an oocyte donor.",
@@ -4346,10 +4421,11 @@
       "stem": "A 40-year-old woman will receive donor oocytes. Her reproductive endocrinologist asks what recipient testing is recommended.",
       "question": "What testing does ASRM recommend for recipients of donor gametes (beyond FDA requirements)?",
       "distractors": [
-        "No testing needed for recipients",
-        "Full FDA donor panel should be repeated",
-        "Only blood type and HIV are recommended"
-      ]
+        "Check only blood type/Rh and HIV, because donor screening already covers all infectious risk",
+        "Check the full donor eligibility panel, including HTLV and West Nile, for every recipient",
+        "Check only uterine cavity status, because medical screening is needed only for donors"
+      ],
+      "correctChoice": "Check blood type/Rh, immunity, STI serologies, HIV, and uterine cavity; add CMV IgG for donor sperm recipients"
     },
     "back": {
       "answer": "Blood type and Rh factor with antibody screen, rubella and varicella immunity (vaccinate if nonimmune, avoid pregnancy 4 weeks), syphilis, Hepatitis B surface antigen, Hepatitis C antibody, gonorrhea and chlamydia (NAAT), HIV, CMV IgG (for donor sperm recipients), and uterine cavity assessment (SIS or suitable alternative).",
@@ -4397,10 +4473,11 @@
       "stem": "A 24-year-old sperm donor asks whether his identity can truly be kept anonymous from offspring.",
       "question": "Can donor anonymity be guaranteed in the era of direct-to-consumer DNA testing?",
       "distractors": [
-        "Yes, HIPAA protections guarantee anonymity",
-        "Yes, if the donor never submits DNA",
-        "Anonymity guaranteed by federal law"
-      ]
+        "Counsel donors that anonymity is preserved if they never submit their own DNA sample",
+        "Counsel donors that HIPAA protections prevent offspring from identifying them through relatives",
+        "Counsel donors that anonymity is guaranteed unless the clinic intentionally releases records"
+      ],
+      "correctChoice": "Counsel donors that anonymity cannot be guaranteed because consumer DNA databases can identify genetic relatives"
     },
     "back": {
       "answer": "No. Perpetual anonymity is impossible due to direct-to-consumer DNA testing, with tens of millions of individuals now in genetic databases. This risk must be disclosed during donor consent.",
@@ -4452,10 +4529,11 @@
       "stem": "Intended parents request transfer of two embryos into their gestational carrier to maximize the chance of success.",
       "question": "What does ASRM recommend regarding the number of embryos transferred in GC cycles?",
       "distractors": [
-        "Transfer 2 for patients over 38",
-        "No specific recommendation for GC cycles",
-        "Up to 3 if using untested embryos"
-      ]
+        "Transfer two embryos in gestational carrier cycles because high implantation rates make twins efficient",
+        "Transfer up to three embryos in gestational carrier cycles when the embryos are untested",
+        "Transfer embryos in gestational carrier cycles using the same limits as any age-matched IVF patient"
+      ],
+      "correctChoice": "Transfer a single embryo in gestational carrier cycles to minimize multiple-gestation risk"
     },
     "back": {
       "answer": "Single embryo transfer (SET) is STRONGLY recommended for ALL gestational carrier cycles given the health risks of multiple gestations to the carrier.",

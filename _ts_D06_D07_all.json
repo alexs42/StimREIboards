@@ -72,6 +72,10 @@
       {
         "title": "Clinical Detail",
         "content": "Y-chromosome microdeletion analysis targets the three azoospermia factor (AZF) regions on the long arm of the Y chromosome (Yq11): AZFa, AZFb, and AZFc. The clinical importance of distinguishing these deletions lies in their dramatically different prognostic implications for sperm retrieval, which directly determines whether to proceed with micro-TESE. Y microdeletions are found in 10-15% of azoospermic men and 5-10% of severely oligozoospermic men. AZFa deletion causes complete Sertoli cell-only syndrome with no sperm retrieval expected -- micro-TESE should NOT be offered. AZFb deletion causes maturation arrest, again with no sperm retrieval expected -- micro-TESE should NOT be offered. Complete AZFb+c deletion also carries no expectation of sperm retrieval. AZFc deletion, however, produces a variable phenotype ranging from oligozoospermia to azoospermia, and sperm retrieval is possible in 50-70% of cases with micro-TESE -- these men should be offered surgical retrieval. The AZFc region contains the DAZ gene cluster, which is the most commonly deleted segment. Testing is performed by PCR-based assay for sequence-tagged site (STS) markers: sY84 and sY86 for AZFa, sY127 and sY134 for AZFb, and sY254 and sY255 for AZFc. A crucial counseling point: all male offspring conceived via ICSI from fathers with Y-chromosome microdeletions will inherit the deletion and will likely have impaired spermatogenesis themselves.\n\nCFTR mutation carrier testing, including the 5T allele variant, is recommended for men with congenital bilateral absence of the vas deferens (CBAVD) or idiopathic obstructive azoospermia (Expert Opinion). CBAVD is present in 1-2% of infertile men and is considered a genital form of cystic fibrosis. Among men with CBAVD, 70-80% carry at least one identifiable CFTR mutation and approximately 50% carry two mutations (compound heterozygous or homozygous). The 5T allele at the intron 8 splice site, particularly in combination with a shorter TG repeat tract, is frequently identified. When a male partner carries any CFTR mutation, genetic evaluation of the female partner is mandatory. If both partners carry CFTR mutations, there is a 25% risk of classic cystic fibrosis in offspring plus additional risk of CBAVD. Even when the standard CFTR panel is negative, there remains a residual carrier risk of 1-2% due to rare undetectable mutations. Sperm retrieval in CBAVD patients is performed by MESA (microsurgical epididymal sperm aspiration) or TESE with ICSI.\n\nAssociated anatomic findings to remember: unilateral vasal agenesis is associated with ipsilateral renal anomalies in 26-75% of cases, while bilateral vasal agenesis is associated with renal anomalies in only 10%. Renal ultrasonography should be recommended for all patients with vasal agenesis. CFTR mutation prevalence also extends beyond CBAVD: 20% of men with congenital unilateral absence of the vas deferens (CUAVD) and 21% of those with idiopathic epididymal obstruction carry CFTR mutations.\n\nFor the separate indication of recurrent pregnancy loss (2 or more losses), the male partner should undergo karyotype analysis plus sperm DNA fragmentation testing -- this is the one clinical scenario where DNA fragmentation is specifically recommended in the male workup."
+      },
+      {
+        "title": "ESHRE Perspective: Viral Infection and MAR in the Male Partner",
+        "content": "The ESHRE guideline on medically assisted reproduction in patients with viral infection (ESHRE-GL-008, 2021) provides critical guidance on male partner management when viral infections coexist with infertility. The overarching ESHRE principle is that the cause of infertility -- not the viral status -- should dictate the choice of MAR technique (IUI, IVF, or ICSI). ICSI is not automatically required simply because a patient is seropositive.\n\nVirus-specific semen processing is a high-yield comparison for boards. HBV requires only routine semen processing; no post-wash PCR is needed. HCV requires discontinuous density gradient centrifugation plus swim-up plus wash, and post-processing HCV PCR is NOT necessary after advanced processing. HIV requires the most stringent protocol: density gradient centrifugation plus two semen washes plus swim-up, with mandatory post-preparation HIV PCR testing -- only HIV-negative tested sperm may be used for MAR. HPV is unique in that no current semen processing technique eliminates the virus; ESHRE recommends considering postponement since HPV is transient. For Zika, MAR should be postponed 3 months (male) or 2 months (female) after infection.\n\nA landmark ESHRE position states that HIV infection is NOT a reason to deny medically assisted reproduction (Strong recommendation, Very Low quality). With effective antiretroviral therapy achieving undetectable viral loads, the risk of horizontal transmission is minimal. This represents a paradigm shift from historical practice that denied ART to serodiscordant couples.\n\nLaboratory safety measures are board-relevant: separate cryostorage dewars for viral-positive and viral-negative samples are recommended (GPP), with vapor-phase cryopreservation preferred over liquid nitrogen immersion to reduce cross-contamination risk. High-security straws with thermal sealing are the preferred approach.\n\n| Virus | Semen Processing | Post-wash PCR | Impact on MAR Outcomes |\n|-------|-------------------|---------------|------------------------|\n| HBV | Routine | Not needed | No effect |\n| HCV | Gradient + swim-up + wash | Not needed (after advanced) | Contradictory data |\n| HIV | Gradient + 2 washes + swim-up | Mandatory (HIV-neg only) | Male+: no impact; Female+: possible reduction |\n| HPV | Routine (cannot eliminate HPV) | N/A | Unclear |\n| Zika | N/A -- postpone MAR | N/A | N/A -- postpone 3 months |"
       }
     ],
     "knowCold": [
@@ -84,7 +88,12 @@
       "Klinefelter (47,XXY): 1 in 500-600 males, ~11% of azoospermic men, 50-60% have retrievable sperm foci",
       "CBAVD: 1-2% of infertile men, 70-80% carry CFTR mutation, ~50% carry two mutations",
       "All male offspring from Y-microdeletion fathers will INHERIT the deletion",
-      "If male carries CFTR mutation, female partner testing is MANDATORY (25% CF risk if both carry)"
+      "If male carries CFTR mutation, female partner testing is MANDATORY (25% CF risk if both carry)",
+      "ESHRE-GL-008: HIV infection is NOT a reason to deny MAR (Strong recommendation)",
+      "HIV semen processing: density gradient + 2 washes + swim-up + mandatory post-prep PCR",
+      "HBV: routine semen processing only; no post-wash PCR needed",
+      "Zika: postpone MAR 3 months (male) / 2 months (female) after infection",
+      "Separate cryostorage dewars required for viral-positive and viral-negative samples (ESHRE GPP)"
     ],
     "boardTraps": [
       {
@@ -106,6 +115,14 @@
       {
         "trap": "Do NOT conflate the <5 million/mL genetic testing threshold with the WHO oligozoospermia definition of <15 million/mL",
         "truth": "genetic testing is NOT indicated for mild oligozoospermia"
+      },
+      {
+        "trap": "ESHRE states the cause of infertility, NOT the viral status, dictates whether to do IUI, IVF, or ICSI",
+        "truth": "seropositive status alone does not mandate ICSI"
+      },
+      {
+        "trap": "No semen processing technique eliminates HPV; ESHRE recommends considering postponement since HPV is transient",
+        "truth": "HPV clearance typically occurs within 12-24 months"
       }
     ],
     "relatedCards": [],
@@ -115,7 +132,8 @@
       "ASRM-PC-082",
       "Vogt et al. Lancet 1996 (defined AZF regions)",
       "Anguiano et al. JAMA 1992 (CFTR-CBAVD association)",
-      "Chillon M et al. N Engl J Med 1995;332:1475 (CFTR mutations in CBAVD)"
+      "Chillon M et al. N Engl J Med 1995;332:1475 (CFTR mutations in CBAVD)",
+      "ESHRE-GL-008"
     ]
   },
   {
@@ -484,6 +502,10 @@
       {
         "title": "Clinical Assessment and Counseling Framework",
         "content": "The clinical assessment of lifestyle and environmental factors in the infertile male should be systematic. The medication history must specifically inquire about testosterone (any formulation including gels, patches, injections, pellets, and compounding pharmacy preparations), anabolic steroids (including over-the-counter \"prohormones\" and SARMs), 5-alpha reductase inhibitors, sulfasalazine, opioids, chemotherapy, and recreational drugs. Patients frequently do not volunteer testosterone or anabolic steroid use unless specifically asked, and some do not recognize that testosterone gel prescribed for low energy or low libido is the same class of drug that suppresses spermatogenesis.\n\nOccupational history should cover heat exposure (bakery, foundry, welding, commercial kitchen), chemical exposure (farming with pesticide application, dry cleaning with solvent exposure, manufacturing with heavy metal contact), and radiation exposure (interventional radiology, nuclear medicine, industrial radiography). Military service history may reveal specific exposures (burn pits, depleted uranium, herbicides).\n\nThe counseling framework should be honest about the evidence hierarchy. Exogenous testosterone contraindication is a firm Clinical Principle with strong evidence. Heat avoidance, smoking cessation, and weight loss have moderate supporting evidence and are low-risk interventions worth recommending. The benefit of specific antioxidant supplements remains unproven -- patients asking about supplements should be counseled that ASRM considers the evidence of questionable clinical utility and cannot recommend any specific agent, but that these supplements are generally safe and some men choose to take them with this understanding.\n\nTimeline expectations are essential for counseling. Because the spermatogenic cycle is approximately 72 days, elimination of a gonadotoxic exposure will not produce measurable semen parameter improvement for at least 3 months. Full recovery from testosterone or anabolic steroid suppression may take 6-24 months. Patients should be counseled that lifestyle modifications are complementary to -- not a substitute for -- the standard diagnostic workup and treatment pathway."
+      },
+      {
+        "title": "ESHRE Perspective: Viral Infections as Environmental Exposure in Male Factor",
+        "content": "While ASRM guidelines address lifestyle and occupational exposures (heat, toxins, medications), ESHRE-GL-008 adds the dimension of viral infections as modifiable factors in male reproductive health. HBV, HCV, and HIV can all be detected in semen or seminal fluid, and their management intersects with male factor evaluation.\n\nESHRE provides specific breastfeeding and delivery guidance that crosses into the male factor domain when counseling serodiscordant couples. HIV-positive females should refrain from breastfeeding when safe alternatives exist (Strong recommendation), while HBV and HCV positivity do NOT contraindicate breastfeeding. Cesarean delivery is recommended only for HIV with detectable viral load; HBV, HCV, HPV, and HTLV positivity alone do NOT warrant cesarean.\n\nFor the male factor clinician, a key practical point is that MAR outcomes are NOT impacted when the male partner is HBV-positive or HIV-positive (with advanced semen processing). When the female partner is HIV-positive, IVF/ICSI efficacy could be reduced (Conditional, Very Low quality). This asymmetry between male and female seropositive status is a testable distinction."
       }
     ],
     "knowCold": [
@@ -495,7 +517,10 @@
       "Sperm banking before gonadotoxic therapy is recommended for all patients (ASRM-PCD-044)",
       "5-alpha reductase inhibitors (finasteride): 20-30% sperm count reduction, reversible within ~3 months",
       "Obesity: low testosterone, elevated estradiol (aromatase in adipose), scrotal heat -- mimics hypogonadotropic hypogonadism",
-      "Cannabis: reduces count and motility; tobacco: reduces count, motility, morphology; increases DNA fragmentation"
+      "Cannabis: reduces count and motility; tobacco: reduces count, motility, morphology; increases DNA fragmentation",
+      "Male HBV or HIV seropositivity does NOT reduce MAR outcomes (ESHRE-GL-008)",
+      "Female HIV seropositivity may reduce IVF/ICSI efficacy (ESHRE-GL-008, Conditional)",
+      "Cesarean recommended ONLY for HIV with detectable viral load; not for HBV/HCV/HPV alone (ESHRE-GL-008)"
     ],
     "boardTraps": [
       {
@@ -521,6 +546,10 @@
       {
         "trap": "Dismissing finasteride use as irrelevant to the infertility workup.",
         "truth": "5-alpha reductase inhibitors can reduce sperm count by 20-30%. Discontinuation should be considered in infertile men taking these medications."
+      },
+      {
+        "trap": "ESHRE: breastfeeding is NOT contraindicated in HBV or HCV-positive women",
+        "truth": "only HIV and HTLV require avoidance of breastfeeding when safe alternatives exist"
       }
     ],
     "relatedCards": [],
@@ -528,7 +557,8 @@
     "citations": [
       "ASRM-PCD-045",
       "ASRM-PCD-015",
-      "ASRM-PCD-029"
+      "ASRM-PCD-029",
+      "ESHRE-GL-008"
     ]
   },
   {
@@ -862,6 +892,10 @@
       {
         "title": "Clinical Detail",
         "content": "Second, antiphospholipid antibody testing with three specific assays: lupus anticoagulant, anticardiolipin antibodies (IgG and IgM), and anti-beta2-glycoprotein I antibodies. This panel is critical because antiphospholipid syndrome is the only proven treatable cause of RPL with high-quality evidence supporting intervention. The prevalence of positive antiphospholipid antibodies in RPL patients ranges from 8-42% with a mean of 15%. The diagnostic criteria require positive results on two occasions at least 12 weeks apart to confirm persistent positivity rather than transient elevations.\n\nThird, anatomic assessment via hysterosalpingography (HSG), sonohysterography (SHG), or hysteroscopy to identify uterine anomalies. The rate of uterine anomalies in RPL patients is 12.6% compared to 4.3% in the general fertile population (a three-fold increase). The septate uterus is both the most common anomaly found in RPL and the most treatable.\n\nFourth, TSH and prolactin screening. The 2024 ASRM subclinical hypothyroidism guideline (PCD-014) significantly changed thyroid management in RPL. The older <2.5 mIU/L target is no longer recommended: the guideline found that TSH between 2.5 and 4.0 mIU/L is NOT associated with increased miscarriage risk, and levothyroxine treatment for subclinical hypothyroidism has NOT been shown to reduce pregnancy loss or improve live birth outcomes. The current recommended upper limit is 4.12 mIU/L when laboratory-specific cutoffs are unavailable. Hyperprolactinemia is associated with ovulatory dysfunction contributing to loss.\n\nFifth, male evaluation for RPL consisting of karyotype plus sperm DNA fragmentation testing when there have been two or more losses. Standard semen parameters are NOT predictive of RPL and should not be ordered for this indication.\n\nThe list of tests and treatments NOT recommended in RPL is as long as the recommended workup and is equally board-relevant. Tests not recommended include: antinuclear antibodies (ANA), antithyroid antibodies without TSH elevation, circulating CD16 natural killer cell testing, non-standardized antiphospholipid antibody panels beyond the three specified assays, standard semen parameters, sperm FISH for ploidy, routine endometrial biopsy, and infectious agent screening for Ureaplasma, Mycoplasma, Chlamydia, Listeria, Toxoplasma, rubella, CMV, and HSV. No convincing data link any of these infections to RPL, and routine testing and antibiotic treatment are not evidence-based.\n\nTreatments not recommended include: immunization with paternal white blood cells, intravenous immunoglobulin (IVIG, with multiple trials and meta-analyses demonstrating ineffectiveness), prednisone for antiphospholipid antibodies (causes gestational hypertension and gestational diabetes without improving outcomes), and empiric antibiotics. Routine inherited thrombophilia screening is also not recommended for RPL patients, though testing may be justified for women with a personal history of VTE or a first-degree relative with a diagnosed thrombophilia."
+      },
+      {
+        "title": "ESHRE Perspective: RPL Definition and Investigation Divergences",
+        "content": "The ESHRE RPL guidelines (GL-004 2023 update, GL-005 2018 original) define RPL as two or more pregnancy losses before 24 weeks of gestation, regardless of consecutiveness and including biochemical pregnancies. This is broader than the ASRM definition, which requires clinical pregnancies documented by ultrasonography or histopathology. The ESHRE inclusion of biochemical losses means that a wider patient population qualifies for workup under European guidance.\n\nThe investigation algorithms diverge in several important ways. ESHRE recommends parental karyotyping only conditionally (not routinely) based on individual risk assessment, whereas ASRM includes it in the standard workup. ESHRE explicitly recommends 3D transvaginal ultrasound as first-line for uterine assessment (Strong, Very Low quality), with saline infusion sonography more accurate than HSG when 3D US is unavailable. ESHRE recommends POC karyotyping by array-CGH over conventional culture (Strong, Moderate quality) to reduce culture failure and maternal contamination.\n\nCritically, ESHRE takes a more restrictive position on several tests that are debated in US practice. PCOS screening, fasting insulin/glucose, prolactin (unless symptomatic), ovarian reserve testing, luteal phase assessment, androgen testing, LH testing, and homocysteine are all explicitly NOT recommended in the ESHRE RPL workup. The 2018 ESHRE guideline contained 77 recommendations, of which zero were supported by high-quality evidence -- highlighting the evidence gap that characterizes the entire RPL field.\n\n| Component | ASRM (PCD-069) | ESHRE (GL-004/005) |\n|-----------|----------------|---------------------|\n| Definition | 2 clinical pregnancies (US/histopath) | 2 pregnancies (including biochemical) |\n| Consecutive required | No (ASRM moved to non-consecutive) | No |\n| Parental karyotype | Recommended | Conditional (individual risk) |\n| Uterine assessment | HSG, SHG, or hysteroscopy | 3D TVUS preferred (Strong) |\n| POC testing | Consider | Array-CGH over karyotype (Strong, Moderate) |\n| PCOS/insulin screening | Not specifically excluded | Explicitly NOT recommended |\n| Prolactin | Included in workup | NOT recommended unless symptomatic |\n| NK cell testing | NOT recommended | NOT recommended (Strong, Very Low) |"
       }
     ],
     "knowCold": [
@@ -874,7 +908,11 @@
       "TSH upper limit: 4.12 mIU/L (2024 ASRM PCD-014); the older <2.5 RPL target is superseded -- SCH at 2.5-4.0 is NOT associated with increased miscarriage",
       "Self-reported losses only 71% accurate -- verify with records",
       "Do NOT order: ANA, NK cells, antithyroid antibodies (without elevated TSH), routine endometrial biopsy, infection screening",
-      "Do NOT treat with: paternal leukocyte immunization, IVIG, prednisone for aPL, antibiotics"
+      "Do NOT treat with: paternal leukocyte immunization, IVIG, prednisone for aPL, antibiotics",
+      "ESHRE includes biochemical pregnancies in RPL definition; ASRM requires clinical (US/histopath) pregnancies",
+      "ESHRE RPL guideline (2018): 77 recommendations, ZERO supported by high-quality evidence",
+      "ESHRE recommends 3D TVUS as first-line uterine assessment for RPL (Strong)",
+      "ESHRE recommends array-CGH over conventional karyotype for POC testing (Strong, Moderate)"
     ],
     "boardTraps": [
       {
@@ -896,13 +934,23 @@
       {
         "trap": "Do NOT order standard semen analysis for RPL evaluation",
         "truth": "SA is not predictive of RPL; the correct male RPL workup is karyotype + sperm DNA fragmentation"
+      },
+      {
+        "trap": "ESHRE includes biochemical pregnancies in RPL count; ASRM does NOT -- know which definition applies in the stem",
+        "truth": "a patient with 2 biochemical losses qualifies for workup under ESHRE but NOT under ASRM"
+      },
+      {
+        "trap": "ESHRE explicitly does NOT recommend prolactin, PCOS screening, or ovarian reserve testing for RPL",
+        "truth": "ASRM includes prolactin in the standard RPL workup, creating a discrepancy between guidelines"
       }
     ],
     "relatedCards": [],
     "relatedNumbers": [],
     "citations": [
       "ASRM-PCD-069",
-      "Rai & Regan. Lancet 2006 (RPL epidemiology)"
+      "Rai & Regan. Lancet 2006 (RPL epidemiology)",
+      "ESHRE-GL-004",
+      "ESHRE-GL-005"
     ]
   },
   {
@@ -1088,6 +1136,10 @@
       {
         "title": "Clinical Detail",
         "content": "Two major randomized controlled trials inform the progesterone discussion. The PROMISE trial (Coomarasamy et al., 2015, N=836) randomized women with unexplained RPL (3 or more losses) to vaginal micronized progesterone (400 mg BID) or placebo starting at positive pregnancy test through 12 weeks. The primary outcome showed no significant difference in live birth rate: 65.8% progesterone versus 63.3% placebo (RR 1.04, 95% CI 0.94-1.15). The PRISM trial (Coomarasamy et al., 2020, N=4,153) was a larger study of women with early pregnancy bleeding (one or more prior losses) randomized to vaginal progesterone or placebo. In the prespecified subgroup with 3 or more prior losses, progesterone showed a significant benefit: 72% versus 57% live birth rate (RR 1.28, 95% CI 1.08-1.51). This subgroup finding from PRISM provides the strongest evidence supporting empiric progesterone in women with three or more consecutive losses, while the overall PROMISE trial was negative.\n\nThe distinction between three or more losses and two losses is clinically relevant: ASRM endorses empiric progesterone consideration for three or more consecutive losses, not for two losses. The route of administration in these trials was vaginal micronized progesterone, which achieves high local endometrial concentrations (the first-uterine-pass effect) with relatively lower systemic levels compared to intramuscular progesterone.\n\nOther approaches that have been studied but lack sufficient evidence to recommend include: preimplantation genetic testing for aneuploidy (PGT-A) in the RPL population (time to pregnancy is shorter with expectant management at 3.0 vs. 6.5 months, and PGT-A is not cost-effective for RPL), lymphocyte immunotherapy (discussed in the immunotherapy summary), IVIG, and various empiric anticoagulants without documented APS.\n\nHyperprolactinemia, when identified on screening, represents a specific treatable hormonal cause within the RPL population. Bromocriptine treatment achieves an 85.7% live birth rate (N=64) compared to 52.4% untreated. This is technically not unexplained RPL (the cause has been identified), but the prolactin abnormality is detected through the standard RPL workup and the treatment response is excellent."
+      },
+      {
+        "title": "ESHRE Perspective: Progesterone for Unexplained RPL -- ESHRE Endorses, ASRM More Cautious",
+        "content": "The most clinically consequential ESHRE-ASRM divergence in RPL concerns vaginal progesterone for unexplained recurrent loss. The 2023 ESHRE RPL update (GL-004) explicitly recommends vaginal micronized progesterone 400 mg BID from positive pregnancy test until 16 weeks for women with unexplained RPL (Strong recommendation, Moderate quality), citing the PRISM trial subgroup data. ASRM has been more cautious, stating that empiric progesterone may benefit women with three or more consecutive losses but characterizing the evidence as insufficient for a firm recommendation.\n\nThis discrepancy is significant for board preparation: an examiner may ask about the ESHRE position versus the ASRM position, and the candidate should recognize that ESHRE issues a Strong recommendation while ASRM uses qualified language. The underlying evidence is identical (PRISM subgroup: 72% vs. 57% LBR for women with three or more losses), but the two societies interpret the same data differently in terms of recommendation strength.\n\nESHRE also provides a stronger endorsement of dedicated supportive care. The 2023 update recommends a dedicated early pregnancy assessment unit with supportive care (Strong, Very Low quality), codifying the TLC approach. ESHRE further specifies that LMWH for unexplained RPL is NOT recommended based on the ALIFE2, SPIN, and HABENOX trials (Strong, Moderate quality) -- a higher evidence grade against LMWH than most RPL interventions receive in favor.\n\nThe prognosis data from ESHRE are also testable: risk of recurrence after 2 losses is 26%, after 3 losses is 28%, and rises to 30-40% after 4 or more. Miscarriage risk by age: 12% at 20-29, 15% at 30-34, 25% at 35-39, 51% at 40-44, and 75-93% at 45 and above."
       }
     ],
     "knowCold": [
@@ -1099,7 +1151,11 @@
       "Empiric progesterone may benefit women with >=3 consecutive losses (not 2 losses)",
       "Bromocriptine for hyperprolactinemia: 85.7% LBR (N=64) vs. 52.4% untreated",
       "PGT-A is NOT cost-effective for RPL; expectant management reaches pregnancy faster (3.0 vs 6.5 months)",
-      "Psychological counseling should be offered to ALL RPL couples"
+      "Psychological counseling should be offered to ALL RPL couples",
+      "ESHRE recommends vaginal progesterone 400 mg BID for unexplained RPL (Strong, Moderate) -- ASRM is more cautious",
+      "ESHRE: LMWH for unexplained RPL NOT recommended (Strong, Moderate -- ALIFE2, SPIN, HABENOX trials)",
+      "ESHRE recurrence risk: 26% after 2 losses, 28% after 3, 30-40% after 4+",
+      "ESHRE miscarriage risk by age: 12% (20-29), 15% (30-34), 25% (35-39), 51% (40-44)"
     ],
     "boardTraps": [
       {
@@ -1121,6 +1177,14 @@
       {
         "trap": "Do NOT pursue aggressive ART (IVF/PGT-A) as first-line for unexplained RPL in young patients",
         "truth": "expectant management with supportive care achieves pregnancy faster and more cost-effectively"
+      },
+      {
+        "trap": "ESHRE gives a Strong recommendation for progesterone in unexplained RPL; ASRM uses qualified language ('may benefit')",
+        "truth": "the underlying evidence (PRISM subgroup) is the same -- the two societies grade the same data differently"
+      },
+      {
+        "trap": "Three major RCTs (ALIFE2, SPIN, HABENOX) all show LMWH does NOT improve outcomes in unexplained RPL",
+        "truth": "ESHRE grades this as Strong, Moderate quality -- the strongest negative evidence in the RPL field"
       }
     ],
     "relatedCards": [],
@@ -1129,7 +1193,8 @@
       "ASRM-PCD-069",
       "Stray-Pedersen & Stray-Pedersen. Am J Obstet Gynecol 1984 (TLC: 85% vs. 36%)",
       "Coomarasamy A et al. N Engl J Med 2015 (PROMISE trial)",
-      "Coomarasamy A et al. N Engl J Med 2020 (PRISM trial)"
+      "Coomarasamy A et al. N Engl J Med 2020 (PRISM trial)",
+      "ESHRE-GL-004"
     ]
   },
   {
@@ -1146,6 +1211,10 @@
       {
         "title": "Clinical Detail",
         "content": "Intralipid infusions (intravenous fat emulsions, typically 20% Intralipid) have been promoted as a less expensive alternative to IVIG with proposed NK cell suppression. One RCT of 296 patients showed improved live birth rates (37.5% vs. 22.4%, P=0.005), but a subsequent pilot study in women aged 40-42 was terminated early because there were NO live births in the treatment group compared to 30% in controls. The ASRM immunotherapy guideline grades intralipid evidence as Grade C (insufficient) and notes the conflicting results.\n\nPeripheral NK cell testing (typically CD56+CD16+ cytotoxic NK cells measured by flow cytometry) is one of the most commonly ordered but least evidence-based tests in RPL practice. ASRM specifically recommends against circulating CD16 NK cell testing. The problems are multiple: peripheral blood NK cell levels do not accurately reflect endometrial NK cell populations, there is no established reference range for what constitutes elevated peripheral NK cells in pregnancy, the relationship between peripheral NK cell levels and ART or pregnancy outcomes has not been consistently demonstrated, and even in mainstream immunology and rheumatology practice NK cell testing has limited clinical application. Treatment decisions based on peripheral NK cell results (typically prescribing IVIG or intralipids to suppress NK cell activity) are not evidence-based.\n\nPrednisone has already been addressed in the APS context but bears repeating: corticosteroids during the implantation window showed no effect in 14 RCTs encompassing 1,879 patients (Grade A evidence against). Corticosteroids during ovarian stimulation similarly showed no impact in a meta-analysis of 4 RCTs (416 couples). The only potential subgroups with benefit signals are hyperandrogenemic patients and thyroid antibody-positive patients, but these represent very specific populations with identified hormonal or autoimmune abnormalities rather than unexplained RPL.\n\nThe broader principle is that the enthusiasm for immunotherapy in RPL outpaces the evidence. The immune system is involved in pregnancy maintenance, but the tools available to clinically measure and modulate reproductive immunology are insufficiently precise to identify specific defects or target specific pathways. ASRM states that routine immunological testing in the general ART population cannot be recommended until clear and consistent relationships between immunophenotypes and outcomes are demonstrated."
+      },
+      {
+        "title": "ESHRE Perspective: Immunotherapy Position and Expanded NOT-Recommended List",
+        "content": "ESHRE's position on immunotherapy for RPL is aligned with ASRM but provides additional granularity. The 2023 ESHRE RPL update (GL-004) and the 2018 original (GL-005) both issue Strong recommendations AGAINST IVIG (Strong, Very Low quality), intralipid infusions (Conditional, Very Low quality), prednisolone (Conditional, Low quality), and lymphocyte immunization (Strong, Low quality -- with explicit safety concern for serious adverse effects). NK cell testing is NOT recommended with Strong certainty.\n\nESHRE goes further than ASRM in several areas. The 2018 guideline specifically addresses additional agents not discussed in depth by ASRM: G-CSF (insufficient evidence, Conditional, Low), endometrial scratching (NOT recommended, GPP), and TNF-alpha inhibitors (NOT recommended). ESHRE also explicitly recommends against HLA testing, cytokine profiling, and cytokine polymorphism testing, which are sometimes offered in commercial immune-reproductive panels.\n\nThe 2023 ESHRE update strengthened the position against inherited thrombophilia testing in RPL to a Strong recommendation (previously Conditional in 2018). This evolution from Conditional to Strong reflects accumulating trial evidence against LMWH benefit in non-APS RPL (ALIFE2, SPIN, HABENOX). ESHRE recommends inherited thrombophilia testing ONLY when there is a personal or family history of thromboembolic events, not as part of the RPL workup. This is more restrictive than ASRM, which permits testing when there is a first-degree relative with a diagnosed thrombophilia."
       }
     ],
     "knowCold": [
@@ -1157,7 +1226,10 @@
       "Prednisone for implantation: 14 RCTs (1,879 patients) show NO effect (Grade A against)",
       "No immunotherapy has Grade A evidence FOR use in IVF or RPL",
       "Routine immunological testing in ART population CANNOT be recommended",
-      "Aspirin + heparin for APS is the ONLY proven immune-modulating treatment for RPL"
+      "Aspirin + heparin for APS is the ONLY proven immune-modulating treatment for RPL",
+      "ESHRE recommends AGAINST: IVIG, intralipid, prednisolone, lymphocyte immunization, NK cell testing, G-CSF, endometrial scratching, TNF-alpha inhibitors",
+      "ESHRE 2023 upgrade: inherited thrombophilia testing from Conditional to Strong against (reflecting ALIFE2/SPIN/HABENOX)",
+      "ESHRE goes beyond ASRM in prohibiting HLA testing, cytokine profiling, and cytokine polymorphism testing for RPL"
     ],
     "boardTraps": [
       {
@@ -1179,6 +1251,10 @@
       {
         "trap": "The 80% and 96% LBR figures cited in one IVIG retrospective study are considered unreliable",
         "truth": "do not be misled by these dramatic numbers in answer choices; the controlled trials show no benefit"
+      },
+      {
+        "trap": "ESHRE issues a Strong recommendation AGAINST inherited thrombophilia testing for RPL -- more restrictive than ASRM",
+        "truth": "ASRM permits testing with first-degree FHx of thrombophilia; ESHRE requires personal/family thromboembolic EVENT history"
       }
     ],
     "relatedCards": [],
@@ -1186,7 +1262,9 @@
     "citations": [
       "ASRM-PCD-069",
       "ASRM-PCD-058",
-      "Christiansen et al. (multiple publications: IVIG ineffective for RPL)"
+      "Christiansen et al. (multiple publications: IVIG ineffective for RPL)",
+      "ESHRE-GL-004",
+      "ESHRE-GL-005"
     ]
   },
   {
@@ -1203,6 +1281,10 @@
       {
         "title": "Clinical Detail",
         "content": "Antiphospholipid syndrome, by contrast, is an acquired thrombophilia where screening IS recommended and treatment IS effective. The three-test panel (lupus anticoagulant, anticardiolipin IgG/IgM, anti-beta2-glycoprotein I) should be ordered in all RPL patients. The distinction between acquired APS and inherited thrombophilias on the board examination is critical: the question will often present an RPL patient and ask which thrombophilia workup is appropriate. The correct answer includes the APS panel but NOT the inherited thrombophilia panel.\n\nMTHFR mutations deserve specific mention because they remain among the most commonly ordered but least clinically useful tests in RPL practice. The C677T and A1298C variants were once thought to cause hyperhomocysteinemia leading to thrombosis and pregnancy loss. However, MTHFR testing is NOT recommended in the RPL workup for several reasons: the association between MTHFR variants and pregnancy loss is not confirmed in prospective studies, homocysteine levels can be managed with folate supplementation (which is already standard in pregnancy), and the presence of an MTHFR variant does not change management beyond standard folate supplementation. Multiple professional societies including ACOG and ASRM do not recommend MTHFR testing.\n\nEmpiric anticoagulation (low-dose aspirin, low-molecular-weight heparin, or both) for RPL without documented APS is not supported by evidence. Several randomized trials have evaluated LMWH with or without aspirin in non-APS RPL populations and have not demonstrated improvement in live birth rates. The ASRM guideline does not recommend empiric anticoagulation for unexplained RPL.\n\nThe practical take-home for clinical practice and board examinations is a simple algorithm: for RPL, test for antiphospholipid syndrome (acquired thrombophilia) with the three-test aPL panel. If positive on two occasions 12 weeks apart, treat with aspirin plus heparin. Do NOT test for inherited thrombophilias (Factor V Leiden, prothrombin mutation, protein C, protein S, antithrombin, MTHFR) unless there is a personal VTE history or first-degree relative with diagnosed thrombophilia. Do NOT prescribe empiric anticoagulation for RPL without documented APS."
+      },
+      {
+        "title": "ESHRE Perspective: Thrombophilia Testing -- A Narrower Gate Than ASRM",
+        "content": "The ESHRE position on thrombophilia testing in RPL has evolved significantly between the 2018 original guideline and the 2023 update. The 2018 ESHRE guideline rated inherited thrombophilia screening as Conditional against (not recommended unless additional risk factors or research context). The 2023 update strengthened this to a Strong recommendation against routine testing, reflecting the negative results of multiple intervening RCTs.\n\nThe key difference between ESHRE and ASRM is the threshold for justified testing. ASRM permits inherited thrombophilia screening for RPL patients with (1) a personal history of VTE or (2) a first-degree relative with a diagnosed thrombophilia. ESHRE is more restrictive: testing is justified ONLY when there is a personal or family history of thromboembolic EVENTS -- the presence of a diagnosed thrombophilia in a relative without clinical events is not sufficient under ESHRE criteria.\n\nBoth societies agree on the APS testing mandate. ESHRE recommends APS screening (lupus anticoagulant + anticardiolipin IgG/IgM) after two losses (Strong, Low quality), with anti-beta2-glycoprotein I as an additional consideration (GPP). The treatment for APS-positive RPL under ESHRE is aspirin 75-100 mg/day plus prophylactic heparin starting before conception for women with three or more losses (Conditional, Very Low quality). Notably, for two losses with APS, ESHRE recommends treatment only in a research context (GPP), whereas ASRM does not make this distinction.\n\nThe ESHRE 2023 update provides the most definitive evidence summary against LMWH in non-APS RPL: the ALIFE2 trial (n=326, LMWH vs no LMWH, no difference in LBR), the SPIN trial (LMWH no benefit in inherited thrombophilia carriers with RPL), and the HABENOX trial (enoxaparin no benefit). All three are negative, and the meta-analytic evidence is consistent. ESHRE rates this as Strong, Moderate quality -- making it one of the highest-graded negative recommendations in the RPL field."
       }
     ],
     "knowCold": [
@@ -1213,7 +1295,11 @@
       "Inherited thrombophilia testing ONLY justified for: (1) personal VTE history, (2) first-degree relative with thrombophilia",
       "MTHFR testing is NOT recommended -- does not change management beyond standard folate supplementation",
       "Empiric anticoagulation (LMWH/aspirin) for non-APS RPL is NOT supported by evidence",
-      "Treatment with aspirin + heparin is ONLY for confirmed APS (positive on 2 occasions 12 weeks apart)"
+      "Treatment with aspirin + heparin is ONLY for confirmed APS (positive on 2 occasions 12 weeks apart)",
+      "ESHRE 2023: inherited thrombophilia testing upgraded from Conditional to Strong AGAINST for RPL",
+      "ESHRE threshold for testing: personal/family thromboembolic EVENT history (not just diagnosed thrombophilia in relative)",
+      "ESHRE APS treatment for 2 losses: ONLY in research context (GPP); 3+ losses: aspirin + heparin (Conditional)",
+      "ALIFE2, SPIN, HABENOX: three negative RCTs for LMWH in non-APS RPL (ESHRE Strong, Moderate quality)"
     ],
     "boardTraps": [
       {
@@ -1235,12 +1321,22 @@
       {
         "trap": "Empiric LMWH for unexplained RPL has been studied in RCTs and does NOT improve live birth rates",
         "truth": "do not prescribe anticoagulation without documented APS"
+      },
+      {
+        "trap": "ESHRE is more restrictive than ASRM on inherited thrombophilia testing: requires thromboembolic EVENTS, not just a family diagnosis",
+        "truth": "knowing this ESHRE-ASRM divergence is board-relevant for vignettes about testing decisions"
+      },
+      {
+        "trap": "ESHRE limits aspirin + heparin for APS-positive RPL with only 2 losses to RESEARCH context",
+        "truth": "ASRM does not make this research-only distinction; both treat after 3+ losses"
       }
     ],
     "relatedCards": [],
     "relatedNumbers": [],
     "citations": [
-      "ASRM-PCD-069"
+      "ASRM-PCD-069",
+      "ESHRE-GL-004",
+      "ESHRE-GL-005"
     ]
   },
   {
@@ -1450,6 +1546,10 @@
       {
         "title": "PRISM Trial and Meta-Analytic Evidence",
         "content": "The PRISM trial (Progesterone in Spontaneous Miscarriage, Coomarasamy et al., NEJM 2019) was larger (4,153 women) but addressed a different population: women presenting with early pregnancy bleeding, regardless of prior miscarriage history. The primary outcome was live birth after 24 weeks. Overall result: no significant benefit (75.4% progesterone vs. 72.5% placebo, RR 1.03, 95% CI 1.00-1.07). However, prespecified subgroup analysis revealed a critical finding: among women with one or more prior miscarriages, progesterone showed progressively increasing benefit. Women with three or more prior miscarriages showed a live birth rate of 72% with progesterone versus 57% with placebo (RR 1.28, 95% CI 1.08-1.51), representing a 15 percentage point absolute benefit and a number needed to treat of approximately 7.\n\nAn individual patient data (IPD) meta-analysis combining PROMISE and PRISM data (Coomarasamy et al., Cochrane 2020) confirmed the subgroup finding: first-trimester progesterone supplementation increases live birth rates in women with early pregnancy bleeding AND a history of three or more prior miscarriages. The effect is absent in women with fewer prior losses and in women without current bleeding. This creates a two-criteria framework: the benefit requires both a history of recurrent loss (>=3) AND presentation with early pregnancy bleeding.\n\nThe clinical algorithm that emerges is specific. For RPL patients with three or more prior losses who present with vaginal bleeding in a new pregnancy, start vaginal micronized progesterone 400 mg twice daily immediately and continue through 16 weeks. For RPL patients with exactly two prior losses, the evidence does not support routine progesterone. For women with a single prior loss who present with bleeding, PRISM showed no benefit. The route of administration matters: the trials used vaginal micronized progesterone, not oral or intramuscular formulations, and results should not be extrapolated across routes.\n\n| Trial | Population | N | Intervention | LBR Progesterone | LBR Placebo | Result |\n|---|---|---|---|---|---|---|\n| PROMISE (2015) | Unexplained RPL (>=3 losses) | 836 | Vaginal micronized P4 400 mg BID | 65.8% | 63.3% | No difference (RR 1.04) |\n| PRISM (2019) | Early pregnancy bleeding (any history) | 4,153 | Vaginal micronized P4 400 mg BID | 75.4% | 72.5% | No overall difference |\n| PRISM subgroup (>=3 losses) | Bleeding + >=3 prior losses | Subgroup | Same | 72% | 57% | Significant benefit (RR 1.28) |\n| IPD meta-analysis (2020) | Combined PROMISE + PRISM | IPD | Same | -- | -- | Benefit confirmed for >=3 losses + bleeding |"
+      },
+      {
+        "title": "ESHRE Perspective: Progesterone Recommendation -- ESHRE Strong vs. ASRM Qualified",
+        "content": "The ESHRE 2023 RPL update (GL-004) issues its progesterone recommendation with a clarity that exceeds any other RPL intervention: vaginal micronized progesterone 400 mg BID from positive pregnancy test until 16 weeks is recommended for women with unexplained RPL (Strong recommendation, Moderate quality). This is grounded entirely in the PRISM trial subgroup analysis showing LBR 72% vs. 57% for women with three or more prior losses (adjusted RR 1.28, 95% CI 1.08-1.51).\n\nThe ASRM position is more qualified: the 2012 ASRM Committee Opinion states that empiric progestin supplementation 'may benefit' women with three or more consecutive losses but does not issue a Strong recommendation. The 2024 ASRM subclinical hypothyroidism guideline (PCD-014) did not update this progesterone guidance.\n\nThe evolution from 2018 to 2023 in ESHRE demonstrates how evidence accumulation changed the recommendation. The 2018 ESHRE guideline (GL-005) stated that progesterone had insufficient evidence to recommend (Conditional, Moderate quality) and that it was NOT shown to improve LBR in unexplained RPL. The PRISM trial (published 2019) and the subsequent Cochrane IPD meta-analysis (2020) transformed this to a Strong recommendation in 2023. This evidence trajectory is itself board-relevant: the same society reversed its recommendation within 5 years based on a single large RCT subgroup analysis.\n\nThe 2018 ESHRE guideline also preceded the PROMISE trial result being integrated, and the 2023 update explicitly incorporates both PROMISE (negative overall) and PRISM (positive subgroup). The current ESHRE framework requires both recurrent loss history (three or more) AND early pregnancy bleeding for the progesterone benefit to apply, consistent with the IPD meta-analysis finding."
       }
     ],
     "knowCold": [
@@ -1462,7 +1562,10 @@
       "No benefit for sporadic miscarriage or women with exactly 1-2 prior losses (PRISM)",
       "Continue progesterone through 16 weeks of gestation in RPL patients who qualify",
       "Endometrial biopsy dating is NOT reliable for diagnosing luteal phase deficiency (ASRM 2012)",
-      "ASRM states empiric progesterone may benefit women with >=3 consecutive prior losses (2012)"
+      "ASRM states empiric progesterone may benefit women with >=3 consecutive prior losses (2012)",
+      "ESHRE 2023: progesterone for unexplained RPL = Strong, Moderate quality -- the strongest positive intervention recommendation in RPL",
+      "ESHRE reversed progesterone recommendation: 2018 'insufficient evidence' to 2023 'Strong recommend' based on PRISM subgroup",
+      "ESHRE requires 3+ prior losses AND early pregnancy bleeding for progesterone benefit (IPD meta-analysis framework)"
     ],
     "boardTraps": [
       {
@@ -1488,13 +1591,19 @@
       {
         "trap": "Diagnosing luteal phase deficiency by endometrial biopsy to justify progesterone in RPL",
         "truth": "ASRM explicitly states endometrial biopsy is NOT recommended; luteal phase deficiency cannot be reliably diagnosed by histology"
+      },
+      {
+        "trap": "ESHRE reversed its progesterone recommendation between 2018 and 2023 based on a SINGLE large RCT subgroup analysis (PRISM)",
+        "truth": "this evidence evolution is itself testable -- know that the 2018 guideline said insufficient evidence"
       }
     ],
     "relatedCards": [],
     "relatedNumbers": [],
     "citations": [
       "ASRM-PCD-069",
-      "ASRM-PCD-035"
+      "ASRM-PCD-035",
+      "ESHRE-GL-004",
+      "ESHRE-GL-005"
     ]
   },
   {

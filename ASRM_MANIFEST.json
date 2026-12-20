@@ -1,7 +1,7 @@
 [
   {
     "id": "_NOTE",
-    "title": "ID NAMESPACE WARNING: This manifest uses PubMed publication-order IDs. The live app uses _citations.json which uses ASRM website positional-order IDs (aligned with _catalog_ethics.json). Four EC IDs map to DIFFERENT documents across the two files.",
+    "title": "ID NAMESPACE WARNING: This manifest uses PubMed publication-order IDs. The live app uses _citations.json which uses ASRM website positional-order IDs (aligned with _catalog_ethics.json). At least 18 EC-* IDs map to DIFFERENT documents across the two files (EC-003 through EC-036 range). Do NOT use this manifest as a citation authority — use _citations.json.",
     "collisions": {
       "EC-012": { "manifest": "Financial risk-sharing or refund programs", "citations_json": "Telemedical delivery of fertility care" },
       "EC-031": { "manifest": "Access to fertility services by transgender/nonbinary persons", "citations_json": "Fertility treatment when prognosis is very poor or futile" },

@@ -17,6 +17,10 @@
       {
         "title": "Evidence & Landmark Trials",
         "content": "STAR Trial (Munne et al., 2019): This multicenter RCT enrolled 661 women aged 25-40. The intention-to-treat analysis showed no difference: 41.8% ongoing pregnancy rate for PGT-A versus 43.5% for conventional IVF. Per-transfer rates were 50% versus 46%, also not significant. Post hoc analysis identified a benefit in the 35-40 subgroup (51% versus 37% per transfer), but this was not a prespecified endpoint. The trial excluded 25 patients with mosaic embryos and found that 31% of abnormal results were mosaic. Aneuploidy rates were 52% in women under 35 and 64.5% in the 35-40 group.\n\nChina RCT (Yan et al., 2021, PMID 35480164): This large multicenter trial enrolled 1,212 women aged 20-37 and demonstrated that conventional IVF was noninferior to PGT-A, with cumulative live birth rates of 81.8% versus 77.2%. Embryo composition was 69.8% euploid, 17.2% aneuploid, 11.7% mosaic, and 1.4% no result. Clinical pregnancy loss was lower with PGT-A (8.7% versus 12.6%), but this did not translate into a live birth advantage.\n\nMastenbroek et al. (2007): This landmark Dutch RCT demonstrated that FISH-based PGS actually reduced live birth rates, prompting the field to abandon cleavage-stage FISH and move to comprehensive chromosome testing platforms."
+      },
+      {
+        "title": "ESHRE Perspective: PGT-A Lab Standards and Accreditation Framework",
+        "content": "The ESHRE PGT Consortium organizational guidelines (GL-013, 2020) establish a fundamentally different accreditation framework from the US model, and this divergence is board-relevant. ESHRE recommends that PGT laboratories strive for ISO 15189 accreditation for laboratory operations and ISO 9001 for clinical units, with participation in External Quality Assessment (EQA) schemes such as GenQA. The US framework relies on CAP accreditation and CLIA certification. These are not interchangeable systems: ISO 15189 encompasses the entire quality management system including preanalytical, analytical, and postanalytical phases, whereas CLIA primarily addresses analytical proficiency.\n\nESHRE mandates that PGT centres should have overall misdiagnosis rates tracked at 1-3%, with confirmatory prenatal testing offered to ALL women who become pregnant following PGT. The recommendation for prenatal diagnosis after PGT pregnancies is non-negotiable in the ESHRE framework and applies regardless of whether the result was euploid, mosaic, or affected. This is more prescriptive than the ASRM position, which recommends prenatal testing but does not frame it as an absolute requirement.\n\nThe ESHRE PGT Consortium also specifies labelling and witnessing requirements at 7 critical steps in the biopsy-to-transfer workflow: (1) immediately after biopsy, (2) during tubing/spreading, (3) placing embryo into cryopreservation device, (4) placing embryo into culture dish after cryo, (5) when diagnostic results are issued, (6) during thawing/warming, and (7) at embryo selection for transfer. Each step requires two unique patient identifiers plus the embryo/cell number.\n\nFor PGT-A specifically, ESHRE explicitly states that FISH is NOT recommended (Strong recommendation), endorsing only aCGH and NGS as acceptable platforms for comprehensive 24-chromosome analysis. ASRM similarly considers FISH historical only, but the explicit Strong recommendation against FISH is an ESHRE formalization."
       }
     ],
     "knowCold": [
@@ -29,7 +33,12 @@
       "eSET euploid LBR 56% vs. DET euploid 57%; multiple rate 0% vs. 65%.",
       "NGS error rate: 0-2.43%; inconclusive results: 0.86-3.8% of biopsies.",
       "Advanced paternal age: no association with embryo aneuploidy (segmental only at age >=50).",
-      "SART implantation rates: <35yr 62.7% with PGT-A vs. 54% without; 43+ 53.7% vs. 7.4%."
+      "SART implantation rates: <35yr 62.7% with PGT-A vs. 54% without; 43+ 53.7% vs. 7.4%.",
+      "ESHRE accreditation: ISO 15189 (lab) + ISO 9001 (clinical) + GenQA EQA; US uses CAP/CLIA",
+      "ESHRE misdiagnosis rate target: 1-3% for PGT centres",
+      "ESHRE: prenatal diagnosis offered to ALL PGT pregnancies (non-negotiable)",
+      "ESHRE 7-step witnessing protocol: biopsy through transfer selection",
+      "ESHRE explicitly recommends AGAINST FISH for PGT-A (Strong recommendation)"
     ],
     "boardTraps": [
       {
@@ -55,6 +64,14 @@
       {
         "trap": "Double vitrification with double biopsy trends toward reduced implantation (31-50% vs. 54%). An embryo warmed for second biopsy after 'no result' has poor performance; none implanted in one study.",
         "truth": ""
+      },
+      {
+        "trap": "ISO 15189 and CLIA are NOT interchangeable accreditation systems",
+        "truth": "ISO 15189 covers the full quality management system; CLIA primarily addresses analytical proficiency -- know the distinction for US vs European practice"
+      },
+      {
+        "trap": "ESHRE mandates prenatal diagnosis for ALL PGT pregnancies, including euploid results",
+        "truth": "the misdiagnosis rate of 1-3% justifies confirmatory testing even after a normal PGT result"
       }
     ],
     "relatedCards": [],
@@ -62,7 +79,9 @@
     "citations": [
       "ASRM-PCD-008",
       "ASRM-PCD-019",
-      "ASRM-EC-003"
+      "ASRM-EC-003",
+      "ESHRE-GL-013",
+      "ESHRE-GL-016"
     ]
   },
   {
@@ -149,6 +168,10 @@
       {
         "title": "Evidence & Landmark Trials",
         "content": "Greco et al. (2015, PMID 26260813): First major series documenting healthy babies born after transfer of mosaic aneuploid blastocysts, establishing the clinical viability of mosaic embryo transfer.\n\nMunne et al. (2017, PMID 28390690): Detailed investigation establishing mosaicism categories and standardized outcome reporting frameworks that are now used across laboratories.\n\nLargest MET retrospective (2021, n=1,000): After controlling for morphology, mosaic embryo transfers showed lower implantation and greater than 2-fold SAB rate versus euploid transfers.\n\n2021 systematic review (25 studies, n=2,759 transferred): Fetal aneuploidy related to mosaic PGT-A result occurred in less than 1% of cases. Only three published cases of fetal aneuploidy after MET documented.\n\nLargest MET UPD dataset (n=38 infants): All confirmed biparental inheritance, no UPD detected."
+      },
+      {
+        "title": "ESHRE Perspective: 50% Mosaicism Threshold and Transfer Policy",
+        "content": "The ESHRE mosaicism management guideline (GL-017, 2022) provides the most comprehensive international framework for managing mosaic PGT-A results, based on a survey of 239 ART/PGT centres and a review of 232 papers. The central recommendation is a 50% threshold to discriminate between low-range and high-range mosaicism, based on meta-analysis evidence (Mourad et al. 2021).\n\nESHRE classification defines four categories: euploid (<=20% abnormal cells, considered technical noise), low-range mosaic (20-50% abnormal cells), high-range mosaic (>50% abnormal cells), and aneuploid (>=80% abnormal cells). The clinical implications are specific: it is NOT acceptable to discard low-range mosaic embryos, and a new stimulation cycle is NOT recommended when low-range mosaic embryos are available for transfer. Rebiopsy of mosaic embryos is NOT recommended -- concordance on rebiopsy is only 42.6% (Marin et al. 2021), making the second biopsy diagnostically uninformative while potentially harming the embryo.\n\nThe largest mosaic embryo transfer dataset (Viotti et al. 2021, n=1,000) shows 37.0% ongoing pregnancy/LBR for mosaic embryos vs. 52.3% for euploid, with a 20.4% miscarriage rate for mosaic vs. 8.6% for euploid. A prospective non-selection trial (Capalbo et al. 2021) found that low-range mosaicism (20-50%) did NOT impact LBR and that 0/148 low-grade mosaic results were confirmed in the ICM -- the positive predictive value for true mosaicism in the fetus/newborn is very low.\n\nESHRE's reporting terminology differs from common US practice: ESHRE recommends 'putative mosaic,' 'indicating mosaicism,' or 'suggestive of mosaicism' rather than definitive terms. Exact percentages (e.g., 60%, 65%) should be AVOIDED in PGT reports -- report only as low-range or high-range. This reflects the analytical uncertainty inherent in intermediate copy number values from trophectoderm biopsy.\n\nFor high-range mosaic embryos (>50%), ESHRE explicitly states that specific transfer recommendations could NOT be formulated due to insufficient data, and thorough genetic counselling is a mandatory prerequisite before any transfer. The survey revealed that only 66.9% of centres performing PGT-A had validated their technology, and only 61.8% of those had validated specifically for mosaicism calling -- meaning approximately 41% of PGT-A-performing centres worldwide have not validated mosaicism detection.\n\n| ESHRE vs ASRM Mosaicism | ESHRE (GL-017, 2022) | ASRM (2020 Committee Opinion) |\n|---|---|---|\n| Low/high threshold | 50% | Similar (20-80% range discussed) |\n| Discard low-range | NOT acceptable | Should not be discarded without counselling |\n| Rebiopsy | NOT recommended | Limited utility |\n| New stim cycle | NOT recommended when low-range mosaics available | Not specifically addressed |\n| Report terminology | 'Putative mosaic' -- no exact percentages | 'Mosaic' or 'intermediate copy number' |\n| Prenatal testing | All PGT pregnancies; low-range NOT indication for invasive testing | Recommended; genetic counselling advised |"
       }
     ],
     "knowCold": [
@@ -161,7 +184,13 @@
       "Largest MET UPD dataset: 38 infants all confirmed biparental inheritance; no UPD.",
       "Segmental mosaicism: more likely false-positive; higher pregnancy rates than whole chromosome.",
       ">=3 mosaic chromosomes: reduces pregnancy potential.",
-      "Clinics MUST have written policy on mosaic result management."
+      "Clinics MUST have written policy on mosaic result management.",
+      "ESHRE 50% threshold: low-range (20-50%) vs. high-range (>50%) mosaicism",
+      "ESHRE: NOT acceptable to discard low-range mosaic embryos; NOT recommended to start new stim cycle",
+      "Rebiopsy concordance only 42.6% for mosaic embryos (Marin et al. 2021) -- ESHRE says NOT recommended",
+      "0/148 low-grade mosaic results confirmed in ICM (Capalbo et al. 2021 non-selection trial)",
+      "Only 66.9% of PGT-A centres have validated their technology; 41% have NOT validated mosaicism calling",
+      "ESHRE reporting: 'putative mosaic' -- avoid exact percentages in reports"
     ],
     "boardTraps": [
       {
@@ -187,6 +216,14 @@
       {
         "trap": "Confined placental mosaicism after MET: case-control study (n=162 each) showed no differences in birth weight or gestational length. Increased growth restriction surveillance may NOT be warranted.",
         "truth": ""
+      },
+      {
+        "trap": "ESHRE states that low-range TE mosaicism is NOT an indication for invasive prenatal diagnosis",
+        "truth": "genetic counselling is offered but amniocentesis is not mandated for low-range results"
+      },
+      {
+        "trap": "High-range mosaicism (>50%) may represent uniform aneuploidy with technical variation rather than true biological mosaicism",
+        "truth": "ESHRE could NOT formulate specific transfer recommendations for this category due to insufficient data"
       }
     ],
     "relatedCards": [],
@@ -194,7 +231,8 @@
     "citations": [
       "ASRM-PCD-019",
       "ASRM-PCD-008",
-      "ASRM-EC-005"
+      "ASRM-EC-005",
+      "ESHRE-GL-017"
     ]
   },
   {
@@ -277,6 +315,10 @@
       {
         "title": "Evidence & Landmark Trials",
         "content": "ACMG Standards for Variant Interpretation (Richards et al., 2015, PMID 25741868): Established the five-tier variant classification system (pathogenic, likely pathogenic, VUS, likely benign, benign) used across all genetic testing including PGT-M result interpretation.\n\nACMG 2013/2016 Secondary Findings Recommendations: Evolved from recommending reporting of secondary findings regardless of patient preference (2013) to permitting opt-out at sample collection (2016), directly informing PGT sex disclosure and incidental finding policies.\n\nASRM Ethics Committee Opinion on PGT-M for Adult-Onset Conditions (2024, ASRM-EC-007): Affirmed nondirective counseling as critical for supporting patient autonomy in PGT-M decisions. Distinguished PGT-M from PGT-P (investigational only).\n\nASRM Ethics Committee Opinion on Disclosure of Sex (2018, ASRM-EC-033): Established the framework for managing sex information revealed during PGT, including patient rights to know and not to know."
+      },
+      {
+        "title": "ESHRE Perspective: PGT Counseling Framework and Exclusion Testing",
+        "content": "The ESHRE PGT organizational guideline (GL-013, 2020) establishes a comprehensive counseling framework that extends beyond the ASRM recommendations. ESHRE specifies that counseling must be non-directive, offered both before AND after each IVF/PGT cycle, and delivered jointly by a reproductive medicine specialist and a qualified clinical geneticist or genetic counselor. Key counseling points mandated by ESHRE include: the 1-3% misdiagnosis rate, mosaicism as an inherent biological phenomenon, the possibility that no embryos may be suitable for transfer, options for undiagnosed/non-transferable embryos (donation to research or disposal), and the need for prenatal confirmation.\n\nESHRE's framework for late-onset conditions provides a more detailed algorithm than ASRM. For conditions like Huntington disease, ESHRE explicitly prefers exclusion testing over direct testing with non-disclosure. In exclusion testing, indirect haplotype analysis selects embryos carrying the unaffected grandparent's haplotype without revealing the at-risk parent's carrier status. This avoids the ethical complexity of direct nondisclosure, where the laboratory knows the patient's status but withholds it. ESHRE emphasizes that direct nondisclosure carries the risk of statistical inference: if any cycle details (oocyte count, embryo number, biopsy results) are disclosed, the patient may deduce their carrier status from the proportion of embryos available for transfer.\n\nFor HLA matching (savior siblings), ESHRE provides specific probability estimates: 25% chance of HLA match for HLA-only, 18.8% when excluding autosomal recessive disease, and 12.5% when excluding autosomal dominant disease. These probabilities must be communicated during counseling, along with the requirement that all other clinical options be exhausted before HLA typing is offered. Counseling must address the 'child wish' versus medical utility dimension -- whether the couple desires a child independently of the HLA matching purpose.\n\nESHRE also addresses carrier screening ethics through GL-029 (Ethics of Carrier Screening, 2021), which provides a framework for informed consent in expanded carrier screening programs. The guideline emphasizes that preconception carrier screening should be voluntary, that couples should understand residual risk, and that the scope of conditions tested should be determined by clinical utility rather than technological capability."
       }
     ],
     "knowCold": [
@@ -287,7 +329,11 @@
       "Post-MET counseling: multiple explanations for mosaic results, no evidence-based ranking method, <1% fetal aneuploidy rate.",
       "ACMG variant classification: pathogenic, likely pathogenic, VUS, likely benign, benign.",
       "ACMG secondary findings evolution: 2013 no opt-out, 2016 opt-out permitted at sample collection.",
-      "Written clinic policy required for: mosaic result management, abnormal embryo disposition, sex disclosure."
+      "Written clinic policy required for: mosaic result management, abnormal embryo disposition, sex disclosure.",
+      "ESHRE: PGT counseling must be non-directive, offered before AND after each cycle, by REI + geneticist jointly",
+      "ESHRE prefers exclusion testing over direct nondisclosure for late-onset conditions (e.g., Huntington)",
+      "HLA typing probabilities: 25% HLA-only, 18.8% excluding AR disease, 12.5% excluding AD disease (ESHRE GL-013)",
+      "ESHRE: all other clinical options must be exhausted before HLA typing is offered"
     ],
     "boardTraps": [
       {
@@ -309,6 +355,14 @@
       {
         "trap": "Genetic counseling referral is recommended, not optional, for mosaic embryo transfer decisions. A board question asking about appropriate management of a mosaic result should always include genetic counselor referral in the answer.",
         "truth": ""
+      },
+      {
+        "trap": "ESHRE prefers exclusion testing for Huntington disease over direct nondisclosure",
+        "truth": "direct nondisclosure carries risk of statistical inference from cycle outcome details"
+      },
+      {
+        "trap": "HLA typing + PGT-M for AR disease leaves only 18.8% of embryos potentially transferable (3/16)",
+        "truth": "counsel couples that multiple cycles will likely be needed"
       }
     ],
     "relatedCards": [],
@@ -317,7 +371,9 @@
       "ASRM-PCD-022",
       "ASRM-PCD-008",
       "ASRM-EC-003",
-      "ASRM-EC-005"
+      "ASRM-EC-005",
+      "ESHRE-GL-013",
+      "ESHRE-GL-029"
     ]
   },
   {
@@ -455,6 +511,10 @@
       {
         "title": "Testing Platforms and Technical Considerations",
         "content": "The testing platform comparison is a second layer of board-relevant knowledge. Four platforms have been used clinically:\n\n| Platform | Chromosomes | Mosaicism Detection | Key Advantage | Key Limitation |\n|---|---|---|---|---|\n| FISH | 5-10 | No | Historical only | Misses majority of karyotype |\n| aCGH | 24 | Limited | First 24-chr platform | Replaced by NGS |\n| NGS | 24 | Yes (with thresholds) | Current primary platform, high throughput, simultaneous PGT-M | Lab-dependent mosaic reporting |\n| SNP microarray | 24 | Yes | Detects triploidy/tetraploidy, parental origin | Lower throughput than NGS |\n\nNGS is the current primary platform for PGT-A with a positive predictive value reflected in error rates of 0-2.43% and inconclusive results in 0.86-3.8% of biopsies. NGS enables high-throughput analysis, detection of mosaicism and segmental anomalies, and can be performed simultaneously with PGT-M. SNP microarray offers the unique advantage of detecting triploidy and tetraploidy (which NGS may miss because it measures relative not absolute copy number) and can identify parental origin of aneuploidy (sperm versus egg), with a PPV of 96%.\n\nMultiple vitrification and biopsy cycles present specific technical concerns. Double vitrification with single biopsy yields comparable outcomes to standard single-vitrification protocols (approximately 44-46% implantation). However, double vitrification with double biopsy shows a trend toward reduced implantation (31-50% versus 54% for standard protocols). Embryos warmed for a second biopsy after a no-result finding perform poorly, with none implanting in one study, and second-thaw survival rates are reduced (87.5% versus 98.3% on first thaw).\n\nThe relationship between PGT-A and eSET is clinically definitive. Elective single euploid embryo transfer achieves 56% LBR, virtually identical to double euploid transfer at 57%, but with 0% multiple pregnancy rate versus 65% for DET of euploid embryos. This eliminates any remaining argument for transferring two euploid embryos.\n\nICICS is typically recommended for PGT-M to minimize contamination from cumulus cell DNA and extraneous sperm bound to the zona, which could interfere with single-gene analysis. For PGT-A alone, the need for ICSI is debated, but many programs use ICSI universally when PGT is planned."
+      },
+      {
+        "title": "ESHRE Perspective: Platform Comparison, Polar Body Biopsy, and Technical Standards",
+        "content": "The ESHRE PGT Consortium technical guidelines (GL-016, 2020) provide the most systematic comparison of PGT platforms, including specific technical standards that have no ASRM equivalent. Key technical thresholds include: DNA concentration after whole genome amplification should be at least 20-50 ng/microliter for both aCGH and NGS, the expected NGS read alignment rate is 70-80% (lower percentages indicate contamination or degraded DNA), and the lower detection limit for mosaicism is approximately 20-30% for both aCGH and NGS.\n\nESHRE explicitly addresses polar body biopsy, which occupies a unique legal niche in several European jurisdictions (Germany, Italy, Austria historically) where embryo biopsy is restricted or prohibited by law. Polar body biopsy analyzes maternal meiotic products rather than embryonic cells, sidestepping embryo protection legislation. PB biopsy can only detect maternal contributions to aneuploidy and cannot assess the paternal chromosome complement or post-zygotic mitotic errors. It provides an indirect inference about the oocyte's chromosomal status through analysis of the first and second polar bodies.\n\nA critical platform-specific limitation highlighted by ESHRE: neither aCGH nor standard NGS can reliably detect all variants of polyploidy. They can detect 69,XXY and 69,XXX triploidy but cannot detect haploidy. SNP array-based platforms offer the unique advantage of distinguishing balanced translocation carriers from normal diploid embryos -- an advantage that aCGH and NGS without genotyping cannot provide. ESHRE also flags that software for automatic calling of structural aberrations is not always available for NGS, requiring manual operator interpretation of segmental aneuploidies.\n\nUPD risk in translocation carriers involving chromosomes 6, 7, 11, 14, 15, and 20 is explicitly stated as NOT detectable by any PGT platform without genotyping (FISH, aCGH, NGS). This is particularly relevant for Robertsonian translocation carriers where UPD of the involved chromosomes can result in imprinting disorders.\n\nESHRE social sex selection policy also differs from the US: ESHRE explicitly states that selection of embryos based on sex for social reasons is 'not acceptable,' whereas the ASRM Ethics Committee characterizes it as 'not recommended' but acknowledges it occurs in practice."
       }
     ],
     "knowCold": [
@@ -467,7 +527,12 @@
       "SNP microarray: detects triploidy/tetraploidy and parental origin; PPV 96% (ASRM 2024)",
       "eSET euploid 56% vs. DET euploid 57% LBR; 0% vs. 65% multiple pregnancy rate (ASRM 2024)",
       "Double vitrification/double biopsy: trend toward reduced implantation (31-50% vs. 54%) (ASRM 2024)",
-      "Second-thaw survival: 87.5% vs. 98.3% first thaw (ASRM 2024)"
+      "Second-thaw survival: 87.5% vs. 98.3% first thaw (ASRM 2024)",
+      "ESHRE technical thresholds: post-WGA DNA >=20-50 ng/uL; NGS read alignment 70-80%; mosaicism detection limit 20-30%",
+      "Polar body biopsy: legal alternative in European jurisdictions where embryo biopsy is restricted (Germany, Austria, Italy historically)",
+      "PB biopsy detects ONLY maternal meiotic errors -- cannot assess paternal contribution or mitotic errors",
+      "UPD on chromosomes 6, 7, 11, 14, 15, 20 NOT detectable by FISH, aCGH, or NGS without genotyping (ESHRE GL-016)",
+      "ESHRE: social sex selection 'not acceptable'; ASRM: 'not recommended' but acknowledged"
     ],
     "boardTraps": [
       {
@@ -493,6 +558,14 @@
       {
         "trap": "Citing FISH-era data to support or refute modern PGT-A efficacy",
         "truth": "FISH tested only 5-10 chromosomes and is historical only; current evidence is based on 24-chromosome platforms (NGS, SNP microarray)"
+      },
+      {
+        "trap": "Polar body biopsy exists as a legal workaround for embryo protection laws in Germany/Austria/Italy",
+        "truth": "it can only detect maternal meiotic contributions -- NOT paternal errors or post-zygotic mitotic mosaicism"
+      },
+      {
+        "trap": "Neither aCGH nor NGS can detect haploidy or all polyploidy variants",
+        "truth": "SNP array can detect triploidy/tetraploidy and distinguish balanced from normal karyotype -- unique advantage"
       }
     ],
     "relatedCards": [
@@ -503,7 +576,9 @@
     "citations": [
       "ASRM-PCD-008",
       "ASRM-PCD-019",
-      "ASRM-PCD-022"
+      "ASRM-PCD-022",
+      "ESHRE-GL-016",
+      "ESHRE-GL-013"
     ]
   },
   {
@@ -582,6 +657,10 @@
       {
         "title": "Reproductive Management and PGT-SR",
         "content": "The reproductive management of translocation carriers is a direct board-testing topic because the ASRM data challenge the intuitive assumption that IVF with genetic testing should outperform natural conception.\n\nFor balanced translocation carriers with RPL, ASRM states that IVF/PGD (now PGT-SR) achieves 31-35% live birth rate per cycle compared to 55-74% cumulative live birth rate with natural conception and expectant management. This means that translocation carriers who conceive naturally and accept the risk of recurrent loss still have a higher cumulative probability of taking home a baby than those who pursue IVF with embryo selection. The reason is that most unbalanced conceptions from translocation carriers result in very early losses (often before clinical recognition) due to severe chromosomal imbalance incompatible with development, functioning as a natural filter that eventually allows a balanced or normal conception to succeed.\n\nPGT-SR (preimplantation genetic testing for structural rearrangements) uses NGS or SNP microarray to identify which embryos carry the balanced or normal karyotype versus unbalanced products. The technical challenge is that NGS cannot distinguish a balanced translocation carrier from a karyotypically normal embryo -- both appear to have the correct amount of DNA for each chromosome. Distinguishing these requires SNP-based linkage analysis or karyomapping.\n\nClinical decision-making for translocation carriers should be individualized:\n\n| Factor | Favors Expectant Management | Favors IVF/PGT-SR |\n|---|---|---|\n| Female age | <35 | >38 |\n| Number of prior losses | 2-3 | Multiple with no success |\n| Type of translocation | High natural selection (severe imbalance) | Low natural selection (viable unbalanced possible) |\n| Risk to offspring | Low liveborn risk | Risk of liveborn unbalanced (e.g., rob(14;21) female carrier) |\n| Psychological burden | Tolerable | Intolerable repeated losses |\n| Concurrent infertility | No | Yes |\n\nGenetic counseling for translocation carriers must address several points: the specific translocation and its theoretical versus empiric reproductive risks, the option of natural conception with prenatal diagnosis (CVS or amniocentesis), the option of IVF/PGT-SR with its associated costs and success rates, the option of donor gametes to eliminate the translocation risk entirely, and the inheritance pattern (50% of offspring will be balanced carriers like the parent). All male offspring of Y-autosome translocation carriers have additional concerns about spermatogenic impairment."
+      },
+      {
+        "title": "ESHRE Perspective: PGT-SR Technical Requirements and Validation",
+        "content": "The ESHRE PGT Consortium technical guideline for structural and numerical aberrations (GL-016, 2020) provides specific validation requirements for PGT-SR that have no ASRM equivalent. For FISH-based PGT-SR (still used in some centres for inherited structural rearrangements), ESHRE requires a combination of three informative probes for reciprocal translocations: two distal and one proximal, or two proximal and one distal to the breakpoints. For Robertsonian translocations, two probes are acceptable. For aCGH and NGS-based PGT-SR, three out of four segments for two-way reciprocal translocations is acceptable to reliably identify unbalanced segregation products.\n\nPre-examination validation requires a minimum of 3 positive samples for each rearrangement type, with accuracy assessment using both normal and abnormal samples. Mosaicism validation should include cell mixture models at ratios from 10% to 90% aneuploid cells, using 8-10 cell samples to mimic trophectoderm biopsy.\n\nA critical ESHRE-specific recommendation concerns UPD risk: carriers of chromosomal rearrangements involving chromosomes 6, 7, 11, 14, 15, and 20 have a theoretical UPD risk that is NOT detectable by any PGT platform without genotyping. SNP array-based PGT-SR offers the unique advantage of distinguishing balanced carriers from normal diploid embryos -- neither aCGH nor NGS without genotyping can make this distinction. For couples where distinguishing carrier status from normal karyotype is clinically important (e.g., for genetic counseling of offspring), SNP array may be the preferred platform."
       }
     ],
     "knowCold": [
@@ -594,7 +673,11 @@
       "Reciprocal translocations: alternate (2:2) segregation = balanced gametes; adjacent = unbalanced",
       "Robertsonian translocation carriers have 45 chromosomes with functionally complete genome",
       "Acrocentric chromosomes: 13, 14, 15, 21, 22 (participate in Robertsonian translocations)",
-      "50% of offspring of balanced translocation carriers will themselves be balanced carriers"
+      "50% of offspring of balanced translocation carriers will themselves be balanced carriers",
+      "ESHRE FISH PGT-SR: 3 probes for reciprocal translocations (2 distal + 1 proximal), 2 probes for Robertsonian",
+      "ESHRE aCGH/NGS PGT-SR: 3/4 segments acceptable for reciprocal translocations",
+      "SNP array: ONLY platform that distinguishes balanced carrier from normal diploid embryo",
+      "UPD risk chromosomes in translocation carriers: 6, 7, 11, 14, 15, 20 -- not detectable without genotyping"
     ],
     "boardTraps": [
       {
@@ -620,6 +703,10 @@
       {
         "trap": "Overlooking renal anomaly screening in a patient with vasal agenesis and a translocation workup",
         "truth": "Unilateral vasal agenesis is associated with ipsilateral renal anomalies in 26-75% of cases; renal ultrasound should be recommended"
+      },
+      {
+        "trap": "Standard aCGH and NGS CANNOT distinguish balanced carrier embryos from normal embryos in PGT-SR",
+        "truth": "SNP array is needed when this distinction is clinically important for offspring counseling"
       }
     ],
     "relatedCards": [],
@@ -627,7 +714,8 @@
     "citations": [
       "ASRM-PCD-022",
       "ASRM-PCD-008",
-      "ASRM-PC-082"
+      "ASRM-PC-082",
+      "ESHRE-GL-016"
     ]
   },
   {
@@ -896,6 +984,10 @@
       {
         "title": "Evidence & Landmark Trials",
         "content": "ASCO Fertility Preservation Guidelines (Lee et al., JCO 2006, PMID 16651642; Loren et al., JCO 2013, PMID 23715580): Established the standard of care for oncofertility counseling and preservation referral. The 2013 update recognized oocyte cryopreservation as established rather than experimental.\n\nASRM Ethics Committee Opinion on Fertility Preservation and Gonadotoxic Therapies (2026, ASRM-EC-002): Affirmed that offspring welfare concerns alone do not justify denying patients reproductive assistance. Established ethical framework for minors, disposition planning, and posthumous reproduction.\n\nWallace et al. (Hum Reprod, 2005, PMID 15695311): Established the LD50 for the human oocyte at less than 2 Gy and developed the ovarian failure prediction model based on radiation dose and age at treatment.\n\nCakmak et al. (Fertil Steril, 2013, PMID 23548938): Demonstrated that random-start stimulation yields comparable results to conventional cycle-day-2/3 start, enabling emergency fertility preservation without cycle delay."
+      },
+      {
+        "title": "ESHRE Perspective: Female Fertility Preservation Organization and GnRH Agonist Evidence",
+        "content": "The ESHRE female fertility preservation guideline (GL-006, 2020) provides the most detailed organizational framework for FP services, with 78 recommendations covering multidisciplinary team structure, referral pathways, and intervention selection. The guideline is particularly noteworthy because it contains the ONLY high-quality evidence recommendation in the entire document: GnRH agonist co-treatment during chemotherapy for premenopausal breast cancer (Strong, High quality), based on the POEMS, PROMISE-GIM6, and other RCTs.\n\nESHRE provides specific OTC candidacy criteria absent from ASRM guidance: OTC should probably NOT be offered to patients with AMH <0.5 ng/mL or AFC <5 (Weak, Very Low quality), and OTC efficacy is questionable above age 36 years. ASRM does not specify AMH or age cutoffs for OTC candidacy. ESHRE also specifies that slow-freezing is the standard technique for ovarian tissue, with vitrification of tissue recommended only within research protocols -- a more prescriptive position than ASRM.\n\nFor in vitro maturation (IVM), ESHRE classifies it as an innovative FP procedure requiring specific expertise, recommended only when oocyte cryopreservation is needed and stimulation is not feasible. Ex vivo IVM (maturation of oocytes extracted from retrieved ovarian tissue) remains experimental.\n\nESHRE explicitly addresses transgender men (assigned female at birth) as a fertility preservation population, with specific recommendations: GnRH antagonist protocols are feasible and produce comparable results to cisgender women after stopping testosterone (Weak, Very Low quality), and letrozole co-treatment can reduce estrogenic symptoms. OTC is not the primary FP method for transgender men but can be offered during gender reassignment surgery.\n\nPost-treatment pregnancy safety data from ESHRE are specific: pregnancy after breast cancer is safe regardless of ER status (Strong, Moderate quality), but higher risk of preterm birth and low birthweight requires close monitoring. Tamoxifen must be stopped at least 3 months before conception. The wait-after-chemo interval is at least 1 year (Strong, Very Low quality)."
       }
     ],
     "knowCold": [
@@ -908,7 +1000,12 @@
       "Multiple stimulation cycles should be considered to maximize future chances.",
       "Oocyte cryopreservation timeline: typically 2-3 weeks without negatively impacting cancer treatment.",
       "5-year survival rates exceed 90% for testicular cancer and hematologic malignancies in young patients.",
-      "Ovarian transposition: age >=30, 71.2% menopausal; age <30, 26% menopausal. Recommended distance 4 cm."
+      "Ovarian transposition: age >=30, 71.2% menopausal; age <30, 26% menopausal. Recommended distance 4 cm.",
+      "ESHRE GnRH agonist for breast cancer FP: ONLY High-quality evidence recommendation in the guideline (Strong, High)",
+      "ESHRE OTC candidacy: NOT offered if AMH <0.5 ng/mL or AFC <5; efficacy questionable above age 36",
+      "ESHRE: slow-freeze is standard for OTC; tissue vitrification only in research protocols",
+      "ESHRE: IVM is innovative (not established), requires specific expertise (GL-006)",
+      "ESHRE: transgender men -- GnRH antagonist protocols feasible after stopping testosterone"
     ],
     "boardTraps": [
       {
@@ -934,6 +1031,14 @@
       {
         "trap": "Ovarian transposition may preclude future transvaginal oocyte retrieval. A patient who had ovarian transposition and later needs IVF may require transabdominal retrieval approach.",
         "truth": ""
+      },
+      {
+        "trap": "ESHRE provides specific AMH/age cutoffs for OTC candidacy (AMH <0.5, age >36) that ASRM does not",
+        "truth": "know these thresholds for board stems asking about patient selection for OTC"
+      },
+      {
+        "trap": "GnRH agonist for ovarian protection is NOT a substitute for cryopreservation (ESHRE GPP)",
+        "truth": "even the highest-graded recommendation in the guideline comes with this caveat"
       }
     ],
     "relatedCards": [],
@@ -941,7 +1046,8 @@
     "citations": [
       "ASRM-PCD-001",
       "ASRM-EC-038",
-      "ASRM-PCD-052"
+      "ASRM-PCD-052",
+      "ESHRE-GL-006"
     ]
   },
   {
@@ -1213,6 +1319,10 @@
       {
         "title": "Evidence & Landmark Trials",
         "content": "Frederick et al. (JCO Oncol Pract, 2023): Documented that only 44% of female and 39% of male pediatric oncology patients received fertility preservation counseling.\n\nCase Report of 7-year-old mosaic Turner patient: Successfully cryopreserved 6 mature oocytes after low-dose COS with hCG trigger, establishing that ovarian stimulation is feasible in very young postpubertal patients.\n\nLive birth from tissue cryopreserved before menarche: Confirmed the clinical viability of prepubertal ovarian tissue cryopreservation and subsequent transplantation for fertility.\n\nAAP Guidance (Fallat and Hutter, Pediatrics, 2008): American Academy of Pediatrics guidance on preservation of fertility in pediatric cancer patients.\n\nASRM Ethics Committee Opinion on Fertility Preservation (2026, ASRM-EC-002): Established ethical framework for minors including open future principle, assent requirements, disposition planning, and experimental procedure safeguards."
+      },
+      {
+        "title": "ESHRE Perspective: Testicular Tissue Cryopreservation in Prepubertal Boys -- CED Thresholds",
+        "content": "The ESHRE guideline on testicular tissue cryopreservation in children (GL-033, 2025) provides the first evidence-based risk stratification for TTC eligibility using cyclophosphamide equivalent dose (CED) thresholds. This is the most detailed guidance available globally for pediatric male fertility preservation.\n\nThe CED framework is essential for board preparation:\n- CED <4 g/m2 without additional gonadotoxic treatment: low risk, TTC NOT recommended\n- CED 4-8 g/m2: intermediate risk, TTC can be considered\n- CED >8 g/m2: high risk, TTC should be considered\n- Myeloablative conditioning for HSCT: TTC should be considered\n- Direct testicular radiation >1 Gy: TTC should be considered\n- Scattered testicular radiation <1 Gy alone: TTC NOT recommended\n\nThe guideline reports that over 3,000 patients have undergone TTC worldwide (2024 survey), doubling in 5 years, but critically, ZERO live births have resulted from cryopreserved prepubertal testicular tissue in humans. Future applications include in vitro spermatogenesis (IVS), spermatogonial stem cell transplantation (SSCT), and testicular tissue grafting -- all experimental. A major safety concern for SSCT is the risk of reintroducing malignant cells, particularly for hematological malignancies.\n\nSurrogate markers for spermatogenic recovery are testable: FSH >10.4 IU/L predicts azoospermia with 82% sensitivity and 84% specificity (meta-analysis). Testicular volume >=17 mL (unilateral) or >=15 mL predicts non-azoospermia; <12 mL predicts azoospermia. Spermatogonia-per-tubule Z-score <-3 has AUC 0.93 for detecting alkylating agent exposure.\n\nPaternity rates after childhood cancer: 36% of males with previous cancer became fathers vs. 42% of age-matched controls. Reduced paternity is particularly associated with CED >5 g/m2 (HR 0.60), testicular radiation >=4 Gy (HR 0.47), and HSCT (HR 0.60). These ESHRE-sourced numbers complement the ASRM data on gonadotoxicity risk.\n\nPractical biopsy guidance: open surgical biopsy is recommended (not percutaneous or laparoscopic), preferably combined with another procedure under general anesthesia. Controlled slow freezing and uncontrolled slow freezing are both acceptable. DMSO is the standard cryoprotectant. Small tissue fragments (1-3 mm3) optimize cryoprotectant penetration."
       }
     ],
     "knowCold": [
@@ -1225,7 +1335,12 @@
       "Case: 7-year-old mosaic Turner cryopreserved 6 mature oocytes after low-dose COS + hCG trigger.",
       "Only 44% female and 39% male pediatric oncology patients received fertility preservation counseling.",
       "Disposition for deceased minors: gametes/tissue should be discarded or donated to research.",
-      "Live birth reported from ovarian tissue cryopreserved before menarche."
+      "Live birth reported from ovarian tissue cryopreserved before menarche.",
+      "ESHRE CED thresholds: <4 g/m2 low risk (no TTC), 4-8 intermediate (consider TTC), >8 high risk (should consider TTC)",
+      ">3,000 patients have undergone TTC worldwide; ZERO live births from prepubertal testicular tissue (ESHRE GL-033)",
+      "FSH >10.4 IU/L predicts azoospermia: 82% sensitivity, 84% specificity (ESHRE GL-033)",
+      "Paternity after childhood cancer: 36% vs. 42% controls; CED >5 g/m2 HR 0.60 (ESHRE GL-033)",
+      "SSCT safety concern: risk of reintroducing malignant cells for hematological malignancies"
     ],
     "boardTraps": [
       {
@@ -1247,6 +1362,14 @@
       {
         "trap": "If a minor who underwent fertility preservation does not survive to adulthood, gametes and tissue should be discarded or donated to research. Parental claims to use the minor's gametes for reproduction are ethically problematic.",
         "truth": ""
+      },
+      {
+        "trap": "TTC has been performed in >3,000 patients but produced ZERO live births",
+        "truth": "TTC remains experimental -- no clinical application has been proven; only offer within IRB protocols"
+      },
+      {
+        "trap": "ESHRE provides specific CED thresholds that ASRM does not: <4 g/m2 is low risk, >8 g/m2 is high risk",
+        "truth": "know these numbers for board stems about pediatric oncofertility counseling"
       }
     ],
     "relatedCards": [],
@@ -1254,7 +1377,8 @@
     "citations": [
       "ASRM-PCD-001",
       "ASRM-EC-038",
-      "ASRM-PCD-047"
+      "ASRM-PCD-047",
+      "ESHRE-GL-033"
     ]
   },
   {
@@ -1540,6 +1664,10 @@
       {
         "title": "Evidence and Clinical Application",
         "content": "The evidence supporting random-start protocols comes from multiple retrospective cohort studies and prospective series demonstrating equivalent oocyte competence regardless of cycle-day initiation. A central finding from the oncofertility literature is that 80 patients who returned to use vitrified oocytes after cancer treatment achieved a 35% live birth rate, comparable to planned oocyte cryopreservation outcomes in age-matched cohorts (ASRM PCD-001). This figure validates the entire urgent preservation pathway from random-start stimulation through vitrification to eventual use.\n\nMultiple stimulation cycles should be considered to maximize future pregnancy chances, particularly for patients with anticipated poor response (low AMH, low antral follicle count), advanced reproductive age, or those planning PGT-M for cancer-predisposing mutations. The 2026 ASRM opinion specifically endorses this approach. Duostimulation compresses the timeline: rather than waiting 4-6 weeks between conventional cycles, the second stimulation begins in the luteal phase of the retrieval cycle, with the second retrieval occurring approximately 2 weeks after the first.\n\nIn medically complex patients, additional safety considerations apply. Patients with mediastinal masses or significant cardiovascular comorbidities require anesthesia evaluation and modifications, potentially including a hospital-based retrieval setting rather than an office procedure. Nonvaginal retrieval approaches (transabdominal, transvesical, laparoscopic) may be necessary when vaginal access is compromised. Hematologic concerns including thrombocytopenia and coagulopathy require coordination with the oncology team regarding blood product support and anticoagulation management.\n\nThe stimulation protocol in patients with hormone-sensitive cancers (breast cancer, estrogen-receptor-positive malignancies) adds letrozole co-treatment to maintain physiologic estradiol levels. In letrozole cycles, follicle number rather than estradiol should be used to assess response and OHSS risk because aromatase inhibition masks estradiol levels. Long-term safety data for ovarian stimulation in breast cancer patients are reassuring, with no differences in recurrence or disease-free survival in observational studies (ASRM PCD-001).\n\nFor male patients facing urgent treatment, sperm cryopreservation can typically be accomplished within 24-48 hours. Ideally, multiple specimens are banked before gonadotoxic therapy. Only 20-50% of men actually bank sperm before chemotherapy, representing a significant gap in care delivery that parallels the referral gaps seen in female patients.\n\nA comprehensive fertility preservation program requires a dedicated team with standardized processes: fertility preservation navigator, dedicated referral pathways (single point of access, dedicated email/phone, EHR-enabled urgent referral, weekend/holiday coverage), financial navigation for insurance verification and preauthorization, and mental health support. The infrastructure supporting rapid access is as critical as the stimulation protocol itself, because the primary barrier to fertility preservation in the oncology setting is referral failure and treatment delay rather than any technical limitation of random-start stimulation.\n\nPosttreatment oocyte or embryo cryopreservation may be considered in patients with residual ovarian function, but stimulation during or immediately after gonadotoxic treatment is generally not recommended. A series of 4 hematologic malignancy patients who underwent stimulation between chemotherapy cycles had uniformly poor outcomes: 2 had no follicular development, 1 had no oocytes retrieved, and 1 had low embryo development quality (ASRM PCD-001). The AMH plateau at 2-3 years post-treatment represents the appropriate window for any post-treatment preservation attempts."
+      },
+      {
+        "title": "ESHRE Perspective: Random-Start Protocols and Oncofertility Stimulation Standards",
+        "content": "The ESHRE female FP guideline (GL-006, 2020) provides specific recommendations on urgent stimulation protocols that complement ASRM guidance. ESHRE endorses the GnRH antagonist protocol for urgent FP situations (Strong, Very Low quality) and rates random-start stimulation as Weak, Moderate quality -- notably, this Moderate quality rating is higher than most FP recommendations in the guideline, indicating relatively strong evidence for comparable oocyte competence regardless of cycle phase.\n\nESHRE also endorses double stimulation (DuoStim) for urgent FP (Weak, Low quality), acknowledging that it can compress the timeline by performing two retrievals within a single menstrual cycle. The long GnRH agonist protocol is acceptable only if the clinical situation is not urgent (Weak, Very Low quality).\n\nFor hormone-sensitive cancers, ESHRE recommends concomitant letrozole co-treatment (GPP), consistent with ASRM. The guideline notes that anti-estrogen co-treatment keeps estradiol levels near physiologic range during stimulation for breast cancer patients.\n\nA distinctive ESHRE contribution is the explicit recommendation for GnRH agonist trigger over hCG trigger in FP to minimize OHSS risk, which is particularly important given that patients may begin chemotherapy shortly after retrieval. ESHRE also provides a decision algorithm for when stimulation is not feasible: OTC, IVM, or ovarian transposition should be considered depending on clinical urgency and gonadotoxicity risk.\n\nThe comparison between ESHRE and ASRM stimulation guidance reflects convergence: both endorse random-start, both endorse antagonist protocols, and both endorse letrozole co-treatment for hormone-sensitive cancers. The primary ESHRE addition is the formal GRADE-quality evidence grading that gives clinicians a framework for communicating certainty levels to patients."
       }
     ],
     "knowCold": [
@@ -1551,7 +1679,11 @@
       "Letrozole co-treatment for hormone-sensitive cancers: use follicle number, not estradiol, to assess response (ASRM PCD-001)",
       "Breast cancer stimulation safety: no difference in recurrence or disease-free survival (ASRM PCD-001)",
       "Sperm banking before chemotherapy: only 20-50% of men actually bank (ASRM PCD-001)",
-      "Multiple stimulation cycles recommended to maximize future chances (ASRM PCD-001)"
+      "Multiple stimulation cycles recommended to maximize future chances (ASRM PCD-001)",
+      "ESHRE rates random-start COS at Weak, Moderate quality -- higher than most FP recommendations",
+      "ESHRE endorses DuoStim for urgent FP (Weak, Low quality)",
+      "ESHRE: GnRH agonist trigger preferred in FP to minimize OHSS risk",
+      "ESHRE: long GnRH agonist protocol acceptable ONLY if not urgent (Weak, Very Low)"
     ],
     "boardTraps": [
       {
@@ -1577,6 +1709,10 @@
       {
         "trap": "Stimulation between chemotherapy cycles has poor outcomes: 2 of 4 patients had no follicular development, 1 had no oocytes, 1 had low embryo development.",
         "truth": "COS during or immediately after gonadotoxic treatment is generally NOT recommended (ASRM PCD-001)."
+      },
+      {
+        "trap": "ESHRE's Moderate quality rating for random-start is higher than most FP recommendations",
+        "truth": "this reflects multiple studies showing comparable oocyte competence regardless of cycle-day initiation"
       }
     ],
     "relatedCards": [
@@ -1588,7 +1724,8 @@
     "citations": [
       "ASRM-PCD-001",
       "ASRM-PCD-034",
-      "ASRM-EC-038"
+      "ASRM-EC-038",
+      "ESHRE-GL-006"
     ]
   },
   {
@@ -1663,6 +1800,10 @@
       {
         "title": "Timing of Conception and Offspring Safety",
         "content": "The safe interval between gonadotoxic therapy completion and conception is a frequent board question. Animal data provide the foundation for conservative recommendations: conceptions within 3 months of cyclophosphamide exposure in mice showed higher pregnancy failure rates and fetal malformations (ASRM PCD-001). Chemotherapy causes DNA abnormalities and oxidative damage in germ cells, and the safe interval for offspring health after human treatment has not been precisely established. Current practice generally recommends avoiding pregnancy for at least 12 months after chemotherapy or radiation, with 24 months preferred, to allow clearance of damaged gametes through normal turnover mechanisms.\n\nThe distinction between sperm and oocyte recovery kinetics matters here. Spermatogonial stem cells undergo continuous mitotic renewal, so a given interval allows replacement of the entire spermatogenic cohort. For oocytes, which do not renew, the concern is whether growing follicles that were exposed to the gonadotoxic agent carry undetected DNA damage into the maturation process. The primordial follicle pool that was quiescent during treatment is generally considered protected from acute mutagenic effects, though data on this are limited.\n\nThe offspring outcome data are fundamentally reassuring. Long-term studies of cancer survivors who conceived remote from therapy show no significant increase in congenital malformations, genetic abnormalities, or malignant neoplasms in offspring (ASRM PCD-001). This includes the Childhood Cancer Survivor Study, which followed thousands of survivors and their children. PGT does not identify mutagenesis from chemotherapy-damaged oocytes or embryos, so PGT-A should not be offered with the expectation that it will screen out treatment-related damage.\n\nPost-treatment fertility preservation may be considered in patients with residual but narrowing ovarian function. However, ASRM cautions that stimulation during or immediately after gonadotoxic treatment is generally not recommended: data from a small series of 4 hematologic malignancy patients showed that 2 had no follicular development, 1 had no oocytes retrieved, and 1 had low embryo development quality (ASRM PCD-001). The AMH plateau at 2-3 years post-treatment represents the optimal window for post-treatment stimulation.\n\nSpecific cancer types carry unique reproductive considerations after treatment. Breast cancer survivors are counseled that ovarian stimulation for pregnancy is reassuring in terms of long-term safety, with no differences in recurrence or disease-free survival in observational studies. Concomitant use of aromatase inhibitors or tamoxifen during stimulation is encouraged in hormone-sensitive tumors. Leukemia survivors who received ovarian tissue transplantation have demonstrated safety: 18 transplants with 9 live births and zero recurrences, as the tissue was removed after preconditioning chemotherapy but before the highly gonadotoxic conditioning regimen (ASRM PCD-001).\n\nThe broader landscape of cancer survivorship fertility includes unique considerations for specific malignancies. Testicular cancer patients may have impaired spermatogenesis at baseline before any treatment, reflecting the underlying testicular dysgenesis that predisposes to malignancy. For these patients, sperm banking ideally occurs before orchiectomy when bilateral disease is suspected, or from the remaining testis before chemotherapy. Back-bench extraction from the affected testis after orchiectomy may be the only viable sperm source in some cases. Surgical sperm retrieval (Onco-TESE) is widely available as an outpatient procedure and may be combined with other oncologic surgery to minimize anesthetic exposure.\n\nFor patients with genetic cancer predisposition syndromes, the return to fertility after risk-reducing surgery has distinct considerations. BRCA1 carriers who undergo RRSO at ages 35-40 and BRCA2 carriers at ages 40-45 experience surgical menopause that is by definition permanent. Fertility must be addressed before RRSO through oocyte or embryo cryopreservation, and the stored gametes represent the patient's only biological reproductive option afterward. PGT-M for the BRCA mutation allows selection of unaffected embryos, with approximately 40.8% of embryos testing BRCA-negative (ASRM PCD-052)."
+      },
+      {
+        "title": "ESHRE Perspective: Post-Treatment Recovery, Pregnancy Safety, and OTC Transplantation Data",
+        "content": "The ESHRE female FP guideline (GL-006, 2020) provides specific pregnancy safety data that expand on ASRM guidance. For breast cancer, ESHRE provides two recommendations with the highest evidence grade in the guideline: pregnancy after breast cancer is safe independent of ER status (Strong, Moderate quality), and there is a higher risk of preterm birth and low birthweight requiring close monitoring (Strong, Moderate quality). Tamoxifen must be stopped at least 3 months before conception (GPP).\n\nESHRE also provides a specific timeline for return to fertility: wait at least 1 year after chemotherapy completion before using stored material (Strong, Very Low quality). This aligns with the ASRM recommendation of 12-24 months but provides an ESHRE-graded recommendation.\n\nFor OTC autotransplantation, ESHRE endorses one-step laparoscopy as safe (Strong, Low quality) and recommends orthotopic site transplantation to restore fertility (Strong, Low quality). ESHRE requires evaluation of residual neoplastic cells before OTT (Strong, Very Low quality) and explicitly prohibits OTT when the ovary is involved by malignancy (Strong, Very Low quality). No increased congenital abnormalities have been reported in OTT offspring (Weak, Very Low quality).\n\nESHRE addresses a specific concern for childhood cancer survivors: ESHRE notes that early cervical cancer patients should be managed in advanced maternity centres (Strong, Moderate quality), that thyroid cancer patients post-radioiodine can safely conceive with no increased birth defects (Strong, Low quality), and that radiation to the uterus confers higher risk complications that are age-dependent, requiring high-risk maternity care (Strong, Very Low quality).\n\nThe ESHRE testicular tissue cryopreservation guideline (GL-033, 2025) adds male-specific recovery data: late spermatogenic recovery (>20 years post-treatment) has been documented even after high-dose alkylating agents, and testicular volume in chemotherapy-only patients can normalize over time. Follow-up semen analysis when patients reach adulthood is recommended to assess spontaneous recovery, at which point cryopreserved tissue may no longer be needed."
       }
     ],
     "knowCold": [
@@ -1674,7 +1815,12 @@
       "Micro-TESE for persistent post-chemo azoospermia: retrieval rate ~40% (ASRM PCD-001)",
       "PGT does NOT identify mutagenesis from chemotherapy-damaged oocytes/embryos (ASRM PCD-001)",
       "Breast cancer: stimulation safety reassuring; no differences in recurrence or DFS (ASRM PCD-001)",
-      "Leukemia OTC series: 18 transplants, 9 live births, zero recurrences (ASRM PCD-001)"
+      "Leukemia OTC series: 18 transplants, 9 live births, zero recurrences (ASRM PCD-001)",
+      "ESHRE: pregnancy after breast cancer safe regardless of ER status (Strong, Moderate quality)",
+      "ESHRE: higher preterm birth and low birthweight after cancer treatment -- monitor as high risk (Strong, Moderate)",
+      "ESHRE: tamoxifen stop >=3 months before conception; wait >=1 year after chemo (Strong, Very Low)",
+      "ESHRE OTT: one-step laparoscopy safe; orthotopic site preferred; evaluate for residual neoplastic cells",
+      "Late spermatogenic recovery >20 years post-treatment documented (ESHRE GL-033)"
     ],
     "boardTraps": [
       {
@@ -1700,6 +1846,14 @@
       {
         "trap": "A man with normal testosterone after pelvic radiation may still be azoospermic. Normal Leydig cell function does not imply intact spermatogenesis.",
         "truth": "Semen analysis is required regardless of hormonal parameters."
+      },
+      {
+        "trap": "ESHRE requires evaluation of residual neoplastic cells BEFORE ovarian tissue transplantation",
+        "truth": "risk of reintroducing malignancy is the primary safety concern for OTT; leukemia has highest contamination risk"
+      },
+      {
+        "trap": "Late spermatogenic recovery can occur >20 years after high-dose alkylating agents",
+        "truth": "do not declare permanent azoospermia too early; recommend follow-up SA when patient reaches adulthood"
       }
     ],
     "relatedCards": [
@@ -1718,7 +1872,9 @@
     "citations": [
       "ASRM-PCD-001",
       "ASRM-EC-038",
-      "ASRM-PCD-052"
+      "ASRM-PCD-052",
+      "ESHRE-GL-006",
+      "ESHRE-GL-033"
     ]
   }
 ]

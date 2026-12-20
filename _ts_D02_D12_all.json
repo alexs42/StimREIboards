@@ -21,6 +21,10 @@
       {
         "title": "Evidence & Landmark Trials",
         "content": "Cochrane Antagonist vs. Agonist: OHSS OR 0.61 (95% CI 0.51-0.72); no LBR difference\n\nLarge Multicenter Antagonist RCT: Severe OHSS 5.1% vs. 8.9% (P=0.02)\n\nAgonist Trigger High-Risk RCT: OHSS 0% (agonist) vs. 31% (hCG)\n\nCochrane Agonist Trigger: OHSS OR 0.15 autologous; OR 0.05 donor\n\nDual Trigger High-Risk RCT: OHSS 5% vs. 14% (P=0.047); pregnancy 51.6% vs. 52.6%\n\nDonor Agonist Trigger Cohort: Moderate-severe OHSS: 0% (agonist, n=1,519) vs. 0.87% (hCG, n=2,533)"
+      },
+      {
+        "title": "ESHRE Perspective",
+        "content": "The ESHRE 2025 Ovarian Stimulation guideline (ESHRE-GL-001) is the most comprehensive COS guideline published to date, expanding from 84 to 121 recommendations. Several key recommendations diverge from or extend ASRM guidance.\n\n**Progestin protocol for pituitary suppression:** ESHRE 2025 conditionally endorses progestin as probably equally effective to GnRH analogues for freeze-all cycles (Conditional, very low quality). This is a major reversal from the 2020 edition, which stated progestin was \"probably not recommended.\" Three 2024 RCTs support this shift: Chen et al. (784 high responders, CLBR 54.6% vs 48.5%, NS), Ye et al. (348 normal reserve, CLBR 55.7% vs 52.9%, NS), Cai et al. (484 suboptimal responders, CLBR 44.4% vs 48.9%, NS). ESHRE clarifies that \"PPOS\" is a misnomer -- the correct term is \"progestin protocol for pituitary suppression.\" This approach is feasible ONLY for freeze-all cycles. ASRM has not addressed progestin protocols in its COS guidelines.\n\n**Fixed vs flexible GnRH antagonist:** ESHRE 2025 now recommends fixed over flexible antagonist start (Conditional, moderate quality), based on a Venetis et al. 2023 NMA showing significantly lower ongoing PR with the flexible protocol (RR 0.76, 95% CI 0.62-0.94). ASRM has not issued a comparable recommendation.\n\n**DuoStim (double stimulation):** ESHRE upgraded DuoStim from research-only (2020) to a Strong recommendation for oocyte/embryo accumulation in freeze-all settings, based on Massin 2023 (BISTIM), Cerrillo 2023, and Boudry 2024 RCTs. ASRM addresses DuoStim primarily in oncofertility guidance.\n\n**Myo-inositol:** ESHRE issued three new negative recommendations -- not recommended for PCOS (Conditional), NOT for low responders (Strong), NOT for non-PCOS women (Strong). Showell 2018 Cochrane: no LBR difference (OR 2.42, CI 0.75-7.83, only 84 women). ASRM has not specifically addressed myo-inositol.\n\n**Follitropin delta:** ESHRE 2025 declares follitropin delta equivalent to follitropin alpha/beta (Strong, very low quality) based on 3 RCTs (2,682 women). The AMH+weight-based dosing algorithm is unique to follitropin delta.\n\n**ESHRE vs ASRM Comparison:**\n| Issue | ESHRE 2025 Position | ASRM Position |\n|-------|---------------------|---------------|\n| Progestin protocol (freeze-all) | Probably equally recommended to GnRH analogues | Not specifically addressed |\n| Fixed vs flexible antagonist | Fixed probably recommended (RR 0.76 for flexible) | Not specifically addressed |\n| DuoStim for accumulation | Strong recommendation for freeze-all | Addressed mainly in oncofertility |\n| Myo-inositol | NOT recommended (3 population-specific recs) | Not specifically addressed |\n| Follitropin delta | Equal to alpha/beta (Strong) | Not specifically addressed |\n| Metformin in PCOS + IVF | Probably not recommended in antagonist (Conditional) | Can improve pregnancy but inferior to letrozole/CC |"
       }
     ],
     "knowCold": [
@@ -33,7 +37,11 @@
       "Oral agents + gonadotropins: OHSS OR 0.21 vs. gonadotropins alone (Cochrane, 5 studies)",
       "Low-dose gonadotropin (100 IU/day) vs. standard (150 IU/day): OHSS 5.2% vs. 11.8% (RR 0.44)",
       "Coasting NOT recommended as primary prevention strategy (Grade C)",
-      "All gonadotropin preparations (urinary vs. recombinant) have similar LBR and safety"
+      "All gonadotropin preparations (urinary vs. recombinant) have similar LBR and safety",
+      "ESHRE 2025: progestin protocol probably equal to GnRH analogues for freeze-all (Conditional) -- major reversal from 2020's \"probably not recommended\"",
+      "ESHRE 2025: fixed GnRH antagonist start probably recommended over flexible (RR 0.76 for ongoing PR with flexible; Venetis 2023 NMA)",
+      "ESHRE 2025: DuoStim upgraded to Strong recommendation for oocyte accumulation in freeze-all settings",
+      "ESHRE 2025: myo-inositol NOT recommended for any IVF population (3 new negative recommendations)"
     ],
     "boardTraps": [
       {
@@ -55,6 +63,14 @@
       {
         "trap": "Metformin for OHSS prevention is effective ONLY in GnRH agonist protocols (RR 0.44); it is NOT effective in antagonist protocols.",
         "truth": ""
+      },
+      {
+        "trap": "Assuming progestin-primed protocols are experimental or not recommended. ESHRE 2025 conditionally endorses progestin as equivalent to GnRH analogues for freeze-all cycles, based on 3 large 2024 RCTs.",
+        "truth": "Progestin protocols are feasible ONLY when fresh transfer is not planned. ESHRE also notes 'PPOS' is a misnomer."
+      },
+      {
+        "trap": "Recommending myo-inositol as a COS adjunct for any population. ESHRE 2025 issued three separate NOT recommended positions (PCOS, low responders, non-PCOS), supported by Showell 2018 Cochrane showing no LBR benefit.",
+        "truth": ""
       }
     ],
     "relatedCards": [],
@@ -62,7 +78,8 @@
     "citations": [
       "ASRM-PCD-016",
       "ASRM-PCD-051",
-      "ASRM-PCD-059"
+      "ASRM-PCD-059",
+      "ESHRE-GL-001"
     ]
   },
   {
@@ -87,6 +104,10 @@
       {
         "title": "Evidence & Landmark Trials",
         "content": "Bhattacharya Non-Male-Factor RCT: IVF fertilization 58% vs. ICSI 47% (P<0.0001); CPR 33% vs. 26% (NS); NNT=33\n\nDavies Population Cohort: ICSI birth defect OR 1.57 (1.30-1.90); IVF-only OR 1.24 (NS after adjustment)\n\nUnexplained Infertility Meta-Analysis: Higher fertilization RR 1.27 with ICSI; no LBR difference; 21.5% IVF fertilization failure rate\n\nSART DOR Analysis: ICSI LBR 20.4% vs. IVF 21.9% (P=0.002) in DOR patients\n\nIVM Fertilization Study (Guzman): ICSI fertilization 69.3% vs. IVF 37.7%; but implantation 14.8% vs. 24.2% (IVF higher)"
+      },
+      {
+        "title": "ESHRE Perspective",
+        "content": "The ESHRE ART Add-Ons guideline (ESHRE-GL-012, 2023) provides the strongest international position on ICSI for non-male-factor infertility: it is explicitly NOT recommended. The largest RCT (Dang et al. 2021, n=1,064) showed comparable LBR between ICSI and conventional IVF for non-male factor (RR 1.11, 95% CI 0.93-1.32), and ICSI was 8.3% more expensive. ESHRE concludes ICSI is indicated ONLY when male factor is present or PGT is required.\n\nThis aligns with and reinforces the ASRM position (PCD-048) that routine ICSI without male factor is not supported (Grade A). Both organizations converge on the same conclusion through independent evidence review.\n\n**ESHRE vs ASRM Comparison:**\n| Issue | ESHRE 2023 Position | ASRM Position |\n|-------|---------------------|---------------|\n| ICSI for non-male factor | NOT recommended | NOT supported (Grade A) |\n| Key RCT cited | Dang et al. 2021 (n=1,064) | Bhattacharya RCT (n=415) |\n| ICSI cost premium | Documented as 8.3% more expensive | Not quantified |"
       }
     ],
     "knowCold": [
@@ -99,7 +120,8 @@
       "IVM paradox: ICSI gives higher fertilization but LOWER implantation and pregnancy",
       "ICSI preferred for cryopreserved oocytes (zona pellucida changes impair conventional IVF)",
       "Modern NGS reduces contamination concern for PGT, lessening rationale for mandatory ICSI",
-      "CDC 2016: 87-94% of male-factor and 68-72% of non-male-factor cycles use ICSI"
+      "CDC 2016: 87-94% of male-factor and 68-72% of non-male-factor cycles use ICSI",
+      "ESHRE Add-Ons 2023: ICSI for non-male factor is NOT recommended; Dang RCT (n=1,064): comparable LBR, 8.3% cost premium"
     ],
     "boardTraps": [
       {
@@ -128,7 +150,8 @@
     "citations": [
       "ASRM-PCD-048",
       "ASRM-PCD-062",
-      "ASRM-PC-082"
+      "ASRM-PC-082",
+      "ESHRE-GL-012"
     ]
   },
   {
@@ -153,6 +176,10 @@
       {
         "title": "Evidence & Landmark Trials",
         "content": "Cochrane Blastocyst vs. Cleavage Meta-Analysis: CPR OR 1.30 (1.14-1.47); LBR OR 1.48 (1.20-1.82)\n\nPoor-Prognosis Blastocyst RCT: Implantation 14.5% vs. 12.1% (P=0.535) -- no difference\n\nLow-Oxygen Culture RCTs: Blastocyst formation 45.7% vs. 35.2% (P<0.03) favoring 5% O2\n\nMZT Large Study: MZT 2.8% (blastocyst) vs. 2.09% (cleavage), P=0.008\n\nNeonatal Outcomes Meta-Analysis: Preterm <37 wk OR 1.32 (1.19-1.46); congenital anomalies OR 1.29 (1.03-1.62)"
+      },
+      {
+        "title": "ESHRE Perspective",
+        "content": "The ESHRE ART Add-Ons guideline (ESHRE-GL-012, 2023) evaluates two embryo culture-related add-ons that are frequently marketed to patients.\n\n**Time-lapse imaging (TLI):** ESHRE states TLI is NOT recommended as a tool to improve LBR. Cochrane evidence: OR 0.91 for ongoing pregnancy rate (n=826, I2=33%). ESHRE notes TLI is useful for research, teaching, and QC, but should not be charged as an add-on. ASRM similarly states time-lapse is not standard practice (PCD-026).\n\n**Growth factor-supplemented culture media (GM-CSF):** NOT recommended. Cochrane: did not increase LBR (OR 1.19, n=1,432; I2=69%) or reduce miscarriage. ESHRE flags a safety concern: exogenous growth factors may cause aberrant NANOG expression in trophectoderm.\n\n**Elective freeze-all (as routine strategy):** ESHRE rates elective freeze-all as currently NOT recommended for routine use. Cochrane (Zaat 2021, 8 RCTs, n=4,712): cLBR not superior (OR 1.08, 0.95-1.22). Safety concern: higher hypertensive disorders of pregnancy (HDP OR 2.15) and large-for-gestational age (LGA OR 1.96). Freeze-all remains appropriate ONLY for specific indications (OHSS risk, PGT, endometrial pathology).\n\n**ESHRE vs ASRM Comparison:**\n| Issue | ESHRE 2023 Position | ASRM Position |\n|-------|---------------------|---------------|\n| Time-lapse for embryo selection | NOT recommended for LBR improvement | Not standard practice (PCD-026) |\n| GM-CSF culture media | NOT recommended (safety concern: aberrant NANOG) | Not specifically addressed |\n| Elective freeze-all (routine) | NOT recommended; HDP OR 2.15, LGA OR 1.96 | Grade A for OHSS prevention only |"
       }
     ],
     "knowCold": [
@@ -165,7 +192,9 @@
       "Altered sex ratio: 56.8% male with blastocyst transfer (standard insemination); ICSI reverses this",
       "eSET: 10-15% lower LBR than DET but 47% reduction in twinning",
       "Blastocyst transfer yields fewer surplus embryos (OR 0.28) -- cryopreservation program required",
-      "Neonatal: slight increase in preterm <37 wk (OR 1.35) but no difference in very preterm or VLBW"
+      "Neonatal: slight increase in preterm <37 wk (OR 1.35) but no difference in very preterm or VLBW",
+      "ESHRE Add-Ons 2023: elective freeze-all NOT recommended for routine use; HDP risk OR 2.15, LGA OR 1.96 (Zaat 2021 Cochrane, n=4,712)",
+      "ESHRE Add-Ons 2023: GM-CSF culture media NOT recommended -- no LBR benefit and safety concern (aberrant NANOG expression)"
     ],
     "boardTraps": [
       {
@@ -187,6 +216,10 @@
       {
         "trap": "Day 7 blastocysts are equivalent to Day 5. They are not: euploidy is lower (40.5% vs. 54.7%) and implantation is markedly reduced (OR 0.28-0.32).",
         "truth": ""
+      },
+      {
+        "trap": "Offering elective freeze-all as a universal strategy to improve outcomes. ESHRE 2023 documents comparable cLBR (OR 1.08, NS) with INCREASED obstetric risks (HDP OR 2.15, LGA OR 1.96). Freeze-all is appropriate only for specific indications.",
+        "truth": ""
       }
     ],
     "relatedCards": [],
@@ -194,7 +227,8 @@
     "citations": [
       "ASRM-PCD-056",
       "ASRM-PCD-008",
-      "ASRM-PCD-033"
+      "ASRM-PCD-033",
+      "ESHRE-GL-012"
     ]
   },
   {
@@ -219,6 +253,10 @@
       {
         "title": "Evidence & Landmark Trials",
         "content": "US Guidance Meta-Analysis: CPR OR 1.31 (1.17-1.45); LBR OR 1.47 (1.30-1.65)\n\nSoft vs. Firm Catheter Meta-Analysis: Pregnancy RR 1.36 (1.16-1.59) favoring soft\n\nGaikwad Bed Rest RCT: LBR 56.7% vs. 41.6% (P=0.02) -- rest is harmful\n\nCervical Mucus Removal RCT (Visser): CPR 39.2% vs. 22.6% (P<0.001); LBR 33.6% vs. 17.4% (P<0.001)\n\nForman Euploid eSET vs. Untested DET: eSET euploid 60.7% ongoing pregnancy vs. DET untested 65.1%; dramatically reduced twins\n\nAcupuncture Systematic Review: LBR OR 1.22 (0.87-1.70) -- no benefit"
+      },
+      {
+        "title": "ESHRE Perspective",
+        "content": "The ESHRE Embryo Transfer guideline (ESHRE-GL-010, 2024) provides the most absolute international position on embryo transfer number: elective single embryo transfer (eSET) should be the standard procedure whenever more than one embryo is available, regardless of any clinical factor.\n\nESHRE's position is more restrictive than ASRM's. ESHRE states that NO single factor justifies double embryo transfer (DET). The guideline provides 25 evidence-based recommendations, 24 of which are Strong, systematically rejecting DET based on: female age (any), previous ART failures, duration of infertility, prior pregnancy, ovarian response, endometrial characteristics, embryo morphology (cleavage or blastocyst, fresh or vitrified), time-lapse morphokinetics, and PGT-A results.\n\nThree populations require mandatory eSET under ESHRE: donor oocyte cycles (Strong, Moderate quality), donated embryo transfers (Strong, Very Low quality), and gestational carrier pregnancies (Strong, Very Low quality). Transfer of more than 2 embryos is NEVER recommended.\n\nESHRE cites ectopic pregnancy risk increasing up to 20-fold with number of embryos transferred. The cumulative LBR with eSET is explicitly stated as NOT inferior to DET.\n\n**ESHRE vs ASRM Comparison:**\n| Issue | ESHRE 2024 Position | ASRM Position |\n|-------|---------------------|---------------|\n| Overall eSET recommendation | Standard for ALL patients when embryo available | Preferred; DET acceptable in limited circumstances |\n| Age >=38 | eSET still recommended (Strong) | DET allowed (up to 2 blastocysts for 38-40) |\n| Age >=41 | eSET (Strong) | Up to 3 cleavage / 2 blastocyst (unfavorable) |\n| Donor oocytes | eSET mandatory | eSET strongly recommended |\n| Gestational carrier | eSET mandatory | eSET strongly recommended |\n| >2 embryos | Never (Strong) | Limited circumstances (>42, non-euploid) |\n| Transfer for fetal reduction | NOT recommended | Not addressed |"
       }
     ],
     "knowCold": [
@@ -231,7 +269,10 @@
       "GC cycles: SET strongly recommended (34% twin rate with >1 embryo transferred in SART data)",
       "Retained embryos: <3% incidence; immediate re-transfer = equivalent outcomes",
       "Acupuncture: NO consistent live birth benefit (OR 1.22, 95% CI 0.87-1.70)",
-      "Programs may be audited for high multiple rates; noncompliance = possible SART expulsion"
+      "Programs may be audited for high multiple rates; noncompliance = possible SART expulsion",
+      "ESHRE 2024: eSET is standard for ALL patients regardless of age or prognosis -- more absolute than ASRM, which allows DET in limited circumstances",
+      "ESHRE 2024: eSET mandatory for donor oocytes, donated embryos, and gestational carriers (Strong)",
+      "ESHRE 2024: ectopic pregnancy risk increases up to 20-fold with number of embryos transferred"
     ],
     "boardTraps": [
       {
@@ -253,6 +294,10 @@
       {
         "trap": "Transferring 2 euploid embryos in a 40-year-old. The recommendation is 1 euploid embryo regardless of age. DET euploid produces 65% multiples with similar overall LBR.",
         "truth": ""
+      },
+      {
+        "trap": "ESHRE and ASRM agree on embryo transfer limits for women >=38. They do NOT: ESHRE recommends eSET at all ages (Strong), while ASRM allows DET for women 38-40 with unfavorable prognosis.",
+        "truth": "This is a frequently tested ESHRE vs ASRM divergence point. Know which guideline you are applying."
       }
     ],
     "relatedCards": [],
@@ -261,7 +306,8 @@
       "ASRM-PCD-062",
       "ASRM-PCD-063",
       "ASRM-PCD-033",
-      "ASRM-PCD-008"
+      "ASRM-PCD-008",
+      "ESHRE-GL-010"
     ]
   },
   {
@@ -286,6 +332,10 @@
       {
         "title": "Evidence & Landmark Trials",
         "content": "Chen 1986: First pregnancy from cryopreserved oocyte (slow-cooling)\n\nVajta 1998 OPS: Open pulled straw vitrification achieving >90% oocyte survival\n\nKuwayama 2005 Cryotop: Microvolume method; became global standard device\n\nFreeze-All Meta-Analysis: OHSS OR 0.26 (0.17-0.39); cumulative ongoing pregnancy OR 0.95 (0.75-1.19)\n\nFreeze-All Multicenter RCT: OHSS 0.6% vs. 2.0% (P=0.005); LBR 48.7% vs. 50.2% (P=0.50)\n\nOpen vs. Closed Systems Meta-Analysis (Youm 2017): Survival RR 1.00; LBR RR 0.77 (0.58-1.03) trending lower with closed\n\nBelva Neonatal Safety Study: No adverse neonatal health effects compared to fresh transfer"
+      },
+      {
+        "title": "ESHRE Perspective",
+        "content": "The ESHRE ART Add-Ons guideline (ESHRE-GL-012, 2023) provides the most rigorous assessment of elective freeze-all as a routine strategy. Key data:\n\n- **cLBR:** Not superior to fresh transfer (OR 1.08, 95% CI 0.95-1.22; Zaat 2021 Cochrane, 8 RCTs, n=4,712)\n- **HDP risk:** Increased (OR 2.15, 95% CI 1.42-3.25; 3 RCTs, n=3,940)\n- **LGA risk:** Increased (OR 1.96, 95% CI 1.51-2.55; 3 RCTs)\n- **Mean birthweight:** Higher (+127g; 5 RCTs)\n- **Time to pregnancy:** Longer (median 86 vs 28 days)\n\nESHRE concludes freeze-all is \"currently not recommended for routine clinical use\" and is appropriate ONLY for OHSS risk, PGT, or endometrial pathology. The HDP and LGA risks are attributed to the absence of corpus luteum in programmed FET cycles.\n\nThis aligns with ASRM's Grade A recommendation for freeze-all specifically in OHSS prevention contexts, but ESHRE explicitly quantifies the obstetric safety trade-off.\n\n**ESHRE vs ASRM Comparison:**\n| Issue | ESHRE 2023 Position | ASRM Position |\n|-------|---------------------|---------------|\n| Elective freeze-all (routine) | NOT recommended; cLBR not superior | Grade A for OHSS prevention |\n| Obstetric safety of FET | HDP OR 2.15; LGA OR 1.96 documented | Acknowledged but less quantified |\n| Time to pregnancy | Longer (86 vs 28 days median) | Not specifically addressed |"
       }
     ],
     "knowCold": [
@@ -298,7 +348,8 @@
       "Neonatal safety: 1,072 children -- no adverse effects after vitrified embryo transfer",
       "Correct terminology: 'warming' not 'thawing'; 'rapid cooling' not 'freezing'",
       "First oocyte cryo pregnancy: Chen 1986 (slow-cool); vitrification revolution: Vajta 1998 (OPS, >90% survival)",
-      "14 key performance indicators must be tracked from retrieval through neonatal outcomes (ASRM mandate)"
+      "14 key performance indicators must be tracked from retrieval through neonatal outcomes (ASRM mandate)",
+      "ESHRE Add-Ons 2023: freeze-all cLBR not superior (OR 1.08); HDP OR 2.15; LGA OR 1.96; median 86 vs 28 days to pregnancy"
     ],
     "boardTraps": [
       {
@@ -328,7 +379,8 @@
       "ASRM-PCD-042",
       "ASRM-PCD-034",
       "ASRM-PCD-047",
-      "ASRM-PCD-016"
+      "ASRM-PCD-016",
+      "ESHRE-GL-012"
     ]
   },
   {
@@ -353,6 +405,10 @@
       {
         "title": "Evidence & Landmark Trials",
         "content": "STAR Trial (Munne 2019): ITT: 41.8% vs. 43.5% (NS); per-transfer: 50% vs. 46%; post hoc 35-40: 51% vs. 37%\n\nChina RCT (Yan 2021): Conventional IVF noninferior: LBR 81.8% vs. 77.2% (PGT-A)\n\nSART Donor Oocyte Analysis: PGT-A REDUCED LBR in donor cycles: OR 0.65 (0.53-0.80, P<0.001)\n\nMastenbroek FISH-PGS Trial (2007): FISH-based PGS reduced LBR -- prompted abandonment of FISH for 24-chromosome platforms\n\nMosaic Transfer Case Series: 8 live births from 141 transfers; 76 aneuploid = 4 miscarriages, 1 live birth\n\nPGT-A Age 9 Neurodevelopment Study: No cognitive, behavioral, or neurological differences at age 9"
+      },
+      {
+        "title": "ESHRE Perspective",
+        "content": "The ESHRE ART Add-Ons guideline (ESHRE-GL-012, 2023) rates PGT-A as \"currently not recommended for routine clinical use.\" This aligns with ASRM-PCD-008's conclusion. ESHRE provides the most comprehensive tabulation of PGT-A RCT evidence, summarizing 7 trials showing no consistent LBR benefit per started cycle.\n\nThe ESHRE Mosaicism guideline (ESHRE-GL-017, 2022) provides 30 recommendations on managing mosaic PGT-A results. Key divergences from ASRM:\n\n- **Mosaic cut-off:** ESHRE recommends 50% to divide low-range from high-range mosaicism (based on Mourad 2021 meta-analysis)\n- **Discarding mosaics:** ESHRE states it is NOT acceptable to discard low-range mosaic embryos\n- **Rebiopsy:** ESHRE states rebiopsy is NOT recommended (only 42.6% concordance; Marin 2021)\n- **Report terminology:** ESHRE recommends \"putative mosaic\" or \"suggestive of mosaicism\" rather than definitive terms\n- **New stimulation cycle:** NOT recommended when low-range mosaic embryos are available\n- **Prenatal testing:** Low-range TE mosaicism is NOT an indication for invasive prenatal diagnosis\n\nMosaic embryo transfer outcomes (Viotti 2021b, n=1,000): 37.0% LBR vs 52.3% euploid; 20.4% vs 8.6% miscarriage. TE-ICM concordance for low-range mosaics is extremely poor: Capalbo 2021 found 0/148 low-grade mosaics confirmed in ICM.\n\n**ESHRE vs ASRM Comparison:**\n| Issue | ESHRE Position | ASRM Position |\n|-------|----------------|---------------|\n| PGT-A routine use | Not recommended | Not recommended |\n| Mosaic discard | NOT acceptable for low-range | Should not be discarded without counseling |\n| Rebiopsy | NOT recommended (42.6% concordance) | Limited utility |\n| Report language | \"Putative mosaic\" / \"suggestive\" | \"Mosaic\" or \"intermediate copy number\" |\n| Low-range mosaic prenatal testing | NOT an indication for invasive testing | Counseling recommended |\n| New stim cycle when mosaics available | NOT recommended | Not specifically addressed |"
       }
     ],
     "knowCold": [
@@ -365,7 +421,10 @@
       "SART miscarriage without PGT-A: 15.4% (<35) to 51.5% (43+); with PGT-A: 11-18% stable",
       "Day 7 blastocyst: euploidy 40.5% (vs. 54.7% day 5); implantation OR 0.28-0.32",
       "NGS error rate: 0-2.43%; FISH abandoned (Mastenbroek 2007 showed harm)",
-      "PGT-A adoption: 14% (2014) to 44% (2019) per SART; 50% of PGT-M embryos were aneuploid"
+      "PGT-A adoption: 14% (2014) to 44% (2019) per SART; 50% of PGT-M embryos were aneuploid",
+      "ESHRE 2023 Add-Ons: PGT-A not recommended for routine use -- aligns with ASRM; cites 7 RCTs showing no LBR benefit per started cycle",
+      "ESHRE 2022 Mosaicism: low-range mosaic embryos must NOT be discarded; rebiopsy NOT recommended (42.6% concordance); 0/148 low-grade mosaics confirmed in ICM (Capalbo 2021)",
+      "ESHRE 2022: new stimulation cycle NOT recommended when low-range mosaic embryos are available for transfer"
     ],
     "boardTraps": [
       {
@@ -387,6 +446,14 @@
       {
         "trap": "Using FISH-era PGS data to argue for or against modern PGT-A. FISH tested only 5-10 chromosomes and the Mastenbroek trial showed harm. Current NGS-based PGT-A is a fundamentally different technology.",
         "truth": ""
+      },
+      {
+        "trap": "Recommending rebiopsy of a mosaic embryo to 'confirm' the result. ESHRE explicitly states rebiopsy is NOT recommended -- concordance is only 42.6% (Marin 2021), and rebiopsy may negatively impact embryo development.",
+        "truth": ""
+      },
+      {
+        "trap": "Recommending invasive prenatal diagnosis (amniocentesis/CVS) solely because a transferred embryo had low-range TE mosaicism. ESHRE states low-range mosaicism in TE biopsy is NOT an indication for invasive prenatal testing.",
+        "truth": ""
       }
     ],
     "relatedCards": [],
@@ -394,7 +461,9 @@
     "citations": [
       "ASRM-PCD-008",
       "ASRM-PCD-019",
-      "ASRM-PCD-022"
+      "ASRM-PCD-022",
+      "ESHRE-GL-012",
+      "ESHRE-GL-017"
     ]
   },
   {
@@ -543,6 +612,10 @@
       {
         "title": "Evidence and Clinical Protocols",
         "content": "A Cochrane meta-analysis comparing progesterone versus placebo or no treatment in IVF/ICSI showed that progesterone supplementation significantly improves live birth rates (OR 1.77, 95% CI 1.09-2.86), confirming LPS as standard of care rather than optional. The question is no longer whether to supplement but which route and for how long.\n\nVaginal progesterone formulations include micronized progesterone gel (Crinone 8%, 90 mg daily), micronized progesterone inserts (Endometrin 100 mg 2-3 times daily), and compounded micronized progesterone suppositories (200-800 mg daily). Intramuscular progesterone in oil is typically dosed at 50-100 mg daily. Multiple RCTs and meta-analyses have compared vaginal versus intramuscular routes with broadly equivalent live birth rates, though individual patient tolerance varies considerably -- intramuscular injections carry risks of sterile abscess, sciatic nerve injury, and allergic reactions to the oil carrier, while vaginal preparations can cause local irritation, discharge, and patient preference issues.\n\nThe role of hCG as luteal support (500-1,500 IU repeated doses) was historically common but has largely been abandoned due to increased OHSS risk. A Cochrane review found that hCG for LPS versus progesterone was associated with higher OHSS rates without improving pregnancy outcomes.\n\nEstradiol supplementation in addition to progesterone remains controversial. Some protocols add estradiol valerate 2-6 mg daily, particularly after GnRH agonist trigger where both progesterone and estradiol production collapse. Evidence is mixed, with most meta-analyses showing no significant additional benefit of estradiol beyond progesterone alone after standard hCG trigger, though a theoretical rationale exists for agonist trigger cycles.\n\nDuration of LPS is another clinical question. Most centers continue progesterone through 8-10 weeks of gestation (until the luteoplacental shift is complete), though evidence suggests earlier discontinuation at 5-7 weeks may be safe. The corpus luteum remains the primary progesterone source until approximately 7-9 weeks, when placental progesterone production becomes sufficient. In programmed FET cycles (discussed separately), LPS must continue longer because no corpus luteum exists at all.\n\n| Route | Typical Dose | Serum P4 Level | Advantages | Disadvantages |\n|-------|-------------|----------------|------------|---------------|\n| Vaginal micronized | 200-800 mg/day | 10-20 ng/mL | High uterine first-pass, non-invasive | Local irritation, messy discharge |\n| Vaginal gel (Crinone) | 90 mg/day | 10-15 ng/mL | Convenient delivery system | May accumulate vaginally |\n| IM progesterone in oil | 50-100 mg/day | >20 ng/mL | Reliable systemic levels | Pain, sterile abscess, allergic reaction |\n| Oral dydrogesterone | 30 mg/day (10 mg TID) | Low measurable P4 | Convenient, non-inferior (LOTUS I/II) | Not standard in US; hepatic metabolism |\n| Subcutaneous (Prolutex) | 25 mg/day | Comparable to IM | Less painful than IM | Injection site reactions |"
+      },
+      {
+        "title": "ESHRE Perspective",
+        "content": "The ESHRE 2025 COS guideline (ESHRE-GL-001) provides detailed luteal phase support recommendations that complement the ASRM position.\n\n**Progesterone is recommended** for LPS (Strong, very low quality). Any non-oral administration route is acceptable (GPP). ESHRE provides specific dosing: IM 50 mg daily, SC 25 mg daily, vaginal gel 90 mg daily, micronized vaginal capsules 200 mg TID, suppositories 100 mg BID-TID, pessary 400 mg BID.\n\n**Dydrogesterone** is probably recommended for LPS (Conditional, high quality), with a cautionary note about reported associations with congenital malformations (observed but not causal).\n\n**hCG as luteal support (1,500 IU)** in hCG-triggered cycles is NOT recommended (Strong, moderate quality). ESHRE upgraded this from Conditional (2020) to Strong (2025).\n\n**Trigger-day progesterone measurement** is a new 2025 recommendation: it is probably recommended to measure serum progesterone on the day of final oocyte maturation for fresh ET cycles (Conditional). The Venetis 2013 meta-analysis (55,199 cycles) showed progesterone >0.8 ng/mL is associated with decreased LBR in a dose-dependent fashion (OR 0.72 at 0.8-1.1, OR 0.62 at 1.5-1.75 ng/mL). The effect is mediated through endometrial advancement, not oocyte quality. In freeze-all cycles, trigger-day progesterone measurement is NOT recommended.\n\n**ESHRE vs ASRM Comparison:**\n| Issue | ESHRE 2025 Position | ASRM Position |\n|-------|---------------------|---------------|\n| Trigger-day progesterone measurement | Probably recommended for fresh ET (>0.8 ng/mL threshold) | Progesterone elevation recognized; no measurement recommendation |\n| hCG 1,500 IU for LPS | NOT recommended (Strong, upgraded) | Not specifically addressed at this dose |\n| Dydrogesterone | Probably recommended (Conditional, high quality) | Not widely addressed (limited US availability) |\n| Estradiol addition to P4 | Probably not recommended | Mixed evidence, commonly used after agonist trigger |"
       }
     ],
     "knowCold": [
@@ -555,7 +628,9 @@
       "Dual trigger (agonist + hCG 1,500 IU) protocol requires intensive LPS: P4 100 mg IM daily + E2 6 mg daily",
       "Luteoplacental shift occurs at 7-9 weeks; most centers continue LPS through 8-10 weeks",
       "Estradiol supplementation beyond progesterone shows no consistent benefit after hCG trigger (meta-analyses)",
-      "Suboptimal agonist trigger response (LH <15): 5.2% overall, 25% when trigger-day LH undetectable"
+      "Suboptimal agonist trigger response (LH <15): 5.2% overall, 25% when trigger-day LH undetectable",
+      "ESHRE 2025: trigger-day progesterone >0.8 ng/mL associated with decreased LBR (Venetis 2013, 55,199 cycles); measurement probably recommended for fresh ET",
+      "ESHRE 2025: hCG 1,500 IU for luteal support in hCG-triggered cycles is NOT recommended (Strong, upgraded from Conditional)"
     ],
     "boardTraps": [
       {
@@ -581,13 +656,18 @@
       {
         "trap": "Adding estradiol supplementation to progesterone in all IVF cycles.",
         "truth": "After standard hCG trigger, meta-analyses show no consistent benefit of adding estradiol to progesterone. Estradiol supplementation has a more rational basis after GnRH agonist trigger where both hormones collapse, but even there evidence is limited."
+      },
+      {
+        "trap": "Ignoring trigger-day progesterone before fresh embryo transfer. ESHRE 2025 now recommends measurement (Conditional), with >0.8 ng/mL threshold linked to decreased LBR. Consider freeze-all if elevated progesterone combined with other factors.",
+        "truth": ""
       }
     ],
     "relatedCards": [],
     "relatedNumbers": [],
     "citations": [
       "ASRM-PCD-016",
-      "ASRM-PCD-035"
+      "ASRM-PCD-035",
+      "ESHRE-GL-001"
     ]
   },
   {
@@ -733,6 +813,10 @@
       {
         "title": "Embryo Adhesion Compounds and Adjuncts",
         "content": "Embryo adhesion compounds -- primarily hyaluronan-enriched transfer media (EmbryoGlue) -- represent a separate category of embryo transfer adjuncts. Hyaluronan (hyaluronic acid) is a glycosaminoglycan present in the endometrial surface during the implantation window, and exogenous supplementation in transfer media is proposed to enhance embryo-endometrium adhesion. A Cochrane meta-analysis of 17 RCTs (n=3,898) found a small but statistically significant improvement in clinical pregnancy rate (RR 1.12, 95% CI 1.02-1.24) and live birth rate (RR 1.12, 95% CI 1.00-1.26) with hyaluronan-enriched media. However, the effect size is modest, the confidence interval for LBR touches 1.0, and the clinical significance remains debated.\n\nOther adjuncts that have been evaluated and found lacking include: intrauterine injection of hCG before embryo transfer (small positive studies but inconsistent results and no ASRM recommendation), platelet-rich plasma endometrial infusion (no high-quality RCT evidence), and granulocyte colony-stimulating factor (G-CSF) intrauterine infusion (limited primarily to thin endometrium cases, unproven for routine use). None of these have Grade A evidence or ASRM Practice Committee endorsement for routine clinical use.\n\nFor board purposes, the key takeaway across all embryo transfer adjuncts is that the interventions with the strongest evidence base remain ultrasound-guided transfer (LBR OR 1.47), soft catheters (RR 1.36), cervical mucus removal (LBR 33.6% vs. 17.4%), and avoiding bed rest post-transfer (LBR 56.7% vs. 41.6%) -- all from ASRM-PCD-062. AH and adhesion compounds have substantially weaker evidence and carry potential risks (MZT, reduced LBR in specific populations) that outweigh unproven benefits."
+      },
+      {
+        "title": "ESHRE Perspective",
+        "content": "The ESHRE ART Add-Ons guideline (ESHRE-GL-012, 2023) provides definitive positions on both assisted hatching and embryo adhesion compounds.\n\n**Assisted hatching:** NOT recommended. Cochrane (14 RCTs, n=2,849): no significant LBR benefit (OR 1.09, I2=20%). ESHRE flags concern for increased monozygotic twinning. No identified subgroup benefits.\n\n**Hyaluronic acid (HA) in transfer media:** RECOMMENDED. This is one of only 4 add-ons receiving any positive recommendation from ESHRE. Cochrane (26 RCTs, 6,704 women): increased LBR with high HA concentration (RR 1.21, 95% CI 1.1-1.70; 10 RCTs, n=4,066; NNT=14). Effect seen across cleavage and blastocyst, fresh and frozen, good and poor prognosis.\n\n**Endometrial scratching:** Currently NOT recommended. Cochrane (37 RCTs, 8,786 women): unclear LBR effect (OR 1.12, 95% CI 0.98-1.28). No subgroup benefit including women with >=2 prior failed cycles. The Lensen NEJM 2019 trial (largest RCT) showed no benefit.\n\n**ESHRE vs ASRM Comparison:**\n| Issue | ESHRE 2023 Position | ASRM Position |\n|-------|---------------------|---------------|\n| Assisted hatching | NOT recommended (OR 1.09, no benefit) | NOT routinely recommended (PCD-027) |\n| HA transfer media (EmbryoGlue) | RECOMMENDED (RR 1.21, NNT=14) | No specific guidance |\n| Endometrial scratching | NOT recommended (OR 1.12, NS) | No dedicated position |"
       }
     ],
     "knowCold": [
@@ -744,7 +828,9 @@
       "Laser AH: infrared diode, 1,480 nm wavelength (replaced Tyrode solution and mechanical methods)",
       "Hyaluronan-enriched media (EmbryoGlue): Cochrane LBR RR 1.12 (95% CI 1.00-1.26) -- borderline significance",
       "Strongest ET interventions remain: US guidance (OR 1.47), soft catheter (RR 1.36), mucus removal, no bed rest (ASRM-PCD-062)",
-      "Sagoskin RCT (n=203, good prognosis): LBR 47% AH vs. 46% control (P=0.90)"
+      "Sagoskin RCT (n=203, good prognosis): LBR 47% AH vs. 46% control (P=0.90)",
+      "ESHRE Add-Ons 2023: hyaluronic acid in transfer media is RECOMMENDED -- one of only 4 add-ons with positive ESHRE recommendation (RR 1.21, NNT=14, 26 RCTs)",
+      "ESHRE Add-Ons 2023: endometrial scratching NOT recommended -- Cochrane 37 RCTs (n=8,786): OR 1.12 (0.98-1.28); Lensen NEJM 2019 showed no benefit"
     ],
     "boardTraps": [
       {
@@ -780,7 +866,8 @@
     ],
     "citations": [
       "ASRM-PCD-027",
-      "ASRM-PCD-062"
+      "ASRM-PCD-062",
+      "ESHRE-GL-012"
     ]
   },
   {
@@ -797,6 +884,10 @@
       {
         "title": "Clinical Protocols and Outcomes",
         "content": "Follicle priming before retrieval is essential for optimizing IVM outcomes. Three priming strategies have been compared in an RCT of 400 women with normal ovaries: combined FSH and hCG priming yielded 26.5% clinical pregnancy rate versus 13.7% (FSH alone), 11.8% (no priming), and 5.4% (hCG alone). ASRM rates this as Grade A evidence, making combined priming the recommended approach. FSH is given for 3-6 days, with retrieval on days 7-10; hCG (10,000 IU) is administered 36 hours before retrieval. With FSH+hCG priming, approximately 20% of recovered oocytes will have already matured in vivo.\n\nOocyte retrieval for IVM uses lower aspiration pressure (80-120 mmHg) than conventional IVF to preserve cumulus-oocyte complexes, with 16-20 gauge needles. Excessive pressure strips cumulus cells, which are critical for oocyte maturation signaling. Lead follicle diameter should generally remain below 10-13 mm; follicles >13 mm are associated with reduced oocyte yield from nondominant follicles due to FSH withdrawal-induced atresia.\n\nFertilization can employ either IVF or ICSI. A sibling oocyte RCT in PCOS patients showed no difference in fertilization rates or blastocyst development between the two methods. However, an important paradox exists: without prior gonadotropin exposure, ICSI achieves higher fertilization (69.3% vs. 37.7%) but LOWER implantation (14.8% vs. 24.2%) and clinical pregnancy (20.0% vs. 34.5%) compared to conventional IVF. This IVM fertilization paradox remains unexplained.\n\nLarge outcome studies in PCOS: 921 women achieved cumulative live birth rate of 33.7% per cycle with FSH+hCG priming. A comparison study (919 women with high AFC) showed IVM 39.3% versus conventional IVF 49.8% cumulative LBR -- lower but clinically acceptable given the dramatically reduced OHSS risk.\n\nVitrification of IVM oocytes is NOT recommended (ASRM Grade B). Survival after vitrification drops to 59.8%, and take-home baby rates fall from 25.9% (fresh) to 8.9% (vitrified). The freeze-all strategy using vitrified IVM EMBRYOS (not oocytes) appears more promising, with miscarriage rates dramatically lower in frozen transfers (4.5%) versus fresh (36.8%).\n\nThe pre-IVM step represents the most promising technical advance. Forskolin and/or C-type natriuretic peptide (CNP) maintain oocytes in GV stage for up to 24 hours, preventing premature meiotic resumption and allowing cytoplasmic maturation to progress. Combined with improved IVM medium containing amphiregulin and FSH, this approach has increased maturation rates and good-quality blastocyst yields. Epigenetic safety data are reassuring: chromosome constitution, DNA methylation, and imprinted gene expression appear normal after pre-IVM/IVM.\n\nIVM also has a role in fertility preservation: oocytes can be retrieved in either follicular or luteal phase (248 breast cancer patients showed no major differences), and IVM of oocytes from thawed ovarian tissue achieves maturity rates of 28.2% (postmenarchal), 15.5% (premenarchal), and 4.9% (<5 years old)."
+      },
+      {
+        "title": "ESHRE Perspective",
+        "content": "The ESHRE ART Add-Ons guideline (ESHRE-GL-012, 2023) rates clinical IVM and rescue IVM/natural cycle IVF/M as \"currently not recommended for routine clinical use.\" ESHRE cites lower LBR than conventional IVF/ICSI, limited long-term safety data, and common meiotic defects in rescue IVM oocytes.\n\nESHRE also evaluates in vitro activation of dormant follicles (IVA) as NOT recommended: only 3 live births from 51 women with classic IVA; 15 from 126 women with drug-free IVA. IVA should remain within strict research protocols for POI patients only.\n\nThis is more conservative than ASRM-PCD-043 (2021), which declares IVM \"no longer experimental\" for appropriately selected patients (particularly PCOS).\n\n**ESHRE vs ASRM Comparison:**\n| Issue | ESHRE 2023 Position | ASRM Position |\n|-------|---------------------|---------------|\n| Clinical IVM | Not recommended for routine use | No longer experimental; acceptable for selected patients |\n| IVA for POI | NOT recommended; research only | Not specifically addressed |"
       }
     ],
     "knowCold": [
@@ -809,7 +900,8 @@
       "Lead follicle >13 mm associated with reduced oocyte yield from nondominant follicle atresia",
       "Aspiration pressure: 80-120 mmHg for IVM (lower than conventional); excessive pressure strips critical cumulus cells",
       "Pre-IVM step (forskolin/CNP): maintains GV stage up to 24 hours, improves cytoplasmic maturation -- most promising advance",
-      "IVM from thawed ovarian tissue: maturity 28.2% postmenarchal, 15.5% premenarchal, 4.9% <5 years old"
+      "IVM from thawed ovarian tissue: maturity 28.2% postmenarchal, 15.5% premenarchal, 4.9% <5 years old",
+      "ESHRE Add-Ons 2023: IVM is NOT recommended for routine use -- more conservative than ASRM-PCD-043, which considers IVM acceptable for selected PCOS patients"
     ],
     "boardTraps": [
       {
@@ -835,13 +927,18 @@
       {
         "trap": "Using hCG priming alone for IVM without FSH.",
         "truth": "The RCT of 400 women showed hCG-alone priming yielded only 5.4% CPR -- the WORST of all four groups. Combined FSH+hCG priming at 26.5% was the clear winner (Grade A)."
+      },
+      {
+        "trap": "Conflating ESHRE and ASRM positions on IVM. ESHRE (2023) rates IVM as not recommended for routine use, while ASRM (2021) considers IVM no longer experimental for selected patients. Know which guideline applies.",
+        "truth": ""
       }
     ],
     "relatedCards": [],
     "relatedNumbers": [],
     "citations": [
       "ASRM-PCD-043",
-      "ASRM-PCD-001"
+      "ASRM-PCD-001",
+      "ESHRE-GL-012"
     ]
   },
   {
@@ -862,6 +959,10 @@
       {
         "title": "Staffing and Regulatory Framework",
         "content": "Staffing requirements scale with cycle volume. For 1-150 cycles, 2-3 embryologists are the minimum; 151-300 cycles require 3-4; 301-600 require 4-5; above 600 cycles, add one embryologist per additional 150 cycles (ASRM-PCD-026). All embryologists must perform a minimum of 20 procedures annually to maintain competency.\n\nThe regulatory framework spans multiple agencies: CLIA (42 CFR 493) governs clinical lab operations; FDA (21 CFR Part 1271) governs human cells, tissues, and cellular/tissue-based products; OSHA (29 CFR 1910.1030 and 1910.1450) governs bloodborne pathogen and chemical hygiene standards. For semen analysis, the WHO Manual 5th edition is the recognized standard protocol; abstinence of 2-7 days is required, with liquefaction at 30-60 minutes at room temperature. Two or more semen analyses over several weeks represent the most accurate assessment.\n\nCryopreservation safety: specimens require dry liquid nitrogen shippers ensuring temperature below -150 degrees C. Alarm systems on LN2 tanks are mandatory, with remote alerting preferred. A disaster preparedness plan is required for all ART laboratories, addressing cryotank rescue, culture specimen contingency, extended power outages, and supply shortages."
+      },
+      {
+        "title": "ESHRE Perspective",
+        "content": "The ESHRE ART Add-Ons guideline (ESHRE-GL-012, 2023) addresses time-lapse imaging directly: NOT recommended as a tool to improve LBR. Cochrane: insufficient evidence (OR 0.91 for OPR, n=826, I2=33%). ESHRE specifically states TLI is useful for research, teaching, and QC, but should NOT be charged as an add-on when used only for these purposes.\n\nESHRE also addresses non-invasive PGT (niPGT) from spent media or blastocoele fluid: currently NOT recommended for routine clinical use (research phase only).\n\nBoth align with ASRM's position that time-lapse is not standard practice (PCD-026).\n\n**ESHRE vs ASRM Comparison:**\n| Issue | ESHRE 2023 Position | ASRM Position |\n|-------|---------------------|---------------|\n| Time-lapse imaging | NOT recommended for LBR; research/QC use only | Not standard practice (PCD-026) |\n| niPGT | NOT recommended; research only | Not specifically addressed |\n| Charging for TLI | Should NOT be charged as add-on | Not addressed |"
       }
     ],
     "knowCold": [
@@ -874,7 +975,8 @@
       "Time-lapse morphokinetic monitoring: NOT proven to improve LBR, NOT standard practice (ASRM-PCD-026)",
       "KPIs: fertilization rate, ICSI degeneration rate, blastulation rate, cryo survival rate (ASRM-PCD-067)",
       "Staffing: 2-3 embryologists for <=150 cycles; +1 per additional 150 cycles above 600",
-      "Day 7 blastocysts: reduced euploidy (40.5% vs. 54.7%) and implantation (OR 0.28-0.32) -- select day 5/6 when available"
+      "Day 7 blastocysts: reduced euploidy (40.5% vs. 54.7%) and implantation (OR 0.28-0.32) -- select day 5/6 when available",
+      "ESHRE Add-Ons 2023: TLI should NOT be charged as an add-on when used only for research/teaching/QC purposes"
     ],
     "boardTraps": [
       {
@@ -912,7 +1014,8 @@
       "ASRM-PCD-026",
       "ASRM-PCD-067",
       "ASRM-PCD-041",
-      "ASRM-PCD-056"
+      "ASRM-PCD-056",
+      "ESHRE-GL-012"
     ]
   },
   {
@@ -937,6 +1040,10 @@
       {
         "title": "Evidence & Landmark Trials",
         "content": "Cochrane Antagonist vs. Agonist (73 RCTs): OHSS OR 0.61 (0.51-0.72)\n\nAgonist Trigger High-Risk RCT: 0% vs. 31% OHSS\n\nCochrane Agonist Trigger (17 RCTs): OHSS OR 0.15 autologous; OR 0.05 donor\n\nCabergoline Systematic Review: OHSS RR 0.38 (0.29-0.51); pregnancy RR 1.02 (no impact)\n\nFreeze-All Meta-Analysis: OHSS OR 0.26 (0.17-0.39); ongoing pregnancy OR 0.95\n\nMulticenter Antagonist RCT: Severe OHSS 5.1% vs. 8.9% (P=0.02)"
+      },
+      {
+        "title": "ESHRE Perspective",
+        "content": "The ESHRE 2025 COS guideline (ESHRE-GL-001) updates the OHSS follicle threshold and adds new prevention strategies.\n\n**Follicle threshold change:** ESHRE updated the OHSS risk threshold from >=18 follicles (2020) to >=19 follicles of >=11 mm (2025) in GnRH agonist cycles. This is based on Griesinger et al. 2016 analysis of the Engage/Ensure/Trust trials showing 19 follicles of >=11mm predicted moderate-severe OHSS with 62.3% sensitivity/75.6% specificity (ROC-AUC 0.73). The 2025 version specifies BOTH count AND size, which was implicit but unstated in 2020.\n\n**Dopamine agonists -- NEW recommendation:** ESHRE 2025 now recommends dopamine agonists to decrease early OHSS risk, particularly in patients receiving hCG trigger (Strong, moderate quality). This REVERSES the 2020 position that cabergoline was \"not recommended\" when GnRH agonist trigger was used.\n\n**Freeze-all language:** ESHRE shifted wording from \"eliminate\" (2020) to \"minimise\" (2025), acknowledging OHSS can still occur rarely despite freeze-all.\n\n**Dual trigger in high responders:** ESHRE 2025 states dual trigger (agonist + hCG) is probably NOT recommended for high responders (Conditional).\n\n**ESHRE vs ASRM Comparison:**\n| Issue | ESHRE 2025 Position | ASRM Position |\n|-------|---------------------|---------------|\n| OHSS follicle threshold | >=19 follicles of >=11 mm (agonist cycles) | Not specifically quantified at this precision |\n| Dopamine agonists | Recommended for hCG-triggered cycles (Strong) | Cabergoline: Grade A, RR 0.38 (starting on trigger day) |\n| Freeze-all language | \"Minimise\" risk | \"Substantially reduce\" risk |\n| Dual trigger for high responders | Probably NOT recommended | Listed as option with OHSS 5% vs 14% |\n| Coasting | GnRH agonist trigger + freeze-all preferred | Grade C, not primary strategy |"
       }
     ],
     "knowCold": [
@@ -949,7 +1056,10 @@
       "Cabergoline: 0.25-0.5 mg/day x 8 days from trigger day; mechanism = VEGFR-2 phosphorylation inhibition",
       "IV albumin: NOT recommended; detrimental pregnancy effect (OR 0.72)",
       "Black race: any OHSS OR 1.88, severe OR 2.93; Hispanic: OR 0.79",
-      "Oocytes >15: no additional LBR benefit; E2 >3,500-5,000 pg/mL: elevated risk"
+      "Oocytes >15: no additional LBR benefit; E2 >3,500-5,000 pg/mL: elevated risk",
+      "ESHRE 2025: OHSS threshold updated to >=19 follicles of >=11 mm (was >=18; Griesinger 2016, ROC-AUC 0.73)",
+      "ESHRE 2025: dopamine agonists NOW recommended for early OHSS prevention in hCG-triggered cycles (Strong) -- reverses 2020 position",
+      "ESHRE 2025: dual trigger probably NOT recommended for high responders (Conditional)"
     ],
     "boardTraps": [
       {
@@ -971,12 +1081,21 @@
       {
         "trap": "Treating 'critical weight gain >1 kg/24h' as merely concerning. It is a defining feature of critical OHSS warranting immediate hospitalization.",
         "truth": ""
+      },
+      {
+        "trap": "Using the old threshold of 18 follicles for OHSS prevention. ESHRE 2025 updated to >=19 follicles of >=11 mm, with explicit size specification.",
+        "truth": ""
+      },
+      {
+        "trap": "Assuming dopamine agonists have no role when hCG trigger is used. ESHRE 2025 reversed its prior position and now recommends dopamine agonists specifically for hCG-triggered cycles (Strong, moderate quality).",
+        "truth": ""
       }
     ],
     "relatedCards": [],
     "relatedNumbers": [],
     "citations": [
-      "ASRM-PCD-016"
+      "ASRM-PCD-016",
+      "ESHRE-GL-001"
     ]
   },
   {
@@ -1130,6 +1249,10 @@
       {
         "title": "Evidence & Landmark Trials",
         "content": "Forman Euploid eSET vs. Untested DET: eSET 60.7% vs. DET 65.1% ongoing pregnancy; dramatically reduced twins\n\nOI/OS Cancellation Cohort: Cancellation >3 follicles >=14mm limited multiples to 2%\n\nCochrane Letrozole vs. CC: Letrozole LBR OR 1.68 (1.42-1.99); multiples OR 0.69 (NS)\n\nSART GC Cycle Analysis: 78.6% >1 embryo transferred; 34% twins among deliveries\n\nMFPR Outcomes Data: Quad+ to twins: <28 wk PTB OR 0.30; <32 wk OR 0.36\n\nDonor Sperm IUI Cohort: Natural cycle vs. OS: ongoing multiples 2.4% vs. 10.8%"
+      },
+      {
+        "title": "ESHRE Perspective",
+        "content": "The ESHRE Embryo Transfer guideline (ESHRE-GL-010, 2024) provides the most absolute international eSET mandate: no single factor justifies DET when more than one embryo is available.\n\nESHRE systematically evaluated every proposed justification for DET and rejected all of them with Strong recommendations: female age (any), previous ART failures, duration of infertility, prior pregnancy/live birth, ovarian response (normal, low, or high), endometrial characteristics, cleavage-stage morphology, blastocyst quality (fresh or vitrified), time-lapse morphokinetics, and PGT-A results.\n\nMandatory eSET populations: donor oocyte cycles (Strong, Moderate), donated embryo transfers (Strong), and gestational carrier pregnancies (Strong). Transfer of >2 embryos is never recommended.\n\nCumulative LBR with eSET is explicitly stated as NOT inferior to DET. ESHRE also specifically states that transferring >=2 embryos with the intent to reduce is NOT recommended.\n\nThe ectopic pregnancy data strengthen the eSET argument: risk increases up to 20-fold with number of embryos transferred, regardless of developmental stage or freezing status.\n\n**ESHRE vs ASRM Comparison:**\n| Issue | ESHRE 2024 Position | ASRM Position |\n|-------|---------------------|---------------|\n| eSET for age >=38 | eSET recommended (Strong) | DET acceptable (unfavorable prognosis) |\n| Poor-quality vitrified blastocyst | eSET regardless (Strong) | Not specifically addressed |\n| Intent-to-reduce transfers | NOT recommended | Not addressed |\n| Cumulative LBR eSET vs DET | eSET not inferior | Broadly consistent |"
       }
     ],
     "knowCold": [
@@ -1142,7 +1265,9 @@
       "Letrozole vs. CC: LBR OR 1.68 with NO increase in multiples (OR 0.69, NS)",
       "GC cycles: SET strongly recommended; 34% twin rate when >1 embryo transferred (SART)",
       "Medical expenses: twins ~5x singleton; HOM ~20x; twins from treatment >20x vs. natural; HOM >100x",
-      "Preterm delivery: singleton 10% vs. twin 50% vs. triplet 92%; <1500g: 1.2% vs. 10.5% vs. 37.5%"
+      "Preterm delivery: singleton 10% vs. twin 50% vs. triplet 92%; <1500g: 1.2% vs. 10.5% vs. 37.5%",
+      "ESHRE 2024: even a 'poor quality' vitrified blastocyst should be transferred as SET -- morphology/quality never justifies DET",
+      "ESHRE 2024: transferring >=2 embryos with intent to reduce is NOT recommended (Strong)"
     ],
     "boardTraps": [
       {
@@ -1164,6 +1289,10 @@
       {
         "trap": "Assuming clomiphene and letrozole have equal multiple rates. Letrozole has a significantly lower multiple pregnancy rate (OR 0.69, though NS), which is why it is preferred as first-line.",
         "truth": ""
+      },
+      {
+        "trap": "Justifying DET based on poor blastocyst quality. ESHRE 2024 explicitly states SET should be applied regardless of vitrified blastocyst quality (Strong, Very Low quality).",
+        "truth": ""
       }
     ],
     "relatedCards": [],
@@ -1171,7 +1300,8 @@
     "citations": [
       "ASRM-PCD-028",
       "ASRM-PCD-033",
-      "ASRM-PCD-016"
+      "ASRM-PCD-016",
+      "ESHRE-GL-010"
     ]
   },
   {
@@ -1253,6 +1383,10 @@
       {
         "title": "Additional Prevention Strategies",
         "content": "The third Grade A strategy is adequate luteal support when using GnRH agonist trigger with fresh transfer. This overcomes the rapid luteolysis inherent to agonist trigger. Without supplementation, the deficient corpus luteum function drives the >50% LBR reduction. Protocols include intensive progesterone and estradiol supplementation, or the dual trigger approach.\n\nThe dual trigger protocol combines GnRH agonist with low-dose hCG to preserve some corpus luteum function while minimizing OHSS risk. The key RCT (n=190, high-risk patients) used triptorelin 0.4 mg plus hCG 1,500 IU with progesterone 100 mg IM daily and estradiol 6 mg daily, achieving OHSS 5% versus 14% (P=0.047) with equivalent pregnancy rates (51.6% vs. 52.6%). The dual trigger balances safety and efficacy for patients needing fresh transfer who are at elevated but not extreme risk.\n\nThe fourth Grade A strategy is cabergoline, a dopamine agonist that directly inhibits VEGFR-2 phosphorylation, the downstream mediator of OHSS pathophysiology. Dosing is 0.25-0.5 mg/day starting on hCG trigger day for 8 days. The systematic review (7 studies, n=858) showed RR 0.38 (95% CI 0.29-0.51) for OHSS with no pregnancy impact (RR 1.02). Individual RCTs demonstrated moderate OHSS reduction from 43.8% to 20.0% (P=0.04) and from 50% to 15% in high-risk patients (E2 >4,000, >20 follicles, P=0.04).\n\nThe fifth Grade A strategy is freeze-all for high-risk patients. A multicenter RCT (n=2,157) showed OHSS 0.6% versus 2.0% (P=0.005) with equivalent live birth rates (48.7% vs. 50.2%). Meta-analysis (8 studies, n=4,712) confirmed OHSS OR 0.26 (95% CI 0.17-0.39) and cumulative ongoing pregnancy OR 0.95 (95% CI 0.75-1.19). Freeze-all eliminates the endogenous hCG stimulus from implantation, preventing late-onset OHSS entirely.\n\nGrade B interventions include individualized gonadotropin dosing (follitropin delta by AMH/BMI: 50% lower moderate-severe OHSS, OR 0.50), low starting dose 100 IU versus 150 IU (OHSS 5.2% vs. 11.8%, RR 0.44), oral agents plus gonadotropins (OHSS OR 0.21), and metformin in PCOS patients on agonist protocols (RR 0.44, NOT effective in antagonist protocols).\n\nAgents explicitly NOT recommended: IV albumin (detrimental pregnancy effect, OR 0.72), coasting as primary strategy, hCG dose reduction as primary prevention, glucocorticoids in PCOS, luteal GnRH antagonist, aspirin, mifepristone, and myoinositol."
+      },
+      {
+        "title": "ESHRE Perspective",
+        "content": "The ESHRE 2025 COS guideline (ESHRE-GL-001) provides updated OHSS prevention recommendations that extend beyond the ASRM framework.\n\n**Dopamine agonists -- key reversal:** ESHRE 2025 now recommends dopamine agonists to decrease early OHSS risk in hCG-triggered cycles (Strong, moderate quality, Rec 119). The 2020 edition stated cabergoline/albumin were NOT recommended when GnRH agonist trigger was used. The 2025 update now specifically endorses dopamine agonists for the higher-risk hCG-triggered population.\n\n**Gonadotropin dose for high responders:** ESHRE recommends 100 to <150 IU starting dose for predicted high responders (Conditional, new 2025 rec). Based on Oudshoorn 2017 (521 women): OHSS 5.2% vs 11.8% (100 vs 150 IU), with comparable LBR.\n\n**Maximum gonadotropin dose for poor responders:** 300 IU (Strong). Doses of 400-600 IU show no LBR improvement.\n\n**GnRH agonist trigger with fresh ET:** NOT recommended in the general IVF population regardless of luteal support protocol (Strong, moderate quality). ESHRE is more restrictive than ASRM here.\n\n**ESHRE vs ASRM Comparison:**\n| Issue | ESHRE 2025 Position | ASRM Position |\n|-------|---------------------|---------------|\n| Dopamine agonists for OHSS | Recommended for hCG-triggered (Strong, NEW) | Grade A, RR 0.38 |\n| GnRH agonist trigger + fresh ET | NOT recommended (Strong) | Requires intensive luteal support or freeze-all |\n| Dual trigger for high responders | Probably NOT recommended | Option with caveats |\n| Low-dose gonadotropin for high responders | 100 to <150 IU (Conditional, NEW) | Not specifically quantified |\n| Max dose for poor responders | 300 IU (Strong) | Not specifically limited |"
       }
     ],
     "knowCold": [
@@ -1265,7 +1399,9 @@
       "Follitropin delta individualized by AMH/BMI: 50% lower moderate-severe OHSS (OR 0.50)",
       "Low-dose gonadotropins (100 vs. 150 IU): OHSS 5.2% vs. 11.8% (RR 0.44); no LBR difference",
       "IV albumin NOT recommended: detrimental pregnancy effect (OR 0.72)",
-      "Metformin effective in agonist protocols (RR 0.44) but NOT in antagonist protocols"
+      "Metformin effective in agonist protocols (RR 0.44) but NOT in antagonist protocols",
+      "ESHRE 2025: GnRH agonist trigger with fresh ET is NOT recommended in the general population, regardless of luteal support (Strong) -- more restrictive than ASRM",
+      "ESHRE 2025: starting gonadotropin dose for high responders should be 100 to <150 IU (Conditional, new) -- OHSS 5.2% vs 11.8% at 100 vs 150 IU"
     ],
     "boardTraps": [
       {
@@ -1291,6 +1427,10 @@
       {
         "trap": "Using coasting as a primary prevention strategy",
         "truth": "ASRM explicitly recommends against coasting as primary prevention (Grade C); may combine with cabergoline + freeze-all only when other options unavailable."
+      },
+      {
+        "trap": "Planning agonist trigger with fresh transfer in a general IVF population. ESHRE 2025 explicitly states this is NOT recommended regardless of luteal support protocol (Strong). Freeze-all is the intended companion for agonist trigger.",
+        "truth": ""
       }
     ],
     "relatedCards": [
@@ -1306,7 +1446,8 @@
     ],
     "citations": [
       "ASRM-PCD-016",
-      "ASRM-PCD-042"
+      "ASRM-PCD-042",
+      "ESHRE-GL-001"
     ]
   },
   {
@@ -1675,6 +1816,10 @@
       {
         "title": "Singleton Outcomes, Epigenetics, and Long-Term Data",
         "content": "For ART singletons specifically, a meta-analytic literature shows a relative risk of preterm birth of approximately 1.5-2.0 compared to naturally conceived singletons, and a relative risk of low birth weight (<2,500g) of approximately 1.6-1.8. These risks persist in singleton-only analyses controlling for maternal age, parity, and other confounders, suggesting a contribution from either the ART procedure or the underlying subfertility. Frozen embryo transfer (FET) singletons show higher birth weights and lower SGA rates compared to fresh transfer singletons, but paradoxically higher rates of large-for-gestational-age (LGA) and macrosomia, possibly related to the endometrial environment during a medicated FET cycle.\n\nThe vanishing twin phenomenon confounds singleton outcome analysis. Vanishing twin occurs in 12-38% of ART-resulting multiples. The surviving singleton from a vanishing twin pregnancy shows worse outcomes than a true singleton: mean birth weight approximately 120g lower (3,204g vs. 3,325g), SGA risk OR 2.78 (95% CI 1.11-7.14) when demise occurs after 8 weeks, and increased cerebral impairment risk RR 6.1 (95% CI 1.5-8.3). These outcomes improve the case for SET, as many apparent singletons from double embryo transfer are actually vanishing twin survivors.\n\nEpigenetic concerns in ART-conceived children center on imprinting disorders -- conditions caused by aberrant methylation of imprinted genes. Several case series have reported increased rates of Beckwith-Wiedemann syndrome (BWS, involving IGF2/H19 locus on chromosome 11p15) and possibly Angelman syndrome (UBE3A locus on 15q11-q13) in ART populations. The absolute risk remains very low (BWS incidence approximately 1 in 4,000-5,000 ART births versus 1 in 13,000-15,000 naturally conceived births), but the relative increase has raised questions about whether in vitro culture conditions, ovarian stimulation, or ICSI affect epigenetic reprogramming during early embryo development. The available evidence does not support routine screening of ART-conceived children for imprinting disorders, but clinicians should maintain awareness and investigate if clinical features arise.\n\nLong-term outcome data on ART-conceived children are accumulating but remain limited by the relative youth of the oldest IVF cohorts. Studies through childhood and adolescence have been broadly reassuring regarding growth, cardiovascular health, neurodevelopment, and cancer risk, though subtle differences in cardiovascular parameters (slightly higher blood pressure, vascular stiffness) have been reported in some cohorts. These findings require continued surveillance as ART-conceived populations age into adulthood.\n\n| Outcome | Singleton | Twin | Triplet |\n|---------|-----------|------|---------|\n| Mean birth weight (g) | 3,358 | 2,347 | 1,687 |\n| Delivery <37 weeks (%) | 10 | 50 | 92 |\n| Delivery <32 weeks (%) | 2 | 8 | 26 |\n| Neonates <2,500g (%) | 6.2 | 53.2 | 93.2 |\n| Neonates <1,500g (%) | 1.2 | 10.5 | 37.5 |"
+      },
+      {
+        "title": "ESHRE Perspective",
+        "content": "The ESHRE Embryo Transfer guideline (ESHRE-GL-010, 2024) provides comprehensive documentation of multiple pregnancy risks that strengthens the neonatal outcome argument for eSET.\n\n**Maternal risks documented by ESHRE:** Pre-eclampsia 3-7x increased in twins; gestational diabetes 2-3x; Caesarean section >60% for twins; antepartum/postpartum hemorrhage increased.\n\n**Neonatal risks documented by ESHRE:** Preterm birth <37 weeks in ~60% of twins, >90% of triplets; very preterm <32 weeks in 10-12% of twins vs 1-2% singletons; neonatal death 5-7x increased for twins; cerebral palsy increased.\n\n**Financial costs:** Direct costs 2-4x higher for twins through first 5 years. Indirect costs (sick leave, lost productivity) are substantial.\n\n**ESHRE vs ASRM data comparison:**\n| Outcome | ESHRE 2024 Data | ASRM Data |\n|---------|-----------------|------------|\n| Neonatal death (twins vs singleton) | 5-7x increased | Not specifically quantified |\n| Caesarean section rate (twins) | >60% | Not specifically quantified |\n| Long-term child costs (twins) | 2-3x through first 5 years | ~5x total medical expenses |\n| Pre-eclampsia (twins vs singleton) | 3-7x increased | 10-12% twin vs 6% singleton |"
       }
     ],
     "knowCold": [
@@ -1687,7 +1832,8 @@
       "Beckwith-Wiedemann syndrome: ~1 in 4,000-5,000 ART vs. 1 in 13,000-15,000 natural (elevated relative risk, low absolute risk)",
       "Routine screening for imprinting disorders NOT recommended; maintain awareness for clinical features",
       "Twins from infertility >20x natural rate; HOM >100x natural rate",
-      "Mean birth weight: singletons 3,358g, twins 2,347g, triplets 1,687g"
+      "Mean birth weight: singletons 3,358g, twins 2,347g, triplets 1,687g",
+      "ESHRE 2024: neonatal death 5-7x increased for twins vs singletons; Caesarean section rate >60% for twins"
     ],
     "boardTraps": [
       {
@@ -1720,7 +1866,8 @@
     "citations": [
       "ASRM-PCD-028",
       "ASRM-PCD-033",
-      "ASRM-PCD-008"
+      "ASRM-PCD-008",
+      "ESHRE-GL-010"
     ]
   },
   {
