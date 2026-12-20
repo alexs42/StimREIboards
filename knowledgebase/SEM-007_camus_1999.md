@@ -1,4 +1,6 @@
 # Pregnancy Rates after In-Vitro Fertilization in Cases of Tubal Infertility with and without Hydrosalpinx: a Meta-Analysis of Published Comparative Studies
+
+> **Correction 2026-12-20:** the citation for SEM-007 is Camus E et al. Hum Reprod 1999;14:1243-9 (PubMed ID 10325271; "Pregnancy rates after in-vitro fertilization in cases of tubal infertility with and without hydrosalpinx: a meta-analysis of published comparative studies"). It was stored as "Camus E et al. Hum Reprod 1999;14:1243-9" with PubMed ID 10573038, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **Seminal ID:** SEM-007 | **PMID:** 10573038 [VERIFY: batch-assigned PMID is incorrect; identifiable original article PMID is 10325271] | **Year:** 1999 | **Journal:** Hum Reprod
 **Coverage:** abstract-enriched
 **Abstract Status:** Recoverable original abstract and review summary available; local batch abstract file was mismatched.

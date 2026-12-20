@@ -1,5 +1,7 @@
 # Highly Efficient Vitrification Method for Cryopreservation of Human Oocytes
 
+> **Correction 2026-12-20:** the citation for SEM-014 is Kuwayama M et al. Reprod Biomed Online 2005;11:300-8 (PubMed ID 16176668; "Highly efficient vitrification method for cryopreservation of human oocytes"). It was stored as "Kuwayama et al. Reprod Biomed Online 2005" with PubMed ID 15820043, which is a different article. This note was already written from the corrected record.
+
 **SEM ID:** SEM-014 | **Batch PMID:** 15820043 | **Verified PMID:** 16176668 | **Year:** 2005 | **Category:** Seminal Paper
 **Coverage:** abstract-enriched
 **Source URL:** https://pubmed.ncbi.nlm.nih.gov/16176668/

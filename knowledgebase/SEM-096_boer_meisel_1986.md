@@ -1,4 +1,6 @@
 # Predicting the pregnancy outcome of patients treated for hydrosalpinx: a prospective study
+
+> **Correction 2026-12-20:** the citation for SEM-096 is Boer-Meisel ME et al. Fertil Steril 1986;45:23-9 (PubMed ID 3943648; "Predicting the pregnancy outcome in patients treated for hydrosalpinx: a prospective study"). It was stored as "Boer-Meisel et al. 1986" with PubMed ID 3729380, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 | **ID:** SEM-096 | **PMID:** 3729380 | **Year:** 1986 | **Category:** Seminal Paper | **Coverage:** abstract-enriched |
 
 ## Summary

@@ -1,5 +1,7 @@
 # Polycystic Ovary Syndrome and Endometrial Carcinoma
 
+> **Correction 2026-12-20:** the citation for SEM-026 is Hardiman P et al. Lancet 2003;361:1810-2 (PubMed ID 12781553; "Polycystic ovary syndrome and endometrial carcinoma"). It was stored as "Hardiman et al. Lancet 2003" with PubMed ID 12699953, which is a different article. This note was already written from the corrected record.
+
 **SEM ID:** SEM-026 | **Batch PMID:** 12699953 | **Verified PMID:** 12781553 | **Year:** 2003 | **Category:** Seminal Paper
 **Coverage:** abstract-enriched
 **Source URL:** https://pubmed.ncbi.nlm.nih.gov/12781553/

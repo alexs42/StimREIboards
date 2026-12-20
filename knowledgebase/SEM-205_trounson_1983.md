@@ -1,5 +1,7 @@
 # First Pregnancy After Embryo Donation (1983)
 
+> **Correction 2026-12-20:** the citation for SEM-205 is Trounson A et al. Br Med J (Clin Res Ed) 1983;286:835-8 (PubMed ID 6403104; "Pregnancy established in an infertile patient after transfer of a donated embryo fertilised in vitro"). It was stored as "Trounson A et al. J Reprod Fertil 1983;67:207-12" with PubMed ID 6822976, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
+
 **Authors:** Trounson A et al.  
 **Journal:** J Reprod Fertil  
 **PMID:** 6822976  

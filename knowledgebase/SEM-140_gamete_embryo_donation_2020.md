@@ -1,4 +1,6 @@
 # ASRM Ethics Committee: Interests, obligations, and rights in gamete and embryo donation (2020)
+
+> **Correction 2026-12-20:** the citation for SEM-140 is ASRM Ethics Committee. Fertil Steril 2019;111:664-670 (PubMed ID 30871766; "Interests, obligations, and rights in gamete and embryo donation: an Ethics Committee opinion"). It was stored as "ASRM Ethics Committee. Fertil Steril 2020;113:1139" with PubMed ID N/A, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-140 | **PMID:** N/A | **Year:** 2020 | **Category:** Professional Standard
 **Coverage:** reference-only
 

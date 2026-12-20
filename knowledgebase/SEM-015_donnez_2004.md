@@ -1,5 +1,7 @@
 # Livebirth after Orthotopic Transplantation of Cryopreserved Ovarian Tissue
 
+> **Correction 2026-12-20:** the citation for SEM-015 is Donnez J et al. Lancet 2004;364:1405-10 (first live birth after ovarian tissue transplantation) (PubMed ID 15488215; "Livebirth after orthotopic transplantation of cryopreserved ovarian tissue"). It was stored as "Donnez et al. Lancet 2004 (first live birth from tissue)" with PubMed ID 15364187, which is a different article. This note was already written from the corrected record.
+
 **SEM ID:** SEM-015 | **Batch PMID:** 15364187 | **Verified PMID:** 15488215 | **Year:** 2004 | **Category:** Seminal Paper
 **Coverage:** abstract-enriched
 **Source URL:** https://pubmed.ncbi.nlm.nih.gov/15488215/

@@ -1,4 +1,6 @@
 # Fertility of male survivors of childhood cancer: a report from the Childhood Cancer Survivor Study (CCSS)
+
+> **Correction 2026-12-20:** the citation for SEM-092 is Green DM et al. J Clin Oncol 2010;28:332-9 (CCSS) (PubMed ID 19949008; "Fertility of male survivors of childhood cancer: a report from the Childhood Cancer Survivor Study"). It was stored as "Green et al. Fertil Steril 2009 (CCSS)" with PubMed ID 19652068, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 | **ID:** SEM-092 | **PMID:** 19652068 | **Year:** 2009 | **Category:** Seminal Paper | **Coverage:** abstract-enriched |
 
 ## Summary

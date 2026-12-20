@@ -1,5 +1,7 @@
 # Prevalence of Impaired Glucose Tolerance and Diabetes in Women with Polycystic Ovary Syndrome
 
+> **Correction 2026-12-20:** the citation for SEM-022 is Ehrmann DA et al. Diabetes Care 1999;22:141-6 (PubMed ID 10333916; "Prevalence of impaired glucose tolerance and diabetes in women with polycystic ovary syndrome"). It was stored as "Ehrmann et al. Diabetes Care 1999" with PubMed ID 10333948, which is a different article. This note was already written from the corrected record.
+
 **SEM ID:** SEM-022 | **Batch PMID:** 10333948 | **Verified PMID:** 10333916 | **Year:** 1999 | **Category:** Seminal Paper
 **Coverage:** abstract-enriched
 **Source URL:** https://pubmed.ncbi.nlm.nih.gov/10333916/

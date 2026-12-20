@@ -1,4 +1,6 @@
 # Amenorrhea: An Approach to Diagnosis and Management
+
+> **Correction 2026-12-20:** the citation for SEM-099 is Klein DA et al. Am Fam Physician 2019;100:39-48 (PubMed ID 31259490; "Amenorrhea: A Systematic Approach to Diagnosis and Management"). It was stored as "Klein DA et al. Am Fam Physician 2019;100:39" with PubMed ID 31305037, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 | **ID:** SEM-099 | **PMID:** 31305037 | **Year:** 2019 | **Category:** Seminal Paper | **Coverage:** abstract-enriched |
 
 ## Summary

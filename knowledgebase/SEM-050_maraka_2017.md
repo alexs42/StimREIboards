@@ -1,4 +1,6 @@
 # Thyroid hormone treatment among pregnant women with subclinical hypothyroidism: US national assessment
+
+> **Correction 2026-12-20:** the citation for SEM-050 is Maraka S et al. BMJ 2017;356:i6865 (PubMed ID 28122781; "Thyroid hormone treatment among pregnant women with subclinical hypothyroidism: US national assessment"). It was stored as "Maraka et al. BMJ 2017;356:i6709" with PubMed ID 28052867, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-050 | **PMID:** 28122781 | **Year:** 2017 | **Category:** Seminal Paper
 **DOI:** 10.1136/bmj.i6865 | **Journal:** BMJ
 **Coverage:** full-text

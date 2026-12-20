@@ -1,4 +1,6 @@
 # Short-term outcomes of laparoscopic surgery for endometriosis in the management of subfertility
+
+> **Correction 2026-12-20:** the citation for SEM-067 is Sallam HN et al. Cochrane Database Syst Rev 2006;(1):CD004635 (PubMed ID 16437491; "Long-term pituitary down-regulation before in vitro fertilization (IVF) for women with endometriosis"). It was stored as "Sallam et al. Cochrane 2006" with PubMed ID 16437490, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **Seminal ID:** SEM-067 | **PMID:** 16437490 | **Year:** 2006 | **Journal:** Cochrane Database Syst Rev
 **Coverage:** abstract-enriched
 **Abstract Status:** The local PMID lookup for 16437490 resolved to an unrelated ketamine review in `SEMINAL_PAPERS/abstracts/batch_1.txt`; the batch title and board-context `keyFinding` are discordant, so this extract follows the assigned `keyFinding` only.

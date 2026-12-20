@@ -1,4 +1,6 @@
 # Sex Steroid Control of Gonadotropin Secretion in the Human Male. I. Effects of Testosterone Administration in Normal and Gonadotropin-Releasing Hormone-Deficient Men
+
+> **Correction 2026-12-20:** the citation for SEM-006 is Finkelstein JS et al. J Clin Endocrinol Metab 1991;73:609-20 (PubMed ID 1908484; "Sex steroid control of gonadotropin secretion in the human male. I. Effects of testosterone administration in normal and gonadotropin-releasing hormone-deficient men"). It was stored as "Finkelstein JS et al. J Clin Endocrinol Metab 1991;73:609" with PubMed ID 1809178, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **Seminal ID:** SEM-006 | **PMID:** 1809178 [VERIFY: batch-assigned PMID is incorrect for this paper; recoverable primary article PMID is 1908484] | **Year:** 1991 | **Journal:** J Clin Endocrinol Metab
 **Coverage:** abstract-enriched
 **Abstract Status:** Batch abstract file was mismatched locally; extract reconstructed from the recoverable PubMed abstract of the actual Finkelstein paper.

@@ -1,4 +1,6 @@
 ---
+
+> **Correction 2026-12-20:** the citation for SEM-179 is Vercellini P et al. Best Pract Res Clin Obstet Gynaecol 2008;22:275-306 (PubMed ID 18036995; "Endometriosis: current and future medical therapies"). It was stored as "Vercellini P et al. Hum Reprod Update 2009;15:441-61" with PubMed ID 19136455, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 id: SEM-179
 title: "Endometriosis: current and future medical therapies"
 authors: "Vercellini P et al."

@@ -1,5 +1,7 @@
 # In Vitro Fertilization with Single Euploid Blastocyst Transfer: A Randomized Controlled Trial
 
+> **Correction 2026-12-20:** the citation for SEM-013 is Forman EJ et al. Fertil Steril 2013;100:100-7.e1 (PubMed ID 23548942; "In vitro fertilization with single euploid blastocyst transfer: a randomized controlled trial"). It was stored as "Forman EJ et al. Fertil Steril 2013;100:100" with PubMed ID 23260857, which is a different article. This note was already written from the corrected record.
+
 **SEM ID:** SEM-013 | **Batch PMID:** 23260857 | **Verified PMID:** 23548942 | **Year:** 2013 | **Category:** Seminal Paper
 **Coverage:** abstract-enriched
 **Source URL:** https://pubmed.ncbi.nlm.nih.gov/23548942/

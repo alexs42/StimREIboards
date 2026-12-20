@@ -1,4 +1,6 @@
 # A new more detailed stratification of low responders to ovarian stimulation: from a poor ovarian response to a low prognosis concept
+
+> **Correction 2026-12-20:** the citation for SEM-165 is POSEIDON Group. Fertil Steril 2016;105:1452-3 (PubMed ID 26921622; "A new more detailed stratification of low responders to ovarian stimulation: from a poor ovarian response to a low prognosis concept"). It was stored as "Poseidon Group et al. Reprod Biomed Online 2018;36:131-7" with PubMed ID 29029832, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-165 | **PMID:** 26921622 [VERIFY — batch assignment listed 29029832] | **Year:** 2016 [VERIFY — batch assignment listed 2018] | **Category:** Seminal Paper
 **DOI:** 10.1016/j.fertnstert.2016.02.005 | **Journal:** Fertil Steril [VERIFY — batch assignment listed Reprod Biomed Online]
 **Coverage:** full-text [VERIFY — batch XML and local PDF are mismatched; extract anchored to the corrected PubMed record plus open-access POSEIDON explanatory papers that explicitly expand the original proposal]

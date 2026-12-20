@@ -1,5 +1,7 @@
 # Ovarian reserve parameters in female fertility assessment by anti-Mullerian hormone and antral follicle count (2015)
 
+> **Correction 2026-12-20:** the citation for SEM-112 is Birch Petersen K et al. Hum Reprod 2015;30:2364-75 (PubMed ID 26311148; "Ovarian reserve assessment in users of oral contraception seeking fertility advice on their reproductive lifespan"). It was stored as "Birch Petersen K et al. Hum Reprod 2015;30:2364" with PubMed ID 26269532, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
+
 **SEM-ID:** SEM-112  
 **PMID:** 26269532  
 **Authors:** Birch Petersen K et al.  

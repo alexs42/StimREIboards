@@ -1,4 +1,6 @@
 # Alfirevic Z et al. Cochrane Database Syst Rev 2013
+
+> **Correction 2026-12-20:** the citation for SEM-054 is Alfirevic Z et al. Cochrane Database Syst Rev 2013;(5):CD006066 (PubMed ID 23728657; "Continuous cardiotocography (CTG) as a form of electronic fetal monitoring (EFM) for fetal assessment during labour"). It was stored as "Alfirevic Z et al. Cochrane Database Syst Rev 2013" with PubMed ID 24314209, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **Seminal ID:** SEM-054 | **PMID:** 24314209 | **Year:** 2013 | **Journal:** Cochrane Database Syst Rev
 **Coverage:** abstract-enriched
 **Abstract Status:** No local abstract was found for PMID 24314209 in `SEMINAL_PAPERS/abstracts/`; this extract is derived from the batch `keyFinding` only.

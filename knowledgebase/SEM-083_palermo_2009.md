@@ -1,4 +1,6 @@
 # Pregnancies and livebirths in couples with male factor infertility treated with intracytoplasmic sperm injection: an analysis of 22 years of experience [VERIFY source-level citation corruption]
+
+> **Correction 2026-12-20:** SEM entry withdrawn. The citation stored for it ("Palermo GD et al. N Engl J Med 2009;361:27", PubMed ID 19516019) could not be matched to any publication, so the entry was removed from the study guide. Do not rely on this note.
 **ID:** SEM-083 | **PMID:** 19516019 [VERIFY: PubMed and local XML for this PMID correspond to an unrelated rat ovarian basic-science paper] | **Year:** 2009 | **Category:** Seminal Paper
 **DOI:** [VERIFY: not confirmable for the intended batch item] | **Journal:** N Engl J Med [VERIFY]
 **Coverage:** abstract-enriched

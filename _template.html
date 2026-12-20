@@ -326,6 +326,8 @@ h4{font-size:0.95rem;font-weight:600}
 .citation-card .cc-id{font-family:var(--font-mono);font-size:0.75rem;color:var(--accent-brass)}
 .citation-card .cc-title{font-weight:600;margin:4px 0}
 .citation-card .cc-meta{font-size:0.75rem;color:var(--text-secondary)}
+.citation-card .cc-newer{font-size:0.75rem;color:var(--accent-brass);margin-top:4px}
+.edition-note{font-size:0.8125rem;line-height:1.6;margin-top:12px;padding:10px 14px;border-left:3px solid var(--accent-brass);background:var(--accent-brass-dim);border-radius:0 6px 6px 0}
 .citation-card .cc-id.eshre{color:#2ea043}
 
 /* === PROGRESS VIEW === */
@@ -879,7 +881,7 @@ const TOPICS = /*TOPICS_DATA*/[];
 const TUTORIALS = /*TUTORIALS_DATA*/[];
 const SEMINAL_CITATIONS = /*SEMINAL_DATA*/[];
 
-const APP_VERSION = 'v0.97-beta';
+const APP_VERSION = 'v0.98-beta';
 
 // ======================== KEYBOARD ACCESS ========================
 // Most controls in this app are <div>/<span>/<tr> elements with a click handler. Each one is made
@@ -1634,12 +1636,16 @@ function renderCitations(el,domain){let items=CITATIONS;
   v.appendChild(filters);const list=h('div','');list.id='citation-list';v.appendChild(list);el.appendChild(v);
   buildCiteList(items);}
 
+function citeMeta(c){const parts=[];if(c.category)parts.push(c.category);
+  if(c.journal&&String(c.journal).indexOf(String(c.year))>=0)parts.push(c.journal);else{if(c.year)parts.push(String(c.year));if(c.journal)parts.push(c.journal);}
+  return parts.join(' | ');}
 function buildCiteList(items){const list=$('citation-list');if(!list)return;list.textContent='';
   if(!items.length){list.appendChild(h('p','muted','No citations loaded.'));return;}
   items.forEach(c=>{const card=h('div','citation-card');
     card.addEventListener('click',()=>showCitationDetail(c.id));
     card.appendChild(h('div','cc-id'+(c.id&&c.id.startsWith('ESHRE-')?' eshre':''),c.id));card.appendChild(h('div','cc-title',c.title));
-    card.appendChild(h('div','cc-meta',(c.category||'')+' | '+(c.year||'')+' '+(c.journal?'| '+c.journal:'')));
+    card.appendChild(h('div','cc-meta',citeMeta(c)));
+    if(c.supersededBy)card.appendChild(h('div','cc-newer','Newer edition published'));
     list.appendChild(card);});}
 
 function filterCites(){const q=($('cite-search')?.value||'').toLowerCase();
@@ -1663,7 +1669,7 @@ function showCitationDetail(id){const c=CITATIONS.find(x=>x.id===id);if(!c){show
   idDiv.textContent=c.id;modal.appendChild(idDiv);
   modal.appendChild(h('h3','',c.title));
   const meta=h('div','small muted');meta.style.marginTop='4px';
-  meta.textContent=(c.category||'')+' | '+(c.year||'')+' '+(c.journal?'| '+c.journal:'');modal.appendChild(meta);
+  meta.textContent=citeMeta(c);modal.appendChild(meta);
   if(c.url&&/^https?:\/\//i.test(c.url)){const link=document.createElement('a');link.href=c.url;link.target='_blank';link.rel='noopener';
     link.className='small';link.textContent=sourceLinkLabel(c.url);
     const ld=h('div','');ld.style.marginTop='8px';ld.appendChild(link);modal.appendChild(ld);}
@@ -1671,7 +1677,13 @@ function showCitationDetail(id){const c=CITATIONS.find(x=>x.id===id);if(!c){show
   if(c.doi&&!(c.url&&c.url.indexOf(c.doi)>=0)){const a=document.createElement('a');a.href='https://doi.org/'+c.doi;a.target='_blank';a.rel='noopener';a.textContent='DOI: '+c.doi;ids.appendChild(a);}
   const cpm=validPmid(c.pmid);if(cpm){if(ids.childNodes.length)ids.appendChild(document.createTextNode(' | '));const pm=document.createElement('a');pm.href='https://pubmed.ncbi.nlm.nih.gov/'+cpm+'/';pm.target='_blank';pm.rel='noopener';pm.textContent='PubMed '+cpm;ids.appendChild(pm);}
   if(ids.childNodes.length)modal.appendChild(ids);
-  /* extractFile removed from public display — internal tooling only */
+  // A newer edition of the cited document, or a note about it, is shown before the summary.
+  if(c.supersededBy){const sb=c.supersededBy;const box=h('div','edition-note');box.appendChild(h('strong','','Newer edition published: '));
+    if(sb.url&&/^https?:\/\//i.test(sb.url)){const a=document.createElement('a');a.href=sb.url;a.target='_blank';a.rel='noopener';a.textContent=sb.title||sb.url;box.appendChild(a);}
+    else box.appendChild(document.createTextNode(sb.title||''));
+    if(sb.citation)box.appendChild(document.createTextNode(' \u2014 '+sb.citation+'.'));
+    box.appendChild(document.createTextNode(' The study material here was written from the edition cited above.'));modal.appendChild(box);}
+  if(c.note)modal.appendChild(h('div','edition-note',c.note));
   if(c.summary){const sum=h('div','');sum.style.cssText='font-size:0.875rem;line-height:1.65;margin:16px 0;padding:16px 0;border-top:1px solid var(--border-subtle)';
     sum.textContent=c.summary;modal.appendChild(sum);}
   if(related.length){modal.appendChild(h('div','small',''+related.length+' flashcard'+(related.length>1?'s':'')+' reference this document'));
@@ -1711,6 +1723,8 @@ function showSeminalDetail(s){
     link.target='_blank';link.rel='noopener';link.className='small';link.textContent='View on PubMed (PMID: '+spm+') \u2197';
     var ld=h('div','');ld.style.marginTop='8px';ld.appendChild(link);modal.appendChild(ld);}
   else if(!s.sourceType){modal.appendChild(h('div','small muted','No PubMed record for this source.'));}
+  if(s.doi){var da=document.createElement('a');da.href='https://doi.org/'+s.doi;da.target='_blank';da.rel='noopener';da.className='small';da.textContent='DOI: '+s.doi;
+    var dd=h('div','');dd.style.marginTop='4px';dd.appendChild(da);modal.appendChild(dd);}
   if(s.domains&&s.domains.length){var domDiv=h('div','');domDiv.style.cssText='margin-top:10px;display:flex;flex-wrap:wrap;gap:6px';
     s.domains.forEach(function(did){var dm=DOMAINS.find(function(d){return d.id===did;});
       if(dm){var tag=h('span','citation-tag','D'+String(did).padStart(2,'0')+' '+dm.short);tag.style.cssText='font-size:0.7rem;color:'+dm.color;domDiv.appendChild(tag);}});

@@ -1,5 +1,7 @@
 # Infertility as a Disease (2023)
 
+> **Correction 2026-12-20:** the citation for SEM-058 is ASRM Practice Committee. Fertil Steril 2023;120:1170 (PubMed ID 40991339; "Definition of infertility: a committee opinion"). It was stored as "Practice Committee of ASRM. Fertil Steril 2023" with PubMed ID N/A, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
+
 **Authors:** Practice Committee of ASRM  
 **Journal:** Fertil Steril  
 **PMID:** N/A  

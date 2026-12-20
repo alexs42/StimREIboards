@@ -1,4 +1,6 @@
 # Obesity and reproduction: a committee opinion
+
+> **Correction 2026-12-20:** the citation for SEM-088 is ASRM Practice Committee. Fertil Steril 2021;116:1266-1285 (PubMed ID 34583840; "Obesity and reproduction: a committee opinion"). It was stored as "ASRM-PCD-032: Obesity and Reproduction 2021" with PubMed ID N/A, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-088 | **PMID:** N/A | **Year:** 2021 | **Category:** Practice Committee Opinion
 **Coverage:** reference-only
 

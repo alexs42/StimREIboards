@@ -1,5 +1,7 @@
 # Reproduction After Age 50 with Donor Oocytes (2009)
 
+> **Correction 2026-12-20:** the citation for SEM-204 is Sauer MV et al. Lancet 1993;341:321-3 (PubMed ID 8094110; "Pregnancy after age 50: application of oocyte donation to women after natural menopause"). It was stored as "Sauer MV et al. JAMA 2009;302:2235-6" with PubMed ID 19934425, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
+
 **Authors:** Sauer MV et al.  
 **Journal:** JAMA  
 **PMID:** 19934425  

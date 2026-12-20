@@ -1,5 +1,7 @@
 # Definition and Significance of Polycystic Ovarian Morphology: A Task Force Report from the Androgen Excess and Polycystic Ovary Syndrome Society
 
+> **Correction 2026-12-20:** the citation for SEM-024 is Dewailly D et al. Hum Reprod Update 2014;20:334-52 (PubMed ID 24345633; "Definition and significance of polycystic ovarian morphology: a task force report from the Androgen Excess and Polycystic Ovary Syndrome Society"). It was stored as "Dewailly et al. Hum Reprod Update 2014" with PubMed ID 24077980, which is a different article. This note was already written from the corrected record.
+
 **SEM ID:** SEM-024 | **Batch PMID:** 24077980 | **Verified PMID:** 24345633 | **Year:** 2014 | **Category:** Seminal Paper
 **Coverage:** abstract-enriched
 **Source URL:** https://pubmed.ncbi.nlm.nih.gov/24345633/

@@ -1,5 +1,7 @@
 Coverage: abstract-enriched
 
+> **Correction 2026-12-20:** the citation for SEM-071 is Broekmans FJ et al. Hum Reprod Update 2006;12:685-718 (PubMed ID 16891297; "A systematic review of tests predicting ovarian reserve and IVF outcome"). It was stored as "Broekmans et al. Hum Reprod Update 2006" with PubMed ID 16172111, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
+
 # SEM-071
 Citation: Broekmans et al. Hum Reprod Update. 2006.
 PMID (batch): 16172111

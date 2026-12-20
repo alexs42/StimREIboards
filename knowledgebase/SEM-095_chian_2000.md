@@ -1,4 +1,6 @@
 # IVM of oocytes retrieved from unstimulated PCOS patients
+
+> **Correction 2026-12-20:** the citation for SEM-095 is Chian RC et al. Hum Reprod 2000;15:165-70 (PubMed ID 10611207; "Prospective randomized study of human chorionic gonadotrophin priming before immature oocyte retrieval from unstimulated women with polycystic ovarian syndrome"). It was stored as "Chian et al. Fertil Steril 2000" with PubMed ID 11091815, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-095 | **PMID:** 11091815 [VERIFY: assigned PMID resolves locally to an unrelated Hosp Med comment rather than the intended REI paper] | **Year:** 2000 | **Category:** Seminal Paper
 **DOI:** [VERIFY: not recoverable from the assigned local source] | **Journal:** Fertil Steril
 **Coverage:** abstract-enriched [VERIFY: no title-matched abstract or full text was recoverable locally; clinical framing relies on assignment metadata and local IVM guidance]

@@ -1,4 +1,6 @@
 # In vitro fertilisation for unexplained subfertility
+
+> **Correction 2026-12-20:** the citation for SEM-061 is Pandian Z et al. Cochrane Database Syst Rev 2013;(7):CD003416 (PubMed ID 23897513; "Number of embryos for transfer following in vitro fertilisation or intra-cytoplasmic sperm injection"). It was stored as "Pandian Z et al. Cochrane Database Syst Rev 2013;7:CD003416" with PubMed ID 23897523, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **Seminal ID:** SEM-061 | **PMID:** 23897523 | **Year:** 2013 | **Journal:** Cochrane Database Syst Rev
 **Coverage:** abstract-enriched
 **Abstract Status:** The local PMID lookup for 23897523 resolved to an unrelated oral tuberculosis case report in `SEMINAL_PAPERS/abstracts/batch_1.txt`; no matching local abstract for this assigned study was identified, so this extract is derived from the batch `keyFinding` only.

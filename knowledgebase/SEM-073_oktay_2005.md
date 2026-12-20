@@ -1,5 +1,7 @@
 Coverage: abstract-enriched
 
+> **Correction 2026-12-20:** the citation for SEM-073 is Oktay K et al. J Clin Oncol 2005;23:4347-53 (PubMed ID 15824416; "Fertility preservation in breast cancer patients: a prospective controlled comparison of ovarian stimulation with tamoxifen and letrozole for embryo cryopreservation"). It was stored as "Oktay et al. JCO 2005" with PubMed ID 16172455, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
+
 # SEM-073
 Citation: Oktay et al. J Clin Oncol. 2005.
 PMID (batch): 16172455

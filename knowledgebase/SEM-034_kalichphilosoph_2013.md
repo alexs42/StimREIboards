@@ -1,4 +1,6 @@
 # Cyclophosphamide Triggers Follicle Activation and "Burnout"; AS101 Prevents Follicle Loss and Preserves Fertility
+
+> **Correction 2026-12-20:** the citation for SEM-034 is Kalich-Philosoph L et al. Sci Transl Med 2013;5:185ra62 (PubMed ID 23677591; "Cyclophosphamide triggers follicle activation and "burnout"; AS101 prevents follicle loss and preserves fertility"). It was stored as "Kalich-Philosoph et al. Sci Transl Med 2013" with PubMed ID 23303604, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-034 | **PMID:** 23677591 | **Year:** 2013 | **Category:** Seminal Paper
 **DOI:** 10.1126/scitranslmed.3005402 | **Journal:** Science Translational Medicine
 **Coverage:** full-text

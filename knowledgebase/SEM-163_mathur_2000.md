@@ -1,4 +1,6 @@
 # Incidence, risk factors, and outcome of ovarian hyperstimulation syndrome: a UK national survey
+
+> **Correction 2026-12-20:** SEM entry withdrawn. The citation stored for it ("Mathur RS et al. BMJ 2000;321:615", PubMed ID 10977843) could not be matched to any publication, so the entry was removed from the study guide. Do not rely on this note.
 **ID:** SEM-163 | **PMID:** 10977843 [VERIFY — batch-assigned PMID resolves to an unrelated BMJ article in the local and web source chain] | **Year:** 2000 | **Category:** Seminal Paper
 **DOI:** [VERIFY — correct DOI not recoverable from the assigned source package] | **Journal:** BMJ [VERIFY]
 **Coverage:** full-text [VERIFY — assigned XML is source-corrupted; extract uses batch metadata plus corroborating OHSS thrombosis literature]

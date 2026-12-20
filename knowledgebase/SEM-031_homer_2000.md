@@ -1,4 +1,6 @@
 # The Septate Uterus: A Review of Management and Reproductive Outcome
+
+> **Correction 2026-12-20:** the citation for SEM-031 is Homer HA et al. Fertil Steril 2000;73:1-14 (PubMed ID 10632403; "The septate uterus: a review of management and reproductive outcome"). It was stored as "Homer HA et al. Hum Reprod Update 2000;6:138" with PubMed ID 10756345, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-031 | **PMID:** 10632403 | **Year:** 2000 | **Category:** Seminal Paper
 **DOI:** 10.1016/S0015-0282(99)00480-X | **Journal:** Fertility and Sterility
 **Coverage:** abstract-enriched

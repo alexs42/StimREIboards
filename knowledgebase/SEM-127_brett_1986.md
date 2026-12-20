@@ -1,4 +1,6 @@
 # When patients request specific interventions: Defining the limits of the physician's obligation
+
+> **Correction 2026-12-20:** the citation for SEM-127 is Brett AS, McCullough LB. N Engl J Med 1986;315:1347-51 (PubMed ID 3773957; "When patients request specific interventions: Defining the limits of the physician's obligation"). It was stored as "Brett A et al. N Engl J Med 1986;315:1347" with PubMed ID 3796952, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-127 | **PMID:** 3796952 [VERIFY: assigned PMID resolves to an unrelated veterinary article; likely intended PubMed record is PMID 3773957] | **Year:** 1986 | **Category:** Seminal Paper
 **DOI:** 10.1056/NEJM198611203152109 | **Journal:** N Engl J Med
 **Coverage:** abstract-enriched

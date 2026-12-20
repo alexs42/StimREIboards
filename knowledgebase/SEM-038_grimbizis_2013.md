@@ -1,4 +1,6 @@
 # The ESHRE-ESGE Consensus on the Classification of Female Genital Tract Congenital Anomalies
+
+> **Correction 2026-12-20:** the citation for SEM-038 is Grimbizis GF et al. Hum Reprod 2013;28:2032-44 (PubMed ID 23771171; "The ESHRE/ESGE consensus on the classification of female genital tract congenital anomalies"). It was stored as "Grimbizis GF et al. Hum Reprod 2013;28:2032" with PubMed ID 23562942, which is a different article. This note was written before the correction and has not been re-derived from the corrected paper; treat its details as unverified.
 **ID:** SEM-038 | **PMID:** 23771171 | **Year:** 2013 | **Category:** Seminal Paper
 **DOI:** 10.1093/humrep/det098 | **Journal:** Human Reproduction
 **Coverage:** full-text
