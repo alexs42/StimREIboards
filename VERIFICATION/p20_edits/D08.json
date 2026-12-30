@@ -1,0 +1,2922 @@
+[
+  {
+    "finding": "D08-F001",
+    "asset": "KN-050",
+    "verdict": "PARTLY",
+    "old": "STAR trial ITT LBR (PGT-A)",
+    "new": "STAR trial ITT ongoing pregnancy rate (PGT-A)",
+    "why": "STAR measured ongoing pregnancy at 20 weeks, not live birth. Same replacement text as record 234 of the D07 packet.",
+    "source": {
+      "doc": "Munne S et al. (STAR trial). Fertil Steril 2019;112:1071-9 (PubMed abstract, PMID 31551155)",
+      "file": "src/seminal_abstracts/batch_2.txt",
+      "quote": "MAIN OUTCOME MEASURE(S): Ongoing pregnancy rate (OPR) at 20 weeks' gestation per embryo transfer. [...] The OPR was equivalent between the two arms, with no significant difference per embryo transfer (50% [137/274] vs. 46% [143/313]) or per intention to treat (ITT) at randomization (41.8% [138/330] vs. 43.5% [144/331])."
+    },
+    "n": 1,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "duplicate",
+      "note": "The same correction was already applied by an earlier packet."
+    },
+    "apply": false
+  },
+  {
+    "finding": "D08-F001",
+    "asset": "TT-D08-01",
+    "verdict": "PARTLY",
+    "old": "41.8% live birth rate with PGT-A versus 43.5% without",
+    "new": "41.8% ongoing pregnancy rate with PGT-A versus 43.5% without",
+    "why": "The 41.8% vs. 43.5% ITT figures are ongoing pregnancy rates at 20 weeks, not live birth rates.",
+    "source": {
+      "doc": "ASRM/SART committee opinion: The use of preimplantation genetic testing for aneuploidy. Fertil Steril 2024;122:421-34",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "The OPR at 20 weeks’ gestation was similar between the PGT-A and the control arms, with no signiﬁcant difference per embryo transfer (50% [137/274] vs. 46% [143/313], PGT-A vs. control, respectively) or per intention to treat (ITT) at randomization (41.8% [138/330] vs. 43.5% [144/331], PGT-A vs. control, respectively)."
+    },
+    "n": 2,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F001",
+    "asset": "D08-029",
+    "verdict": "PARTLY",
+    "old": "43.5% conventional (primary endpoint).",
+    "new": "43.5% conventional.",
+    "why": "The ITT comparison was not the primary endpoint; the main outcome measure was ongoing pregnancy per embryo transfer.",
+    "source": {
+      "doc": "Munne S et al. (STAR trial). Fertil Steril 2019;112:1071-9 (PubMed abstract, PMID 31551155)",
+      "file": "src/seminal_abstracts/batch_2.txt",
+      "quote": "MAIN OUTCOME MEASURE(S): Ongoing pregnancy rate (OPR) at 20 weeks' gestation per embryo transfer."
+    },
+    "n": 3,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F001",
+    "asset": "D08-029",
+    "verdict": "PARTLY",
+    "old": "The primary ITT analysis compared ongoing pregnancy rates",
+    "new": "The ITT analysis compared ongoing pregnancy rates",
+    "why": "Same error in the explanation: the ITT analysis was not the primary analysis.",
+    "source": {
+      "doc": "Munne S et al. (STAR trial). Fertil Steril 2019;112:1071-9 (PubMed abstract, PMID 31551155)",
+      "file": "src/seminal_abstracts/batch_2.txt",
+      "quote": "MAIN OUTCOME MEASURE(S): Ongoing pregnancy rate (OPR) at 20 weeks' gestation per embryo transfer."
+    },
+    "n": 4,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F001",
+    "asset": "D08-029",
+    "verdict": "PARTLY",
+    "old": "The per-transfer rate in the PGT-A group was higher (50% vs. 46%), reflecting the selection effect of transferring only euploid embryos.",
+    "new": "The primary endpoint, ongoing pregnancy per transfer, did not differ significantly between groups (50% vs. 46%).",
+    "why": "Places the primary-endpoint label on the per-transfer comparison, which showed no significant difference.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_abstracts/batch_2.txt",
+      "quote": "MAIN OUTCOME MEASURE(S): Ongoing pregnancy rate (OPR) at 20 weeks' gestation per \nembryo transfer.\nRESULT(S): A total of 661 women (average age 33.7 ± 3.6 years) were randomized \nto PGT-A (n = 330) or morphology alone (n = 331). The OPR was equivalent between \nthe two arms, with no significant difference per embryo transfer (50% [137/274] \nvs. 46% [143/313]) or per intention to treat (ITT) at randomization (41.8% \n[138/330] vs. 43.5% [144/331])."
+    },
+    "n": 5,
+    "authorNew": "The per-transfer rate, the trial's primary endpoint, was numerically but not significantly higher in the PGT-A group (50% vs. 46%), reflecting",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. STAR found no significant difference on its primary endpoint. The author still attributes the numerical gap to selection, which the comparison did not establish."
+    }
+  },
+  {
+    "finding": "D08-F001",
+    "asset": "D08-001",
+    "verdict": "PARTLY",
+    "old": "is the largest multicenter RCT of PGT-A",
+    "new": "is a large multicenter RCT of PGT-A",
+    "why": "STAR randomized 661 patients; the Yan trial described in the same explanation randomized 1,212.",
+    "source": {
+      "doc": "ASRM/SART committee opinion: The use of preimplantation genetic testing for aneuploidy. Fertil Steril 2024;122:421-34",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "Another multicenter randomized controlled noninferiority trial from 2021 randomized women in China between age 20 and 37 with 3 or more good-quality blastocysts to undergo PGT-A with NGS (n ¼ 606) vs. conventional IVF (n ¼ 606) (4)."
+    },
+    "n": 6,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F001",
+    "asset": "D08-002",
+    "verdict": "PARTLY",
+    "old": "Without the corresponding data on per-cycle cumulative LBR (which the STAR and China RCTs show is NOT improved)",
+    "new": "Without the corresponding intention-to-treat and cumulative data (ongoing pregnancy in STAR and cumulative LBR in the China RCT, neither improved)",
+    "why": "STAR did not measure cumulative live birth; its outcome was ongoing pregnancy after a single frozen transfer, per transfer and per ITT. Only the Yan trial measured cumulative live birth.",
+    "source": {
+      "doc": "ASRM/SART committee opinion: The use of preimplantation genetic testing for aneuploidy. Fertil Steril 2024;122:421-34",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "The OPR at 20 weeks’ gestation was similar between the PGT-A and the control arms, with no signiﬁcant difference per embryo transfer (50% [137/274] vs. 46% [143/313], PGT-A vs. control, respectively) or per intention to treat (ITT) at randomization (41.8% [138/330] vs. 43.5% [144/331], PGT-A vs. control, respectively)."
+    },
+    "n": 7,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F001",
+    "asset": "D08-028",
+    "verdict": "PARTLY",
+    "old": "showed NGS-based PGT-A does NOT improve cumulative LBR despite improving per-transfer rates",
+    "new": "showed no overall benefit of NGS-based PGT-A for ongoing pregnancy in STAR (per transfer or by ITT) or cumulative LBR in the China RCT. STAR found a per-transfer benefit only in a post hoc subgroup aged 35–40",
+    "why": "Cumulative live birth was the endpoint of the Yan trial only; STAR reported ongoing pregnancy at 20 weeks per transfer and per ITT.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_abstracts/batch_2.txt",
+      "quote": "CONCLUSION(S): PGT-A did not improve overall pregnancy outcomes in all women, as \nanalyzed per embryo transfer or per ITT. There was a significant increase in OPR \nper embryo transfer with the use of PGT-A in the subgroup of women aged \n35-40 years who had two or more embryos that could be biopsied, but this was not \nsignificant when analyzed by ITT."
+    },
+    "n": 8,
+    "authorNew": "showed NGS-based PGT-A does NOT improve ongoing pregnancy per ITT (STAR) or cumulative LBR (China RCT) despite improving per-transfer rates",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose a text of its own. STAR had no overall per-transfer benefit. Identify the post hoc signal so the following discussion of per-transfer gains has a valid referent, and reserve cumulative LBR for Yan (src/seminal_abstracts/batch_1.txt, lines 209–225)."
+    }
+  },
+  {
+    "finding": "D08-F001",
+    "asset": "D08-028",
+    "verdict": "PARTLY",
+    "old": "still does NOT improve cumulative LBR per stimulated cycle",
+    "new": "still does NOT improve ongoing pregnancy per ITT (STAR) or cumulative LBR (China RCT)",
+    "why": "Neither trial reported live birth per stimulated cycle: both randomized women who already had blastocysts, as ASRM points out, and STAR measured ongoing pregnancy.",
+    "source": {
+      "doc": "ASRM/SART committee opinion: The use of preimplantation genetic testing for aneuploidy. Fertil Steril 2024;122:421-34",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "Subjects participating in these RCTs are generally favorable-prognosis patients who have produced blastocysts for biopsy and analysis. A broader selection of patients with randomization at cycle start rather than blastulation would more appropriately address the applicability of wider use of this technology."
+    },
+    "n": 9,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F001",
+    "asset": "SEM-089",
+    "verdict": "PARTLY",
+    "old": "n=661 good-prognosis patients <39 years",
+    "new": "n=661 good-prognosis patients aged 25-40 years",
+    "why": "The trial enrolled women aged 25-40 years.",
+    "source": {
+      "doc": "Munne S et al. (STAR trial). Fertil Steril 2019;112:1071-9 (PubMed abstract, PMID 31551155)",
+      "file": "src/seminal_abstracts/batch_2.txt",
+      "quote": "PATIENT(S): Women aged 25-40 years undergoing IVF with at least two blastocysts that could be biopsied."
+    },
+    "n": 10,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F001",
+    "asset": "SEM-089",
+    "verdict": "PARTLY",
+    "old": "PGT-A showed a higher sustained implantation rate per transfer (50.8% vs 45.4%, NS primary endpoint P=0.36) but similar per-cycle and cumulative outcomes.",
+    "new": "Ongoing pregnancy rate at 20 weeks did not differ significantly per transfer (50% vs 46%, the primary endpoint) or per intention to treat (41.8% vs 43.5%).",
+    "why": "The record gave an outcome (sustained implantation), values (50.8% vs 45.4%) and a P value that are not in the paper; the endpoint was ongoing pregnancy at 20 weeks, 50% vs 46% per transfer and 41.8% vs 43.5% per ITT.",
+    "source": {
+      "doc": "Munne S et al. (STAR trial). Fertil Steril 2019;112:1071-9 (PubMed abstract, PMID 31551155)",
+      "file": "src/seminal_abstracts/batch_2.txt",
+      "quote": "MAIN OUTCOME MEASURE(S): Ongoing pregnancy rate (OPR) at 20 weeks' gestation per embryo transfer. [...] The OPR was equivalent between the two arms, with no significant difference per embryo transfer (50% [137/274] vs. 46% [143/313]) or per intention to treat (ITT) at randomization (41.8% [138/330] vs. 43.5% [144/331])."
+    },
+    "n": 11,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F002",
+    "asset": "SEM-008",
+    "verdict": "CONFIRMED",
+    "old": "(n=1,212 women aged 35-40)",
+    "new": "(n=1,212 subfertile women aged 20-37 with three or more good-quality blastocysts)",
+    "why": "The record described an advanced-maternal-age population; the trial enrolled women aged 20-37 with at least three good-quality blastocysts.",
+    "source": {
+      "doc": "Yan J et al. Live birth with or without PGT-A. N Engl J Med 2021;385:2047-58 (PubMed abstract, PMID 34818479)",
+      "file": "src/seminal_abstracts/batch_1.txt",
+      "quote": "we randomly assigned subfertile women with three or more good-quality blastocysts to undergo either PGT-A or conventional IVF; all the women were between 20 and 37 years of age."
+    },
+    "n": 12,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F002",
+    "asset": "SEM-008",
+    "verdict": "CONFIRMED",
+    "old": "Cumulative live birth rate per randomized patient was similar between groups (39.4% PGT-A vs 36.0% conventional, RR 1.09, 95% CI 0.89-1.34).",
+    "new": "Cumulative live birth rate after up to three transfers within 1 year was 77.2% with PGT-A vs 81.8% with conventional IVF (absolute difference -4.6 percentage points, 95% CI -9.2 to -0.0), so conventional IVF was noninferior.",
+    "why": "The figures 39.4% vs 36.0% and RR 1.09 are not from this trial. Cumulative live birth was 77.2% vs 81.8%.",
+    "source": {
+      "doc": "Yan J et al. Live birth with or without PGT-A. N Engl J Med 2021;385:2047-58 (PubMed abstract, PMID 34818479)",
+      "file": "src/seminal_abstracts/batch_1.txt",
+      "quote": "Live births occurred in 468 women (77.2%) in the PGT-A group and in 496 (81.8%) in the conventional-IVF group (absolute difference, -4.6 percentage points; 95% confidence interval [CI], -9.2 to -0.0; P<0.001). The cumulative frequency of clinical pregnancy loss was 8.7% and 12.6%, respectively (absolute difference, -3.9 percentage points; 95% CI, -7.5 to -0.2)."
+    },
+    "n": 13,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F002",
+    "asset": "SEM-008",
+    "verdict": "CONFIRMED",
+    "old": "PGT-A reduced miscarriage and shortened time to pregnancy but did not improve cumulative live birth rates when frozen embryo transfers were included.",
+    "new": "PGT-A lowered cumulative clinical pregnancy loss (8.7% vs 12.6%) but did not improve the cumulative live birth rate.",
+    "why": "The trial reported lower clinical pregnancy loss (8.7% vs 12.6%); ASRM notes that this did not translate into a higher cumulative live-birth rate or a shorter time to live birth.",
+    "source": {
+      "doc": "ASRM/SART committee opinion: The use of preimplantation genetic testing for aneuploidy. Fertil Steril 2024;122:421-34",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "Although the frequency of pregnancy loss among clinical pregnancies appeared to be lower in the PGT-A group, this differential did not translate into a higher cumulative live-birth rate or shorter mean time until a live birth."
+    },
+    "n": 14,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F002",
+    "asset": "SEM-008",
+    "verdict": "CONFIRMED",
+    "old": "PGT-A may reduce per-transfer miscarriage rates but does not clearly improve cumulative LBR in AMA patients",
+    "new": "PGT-A reduced cumulative clinical pregnancy loss without improving cumulative LBR in good-prognosis patients",
+    "why": "The trial population was women aged 20-37 with three or more good-quality blastocysts, not advanced maternal age.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_abstracts/batch_1.txt",
+      "quote": "Live births occurred in 468 women (77.2%) in the PGT-A \ngroup and in 496 (81.8%) in the conventional-IVF group (absolute difference, \n-4.6 percentage points; 95% confidence interval [CI], -9.2 to -0.0; P<0.001). \nThe cumulative frequency of clinical pregnancy loss was 8.7% and 12.6%, \nrespectively (absolute difference, -3.9 percentage points; 95% CI, -7.5 to \n-0.2)."
+    },
+    "n": 15,
+    "authorNew": "does not improve cumulative LBR in good-prognosis patients",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. Yan found lower cumulative clinical pregnancy loss, with similar loss results at each transfer. The proposed per-transfer pearl misstates the trial’s finding (https://www.obg.cuhk.edu.hk/wp-content/uploads/yan-birth-PGT-A-nejm-2021.pdf, p. 2053)."
+    }
+  },
+  {
+    "finding": "D08-F002",
+    "asset": "TS-D08-01",
+    "verdict": "CONFIRMED",
+    "old": "PMID 35480164",
+    "new": "PMID 34818479",
+    "why": "Wrong PubMed ID for Yan et al., N Engl J Med 2021.",
+    "source": {
+      "doc": "Yan J et al. Live birth with or without PGT-A. N Engl J Med 2021;385:2047-58 (PubMed abstract, PMID 34818479)",
+      "file": "src/seminal_abstracts/batch_1.txt",
+      "quote": "DOI: 10.1056/NEJMoa2103613 PMID: 34818479"
+    },
+    "n": 16,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F002",
+    "asset": "D08-023",
+    "verdict": "CONFIRMED",
+    "old": "is derived from the STAR trial and China RCT data showing minimal ITT benefit. This means 21 couples must undergo PGT-A instead of standard IVF for one additional live birth -- an extremely high NNT by any medical standard.",
+    "new": "is an observational estimate from a reanalysis of 2011-2012 US national ART data (Kushnir et al., 2016).",
+    "why": "ASRM attributes the number needed to treat to one study, its reference 12 (Kushnir VA et al., \"Effectiveness of in vitro fertilization with preimplantation genetic screening: a reanalysis of United States assisted reproductive technology data 2011-2012\", Fertil Steril 2016;106:75-9); it is not derived from the two RCTs.",
+    "source": {
+      "doc": "ASRM/SART committee opinion: The use of preimplantation genetic testing for aneuploidy. Fertil Steril 2024;122:421-34",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "PGT-A of embryos appeared to improve the likelihood of having a live birth among women >37 years, with 1 study showing that 21 cycles (or 35 embryo transfers) as the number needed to treat with PGT-A to have 1 additional live birth (12)."
+    },
+    "n": 17,
+    "authorNew": "comes from a reanalysis of 2011-2012 US national ART data (Kushnir et al., 2016), not from the STAR or China RCTs",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. Reference 12 is Kushnir’s registry reanalysis, as agy found. The next sentence still turns 21 cycles into 21 distinct couples who must be treated, an invalid change of unit and causal interpretation."
+    }
+  },
+  {
+    "finding": "D08-F003",
+    "asset": "D08-003",
+    "verdict": "PARTLY",
+    "old": "The OR of 0.65 means PGT-A REDUCES live birth rates by 35% in this population.",
+    "new": "The OR of 0.65 means 35% lower odds of live birth with PGT-A in this population.",
+    "why": "An odds ratio of 0.65 is a 35% reduction in the odds of live birth, not a 35% reduction in the live birth rate.",
+    "source": {
+      "doc": "ASRM/SART committee opinion: The use of preimplantation genetic testing for aneuploidy. Fertil Steril 2024;122:421-34",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "A retrospective cohort study on the basis of the SART database (2005–2013) suggested that the use of PGT-A is associated with reduced live-birth rates in donor oocyte cycles (odds ratio [OR], 0.65, 95% CI, 0.53– 0.80; P< .001) (24). However, this study did not account for embryos derived from frozen vs. fresh oocytes, slow freeze or vitriﬁcation, or cleavage vs. blastocyst biopsies."
+    },
+    "n": 18,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F003",
+    "asset": "D08-003",
+    "verdict": "PARTLY",
+    "old": "Board trap: PGT-A actually HARMS donor oocyte outcomes -- OR 0.65 means 35% reduction in LBR",
+    "new": "Board trap: OR 0.65 means 35% lower odds of live birth with PGT-A in the SART donor oocyte cohort",
+    "why": "Same odds-versus-rate error in the pearl.",
+    "source": {
+      "doc": "ASRM/SART committee opinion: The use of preimplantation genetic testing for aneuploidy. Fertil Steril 2024;122:421-34",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "A retrospective cohort study on the basis of the SART database (2005–2013) suggested that the use of PGT-A is associated with reduced live-birth rates in donor oocyte cycles (odds ratio [OR], 0.65, 95% CI, 0.53– 0.80; P< .001) (24). However, this study did not account for embryos derived from frozen vs. fresh oocytes, slow freeze or vitriﬁcation, or cleavage vs. blastocyst biopsies."
+    },
+    "n": 19,
+    "authorNew": "OR 0.65 means 35% lower odds of live birth",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The odds calculation is correct. The same pearl still claims proven harm, whereas the retrospective SART analysis shows an association and the same-donor study found no significant difference."
+    }
+  },
+  {
+    "finding": "D08-F003",
+    "asset": "D08-032",
+    "verdict": "PARTLY",
+    "old": "demonstrated that PGT-A in fresh donor oocyte cycles is associated",
+    "new": "demonstrated that PGT-A in donor oocyte cycles is associated",
+    "why": "The registry analysis was not restricted to fresh donor oocytes; ASRM notes that it did not distinguish fresh from frozen oocytes.",
+    "source": {
+      "doc": "ASRM/SART committee opinion: The use of preimplantation genetic testing for aneuploidy. Fertil Steril 2024;122:421-34",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "A retrospective cohort study on the basis of the SART database (2005–2013) suggested that the use of PGT-A is associated with reduced live-birth rates in donor oocyte cycles (odds ratio [OR], 0.65, 95% CI, 0.53– 0.80; P< .001) (24). However, this study did not account for embryos derived from frozen vs. fresh oocytes, slow freeze or vitriﬁcation, or cleavage vs. blastocyst biopsies."
+    },
+    "n": 20,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F003",
+    "asset": "D08-032",
+    "verdict": "PARTLY",
+    "old": "A vitrified donor oocyte sub-analysis showed no difference",
+    "new": "A separate same-donor paired cohort of vitrified donor oocytes showed no difference",
+    "why": "The 53.8% vs. 55.8% comparison is a separate paired cohort from an egg bank, not a sub-analysis of the registry study.",
+    "source": {
+      "doc": "ASRM/SART committee opinion: The use of preimplantation genetic testing for aneuploidy. Fertil Steril 2024;122:421-34",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "allowed the comparison of outcomes between PGT-A tested and untested embryos from the same donor (i.e., a single donor served as her own control because of the use of multiple egg lots from the same patient) and did not show a difference in live-birth rates after ﬁrst embryo transfer (53.8% in the PGT-A group vs. 55.8% in the no PGT-A group, P¼ .44)"
+    },
+    "n": 21,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F003",
+    "asset": "TT-D08-01",
+    "verdict": "PARTLY",
+    "old": "This is a Strong Recommendation against.",
+    "new": "The totality of evidence argues against routine use.",
+    "why": "The ASRM committee opinion issues no graded recommendations; its conclusion on donor egg cycles is worded as below.",
+    "source": {
+      "doc": "ASRM/SART committee opinion: The use of preimplantation genetic testing for aneuploidy. Fertil Steril 2024;122:421-34",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "Overall, the totality of evidence argues against the routine use of PGT-A in donor egg cycles."
+    },
+    "n": 22,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F003",
+    "asset": "KN-034",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "Left unchanged: KN-034 (\"PGT-A reduces LBR in donor oocyte cycles\", OR 0.65) and the causal wording in D08-003 paraphrase the ASRM sentence and its conclusion against routine use; TS-D08-01 and the D08-032 answer already say \"associated with\". The \"fresh single-embryo transfer\" advice in TT-D08-01 step 4 concerns a fresh donor cycle and is supported: ASRM recommends SET and cites higher live birth with fresh transfer from fresh donor eggs.",
+    "source": {
+      "doc": "ASRM/SART committee opinion: The use of preimplantation genetic testing for aneuploidy. Fertil Steril 2024;122:421-34",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "Given the high probability of multiple pregnancy if more than 1 embryo (with or without PGT-A testing) derived from donor oocytes is transferred, SET should be the approach in most (if not all) cases, especially when the gestational carrier is used"
+    },
+    "n": 23,
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting chose codex's text. The registry odds ratio belongs to a retrospective association. General causal harm conflicts with record 19 and the null paired comparison in the same opinion (lines 353–360)."
+    }
+  },
+  {
+    "finding": "D08-F004",
+    "asset": "D08-003",
+    "verdict": "CONFIRMED",
+    "old": "If the recipient (not the donor) has a known balanced translocation",
+    "new": "If the male partner providing the sperm has a known balanced translocation",
+    "why": "A recipient of donor oocytes contributes no gamete, so her translocation cannot reach the embryo; an unbalanced embryo can arise only from the gamete of a carrier, here the sperm source.",
+    "source": {
+      "doc": "ASRM/SART: Gamete and embryo donation guidance. Fertil Steril 2024;122(5)",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Donors should not have a known karyotype abnormality, such as a translocation, inversion, or sex chromosome disorder, that may result in chromosomally unbalanced gametes."
+    },
+    "n": 24,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F004",
+    "asset": "D08-032",
+    "verdict": "CONFIRMED",
+    "old": "If the donor has a known balanced translocation or other structural rearrangement, PGT-SR (not PGT-A) would be indicated regardless of age.",
+    "new": "A donor with a known balanced translocation or other structural rearrangement that may produce unbalanced gametes should not donate (ASRM 2024). If the male partner carries a translocation, PGT-SR may be offered regardless of donor age.",
+    "why": "ASRM donor eligibility criteria exclude a donor with a known translocation, so PGT-SR for a donor rearrangement should not arise; the relevant carrier in a donor-oocyte cycle is the male partner, for whom the 2026 RPL opinion says PGT-SR \"can be offered\".",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Donors should not have a known karyotype abnormality,\nsuch as a translocation, inversion, or sex chromosome disorder, that may result in chromosomally unbalanced\ngametes."
+    },
+    "n": 25,
+    "authorNew": "A donor with a known balanced translocation or other structural rearrangement should not donate (ASRM 2024); if the male partner carries one, PGT-SR (not PGT-A) may be offered regardless of donor age.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. The ASRM exclusion specifically requires a risk of unbalanced gametes. The partner example follows the translocation indication in src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt, line 125."
+    }
+  },
+  {
+    "finding": "D08-F005",
+    "asset": "D08-005",
+    "verdict": "PARTLY",
+    "old": "Prioritize the low-level mosaic monosomy 8 (non-viable trisomy chromosome, lower level mosaicism). The high-level trisomy 21 mosaic carries higher risk (viable aneuploidy).",
+    "new": "The lower reported mosaic level favors prioritizing mosaic monosomy 8 over high-level mosaic trisomy 21 for pregnancy potential.",
+    "why": "The embryo in the stem has mosaic monosomy 8, not a trisomy; the priority given to the lower level is supported.",
+    "source": {
+      "doc": "ASRM committee opinion: Clinical management of mosaic results from PGT-A of blastocysts. Fertil Steril 2023;120:973-82",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "most studies have found a lower percentage of mosaicism to be associated with a higher implantation and ongoing pregnancy rate (24, 29)."
+    },
+    "n": 26,
+    "authorNew": "(non-viable aneuploidy, lower level mosaicism)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. Changing trisomy to aneuploidy fixes the label but leaves a fetal-risk comparison based on viability of the nonmosaic condition. Table 2 specifically cautions against that inference for chromosome 21."
+    }
+  },
+  {
+    "finding": "D08-F005",
+    "asset": "D08-005",
+    "verdict": "PARTLY",
+    "old": "Mosaic embryo transfer (MET) prioritization follows a hierarchy that considers: (1) level of mosaicism (low <40% preferred over high 40-80%), (2) chromosome involved (non-viable trisomies preferred over viable -- chromosomes 13, 18, 21 and monosomy X can survive to birth), (3) number of chromosomes affected (single preferred over complex), and (4) type (segmental preferred over whole chromosome as more likely false positive). The low-level mosaic monosomy 8 is preferred because: monosomy 8 is non-viable (cannot survive to birth), and the low level suggests possible misclassification of a euploid embryo. The high-level trisomy 21 is concerning because trisomy 21 is a viable aneuploidy (Down syndrome) and the high level suggests true aneuploidy rather than artifact.",
+    "new": "Factors associated with better pregnancy potential after MET include lower reported mosaicism, one or two affected chromosomes versus three or more, and segmental versus whole-chromosome findings. Here the lower level favors mosaic monosomy 8. Neither chromosome identity nor monosomy versus trisomy establishes a preference.",
+    "why": "ASRM states that the specific chromosome has no known correlation with reproductive outcome, so a preference for non-viable trisomies cannot be taught as an established ranking criterion.",
+    "source": {
+      "doc": "ASRM committee opinion: Clinical management of mosaic results from PGT-A of blastocysts. Fertil Steril 2023;120:973-82",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "There is no known correlation between speciﬁc mosaic chromosomes and the reproductive outcome (success rate or risk to fetus/neonate)."
+    },
+    "n": 27,
+    "authorNew": "(2) chromosome involved (aneuploidies of 13, 18, 21 and monosomy X can survive to birth, although ASRM finds no known correlation between the specific chromosome and outcome)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The new parenthesis acknowledges the evidence, but the next two sentences still use chromosome-specific viability to justify the decision. The lower reported level is the relevant favorable factor here."
+    }
+  },
+  {
+    "finding": "D08-F005",
+    "asset": "D08-006",
+    "verdict": "PARTLY",
+    "old": "Rank low-level single nonviable trisomy first, then low-level viable or monosomy X, then high-level single, then complex mosaic",
+    "new": "Rank lower-level, segmental mosaics involving one or two chromosomes as more favorable for ongoing pregnancy",
+    "why": "The four-tier order by chromosome viability is not in the ASRM opinion, which finds no correlation with the specific chromosome and no monosomy/trisomy difference. The factors ASRM does associate with outcome are level, segmental versus whole chromosome, and three or more chromosomes.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "Current prospective MET data indicate reduced pregnancy potential of embryos reported as mosaic for 3 or\nmore chromosomes as compared with those with one or 2 mosaic ﬁndings (12, 29). A signiﬁcant difference\nbetween mosaicism involving one vs. 2 chromosomes (12, 28, 29) has not been observed."
+    },
+    "n": 28,
+    "authorNew": "Rank low-level before high-level mosaics, segmental before whole-chromosome, and one or two chromosomes before complex mosaics",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. This is the sole choice matching all three Table 2 associations (lines 346–348, 366–367 and 372–374). It keeps the parallel imperative and limits priority to pregnancy potential without imposing a viability hierarchy."
+    }
+  },
+  {
+    "finding": "D08-F005",
+    "asset": "D08-006",
+    "verdict": "PARTLY",
+    "old": "Priority order: (1) Low-level mosaic, single chromosome, non-viable trisomy. (2) Low-level mosaic, single chromosome, viable trisomy (13, 18, 21) or monosomy X. (3) High-level mosaic, single chromosome. (4) Complex mosaic (multiple chromosomes). >=3 mosaic chromosomes reduces pregnancy potential.",
+    "new": "No validated algorithm ranks mosaic embryos for transfer. Lower mosaic levels and segmental rather than whole-chromosome findings generally favor ongoing pregnancy. Pregnancy potential is lower with three or more mosaic chromosomes than with one or two. Neither chromosome identity nor monosomy versus trisomy establishes priority.",
+    "why": "Replaces the unsourced viability tiers with the factors in ASRM Table 2 and states, as ASRM does, that no evidence-based ranking method exists.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "There is currently no evidence-based method to predict the\nrisk of an adverse outcome or rank mosaic embryos for\ntransfer on the basis of the factors outlined in Table 2."
+    },
+    "n": 29,
+    "authorNew": "No evidence-based ranking exists (ASRM 2023); the factors associated with better outcome are: (1) Low-level before high-level mosaic. (2) Segmental before whole-chromosome mosaic. (3) One or two mosaic chromosomes before complex mosaic. The specific chromosome and monosomy vs. trisomy show no known correlation with outcome.",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose a text of its own. The answer must qualify the stem’s implied algorithm and identify the outcome being predicted. Table 2 (lines 346–374) supports the three associations and gives no priority by chromosome identity or direction of imbalance."
+    }
+  },
+  {
+    "finding": "D08-F005",
+    "asset": "D08-006",
+    "verdict": "PARTLY",
+    "old": "This priority algorithm reflects a risk-stratification approach that considers both the likelihood of adverse fetal outcome and the probability of implantation success.",
+    "new": "These factors reflect observed implantation and ongoing pregnancy rates; whether they predict fetal or neonatal risk is unclear.",
+    "why": "ASRM says the categories may help assess reproductive potential but that it is unclear whether they predict prenatal and postnatal risk.",
+    "source": {
+      "doc": "ASRM committee opinion: Clinical management of mosaic results from PGT-A of blastocysts. Fertil Steril 2023;120:973-82",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "Although categories of mosaic result types may be useful for assessing reproductive potential and prioritizing ET, it is unclear whether they can be used to predict prenatal and postnatal risks accurately."
+    },
+    "n": 30,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F005",
+    "asset": "D08-006",
+    "verdict": "PARTLY",
+    "old": "(lower level better, non-viable trisomies better, single chromosome better)",
+    "new": "(lower level better, segmental better, fewer than three chromosomes better)",
+    "why": "Removes the chromosome-viability principle, which ASRM does not support, and aligns the list with the corrected answer; one versus two chromosomes shows no significant difference.",
+    "source": {
+      "doc": "ASRM committee opinion: Clinical management of mosaic results from PGT-A of blastocysts. Fertil Steril 2023;120:973-82",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "Current prospective MET data indicate reduced pregnancy potential of embryos reported as mosaic for 3 or more chromosomes as compared with those with one or 2 mosaic ﬁndings (12, 29). A signiﬁcant difference between mosaicism involving one vs. 2 chromosomes (12, 28, 29) has not been observed."
+    },
+    "n": 31,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F005",
+    "asset": "D08-036",
+    "verdict": "PARTLY",
+    "old": "Monosomies are generally more deleterious than trisomies for mosaic embryos.",
+    "new": "No differences in pregnancy or SAB rates have been observed between mosaic monosomies and mosaic trisomies.",
+    "why": "Contradicted by ASRM Table 2.",
+    "source": {
+      "doc": "ASRM committee opinion: Clinical management of mosaic results from PGT-A of blastocysts. Fertil Steril 2023;120:973-82",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "No differences in pregnancy or SAB rates have been observed when comparing embryos mosaic for monosomies vs. trisomies (12, 25)."
+    },
+    "n": 32,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F005",
+    "asset": "TT-D08-02",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "Left unchanged: the TT-D08-02 step 2 table and TS-D08-03 already reproduce ASRM Table 2, including \"no known correlation\" for the specific chromosome and no monosomy/trisomy difference; TS-D08-05 states that no evidence-based ranking exists. Calling low-level, segmental, single-chromosome mosaicism the \"lowest-risk profile\" in step 4 follows the three factors ASRM does associate with outcome. The D08-036 key (segmental first, complex last) matches the same table.",
+    "source": {
+      "doc": "ASRM committee opinion: Clinical management of mosaic results from PGT-A of blastocysts. Fertil Steril 2023;120:973-82",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "Most prospective MET studies have found higher ongoing pregnancy rates for embryos with segmental mosaic aneuploidy as compared with whole chromosome mosaics (23, 25, 27). [...] Current prospective MET data indicate reduced pregnancy potential of embryos reported as mosaic for 3 or more chromosomes as compared with those with one or 2 mosaic ﬁndings (12, 29)."
+    },
+    "n": 33,
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting chose codex's text. The question asks about safety, and a favorable pregnancy profile does not establish the lowest fetal risk. Pair the label with M25 and flag the same wording in branch A feedback."
+    }
+  },
+  {
+    "finding": "D08-F006",
+    "asset": "TT-D08-02",
+    "verdict": "PARTLY",
+    "old": "Prenatal testing is mandatory after MET:",
+    "new": "Prenatal testing should be offered after MET:",
+    "why": "ASRM says prenatal testing should be offered after MET and calls whether prenatal diagnosis is specifically recommended a matter of debate.",
+    "source": {
+      "doc": "ASRM committee opinion: Clinical management of mosaic results from PGT-A of blastocysts. Fertil Steril 2023;120:973-82",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "As with all pregnancies, genetic counseling and prenatal testing should be offered to patients who conceive after MET in accordance with the American College of Obstetricians and Gynecologists and the American College of Medical Genetics and Genomics guidelines."
+    },
+    "n": 34,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F006",
+    "asset": "TT-D08-02",
+    "verdict": "PARTLY",
+    "old": "ASRM mandates that prenatal testing should be offered to all patients who conceive after mosaic embryo transfer. Genetic counseling is required. The risk may be small, but the consequences of the rare adverse outcome are significant enough that surveillance is non-negotiable.",
+    "new": "ASRM states that genetic counseling and prenatal testing should be offered to all patients who conceive after mosaic embryo transfer. The risk may be small, but the consequences of the rare adverse outcome are significant enough that the offer should not be omitted.",
+    "why": "The ASRM conclusion is that counseling and testing should be offered; it does not make either mandatory.",
+    "source": {
+      "doc": "ASRM committee opinion: Clinical management of mosaic results from PGT-A of blastocysts. Fertil Steril 2023;120:973-82",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "As with all pregnancies, genetic counseling and prenatal testing should be offered to patients who conceive after MET in accordance with the American College of Obstetricians and Gynecologists and the American College of Medical Genetics and Genomics guidelines."
+    },
+    "n": 35,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F006",
+    "asset": "TS-D08-01",
+    "verdict": "PARTLY",
+    "old": "ESHRE mandates prenatal diagnosis for ALL PGT pregnancies, including euploid results -- the misdiagnosis rate of 1-3% justifies confirmatory testing even after a normal PGT result",
+    "new": "ESHRE recommends offering prenatal diagnosis in ALL PGT pregnancies, including euploid results -- the misdiagnosis rate of 1-3% justifies offering confirmatory testing even after a normal PGT result",
+    "why": "ESHRE says prenatal diagnosis should be offered and accepts postnatal confirmation as an alternative; it does not mandate it.",
+    "source": {
+      "doc": "ESHRE PGT Consortium: good practice recommendations for the organisation of PGT. Hum Reprod Open 2020",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Organisation.txt",
+      "quote": "Prenatal diagnosis should be offered to all women who become pregnant following PGT. [...] As an alternative to prenatal diagnosis, patients could choose to have postnatal conﬁrmation by cord blood sampling."
+    },
+    "n": 36,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F006",
+    "asset": "TS-D08-01",
+    "verdict": "PARTLY",
+    "old": "ESHRE: prenatal diagnosis offered to ALL PGT pregnancies (non-negotiable)",
+    "new": "ESHRE: prenatal diagnosis offered to ALL PGT pregnancies",
+    "why": "The offer is recommended, with postnatal confirmation as an accepted alternative; \"non-negotiable\" overstates it.",
+    "source": {
+      "doc": "ESHRE PGT Consortium: good practice recommendations for the organisation of PGT. Hum Reprod Open 2020",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Organisation.txt",
+      "quote": "Prenatal diagnosis should be offered to all women who become pregnant following PGT. [...] As an alternative to prenatal diagnosis, patients could choose to have postnatal conﬁrmation by cord blood sampling."
+    },
+    "n": 37,
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. This line explicitly says the offer applies to every PGT pregnancy. The parenthesis emphasizes the universal offer and does not require uptake, consistent with the corrected section and board trap."
+    }
+  },
+  {
+    "finding": "D08-F006",
+    "asset": "TS-D08-01",
+    "verdict": "PARTLY",
+    "old": "The recommendation for prenatal diagnosis after PGT pregnancies is non-negotiable in the ESHRE framework and applies regardless of whether the result was euploid, mosaic, or affected. This is more prescriptive than the ASRM position, which recommends prenatal testing but does not frame it as an absolute requirement.",
+    "new": "The offer applies regardless of whether the result was euploid, mosaic, or affected, and postnatal confirmation by cord blood sampling is an accepted alternative. The ASRM position is the same: prenatal testing should be offered.",
+    "why": "ESHRE and ASRM both say \"should be offered\"; ESHRE does not make prenatal diagnosis an absolute requirement, so the contrast drawn between the two societies is not supported. ASRM PGT-M 2023: \"prenatal testing should be offered for pregnancies conceived using PGT-M\".",
+    "source": {
+      "doc": "ESHRE PGT Consortium: good practice recommendations for the organisation of PGT. Hum Reprod Open 2020",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Organisation.txt",
+      "quote": "Prenatal diagnosis should be offered to all women who become pregnant following PGT. [...] As an alternative to prenatal diagnosis, patients could choose to have postnatal conﬁrmation by cord blood sampling."
+    },
+    "n": 38,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F006",
+    "asset": "TS-D08-03",
+    "verdict": "PARTLY",
+    "old": "ACOG recommends prenatal diagnosis for ALL pregnancies including those after PGT-A.",
+    "new": "ACOG recommends that prenatal diagnosis be offered in ALL pregnancies including those after PGT-A.",
+    "why": "ACOG recommends that prenatal diagnosis be offered, not that it be performed.",
+    "source": {
+      "doc": "ASRM committee opinion: Clinical management of mosaic results from PGT-A of blastocysts. Fertil Steril 2023;120:973-82",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "American College of Obstetricians and Gynecologists recommends that prenatal diagnosis be offered to all pregnant people (51), including pregnancies conceived from IVF with PGT-A, regardless of the statistical risk for fetal aneuploidy. Whether prenatal diagnosis is speciﬁcally recommended after MET and which tests are indicated is a matter of debate."
+    },
+    "n": 39,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F006",
+    "asset": "TS-D08-03",
+    "verdict": "PARTLY",
+    "old": "| Recommended; genetic counselling advised |",
+    "new": "| Offered; genetic counselling strongly recommended |",
+    "why": "ASRM says prenatal testing should be offered after MET, describes a specific recommendation for prenatal diagnosis as a matter of debate, and strongly recommends genetic counseling.",
+    "source": {
+      "doc": "ASRM committee opinion: Clinical management of mosaic results from PGT-A of blastocysts. Fertil Steril 2023;120:973-82",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "As with all pregnancies, genetic counseling and prenatal testing should be offered to patients who conceive after MET in accordance with the American College of Obstetricians and Gynecologists and the American College of Medical Genetics and Genomics guidelines."
+    },
+    "n": 40,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F006",
+    "asset": "D08-043",
+    "verdict": "PARTLY",
+    "old": "and recommend prenatal testing after transfer",
+    "new": "and offer counseling on prenatal diagnosis after transfer",
+    "why": "The key contradicted the card's own answer and the ESHRE text: counselling on prenatal diagnosis is offered, and low-range mosaicism is not an indication for invasive prenatal diagnosis.",
+    "source": {
+      "doc": "ESHRE Working Group on Chromosomal Mosaicism: good practice recommendations. Hum Reprod Open 2022",
+      "file": "src/eshre_flow/ESHRE-2022-Chromosomal_Mosaicism.txt",
+      "quote": "Genetic counselling on prenatal diagnosis should be offered to all women who become pregnant following PGT [...] A finding consistent with low-range mosaicism in a clinical TE biopsy does not represent an indication for invasive prenatal diagnosis."
+    },
+    "n": 41,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F006",
+    "asset": "D08-043",
+    "verdict": "PARTLY",
+    "old": "but skip prenatal testing because low-level mosaicism rarely persists beyond implantation",
+    "new": "but omit prenatal counseling because low-level mosaicism rarely persists beyond implantation",
+    "why": "Keeps the distractor wrong after the key is corrected: ESHRE does not require testing for low-range mosaicism, but it does say counselling on prenatal diagnosis should be offered.",
+    "source": {
+      "doc": "ESHRE Working Group on Chromosomal Mosaicism: good practice recommendations. Hum Reprod Open 2022",
+      "file": "src/eshre_flow/ESHRE-2022-Chromosomal_Mosaicism.txt",
+      "quote": "Genetic counselling on prenatal diagnosis should be offered to all women who become pregnant following PGT [...] A finding consistent with low-range mosaicism in a clinical TE biopsy does not represent an indication for invasive prenatal diagnosis."
+    },
+    "n": 42,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F006",
+    "asset": "D08-031",
+    "verdict": "PARTLY",
+    "old": "prenatal testing is recommended for ALL MET pregnancies per ASRM/ACOG/ACMG guidelines",
+    "new": "prenatal testing should be offered in ALL MET pregnancies per ASRM/ACOG/ACMG guidelines",
+    "why": "ASRM explicitly leaves open whether prenatal diagnosis is recommended after MET; what it and ACOG state is that testing should be offered. The keyed answer of this card already says \"offer\".",
+    "source": {
+      "doc": "ASRM committee opinion: Clinical management of mosaic results from PGT-A of blastocysts. Fertil Steril 2023;120:973-82",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "American College of Obstetricians and Gynecologists recommends that prenatal diagnosis be offered to all pregnant people (51), including pregnancies conceived from IVF with PGT-A, regardless of the statistical risk for fetal aneuploidy. Whether prenatal diagnosis is speciﬁcally recommended after MET and which tests are indicated is a matter of debate."
+    },
+    "n": 43,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F006",
+    "asset": "D08-044",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "Left unchanged: D08-044 and D08-046 say prenatal diagnosis is \"recommended\" after PGT under ESHRE; ESHRE counselling covers \"the option and possible recommendation for prenatal diagnosis\", so the wording is defensible. D08-005, D08-022, TS-D08-11 and TT-D08-02 steps 5-6 already say \"offer\"; preferring amniocentesis to NIPT or CVS follows ASRM. TS-D08-02 calls the offer of prenatal testing a non-negotiable counseling point, which is not a mandate to test.",
+    "source": {
+      "doc": "ESHRE PGT Consortium: good practice recommendations for the organisation of PGT. Hum Reprod Open 2020",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Organisation.txt",
+      "quote": "the option and possible recommendation for prenatal diagnosis (in case of pregnancy) for conﬁrmation of the PGT result."
+    },
+    "n": 44,
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting chose agy's text. ESHRE recommends offering diagnosis during pregnancy. A universal recommendation to undergo testing conflicts with that distinction and with the choice of postnatal confirmation at lines 1934–1935."
+    }
+  },
+  {
+    "finding": "D08-F007",
+    "asset": "D08-007",
+    "verdict": "PARTLY",
+    "old": "The UPD concern arises specifically from trisomy rescue: if trisomy rescue removes one of three chromosomes and both remaining copies come from the same parent, uniparental disomy results.",
+    "new": "The UPD concern arises from these rescue events: if trisomy rescue removes one of three chromosomes and both remaining copies come from the same parent, or monosomy rescue duplicates the single remaining chromosome, uniparental disomy results.",
+    "why": "UPD can follow monosomy rescue as well as trisomy rescue, as the card itself lists both mechanisms.",
+    "source": {
+      "doc": "ASRM committee opinion: Clinical management of mosaic results from PGT-A of blastocysts. Fertil Steril 2023;120:973-82",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "Although rare, when fetal mosaicism is caused by a postzygotic trisomy or monosomy rescue event, the 2 remaining chromosomal copies may originate from the same parent, resulting in UPD."
+    },
+    "n": 45,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F007",
+    "asset": "D08-007",
+    "verdict": "PARTLY",
+    "old": "For non-imprinted chromosomes, UPD is clinically insignificant because both alleles are expressed regardless of parent of origin.",
+    "new": "For non-imprinted chromosomes, UPD usually has no apparent phenotypic effect because both alleles are expressed regardless of parent of origin, although it can unmask recessive disease when the duplicated chromosome carries a pathogenic variant.",
+    "why": "ASRM notes documented recessive monogenic disease caused by UPD, so UPD of a non-imprinted chromosome is not always clinically insignificant.",
+    "source": {
+      "doc": "ASRM committee opinion: Clinical management of mosaic results from PGT-A of blastocysts. Fertil Steril 2023;120:973-82",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "Additionally, there are documented cases of recessive monogenic disease attributed to UPD, which can occur when a pathogenic variant is located on the duplicated parental allele (41)."
+    },
+    "n": 46,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F007",
+    "asset": "D08-007",
+    "verdict": "PARTLY",
+    "old": "UPD is a CONSEQUENCE of trisomy rescue, not of the original mosaicism per se.",
+    "new": "UPD is a CONSEQUENCE of trisomy or monosomy rescue, not of the original mosaicism per se.",
+    "why": "Monosomy rescue also produces UPD.",
+    "source": {
+      "doc": "ASRM committee opinion: Clinical management of mosaic results from PGT-A of blastocysts. Fertil Steril 2023;120:973-82",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "Although rare, when fetal mosaicism is caused by a postzygotic trisomy or monosomy rescue event, the 2 remaining chromosomal copies may originate from the same parent, resulting in UPD."
+    },
+    "n": 47,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F007",
+    "asset": "TS-D08-07",
+    "verdict": "PARTLY",
+    "old": "a mosaic trisomy 15 embryo that self-corrects has a 1/3 chance of retaining both copies from one parent",
+    "new": "a mosaic trisomy 15 embryo that self-corrects by trisomic rescue has a theoretical 1/3 chance of retaining both copies from one parent",
+    "why": "One in three is the arithmetic result of random loss of one of three copies (two from one parent, one from the other: only loss of the single copy leaves a uniparental pair). It applies to trisomic rescue only, and ASRM reports that the actual risk after MET is unknown, with no UPD among 38 infants.",
+    "source": {
+      "doc": "ASRM committee opinion: Clinical management of mosaic results from PGT-A of blastocysts. Fertil Steril 2023;120:973-82",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "because of its overall rarity and because UPD testing is not performed routinely as part of prenatal care, it is unknown whether the risk of a clinically signiﬁcant UPD is increased after MET."
+    },
+    "n": 48,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F007",
+    "asset": "D08-031",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "Left unchanged: the D08-031 and D08-007 mechanisms, TS-D08-07 overview and knowCold state the one-in-three figure conditionally on trisomy rescue with random loss of one copy, which is arithmetically correct; D08-005, D08-006, TS-D08-11 and TT-D08-02 say only that trisomy rescue can produce UPD.",
+    "source": {
+      "doc": "ASRM committee opinion: Clinical management of mosaic results from PGT-A of blastocysts. Fertil Steril 2023;120:973-82",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "Although rare, when fetal mosaicism is caused by a postzygotic trisomy or monosomy rescue event, the 2 remaining chromosomal copies may originate from the same parent, resulting in UPD."
+    },
+    "n": 49,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "finding": "D08-F008",
+    "asset": "D08-008",
+    "verdict": "CONFIRMED",
+    "old": "achieves equivalent singleton LBR to DET of untested embryos",
+    "new": "achieves an ongoing pregnancy rate noninferior to DET of untested embryos (60.7% vs. 65.1%)",
+    "why": "The Forman trial measured ongoing pregnancy, not live birth, and its comparison was overall ongoing pregnancy (60.7% vs. 65.1%), not singleton live birth.",
+    "source": {
+      "doc": "ASRM/SART committee opinion: The use of preimplantation genetic testing for aneuploidy. Fertil Steril 2024;122:421-34",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "primary outcome of ongoing pregnancy beyond 20 weeks per transfer was similar between the study and control groups (60.7% [54/89] vs. 65.1% [56/86])."
+    },
+    "n": 50,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F008",
+    "asset": "SEM-013",
+    "verdict": "CONFIRMED",
+    "old": "eSET achieved equivalent ongoing pregnancy rates (60.7% vs 65.1%, NS) with dramatically lower multiple pregnancy rates (0% vs 53%). This trial demonstrated that eSET of a euploid embryo achieves the same singleton LBR as DET without the multiple pregnancy risk.",
+    "new": "eSET was noninferior for ongoing pregnancy (60.7% vs 65.1%) and reduced multiple gestation (0% vs 53.4%).",
+    "why": "The primary outcome was ongoing pregnancy to at least 24 weeks; the trial did not report singleton live birth rates as equivalent.",
+    "source": {
+      "doc": "Forman EJ et al. In vitro fertilization with single euploid blastocyst transfer: a randomized controlled trial. Fertil Steril 2013;100:100-7 (PMID 23548942, doi:10.1016/j.fertnstert.2013.02.056)",
+      "file": "PubMed abstract (not in src/)",
+      "quote": "MAIN OUTCOME MEASURE(S): The ongoing pregnancy rate to ≥ 24 weeks (primary outcome) and the multiple gestation rate. RESULT(S): The ongoing pregnancy rate per randomized patient after the first ET was similar between groups (60.7% after single euploid blastocyst transfer vs. 65.1% after untested two-blastocyst transfer; relative risk [RR], 0.9; 95% confidence interval [CI], 0.7-1.2)."
+    },
+    "n": 51,
+    "authorNew": "achieves the same ongoing pregnancy rate as DET of untested blastocysts without the multiple pregnancy risk",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. Forman established noninferiority within a margin. The wording still claims identical rates and absence of risk. The observed zero multiple gestations in the eSET group does not prove zero risk."
+    }
+  },
+  {
+    "finding": "D08-F008",
+    "asset": "TS-D08-01",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "Left unchanged: TS-D08-01, TS-D08-08, TT-D08-01 step 5 and the D08-008 key give 56% vs. 57% live birth and 0% vs. 65% multiples for single versus double euploid transfer, and 45% multiples for untested DET, exactly as ASRM reports from a retrospective analysis; they do not attribute these figures to Forman. (The TT-D08-01 citation list names Forman for \"eSET vs. DET\"; citation entries cannot be changed through the packet.)",
+    "source": {
+      "doc": "ASRM/SART committee opinion: The use of preimplantation genetic testing for aneuploidy. Fertil Steril 2024;122:421-34",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "In a retrospective analysis of 382 embryo transfers, similar live-birth rates were observed in good-prognosis patients (<38 years old, at least 2 frozen blastocysts) with eSET of a euploid embryo compared with the transfer of 2 euploid embryos (56% vs. 57%). However, multiple pregnancy rates were signiﬁcantly higher with DET (0% vs. 65%)."
+    },
+    "n": 52,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "finding": "D08-F009",
+    "asset": "D08-011",
+    "verdict": "PARTLY",
+    "old": "If the disease allele drops out, a carrier or affected embryo may appear unaffected.",
+    "new": "Because ADO affects only heterozygous loci, a carrier (HbAS) embryo may be miscalled as homozygous normal or as affected; where the parental variants differ or the disorder is dominant, an affected embryo may appear unaffected.",
+    "why": "With two HbAS parents an affected embryo is homozygous HbSS and has no normal allele whose loss could hide the diagnosis; ADO misclassifies heterozygous (HbAS) embryos, as AA if the S allele drops out and as SS if the A allele drops out. ASRM likewise notes that a \"negative result may be caused by ADO rather than the true absence of the variant.\"",
+    "source": {
+      "doc": "ESHRE PGT-M Working Group: good practice recommendations for the detection of monogenic disorders. Hum Reprod Open 2020",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Monogenic.txt",
+      "quote": "the phenomenon of allele drop-out (ADO), in which one of two alleles in a heterozygous sample is ampliﬁed while the other remains undetected."
+    },
+    "n": 53,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F009",
+    "asset": "D08-030",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "Left unchanged: D08-030 defines ADO as making \"a heterozygous locus\" appear homozygous and does not specify identical parental CFTR variants; for a compound heterozygote or a dominant condition, loss of the mutant allele does make an affected embryo appear unaffected, so the statement is correct as conditioned.",
+    "source": {
+      "doc": "ESHRE PGT-M Working Group: good practice recommendations for the detection of monogenic disorders. Hum Reprod Open 2020",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Monogenic.txt",
+      "quote": "the phenomenon of allele drop-out (ADO), in which one of two alleles in a heterozygous sample is ampliﬁed while the other remains undetected."
+    },
+    "n": 54,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "finding": "D08-F010",
+    "asset": "D08-012",
+    "verdict": "CONFIRMED",
+    "old": "any chromosome he passes to his children carries the CAG expansion",
+    "new": "the chromosome 4 he passes to each child has a 50% chance of carrying the CAG expansion",
+    "why": "An affected heterozygous grandfather transmits the expanded allele to half of his children; that 50% is why exclusion testing excludes on risk rather than on presence of disease.",
+    "source": {
+      "doc": "ASRM committee opinion: Indications and management of preimplantation genetic testing for monogenic conditions. Fertil Steril 2023;120:61-71",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Embryos are excluded on the basis of a 50% risk of disease (using linkage analysis to determine the affected and unaffected haplotypes) rather than the presence of disease; therefore, embryos may be unnecessarily excluded if the patient did not inherit the variant from their affected parent."
+    },
+    "n": 55,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F010",
+    "asset": "D08-012",
+    "verdict": "CONFIRMED",
+    "old": "This means 50% of embryos are excluded even though only 25% are actually affected (if the parent is a carrier) or 0% are affected (if the parent is not a carrier).",
+    "new": "This means 50% of embryos are excluded whatever the parent's status: 50% are actually affected if the parent is a carrier and 0% if the parent is not (an a priori risk of 25% per embryo).",
+    "why": "Conditional probabilities were mixed. If the parent carries the expansion, half of the embryos inherit it (50%, not 25%); 25% is the unconditional figure (50% chance the parent is a carrier x 50% transmission).",
+    "source": {
+      "doc": "ASRM committee opinion: Indications and management of preimplantation genetic testing for monogenic conditions. Fertil Steril 2023;120:61-71",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Embryos are excluded on the basis of a 50% risk of disease (using linkage analysis to determine the affected and unaffected haplotypes) rather than the presence of disease; therefore, embryos may be unnecessarily excluded if the patient did not inherit the variant from their affected parent."
+    },
+    "n": 56,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F010",
+    "asset": "D08-049",
+    "verdict": "CONFIRMED",
+    "old": "it MAY carry the expansion (50% chance if the patient is a carrier)",
+    "new": "it MAY carry the expansion (50% chance, the patient's own prior risk of being a carrier)",
+    "why": "If the patient is a carrier, her affected-grandparent haplotype is the one with the expansion, so an embryo inheriting it is affected; the 50% is the chance that the patient herself inherited the expansion.",
+    "source": {
+      "doc": "ASRM committee opinion: Indications and management of preimplantation genetic testing for monogenic conditions. Fertil Steril 2023;120:61-71",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Embryos are excluded on the basis of a 50% risk of disease (using linkage analysis to determine the affected and unaffected haplotypes) rather than the presence of disease; therefore, embryos may be unnecessarily excluded if the patient did not inherit the variant from their affected parent."
+    },
+    "n": 57,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F010",
+    "asset": "D08-049",
+    "verdict": "CONFIRMED",
+    "old": "are transferred, regardless of whether they actually carry the mutation",
+    "new": "are transferred; embryos with the affected grandparent's haplotype are excluded, regardless of whether they actually carry the mutation",
+    "why": "Embryos carrying the unaffected grandparent's haplotype cannot carry the expansion; the embryos handled without knowing their true status are those with the affected grandparent's haplotype, which are excluded.",
+    "source": {
+      "doc": "ESHRE PGT-M Working Group: good practice recommendations for the detection of monogenic disorders. Hum Reprod Open 2020",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Monogenic.txt",
+      "quote": "It is recommended to apply indirect testing with selection of embryos carrying the haplotype of the unaffected prospective grandparent for transfer."
+    },
+    "n": 58,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F011",
+    "asset": "D08-012",
+    "verdict": "CONFIRMED",
+    "old": "Offer exclusion testing and withhold cycle outcome details, because embryo counts can reveal the patient's HD status",
+    "new": "Offer exclusion testing, because cycle outcome details need withholding only with direct nondisclosure, where embryo counts can reveal HD status",
+    "why": "ASRM ties the withholding of cycle outcome details to direct nondisclosure testing and states that exclusion-based testing needs no additional confidentiality measures.",
+    "source": {
+      "doc": "ASRM committee opinion: Indications and management of preimplantation genetic testing for monogenic conditions. Fertil Steril 2023;120:61-71",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "In contrast, indirect (exclusion-based) testing does not require [Table 2 intervenes] any additional conﬁdentiality considerations between the IVF clinic, PGT laboratory, and patient because the patient's genetic status is not known by any of these parties."
+    },
+    "n": 59,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F011",
+    "asset": "D08-012",
+    "verdict": "CONFIRMED",
+    "old": "Offer exclusion testing with disclosure of transferable embryo number only",
+    "new": "Offer direct nondisclosure with disclosure of transferable embryo number only",
+    "why": "Keeps this distractor wrong after the key is corrected: with exclusion testing, disclosing embryo numbers is acceptable; with direct nondisclosure the proportion of embryos available for transfer is exactly what allows the patient to predict her status.",
+    "source": {
+      "doc": "ASRM committee opinion: Indications and management of preimplantation genetic testing for monogenic conditions. Fertil Steril 2023;120:61-71",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "In these situations, patients may involuntarily predict their own genetic status on the basis of the proportion of embryos available for transfer"
+    },
+    "n": 60,
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. Exclusion does not reveal the parent’s status through oocyte or biopsy counts, so the complete distractor is already false. Keeping it tests the rationale against the corrected key and avoids two near-duplicate direct-testing alternatives."
+    }
+  },
+  {
+    "finding": "D08-F011",
+    "asset": "D08-012",
+    "verdict": "CONFIRMED",
+    "old": "Critical counseling: patients should NOT learn ANY cycle outcome details (oocyte count, zygote count, embryos available) to prevent statistical inference about their own status.",
+    "new": "Critical counseling: exclusion testing requires no additional confidentiality measures because no party knows her status; with direct nondisclosure, by contrast, patients should NOT learn ANY cycle outcome details (oocyte count, zygote count, embryos available) to prevent statistical inference about their own status.",
+    "why": "The restriction on cycle details belongs to direct nondisclosure, not to exclusion testing.",
+    "source": {
+      "doc": "ASRM committee opinion: Indications and management of preimplantation genetic testing for monogenic conditions. Fertil Steril 2023;120:61-71",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Therefore, it is traditionally recommended that patients pursuing direct nondisclosure testing do not learn any details of their IVF cycle outcome, including the number of oocytes retrieved, number of zygotes formed, or number of biopsied embryos, to avoid these potentially stressful statistical predictions."
+    },
+    "n": 61,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F011",
+    "asset": "D08-012",
+    "verdict": "CONFIRMED",
+    "old": "The critical counseling point about withholding ALL cycle outcome details exists because: if a patient knows she produced 10 embryos and is told zero are suitable, she can infer she is likely a carrier (because exclusion testing would only exclude all embryos if every one inherited the grandpaternal haplotype, which is unlikely unless the parent is a carrier and the disease allele co-segregates). This statistical inference must be prevented.",
+    "new": "The critical counseling point about withholding ALL cycle outcome details applies to direct nondisclosure: a patient who learns what proportion of her embryos is available for transfer can predict her own status, because embryos are excluded for the HD result only if she is a carrier. With exclusion testing about half of the embryos are excluded whatever her status, so ASRM notes that no additional confidentiality considerations are needed.",
+    "why": "Under exclusion testing the excluded fraction (those with the grandpaternal haplotype, about half) is the same whether or not the patient is a carrier, so embryo numbers carry no information about her status; the inference risk arises with direct testing.",
+    "source": {
+      "doc": "ASRM committee opinion: Indications and management of preimplantation genetic testing for monogenic conditions. Fertil Steril 2023;120:61-71",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "In contrast, indirect (exclusion-based) testing does not require [Table 2 intervenes] any additional conﬁdentiality considerations between the IVF clinic, PGT laboratory, and patient because the patient's genetic status is not known by any of these parties."
+    },
+    "n": 62,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F011",
+    "asset": "D08-012",
+    "verdict": "CONFIRMED",
+    "old": "The mistake is allowing the patient to learn cycle details (oocyte count, embryo count, how many are transferable). Any of these numbers can allow statistical inference about carrier status.",
+    "new": "The mistake is disclosing cycle outcomes outside the agreed direct nondisclosure plan. The proportion of embryos available for transfer may prompt an inference about carrier status.",
+    "why": "Limits the board trap to the method it applies to.",
+    "source": {
+      "doc": "ASRM committee opinion: Indications and management of preimplantation genetic testing for monogenic conditions. Fertil Steril 2023;120:61-71",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Therefore, it is traditionally recommended that patients pursuing direct nondisclosure testing do not learn any details of their IVF cycle outcome, including the number of oocytes retrieved, number of zygotes formed, or number of biopsied embryos, to avoid these potentially stressful statistical predictions."
+    },
+    "n": 63,
+    "authorNew": "The mistake is allowing a patient having direct nondisclosure testing to learn cycle details",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The method correction leaves the next sentence claiming that any one count enables inference. An oocyte count alone tells the patient nothing about the HD result. ASRM identifies the proportion available for transfer."
+    }
+  },
+  {
+    "finding": "D08-F011",
+    "asset": "D08-012",
+    "verdict": "CONFIRMED",
+    "old": "If patient learns 8 oocytes were retrieved and 0 embryos are transferable, they can infer their status -- ALL cycle details must be withheld",
+    "new": "With direct nondisclosure, agree before IVF which outcomes to withhold to limit inference from embryo availability",
+    "why": "Same restriction, same method: direct nondisclosure.",
+    "source": {
+      "doc": "ASRM committee opinion: Indications and management of preimplantation genetic testing for monogenic conditions. Fertil Steril 2023;120:61-71",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Therefore, it is traditionally recommended that patients pursuing direct nondisclosure testing do not learn any details of their IVF cycle outcome, including the number of oocytes retrieved, number of zygotes formed, or number of biopsied embryos, to avoid these potentially stressful statistical predictions."
+    },
+    "n": 64,
+    "authorNew": "With direct nondisclosure, a patient who learns 8 oocytes were retrieved and 0 embryos are transferable can infer their status -- ALL cycle details must be withheld",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. Eight oocytes and no transferable embryos cannot establish a genotype. More importantly, “must” contradicts the instruction to agree before IVF on which outcomes will be disclosed."
+    }
+  },
+  {
+    "finding": "D08-F011",
+    "asset": "D08-034",
+    "verdict": "CONFIRMED",
+    "old": "and disclose no cycle metrics because counts can reveal parental HD status",
+    "new": "and usually withhold cycle details only for direct testing to limit inference about HD status",
+    "why": "ASRM recommends withholding cycle outcomes for direct nondisclosure; exclusion testing needs no additional confidentiality measures.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "In these situations, patients\nmay involuntarily predict their own genetic status on the basis of the proportion of embryos available for transfer, and\nwhether these predictions are accurate, this opposes the purpose of nondisclosure testing and can cause additional anxiety. Therefore, it is traditionally recommended that patients\npursuing direct nondisclosure testing do not learn any details\nof their IVF cycle outcome, including the number of oocytes\nretrieved, number of zygotes formed, or number of biopsied\nembryos, to avoid these potentially stressful statistical predictions."
+    },
+    "n": 65,
+    "authorNew": "and disclose no cycle metrics under direct testing because counts can reveal parental HD status",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. ASRM describes a usual precaution with an agreed disclosure plan. This key alone explains the differential inference risk asked about in M46 and stays consistent with records 66–69."
+    }
+  },
+  {
+    "finding": "D08-F011",
+    "asset": "D08-034",
+    "verdict": "CONFIRMED",
+    "old": "The patient must not learn ANY cycle details (oocyte count, fertilization rate, embryo number, number available for transfer) because these numbers could allow statistical inference of carrier status.",
+    "new": "With direct nondisclosure, the traditional recommendation is to withhold cycle outcomes because embryo availability may suggest carrier status. Exclusion testing needs no such restriction.",
+    "why": "The answer applied the restriction to both methods.",
+    "source": {
+      "doc": "ASRM committee opinion: Indications and management of preimplantation genetic testing for monogenic conditions. Fertil Steril 2023;120:61-71",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "In contrast, indirect (exclusion-based) testing does not require [Table 2 intervenes] any additional conﬁdentiality considerations between the IVF clinic, PGT laboratory, and patient because the patient's genetic status is not known by any of these parties."
+    },
+    "n": 66,
+    "authorNew": "With direct nondisclosure the patient must not learn ANY cycle details (oocyte count, fertilization rate, embryo number, number available for transfer) because these numbers could allow statistical inference of carrier status; exclusion testing needs no such restriction.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The distinction between methods is necessary. The retained “must not learn ANY” still conflicts with the explicit recommendation to agree on which outcomes to disclose."
+    }
+  },
+  {
+    "finding": "D08-F011",
+    "asset": "D08-034",
+    "verdict": "CONFIRMED",
+    "old": "The ban on sharing cycle details is essential: if a patient produces 10 embryos and only 2 are available for transfer, she could infer that 80% were affected/at-risk, strongly suggesting she is a carrier.",
+    "new": "With direct nondisclosure, learning that only 2 of 10 embryos are transferable could lead her to infer she is a carrier, even if embryos were excluded for aneuploidy.",
+    "why": "The example that follows (embryos excluded as affected) is direct testing.",
+    "source": {
+      "doc": "ASRM committee opinion: Indications and management of preimplantation genetic testing for monogenic conditions. Fertil Steril 2023;120:61-71",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Therefore, it is traditionally recommended that patients pursuing direct nondisclosure testing do not learn any details of their IVF cycle outcome, including the number of oocytes retrieved, number of zygotes formed, or number of biopsied embryos, to avoid these potentially stressful statistical predictions."
+    },
+    "n": 67,
+    "authorNew": "With direct nondisclosure the ban on sharing cycle details is essential:",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. A blanket ban conflicts with ASRM’s disclosure plan. In the example, eight unavailable embryos need not be HD-positive because aneuploidy can also preclude transfer."
+    }
+  },
+  {
+    "finding": "D08-F011",
+    "asset": "D08-034",
+    "verdict": "CONFIRMED",
+    "old": "The information quarantine is absolute: no cycle outcome details can be shared",
+    "new": "With direct nondisclosure, agree before IVF which cycle outcomes will be disclosed",
+    "why": "Same qualification in the pearl.",
+    "source": {
+      "doc": "ASRM committee opinion: Indications and management of preimplantation genetic testing for monogenic conditions. Fertil Steril 2023;120:61-71",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Therefore, it is traditionally recommended that patients pursuing direct nondisclosure testing do not learn any details of their IVF cycle outcome, including the number of oocytes retrieved, number of zygotes formed, or number of biopsied embryos, to avoid these potentially stressful statistical predictions."
+    },
+    "n": 68,
+    "authorNew": "With direct nondisclosure the information quarantine is absolute: no cycle outcome details can be shared",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. ASRM’s instruction to agree on disclosures directly contradicts “absolute” and “no cycle outcome details can be shared,” even for direct nondisclosure."
+    }
+  },
+  {
+    "finding": "D08-F011",
+    "asset": "D08-034",
+    "verdict": "CONFIRMED",
+    "old": "Patients must NOT learn oocyte count, fertilization rate, or embryo numbers",
+    "new": "With direct nondisclosure, patients are generally advised against learning oocyte, zygote or biopsy counts",
+    "why": "Same qualification in the key number.",
+    "source": {
+      "doc": "ASRM committee opinion: Indications and management of preimplantation genetic testing for monogenic conditions. Fertil Steril 2023;120:61-71",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Therefore, it is traditionally recommended that patients pursuing direct nondisclosure testing do not learn any details of their IVF cycle outcome, including the number of oocytes retrieved, number of zygotes formed, or number of biopsied embryos, to avoid these potentially stressful statistical predictions."
+    },
+    "n": 69,
+    "authorNew": "Direct nondisclosure: patients must NOT learn oocyte count, fertilization rate, or embryo numbers",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. ASRM lists the counts as examples under a traditional recommendation. The next sentence allows an agreed plan, so the retained prohibition is too strong."
+    }
+  },
+  {
+    "finding": "D08-F011",
+    "asset": "D08-034",
+    "verdict": "CONFIRMED",
+    "old": "The other trap: allowing the patient to learn how many embryos were available, which enables statistical inference.",
+    "new": "The other trap is sharing the proportion of embryos available for transfer outside the agreed direct nondisclosure plan. This can prompt an incorrect inference about carrier status.",
+    "why": "Same qualification in the board trap.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "In vitro fertilization providers are encouraged to discuss\nthe patient’s preferences for cycle outcome disclosure before\ninitiation of IVF, agree on which outcome measures will\nand will not be disclosed to the patient, and determine how\nthe plan can be logistically executed within the clinic."
+    },
+    "n": 70,
+    "authorNew": "allowing a patient having direct nondisclosure testing to learn how many embryos were available",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose a text of its own. The relevant information is the proportion available, and disclosure should follow the pre-IVF agreement in record 68. A raw count by itself does not establish a genotype."
+    }
+  },
+  {
+    "finding": "D08-F011",
+    "asset": "D08-049",
+    "verdict": "CONFIRMED",
+    "old": "(2) if some test positive, the clinic must decide whether to perform 'sham' transfers of affected embryos to avoid disclosure",
+    "new": "(2) if all embryos are affected, concealing the reason for canceling transfer can raise the ethical dilemma of a sham transfer",
+    "why": "Affected embryos are not transferred to preserve secrecy; the dilemma, as the card's own explanation says, is pretending to transfer when no unaffected embryo exists. No primary source in src/ describes sham transfer; the abstract quoted is the paper ASRM cites for the practical and ethical problems of non-disclosure testing.",
+    "source": {
+      "doc": "",
+      "file": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3648842/",
+      "quote": "if all embryos are affected, the doctor may be compelled to conduct a mock embryo transfer in order to maintain the deception"
+    },
+    "n": 71,
+    "authorNew": "(2) if no unaffected embryo is available, the clinic must decide whether to perform a 'sham' transfer to avoid disclosure",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. A mock transfer is an ethical dilemma described when all embryos are affected. A positive result in some embryos neither precludes transfer of others nor calls for transferring affected embryos to conceal the result."
+    }
+  },
+  {
+    "finding": "D08-F011",
+    "asset": "TS-D08-02",
+    "verdict": "CONFIRMED",
+    "old": "Nondisclosure testing for Huntington disease: patients should NOT learn ANY cycle outcome details",
+    "new": "Direct nondisclosure testing for Huntington disease: patients should NOT learn ANY cycle outcome details",
+    "why": "The overview of the same topic already limits this to direct nondisclosure; the board trap generalized it.",
+    "source": {
+      "doc": "ASRM committee opinion: Indications and management of preimplantation genetic testing for monogenic conditions. Fertil Steril 2023;120:61-71",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Therefore, it is traditionally recommended that patients pursuing direct nondisclosure testing do not learn any details of their IVF cycle outcome, including the number of oocytes retrieved, number of zygotes formed, or number of biopsied embryos, to avoid these potentially stressful statistical predictions."
+    },
+    "n": 72,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F011",
+    "asset": "TT-D08-03",
+    "verdict": "CONFIRMED",
+    "old": "wants PGT-M without learning her own status",
+    "new": "is having direct nondisclosure PGT-M to avoid learning her own status",
+    "why": "The scenario did not say which method was used; under exclusion testing sharing the counts would be acceptable, so branch A could have been correct.",
+    "source": {
+      "doc": "ASRM committee opinion: Indications and management of preimplantation genetic testing for monogenic conditions. Fertil Steril 2023;120:61-71",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "In contrast, indirect (exclusion-based) testing does not require [Table 2 intervenes] any additional conﬁdentiality considerations between the IVF clinic, PGT laboratory, and patient because the patient's genetic status is not known by any of these parties."
+    },
+    "n": 73,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F011",
+    "asset": "TT-D08-03",
+    "verdict": "CONFIRMED",
+    "old": "In nondisclosure PGT-M, patients should NOT learn any cycle outcome details.",
+    "new": "In direct nondisclosure PGT-M, patients should NOT learn any cycle outcome details.",
+    "why": "Matches the corrected prompt; the reasoning that follows (50% affected if she is a carrier) is direct testing.",
+    "source": {
+      "doc": "ASRM committee opinion: Indications and management of preimplantation genetic testing for monogenic conditions. Fertil Steril 2023;120:61-71",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Therefore, it is traditionally recommended that patients pursuing direct nondisclosure testing do not learn any details of their IVF cycle outcome, including the number of oocytes retrieved, number of zygotes formed, or number of biopsied embryos, to avoid these potentially stressful statistical predictions."
+    },
+    "n": 74,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F011",
+    "asset": "TT-D08-03",
+    "verdict": "CONFIRMED",
+    "old": "Nondisclosure testing requires complete information restriction.",
+    "new": "With direct nondisclosure, plan cycle outcome disclosure before IVF to limit inference about carrier status.",
+    "why": "Same qualification in the summary.",
+    "source": {
+      "doc": "ASRM committee opinion: Indications and management of preimplantation genetic testing for monogenic conditions. Fertil Steril 2023;120:61-71",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Therefore, it is traditionally recommended that patients pursuing direct nondisclosure testing do not learn any details of their IVF cycle outcome, including the number of oocytes retrieved, number of zygotes formed, or number of biopsied embryos, to avoid these potentially stressful statistical predictions."
+    },
+    "n": 75,
+    "authorNew": "Direct nondisclosure testing requires complete information restriction.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. Complete suppression as a requirement contradicts ASRM’s individualized disclosure plan. Adding “Direct” only corrects the scope."
+    }
+  },
+  {
+    "finding": "D08-F012",
+    "asset": "D08-013",
+    "verdict": "CONFIRMED",
+    "old": "Expect about 18% to 25% of embryos",
+    "new": "Expect about 19% of embryos",
+    "why": "For an autosomal recessive disease the combined probability is a single value, 3/4 x 1/4 = 3/16 = 18.75%, as the card's explanation calculates; 25% is the HLA match alone.",
+    "source": {
+      "doc": "ESHRE PGT Consortium: good practice recommendations for the organisation of PGT. Hum Reprod Open 2020",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Organisation.txt",
+      "quote": "25% (1 out of 4) of biopsied embryos are genetically transferable when performing preimplantation HLAtyping only; 18.8% (3 out of 16) when concurrently excluding an autosomal recessive or X-linked recessive disease; 12.5% (1 out of 8) when concurrently excluding an autosomal dominant disease;"
+    },
+    "n": 76,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F012",
+    "asset": "D08-013",
+    "verdict": "CONFIRMED",
+    "old": "the probability is approximately 18-25% per embryo",
+    "new": "the probability is approximately 19% (3 in 16) per embryo",
+    "why": "Same correction in the answer: 0.75 x 0.25 = 18.75%.",
+    "source": {
+      "doc": "ESHRE PGT Consortium: good practice recommendations for the organisation of PGT. Hum Reprod Open 2020",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Organisation.txt",
+      "quote": "25% (1 out of 4) of biopsied embryos are genetically transferable when performing preimplantation HLAtyping only; 18.8% (3 out of 16) when concurrently excluding an autosomal recessive or X-linked recessive disease; 12.5% (1 out of 8) when concurrently excluding an autosomal dominant disease;"
+    },
+    "n": 77,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F012",
+    "asset": "D08-013",
+    "verdict": "CONFIRMED",
+    "old": "Combined unaffected + HLA match: ~18-25%",
+    "new": "Combined unaffected + HLA match: ~19% (3/16)",
+    "why": "Same correction in the key number.",
+    "source": {
+      "doc": "ESHRE PGT Consortium: good practice recommendations for the organisation of PGT. Hum Reprod Open 2020",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Organisation.txt",
+      "quote": "25% (1 out of 4) of biopsied embryos are genetically transferable when performing preimplantation HLAtyping only; 18.8% (3 out of 16) when concurrently excluding an autosomal recessive or X-linked recessive disease; 12.5% (1 out of 8) when concurrently excluding an autosomal dominant disease;"
+    },
+    "n": 78,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F012",
+    "asset": "D08-013",
+    "verdict": "CONFIRMED",
+    "old": "For X-linked conditions requiring HLA matching, the combined probability is different because disease status and HLA are on different chromosomes (X vs. 6).",
+    "new": "For X-linked recessive conditions requiring HLA matching, the combined probability is the same 3 in 16 (18.8%); for autosomal dominant conditions it falls to 1 in 8 (12.5%).",
+    "why": "ESHRE gives the same 18.8% for autosomal recessive and X-linked recessive disease (3/4 unaffected x 1/4 HLA match in both) and 12.5% (1/2 x 1/4) for autosomal dominant disease.",
+    "source": {
+      "doc": "ESHRE PGT Consortium: good practice recommendations for the organisation of PGT. Hum Reprod Open 2020",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Organisation.txt",
+      "quote": "25% (1 out of 4) of biopsied embryos are genetically transferable when performing preimplantation HLAtyping only; 18.8% (3 out of 16) when concurrently excluding an autosomal recessive or X-linked recessive disease; 12.5% (1 out of 8) when concurrently excluding an autosomal dominant disease;"
+    },
+    "n": 79,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F012",
+    "asset": "KN-137",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "Left unchanged: KN-137 (25%) is the HLA match alone, as labelled; TS-D08-05 gives 25%, 18.8% and 12.5% and TS-D08-13 gives 18.75%, all as in ESHRE and ASRM.",
+    "source": {
+      "doc": "ASRM committee opinion: Indications and management of preimplantation genetic testing for monogenic conditions. Fertil Steril 2023;120:61-71",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Generally, each embryo has a 1in-4 (25%) chance to be a complete HLA match for a full sibling."
+    },
+    "n": 80,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "finding": "D08-F013",
+    "asset": "D08-040",
+    "verdict": "CONFIRMED",
+    "old": "of 8 blastocysts, approximately 4 will be unaffected by PGT-M, and of those 4, approximately 2 will also be euploid. The effective yield is 2 transferable embryos from 8 blastocysts.",
+    "new": "of 8 blastocysts, approximately 6 are expected to be unaffected by PGT-M (75% for an autosomal recessive condition), and of those 6, approximately 3 will also be euploid. The expected yield is about 3 transferable embryos from 8 blastocysts (about 2 from this couple's 4 unaffected embryos).",
+    "why": "Two carriers of an autosomal recessive condition have 75% unaffected embryos (25% non-carrier + 50% carrier): 8 x 0.75 = 6, and 6 x 0.5 = 3. The four unaffected embryos in the stem are an observed result, not the expectation. D08-017 already teaches 8 -> 6 -> 3.",
+    "source": {
+      "doc": "ASRM/SART committee opinion: The use of preimplantation genetic testing for aneuploidy. Fertil Steril 2024;122:421-34",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "One study compared outcomes of PGT-M/PGT-A vs. PGT-M alone and found that 50% of PGT-M-unaffected embryos were aneuploid (mean maternal age 32.4 years)"
+    },
+    "n": 81,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F013",
+    "asset": "D08-040",
+    "verdict": "CONFIRMED",
+    "old": "Effective yield example: 8 blastocysts -> ~4 unaffected (PGT-M) -> ~2 also euploid (concurrent PGT-A)",
+    "new": "Expected yield (AR): 8 blastocysts -> ~6 unaffected (PGT-M) -> ~3 also euploid (concurrent PGT-A)",
+    "why": "Same arithmetic: 75% unaffected for an autosomal recessive condition, then 50% euploid.",
+    "source": {
+      "doc": "ASRM/SART committee opinion: The use of preimplantation genetic testing for aneuploidy. Fertil Steril 2024;122:421-34",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "One study compared outcomes of PGT-M/PGT-A vs. PGT-M alone and found that 50% of PGT-M-unaffected embryos were aneuploid (mean maternal age 32.4 years)"
+    },
+    "n": 82,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F013",
+    "asset": "D08-040",
+    "verdict": "CONFIRMED",
+    "old": "25% x 50% x 50% = ~6% per blastocyst",
+    "new": "25% x 75% x 50% = ~9% per blastocyst",
+    "why": "The unaffected fraction for an autosomal recessive condition is 75%, not 50%: 0.25 x 0.75 x 0.5 = 9.4%, matching the 9-10% in TS-D08-13.",
+    "source": {
+      "doc": "ESHRE PGT Consortium: good practice recommendations for the organisation of PGT. Hum Reprod Open 2020",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Organisation.txt",
+      "quote": "25% (1 out of 4) of biopsied embryos are genetically transferable when performing preimplantation HLAtyping only; 18.8% (3 out of 16) when concurrently excluding an autosomal recessive or X-linked recessive disease; 12.5% (1 out of 8) when concurrently excluding an autosomal dominant disease;"
+    },
+    "n": 83,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F013",
+    "asset": "D08-040",
+    "verdict": "CONFIRMED",
+    "old": "concurrent PGT-A halves the available embryo pool again",
+    "new": "concurrent PGT-A halves the available embryo pool",
+    "why": "\"Again\" implied that PGT-M had already halved the pool; for an autosomal recessive condition PGT-M removes a quarter.",
+    "source": {
+      "doc": "ASRM/SART committee opinion: The use of preimplantation genetic testing for aneuploidy. Fertil Steril 2024;122:421-34",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "One study compared outcomes of PGT-M/PGT-A vs. PGT-M alone and found that 50% of PGT-M-unaffected embryos were aneuploid (mean maternal age 32.4 years)"
+    },
+    "n": 84,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted",
+      "note": "Reviewers differed; vetting kept the author's text. The general pearl implies two successive 50% filters. For HbAS × HbAS, 8 × 3/4 × 1/2 gives three expected, whereas the four observed unaffected embryos yield about two as record 81 explains."
+    }
+  },
+  {
+    "finding": "D08-F013",
+    "asset": "D08-017",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "Left unchanged: D08-017 (8 blastocysts -> 6 unaffected -> 3 euploid), D08-013 (75% unaffected), TS-D08-04 (25% affected, 50% carrier, 25% non-carrier), TS-D08-09 and TS-D08-13 are arithmetically correct.",
+    "source": {
+      "doc": "ESHRE PGT Consortium: good practice recommendations for the organisation of PGT. Hum Reprod Open 2020",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Organisation.txt",
+      "quote": "25% (1 out of 4) of biopsied embryos are genetically transferable when performing preimplantation HLAtyping only; 18.8% (3 out of 16) when concurrently excluding an autosomal recessive or X-linked recessive disease; 12.5% (1 out of 8) when concurrently excluding an autosomal dominant disease;"
+    },
+    "n": 85,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "finding": "D08-F014",
+    "asset": "D08-015",
+    "verdict": "PARTLY",
+    "old": "(22q11.1, DMD)",
+    "new": "(22q11.2, DMD)",
+    "why": "The DiGeorge deletion is 22q11.2. \"22q11.1\" reproduces a misprint in Table 3 of the ASRM PGT-M opinion (\"22q11.1 deletion (DiGeorge) syndrome\").",
+    "source": {
+      "doc": "ESHRE PGT-SR/PGT-A Working Group: good practice recommendations for structural and numerical chromosomal aberrations. Hum Reprod Open 2020",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Structural_Numerical.txt",
+      "quote": "22q11.2 microdeletion syndrome (DiGeorge/velocardiofacial"
+    },
+    "n": 86,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F014",
+    "asset": "D08-024",
+    "verdict": "PARTLY",
+    "old": "Large deletions (22q11.1, DMD)",
+    "new": "Large deletions (22q11.2, DMD)",
+    "why": "The DiGeorge deletion is 22q11.2. \"22q11.1\" reproduces a misprint in Table 3 of the ASRM PGT-M opinion (\"22q11.1 deletion (DiGeorge) syndrome\").",
+    "source": {
+      "doc": "ESHRE PGT-SR/PGT-A Working Group: good practice recommendations for structural and numerical chromosomal aberrations. Hum Reprod Open 2020",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Structural_Numerical.txt",
+      "quote": "22q11.2 microdeletion syndrome (DiGeorge/velocardiofacial"
+    },
+    "n": 87,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F014",
+    "asset": "D08-038",
+    "verdict": "PARTLY",
+    "old": "(22q11.1 for DiGeorge, DMD for Duchenne)",
+    "new": "(22q11.2 for DiGeorge, DMD for Duchenne)",
+    "why": "The DiGeorge deletion is 22q11.2. \"22q11.1\" reproduces a misprint in Table 3 of the ASRM PGT-M opinion (\"22q11.1 deletion (DiGeorge) syndrome\").",
+    "source": {
+      "doc": "ESHRE PGT-SR/PGT-A Working Group: good practice recommendations for structural and numerical chromosomal aberrations. Hum Reprod Open 2020",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Structural_Numerical.txt",
+      "quote": "22q11.2 microdeletion syndrome (DiGeorge/velocardiofacial"
+    },
+    "n": 88,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F014",
+    "asset": "TS-D08-02",
+    "verdict": "PARTLY",
+    "old": "22q11.1",
+    "new": "22q11.2",
+    "why": "The DiGeorge deletion is 22q11.2. \"22q11.1\" reproduces a misprint in Table 3 of the ASRM PGT-M opinion (\"22q11.1 deletion (DiGeorge) syndrome\"). Two occurrences in this topic (sections[1] and boardTraps[4]).",
+    "source": {
+      "doc": "ESHRE PGT-SR/PGT-A Working Group: good practice recommendations for structural and numerical chromosomal aberrations. Hum Reprod Open 2020",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Structural_Numerical.txt",
+      "quote": "22q11.2 microdeletion syndrome (DiGeorge/velocardiofacial"
+    },
+    "all": true,
+    "n": 89,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F014",
+    "asset": "TT-D08-03",
+    "verdict": "PARTLY",
+    "old": "(22q11.1 DiGeorge, DMD exon deletions)",
+    "new": "(22q11.2 DiGeorge, DMD exon deletions)",
+    "why": "The DiGeorge deletion is 22q11.2. \"22q11.1\" reproduces a misprint in Table 3 of the ASRM PGT-M opinion (\"22q11.1 deletion (DiGeorge) syndrome\").",
+    "source": {
+      "doc": "ESHRE PGT-SR/PGT-A Working Group: good practice recommendations for structural and numerical chromosomal aberrations. Hum Reprod Open 2020",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Structural_Numerical.txt",
+      "quote": "22q11.2 microdeletion syndrome (DiGeorge/velocardiofacial"
+    },
+    "n": 90,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F014",
+    "asset": "D02-033",
+    "verdict": "PARTLY",
+    "old": "22q11.1/DiGeorge",
+    "new": "22q11.2/DiGeorge",
+    "why": "The DiGeorge deletion is 22q11.2. \"22q11.1\" reproduces a misprint in Table 3 of the ASRM PGT-M opinion (\"22q11.1 deletion (DiGeorge) syndrome\"). Same wrong fact in a D02 card whose own edge case already says 22q11.2.",
+    "source": {
+      "doc": "ESHRE PGT-SR/PGT-A Working Group: good practice recommendations for structural and numerical chromosomal aberrations. Hum Reprod Open 2020",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Structural_Numerical.txt",
+      "quote": "22q11.2 microdeletion syndrome (DiGeorge/velocardiofacial"
+    },
+    "n": 91,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F014",
+    "asset": "D08-015",
+    "verdict": "PARTLY",
+    "old": "the pseudogene SMN2 differs by only 5 nucleotides",
+    "new": "the highly homologous SMN2 gene differs by only 5 nucleotides",
+    "why": "SMN2 is not a pseudogene: it is the second, almost identical SMN gene, it is expressed, and its copy number modifies the phenotype (as the edge case of D08-038 itself says). ASRM lists SMN1 under \"pseudogenes or pseudogenic regions\" because a gene-homologous region interferes with testing.",
+    "source": {
+      "doc": "Prior TW et al. ACMG technical standards and guidelines for spinal muscular atrophy testing. Genet Med 2011;13:686-94 (PMID 21673580, doi:10.1097/GIM.0b013e318220d523)",
+      "file": "PubMed abstract (not in src/)",
+      "quote": "Two almost identical SMN genes are present on 5q13: the SMN1 gene, which is the spinal muscular atrophy-determining gene, and the SMN2 gene. [...] Although SMN2 produces less full-length transcript than SMN1, the number of SMN2 copies has been shown to modulate the clinical phenotype."
+    },
+    "n": 92,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F014",
+    "asset": "D08-038",
+    "verdict": "PARTLY",
+    "old": "its near-identical SMN2 pseudogene",
+    "new": "its near-identical SMN2 gene copy",
+    "why": "SMN2 is not a pseudogene: it is the second, almost identical SMN gene, it is expressed, and its copy number modifies the phenotype (as the edge case of D08-038 itself says). ASRM lists SMN1 under \"pseudogenes or pseudogenic regions\" because a gene-homologous region interferes with testing.",
+    "source": {
+      "doc": "Prior TW et al. ACMG technical standards and guidelines for spinal muscular atrophy testing. Genet Med 2011;13:686-94 (PMID 21673580, doi:10.1097/GIM.0b013e318220d523)",
+      "file": "PubMed abstract (not in src/)",
+      "quote": "Two almost identical SMN genes are present on 5q13: the SMN1 gene, which is the spinal muscular atrophy-determining gene, and the SMN2 gene. [...] Although SMN2 produces less full-length transcript than SMN1, the number of SMN2 copies has been shown to modulate the clinical phenotype."
+    },
+    "n": 93,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F014",
+    "asset": "D08-038",
+    "verdict": "PARTLY",
+    "old": "it has a nearly identical pseudogene (SMN2)",
+    "new": "it has a nearly identical gene copy (SMN2)",
+    "why": "SMN2 is not a pseudogene: it is the second, almost identical SMN gene, it is expressed, and its copy number modifies the phenotype (as the edge case of D08-038 itself says). ASRM lists SMN1 under \"pseudogenes or pseudogenic regions\" because a gene-homologous region interferes with testing.",
+    "source": {
+      "doc": "Prior TW et al. ACMG technical standards and guidelines for spinal muscular atrophy testing. Genet Med 2011;13:686-94 (PMID 21673580, doi:10.1097/GIM.0b013e318220d523)",
+      "file": "PubMed abstract (not in src/)",
+      "quote": "Two almost identical SMN genes are present on 5q13: the SMN1 gene, which is the spinal muscular atrophy-determining gene, and the SMN2 gene. [...] Although SMN2 produces less full-length transcript than SMN1, the number of SMN2 copies has been shown to modulate the clinical phenotype."
+    },
+    "n": 94,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F014",
+    "asset": "D08-038",
+    "verdict": "PARTLY",
+    "old": "all have highly homologous pseudogenes in proximity",
+    "new": "all have highly homologous sequences in proximity (pseudogenes, or for SMN1 the SMN2 gene)",
+    "why": "SMN2 is not a pseudogene: it is the second, almost identical SMN gene, it is expressed, and its copy number modifies the phenotype (as the edge case of D08-038 itself says). ASRM lists SMN1 under \"pseudogenes or pseudogenic regions\" because a gene-homologous region interferes with testing.",
+    "source": {
+      "doc": "Prior TW et al. ACMG technical standards and guidelines for spinal muscular atrophy testing. Genet Med 2011;13:686-94 (PMID 21673580, doi:10.1097/GIM.0b013e318220d523)",
+      "file": "PubMed abstract (not in src/)",
+      "quote": "Two almost identical SMN genes are present on 5q13: the SMN1 gene, which is the spinal muscular atrophy-determining gene, and the SMN2 gene. [...] Although SMN2 produces less full-length transcript than SMN1, the number of SMN2 copies has been shown to modulate the clinical phenotype."
+    },
+    "n": 95,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "accepted",
+      "note": "Reviewers differed; vetting kept the author's text. The author distinguishes the second SMN gene from pseudogenes at the other loci. The next sentence still describes the valid pseudogene mechanism for those loci (ASRM PGT-M Table 3)."
+    }
+  },
+  {
+    "finding": "D08-F014",
+    "asset": "TS-D08-02",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "Left unchanged: listing CNBP with the triplet repeat conditions and \"MSH1/PMS2\" with the pseudogene group reproduces ASRM Table 3. CNBP (a CCTG repeat) and MSH1 (not a Lynch syndrome gene) look like imprecisions in the source itself; no primary source in src/ settles what was intended, so they are raised as open questions rather than edited. Category lists that place SMN1 under \"pseudogenes\" also follow the ASRM table heading and are left.",
+    "source": {
+      "doc": "ASRM committee opinion: Indications and management of preimplantation genetic testing for monogenic conditions. Fertil Steril 2023;120:61-71",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Myotonic dystrophy types I and II (DMPK and CNBP) [...] Lynch syndrome (MSH1 and PMS2)"
+    },
+    "n": 96,
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting chose codex's text. ASRM’s Lynch gene list supports PMS2 and excludes MSH1. The separate CNBP triplet label also needs correction to repeat expansions (CCTG, https://pubmed.ncbi.nlm.nih.gov/35945246/), but joining the spans would overlap settled record 89."
+    }
+  },
+  {
+    "finding": "D08-F015",
+    "asset": "TS-D08-06",
+    "verdict": "PARTLY",
+    "old": "where selecting female embryos eliminates disease in offspring (though daughters may be carriers)",
+    "new": "where selecting female embryos avoids affected sons (though daughters may be carriers, and carrier females can be symptomatic)",
+    "why": "Selecting females does not eliminate disease: ASRM notes that carriers of X-linked conditions may develop symptoms (manifesting carriers).",
+    "source": {
+      "doc": "ASRM committee opinion: Indications and management of preimplantation genetic testing for monogenic conditions. Fertil Steril 2023;120:61-71",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "For example, the carriers of autosomal recessive or X-linked conditions may be asymptomatic or may be at risk of developing symptoms of the condition or have other health risks (referred to as ‘‘manifesting carriers’’)."
+    },
+    "n": 97,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F015",
+    "asset": "TS-D08-09",
+    "verdict": "PARTLY",
+    "old": "sex-based selection unnecessarily eliminates half of potentially transferable embryos",
+    "new": "for X-linked recessive disease with a carrier mother and unaffected father, sex selection excludes unaffected males, one third of eligible embryos if carrier females are included",
+    "why": "Carrier mother, unaffected father: 1/4 non-carrier female, 1/4 carrier female, 1/4 unaffected male, 1/4 affected male. Variant-specific PGT-M leaves 3/4 transferable (as D08-024 states); sexing discards the unaffected males, 1/4 of all embryos, which is one third of the transferable 3/4, not half.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Organisation.txt",
+      "quote": "for X-linked diseases where speciﬁc pathogenic variant detection\nis not possible, the pros and cons of embryo sexing should\nbe discussed: all male embryos, affected or unaffected, will\nbe discarded and carrier females cannot be distinguished from\nunaffected female embryos;"
+    },
+    "n": 98,
+    "authorNew": "sex-based selection unnecessarily eliminates the unaffected males, one third of potentially transferable embryos",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. The trap refers to all X-linked conditions. In the specified recessive cross, unaffected sons are 1/4 of all embryos and (1/4)/(3/4) = 1/3 of eligible embryos only if carrier daughters are included."
+    }
+  },
+  {
+    "finding": "D08-F015",
+    "asset": "D08-016",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "Left unchanged: D08-016 limits its statement to hemophilia and DMD (\"avoids the affected phenotype\"), D08-024 already describes manifesting carriers and the 75% transferable fraction, and TS-D08-04 gives the X-linked inheritance correctly.",
+    "source": {
+      "doc": "ASRM committee opinion: Indications and management of preimplantation genetic testing for monogenic conditions. Fertil Steril 2023;120:61-71",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "For example, the carriers of autosomal recessive or X-linked conditions may be asymptomatic or may be at risk of developing symptoms of the condition or have other health risks (referred to as ‘‘manifesting carriers’’)."
+    },
+    "n": 99,
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting chose codex's text. Selecting daughters cannot exclude symptoms. Cohorts document bleeding in hemophilia carriers (https://pubmed.ncbi.nlm.nih.gov/2847347/) and manifesting DMD carriers (https://pubmed.ncbi.nlm.nih.gov/20630757/), consistent with record 97."
+    }
+  },
+  {
+    "finding": "D08-F016",
+    "asset": "D08-021",
+    "verdict": "CONFIRMED",
+    "old": "If the carrier partner is also found to carry a second mutation in the same gene (compound heterozygous or affected), the situation changes",
+    "new": "If the other partner is subsequently found to carry a mutation in the same gene, the situation changes",
+    "why": "A second variant in the known carrier does not change the other partner's genotype, so it does not make \"both partners\" carriers; the 25% risk that the sentence goes on to give arises when the other partner is also a carrier.",
+    "source": {
+      "doc": "AUA/ASRM guideline: Diagnosis and treatment of infertility in men, part I. Fertil Steril 2021;115:54-61",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "In cases where the male patient has a mutation in the CFTR gene and the partner is also a carrier, there is a risk of an affected offspring (25% if both partners are carriers, and up to 50% if the male has mutations in both alleles with a female partner who is a carrier)."
+    },
+    "n": 100,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F017",
+    "asset": "TS-D08-11",
+    "verdict": "PARTLY",
+    "old": "looking for a deviation from the expected 50:50 maternal:fetal ratio that would indicate trisomy or monosomy",
+    "new": "looking for a deviation from the expected representation of each chromosome that would indicate trisomy or monosomy",
+    "why": "There is no 50:50 maternal:fetal ratio: the placental fraction of cell-free DNA is a minority, with a median of about 10%. The wrong ratio is removed without adding a figure.",
+    "source": {
+      "doc": "Ashoor G et al. Fetal fraction in maternal plasma cell-free DNA at 11-13 weeks. Ultrasound Obstet Gynecol 2013;41:26-32 (PMID 23108725, doi:10.1002/uog.12331)",
+      "file": "PubMed abstract (not in src/)",
+      "quote": "The median fetal fraction was 10.0% (interquartile range, 7.8-13.0%) and this decreased with maternal weight from 11.7% at 60 kg to 3.9% at 160 kg."
+    },
+    "n": 101,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F017",
+    "asset": "D08-031",
+    "verdict": "PARTLY",
+    "old": "may produce false-negatives from confined placental mosaicism",
+    "new": "may produce false-negatives, or false-positives from confined placental mosaicism",
+    "why": "Confined placental mosaicism (abnormal placenta, normal fetus) gives a false-positive, not a false-negative, as the card's own explanation says; ASRM names both error directions.",
+    "source": {
+      "doc": "ASRM committee opinion: Clinical management of mosaic results from PGT-A of blastocysts. Fertil Steril 2023;120:973-82",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "It should be noted that NIPT is not designed to detect mosaicism and may result in false-negative results. False-positive results may occur also because of the limitations of this technology (47). Additionally, NIPT analyzes placental (and not fetal) DNA (48). Therefore, CPM could potentially obfuscate results."
+    },
+    "n": 102,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F017",
+    "asset": "D08-022",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "Left unchanged: D08-022, TS-D08-03 and TT-D08-02 step 5 describe cfDNA as placental DNA that is not designed to detect mosaicism and can give false-negative or false-positive results, which is what ASRM says.",
+    "source": {
+      "doc": "ASRM committee opinion: Clinical management of mosaic results from PGT-A of blastocysts. Fertil Steril 2023;120:973-82",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "It should be noted that NIPT is not designed to detect mosaicism and may result in false-negative results. False-positive results may occur also because of the limitations of this technology (47). Additionally, NIPT analyzes placental (and not fetal) DNA (48). Therefore, CPM could potentially obfuscate results."
+    },
+    "n": 103,
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting chose codex's text. The explanation assigns most maternal plasma cfDNA to the placenta, contradicting the mechanism and record 101. ASRM describes the placental component assayed by NIPT (src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt, lines 399–401)."
+    }
+  },
+  {
+    "finding": "D08-F018",
+    "asset": "D08-034",
+    "verdict": "PARTLY",
+    "old": "Normal: 10-35 repeats; intermediate: 36-39 repeats (reduced penetrance); full penetrance: >=40 repeats.",
+    "new": "Normal: <27 repeats; intermediate: 27-35 repeats; reduced penetrance: 36-39 repeats; full penetrance: >=40 repeats.",
+    "why": "Intermediate alleles are 27-35 repeats; 36-39 repeats are reduced-penetrance alleles. The corrected line matches the categories already given in D08-049.",
+    "source": {
+      "doc": "Bean L, Bayrak-Toydemir P. ACMG technical standards and guidelines for Huntington disease, 2014 edition. Genet Med 2014;16:e2 (PMID 25356969, doi:10.1038/gim.2014.146); Semaka A, Hayden MR. Clin Genet 2014;85:303-11 (PMID 24256063, doi:10.1111/cge.12324)",
+      "file": "PubMed abstract (not in src/)",
+      "quote": "Variable penetrance for alleles carrying 36-39 repeats has been noted, but the disease appears fully penetrant when the repeat numbers are >40. | Intermediate alleles (IAs) for Huntington disease (HD) contain 27-35 CAG repeats, a range that falls just below the disease threshold of 36 repeats."
+    },
+    "n": 104,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F018",
+    "asset": "D08-034",
+    "verdict": "PARTLY",
+    "old": "HD has 100% penetrance with a known CAG repeat expansion in the HTT gene.",
+    "new": "HD is most often fully penetrant, with a known CAG repeat expansion in the HTT gene.",
+    "why": "Penetrance is reduced at 36-39 repeats (the card's own mechanism); the ASRM ethics opinion describes HD as not always but most often fully penetrant.",
+    "source": {
+      "doc": "ASRM Ethics Committee: Use of preimplantation genetic testing for monogenic adult-onset conditions. Fertil Steril 2024;122(4)",
+      "file": "src/asrm_flow/EthicsOp-2024-Use_of_preimplantation_genetic_testing_for_monogenic.txt",
+      "quote": "include diseases that are not always but most often fully penetrant (e.g., Huntington disease and polycystic kidney disease)"
+    },
+    "n": 105,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F018",
+    "asset": "D08-049",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "Left unchanged: \"complete penetrance for CAG repeat expansions above 40 repeats\" in D08-049 matches the wording of the ACMG standard's abstract; D08-012 gives \"~100%\" and D08-033 does not describe HD specifically. The abstract says \">40\" where the cards give \">=40\" for full penetrance; the full text was not available to settle the boundary, so \">=40\" is left as it stands.",
+    "source": {
+      "doc": "Bean L, Bayrak-Toydemir P. ACMG technical standards and guidelines for Huntington disease, 2014 edition. Genet Med 2014;16:e2 (PMID 25356969, doi:10.1038/gim.2014.146); Semaka A, Hayden MR. Clin Genet 2014;85:303-11 (PMID 24256063, doi:10.1111/cge.12324)",
+      "file": "PubMed abstract (not in src/)",
+      "quote": "Variable penetrance for alleles carrying 36-39 repeats has been noted, but the disease appears fully penetrant when the repeat numbers are >40."
+    },
+    "n": 106,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting: the original stands. The statement is true above 40 and assigns no alternative class to 40. The mechanism and key number already give the inclusive cutoff."
+    }
+  },
+  {
+    "finding": "D08-F019",
+    "asset": "D08-037",
+    "verdict": "CONFIRMED",
+    "old": "Counsel that IVF or PGT-SR has insufficient evidence of superiority over natural conception; compare 31%-35% IVF vs 55%-74% natural live birth",
+    "new": "Counsel that IVF with PGT-SR has no proven advantage over natural conception and explain why the reported rates cannot be compared directly",
+    "why": "The 31-35% and 55-74% figures come from the superseded 2012 opinion. The 2026 edition reports 38% per started PGT-SR cycle (56% per euploid transfer) and up to 70-71% without assisted reproduction, and states that the efficiency of PGT-SR versus expectant management has not been established.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "To date, the efficiency of PGT-SR vs. expectant management has not been established, owing to the lack of prospective trials evaluating subsequent pregnancy outcomes and the relatively large number of different chromosome abnormalities that exist."
+    },
+    "n": 107,
+    "authorNew": "Counsel that IVF or PGT-SR has no established superiority over natural conception; compare 38% per started cycle vs up to 70%-71% natural live birth",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. Only this choice avoids superiority, equivalence and a universal treatment indication. It also avoids instructing fellows to compare pregnancies with started IVF cycles as if they were comparable opportunities for live birth."
+    }
+  },
+  {
+    "finding": "D08-F019",
+    "asset": "D08-037",
+    "verdict": "CONFIRMED",
+    "old": "Counsel that IVF or PGT-SR is superior to natural conception; compare 55%-74% IVF vs 31%-35% cumulative natural live birth",
+    "new": "Counsel that IVF with PGT-SR is superior to natural conception based on live birth rates of 70%–71% per started cycle and 38% per pregnancy",
+    "why": "Keeps the distractor as the mirror image of the corrected key.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Several observational studies on couples with translocations have shown LBRs as high as 70%–71% without assisted reproduction and miscarriage rates as low as 29%–30% (73,74). Treatment using IVF with PGT-SR can be offered to couples for whom one or both partners are carriers of a translocation. The PGT-SR can be utilized as a tool to screen embryos for an unbalanced chromosomal abnormality of parental origin. In addition, conception through the use of donor gametes can be considered in a couple where one or both partners carry a translocation.\nTo date, the efficiency of PGT-SR vs. expectant management has not been established, owing to the lack of prospective trials evaluating subsequent pregnancy outcomes and the relatively large number of different chromosome abnormalities that exist. Earlier studies on the use of preimplantation genetic diagnosis and cleavage-stage trophectoderm biopsy for translocation carriers had mixed outcomes regarding cumulative reduction in miscarriage rate and improvement in LBR (75, 76). A large, retrospective study of 194 couples with a reciprocal translocation and RPL who underwent 265 PGT-SR cycles described a LBR of 56% per euploid transfer and 38% per started cycle, with a miscarriage rate of 11.0% per clinical pregnancy (77)."
+    },
+    "n": 108,
+    "authorNew": "compare 70%-71% per started cycle vs 38% cumulative natural live birth",
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> REJECT",
+      "decision": "amended",
+      "note": "Vetting chose a text of its own. Only the key would echo the stem’s “IVF with PGT-SR” if all three distractors retained “IVF or PGT-SR.” This parallel distractor deliberately reverses the current rates and claims superiority, preserving a single best answer."
+    }
+  },
+  {
+    "finding": "D08-F019",
+    "asset": "D08-037",
+    "verdict": "CONFIRMED",
+    "old": "ASRM states there is INSUFFICIENT data that IVF/PGD improves outcomes for balanced translocation carriers over natural conception. Per-cycle IVF/PGT LBR is 31-35%, while cumulative natural conception LBR is 55-74%. Counseling must cover: (1) per-cycle vs. cumulative comparison,",
+    "new": "ASRM (2026) finds no established advantage of IVF with PGT-SR over expectant management. In a retrospective series of reciprocal translocation carriers, LBR was 38% per started cycle and 56% per euploid transfer. Separate observational studies reported LBRs as high as 70-71% without assisted reproduction. Counseling must cover: (1) differences in study populations and denominators,",
+    "why": "The 31-35% and 55-74% figures come from the superseded 2012 opinion. The 2026 edition reports 38% per started PGT-SR cycle (56% per euploid transfer) and up to 70-71% without assisted reproduction, and states that the efficiency of PGT-SR versus expectant management has not been established.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Several observational studies on couples with translocations have shown LBRs as high as 70%–71% without assisted reproduction and miscarriage rates as low as 29%–30% (73,74). Treatment using IVF with PGT-SR can be offered to couples for whom one or both partners are carriers of a translocation. The PGT-SR can be utilized as a tool to screen embryos for an unbalanced chromosomal abnormality of parental origin. In addition, conception through the use of donor gametes can be considered in a couple where one or both partners carry a translocation.\nTo date, the efficiency of PGT-SR vs. expectant management has not been established, owing to the lack of prospective trials evaluating subsequent pregnancy outcomes and the relatively large number of different chromosome abnormalities that exist. Earlier studies on the use of preimplantation genetic diagnosis and cleavage-stage trophectoderm biopsy for translocation carriers had mixed outcomes regarding cumulative reduction in miscarriage rate and improvement in LBR (75, 76). A large, retrospective study of 194 couples with a reciprocal translocation and RPL who underwent 265 PGT-SR cycles described a LBR of 56% per euploid transfer and 38% per started cycle, with a miscarriage rate of 11.0% per clinical pregnancy (77)."
+    },
+    "n": 109,
+    "authorNew": "ASRM (2026) states that the efficiency of PGT-SR versus expectant management has NOT been established for balanced translocation carriers. A large retrospective series reported LBR of 38% per started PGT-SR cycle (56% per euploid transfer), while observational LBR without assisted reproduction is as high as 70-71%.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. The adjacent counseling list also needs correction. The 71% estimate is per monitored pregnancy (https://pubmed.ncbi.nlm.nih.gov/16396938/), whereas 38% and 56% use different IVF denominators, consistent with record 111."
+    }
+  },
+  {
+    "finding": "D08-F019",
+    "asset": "D08-037",
+    "verdict": "CONFIRMED",
+    "old": "the cumulative success rate with natural conception (55-74% cumulative LBR) exceeds the per-cycle IVF/PGT rate (31-35% per cycle).",
+    "new": "PGT-SR has not been shown to outperform natural conception: observational LBR without assisted reproduction reaches 70-71%, against 38% per started PGT-SR cycle, and the two figures have different denominators.",
+    "why": "A per-cycle rate cannot be ranked against a cumulative rate; ASRM draws no conclusion of superiority for either approach.",
+    "source": {
+      "doc": "ASRM committee opinion: Recurrent pregnancy loss (2026). Fertil Steril 2026;125:1023-41",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "To date, the efficiency of PGT-SR vs. expectant management has not been established, owing to the lack of prospective trials evaluating subsequent pregnancy outcomes and the relatively large number of different chromosome abnormalities that exist."
+    },
+    "n": 110,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F019",
+    "asset": "D08-037",
+    "verdict": "CONFIRMED",
+    "old": "Third, the cumulative natural conception rate accounts for multiple pregnancy attempts, while the 31-35% is per-cycle.",
+    "new": "Third, the 71% estimate is per monitored pregnancy, whereas the 38% estimate is per started PGT-SR cycle.",
+    "why": "Follows the corrected figures.",
+    "source": {
+      "doc": "ASRM committee opinion: Recurrent pregnancy loss (2026). Fertil Steril 2026;125:1023-41",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "A large, retrospective study of 194 couples with a reciprocal translocation and RPL who underwent 265 PGT-SR cycles described a LBR of 56% per euploid transfer and 38% per started cycle, with a miscarriage rate of 11.0% per clinical pregnancy (77)."
+    },
+    "n": 111,
+    "authorNew": "while the 38% is per started cycle",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The author corrects the PGT-SR denominator only. The same sentence still defines the natural estimate as cumulative over several attempts, contrary to the denominator in ASRM reference 74."
+    }
+  },
+  {
+    "finding": "D08-F019",
+    "asset": "D08-037",
+    "verdict": "CONFIRMED",
+    "old": "IVF/PGT per-cycle LBR for translocations: 31-35%",
+    "new": "PGT-SR LBR for translocations: 38% per started cycle, 56% per euploid transfer (ASRM 2026)",
+    "why": "The 31-35% and 55-74% figures come from the superseded 2012 opinion. The 2026 edition reports 38% per started PGT-SR cycle (56% per euploid transfer) and up to 70-71% without assisted reproduction, and states that the efficiency of PGT-SR versus expectant management has not been established.",
+    "source": {
+      "doc": "ASRM committee opinion: Recurrent pregnancy loss (2026). Fertil Steril 2026;125:1023-41",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "A large, retrospective study of 194 couples with a reciprocal translocation and RPL who underwent 265 PGT-SR cycles described a LBR of 56% per euploid transfer and 38% per started cycle, with a miscarriage rate of 11.0% per clinical pregnancy (77)."
+    },
+    "n": 112,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F019",
+    "asset": "D08-037",
+    "verdict": "CONFIRMED",
+    "old": "Cumulative natural conception LBR: 55-74%",
+    "new": "LBR without assisted reproduction: up to 70-71% (ASRM 2026)",
+    "why": "The 31-35% and 55-74% figures come from the superseded 2012 opinion. The 2026 edition reports 38% per started PGT-SR cycle (56% per euploid transfer) and up to 70-71% without assisted reproduction, and states that the efficiency of PGT-SR versus expectant management has not been established.",
+    "source": {
+      "doc": "ASRM committee opinion: Recurrent pregnancy loss (2026). Fertil Steril 2026;125:1023-41",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Several observational studies on couples with translocations have shown LBRs as high as 70%–71% without assisted reproduction and miscarriage rates as low as 29%–30% (73,74). Treatment using IVF with PGT-SR can be offered to couples for whom one or both partners are carriers of a translocation."
+    },
+    "n": 113,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F019",
+    "asset": "D08-037",
+    "verdict": "CONFIRMED",
+    "old": "ASRM explicitly states insufficient data for this recommendation. The correct answer acknowledges both options and the cumulative natural conception advantage.",
+    "new": "ASRM states that the efficiency of PGT-SR versus expectant management has not been established. The correct answer acknowledges both options without claiming superiority for either.",
+    "why": "ASRM does not describe an advantage of natural conception; it says the comparison has not been established and that couples should be counseled on all options.",
+    "source": {
+      "doc": "ASRM committee opinion: Recurrent pregnancy loss (2026). Fertil Steril 2026;125:1023-41",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "To date, the efficiency of PGT-SR vs. expectant management has not been established, owing to the lack of prospective trials evaluating subsequent pregnancy outcomes and the relatively large number of different chromosome abnormalities that exist."
+    },
+    "n": 114,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F019",
+    "asset": "TS-D08-10",
+    "verdict": "CONFIRMED",
+    "old": "ASRM states that IVF/PGD (now PGT-SR) achieves 31-35% live birth rate per cycle compared to 55-74% cumulative live birth rate with natural conception and expectant management. This means that translocation carriers who conceive naturally and accept the risk of recurrent loss still have a higher cumulative probability of taking home a baby than those who pursue IVF with embryo selection. The reason is that most unbalanced conceptions from translocation carriers result in very early losses (often before clinical recognition) due to severe chromosomal imbalance incompatible with development, functioning as a natural filter that eventually allows a balanced or normal conception to succeed.",
+    "new": "ASRM (2026) cites a live birth rate of 38% per started PGT-SR cycle (56% per euploid transfer) in a large retrospective series, against observational live birth rates as high as 70-71% without assisted reproduction. These figures have different denominators, and ASRM concludes that the efficiency of PGT-SR versus expectant management has not been established.",
+    "why": "The 31-35% and 55-74% figures come from the superseded 2012 opinion. The 2026 edition reports 38% per started PGT-SR cycle (56% per euploid transfer) and up to 70-71% without assisted reproduction, and states that the efficiency of PGT-SR versus expectant management has not been established. The inference that natural conception gives a higher cumulative chance than IVF is not made by either edition.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Several observational studies on couples with translocations have shown LBRs as high as 70%–71% without assisted reproduction and miscarriage rates as low as 29%–30% (73,74). Treatment using IVF with PGT-SR can be offered to couples for whom one or both partners are carriers of a translocation. The PGT-SR can be utilized as a tool to screen embryos for an unbalanced chromosomal abnormality of parental origin. In addition, conception through the use of donor gametes can be considered in a couple where one or both partners carry a translocation.\nTo date, the efficiency of PGT-SR vs. expectant management has not been established, owing to the lack of prospective trials evaluating subsequent pregnancy outcomes and the relatively large number of different chromosome abnormalities that exist. Earlier studies on the use of preimplantation genetic diagnosis and cleavage-stage trophectoderm biopsy for translocation carriers had mixed outcomes regarding cumulative reduction in miscarriage rate and improvement in LBR (75, 76). A large, retrospective study of 194 couples with a reciprocal translocation and RPL who underwent 265 PGT-SR cycles described a LBR of 56% per euploid transfer and 38% per started cycle, with a miscarriage rate of 11.0% per clinical pregnancy (77)."
+    },
+    "n": 115,
+    "authorNew": "ASRM (2026) cites a live birth rate of 38% per started PGT-SR cycle (56% per euploid transfer) in a large retrospective series, against observational live birth rates as high as 70-71% without assisted reproduction. These figures have different denominators, and ASRM concludes that the efficiency of PGT-SR versus expectant management has not been established. Natural conception does well because most unbalanced conceptions",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. The old denominators cannot establish higher cumulative success. Early attrition of unbalanced conceptions does not cause a later balanced conception, so the causal explanation should come out with the comparison."
+    }
+  },
+  {
+    "finding": "D08-F019",
+    "asset": "TS-D08-10",
+    "verdict": "CONFIRMED",
+    "old": "IVF/PGT-SR: 31-35% LBR per cycle vs. 55-74% cumulative LBR with natural conception (ASRM 2012)",
+    "new": "PGT-SR: 38% LBR per started cycle (56% per euploid transfer) vs. up to 70-71% LBR without assisted reproduction; superiority not established (ASRM 2026)",
+    "why": "The 31-35% and 55-74% figures come from the superseded 2012 opinion. The 2026 edition reports 38% per started PGT-SR cycle (56% per euploid transfer) and up to 70-71% without assisted reproduction, and states that the efficiency of PGT-SR versus expectant management has not been established.",
+    "source": {
+      "doc": "ASRM committee opinion: Recurrent pregnancy loss (2026). Fertil Steril 2026;125:1023-41",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "A large, retrospective study of 194 couples with a reciprocal translocation and RPL who underwent 265 PGT-SR cycles described a LBR of 56% per euploid transfer and 38% per started cycle, with a miscarriage rate of 11.0% per clinical pregnancy (77)."
+    },
+    "n": 116,
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. Both denominators match the expressly dated 2012 estimates. This historical line infers no superiority and can coexist with the separate 2026 series in records 115 and 117."
+    }
+  },
+  {
+    "finding": "D08-F019",
+    "asset": "TS-D08-10",
+    "verdict": "CONFIRMED",
+    "old": "Cumulative natural conception LBR (55-74%) exceeds per-cycle IVF/PGT-SR LBR (31-35%); expectant management is reasonable for many carriers",
+    "new": "PGT-SR has not been shown superior to expectant management (LBR up to 70-71% without assisted reproduction vs. 38% per started PGT-SR cycle); expectant management is reasonable for many carriers",
+    "why": "Removes the comparison of a cumulative with a per-cycle rate as if one exceeded the other, and updates the figures to the 2026 edition.",
+    "source": {
+      "doc": "ASRM committee opinion: Recurrent pregnancy loss (2026). Fertil Steril 2026;125:1023-41",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "To date, the efficiency of PGT-SR vs. expectant management has not been established, owing to the lack of prospective trials evaluating subsequent pregnancy outcomes and the relatively large number of different chromosome abnormalities that exist."
+    },
+    "n": 117,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F019",
+    "asset": "D08-045",
+    "verdict": "CONFIRMED",
+    "old": "if parental karyotyping reveals a balanced translocation, PGT-SR is clearly indicated and is not controversial.",
+    "new": "if parental karyotyping reveals a balanced translocation, PGT-SR can be offered after genetic counseling, although its efficiency versus expectant management has not been established (ASRM 2026).",
+    "why": "ASRM 2026 says PGT-SR \"can be offered\" and lists it among treatments of possible benefit with limited or conflicting studies; ESHRE finds no clear benefit of PGT in RPL couples with a chromosomal cause.",
+    "source": {
+      "doc": "ASRM committee opinion: Recurrent pregnancy loss (2026). Fertil Steril 2026;125:1023-41",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Several observational studies on couples with translocations have shown LBRs as high as 70%–71% without assisted reproduction and miscarriage rates as low as 29%–30% (73,74). Treatment using IVF with PGT-SR can be offered to couples for whom one or both partners are carriers of a translocation."
+    },
+    "n": 118,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F019",
+    "asset": "D08-045",
+    "verdict": "CONFIRMED",
+    "old": "PGT-SR: clearly indicated when parental balanced translocation is identified",
+    "new": "PGT-SR: can be offered when a parental balanced translocation is identified; superiority over expectant management not established",
+    "why": "Same correction in the key number.",
+    "source": {
+      "doc": "ASRM committee opinion: Recurrent pregnancy loss (2026). Fertil Steril 2026;125:1023-41",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "To date, the efficiency of PGT-SR vs. expectant management has not been established, owing to the lack of prospective trials evaluating subsequent pregnancy outcomes and the relatively large number of different chromosome abnormalities that exist."
+    },
+    "n": 119,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted",
+      "note": "Reviewers differed; vetting kept the author's text. In a card about treatment recommendations, “clearly indicated” gives a stronger directive than ASRM’s offer. ASRM puts IVF for PGT-SR among treatments of possible benefit (lines 98–105), consistent with record 118."
+    }
+  },
+  {
+    "finding": "D08-F019",
+    "asset": "D08-045",
+    "verdict": "CONFIRMED",
+    "old": "the latter is non-controversial for translocation carriers",
+    "new": "the latter is an accepted option for translocation carriers, without proven superiority over natural conception",
+    "why": "ESHRE calls PGT-SR an accepted and routine procedure, but its RPL guideline finds no clear benefit of preimplantation genetic testing in couples with RPL.",
+    "source": {
+      "doc": "ESHRE guideline: recurrent pregnancy loss. Hum Reprod Open 2018",
+      "file": "src/eshre_flow/ESHRE-2018-RPL_Original.txt",
+      "quote": "The limited evidence for preimplantation genetic testing in couples with RPL shows no clear beneﬁt of treatment"
+    },
+    "n": 120,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F019",
+    "asset": "D08-045",
+    "verdict": "CONFIRMED",
+    "old": "the answer changes entirely -- PGT-SR is indicated.",
+    "new": "the answer changes -- PGT-SR becomes an option to discuss alongside natural conception.",
+    "why": "ASRM 2026: PGT-SR can be offered, and these couples should be counseled on all options, including unassisted conception.",
+    "source": {
+      "doc": "ASRM committee opinion: Recurrent pregnancy loss (2026). Fertil Steril 2026;125:1023-41",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Several observational studies on couples with translocations have shown LBRs as high as 70%–71% without assisted reproduction and miscarriage rates as low as 29%–30% (73,74). Treatment using IVF with PGT-SR can be offered to couples for whom one or both partners are carriers of a translocation."
+    },
+    "n": 121,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted",
+      "note": "Reviewers differed; vetting kept the author's text. The question asks what is recommended. A translocation adds a testing option without making IVF the default, as records 118 and 120 explain."
+    }
+  },
+  {
+    "finding": "D08-F019",
+    "asset": "TS-D08-02",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "Left unchanged: TS-D08-02 says PGT-SR reduces miscarriage and improves live birth per transfer; it makes no comparison with expectant management, and the 2026 opinion reports 56% live birth per euploid transfer with 11% miscarriage per clinical pregnancy against miscarriage rates of 29-30% without assisted reproduction.",
+    "source": {
+      "doc": "ASRM committee opinion: Recurrent pregnancy loss (2026). Fertil Steril 2026;125:1023-41",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "A large, retrospective study of 194 couples with a reciprocal translocation and RPL who underwent 265 PGT-SR cycles described a LBR of 56% per euploid transfer and 38% per started cycle, with a miscarriage rate of 11.0% per clinical pregnancy (77)."
+    },
+    "n": 122,
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting chose agy's text. The categorical benefits exceed the mixed evidence, and the reported 56% per euploid transfer has no untreated transfer comparator. ASRM describes the screening purpose in line 125."
+    }
+  },
+  {
+    "finding": "D08-F020",
+    "asset": "TS-D08-04",
+    "apply": false,
+    "verdict": "SKIPPED",
+    "why": "Not assessed here by instruction: the CFTR/CBAVD sentence in TS-D08-04 is corrected by the author of domain D06 (D06 packet, record 19).",
+    "source": {
+      "doc": "AUA/ASRM guideline: Diagnosis and treatment of infertility in men, part I. Fertil Steril 2021;115:54-61",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "In cases where the male patient has a mutation in the CFTR gene and the partner is also a carrier, there is a risk of an affected offspring (25% if both partners are carriers, and up to 50% if the male has mutations in both alleles with a female partner who is a carrier)."
+    },
+    "n": 123,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 124,
+    "finding": "review:M6",
+    "asset": "KN-131",
+    "verdict": "ADDED",
+    "old": "PGT-A SART adoption rate",
+    "new": "IVF cycles using PGT (SART)",
+    "why": "The numerator includes cycles using any PGT. The current parameter limits the registry statistic to aneuploidy testing.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "On the\nbasis of national data from the Society\nfor Assisted Reproductive Technology\n(SART), the proportion of IVF cycles\nusing PGT has increased from 14% in\n2014 to 44% in 2019 (5, 6)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 125,
+    "finding": "review:M7",
+    "asset": "D02-001",
+    "verdict": "ADDED",
+    "old": "PGT-A adoption rose from 14% (2014) to 44% (2019) without proportional outcome improvement",
+    "new": "The adoption figures (14% of IVF cycles in 2014 and 44% in 2019) include all forms of PGT",
+    "why": "The pearl labels the figures in the explanation as PGT-A alone. The all-PGT registry statistic also cannot establish a proportional outcome trend.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "On the\nbasis of national data from the Society\nfor Assisted Reproductive Technology\n(SART), the proportion of IVF cycles\nusing PGT has increased from 14% in\n2014 to 44% in 2019 (5, 6)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 126,
+    "finding": "review:M10",
+    "asset": "TS-D08-01",
+    "verdict": "ADDED",
+    "old": "SART data document adoption climbing from 14% of IVF cycles in 2014 to 44% in 2019",
+    "new": "SART data show use of PGT overall increasing from 14% of IVF cycles in 2014 to 44% in 2019",
+    "why": "The preceding sentence makes PGT-A the sole referent of adoption. The SART figures measure all PGT.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "On the\nbasis of national data from the Society\nfor Assisted Reproductive Technology\n(SART), the proportion of IVF cycles\nusing PGT has increased from 14% in\n2014 to 44% in 2019 (5, 6)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 127,
+    "finding": "review:M11",
+    "asset": "TT-D08-01",
+    "verdict": "ADDED",
+    "old": "SART adoption rose from 14% of IVF cycles in 2014 to 44% in 2019",
+    "new": "SART reported an increase in the share of IVF cycles using any PGT from 14% in 2014 to 44% in 2019",
+    "why": "The tutorial contrasts the recommendation on PGT-A with adoption of that test. The trend covers any PGT, and SART reports the share of IVF cycles.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "On the\nbasis of national data from the Society\nfor Assisted Reproductive Technology\n(SART), the proportion of IVF cycles\nusing PGT has increased from 14% in\n2014 to 44% in 2019 (5, 6)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 128,
+    "finding": "review:M13",
+    "asset": "TS-D02-06",
+    "verdict": "ADDED",
+    "old": "PGT-A REDUCES LBR (OR 0.65, P<0.001, SART data)",
+    "new": "PGT-A was associated with lower odds of live birth (OR 0.65, P<0.001, SART data)",
+    "why": "The summary asserts a treatment effect where SART measured an association. Use the odds metric as in record 19 and the association already described in this topic.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "A retrospective cohort study on the\nbasis of the SART database (2005–2013) suggested that the\nuse of PGT-A is associated with reduced live-birth rates in\ndonor oocyte cycles (odds ratio [OR], 0.65, 95% CI, 0.53–\n0.80; P< .001) (24)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 129,
+    "finding": "review:M14",
+    "asset": "TS-D02-08",
+    "verdict": "ADDED",
+    "old": "PGT-A REDUCES LBR in donor oocyte cycles: OR 0.65 (SART data) -- do NOT recommend",
+    "new": "SART found lower odds of live birth with PGT-A in donor oocyte cycles (OR 0.65). Routine use is discouraged.",
+    "why": "The registry estimate concerns odds and the opinion counsels against routine use (lines 366–367). The original generalizes the result to causal harm despite the null paired cohort.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "A retrospective cohort study on the\nbasis of the SART database (2005–2013) suggested that the\nuse of PGT-A is associated with reduced live-birth rates in\ndonor oocyte cycles (odds ratio [OR], 0.65, 95% CI, 0.53–\n0.80; P< .001) (24)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 130,
+    "finding": "review:M15",
+    "asset": "TS-D02-08",
+    "verdict": "ADDED",
+    "old": "(no PGT-A vs. PGT-A)",
+    "new": "(PGT-A vs. no PGT-A)",
+    "why": "The two treatment labels are reversed. Swapping the labels fixes the error without recasting the interpretation.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "did not show a difference in live-birth rates\nafter ﬁrst embryo transfer (53.8% in the PGT-A group vs.\n55.8% in the no PGT-A group, P¼ .44)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 131,
+    "finding": "review:M16",
+    "asset": "TT-D08-01",
+    "verdict": "ADDED",
+    "old": "Where PGT-A May Help and Where It Definitely Hurts",
+    "new": "Where PGT-A May Help and Where Evidence Argues Against Routine Use",
+    "why": "The heading claims definite harm, exceeding the evidence and contradicting the conclusion in record 22.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "Overall, the totality of evidence argues against\nthe routine use of PGT-A in donor egg cycles."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 132,
+    "finding": "review:M17",
+    "asset": "D08-008",
+    "verdict": "ADDED",
+    "old": "The 65% multiple rate with DET euploid reflects this high per-embryo implantation rate: P(twins) = P(A implants) x P(B implants) = 0.57 x 0.57 = 0.32 for twins, with additional contributions from each implanting alone.",
+    "new": "The 65% multiple pregnancy rate was observed after double euploid transfer in a retrospective cohort.",
+    "why": "Independent implantation at 0.57 gives 0.3249 twins per transfer or 0.3249/(1 − 0.43²) ≈ 39.9% among pregnancies. Single implantations cannot supply the difference to the observed 65%.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "In a retrospective analysis of 382 embryo transfers, similar live-birth rates were\nobserved in good-prognosis patients (<38 years old, at least\n2 frozen blastocysts) with eSET of a euploid embryo compared\nwith the transfer of 2 euploid embryos (56% vs. 57%). However, multiple pregnancy rates were signiﬁcantly higher\nwith DET (0% vs. 65%)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 133,
+    "finding": "review:M25",
+    "asset": "TT-D08-02",
+    "verdict": "ADDED",
+    "old": "Low-level, segmental, single-chromosome mosaicism represents the lowest-risk profile for MET.",
+    "new": "These findings favor pregnancy potential but do not establish lower fetal risk.",
+    "why": "The correct branch must answer the safety question consistently with record 33. These findings predict pregnancy potential but cannot define a lowest fetal-risk group.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "Although categories of mosaic result types may be useful\nfor assessing reproductive potential and prioritizing ET, it\nis unclear whether they can be used to predict prenatal\nand postnatal risks accurately."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 134,
+    "finding": "review:M26",
+    "asset": "TT-D02-03",
+    "verdict": "ADDED",
+    "old": "Low-level segmental mosaicism on a non-imprinted chromosome is the lowest-risk mosaic category.",
+    "new": "These findings do not establish lower fetal risk.",
+    "why": "A non-imprinted chromosome does not establish the lowest fetal risk, and the next sentence already discusses pregnancy rates. D02 records 10–11 address prenatal testing in separate spans.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "Although categories of mosaic result types may be useful\nfor assessing reproductive potential and prioritizing ET, it\nis unclear whether they can be used to predict prenatal\nand postnatal risks accurately."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 135,
+    "finding": "review:M40",
+    "asset": "D08-005",
+    "verdict": "ADDED",
+    "old": "The critical mistake is ordering cfDNA/NIPT for prenatal screening after MET.",
+    "new": "The mistake is relying on cfDNA/NIPT to exclude fetal mosaicism after MET.",
+    "why": "Screening is an option after MET. The error is relying on a placental screen to rule out fetal mosaicism, which also explains the preference for amniocentesis in this case.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "Whether prenatal diagnosis is speciﬁcally recommended after\nMET and which tests are indicated is a matter of debate.\nAlthough some publications unequivocally recommend prenatal diagnosis, others have advised that the options of\nscreening and diagnosis be presented along with the beneﬁts\nand limitations speciﬁc to MET and a discussion of the patient’s goals (15, 35, 39, 46)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 136,
+    "finding": "review:M41",
+    "asset": "D08-022",
+    "verdict": "ADDED",
+    "old": "The critical mistake is ordering cfDNA/NIPT for prenatal screening after MET.",
+    "new": "The mistake is relying on cfDNA/NIPT to exclude fetal mosaicism after MET.",
+    "why": "The question concerns fetal mosaicism. The blanket warning would also rule out screening for other purposes and conflicts with the narrower keyed advice.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "Whether prenatal diagnosis is speciﬁcally recommended after\nMET and which tests are indicated is a matter of debate.\nAlthough some publications unequivocally recommend prenatal diagnosis, others have advised that the options of\nscreening and diagnosis be presented along with the beneﬁts\nand limitations speciﬁc to MET and a discussion of the patient’s goals (15, 35, 39, 46)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 137,
+    "finding": "review:M42",
+    "asset": "D08-031",
+    "verdict": "ADDED",
+    "old": "NIPT will detect it but it will not reflect the fetal karyotype",
+    "new": "NIPT may give a positive result despite a normal fetal karyotype",
+    "why": "The original guarantees detection of a placental mosaic. ASRM describes unreliable detection, and record 102 already describes possible false positives.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "It should be noted that NIPT is not designed to detect mosaicism and may result in false-negative\nresults. False-positive results may occur also because of the\nlimitations of this technology (47). Additionally, NIPT analyzes\nplacental (and not fetal) DNA (48). Therefore, CPM could\npotentially obfuscate results."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 138,
+    "finding": "review:M43",
+    "asset": "D08-011",
+    "verdict": "ADDED",
+    "old": "Combined approach reduces ADO risk to <1%.",
+    "new": "Linkage reduces the risk of misdiagnosis from allele dropout.",
+    "why": "The <1% claim wrongly assigns a misdiagnosis statistic to amplification failure itself. Linkage mitigates diagnostic error, whereas ESHRE assesses ADO per locus (src/eshre_flow/ESHRE-2020-PGT_Monogenic.txt, line 2442).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Because ADO can result in embryo misdiagnosis, linkage analysis is standardly performed simultaneously to\nreduce this risk."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 139,
+    "finding": "review:M44",
+    "asset": "D08-013",
+    "verdict": "ADDED",
+    "old": "If concurrent PGT-A is also performed (recommended given that ~50% of embryos are aneuploid even at young ages), the yield drops further.",
+    "new": "If concurrent PGT-A is also performed, the yield drops further.",
+    "why": "One cohort’s aneuploid fraction does not justify recommending concurrent testing for young patients. The independent HLA and disease probabilities remain 1/4 × 3/4 = 3/16 before ploidy selection.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Patients\nshould understand that adding PGT-A may limit the number\nof embryos available for transfer and, in young patients, there\nis no proven beneﬁt to PGT-A for improving live birth rates\n(ref: randomized controlled trial data)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 140,
+    "finding": "review:M46",
+    "asset": "D08-034",
+    "verdict": "ADDED",
+    "old": "Outline the two nondisclosure PGT approaches for HD, and explain why the patient should not learn ANY cycle outcome details.",
+    "new": "Outline the two nondisclosure PGT approaches for HD. How does the risk of inferring carrier status from cycle outcomes differ between them?",
+    "why": "The question assumes a common disclosure restriction that conflicts with records 65–69. Only the key explains the difference, as the distractors omit a method, require presymptomatic testing or assume ploidy counts are safe to share.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "The disease status of the at-risk individual is not\nknown to any party and, therefore, cannot be\naccidentally disclosed.\n\u0002 Embryos are excluded on the basis of a 50% risk of\ndisease (using linkage analysis to determine the\naffected and unaffected haplotypes) rather than the\npresence of disease; therefore, embryos may be\nunnecessarily excluded if the patient did not inherit\nthe variant from their affected parent."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 141,
+    "finding": "review:M47",
+    "asset": "D08-034",
+    "verdict": "ADDED",
+    "old": "Exclusion testing wastes 50% of embryos but eliminates ALL possibility of status disclosure",
+    "new": "Exclusion testing withholds about half of embryos from transfer without determining parental status.",
+    "why": "One half inherit the at-risk haplotype. With a 1/2 parental prior, only 1/2 × 1/2 = 1/4 of all embryos are unnecessarily excluded on average, and storage remains possible (lines 510–515).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Embryos are excluded on the basis of a 50% risk of\ndisease (using linkage analysis to determine the\naffected and unaffected haplotypes) rather than the\npresence of disease; therefore, embryos may be\nunnecessarily excluded if the patient did not inherit\nthe variant from their affected parent."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 142,
+    "finding": "review:M51",
+    "asset": "D08-049",
+    "verdict": "ADDED",
+    "old": "if all embryos test negative, this implicitly reveals the patient is not a carrier",
+    "new": "if all embryos are available for transfer, the patient may incorrectly infer that she does not carry the expansion",
+    "why": "A heterozygous parent can transmit only the normal allele to n embryos with probability (1/2)^n. Under nondisclosure the patient may see availability without seeing genotypes.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "In these situations, patients\nmay involuntarily predict their own genetic status on the basis of the proportion of embryos available for transfer, and\nwhether these predictions are accurate, this opposes the purpose of nondisclosure testing and can cause additional anxiety. Therefore, it is traditionally recommended that patients\npursuing direct nondisclosure testing do not learn any details\nof their IVF cycle outcome, including the number of oocytes\nretrieved, number of zygotes formed, or number of biopsied\nembryos, to avoid these potentially stressful statistical predictions."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 143,
+    "finding": "review:M53",
+    "asset": "D08-049",
+    "verdict": "ADDED",
+    "old": "Direct testing with non-disclosure creates an untenable situation: the lab and physician know the patient's status through the embryo results, and concealing this requires either 'sham' cycles (pretending to transfer when no unaffected embryos exist) or complex protocols that risk accidental disclosure.",
+    "new": "In direct nondisclosure testing the laboratory determines the patient's status, creating a risk of accidental disclosure.",
+    "why": "ASRM assigns determination of status to the laboratory. Negative embryo results cannot establish noncarrier status, and a mock procedure is a possible ethical dilemma in record 71, never a required step.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "The disease status of the at-risk individual is\ndetermined by the laboratory and, therefore, may\nbe accidentally disclosed."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 144,
+    "finding": "review:M58",
+    "asset": "D02-007",
+    "verdict": "ADDED",
+    "old": "HTT (>36 repeats)",
+    "new": "HTT (≥36 repeats, with reduced penetrance at 36–39)",
+    "why": "The greater-than sign excludes the first expanded allele. The EMQN/CMGS categories agree with record 104, including reduced penetrance at 36.",
+    "source": {
+      "doc": "",
+      "file": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3641377/",
+      "quote": "Repeats of 36–39 CAG are incompletely penetrant"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 145,
+    "finding": "review:M60",
+    "asset": "D02-052",
+    "verdict": "ADDED",
+    "old": "reports only transfer suitability (affected vs. unaffected) without revealing the patient's carrier status; if she is not a carrier, all embryos are unaffected and she learns nothing",
+    "new": "reports transfer suitability without disclosing whether exclusion reflects HD or aneuploidy. The proportion available for transfer can invite inference about her status",
+    "why": "An affected result could itself disclose parental status. Withholding the reason for exclusion still permits an inference from the proportion transferable, as in records 63 and 67.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Cases in which\na direct nondisclosure approach is used (i.e., the PGT laboratory does not disclose whether embryos are excluded because\nof a positive PGT-M result vs. chromosomal aneuploidy) can\nbe challenging for the IVF clinic. In these situations, patients\nmay involuntarily predict their own genetic status on the basis of the proportion of embryos available for transfer, and\nwhether these predictions are accurate, this opposes the purpose of nondisclosure testing and can cause additional anxiety."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 146,
+    "finding": "review:M66",
+    "asset": "D02-033",
+    "verdict": "ADDED",
+    "old": "Pseudogenes (GBA, CYP21A2, SMN1) create homologous sequences that interfere with specific amplification of the disease gene",
+    "new": "Sequences homologous to GBA, CYP21A2 or SMN1 can interfere with specific amplification of the disease gene",
+    "why": "The mechanism calls the disease genes themselves pseudogenes. Table 3 distinguishes the genes of interest from interfering homologous regions, and record 95 identifies SMN2 as the homolog of SMN1.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Gene-homologous genomic regions may interfere with\ndetection of variants in the gene of interest (32–34)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 147,
+    "finding": "review:M72",
+    "asset": "D08-045",
+    "verdict": "ADDED",
+    "old": "PGT-A for RPL is NOT recommended by ESHRE unless a genetic cause (balanced translocation) is identified",
+    "new": "ESHRE does not recommend PGT-A for unexplained RPL",
+    "why": "The exception wrongly suggests a parental translocation calls for PGT-A. The separate pearl and record 118 already explain PGT-SR, so keep this pearl confined to ESHRE’s recommendation.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Organisation.txt",
+      "quote": "It should be noted that couples with a history of RM have a\nhigh chance of successfully conceiving naturally and that PGT-A\nfor RM without a genetic cause is not recommended in a recent\nevidence-based guideline (The ESHRE Guideline Group on RPL\net al., 2018);"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 148,
+    "finding": "review:M81",
+    "asset": "TS-D08-04",
+    "verdict": "ADDED",
+    "old": "Anguiano et al. (JAMA, 1992, PMID 1279539): Demonstrated that 70-80% of men with CBAVD carry CFTR mutations",
+    "new": "Anguiano et al. (JAMA, 1992, PMID 1545465) detected at least one CFTR mutation in 16 of 25 men with CBAVD",
+    "why": "Anguiano’s PubMed abstract identifies PMID 1545465 and reports 16/25 (64%). D06 record 19 addressed partner risk in a different section.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/1545465/",
+      "quote": "Sixteen (64%) of the 25 men with CBAVD had at least one detectable CF mutation"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 149,
+    "finding": "review:M84",
+    "asset": "TS-D08-06",
+    "verdict": "ADDED",
+    "old": "Nondiscrimination is absolute: transferring only male or only female embryos is unethical.",
+    "new": "A clinic policy of always transferring embryos of one sex is unethical.",
+    "why": "The opinion condemns a blanket clinic policy. The original would also prohibit the medically indicated selection addressed by record 97.",
+    "source": {
+      "doc": "",
+      "file": "https://www.asrm.org/practice-guidance/ethics-opinions/disclosure-of-sex-when-incidentally-revealed-as-part-of-preimplantation-genetic-testing-pgt-an-ethics-committee-opinion-2018/",
+      "quote": "it would be unethical for a clinic to have a policy to always transfer embryos of one sex or the other"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 150,
+    "finding": "review:M85",
+    "asset": "D08-044",
+    "verdict": "ADDED",
+    "old": "PB1 and/or PB2 removed after fertilization",
+    "new": "PB1 and PB2 collected sequentially on Days 0 and 1 or together on Day 1",
+    "why": "Either polar body alone would be insufficient under ESHRE guidance. Sequential sampling can start on Day 0, consistent with the card’s two-body explanation.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Biopsy.txt",
+      "quote": "The biopsy might be performed only on\nDay 1 or on both Day 0 and Day 1. In any case, both PBs are required\nfor a successful/accurate diagnosis and must be reliably distinguished\nand identiﬁed."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 151,
+    "finding": "review:M95",
+    "asset": "D08-044",
+    "verdict": "ADDED",
+    "old": "TE biopsy may not reflect ICM chromosomal constitution -- prenatal testing is still recommended",
+    "new": "TE biopsy may not reflect ICM chromosomal constitution -- prenatal testing should still be offered",
+    "why": "The pearl repeats the recommendation to undergo testing corrected in record 44. Both fields should describe the offer.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Organisation.txt",
+      "quote": "Prenatal diagnosis should be offered to all women who become pregnant following PGT."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 152,
+    "finding": "review:M104",
+    "asset": "TS-D08-06",
+    "verdict": "ADDED",
+    "old": "Medical sex selection to avoid X-linked genetic conditions such as hemophilia A, Duchenne muscular dystrophy, or Fabry disease is universally accepted as ethical. There is no controversy here: when a condition affects only one sex, selecting against that sex in embryos is a direct extension of PGT-M for disease avoidance.",
+    "new": "For X-linked recessive disease such as hemophilia A or Duchenne muscular dystrophy, medical sex selection can be discussed when variant-specific testing is unavailable. Selecting female embryos excludes unaffected sons as well as affected sons and cannot identify carrier daughters, who may develop symptoms.",
+    "why": "The one-sex premise contradicts record 97 and ASRM’s recognition of symptomatic carriers (PGT-M opinion, lines 408–410). ESHRE describes the limitations of sexing when variant detection is unavailable.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Organisation.txt",
+      "quote": "for X-linked diseases where speciﬁc pathogenic variant detection\nis not possible, the pros and cons of embryo sexing should\nbe discussed: all male embryos, affected or unaffected, will\nbe discarded and carrier females cannot be distinguished from\nunaffected female embryos;"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  }
+]

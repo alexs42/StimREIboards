@@ -1,0 +1,2649 @@
+[
+  {
+    "n": 1,
+    "finding": "D09-F001",
+    "asset": "D09-001",
+    "old": "The GnRH antagonist blocks the pituitary LH receptor",
+    "new": "The GnRH antagonist blocks the pituitary GnRH receptor",
+    "verdict": "CONFIRMED",
+    "why": "Wrong receptor: GnRH antagonists act at the pituitary GnRH receptor, which lowers LH; the LH receptor is gonadal.",
+    "source": {
+      "doc": "ESHRE Ovarian Stimulation guideline, update 2025",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "In the GnRH agonist suppression and GnRH antagonist approach, the interference with the GnRH receptor will lead to LH levels dropping to low levels"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 2,
+    "finding": "D09-F002",
+    "asset": "D09-005",
+    "old": "(failure at >20 Gy vs. >6 Gy in adults)",
+    "new": "(modeled effective sterilizing dose of 18.4 Gy at age 10 vs. 14.3 Gy at age 30)",
+    "verdict": "PARTLY",
+    "why": "As written the sentence contradicts itself: TBI is below 20 Gy yet is said to deplete the prepubertal pool. The ~20 Gy figure is the effective sterilizing dose (immediate failure in 97.5%), not a dose the ovary tolerates.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/15936554/",
+      "quote": "ESD at birth is 20.3 Gy; at 10 years 18.4 Gy, at 20 years 16.5 Gy, and at 30 years 14.3 Gy."
+    },
+    "authorNew": "(immediate sterilization requires about 20 Gy vs. failure at >6 Gy in adults)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. Wallace modeled immediate failure in 97.5% after fractionated irradiation. Calling that dose a requirement for an individual and comparing it with a different adult endpoint would still teach a false threshold. Check the separate >20 Gy key number before release."
+    }
+  },
+  {
+    "n": 3,
+    "finding": "D09-F002",
+    "asset": "TS-D09-08",
+    "old": "with failure thresholds above 20 Gy, reflecting the larger primordial follicle reserve in younger patients",
+    "new": "with immediate sterilization requiring about 20 Gy (effective sterilizing dose 20.3 Gy at birth, 18.4 Gy at age 10), reflecting the larger primordial follicle reserve in younger patients",
+    "verdict": "PARTLY",
+    "why": "Names the endpoint behind the ~20 Gy figure so that it no longer reads as a dose the prepubertal ovary tolerates; the next sentence of the section gives TBI as 10-14 Gy.",
+    "source": {
+      "doc": "Wallace WH et al. Int J Radiat Oncol Biol Phys 2005;62:738-44 (PubMed abstract, PMID 15936554, doi:10.1016/j.ijrobp.2004.11.038)",
+      "file": "PubMed abstract (paper not in src/)",
+      "quote": "The effective sterilizing dose (ESD: dose of fractionated radiotherapy [Gy] at which premature ovarian failure occurs immediately after treatment in 97.5% of patients) decreases with increasing age at treatment. ESD at birth is 20.3 Gy; at 10 years 18.4 Gy, at 20 years 16.5 Gy, and at 30 years 14.3 Gy."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 4,
+    "finding": "D09-F002",
+    "asset": "TS-D09-08",
+    "old": "The prepubertal ovary tolerates >20 Gy before failure, while the adult ovary fails above 6 Gy.",
+    "new": "The modeled effective sterilizing dose falls from 18.4 Gy at age 10 to 14.3 Gy at age 30. Ovarian failure has occurred in girls after 14.4 Gy TBI.",
+    "verdict": "PARTLY",
+    "why": "\"Tolerates >20 Gy before failure\" is wrong: ovarian failure followed 14.4 Gy TBI in girls treated at a median age of 11.5 years, and about 20 Gy is the dose that sterilizes immediately (Wallace 2005: 20.3 Gy at birth).",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/15936554/",
+      "quote": "ESD at birth is 20.3 Gy; at 10 years 18.4 Gy, at 20 years 16.5 Gy, and at 30 years 14.3 Gy."
+    },
+    "authorNew": "The prepubertal ovary is sterilized outright only at about 20 Gy, while the adult ovary fails above 6 Gy, but TBI (14.4 Gy) has still caused ovarian failure in girls.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose a text of its own. The model estimates an age-dependent population endpoint. “Only” would preserve an individual threshold despite observed failure after 14.4 Gy TBI in girls (https://pubmed.ncbi.nlm.nih.gov/12525451/)."
+    }
+  },
+  {
+    "n": 5,
+    "finding": "D09-F002",
+    "asset": "TS-D09-01",
+    "old": "Wallace et al. (Hum Reprod, 2005, PMID 15695311):",
+    "new": "Wallace et al. (Hum Reprod, 2003, PMID 12525451; Int J Radiat Oncol Biol Phys, 2005, PMID 15936554):",
+    "verdict": "PARTLY",
+    "why": "Wrong attribution: on PubMed, PMID 15695311 is Condous et al., Hum Reprod 2005, on transvaginal ultrasound for ectopic pregnancy. The LD50 <2 Gy is Wallace 2003 (Hum Reprod) and the dose-and-age prediction model is Wallace 2005 (Int J Radiat Oncol Biol Phys, PMID 15936554).",
+    "source": {
+      "doc": "Wallace WH et al. Hum Reprod 2003;18:117-21 (PubMed abstract, PMID 12525451, doi:10.1093/humrep/deg016)",
+      "file": "PubMed abstract (paper not in src/)",
+      "quote": "Ovarian failure was diagnosed in six patients with a median age of 13.2 years (range 12.5-16.0) who were treated with total body irradiation (14.4 Gy) at 11.5 years of age (4.9-15.1). [...] we have determined the surviving fraction of oocytes following irradiation and estimate the LD(50) of the human oocyte to be <2 Gy."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 6,
+    "finding": "D09-F003",
+    "asset": "D09-003",
+    "old": "with 69% conceiving spontaneously without ART after transplantation",
+    "new": "with 69% of pregnancies conceived without ART",
+    "verdict": "CONFIRMED",
+    "why": "Denominator: ASRM reports that 69% of the pregnancies after transplantation were conceived without assistance, not that 69% of recipients conceived spontaneously (the pregnancy rate was 37%).",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Transplantation of previously cryopreserved ovarian tissue resulted in a 37% pregnancy rate and a 28% live birth rate. According to this study, 69% of pregnancies were conceived without assistance."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 7,
+    "finding": "D09-F003",
+    "asset": "D09-003",
+    "old": "69% conceived without ART post-transplant",
+    "new": "69% of pregnancies conceived without ART",
+    "verdict": "CONFIRMED",
+    "why": "Denominator: ASRM reports that 69% of the pregnancies after transplantation were conceived without assistance, not that 69% of recipients conceived spontaneously (the pregnancy rate was 37%).",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Transplantation of previously cryopreserved ovarian tissue resulted in a 37% pregnancy rate and a 28% live birth rate. According to this study, 69% of pregnancies were conceived without assistance."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 8,
+    "finding": "D09-F003",
+    "asset": "D09-030",
+    "old": "69% conceived without ART post-transplant",
+    "new": "69% of pregnancies conceived without ART",
+    "verdict": "CONFIRMED",
+    "why": "Denominator: ASRM reports that 69% of the pregnancies after transplantation were conceived without assistance, not that 69% of recipients conceived spontaneously (the pregnancy rate was 37%).",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Transplantation of previously cryopreserved ovarian tissue resulted in a 37% pregnancy rate and a 28% live birth rate. According to this study, 69% of pregnancies were conceived without assistance."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 9,
+    "finding": "D09-F003",
+    "asset": "D09-031",
+    "old": "The 69% spontaneous conception rate after transplantation and",
+    "new": "The finding that 69% of post-transplant pregnancies were conceived without assistance and",
+    "verdict": "CONFIRMED",
+    "why": "Denominator: ASRM reports that 69% of the pregnancies after transplantation were conceived without assistance, not that 69% of recipients conceived spontaneously (the pregnancy rate was 37%).",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Transplantation of previously cryopreserved ovarian tissue resulted in a 37% pregnancy rate and a 28% live birth rate. According to this study, 69% of pregnancies were conceived without assistance."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 10,
+    "finding": "D09-F003",
+    "asset": "TS-D09-03",
+    "old": "69% conceived WITHOUT assisted reproduction after transplantation",
+    "new": "69% of pregnancies conceived WITHOUT assisted reproduction",
+    "all": true,
+    "verdict": "CONFIRMED",
+    "why": "Denominator: ASRM reports that 69% of the pregnancies after transplantation were conceived without assistance, not that 69% of recipients conceived spontaneously (the pregnancy rate was 37%). Same wording in sections[0] and knowCold[2].",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Transplantation of previously cryopreserved ovarian tissue resulted in a 37% pregnancy rate and a 28% live birth rate. According to this study, 69% of pregnancies were conceived without assistance."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 11,
+    "finding": "D09-F003",
+    "asset": "TS-D09-03",
+    "old": "The 69% spontaneous conception rate after OTC transplantation is a remarkable statistic",
+    "new": "That 69% of pregnancies after OTC transplantation were conceived without assistance is a remarkable statistic",
+    "verdict": "CONFIRMED",
+    "why": "Denominator: ASRM reports that 69% of the pregnancies after transplantation were conceived without assistance, not that 69% of recipients conceived spontaneously (the pregnancy rate was 37%).",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Transplantation of previously cryopreserved ovarian tissue resulted in a 37% pregnancy rate and a 28% live birth rate. According to this study, 69% of pregnancies were conceived without assistance."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 12,
+    "finding": "D09-F003",
+    "asset": "TS-D09-03",
+    "old": "69% conceived without ART, >70% function resumption",
+    "new": "69% of pregnancies conceived without ART, >70% function resumption",
+    "verdict": "CONFIRMED",
+    "why": "Denominator: ASRM reports that 69% of the pregnancies after transplantation were conceived without assistance, not that 69% of recipients conceived spontaneously (the pregnancy rate was 37%).",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Transplantation of previously cryopreserved ovarian tissue resulted in a 37% pregnancy rate and a 28% live birth rate. According to this study, 69% of pregnancies were conceived without assistance."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 13,
+    "finding": "D09-F003",
+    "asset": "TT-D09-01",
+    "old": "Remarkably, 69% of women conceived without assisted reproduction after transplantation.",
+    "new": "Remarkably, 69% of pregnancies after transplantation were conceived without assisted reproduction.",
+    "verdict": "CONFIRMED",
+    "why": "Denominator: ASRM reports that 69% of the pregnancies after transplantation were conceived without assistance, not that 69% of recipients conceived spontaneously (the pregnancy rate was 37%).",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Transplantation of previously cryopreserved ovarian tissue resulted in a 37% pregnancy rate and a 28% live birth rate. According to this study, 69% of pregnancies were conceived without assistance."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 14,
+    "finding": "D09-F003",
+    "asset": "TT-D09-03",
+    "old": "Conceived without ART",
+    "new": "Pregnancies conceived without ART",
+    "verdict": "CONFIRMED",
+    "why": "Denominator: ASRM reports that 69% of the pregnancies after transplantation were conceived without assistance, not that 69% of recipients conceived spontaneously (the pregnancy rate was 37%). Table row label.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Transplantation of previously cryopreserved ovarian tissue resulted in a 37% pregnancy rate and a 28% live birth rate. According to this study, 69% of pregnancies were conceived without assistance."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 15,
+    "finding": "D09-F003",
+    "asset": "TT-D09-03",
+    "old": "69% conceived naturally",
+    "new": "69% of pregnancies conceived naturally",
+    "verdict": "CONFIRMED",
+    "why": "Denominator: ASRM reports that 69% of the pregnancies after transplantation were conceived without assistance, not that 69% of recipients conceived spontaneously (the pregnancy rate was 37%).",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Transplantation of previously cryopreserved ovarian tissue resulted in a 37% pregnancy rate and a 28% live birth rate. According to this study, 69% of pregnancies were conceived without assistance."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 16,
+    "finding": "D09-F003",
+    "asset": "KN-143",
+    "old": "69% conceived without ART after transplantation",
+    "new": "69% of these pregnancies conceived without ART",
+    "verdict": "CONFIRMED",
+    "why": "Denominator: ASRM reports that 69% of the pregnancies after transplantation were conceived without assistance, not that 69% of recipients conceived spontaneously (the pregnancy rate was 37%).",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Transplantation of previously cryopreserved ovarian tissue resulted in a 37% pregnancy rate and a 28% live birth rate. According to this study, 69% of pregnancies were conceived without assistance."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 17,
+    "finding": "D09-F003",
+    "asset": "KN-145",
+    "old": "OTC conceived without ART",
+    "new": "OTC pregnancies conceived without ART",
+    "verdict": "CONFIRMED",
+    "why": "Denominator: ASRM reports that 69% of the pregnancies after transplantation were conceived without assistance, not that 69% of recipients conceived spontaneously (the pregnancy rate was 37%).",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Transplantation of previously cryopreserved ovarian tissue resulted in a 37% pregnancy rate and a 28% live birth rate. According to this study, 69% of pregnancies were conceived without assistance."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 18,
+    "finding": "D09-F003",
+    "asset": "KN-145",
+    "old": "Spontaneous conception rate after transplantation",
+    "new": "Share of post-transplant pregnancies conceived without ART",
+    "verdict": "CONFIRMED",
+    "why": "Denominator: ASRM reports that 69% of the pregnancies after transplantation were conceived without assistance, not that 69% of recipients conceived spontaneously (the pregnancy rate was 37%).",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Transplantation of previously cryopreserved ovarian tissue resulted in a 37% pregnancy rate and a 28% live birth rate. According to this study, 69% of pregnancies were conceived without assistance."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 19,
+    "finding": "D09-F003",
+    "asset": "D02-017",
+    "old": "reach 37% with 69% conceiving without ART",
+    "new": "reach 37%, with 69% of pregnancies conceived without ART",
+    "verdict": "CONFIRMED",
+    "why": "Denominator: ASRM reports that 69% of the pregnancies after transplantation were conceived without assistance, not that 69% of recipients conceived spontaneously (the pregnancy rate was 37%). Same statement in a D02 card (outside the D09 list).",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Transplantation of previously cryopreserved ovarian tissue resulted in a 37% pregnancy rate and a 28% live birth rate. According to this study, 69% of pregnancies were conceived without assistance."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 20,
+    "finding": "D09-F003",
+    "asset": "TS-D05-11",
+    "old": "with 69% conceiving without ART assistance",
+    "new": "with 69% of pregnancies conceived without ART assistance",
+    "verdict": "CONFIRMED",
+    "why": "Denominator: ASRM reports that 69% of the pregnancies after transplantation were conceived without assistance, not that 69% of recipients conceived spontaneously (the pregnancy rate was 37%). Same statement in a D05 topic (outside the D09 list).",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Transplantation of previously cryopreserved ovarian tissue resulted in a 37% pregnancy rate and a 28% live birth rate. According to this study, 69% of pregnancies were conceived without assistance."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 21,
+    "finding": "D09-F003",
+    "asset": "TS-D05-11",
+    "old": "28% LBR, 69% without ART (2022 review",
+    "new": "28% LBR, 69% of pregnancies without ART (2022 review",
+    "verdict": "CONFIRMED",
+    "why": "Denominator: ASRM reports that 69% of the pregnancies after transplantation were conceived without assistance, not that 69% of recipients conceived spontaneously (the pregnancy rate was 37%). Same statement in a D05 topic (outside the D09 list).",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Transplantation of previously cryopreserved ovarian tissue resulted in a 37% pregnancy rate and a 28% live birth rate. According to this study, 69% of pregnancies were conceived without assistance."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 22,
+    "finding": "D09-F004",
+    "asset": "D09-005",
+    "old": "The prepubertal ovary contains the peak number of primordial follicles (300,000-500,000 at puberty).",
+    "new": "The prepubertal ovary contains more primordial follicles than the adult ovary (500,000 to 1 million oocytes at birth, declining to about 300,000-500,000 at puberty).",
+    "verdict": "CONFIRMED",
+    "why": "The follicle count is not at its peak at puberty: the endowment at birth is larger and declines from then on.",
+    "source": {
+      "doc": "ASRM Testing and interpreting measures of ovarian reserve 2020 (a stray control character before \"500,000\" in the text file is left out)",
+      "file": "src/asrm_flow/CommOp-2020-Testing_and_interpreting_measures_of_ovarian_reserve.txt",
+      "quote": "Female infants are born with 500,000 to 1 million oocytes, follicular atresia and ovulation result in a slow depletion of oocyte number over time, and menopause subsequently ensues."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 23,
+    "finding": "D09-F005",
+    "asset": "D09-008",
+    "old": "LBR per oocyte thawed: ~5-7% (<35), ~3-5% (35-37), ~2-3% (38-40), ~1-2% (>40)",
+    "new": "Doyle 2016 live birth efficiency per warmed oocyte by age at freezing (ASRM PCD-034) — 7.4% (<30), 7.0% (30-34), 6.5% (35-37), 5.2% (≥38)",
+    "verdict": "PARTLY",
+    "why": "The per-oocyte figures did not cohere with the ~70% targets beside them (25-30 oocytes at 2-3% each gives roughly 40-60%). The ASRM guideline these assets cite reports 6.5% (35-37) and 5.2% (38 and older) per warmed oocyte from the Doyle cohort, whose 70% estimate for 38-40 is 26 oocytes. The <35 and >40 figures are left as they were.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2021-Evidence-based_outcomes_after_oocyte_cryopreservation_for_donor.txt",
+      "quote": "The authors estimated live birth efﬁciency per\nwarmed oocyte by age group and found that oocyte efﬁciency\ndecreased with increasing age (7.4% for women <30 years,\n7.0% for women 30–34 years, 6.5% for women 35–37 years,\n5.2% for women R38 years)."
+    },
+    "authorNew": "LBR per oocyte thawed: ~5-7% (<35); ~6.5% (35-37) and ~5% (38-40) in Doyle 2016 (ASRM PCD-034); ~1-2% (>40)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. Doyle pooled ages 38 and older for efficiency. The author assigns that estimate to 38–40 and retains a separate unsupported estimate over 40, contrary to record 28."
+    }
+  },
+  {
+    "n": 24,
+    "finding": "D09-F005",
+    "asset": "TS-D09-04",
+    "old": "with 3-5% LBR per oocyte",
+    "new": "with about 6.5% LBR per oocyte",
+    "verdict": "PARTLY",
+    "why": "The per-oocyte figures did not cohere with the ~70% targets beside them (25-30 oocytes at 2-3% each gives roughly 40-60%). The ASRM guideline these assets cite reports 6.5% (35-37) and 5.2% (38 and older) per warmed oocyte from the Doyle cohort, whose 70% estimate for 38-40 is 26 oocytes.",
+    "source": {
+      "doc": "ASRM Evidence-based outcomes after oocyte cryopreservation guideline 2021, citing Doyle et al. Fertil Steril 2016 (the text file prints the \"greater than or equal\" sign as R)",
+      "file": "src/asrm_flow/PractG-2021-Evidence-based_outcomes_after_oocyte_cryopreservation_for_donor.txt",
+      "quote": "The authors estimated live birth efﬁciency per warmed oocyte by age group and found that oocyte efﬁciency decreased with increasing age (7.4% for women <30 years, 7.0% for women 30–34 years, 6.5% for women 35–37 years, 5.2% for women R38 years). The efﬁciency among women 41–42 years was 6.8%, but this number was unreliable because of a very small sample size."
+    },
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "accepted",
+      "note": "Reviewers differed; vetting kept the author's text. Doyle reports 6.5% for ages 35–37. The shared attribution at record 25 supplies the source, so changing the separate counseling range or survival estimate is unnecessary."
+    }
+  },
+  {
+    "n": 25,
+    "finding": "D09-F005",
+    "asset": "TS-D09-04",
+    "old": "with 2-3% LBR per oocyte",
+    "new": "with 5.2% LBR per warmed oocyte for ages 38 and older (both per-oocyte estimates from Doyle 2016, ASRM-PCD-034)",
+    "verdict": "PARTLY",
+    "why": "The per-oocyte figures did not cohere with the ~70% targets beside them (25-30 oocytes at 2-3% each gives roughly 40-60%). The ASRM guideline these assets cite reports 6.5% (35-37) and 5.2% (38 and older) per warmed oocyte from the Doyle cohort, whose 70% estimate for 38-40 is 26 oocytes.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2021-Evidence-based_outcomes_after_oocyte_cryopreservation_for_donor.txt",
+      "quote": "The authors estimated live birth efﬁciency per\nwarmed oocyte by age group and found that oocyte efﬁciency\ndecreased with increasing age (7.4% for women <30 years,\n7.0% for women 30–34 years, 6.5% for women 35–37 years,\n5.2% for women R38 years)."
+    },
+    "authorNew": "with about 5% LBR per oocyte (both per-oocyte figures from the Doyle 2016 cohort reported in ASRM-PCD-034)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose a text of its own. The efficiency estimate pooled all ages from 38, while the counseling range is specific to ages 38–40. Preserve the shared attribution for records 24 and 25."
+    }
+  },
+  {
+    "n": 26,
+    "finding": "D09-F005",
+    "asset": "TS-D09-10",
+    "old": "| 35-37 | >85% | ~3-5% | 20-25 |",
+    "new": "| 35-37 | >85% | ~6.5% (Doyle 2016) | 20-25 |",
+    "verdict": "PARTLY",
+    "why": "The per-oocyte figures did not cohere with the ~70% targets beside them (25-30 oocytes at 2-3% each gives roughly 40-60%). The ASRM guideline these assets cite reports 6.5% (35-37) and 5.2% (38 and older) per warmed oocyte from the Doyle cohort, whose 70% estimate for 38-40 is 26 oocytes.",
+    "source": {
+      "doc": "ASRM Evidence-based outcomes after oocyte cryopreservation guideline 2021, citing Doyle et al. Fertil Steril 2016 (the text file prints the \"greater than or equal\" sign as R)",
+      "file": "src/asrm_flow/PractG-2021-Evidence-based_outcomes_after_oocyte_cryopreservation_for_donor.txt",
+      "quote": "The authors estimated live birth efﬁciency per warmed oocyte by age group and found that oocyte efﬁciency decreased with increasing age (7.4% for women <30 years, 7.0% for women 30–34 years, 6.5% for women 35–37 years, 5.2% for women R38 years). The efﬁciency among women 41–42 years was 6.8%, but this number was unreliable because of a very small sample size."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "AMEND -> AMEND",
+      "decision": "accepted",
+      "note": "Reviewers differed; vetting kept the author's text. The efficiency is correct for ages 35–37. Only that cell is attributed to Doyle, so substituting model assumptions and a different oocyte target is unnecessary."
+    }
+  },
+  {
+    "n": 27,
+    "finding": "D09-F005",
+    "asset": "TS-D09-10",
+    "old": "| 38-40 | >80% | ~2-3% | 25-30+ |",
+    "new": "| 38-40 | >80% | 5.2% (>=38, Doyle 2016) | 25-30+ (Doyle: 26) |",
+    "verdict": "PARTLY",
+    "why": "The per-oocyte figures did not cohere with the ~70% targets beside them (25-30 oocytes at 2-3% each gives roughly 40-60%). The ASRM guideline these assets cite reports 6.5% (35-37) and 5.2% (38 and older) per warmed oocyte from the Doyle cohort, whose 70% estimate for 38-40 is 26 oocytes.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2021-Evidence-based_outcomes_after_oocyte_cryopreservation_for_donor.txt",
+      "quote": "The authors estimated live birth efﬁciency per\nwarmed oocyte by age group and found that oocyte efﬁciency\ndecreased with increasing age (7.4% for women <30 years,\n7.0% for women 30–34 years, 6.5% for women 35–37 years,\n5.2% for women R38 years).\n[…]\nThe authors estimate\nthat to achieve a 70% chance of 1 live birth, women 30–\n34 years would need to cryopreserve 14 mature oocytes,\nwomen 35–37 years 15 mature oocytes, and women aged\n38–40 years 26 mature oocytes."
+    },
+    "authorNew": "| 38-40 | >80% | ~5% (Doyle 2016) | 25-30+ |",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. The 38–40 row needs the pooled age qualifier for efficiency. The estimate of 26 mature oocytes for ages 38–40 is separately supported and agrees with record 31."
+    }
+  },
+  {
+    "n": 28,
+    "finding": "D09-F005",
+    "asset": "TT-D09-02",
+    "old": "The relationship between age at vitrification and per-oocyte live birth rate is steep: approximately 5-7% per oocyte thawed at age less than 35, declining to 3-5% at 35-37, 2-3% at 38-40, and 1-2% at greater than 40 with diminishing returns.",
+    "new": "Doyle et al. estimated live birth efficiency per warmed oocyte at 7.4% before age 30, 7.0% at 30-34, 6.5% at 35-37 and 5.2% at 38 or older, by age at freezing.",
+    "verdict": "PARTLY",
+    "why": "The per-oocyte figures did not cohere with the ~70% targets beside them (25-30 oocytes at 2-3% each gives roughly 40-60%). The ASRM guideline these assets cite reports 6.5% (35-37) and 5.2% (38 and older) per warmed oocyte from the Doyle cohort, whose 70% estimate for 38-40 is 26 oocytes.",
+    "source": {
+      "doc": "ASRM Evidence-based outcomes after oocyte cryopreservation guideline 2021, citing Doyle et al. Fertil Steril 2016 (the text file prints the \"greater than or equal\" sign as R)",
+      "file": "src/asrm_flow/PractG-2021-Evidence-based_outcomes_after_oocyte_cryopreservation_for_donor.txt",
+      "quote": "The authors estimated live birth efﬁciency per warmed oocyte by age group and found that oocyte efﬁciency decreased with increasing age (7.4% for women <30 years, 7.0% for women 30–34 years, 6.5% for women 35–37 years, 5.2% for women R38 years). The efﬁciency among women 41–42 years was 6.8%, but this number was unreliable because of a very small sample size."
+    },
+    "authorNew": "per-oocyte live birth rate steepens after 40: approximately 5-7% per oocyte thawed at age less than 35, about 6.5% at 35-37 and about 5% at 38-40 (Doyle 2016, reported in ASRM PCD-034), and 1-2% at greater than 40",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. I retain my shorter sentence. Doyle’s small 41–42 sample cannot establish a change in slope after 40. Inserting agy’s fragment after “The relationship between age at vitrification and” would also make the relationship itself decline and leave a dangling qualifier."
+    }
+  },
+  {
+    "n": 29,
+    "finding": "D09-F005",
+    "asset": "TT-D09-02",
+    "old": "~3-5%",
+    "new": "~6.5% (Doyle 2016)",
+    "verdict": "PARTLY",
+    "why": "The per-oocyte figures did not cohere with the ~70% targets beside them (25-30 oocytes at 2-3% each gives roughly 40-60%). The ASRM guideline these assets cite reports 6.5% (35-37) and 5.2% (38 and older) per warmed oocyte from the Doyle cohort, whose 70% estimate for 38-40 is 26 oocytes. Table cell, row 35-37.",
+    "source": {
+      "doc": "ASRM Evidence-based outcomes after oocyte cryopreservation guideline 2021, citing Doyle et al. Fertil Steril 2016 (the text file prints the \"greater than or equal\" sign as R)",
+      "file": "src/asrm_flow/PractG-2021-Evidence-based_outcomes_after_oocyte_cryopreservation_for_donor.txt",
+      "quote": "The authors estimated live birth efﬁciency per warmed oocyte by age group and found that oocyte efﬁciency decreased with increasing age (7.4% for women <30 years, 7.0% for women 30–34 years, 6.5% for women 35–37 years, 5.2% for women R38 years). The efﬁciency among women 41–42 years was 6.8%, but this number was unreliable because of a very small sample size."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 30,
+    "finding": "D09-F005",
+    "asset": "TT-D09-02",
+    "old": "~2-3%",
+    "new": "5.2% (Doyle 2016, pooled ≥38)",
+    "verdict": "PARTLY",
+    "why": "The per-oocyte figures did not cohere with the ~70% targets beside them (25-30 oocytes at 2-3% each gives roughly 40-60%). The ASRM guideline these assets cite reports 6.5% (35-37) and 5.2% (38 and older) per warmed oocyte from the Doyle cohort, whose 70% estimate for 38-40 is 26 oocytes. Table cell, row 38-40.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2021-Evidence-based_outcomes_after_oocyte_cryopreservation_for_donor.txt",
+      "quote": "The authors estimated live birth efﬁciency per\nwarmed oocyte by age group and found that oocyte efﬁciency\ndecreased with increasing age (7.4% for women <30 years,\n7.0% for women 30–34 years, 6.5% for women 35–37 years,\n5.2% for women R38 years)."
+    },
+    "authorNew": "~5% (Doyle 2016)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. Label the pooled age group explicitly in this 38–40 cell so it agrees with the tutorial text and feedback in records 28 and 31."
+    }
+  },
+  {
+    "n": 31,
+    "finding": "D09-F005",
+    "asset": "TT-D09-02",
+    "old": "At 38-40, per-oocyte LBR is approximately 2-3%, and modeling estimates (Goldman 2017/Cobo 2018) suggest 25-30+ oocytes for a ~70% probability of one live birth.",
+    "new": "Doyle et al. estimated a 70% chance of one live birth with 26 mature oocytes frozen at ages 38-40. Their 5.2% live birth efficiency per warmed oocyte was for women aged 38 and older.",
+    "verdict": "PARTLY",
+    "why": "The feedback derived a ~70% chance from 25-30 oocytes at 2-3% each, which does not follow. ASRM PCD-034 reports 5.2% per warmed oocyte at 38 and older and 26 oocytes for a 70% chance at 38-40.",
+    "source": {
+      "doc": "ASRM Evidence-based outcomes after oocyte cryopreservation guideline 2021, citing Doyle et al. Fertil Steril 2016",
+      "file": "src/asrm_flow/PractG-2021-Evidence-based_outcomes_after_oocyte_cryopreservation_for_donor.txt",
+      "quote": "The authors estimate that to achieve a 70% chance of 1 live birth, women 30– 34 years would need to cryopreserve 14 mature oocytes, women 35–37 years 15 mature oocytes, and women aged 38–40 years 26 mature oocytes."
+    },
+    "authorNew": "At 38-40, per-oocyte LBR is approximately 5% (Doyle 2016, in ASRM PCD-034), and modeling estimates",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. Rounding 5.2% to 5% is reasonable. The feedback still attributes a 38–40 efficiency to Doyle, who pooled ages 38 and over. The 38–40 result was 26 mature oocytes for a 70% chance, as distinguished in records 25 and 27."
+    }
+  },
+  {
+    "n": 32,
+    "finding": "D09-F006",
+    "asset": "TS-D09-13",
+    "old": "because it reflects the primordial follicle pool rather than the current cycle's recruited cohort",
+    "new": "because it is produced by granulosa cells of primary, preantral and early antral follicles, is gonadotropin independent, and varies little within and between cycles",
+    "verdict": "PARTLY",
+    "why": "AMH is not a product of primordial follicles; it is secreted by small growing follicles and reflects the reserve only indirectly.",
+    "source": {
+      "doc": "ASRM Testing and interpreting measures of ovarian reserve 2020",
+      "file": "src/asrm_flow/CommOp-2020-Testing_and_interpreting_measures_of_ovarian_reserve.txt",
+      "quote": "Whereas AMH is primarily secreted by primary, preantral, and early antral follicles, inhibin B is secreted primarily by preantral follicles. [...] Serum concentrations of AMH, produced by granulosa cells of early follicles, are gonadotropin independent and, therefore, remain relatively consistent within and between menstrual cycles"
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 33,
+    "finding": "D09-F006",
+    "asset": "D09-011",
+    "old": "Defer stimulation until ovarian recovery plateaus, usually 2-3 years after chemotherapy, rather than during early recovery",
+    "new": "Defer stimulation during early recovery; oocyte yield is expected to peak when AMH plateaus, about 2-3 years after chemotherapy",
+    "verdict": "PARTLY",
+    "why": "ASRM does not tell survivors to wait for the plateau: it advises against stimulation during or immediately after treatment, calls the optimal timing unclear, and reports that yield is expected to be highest at the plateau.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "The long-term optimal timing for ovarian stimulation for fertility preservation is unclear. [...] These data suggest that for patients with residual ovarian reserve, peak oocyte yield would be highest when AMH plateaus after treatment (27). Prospective cohort studies are needed for validation."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 34,
+    "finding": "D09-F006",
+    "asset": "D09-011",
+    "old": "Optimal oocyte yield occurs when AMH plateaus, typically 2-3 years post-chemotherapy.",
+    "new": "Peak oocyte yield is expected when AMH plateaus, typically 2-3 years post-chemotherapy, although ASRM considers the optimal timing unclear.",
+    "verdict": "PARTLY",
+    "why": "States the plateau finding at the strength ASRM gives it (suggested by AMH modelling, awaiting prospective validation).",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "The long-term optimal timing for ovarian stimulation for fertility preservation is unclear. [...] These data suggest that for patients with residual ovarian reserve, peak oocyte yield would be highest when AMH plateaus after treatment (27). Prospective cohort studies are needed for validation."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 35,
+    "finding": "D09-F006",
+    "asset": "D09-011",
+    "old": "a plateau that represents the stabilized primordial follicle reserve; peak oocyte yield at COS correlates with this plateau",
+    "new": "a plateau that represents the stabilized recruitable follicle pool; peak oocyte yield at COS is expected at this plateau",
+    "verdict": "PARTLY",
+    "why": "ASRM uses AMH here as a measure of the recruitable follicle pool, not of the primordial reserve.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "ullerian hormone (AMH) as a measure of recruitable ovarian follicle pool, an overall postchemotherapy treatment trajectory shows increasing AMH levels for 2–3 years before plateau."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 36,
+    "finding": "D09-F006",
+    "asset": "D09-011",
+    "old": "replaced by newly recruited (undamaged) primordial follicles",
+    "new": "replaced by newly recruited primordial follicles",
+    "verdict": "PARTLY",
+    "why": "Removes the inference that follicles recruited after the AMH recovery period are undamaged; no human data address oocyte quality after chemotherapy and no safe interval is established.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "There are no human studies that have specifically examined the quality of oocytes and embryos that result after a recent course of chemotherapy. [...] A safe interval for offspring health between completion of chemotherapy and oocyte or embryo cryopreservation has not been established."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 37,
+    "finding": "D09-F006",
+    "asset": "D09-011",
+    "old": "Wait for the plateau.",
+    "new": "Yield is expected to peak at the plateau, but the wait must be weighed against a narrowing window of ovarian function.",
+    "verdict": "PARTLY",
+    "why": "A blanket instruction to wait 2-3 years is not in the source, which recognises survivors with a residual but narrower window and calls the optimal timing unclear.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Candidates include patients who have been exposed to medical treatments that increase the risk of premature ovarian insufficiency or infertility and who subsequently have a residual but narrower window of remaining ovarian function [...] The long-term optimal timing for ovarian stimulation for fertility preservation is unclear."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 38,
+    "finding": "D09-F006",
+    "asset": "D09-035",
+    "old": "Her AMH is still rising and has not plateaued; peak oocyte yield and quality are expected at AMH plateau",
+    "new": "Peak oocyte yield with stimulation is expected at the AMH plateau",
+    "verdict": "PARTLY",
+    "why": "The source ties the plateau to oocyte yield only; nothing supports a claim about oocyte quality.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "There are no human studies that have specifically examined the quality of oocytes and embryos that result after a recent course of chemotherapy. [...] A safe interval for offspring health between completion of chemotherapy and oocyte or embryo cryopreservation has not been established."
+    },
+    "authorNew": "peak oocyte yield is expected at AMH plateau",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. Deleting quality is correct, but the same sentence says her AMH is still rising. The stem gives only one post-treatment observation. An overall trajectory cannot establish the direction or plateau for this patient."
+    }
+  },
+  {
+    "n": 39,
+    "finding": "D09-F006",
+    "asset": "D09-042",
+    "old": "At AMH <0.5 ng/mL, estimated primordial follicle count is typically <1,000 per ovary. With 50-70% loss from ischemia-reperfusion during transplantation, the surviving pool may be <300 follicles -- insufficient for meaningful graft function, which averages only 2.5 years even in younger patients with normal reserves.",
+    "new": "ESHRE questions OTC efficacy above age 36. The 2022 systematic review found a median graft function duration of 2.5 years.",
+    "verdict": "PARTLY",
+    "why": "Removes the conversion of a serum AMH value into absolute primordial follicle counts (<1,000, <300), which no source supports; ESHRE argues from risk/benefit, not from a follicle count.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/35199164/",
+      "quote": "The median duration of graft function was 2.5 years"
+    },
+    "authorNew": "At AMH <0.5 ng/mL the follicle pool available for grafting is already small. With a further 50-70% loss from ischemia-reperfusion during transplantation, the surviving pool may be insufficient for meaningful graft function",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. AMH alone does not yield a primordial follicle count. ESHRE questions efficacy above 36 (src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt), and Khattak reports a median across studies without the stated normal-reserve subgroup. The preceding sentences retain the mechanism."
+    }
+  },
+  {
+    "n": 40,
+    "finding": "D09-F006",
+    "asset": "TS-D09-08",
+    "old": "Post-chemotherapy AMH plateau at 2-3 years represents the optimal time for stimulation, not the earliest point of AMH detection.",
+    "new": "Post-chemotherapy oocyte yield is expected to peak at the AMH plateau at 2-3 years, not at the earliest point of AMH detection; ASRM regards the optimal timing of stimulation as unclear.",
+    "verdict": "PARTLY",
+    "why": "ASRM states that the optimal timing is unclear; the plateau is where yield is expected to peak, not an established optimal time.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "The long-term optimal timing for ovarian stimulation for fertility preservation is unclear. [...] These data suggest that for patients with residual ovarian reserve, peak oocyte yield would be highest when AMH plateaus after treatment (27). Prospective cohort studies are needed for validation."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 41,
+    "finding": "D09-F006",
+    "asset": "TS-D09-11",
+    "old": "The AMH plateau at 2-3 years post-treatment represents the appropriate window for any post-treatment preservation attempts.",
+    "new": "Oocyte yield is expected to peak at the AMH plateau 2-3 years post-treatment, though ASRM regards the optimal timing of post-treatment stimulation as unclear.",
+    "verdict": "PARTLY",
+    "why": "ASRM does not make the plateau the window for every post-treatment attempt; it states that the optimal timing is unclear.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "The long-term optimal timing for ovarian stimulation for fertility preservation is unclear. [...] These data suggest that for patients with residual ovarian reserve, peak oocyte yield would be highest when AMH plateaus after treatment (27). Prospective cohort studies are needed for validation."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 42,
+    "finding": "D09-F006",
+    "asset": "TS-D09-13",
+    "old": "The AMH plateau at 2-3 years post-treatment represents the optimal window for post-treatment stimulation.",
+    "new": "Oocyte yield is expected to peak at the AMH plateau 2-3 years post-treatment, though ASRM regards the optimal timing of post-treatment stimulation as unclear.",
+    "verdict": "PARTLY",
+    "why": "ASRM states that the optimal timing is unclear; the plateau is where yield is expected to peak.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "The long-term optimal timing for ovarian stimulation for fertility preservation is unclear. [...] These data suggest that for patients with residual ovarian reserve, peak oocyte yield would be highest when AMH plateaus after treatment (27). Prospective cohort studies are needed for validation."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 43,
+    "finding": "D09-F006",
+    "asset": "TS-D09-13",
+    "old": "stimulate at plateau for peak yield (ASRM PCD-001)",
+    "new": "peak oocyte yield expected at plateau (ASRM PCD-001)",
+    "verdict": "PARTLY",
+    "why": "ASRM reports an expected peak in yield at the plateau; it does not instruct clinicians to stimulate then.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "The long-term optimal timing for ovarian stimulation for fertility preservation is unclear. [...] These data suggest that for patients with residual ovarian reserve, peak oocyte yield would be highest when AMH plateaus after treatment (27). Prospective cohort studies are needed for validation."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 44,
+    "finding": "D09-F006",
+    "asset": "TS-D09-13",
+    "old": "The AMH plateau at 2-3 years, not the earliest detectable AMH rise, represents the optimal window for post-treatment stimulation.",
+    "new": "The AMH plateau at 2-3 years, not the earliest detectable AMH rise, is when oocyte yield is expected to peak; ASRM regards the optimal timing of post-treatment stimulation as unclear.",
+    "verdict": "PARTLY",
+    "why": "ASRM states that the optimal timing is unclear; the plateau is where yield is expected to peak.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "The long-term optimal timing for ovarian stimulation for fertility preservation is unclear. [...] These data suggest that for patients with residual ovarian reserve, peak oocyte yield would be highest when AMH plateaus after treatment (27). Prospective cohort studies are needed for validation."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 45,
+    "finding": "D09-F006",
+    "asset": "TT-D09-01",
+    "old": "the optimal timing is when AMH has stabilized, not when it first starts to recover",
+    "new": "the highest oocyte yield is expected once AMH has stabilized, not when it first starts to recover",
+    "verdict": "PARTLY",
+    "why": "ASRM states that the optimal timing is unclear; the plateau is where yield is expected to peak.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "The long-term optimal timing for ovarian stimulation for fertility preservation is unclear. [...] These data suggest that for patients with residual ovarian reserve, peak oocyte yield would be highest when AMH plateaus after treatment (27). Prospective cohort studies are needed for validation."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 46,
+    "finding": "D09-F007",
+    "asset": "TT-D09-03",
+    "old": "B: Ovarian tissue cryopreservation via laparoscopy before chemotherapy begins",
+    "new": "B: Ovarian tissue cryopreservation via laparoscopy, with harvest timing set with her oncologists",
+    "verdict": "PARTLY",
+    "why": "The branch marked best had tissue taken from a child with newly diagnosed leukemia before any chemotherapy, while its feedback relied on a series in which tissue was removed after chemotherapy. ASRM asks for oncology consultation before tissue is banked.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Before undertaking ovarian tissue cryopreservation or transplantation, consultation with the patient's medical oncologist is appropriate to understand risks related to transplantation and potential options for tissue screening (46, 47). Where cancer cells may be present in ovarian tissue, it is unclear whether screening with histologic evaluation or with tumor markers is reliable"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 47,
+    "finding": "D09-F007",
+    "asset": "TT-D09-03",
+    "old": "The leukemia data are reassuring: 18 transplants with 9 live births and zero recurrences when tissue was removed after preconditioning chemotherapy. A multidisciplinary",
+    "new": "The reassuring leukemia series (18 transplants, 9 live births, zero recurrences) involved tissue removed after chemotherapy rather than at diagnosis, so harvest timing and tissue screening should be planned with her oncologists. A multidisciplinary",
+    "verdict": "PARTLY",
+    "why": "The 18-transplant experience cannot be applied to tissue taken at diagnosis: in the case series ASRM cites, patients were in remission after induction chemotherapy when tissue was banked.",
+    "source": {
+      "doc": "Sonmezer M et al. Am J Obstet Gynecol 2024;230:79.e1-10, reference 49 of the ASRM 2026 opinion (PubMed abstract, PMID 37666382, doi:10.1016/j.ajog.2023.08.032)",
+      "file": "PubMed abstract (paper not in src/)",
+      "quote": "This safety profile may be explained by the fact that these patients are induced into remission by nongonadotoxic induction chemotherapy before undergoing ovarian tissue cryopreservation."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 48,
+    "finding": "D09-F007",
+    "asset": "TT-D09-03",
+    "old": "The family should be counseled that transplantation will occur years later when she reaches reproductive age",
+    "new": "The family should be counseled that any transplantation would be years later, when she reaches reproductive age, and would depend on oncology review of the stored tissue",
+    "verdict": "PARTLY",
+    "why": "Banking tissue does not establish eligibility for autotransplantation in leukemia; the feedback promised it.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Before undertaking ovarian tissue cryopreservation or transplantation, consultation with the patient's medical oncologist is appropriate to understand risks related to transplantation and potential options for tissue screening (46, 47). Where cancer cells may be present in ovarian tissue, it is unclear whether screening with histologic evaluation or with tumor markers is reliable"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 49,
+    "finding": "D09-F007",
+    "asset": "D09-036",
+    "old": "had ovarian cortical tissue cryopreserved at age 16 before treatment for acute lymphoblastic leukemia",
+    "new": "had ovarian cortical tissue cryopreserved at age 16, after chemotherapy and before stem cell transplantation for acute lymphoblastic leukemia",
+    "verdict": "PARTLY",
+    "why": "The stem had tissue banked before any treatment, yet the keyed answer rests on a series of tissue removed after chemotherapy. The stem is aligned with the evidence the answer cites.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "recent literature suggests that transplantation of ovarian tissue in leukemic patients may be safe in patients whose tissue was removed after receiving high-dose, preconditioning chemotherapy before stem cell transplantation (49). There have been 18 reported transplants in leukemic patients with nine resulting in live births, and there have been no cases of recurrence (49)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 50,
+    "finding": "D09-F007",
+    "asset": "D09-013",
+    "old": "is undergoing preconditioning chemotherapy before bone marrow transplant. She had ovarian tissue cryopreserved after initial chemo. She asks",
+    "new": "had ovarian tissue cryopreserved after chemotherapy and before her bone marrow transplant. Now in remission, she asks",
+    "verdict": "PARTLY",
+    "why": "The stem placed the harvest before preconditioning while the answer cited tissue removed after it. The new stem fits the series under either reading (the ASRM wording or the case-series abstract).",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "recent literature suggests that transplantation of ovarian tissue in leukemic patients may be safe in patients whose tissue was removed after receiving high-dose, preconditioning chemotherapy before stem cell transplantation (49). There have been 18 reported transplants in leukemic patients with nine resulting in live births, and there have been no cases of recurrence (49)."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "REJECT -> REJECT",
+      "decision": "rejected",
+      "note": "Both reviewers: the original should stand. I agree with agy. The original stem already places banking after initial treatment and before current conditioning. The contradiction originates in the key and explanation, where the ASRM summary reverses the order in reference 49."
+    }
+  },
+  {
+    "n": 51,
+    "finding": "D09-F007",
+    "asset": "D09-013",
+    "old": "Reimplantation after preconditioning chemotherapy has reported 18 transplants, 9 live births, and zero leukemia recurrences",
+    "new": "Reimplantation in 18 leukemia cases yielded 9 live births with no leukemia relapses reported in the 2024 review",
+    "verdict": "PARTLY",
+    "why": "The keyed option described the timing of reimplantation; the evidence concerns when the tissue was removed.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "recent literature suggests that transplantation of ovarian tissue in leukemic patients may be safe in patients whose tissue was removed after receiving high-dose, preconditioning chemotherapy before stem cell transplantation (49). There have been 18 reported transplants in leukemic patients with nine resulting in live births, and there have been no cases of recurrence (49)."
+    },
+    "authorNew": "Reimplantation of tissue harvested after preconditioning chemotherapy has reported",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The proposed key reverses harvest and high-dose conditioning. The shorter amendment fixes the order, but Table 3 establishes remission without specifying the same induction regimen in all 18 cases. I retain my dated wording because a subsequent cohort reported relapse (M56)."
+    }
+  },
+  {
+    "n": 52,
+    "finding": "D09-F007",
+    "asset": "TS-D09-13",
+    "old": "Leukemia survivors who received ovarian tissue transplantation have demonstrated safety: 18 transplants with 9 live births and zero recurrences, as the tissue was removed after preconditioning chemotherapy but before the highly gonadotoxic conditioning regimen (ASRM PCD-001).",
+    "new": "A 2024 review identified 18 leukemia cases with 9 live births and no reported relapses. In the authors' six cases, tissue was banked in remission before high-dose conditioning.",
+    "verdict": "PARTLY",
+    "why": "ASRM does not describe a harvest between \"preconditioning\" and \"conditioning\"; the sentence attributed to it a sequence it does not state.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/37666382/",
+      "quote": "Following cryopreservation of 66% to 100% of an ovarian cortex with a slow freezing method, all women received high-dose multiagent alkylating preconditioning chemotherapy"
+    },
+    "authorNew": "as the tissue was removed after chemotherapy and before stem cell transplantation (ASRM PCD-001)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. In the six cases banking preceded conditioning. The 18 cases in the literature review (https://www.ajog.org/article/S0002937823006026/pdf#page=6) cannot establish safety or a causal effect of harvest timing."
+    }
+  },
+  {
+    "n": 53,
+    "finding": "D09-F008",
+    "asset": "D09-021",
+    "apply": false,
+    "verdict": "ALREADY-FIXED",
+    "why": "The \"0% proven risk reduction\" figure is no longer in the card. The explanation, board trap and key number now say there are no data on actual risk reduction and that RRSO is the standard of care, which is the source wording.",
+    "source": {
+      "doc": "ASRM/SGO Reproductive and hormonal considerations in women at increased risk for hereditary gynecologic cancers 2019",
+      "file": "src/asrm_flow/CommOp-2019-Reproductive_and_hormonal_considerations_in_women_at.txt",
+      "quote": "However, there are no data on actual risk reduction and patients should understand that RRSO is the standard of care. Bilateral salpingectomy should be reserved for women who decline RRSO at the recommended age."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 54,
+    "finding": "D09-F009",
+    "asset": "D09-037",
+    "old": "A 26-year-old woman with early-stage cervical cancer is planning radical hysterectomy with pelvic radiation.",
+    "new": "A 26-year-old woman with anal cancer is planning pelvic radiation.",
+    "verdict": "CONFIRMED",
+    "why": "The stem preserved a uterus that was to be removed and applied the technique to a gynecologic cancer. ASRM describes uterine transposition for pelvic radiation in nongynecological cancers such as colon or anal cancer.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Uterine transposition and uterine fixation, or suspension, are emerging methods of preserving fertility and ovarian function for patients undergoing pelvic radiation for nongynecological cancers. The objective is to decrease uterine radiation therapy side effects in the setting of pelvic cancers, such as colon or anal cancer."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 55,
+    "finding": "D09-F009",
+    "asset": "D09-037",
+    "old": "during pelvic radiation for cervical cancer",
+    "new": "during pelvic radiation for nongynecological pelvic cancers such as colon or anal cancer",
+    "verdict": "CONFIRMED",
+    "why": "Indication corrected to the one ASRM gives.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Uterine transposition and uterine fixation, or suspension, are emerging methods of preserving fertility and ovarian function for patients undergoing pelvic radiation for nongynecological cancers. The objective is to decrease uterine radiation therapy side effects in the setting of pelvic cancers, such as colon or anal cancer."
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 56,
+    "finding": "D09-F009",
+    "asset": "D09-024",
+    "old": "include colon, anal, and cervical cancers requiring radiation fields that encompass the pelvis",
+    "new": "are nongynecological, such as colon and anal cancers requiring radiation fields that encompass the pelvis",
+    "verdict": "CONFIRMED",
+    "why": "Cervical cancer is not among the indications ASRM gives for uterine transposition.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Uterine transposition and uterine fixation, or suspension, are emerging methods of preserving fertility and ovarian function for patients undergoing pelvic radiation for nongynecological cancers. The objective is to decrease uterine radiation therapy side effects in the setting of pelvic cancers, such as colon or anal cancer."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> REJECT",
+      "decision": "rejected",
+      "note": "Both reviewers: the original should stand. ASRM gives examples without excluding other cancers. A primary series included four cervical cancer patients after radical trachelectomy. The inclusive list in this edge case is defensible."
+    }
+  },
+  {
+    "n": 57,
+    "finding": "D09-F009",
+    "asset": "D09-010",
+    "old": "For pelvic cancers with extended-field radiation, combining ovarian and uterine transposition",
+    "new": "For nongynecological pelvic cancers such as colon or anal cancer, combining ovarian and uterine transposition",
+    "verdict": "CONFIRMED",
+    "why": "The card is a cervical cancer vignette; uterine transposition is described for nongynecological pelvic cancers.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Uterine transposition and uterine fixation, or suspension, are emerging methods of preserving fertility and ovarian function for patients undergoing pelvic radiation for nongynecological cancers. The objective is to decrease uterine radiation therapy side effects in the setting of pelvic cancers, such as colon or anal cancer."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> REJECT",
+      "decision": "rejected",
+      "note": "Both reviewers: the original should stand. The sentence says combined transposition may protect both organs in pelvic irradiation. That is conditional, and documented cervical cases make agy’s proposed restriction unwarranted."
+    }
+  },
+  {
+    "n": 58,
+    "finding": "D09-F010",
+    "asset": "SEM-034",
+    "apply": false,
+    "verdict": "ALREADY-FIXED",
+    "why": "SEM-034 now carries the correct title and PMID 23677591, and its key finding says AS101 reduced follicle activation, preserved the reserve and rescued fertility in mice, which matches the abstract and the burnout teaching of D09-029.",
+    "source": {
+      "doc": "Kalich-Philosoph L et al. Sci Transl Med 2013;5:185ra62 (PubMed abstract, PMID 23677591, doi:10.1126/scitranslmed.3005402)",
+      "file": "PubMed abstract (paper not in src/)",
+      "quote": "Coadministration of an immunomodulator, AS101, reduced follicle activation, thereby increasing follicle reserve and rescuing fertility after Cy, and also increased the efficacy of Cy against breast cancer cell lines."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 59,
+    "finding": "D09-F011",
+    "asset": "TT-D09-03",
+    "old": "ASRM now classifies OTC as an acceptable technique, no longer experimental. This change was driven by accumulating outcome data: the 2022 systematic review documents",
+    "new": "ASRM removed the experimental label in 2019, and its 2026 opinion classifies OTC as an acceptable technique. Outcome data have continued to accumulate: the 2022 systematic review documents",
+    "verdict": "PARTLY",
+    "why": "A 2022 review cannot have driven a 2019 change. The date and the key of D09-031 were already repaired; this tutorial step still had the old chronology.",
+    "source": {
+      "doc": "ASRM Fertility care and family building for LGBTQ+ individuals 2026; its reference 91 is the 2019 ASRM fertility preservation opinion (Fertil Steril 2019;112:1022-33), which the 2026 fertility preservation opinion says it replaces",
+      "file": "src/asrm_2026/fertility-care-and-family-building-for-lgbtq-individuals-a-committee-opinion-2026.txt",
+      "quote": "OTC is an accepted option for fertility preservation and is no longer considered experimental (91)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 60,
+    "finding": "D09-F011",
+    "asset": "D09-031",
+    "old": "The key safety milestone was the leukemia experience (18 transplants, 9 live births, zero cancer recurrences).",
+    "new": "A 2024 review of 18 leukemia cases reported 9 live births and no leukemia relapses.",
+    "verdict": "PARTLY",
+    "why": "The explanation presented 2024 leukemia data as evidence that drove a 2019 reclassification.",
+    "source": {
+      "doc": "",
+      "file": "https://www.ajog.org/article/S0002937823006026/pdf#page=6",
+      "quote": "there are 18 cases overall, with 9 cases resulting in live births, with no report of leukemia relapse"
+    },
+    "authorNew": "A later safety milestone was the leukemia experience (18 transplants, 9 live births, zero cancer recurrences; case series published in 2024).",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. The review combined the authors’ own six cases with published experience. The date separates that evidence from the 2019 change in status and avoids attributing all 18 to one series."
+    }
+  },
+  {
+    "n": 61,
+    "finding": "D09-F011",
+    "asset": "D09-031",
+    "old": "to serve prepubertal patients strengthened the case.",
+    "new": "to serve prepubertal patients have since strengthened the case.",
+    "verdict": "PARTLY",
+    "why": "The 69% figure comes from the 2022 systematic review, after the 2019 reclassification.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026, reference list (references 42 and 49)",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "data meta-analysis. Hum Reprod Update 2022;28:400–16. [...] tion in patients with acute leukemia: a case series. Am J Obstet Gynecol 2024;230:79.e1–10."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> REJECT",
+      "decision": "rejected",
+      "note": "Both reviewers: the original should stand. After record 60 the explanation already reaches 2022 and then calls the leukemia evidence a later milestone. The past tense does not say the 69% finding prompted the 2019 decision. The proposed tense change is optional."
+    }
+  },
+  {
+    "n": 62,
+    "finding": "D09-F012",
+    "asset": "D09-032",
+    "old": "Offer low-dose COS when pubertal development and antral follicles are present; a 7-year-old case yielded six mature oocytes",
+    "new": "Offer counseling that COS is feasible (a 7-year-old case yielded six mature oocytes) but is not recommended before menarche in Turner syndrome",
+    "verdict": "CONFIRMED",
+    "why": "The key turned one case report into a recommendation to stimulate a premenarchal child with Turner syndrome. The Turner guideline recommends against it.",
+    "source": {
+      "doc": "Clinical practice guidelines for the care of girls and women with Turner syndrome 2024 (ESHRE-endorsed; line-end hyphens joined)",
+      "file": "src/eshre_flow/ESHRE-2024-Turner_Syndrome.txt",
+      "quote": "R 6.7 We recommend that controlled ovarian stimulation and oocyte cryopreservation not be offered to premenarcheal children or individuals not mature enough to understand and undergo the procedure (⊕○○○)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 63,
+    "finding": "D09-F012",
+    "asset": "D09-032",
+    "old": "Offer only ovarian tissue cryopreservation because menarche, not follicular development, determines COS eligibility",
+    "new": "Offer ovarian tissue cryopreservation as established routine care because Turner ovaries retain normal follicle density",
+    "verdict": "CONFIRMED",
+    "why": "With the corrected key the old distractor became partly true (in Turner syndrome menarche does govern eligibility for COS). The replacement is false on both counts: follicle density is reduced, and tissue cryopreservation in Turner syndrome is limited to research or ethics-board approval (R 6.8).",
+    "source": {
+      "doc": "Clinical practice guidelines for the care of girls and women with Turner syndrome 2024 (ESHRE-endorsed; line-end hyphens joined)",
+      "file": "src/eshre_flow/ESHRE-2024-Turner_Syndrome.txt",
+      "quote": "The mean follicle density in TS ovarian tissue is considerably lower than the density of age-matched controls."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The original remains a plausible wrong answer. Menarche alone cannot determine eligibility under R 6.6, and R 6.8 restricts tissue banking. Only the settled key addresses both reported feasibility and the recommendation in this child."
+    }
+  },
+  {
+    "n": 64,
+    "finding": "D09-F012",
+    "asset": "D09-032",
+    "old": "from a 7-year-old Turner mosaic patient using low-dose stimulation.",
+    "new": "from a prepubertal 7-year-old Turner mosaic patient using low-dose stimulation. For Turner syndrome specifically, the 2024 international guideline recommends that COS and oocyte cryopreservation not be offered to premenarcheal children.",
+    "verdict": "CONFIRMED",
+    "why": "ASRM describes the reported child as prepubertal, and the Turner-specific recommendation was missing from the answer.",
+    "source": {
+      "doc": "Clinical practice guidelines for the care of girls and women with Turner syndrome 2024 (ESHRE-endorsed; line-end hyphens joined)",
+      "file": "src/eshre_flow/ESHRE-2024-Turner_Syndrome.txt",
+      "quote": "R 6.7 We recommend that controlled ovarian stimulation and oocyte cryopreservation not be offered to premenarcheal children or individuals not mature enough to understand and undergo the procedure (⊕○○○)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 65,
+    "finding": "D09-F012",
+    "asset": "D09-032",
+    "old": "Ovarian tissue cryopreservation is an alternative and can be performed simultaneously. Both approaches are complementary, not mutually exclusive.",
+    "new": "In Turner syndrome, ovarian tissue cryopreservation is offered only within an ethics-board-approved research study or with clinical ethics board approval.",
+    "verdict": "CONFIRMED",
+    "why": "Tissue cryopreservation was presented as a routine alternative; in Turner syndrome it is restricted to research or ethics-board approval.",
+    "source": {
+      "doc": "Clinical practice guidelines for the care of girls and women with Turner syndrome 2024 (ESHRE-endorsed; line-end hyphens joined)",
+      "file": "src/eshre_flow/ESHRE-2024-Turner_Syndrome.txt",
+      "quote": "R 6.8 We recommend in all TS, including minors who cannot make their own decision, that ovarian tissue cryopreservation only be offered in the context of an institutional/ethics board approved research study or with clinical ethics board approval (⊕○○○)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 66,
+    "finding": "D09-F012",
+    "asset": "D09-032",
+    "old": "Tanner stage, not chronological age, determines COS feasibility. A premenarchal 7-year-old at Tanner 2 with antral follicles is a candidate; a premenarchal 12-year-old at Tanner 1 without follicles is not.",
+    "new": "A prepubertal child with mosaic Turner syndrome has responded to COS, but the Turner guideline recommends against offering it before menarche.",
+    "verdict": "CONFIRMED",
+    "why": "Calling the 7-year-old \"a candidate\" contradicts the Turner guideline; the physiological point about response is kept.",
+    "source": {
+      "doc": "Clinical practice guidelines for the care of girls and women with Turner syndrome 2024 (ESHRE-endorsed; line-end hyphens joined)",
+      "file": "src/eshre_flow/ESHRE-2024-Turner_Syndrome.txt",
+      "quote": "R 6.7 We recommend that controlled ovarian stimulation and oocyte cryopreservation not be offered to premenarcheal children or individuals not mature enough to understand and undergo the procedure (⊕○○○)."
+    },
+    "authorNew": "A premenarchal 7-year-old at Tanner 2 with antral follicles can respond to stimulation; a premenarchal 12-year-old at Tanner 1 without follicles cannot. Feasibility is not a recommendation in Turner syndrome.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The author fixes eligibility but leaves Tanner stage as the determinant of feasibility and asserts that a second child cannot respond. ASRM’s successful prepubertal case directly undermines a Tanner-stage requirement. R 6.7 addresses what to offer."
+    }
+  },
+  {
+    "n": 67,
+    "finding": "D09-F012",
+    "asset": "D09-032",
+    "old": "Dismissing COS because the patient has not had menarche. Pubertal status (follicular development on ultrasound), not menstrual history, determines eligibility.",
+    "new": "Treating technical feasibility as a recommendation. Follicular development, not menstrual history, determines whether the ovary can respond, but the 2024 Turner syndrome guideline recommends against COS and oocyte cryopreservation in premenarcheal children.",
+    "verdict": "CONFIRMED",
+    "why": "The trap taught that menarche is irrelevant to eligibility; for Turner syndrome the guideline makes it the dividing line.",
+    "source": {
+      "doc": "Clinical practice guidelines for the care of girls and women with Turner syndrome 2024 (ESHRE-endorsed; line-end hyphens joined)",
+      "file": "src/eshre_flow/ESHRE-2024-Turner_Syndrome.txt",
+      "quote": "R 6.7 We recommend that controlled ovarian stimulation and oocyte cryopreservation not be offered to premenarcheal children or individuals not mature enough to understand and undergo the procedure (⊕○○○)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 68,
+    "finding": "D09-F012",
+    "asset": "D09-001",
+    "old": "For postpubertal premenarchal patients, low-dose COS has been performed as young as age 7.",
+    "new": "Postpubertal premenarchal patients are candidates for COS, and low-dose COS has been reported in a prepubertal 7-year-old.",
+    "verdict": "CONFIRMED",
+    "why": "The 7-year-old in the case report was prepubertal, not postpubertal.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Although reports of ovarian stimulation in premenarchal females are scarce, a 7-year-old prepubertal patient with mosaic Turner syndrome cryopreserved six mature oocytes after low-dose COS and hCG trigger (88, 89)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 69,
+    "finding": "D09-F012",
+    "asset": "D09-005",
+    "old": "For postpubertal premenarchal girls, low-dose COS may be feasible (published case: 7-year-old Turner mosaic cryopreserved 6 mature oocytes).",
+    "new": "For postpubertal premenarchal girls, COS may be feasible, and low-dose COS has been reported even before puberty (published case: prepubertal 7-year-old Turner mosaic cryopreserved 6 mature oocytes).",
+    "verdict": "CONFIRMED",
+    "why": "The case was offered as an example of a postpubertal premenarchal girl; ASRM describes the child as prepubertal.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Although reports of ovarian stimulation in premenarchal females are scarce, a 7-year-old prepubertal patient with mosaic Turner syndrome cryopreserved six mature oocytes after low-dose COS and hCG trigger (88, 89)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 70,
+    "finding": "D09-F012",
+    "asset": "TS-D09-06",
+    "old": "A case of a 7-year-old mosaic Turner syndrome patient who cryopreserved 6 mature oocytes after low-dose COS with hCG trigger demonstrates that the age boundary for stimulation is lower than commonly assumed. The key is evidence of pubertal ovarian development (early breast development, detectable anti-Mullerian hormone), not menarchal status.",
+    "new": "A prepubertal 7-year-old with mosaic Turner syndrome cryopreserved 6 mature oocytes after low-dose COS with hCG trigger. The 2024 Turner syndrome guideline recommends against offering COS before menarche.",
+    "verdict": "CONFIRMED",
+    "why": "The case is used to generalize; the child was prepubertal and the Turner-specific guideline advises against the procedure in premenarcheal children.",
+    "source": {
+      "doc": "Clinical practice guidelines for the care of girls and women with Turner syndrome 2024 (ESHRE-endorsed; line-end hyphens joined)",
+      "file": "src/eshre_flow/ESHRE-2024-Turner_Syndrome.txt",
+      "quote": "R 6.7 We recommend that controlled ovarian stimulation and oocyte cryopreservation not be offered to premenarcheal children or individuals not mature enough to understand and undergo the procedure (⊕○○○)."
+    },
+    "authorNew": "A case of a prepubertal 7-year-old mosaic Turner syndrome patient who cryopreserved 6 mature oocytes after low-dose COS with hCG trigger demonstrates that the age boundary for stimulation is lower than commonly assumed, although the 2024 international Turner syndrome guideline recommends against offering COS and oocyte cryopreservation to premenarcheal children with Turner syndrome.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. Adding the Turner caveat leaves the next sentence asserting that pubertal development is the key and menarchal status irrelevant. That rule conflicts with both the prepubertal example and R 6.7. The two sentences need to change together."
+    }
+  },
+  {
+    "n": 71,
+    "finding": "D09-F012",
+    "asset": "TS-D09-06",
+    "old": "establishing that ovarian stimulation is feasible in very young postpubertal patients",
+    "new": "showing that ovarian stimulation is technically feasible even in a prepubertal patient",
+    "verdict": "CONFIRMED",
+    "why": "ASRM describes the 7-year-old as prepubertal.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Although reports of ovarian stimulation in premenarchal females are scarce, a 7-year-old prepubertal patient with mosaic Turner syndrome cryopreserved six mature oocytes after low-dose COS and hCG trigger (88, 89)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 72,
+    "finding": "D09-F012",
+    "asset": "TS-D09-06",
+    "old": "The 7-year-old Turner case demonstrates this.",
+    "new": "Stimulation has even been reported in a prepubertal 7-year-old with mosaic Turner syndrome, although Turner-specific guidance (2024) recommends against COS before menarche.",
+    "verdict": "CONFIRMED",
+    "why": "The case was prepubertal, so it does not illustrate a postpubertal premenarchal candidate, and the Turner-specific recommendation was missing.",
+    "source": {
+      "doc": "Clinical practice guidelines for the care of girls and women with Turner syndrome 2024 (ESHRE-endorsed; line-end hyphens joined)",
+      "file": "src/eshre_flow/ESHRE-2024-Turner_Syndrome.txt",
+      "quote": "R 6.7 We recommend that controlled ovarian stimulation and oocyte cryopreservation not be offered to premenarcheal children or individuals not mature enough to understand and undergo the procedure (⊕○○○)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 73,
+    "finding": "D09-F013",
+    "asset": "D09-035",
+    "old": "Defer pregnancy because 8 months is earlier than the recommended 12-24 months and her AMH has not plateaued",
+    "new": "Defer pregnancy because 8 months is earlier than the recommended interval of at least 12 months after chemotherapy",
+    "verdict": "PARTLY",
+    "why": "The interval for a woman after chemotherapy is at least 1 year (ESHRE), not 12-24 months, and an AMH plateau is not a condition for attempting conception: ASRM relates the plateau to oocyte yield at stimulation.",
+    "source": {
+      "doc": "ESHRE Female fertility preservation guideline 2020 (recommendation graded STRONG; the grade marks that the text file interleaves between the lines are left out)",
+      "file": "src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt",
+      "quote": "An interval of at least 1 year following chemotherapy completion is suggested before attempting a pregnancy in order to reduce the risk of pregnancy complications (Hartnett et al., 2018)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 74,
+    "finding": "D09-F013",
+    "asset": "D09-035",
+    "old": "ASRM recommends waiting at least 12 months (preferably 24 months) after completing gonadotoxic therapy.",
+    "new": "An interval of at least 12 months after completing chemotherapy is recommended before attempting pregnancy (ESHRE 2020: at least 1 year).",
+    "verdict": "PARTLY",
+    "why": "The 2026 ASRM opinion the card cites contains no such recommendation; the statement that applies to a female survivor is ESHRE's interval of at least 1 year.",
+    "source": {
+      "doc": "ESHRE Female fertility preservation guideline 2020 (recommendation graded STRONG; the grade marks that the text file interleaves between the lines are left out)",
+      "file": "src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt",
+      "quote": "An interval of at least 1 year following chemotherapy completion is suggested before attempting a pregnancy in order to reduce the risk of pregnancy complications (Hartnett et al., 2018)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 75,
+    "finding": "D09-F013",
+    "asset": "D09-035",
+    "old": "The waiting period serves two purposes: (1) allowing clearance of mutagenic drug metabolites to reduce teratogenic risk (animal data show conceptions within 3 months of cyclophosphamide cause higher pregnancy failure and malformations), and (2) permitting AMH recovery to plateau, indicating maximal ovarian reserve restoration. Her rising AMH at 8 months suggests ongoing follicular recovery.",
+    "new": "The one-year interval aims to reduce pregnancy complications. In mice, conception within 3 months of cyclophosphamide exposure was associated with increased pregnancy failure and fetal malformations. The AMH plateau pertains to expected oocyte yield during stimulation.",
+    "verdict": "PARTLY",
+    "why": "A plateau reached at 2-3 years cannot be the purpose of a 12-month interval, and it does not show that the reserve is restored; ESHRE states the purpose of the interval.",
+    "source": {
+      "doc": "ESHRE Female fertility preservation guideline 2020 (recommendation graded STRONG; the grade marks that the text file interleaves between the lines are left out)",
+      "file": "src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt",
+      "quote": "An interval of at least 1 year following chemotherapy completion is suggested before attempting a pregnancy in order to reduce the risk of pregnancy complications (Hartnett et al., 2018)."
+    },
+    "authorNew": "and (2) reducing the risk of pregnancy complications, the rationale ESHRE gives for an interval of at least 1 year; the AMH plateau bears on oocyte yield at stimulation rather than on the timing of conception.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. ESHRE cites pregnancy complications. The edited sentence would still present clearance of mutagenic metabolites as an established reason for the one-year interval, and the next sentence still infers a rise from one post-treatment measurement. The mouse observation is distinct from that human recomme"
+    }
+  },
+  {
+    "n": 76,
+    "finding": "D09-F013",
+    "asset": "D09-035",
+    "old": "The 12-24 month delay allows (1) metabolite clearance, (2) clearance of damaged growing follicles (which take 6+ months from primordial activation to ovulation), and (3) restoration of the recruited follicle pool from surviving primordial follicles.",
+    "new": "The one-year interval is based on pregnancy outcomes. The timing of recovery of oocyte quality after chemotherapy is unknown.",
+    "verdict": "PARTLY",
+    "why": "The 24-month preference is attached here to pregnancy avoidance. ESHRE gives at least 1 year after chemotherapy, and no document in src/ gives 24 months for conception. The app's own D06 assets (for example TS-D06-09) and the secondary extract of the AUA/ASRM guideline put \"preferably 24 months\" on the timing of semen analysis only; AUA/ASRM part II itself is not in src/.",
+    "source": {
+      "doc": "ESHRE Female fertility preservation guideline 2020 (recommendation graded STRONG; the grade marks that the text file interleaves between the lines are left out)",
+      "file": "src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt",
+      "quote": "An interval of at least 1 year following chemotherapy completion is suggested before attempting a pregnancy in order to reduce the risk of pregnancy complications (Hartnett et al., 2018)."
+    },
+    "authorNew": "The 12-month delay allows",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The 24-month preference belongs to semen analysis. The author’s wording still teaches that a year clears damaged follicles and restores the recruited pool. ASRM reports continued recovery over two to three years and no human quality data after recent exposure."
+    }
+  },
+  {
+    "n": 77,
+    "finding": "D09-F013",
+    "asset": "D09-035",
+    "old": "Wait at least 12 months (preferably 24 months) post-chemotherapy",
+    "new": "Wait at least 12 months post-chemotherapy",
+    "verdict": "PARTLY",
+    "why": "The 24-month preference is attached here to pregnancy avoidance. ESHRE gives at least 1 year after chemotherapy, and no document in src/ gives 24 months for conception. The app's own D06 assets (for example TS-D06-09) and the secondary extract of the AUA/ASRM guideline put \"preferably 24 months\" on the timing of semen analysis only; AUA/ASRM part II itself is not in src/.",
+    "source": {
+      "doc": "ESHRE Female fertility preservation guideline 2020 (recommendation graded STRONG; the grade marks that the text file interleaves between the lines are left out)",
+      "file": "src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt",
+      "quote": "An interval of at least 1 year following chemotherapy completion is suggested before attempting a pregnancy in order to reduce the risk of pregnancy complications (Hartnett et al., 2018)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 78,
+    "finding": "D09-F013",
+    "asset": "D09-011",
+    "old": "Avoid pregnancy for at least 12 months (preferably 24 months)",
+    "new": "Avoid pregnancy for at least 12 months",
+    "verdict": "PARTLY",
+    "why": "The 24-month preference is attached here to pregnancy avoidance. ESHRE gives at least 1 year after chemotherapy, and no document in src/ gives 24 months for conception. The app's own D06 assets (for example TS-D06-09) and the secondary extract of the AUA/ASRM guideline put \"preferably 24 months\" on the timing of semen analysis only; AUA/ASRM part II itself is not in src/.",
+    "source": {
+      "doc": "ESHRE Female fertility preservation guideline 2020 (recommendation graded STRONG; the grade marks that the text file interleaves between the lines are left out)",
+      "file": "src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt",
+      "quote": "An interval of at least 1 year following chemotherapy completion is suggested before attempting a pregnancy in order to reduce the risk of pregnancy complications (Hartnett et al., 2018)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 79,
+    "finding": "D09-F013",
+    "asset": "TS-D09-01",
+    "old": "which is why the conservative recommendation is to wait at least 12 months, preferably 24 months.",
+    "new": "which is why the conservative recommendation is to wait at least 12 months.",
+    "verdict": "PARTLY",
+    "why": "The 24-month preference is attached here to pregnancy avoidance. ESHRE gives at least 1 year after chemotherapy, and no document in src/ gives 24 months for conception. The app's own D06 assets (for example TS-D06-09) and the secondary extract of the AUA/ASRM guideline put \"preferably 24 months\" on the timing of semen analysis only; AUA/ASRM part II itself is not in src/.",
+    "source": {
+      "doc": "ESHRE Female fertility preservation guideline 2020 (recommendation graded STRONG; the grade marks that the text file interleaves between the lines are left out)",
+      "file": "src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt",
+      "quote": "An interval of at least 1 year following chemotherapy completion is suggested before attempting a pregnancy in order to reduce the risk of pregnancy complications (Hartnett et al., 2018)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 80,
+    "finding": "D09-F013",
+    "asset": "TS-D09-05",
+    "old": "The recommendation is to avoid pregnancy for at least 12 months after chemotherapy or radiation, preferably 24 months.",
+    "new": "The recommendation is to avoid pregnancy for at least 12 months after chemotherapy or radiation.",
+    "verdict": "PARTLY",
+    "why": "The 24-month preference is attached here to pregnancy avoidance. ESHRE gives at least 1 year after chemotherapy, and no document in src/ gives 24 months for conception. The app's own D06 assets (for example TS-D06-09) and the secondary extract of the AUA/ASRM guideline put \"preferably 24 months\" on the timing of semen analysis only; AUA/ASRM part II itself is not in src/.",
+    "source": {
+      "doc": "ESHRE Female fertility preservation guideline 2020 (recommendation graded STRONG; the grade marks that the text file interleaves between the lines are left out)",
+      "file": "src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt",
+      "quote": "An interval of at least 1 year following chemotherapy completion is suggested before attempting a pregnancy in order to reduce the risk of pregnancy complications (Hartnett et al., 2018)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 81,
+    "finding": "D09-F013",
+    "asset": "TS-D09-05",
+    "old": "Avoid pregnancy for at least 12 months after chemo/radiation (preferably 24 months).",
+    "new": "Avoid pregnancy for at least 12 months after chemo/radiation.",
+    "verdict": "PARTLY",
+    "why": "The 24-month preference is attached here to pregnancy avoidance. ESHRE gives at least 1 year after chemotherapy, and no document in src/ gives 24 months for conception. The app's own D06 assets (for example TS-D06-09) and the secondary extract of the AUA/ASRM guideline put \"preferably 24 months\" on the timing of semen analysis only; AUA/ASRM part II itself is not in src/.",
+    "source": {
+      "doc": "ESHRE Female fertility preservation guideline 2020 (recommendation graded STRONG; the grade marks that the text file interleaves between the lines are left out)",
+      "file": "src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt",
+      "quote": "An interval of at least 1 year following chemotherapy completion is suggested before attempting a pregnancy in order to reduce the risk of pregnancy complications (Hartnett et al., 2018)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 82,
+    "finding": "D09-F013",
+    "asset": "TS-D09-05",
+    "old": "The 12-24 month waiting period for pregnancy after chemotherapy is based on animal data showing increased malformations with early conception and the kinetics of spermatogenesis recovery.",
+    "new": "Men should avoid initiating pregnancy for at least 12 months after chemotherapy because of potential germ-cell mutagenesis.",
+    "verdict": "PARTLY",
+    "why": "The 24-month preference is attached here to pregnancy avoidance. ESHRE gives at least 1 year after chemotherapy, and no document in src/ gives 24 months for conception. The app's own D06 assets (for example TS-D06-09) and the secondary extract of the AUA/ASRM guideline put \"preferably 24 months\" on the timing of semen analysis only; AUA/ASRM part II itself is not in src/.",
+    "source": {
+      "doc": "ESHRE Female fertility preservation guideline 2020 (recommendation graded STRONG; the grade marks that the text file interleaves between the lines are left out)",
+      "file": "src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt",
+      "quote": "An interval of at least 1 year following chemotherapy completion is suggested before attempting a pregnancy in order to reduce the risk of pregnancy complications (Hartnett et al., 2018)."
+    },
+    "authorNew": "The 12-month waiting period for pregnancy after chemotherapy",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. AUA/ASRM bases the male interval on potential germ-cell mutations. The author would leave a claim that the male recommendation derives from animal pregnancies and recovery of sperm production. The latter informs the separate semen test."
+    }
+  },
+  {
+    "n": 83,
+    "finding": "D09-F013",
+    "asset": "TS-D09-08",
+    "old": "Animal data showing increased pregnancy failures and fetal malformations within 3 months of cyclophosphamide exposure support the recommendation to avoid conception for at least 12 months after completing gonadotoxic therapy (preferably 24 months).",
+    "new": "In mice, conceptions within 3 months of cyclophosphamide exposure showed higher rates of pregnancy failure and fetal malformations. In women, ESHRE suggests waiting at least 12 months after completing chemotherapy before attempting pregnancy to reduce pregnancy complications.",
+    "verdict": "PARTLY",
+    "why": "The 24-month preference is attached here to pregnancy avoidance. ESHRE gives at least 1 year after chemotherapy, and no document in src/ gives 24 months for conception. The app's own D06 assets (for example TS-D06-09) and the secondary extract of the AUA/ASRM guideline put \"preferably 24 months\" on the timing of semen analysis only; AUA/ASRM part II itself is not in src/.",
+    "source": {
+      "doc": "ESHRE Female fertility preservation guideline 2020 (recommendation graded STRONG; the grade marks that the text file interleaves between the lines are left out)",
+      "file": "src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt",
+      "quote": "An interval of at least 1 year following chemotherapy completion is suggested before attempting a pregnancy in order to reduce the risk of pregnancy complications (Hartnett et al., 2018)."
+    },
+    "authorNew": "to avoid conception for at least 12 months after completing gonadotoxic therapy",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The discussion concerns women. ESHRE specifies completion of chemotherapy and cites pregnancy complications. The mouse finding in ASRM concerns cyclophosphamide and cannot establish a one-year recommendation after every gonadotoxic therapy."
+    }
+  },
+  {
+    "n": 84,
+    "finding": "D09-F013",
+    "asset": "TS-D09-13",
+    "old": "Current practice generally recommends avoiding pregnancy for at least 12 months after chemotherapy or radiation, with 24 months preferred, to allow clearance of damaged gametes through normal turnover mechanisms.",
+    "new": "After chemotherapy, ESHRE suggests women wait at least 12 months before attempting pregnancy. AUA/ASRM advises men to avoid initiating pregnancy for at least 12 months after chemotherapy or radiation.",
+    "verdict": "PARTLY",
+    "why": "The 24-month preference is attached here to pregnancy avoidance. ESHRE gives at least 1 year after chemotherapy, and no document in src/ gives 24 months for conception. The app's own D06 assets (for example TS-D06-09) and the secondary extract of the AUA/ASRM guideline put \"preferably 24 months\" on the timing of semen analysis only; AUA/ASRM part II itself is not in src/.",
+    "source": {
+      "doc": "ESHRE Female fertility preservation guideline 2020 (recommendation graded STRONG; the grade marks that the text file interleaves between the lines are left out)",
+      "file": "src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt",
+      "quote": "An interval of at least 1 year following chemotherapy completion is suggested before attempting a pregnancy in order to reduce the risk of pregnancy complications (Hartnett et al., 2018)."
+    },
+    "authorNew": " after chemotherapy or radiation to allow",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The two guidelines have different populations. The radiation clause belongs to the male advice in record 86. The edited sentence still extends it to all patients and asserts routine clearance of damaged gametes in both sexes."
+    }
+  },
+  {
+    "n": 85,
+    "finding": "D09-F013",
+    "asset": "TS-D09-13",
+    "old": "ESHRE also provides a specific timeline for return to fertility: wait at least 1 year after chemotherapy completion before using stored material (Strong, Very Low quality). This aligns with the ASRM recommendation of 12-24 months but provides an ESHRE-graded recommendation.",
+    "new": "ESHRE suggests waiting at least 1 year after chemotherapy completion before attempting pregnancy (Strong, Very Low quality).",
+    "verdict": "PARTLY",
+    "why": "The 24-month preference is attached here to pregnancy avoidance. ESHRE gives at least 1 year after chemotherapy, and no document in src/ gives 24 months for conception. The app's own D06 assets (for example TS-D06-09) and the secondary extract of the AUA/ASRM guideline put \"preferably 24 months\" on the timing of semen analysis only; AUA/ASRM part II itself is not in src/.",
+    "source": {
+      "doc": "ESHRE Female fertility preservation guideline 2020 (recommendation graded STRONG; the grade marks that the text file interleaves between the lines are left out)",
+      "file": "src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt",
+      "quote": "An interval of at least 1 year following chemotherapy completion is suggested before attempting a pregnancy in order to reduce the risk of pregnancy complications (Hartnett et al., 2018)."
+    },
+    "authorNew": "This aligns with the ASRM recommendation of at least 12 months",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. I retain the shorter single-sentence correction. ESHRE addresses attempting pregnancy, whereas use of stored material is broader. The ASRM safe-interval passage cited by agy concerns when to freeze oocytes or embryos, so inserting it here would conflate two decisions."
+    }
+  },
+  {
+    "n": 86,
+    "finding": "D09-F013",
+    "asset": "TS-D09-13",
+    "old": "Avoid pregnancy for at least 12 months after chemotherapy/radiation (preferably 24 months) (ASRM PCD-001)",
+    "new": "Avoid initiating pregnancy for at least 12 months after chemotherapy or radiation in men (AUA/ASRM 2024, statement 49) and after chemotherapy in women (ESHRE GL-006)",
+    "verdict": "PARTLY",
+    "why": "The 24-month preference is attached here to pregnancy avoidance. ESHRE gives at least 1 year after chemotherapy, and no document in src/ gives 24 months for conception. The app's own D06 assets (for example TS-D06-09) and the secondary extract of the AUA/ASRM guideline put \"preferably 24 months\" on the timing of semen analysis only; AUA/ASRM part II itself is not in src/.",
+    "source": {
+      "doc": "",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=5",
+      "quote": "avoid initiating a pregnancy for a period of at least 12 months […] semen analysis should be performed at least 12 months (and preferably 24 months)"
+    },
+    "authorNew": "Avoid pregnancy for at least 12 months after chemotherapy/radiation (ASRM PCD-001)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. AUA/ASRM 2024 statement 49 gives the pregnancy interval and 51 attaches the 24-month preference to semen testing. ESHRE 2020 addresses women after chemotherapy (src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt), as in settled record 84."
+    }
+  },
+  {
+    "n": 87,
+    "finding": "D09-F013",
+    "asset": "TS-D09-13",
+    "old": "The 12-24 month recommendation is extrapolated from animal data and gametogenic recovery kinetics.",
+    "new": "The one-year minimum addresses pregnancy complications in women after chemotherapy and potential germ-cell mutagenesis in men after chemotherapy or radiation.",
+    "verdict": "PARTLY",
+    "why": "The 24-month preference is attached here to pregnancy avoidance. ESHRE gives at least 1 year after chemotherapy, and no document in src/ gives 24 months for conception. The app's own D06 assets (for example TS-D06-09) and the secondary extract of the AUA/ASRM guideline put \"preferably 24 months\" on the timing of semen analysis only; AUA/ASRM part II itself is not in src/.",
+    "source": {
+      "doc": "ESHRE Female fertility preservation guideline 2020 (recommendation graded STRONG; the grade marks that the text file interleaves between the lines are left out)",
+      "file": "src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt",
+      "quote": "An interval of at least 1 year following chemotherapy completion is suggested before attempting a pregnancy in order to reduce the risk of pregnancy complications (Hartnett et al., 2018)."
+    },
+    "authorNew": "The 12-month recommendation is extrapolated",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. Changing the number leaves an inaccurate account of how the recommendation was derived. ESHRE cites Hartnett’s human pregnancy data. The male rationale is mutagenicity, as quoted at record 82."
+    }
+  },
+  {
+    "n": 88,
+    "finding": "D09-F013",
+    "asset": "TT-D09-01",
+    "old": "Avoid pregnancy for at least 12 months after chemotherapy or radiation completion, preferably 24 months.",
+    "new": "Wait at least 12 months before attempting pregnancy after chemotherapy. For men, this interval also applies after radiation therapy.",
+    "verdict": "PARTLY",
+    "why": "The 24-month preference is attached here to pregnancy avoidance. ESHRE gives at least 1 year after chemotherapy, and no document in src/ gives 24 months for conception. The app's own D06 assets (for example TS-D06-09) and the secondary extract of the AUA/ASRM guideline put \"preferably 24 months\" on the timing of semen analysis only; AUA/ASRM part II itself is not in src/.",
+    "source": {
+      "doc": "ESHRE Female fertility preservation guideline 2020 (recommendation graded STRONG; the grade marks that the text file interleaves between the lines are left out)",
+      "file": "src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt",
+      "quote": "An interval of at least 1 year following chemotherapy completion is suggested before attempting a pregnancy in order to reduce the risk of pregnancy complications (Hartnett et al., 2018)."
+    },
+    "authorNew": "Avoid pregnancy for at least 12 months after chemotherapy or radiation completion.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The tutorial addresses both sexes. The replacement still extends the male radiotherapy advice to women receiving radiation alone. The female recommendation in ESHRE is explicitly post-chemotherapy."
+    }
+  },
+  {
+    "n": 89,
+    "finding": "D09-F013",
+    "asset": "TT-D09-01",
+    "old": "Avoid pregnancy 12-24 months post-chemo.",
+    "new": "Avoid pregnancy for at least 12 months post-chemo.",
+    "verdict": "PARTLY",
+    "why": "The 24-month preference is attached here to pregnancy avoidance. ESHRE gives at least 1 year after chemotherapy, and no document in src/ gives 24 months for conception. The app's own D06 assets (for example TS-D06-09) and the secondary extract of the AUA/ASRM guideline put \"preferably 24 months\" on the timing of semen analysis only; AUA/ASRM part II itself is not in src/.",
+    "source": {
+      "doc": "ESHRE Female fertility preservation guideline 2020 (recommendation graded STRONG; the grade marks that the text file interleaves between the lines are left out)",
+      "file": "src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt",
+      "quote": "An interval of at least 1 year following chemotherapy completion is suggested before attempting a pregnancy in order to reduce the risk of pregnancy complications (Hartnett et al., 2018)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 90,
+    "finding": "D09-F013",
+    "asset": "KN-112",
+    "old": "12 months minimum (24 months preferred)",
+    "new": "12 months minimum",
+    "verdict": "PARTLY",
+    "why": "The 24-month preference is attached here to pregnancy avoidance. ESHRE gives at least 1 year after chemotherapy, and no document in src/ gives 24 months for conception. The app's own D06 assets (for example TS-D06-09) and the secondary extract of the AUA/ASRM guideline put \"preferably 24 months\" on the timing of semen analysis only; AUA/ASRM part II itself is not in src/. Key number used across domains.",
+    "source": {
+      "doc": "ESHRE Female fertility preservation guideline 2020 (recommendation graded STRONG; the grade marks that the text file interleaves between the lines are left out)",
+      "file": "src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt",
+      "quote": "An interval of at least 1 year following chemotherapy completion is suggested before attempting a pregnancy in order to reduce the risk of pregnancy complications (Hartnett et al., 2018)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 91,
+    "finding": "D09-F013",
+    "asset": "D06-020",
+    "old": "Avoid pregnancy for 12 months minimum (preferably 24 months) after chemotherapy/radiation",
+    "new": "Avoid pregnancy for 12 months minimum after chemotherapy/radiation",
+    "verdict": "PARTLY",
+    "why": "The 24-month preference is attached here to pregnancy avoidance. ESHRE gives at least 1 year after chemotherapy, and no document in src/ gives 24 months for conception. The app's own D06 assets (for example TS-D06-09) and the secondary extract of the AUA/ASRM guideline put \"preferably 24 months\" on the timing of semen analysis only; AUA/ASRM part II itself is not in src/. Same statement in a D06 card (outside the D09 list).",
+    "source": {
+      "doc": "ESHRE Female fertility preservation guideline 2020 (recommendation graded STRONG; the grade marks that the text file interleaves between the lines are left out)",
+      "file": "src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt",
+      "quote": "An interval of at least 1 year following chemotherapy completion is suggested before attempting a pregnancy in order to reduce the risk of pregnancy complications (Hartnett et al., 2018)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 92,
+    "finding": "D09-F014",
+    "asset": "D09-040",
+    "old": "PROMISE-GIM6: POI rate 14.3% vs 30.5% (HR 0.29)",
+    "new": "PROMISE-GIM6: early menopause 8.9% vs 25.9% (OR 0.28)",
+    "verdict": "CONFIRMED",
+    "why": "Wrong figures and wrong effect measure. The trial reported early menopause in 8.9% with triptorelin against 25.9% without, odds ratio 0.28.",
+    "source": {
+      "doc": "Del Mastro L et al. JAMA 2011;306:269-76, PROMISE-GIM6 (PubMed abstract, PMID 21771987, doi:10.1001/jama.2011.991)",
+      "file": "PubMed abstract (paper not in src/)",
+      "quote": "the rate of early menopause was 25.9% in the chemotherapy-alone group and 8.9% in the chemotherapy plus triptorelin group, an absolute difference of -17% (95% confidence interval, -26% to -7.9%; P < .001). The odds ratio for treatment-related early menopause was 0.28 (95% confidence interval, 0.14 to 0.59; P < .001)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 93,
+    "finding": "D09-F014",
+    "asset": "TS-D09-07",
+    "old": "Del Mastro et al. (JAMA, 2011, PMID 22147712)",
+    "new": "Del Mastro et al. (JAMA, 2011, PMID 21771987)",
+    "verdict": "CONFIRMED",
+    "why": "On PubMed, PMID 22147712 is an influenza A(H1N1) vaccine trial in pregnancy (Ann Intern Med 2011); the PROMISE-GIM6 report is PMID 21771987.",
+    "source": {
+      "doc": "Del Mastro L et al. JAMA 2011;306:269-76, PROMISE-GIM6 (PubMed abstract, PMID 21771987, doi:10.1001/jama.2011.991)",
+      "file": "PubMed abstract (paper not in src/)",
+      "quote": "the rate of early menopause was 25.9% in the chemotherapy-alone group and 8.9% in the chemotherapy plus triptorelin group, an absolute difference of -17% (95% confidence interval, -26% to -7.9%; P < .001). The odds ratio for treatment-related early menopause was 0.28 (95% confidence interval, 0.14 to 0.59; P < .001)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 94,
+    "finding": "D09-F015",
+    "asset": "D09-041",
+    "old": "ASI (cm/cm2)",
+    "new": "ASI (cm/m2)",
+    "verdict": "CONFIRMED",
+    "why": "Unit error: aortic size index is aortic diameter in cm divided by body surface area in m2.",
+    "source": {
+      "doc": "Clinical practice guidelines for the care of girls and women with Turner syndrome 2024 (ESHRE-endorsed; line-end hyphens joined)",
+      "file": "src/eshre_flow/ESHRE-2024-Turner_Syndrome.txt",
+      "quote": "the aortic size index (ASI, aortic diameter in centimeters divided by body surface area (BSA) per square meters)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 95,
+    "finding": "D09-F015",
+    "asset": "D09-041",
+    "old": "ASI moderate dilation: 2.0-2.3 cm/cm2; severe: >2.5 cm/cm2",
+    "new": "ASI mild to moderate dilation: 2.0-2.3 cm/m2; severe: >2.5 cm/m2",
+    "verdict": "CONFIRMED",
+    "why": "Unit error: aortic size index is in cm/m2.",
+    "source": {
+      "doc": "Clinical practice guidelines for the care of girls and women with Turner syndrome 2024 (ESHRE-endorsed; line-end hyphens joined)",
+      "file": "src/eshre_flow/ESHRE-2024-Turner_Syndrome.txt",
+      "quote": "the aortic size index (ASI, aortic diameter in centimeters divided by body surface area (BSA) per square meters)"
+    },
+    "authorNew": "ASI moderate dilation: 2.0-2.3 cm/m2; severe: >2.5 cm/m2",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The unit correction is necessary. R 4.30 labels 2.0–2.3 mild to moderate and R 4.15 uses >2.3 for moderate dilation. Calling the entire lower band moderate gives the wrong category at a clinical threshold."
+    }
+  },
+  {
+    "n": 96,
+    "finding": "D09-F015",
+    "asset": "D09-041",
+    "old": "If pregnancy occurs, cesarean section is preferred with epidural anesthesia and expedited second stage to minimize hemodynamic stress.",
+    "new": "If pregnancy occurs, cesarean section is preferred; epidural anesthesia and an expedited second stage are the preventive measures recommended for labor in women with lesser dilation (AHI >20) or other dissection risk factors.",
+    "verdict": "CONFIRMED",
+    "why": "Two delivery pathways were merged. The guideline prefers cesarean section for severe dilation and recommends epidural anesthesia with an expedited second stage as preventive measures when there is aortic dilation or another risk factor.",
+    "source": {
+      "doc": "Clinical practice guidelines for the care of girls and women with Turner syndrome 2024 (ESHRE-endorsed; line-end hyphens joined)",
+      "file": "src/eshre_flow/ESHRE-2024-Turner_Syndrome.txt",
+      "quote": "Preventive measures (epidural anesthesia, expedited second stage of labor) that reduce the risk of aortic dissection should be considered, but are especially recommended in the presence of aortic dilation (AHI > 20 mm m, ASI > 2.0 cm m−2, or Z > 2.5) [...] Cesarean section is preferred for individuals with severe aortic dilation (AHI > 25 mm m, ASI > 2.5 cm m−2, or Z > 4)"
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "accepted",
+      "note": "Reviewers differed; vetting kept the author's text. The preceding sentence defines severe dilation. The author correctly separates the preferred delivery route in that setting from the precautions during labor under R 4.40."
+    }
+  },
+  {
+    "n": 97,
+    "finding": "D09-F016",
+    "asset": "TS-D09-10",
+    "old": "approximately 7-9 blastocysts (assuming 70-80% fertilization, 50-60% blastocyst development)",
+    "new": "approximately 5-7 blastocysts (assuming 70-80% fertilization, 50-60% blastocyst development)",
+    "verdict": "CONFIRMED",
+    "why": "Arithmetic: 15 oocytes at 70-80% fertilization and 50-60% blastocyst development give 5.25 to 7.2 blastocysts, not 7-9.",
+    "source": {
+      "doc": "Arithmetic on the asset's own stated assumptions: 15 x 0.70 x 0.50 = 5.25 and 15 x 0.80 x 0.60 = 7.2",
+      "file": "data/_ts_D08_D09_all.json (TS-D09-10, sections[1])",
+      "quote": "A 35-year-old patient with 15 mature oocytes might expect approximately 7-9 blastocysts (assuming 70-80% fertilization, 50-60% blastocyst development)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 98,
+    "finding": "D09-F016",
+    "asset": "TS-D09-10",
+    "old": "The embryo pathway eliminates the fertilization and early development attrition steps but",
+    "new": "The embryo pathway resolves the fertilization and early development attrition steps before storage but",
+    "verdict": "CONFIRMED",
+    "why": "Attrition is not eliminated by embryo banking; it takes place before storage, which is why the stored number is more predictive.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Embryo cryopreservation using partner or donor sperm is an established fertility preservation technique that offers a more predictable likelihood of success on the basis of the number and quality of embryos stored. This process involves COS and surgically retrieving oocytes, which are then inseminated and cryopreserved."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 99,
+    "finding": "D09-F016",
+    "asset": "TS-D09-10",
+    "old": "eliminates the attrition step from oocyte to embryo",
+    "new": "resolves the attrition step from oocyte to embryo before storage",
+    "verdict": "CONFIRMED",
+    "why": "Same point in the overview: the attrition from oocyte to embryo happens before the embryos are banked; it is not eliminated.",
+    "source": {
+      "doc": "ASRM Fertility preservation in patients with medical indications 2026",
+      "file": "src/asrm_flow/CommOp-2026-Fertility_preservation_in_patients_with_medical_indications.txt",
+      "quote": "Embryo cryopreservation using partner or donor sperm is an established fertility preservation technique that offers a more predictable likelihood of success on the basis of the number and quality of embryos stored. This process involves COS and surgically retrieving oocytes, which are then inseminated and cryopreserved."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The overview compares already stored embryos with stored oocytes. Fertilization and embryo development no longer contribute uncertainty at that stage. Record 98 addresses the separate calculation starting with retrieved oocytes."
+    }
+  },
+  {
+    "n": 100,
+    "finding": "review:M22",
+    "asset": "TT-D09-01",
+    "verdict": "ADDED",
+    "old": "Wallace et al. Hum Reprod 2005 (radiation dose thresholds)",
+    "new": "Wallace et al. Hum Reprod 2003 (oocyte LD50) and Int J Radiat Oncol Biol Phys 2005 (ovarian failure model)",
+    "why": "This repeats the journal and year conflation corrected in record 5. The LD50 study is https://pubmed.ncbi.nlm.nih.gov/12525451/ and the 2005 age model appeared in the radiation oncology journal.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/15936554/",
+      "quote": "Journal abbreviation: Int J Radiat Oncol Biol Phys"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 101,
+    "finding": "review:M53",
+    "asset": "TT-D09-03",
+    "verdict": "ADDED",
+    "old": "69% of women who conceived after transplantation did so without assisted reproduction",
+    "new": "69% of pregnancies after transplantation were conceived without assisted reproduction",
+    "why": "The study counts pregnancies. Counting women who conceived still gives the wrong unit and conflicts with F003.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "According to this study, 69% of pregnancies were conceived without assistance."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 102,
+    "finding": "review:M55",
+    "asset": "D09-013",
+    "verdict": "ADDED",
+    "old": "Leukemia: 18 transplants of ovarian tissue, 9 live births, and ZERO recurrence cases when tissue was removed after preconditioning chemotherapy.",
+    "new": "The 2024 review reported 9 live births and no leukemia relapses across 18 cases.",
+    "why": "The answer reverses the banking sequence (https://pubmed.ncbi.nlm.nih.gov/37666382/). Match record 51 and count births because Table 3 includes repeat births, then coordinate the explanation and board trap before release.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "There have been 18 reported transplants in leukemic patients with nine resulting in live births, and there have been no cases of recurrence (49)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 103,
+    "finding": "review:M57",
+    "asset": "D09-013",
+    "verdict": "ADDED",
+    "old": "Preconditioning chemotherapy reduces the systemic tumor burden, and the cortex",
+    "new": "In the six-patient series, tissue was collected in remission after induction therapy. The cortex",
+    "why": "Conditioning followed storage, so it could not reduce the tumor burden in the harvested cortex. Preserve the separate discussion of cortical vascularity.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/37666382/",
+      "quote": "induced into remission by nongonadotoxic induction chemotherapy before undergoing ovarian tissue cryopreservation"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 104,
+    "finding": "review:M59",
+    "asset": "D09-013",
+    "verdict": "ADDED",
+    "old": "Tissue removal AFTER preconditioning chemo appears to reduce contamination risk by reducing circulating tumor burden before harvest.",
+    "new": "In the six-patient series, remission at harvest may have reduced the risk of leukemic contamination.",
+    "why": "The series describes remission at collection as a possible explanation for its outcomes. Later conditioning could not have reduced contamination in banked tissue.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/37666382/",
+      "quote": "induced into remission by nongonadotoxic induction chemotherapy before undergoing ovarian tissue cryopreservation"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 105,
+    "finding": "review:M63",
+    "asset": "D09-036",
+    "verdict": "ADDED",
+    "old": "Timing of tissue harvest matters: tissue removed after preconditioning chemotherapy (which reduces tumor burden) has shown no contamination on histologic and molecular analysis. The single documented cancer recurrence worldwide was in a granulosa cell tumor patient, where the cancer originated in the ovary itself.",
+    "new": "In the six-patient series, tissue was collected in remission. Representative cortical samples screened negative for leukemic cells.",
+    "why": "The six-patient series screened representative samples from tissue collected in remission. Coordinate the answer and board trap, including the later ALL relapse of uncertain graft origin (https://haematologica.org/article/view/12173).",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/37666382/",
+      "quote": "In all cases, ovarian tissue screening for leukemic cells was negative."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 106,
+    "finding": "review:M64",
+    "asset": "D09-036",
+    "verdict": "ADDED",
+    "old": "Preconditioning chemotherapy reduces circulating tumor burden by several log orders before tissue harvest, further reducing contamination probability.",
+    "new": "The authors proposed that inducing remission before ovarian tissue collection may have reduced the risk of contamination.",
+    "why": "The paper proposes remission at collection as a possible explanation. It provides no preharvest log reduction from subsequent high-dose conditioning.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/37666382/",
+      "quote": "induced into remission by nongonadotoxic induction chemotherapy before undergoing ovarian tissue cryopreservation"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 107,
+    "finding": "review:M68",
+    "asset": "TS-D09-03",
+    "verdict": "ADDED",
+    "old": "Leukemia transplant series: 18 transplants, 9 live births, zero recurrences (tissue removed after preconditioning chemo).",
+    "new": "The 2024 review reported 9 live births and no leukemia relapses across 18 cases. All six patients in the authors’ series were in remission at harvest.",
+    "why": "The parenthesis reverses the banking sequence documented at record 52 (https://pubmed.ncbi.nlm.nih.gov/37666382/). Count 9 births as in record 51 because Table 3 includes repeat births to the same patient.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "There have been 18 reported transplants in leukemic patients with nine resulting in live births, and there have been no cases of recurrence (49)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 108,
+    "finding": "review:M69",
+    "asset": "TS-D09-03",
+    "verdict": "ADDED",
+    "old": "Leukemia patients: tissue removed AFTER preconditioning chemotherapy has a favorable safety profile (zero recurrences in 18 transplants). The timing of tissue harvest relative to chemotherapy matters for cancer safety.",
+    "new": "In the six-patient leukemia series, tissue was banked in remission. The absence of reported relapse in the 2024 review does not establish safety for tissue collected at diagnosis.",
+    "why": "The series does not support attributing outcomes to high-dose conditioning after collection. Remission at harvest limits how far the results can be generalized, as in record 47.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/37666382/",
+      "quote": "induced into remission by nongonadotoxic induction chemotherapy before undergoing ovarian tissue cryopreservation"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 109,
+    "finding": "review:M70",
+    "asset": "TT-D09-01",
+    "verdict": "ADDED",
+    "old": "The leukemia data are reassuring: 18 transplants with 9 live births and zero recurrences, though tissue was removed after preconditioning chemotherapy.",
+    "new": "The 2024 review reported 9 live births and no leukemia relapses across 18 cases. In the six-patient series, tissue was banked in remission before high-dose conditioning.",
+    "why": "The tutorial reverses the sequence documented in the six-patient study (https://pubmed.ncbi.nlm.nih.gov/37666382/). Count 9 births as in record 51 because Table 3 includes repeat births to the same patient.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "There have been 18 reported transplants in leukemic patients with nine resulting in live births, and there have been no cases of recurrence (49)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 110,
+    "finding": "review:M71",
+    "asset": "TT-D09-03",
+    "verdict": "ADDED",
+    "old": "Tissue removed after preconditioning chemo",
+    "new": "2024 review total. In the six-patient series, tissue was banked before conditioning.",
+    "why": "The adjacent numbers refer to all 18 cases. Attribute the harvest sequence to the six patients in the series and keep the comment consistent with record 47.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/37666382/",
+      "quote": "Following cryopreservation of 66% to 100% of an ovarian cortex with a slow freezing method, all women received high-dose multiagent alkylating preconditioning chemotherapy"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 111,
+    "finding": "review:M72",
+    "asset": "TT-D09-03",
+    "verdict": "ADDED",
+    "old": "The leukemia experience is particularly instructive: 18 transplants of ovarian tissue from leukemia patients resulted in 9 live births with zero recurrences. The key is that tissue was removed after preconditioning chemotherapy, which presumably reduced or eliminated malignant cells from the ovarian cortex.",
+    "new": "The 2024 review reported 9 live births and no leukemia relapses across 18 cases. In the six-patient series, tissue was banked in remission before high-dose conditioning.",
+    "why": "Conditioning given after banking could not clear the stored tissue (https://pubmed.ncbi.nlm.nih.gov/37666382/). Count 9 births as in record 51 because Table 3 includes repeat births to the same patient.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "There have been 18 reported transplants in leukemic patients with nine resulting in live births, and there have been no cases of recurrence (49)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 112,
+    "finding": "review:M81",
+    "asset": "TT-D09-01",
+    "verdict": "ADDED",
+    "old": "with peak oocyte yield occurring at the plateau. This means that for women considering post-treatment oocyte retrieval, ",
+    "new": "so for women considering post-treatment oocyte retrieval, ",
+    "why": "ASRM describes a predicted peak requiring validation. The unqualified event would conflict with the prediction in record 45 immediately afterward.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "These data suggest that for patients with residual ovarian reserve, peak oocyte yield would be highest when AMH plateaus after treatment (27). Prospective cohort studies are needed for validation."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 113,
+    "finding": "review:M83",
+    "asset": "D09-042",
+    "verdict": "ADDED",
+    "old": "ESHRE provides explicit reserve-based exclusion criteria for OTC, reasoning that the expected 50-70% follicle loss during reimplantation (from ischemia-reperfusion injury) makes the procedure futile when the starting reserve is already severely depleted. At AMH <0.5 ng/mL, the primordial follicle pool is so diminished that surviving follicles after transplant may be insufficient for ovulation.",
+    "new": "ESHRE advises that OTC should probably not be offered to patients with low ovarian reserve or advanced age because of an unfavorable risk-benefit balance.",
+    "why": "ESHRE gives a weak recommendation based on risk and benefit without asserting futility or a fixed loss fraction. Advanced age applies independently in this 38-year-old, whose AFC is unspecified.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt",
+      "quote": "OTC should probably not be offered to patients with low ovarian\nreserve (AMH < 0.5 ng/ml and AFC < 5) or advanced age consider- 丣\ning the unfavourable risk/beneﬁt. Current evidence suggest that the\nefﬁciency of OTC procedure is questionable above 36 years of age"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 114,
+    "finding": "review:M86",
+    "asset": "TS-D13-03",
+    "verdict": "ADDED",
+    "old": "Ovarian tissue cryopreservation (OTC) remains experimental, requires IRB/ethics board approval, and is not recommended for premenarcheal children. Follicles are found in 26% of 45,X and 67-100% of mosaic biopsy specimens.",
+    "new": "In Turner syndrome, COS and oocyte cryopreservation are discouraged before menarche. OTC requires an approved study or clinical ethics board approval. Follicles were reported in 4-11% of 45,X patients and 67-100% of patients with mosaicism.",
+    "why": "R 6.7 addresses COS and oocytes, while R 6.8 governs OTC. The 26% refers to all 57 girls, and D13 has no overlapping edit or finding on either point.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2024-Turner_Syndrome.txt",
+      "quote": "R 6.7 We recommend that controlled ovarian stimulation\nand oocyte cryopreservation not be offered to preme­\nnarcheal children or individuals not mature enough to\nunderstand and undergo the procedure (⊕○○○).\n• R 6.8 We recommend in all TS, including minors who\ncannot make their own decision, that ovarian tissue cryo­\npreservation only be offered in the context of an institu­\ntional/ethics board approved research study or with\nclinical ethics board approval\n[…]\nin 15/57 girls (26%) follicles were observed.\n[…]\nPatients with a mosaic karyotype have the highest prevalence\nof follicles, respectively 67%-100%.263,579,582 Furthermore, in\nthree of four case reports follicles were found in cases with a\nmosaic karyotype.600,615-617 The odds of finding follicles in pa­\ntients with a structural X chromosome aberration or a 45,X/47,\nXXX karyotype is 23%-44% and with a 45, X karyotype\n4%-11%."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 115,
+    "finding": "review:M87",
+    "asset": "D09-032",
+    "verdict": "ADDED",
+    "old": "Turner patients with 45,X karyotype (no mosaic line) almost never have sufficient follicular development for COS. OTC is the only option, but the tissue may contain very few primordial follicles.",
+    "new": "Postmenarcheal patients with monosomy X, adequate reserve and sufficient maturity may consider oocyte vitrification. OTC requires an approved research study or clinical ethics board approval.",
+    "why": "The categorical claim that only OTC is possible conflicts with the explicit monosomy X guidance in section 6.3.1. The proposed eligibility and oversight conditions agree with R 6.6–6.8 and record 65.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2024-Turner_Syndrome.txt",
+      "quote": "Therefore, oocyte vitrifica­\ntion may also be considered in those with monosomy X and\nsufficient ovarian reserve.\n[…]\nR 6.6 We recommend controlled ovarian stimulation\nand oocyte cryopreservation, in females with a fertility\npotential, as the primary fertility preservation option\nin post-menarche individuals of appropriate psycho­\nlogical maturity, in centers with sufficient expertise in\nmanaging women with TS and the availability of psy­\nchosocial support (⊕⊕⊕○).\n• R 6.7 We recommend that controlled ovarian stimulation\nand oocyte cryopreservation not be offered to preme­\nnarcheal children or individuals not mature enough to\nunderstand and undergo the procedure (⊕○○○).\n• R 6.8 We recommend in all TS, including minors who\ncannot make their own decision, that ovarian tissue cryo­\npreservation only be offered in the context of an institu­\ntional/ethics board approved research study or with\nclinical ethics board approval"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 116,
+    "finding": "review:M89",
+    "asset": "D09-041",
+    "verdict": "ADDED",
+    "old": "AHI moderate dilation: 20-23 mm/m; severe: >25 mm/m",
+    "new": "AHI mild to moderate dilation: 20-23 mm/m; severe: >25 mm/m",
+    "why": "R 4.30 calls this interval mild to moderate. The original mislabels the entire range and conflicts with the adjacent ASI classification in record 95.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2024-Turner_Syndrome.txt",
+      "quote": "R 4.30 We suggest that for individuals with a mild to\nmoderately dilated aorta (age < 15 years: Z 2.5-3.5; age ≥\n15 years: AHI 20-23 mm m−1, ASI 2.0-2.3 cm m−2, or Z\n2.5-3.5), participation"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 117,
+    "finding": "review:M90",
+    "asset": "D09-041",
+    "verdict": "ADDED",
+    "old": "Calculate AHI as 22.4 mm/m and allow pregnancy only with intensified surveillance because this is moderate dilation",
+    "new": "Calculate AHI as 22.4 mm/m and consider pregnancy only with individualized counseling and intensified surveillance",
+    "why": "The calculated 22.4 is below the moderate threshold, but dilation and BAV warrant intensified surveillance. Keep the pregnancy decision explicit and parallel to the three incorrect alternatives.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2024-Turner_Syndrome.txt",
+      "quote": "R 4.30 We suggest that for individuals with a mild to\nmoderately dilated aorta (age < 15 years: Z 2.5-3.5; age ≥\n15 years: AHI 20-23 mm m−1, ASI 2.0-2.3 cm m−2, or Z\n2.5-3.5), participation\n[…]\nincluding moderate aortic dilation (AHI >\n23 mm m−1, ASI > 2.3 cm m−2, or Z > 3.5)\n[…]\nR 4.37 In the presence of aortic dilation (AHI >\n20 mm m−1, ASI >2.0 cm m−2, or Z > 2.5) or at least one\nother risk factor (BAV, aortic coarctation, hypertension,\nrapid aortic diameter increase), we suggest TTE at least\nonce every 12 weeks during pregnancy, or more frequently\non an individualized basis."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 118,
+    "finding": "review:M91",
+    "asset": "D09-041",
+    "verdict": "ADDED",
+    "old": "This falls in the moderate dilation range (AHI 20-23 mm/m). Per the 2024 ESHRE guideline, pregnancy is not absolutely contraindicated but requires enhanced surveillance: TTE every 12 weeks, CMR if rapid dilation suspected, BP target <130/80, low-dose aspirin, and multidisciplinary management with cardiology/MFM. Severe dilation (AHI >25) would contraindicate pregnancy.",
+    "new": "This falls in the mild to moderate dilation range (AHI 20-23 mm/m). Pregnancy may be considered after individualized assessment with cardiology and MFM. With aortic dilation and BAV, obtain TTE at least every 12 weeks during pregnancy and noncontrast CMR if TTE suggests rapid dilation. Target BP <130/80 mm Hg and use low-dose aspirin according to preeclampsia prevention guidelines. With severe dilation (AHI >25 mm/m), advise avoiding pregnancy.",
+    "why": "The severity category must agree with M89–M90. R 4.34–4.38 also condition aspirin use on clinical guidelines and specify the minimum frequency of surveillance.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2024-Turner_Syndrome.txt",
+      "quote": "R 4.33 In the presence of aortic dilation (AHI >\n20 mm m−1, ASI > 2.0 cm m−2, or Z > 2.5) or at least\none other risk factor for dissection (BAV, aortic coarcta­\ntion, hypertension, rapid aortic diameter increase), we\nrecommend informed, individualized peripartum cardio­\nvascular care by a multidisciplinary team that ideally\nshould include a maternal–fetal medicine specialist and\na cardiologist with expertise in managing women with\nTS\n[…]\nR 4.30 We suggest that for individuals with a mild to\nmoderately dilated aorta (age < 15 years: Z 2.5-3.5; age ≥\n15 years: AHI 20-23 mm m−1, ASI 2.0-2.3 cm m−2, or Z\n2.5-3.5), participation\n[…]\nR 4.34 In the presence of severe aortic dilation (AHI >\n25 mm m−1, ASI > 2.5 cm m−2, or Z > 4) and especially\nwhen other risk factors for aortic dissection are present\n(previous aortic surgery, previous aortic dissection, or\nrapid aortic diameter increase (>3 mm year−1), BAV,\nhypertension, or aortic coarctation), we suggest that as­\nsisted reproductive technologies or spontaneous concep­\ntion should be avoided (⊕○○○).\n• R 4.35 We recommend tight blood pressure control to a\ntarget of less than 130/80 mm Hg during the peripartum\nperiod. Antihypertensive therapies and low dose aspirin\nfor the prevention of adverse pregnancy outcomes due\nto preeclampsia and related hypertensive disorders should\nbe administered according to current clinical practice\nguidelines (⊕⊕○○).\n[…]\nR 4.37 In the presence of aortic dilation (AHI >\n20 mm m−1, ASI >2.0 cm m−2, or Z > 2.5) or at least one\nother risk factor (BAV, aortic coarctation, hypertension,\nrapid aortic diameter increase), we suggest TTE at least\nonce every 12 weeks during pregnancy, or more frequently\non an individualized basis. Consideration of an additional\nimaging study in the early third trimester is reasonable and\nis strongly encouraged if there is any concerning change\nnoted on the second trimester TTE (⊕○○○).\n• R 4.38 We recommend that CMR (without contrast me­\ndium) should be performed during pregnancy when TTE\nraises suspicion of rapid aortic dilation."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 119,
+    "finding": "review:M92",
+    "asset": "D09-041",
+    "verdict": "ADDED",
+    "old": "moderate dilation requiring enhanced pregnancy surveillance",
+    "new": "mild to moderate dilation requiring enhanced pregnancy surveillance",
+    "why": "The pearl assigns this patient the wrong severity at 22.4 mm/m. Retain the surveillance recommendation and align the category with M89–M91.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2024-Turner_Syndrome.txt",
+      "quote": "R 4.30 We suggest that for individuals with a mild to\nmoderately dilated aorta (age < 15 years: Z 2.5-3.5; age ≥\n15 years: AHI 20-23 mm m−1, ASI 2.0-2.3 cm m−2, or Z\n2.5-3.5), participation"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 120,
+    "finding": "review:M93",
+    "asset": "D09-035",
+    "verdict": "ADDED",
+    "old": "Semen analysis in male partners should also be delayed 12-24 months post-treatment for the same metabolite clearance reasoning.",
+    "new": "After a man's own gonadotoxic treatment, assess semen at least 12 months and preferably 24 months later to allow for spermatogenic recovery.",
+    "why": "Statement 51 concerns the man’s own treatment. Part II links timing to recovery of sperm production (https://integration.asrm.org/practice-guidance/practice-committee-documents/diagnosis-and-treatment-of-infertility-in-men-aua-asrm-guideline-part2).",
+    "source": {
+      "doc": "",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=5",
+      "quote": "semen analysis should be performed at least 12 months (and preferably 24 months)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 121,
+    "finding": "review:M94",
+    "asset": "TS-D09-05",
+    "verdict": "ADDED",
+    "old": "This is based on animal data showing increased pregnancy failure and fetal malformations with conceptions within 3 months of cyclophosphamide, and on the kinetics of spermatogenesis recovery.",
+    "new": "The recommendation addresses potential mutations in exposed male germ cells.",
+    "why": "The male interval is based on mutagenesis in developing germ cells. The current sentence would repeat the incorrect rationale removed in settled record 82.",
+    "source": {
+      "doc": "",
+      "file": "https://integration.asrm.org/practice-guidance/practice-committee-documents/diagnosis-and-treatment-of-infertility-in-men-aua-asrm-guideline-part2",
+      "quote": "Based on the known mutagenic effects of gonadotoxic therapies it is recommended to use contraception"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 122,
+    "finding": "review:M96",
+    "asset": "KN-112",
+    "verdict": "ADDED",
+    "old": "ASRM-PCD-045",
+    "new": "ASRM-PCD-044",
+    "why": "Both IDs were checked with show.js. PCD-045 catalogs Part I, whereas PCD-044 catalogs Part II, whose statement 47 supports the interval in record 90.",
+    "source": {
+      "doc": "",
+      "file": "https://integration.asrm.org/practice-guidance/practice-committee-documents/diagnosis-and-treatment-of-infertility-in-men-aua-asrm-guideline-part2",
+      "quote": "avoid pregnancy for a period of at least 12 months after completion of treatment."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 123,
+    "finding": "review:M98",
+    "asset": "TS-D09-13",
+    "verdict": "ADDED",
+    "old": "Micro-TESE for persistent post-chemo azoospermia: retrieval rate ~40% (ASRM PCD-001)",
+    "new": "Micro-TESE for persistent post-chemo azoospermia: retrieval rate ~40% (AUA/ASRM Part II)",
+    "why": "The cited fertility preservation opinion describes microscopy without this retrieval rate. The Part II discussion of azoospermia after chemotherapy reports the specific estimate.",
+    "source": {
+      "doc": "",
+      "file": "https://integration.asrm.org/practice-guidance/practice-committee-documents/diagnosis-and-treatment-of-infertility-in-men-aua-asrm-guideline-part2",
+      "quote": "micro-TESE (overall sperm retrieval rate 40%, 95% CI 32% to 49%)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 124,
+    "finding": "review:M99",
+    "asset": "TS-D09-05",
+    "verdict": "ADDED",
+    "old": "(Bernie et al., Fertil Steril 2015)",
+    "new": "(AUA/ASRM Part II)",
+    "why": "Bernie compared retrieval methods in general nonobstructive azoospermia. The chemotherapy-specific 40% estimate is in AUA/ASRM Part II (https://integration.asrm.org/practice-guidance/practice-committee-documents/diagnosis-and-treatment-of-infertility-in-men-aua-asrm-guideline-part2).",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_abstracts/batch_1.txt",
+      "quote": "PATIENTS(S): Men with nonobstructive azoospermia."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 125,
+    "finding": "review:M107",
+    "asset": "SEM-091",
+    "verdict": "ADDED",
+    "old": "and improved rates of menstrual resumption and spontaneous pregnancy",
+    "new": "at 12 months after chemotherapy",
+    "why": "The 2011 trial assessed early menopause at 12 months (https://pubmed.ncbi.nlm.nih.gov/21771987/). The randomized follow-up did not establish a pregnancy benefit.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/26720025/",
+      "quote": "without a statistically significant difference in pregnancy rate."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 126,
+    "finding": "review:M108",
+    "asset": "SEM-015",
+    "verdict": "ADDED",
+    "old": "who had undergone bilateral oophorectomy for recurrent endometrioid cyst before cancer treatment",
+    "new": "whose ovarian cortex was biopsied and banked before chemotherapy for stage IV Hodgkin lymphoma",
+    "why": "Donnez reports cortical biopsies before chemotherapy for Hodgkin lymphoma. The existing history of bilateral oophorectomy for cysts describes a different clinical scenario.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/15488215/",
+      "quote": "biopsy samples of ovarian cortex were taken from a woman with stage IV Hodgkin's lymphoma and cryopreserved before chemotherapy was initiated."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 127,
+    "finding": "review:M109",
+    "asset": "TS-D09-01",
+    "verdict": "ADDED",
+    "old": "Cakmak et al. (Fertil Steril, 2013, PMID 23548938)",
+    "new": "Cakmak et al. (Fertil Steril, 2013, PMID 23987516)",
+    "why": "The 2013 Cakmak random-start study is indexed under 23987516. The original ID identifies an IMSI study in src/seminal_abstracts/batch_1.txt.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/23987516/",
+      "quote": "Effective method for emergency fertility preservation: random-start controlled ovarian stimulation […] PMID: 23987516"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 128,
+    "finding": "review:M110",
+    "asset": "TS-D09-02",
+    "verdict": "ADDED",
+    "old": "Chen (Lancet, 1986, PMID 2878274)",
+    "new": "Chen (Lancet, 1986, PMID 2870356)",
+    "why": "PubMed identifies Chen’s Lancet report as 2870356. The original ID is an acupuncture trial in src/seminal_abstracts/batch_2.txt.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/2870356/",
+      "quote": "Pregnancy after human oocyte cryopreservation […] PMID: 2870356"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 129,
+    "finding": "review:M111",
+    "asset": "TS-D09-02",
+    "verdict": "ADDED",
+    "old": "Kuwayama et al. (Reprod Biomed Online, 2005, PMID 15820043)",
+    "new": "Kuwayama et al. (Reprod Biomed Online, 2005, PMID 16176668)",
+    "why": "Kuwayama’s Cryotop paper is 16176668. The original ID concerns embryonic stem cell differentiation in src/seminal_abstracts/batch_1.txt.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/16176668/",
+      "quote": "Highly efficient vitrification method for cryopreservation of human oocytes […] PMID: 16176668"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 130,
+    "finding": "review:M113",
+    "asset": "TS-D09-03",
+    "verdict": "ADDED",
+    "old": "Donnez and Dolmans (2017, PMID 28778424)",
+    "new": "Donnez and Dolmans (2017, PMID 29069558)",
+    "why": "Donnez and Dolmans’ 2017 review is 29069558. The local XML for 28778424 concerns ocular drug delivery.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/29069558/",
+      "quote": "Fertility Preservation in Women […] PMID: 29069558"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 131,
+    "finding": "review:M114",
+    "asset": "TS-D09-03",
+    "verdict": "ADDED",
+    "old": "Meirow et al. (Fertil Steril, 2007, PMID 17681308)",
+    "new": "Meirow et al. (Fertil Steril, 2007, PMID 17097653)",
+    "why": "The 2007 Meirow transplant report is 17097653. The original ID concerns oocyte permeability during vitrification (https://pubmed.ncbi.nlm.nih.gov/17681308/).",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/17097653/",
+      "quote": "Monitoring the ovaries after autotransplantation of cryopreserved ovarian tissue: endocrine studies, in vitro fertilization cycles, and live birth […] PMID: 17097653"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 132,
+    "finding": "review:M116",
+    "asset": "TS-D09-05",
+    "verdict": "ADDED",
+    "old": "Meistrich (JNCI, 2013, PMID 23486552)",
+    "new": "Meistrich (Fertil Steril, 2013, PMID 24012199)",
+    "why": "Meistrich’s 2013 review appeared in Fertility and Sterility. The local PDF for 23486552 concerns nanowire electrodes, and section 1 also carries the old journal name.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/24012199/",
+      "quote": "Effects of chemotherapy and radiotherapy on spermatogenesis in humans […] PMID: 24012199"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 133,
+    "finding": "review:M117",
+    "asset": "TS-D09-07",
+    "verdict": "ADDED",
+    "old": "Oktay et al. (JCO, 2005, PMID 16172455)",
+    "new": "Oktay et al. (JCO, 2005, PMID 15824416)",
+    "why": "The JCO study of letrozole and tamoxifen is 15824416. The original ID identifies a bereaved-parent study in src/seminal_abstracts/batch_1.txt.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/15824416/",
+      "quote": "Fertility preservation in breast cancer patients: a prospective controlled comparison of ovarian stimulation with tamoxifen and letrozole for embryo cryopreservation […] PMID: 15824416"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 134,
+    "finding": "review:M118",
+    "asset": "TS-D09-04",
+    "verdict": "ADDED",
+    "old": "Cobo et al. (Fertil Steril, 2010, PMID 19342012): Large series demonstrating 92.5% oocyte survival and 76.3% fertilization rates with vitrification.",
+    "new": "Cobo et al. (Fertil Steril, 2008, PMID 17889865) reported 96.7% survival and 76.3% fertilization for vitrified donor oocytes.",
+    "why": "PMID 19342012 is a hand-movement paper, and D11 record 53 already assigns the adjacent entry to the 2010 trial. The 2008 donor study supplies the quoted fertilization rate and the correct survival rate.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/17889865/",
+      "quote": "Survival rate observed was 96.7%. There was no difference in fertilization rates (76.3% and 82.2%)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 135,
+    "finding": "review:M121",
+    "asset": "TS-D09-07",
+    "verdict": "ADDED",
+    "old": "GnRH agonist should NOT replace oocyte/embryo cryopreservation; it is an adjunct only.",
+    "new": "GnRH agonists should not replace cryopreservation but may be offered after it or if it is not possible.",
+    "why": "This unrestricted teaching rule would exclude offering ovarian protection when banking cannot be performed. ESHRE explicitly includes that situation.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2020-Female_Fertility_Preservation.txt",
+      "quote": "GnRH agonists should not be considered an equivalent or alternative option for FP but can be offered after cryopreservation\ntechniques or when they are not possible."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 136,
+    "finding": "review:M122",
+    "asset": "D09-001",
+    "verdict": "ADDED",
+    "old": "7-14 days after retrieval trigger",
+    "new": "7-14 days after retrieval",
+    "why": "ASRM measures this interval from retrieval. Starting it at the earlier trigger shortens the delay.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Administration of depot GnRH agonists soon after trigger for oocyte retrieval has been associated with OHSS, and therefore, should be delayed for at least 7–14 days after retrieval, but chemotherapy should not be postponed (66)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 137,
+    "finding": "review:M129",
+    "asset": "D09-042",
+    "verdict": "ADDED",
+    "old": "Mean graft function duration: 2.5 years",
+    "new": "Median graft function duration: 2.5 years",
+    "why": "Khattak reports the median duration of function across grafts. The key number labels it a mean and would conflict with record 39.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/35199164/",
+      "quote": "The median duration of graft function was 2.5 years"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 138,
+    "finding": "review:M130",
+    "asset": "D09-003",
+    "verdict": "ADDED",
+    "old": "a 37% pregnancy rate and 28% LBR from 189+ live births worldwide",
+    "new": "pooled pregnancy and live birth rates of 37% and 28% after frozen ovarian tissue transplantation",
+    "why": "The 189 births describe worldwide experience. The pooled rates came from transplant cohorts (https://pubmed.ncbi.nlm.nih.gov/35199164/), and the revised denominator fits the pregnancy fraction in record 6.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "According to a 2022 systematic review, there have been at least 189 live births after autologous allogeneic ovarian tissue transplantation (42). Transplantation of previously cryopreserved ovarian tissue resulted in a 37% pregnancy rate and a 28% live birth rate. According to this study, 69% of pregnancies were conceived without assistance."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  }
+]

@@ -1,12 +1,12 @@
 # Stim Room for the Boards
 
-**Version:** v0.99.5 (beta) | **Author:** Aleks S & the Agentic Swarm | **Inspired by a request from Liz R.**
+**Version:** v0.99.6 (beta) | **Author:** Aleks S & the Agentic Swarm | **Inspired by a request from Liz R.**
 
 > "remember to bring your towel when hitchhiking through the universe of REI boards"
 
 A comprehensive, interactive study application for **Reproductive Endocrinology and Infertility (REI) fellowship board preparation** (ABOG subspecialty oral/certifying exam). Independently authored study notes and teaching syntheses informed by published ASRM guidelines and landmark literature.
 
-**Single-file HTML application** — open `StimREIboards_v0_99_5.html` in any browser. No server, no dependencies, no installation.
+**Single-file HTML application** — open `StimREIboards_v0_99_6.html` in any browser. No server, no dependencies, no installation.
 
 ## What's Inside
 
