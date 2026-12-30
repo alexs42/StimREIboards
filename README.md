@@ -1,12 +1,12 @@
 # Stim Room for the Boards
 
-**Version:** v0.99.9 (beta) | **Author:** Aleks S & the Agentic Swarm | **Inspired by a request from Liz R.**
+**Version:** v0.99.10 (beta) | **Author:** Aleks S & the Agentic Swarm | **Inspired by a request from Liz R.**
 
 > "remember to bring your towel when hitchhiking through the universe of REI boards"
 
 A comprehensive, interactive study application for **Reproductive Endocrinology and Infertility (REI) fellowship board preparation** (ABOG subspecialty oral/certifying exam). Independently authored study notes and teaching syntheses informed by published ASRM guidelines and landmark literature.
 
-**Single-file HTML application** — open `StimREIboards_v0_99_9.html` in any browser. No server, no dependencies, no installation.
+**Single-file HTML application** — open `StimREIboards_v0_99_10.html` in any browser. No server, no dependencies, no installation.
 
 ## What's Inside
 
@@ -103,11 +103,13 @@ Study notes are informed by published ASRM practice committee documents, ethics 
 
 **Checked against outside sources on 2026-12-20:** every seminal-paper PubMed ID against PubMed, and the DOI, year and link of every guideline entry against Crossref, PubMed and asrm.org. The records used are in `VERIFICATION/p19_seminal_pubmed.json` and `VERIFICATION/p19_guideline_metadata.json`.
 
-**Corrections reviewed item by item (from v0.99.1):** the findings that the December 2026 audit rated critical are being worked through one domain at a time. Each is checked against the text of the source document, corrected with the smallest change that makes it right, and challenged by two independent reviewers before it is applied. The applied corrections, with the source passage and both reviewers' verdicts for each, are in `VERIFICATION/p20_edits/`; its README lists what has been done so far.
+**Corrections reviewed item by item (v0.99.1 to v0.99.10):** all 241 findings that the December 2026 audit rated critical have been worked through, one domain at a time. Each was checked against the text of the source document, corrected with the smallest change that makes it right, and challenged by two independent reviewers (Codex and agy) over two rounds before it was applied: 1,645 corrections in 17 packets. The corrections, with the source passage and both reviewers' verdicts for each, are in `VERIFICATION/p20_edits/`; its README describes the method, lists every packet, and says what was proposed and not applied. `node _replay_content_edits.js` confirms that the data files are exactly the v0.99 data plus those packets.
 
 **Not done:** the clinical content has been reviewed against source text in targeted passes, not line by line. Open items:
 
 - Nine source documents have a newer ASRM edition, flagged in the app. Recurrent pregnancy loss was brought into line with the 2026 opinion in v0.99.4 wherever a flagged finding touched the difference; the other superseded documents have been corrected only where a finding raised the point.
+- The audit's findings below "critical" (about 1,300) have not been worked through, and about 600 further corrections proposed during review were not applied (see `VERIFICATION/p20_edits/README.md`).
+- Corrections changed text only: a card corrected to a newer document may still carry the citation chip of the older one.
 - 104 cards have no board trap after generic filler text was removed.
 - In several domains the keyed quiz option is still the longest of the four more often than chance.
 - Key findings of seminal papers, other than the 26 that were rewritten, have not been checked figure by figure against the papers.
@@ -187,6 +189,7 @@ _citations.json                 <- 142 guideline citations (ASRM + ESHRE)
 _seminal_citations.json         <- 210 seminal papers
 _repair_p19_*.js                <- v0.98-v0.99 repairs (dry run by default; --write applies)
 _apply_content_edits.js         <- applies the reviewed correction packets in VERIFICATION/p20_edits/ (dry run by default)
+_replay_content_edits.js        <- checks that the data files equal the v0.99 data plus all correction packets
 
 ASRM_INTELLIGENCE_DB.md         <- Board study reference (15 domains, 2816 lines)
 ASRM_MANIFEST.json / .tsv       <- Master catalog of 148 ASRM documents

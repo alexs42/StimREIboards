@@ -13,6 +13,8 @@
  *     "new":   "replacement",      "" deletes; a list item left empty is removed from its list
  *     "all":   true,               optional: replace every occurrence in the asset
  *     "apply": false }             optional: keep the record but do not apply it
+ *     "supersededBy": "D12.json"    optional: a later packet rewrote the same passage; on a re-run this record is then
+ *                                  counted as done when neither its old nor its new text is found
  *   { "asset": "TT-D12-01", "op": "set", "path": "steps[3].branches[1].optimal", "from": true, "to": false }
  *                                  for a value that is not text (a number or a true/false flag)
  * Other keys (finding, why, source, review) are carried for the record and ignored here.
@@ -104,17 +106,22 @@ for (const pf of packets) {
     const ent = byId.get(e.asset);
     if (!ent) { errors++; log.push(`ERROR   ${tag}: no asset with this id`); return; }
     const ss = slots(ent.it, '', []).filter(s => s.key !== 'id');
-    const hits = ss.filter(s => s.parent[s.key].includes(e.old));
-    const total = hits.reduce((n, s) => n + count(s.parent[s.key], e.old), 0);
+    // An occurrence of the old text that sits inside an occurrence of the new text is the edit already in place
+    // (a replacement that keeps the old words, such as "X" -> "X for Y"), so it is masked out before counting.
+    const MASK = '\u0000'.repeat(e.new.length);
+    const live = v => (e.new && e.new.includes(e.old)) ? v.split(e.new).join(MASK) : v;
+    const hits = ss.filter(s => live(s.parent[s.key]).includes(e.old));
+    const total = hits.reduce((n, s) => n + count(live(s.parent[s.key]), e.old), 0);
     if (total === 0) {
       const done = e.new && ss.some(s => s.parent[s.key].includes(e.new));
       if (done || (!e.new && e.gone !== false)) { already++; log.push(`already ${tag}`); }
+      else if (e.supersededBy) { already++; log.push(`already ${tag}  (superseded by ${e.supersededBy})`); }
       else { errors++; log.push(`ERROR   ${tag}: old text not found: "${e.old.slice(0, 70)}…"`); }
       return;
     }
     if (total > 1 && !e.all) { errors++; log.push(`ERROR   ${tag}: old text occurs ${total} times (${hits.map(h => h.path).join(', ')}); lengthen it or set "all"`); return; }
     for (const s of hits) {
-      const next = s.parent[s.key].split(e.old).join(e.new);
+      const next = live(s.parent[s.key]).split(e.old).join(e.new).split(MASK).join(e.new);
       if (next.trim() === '' && Array.isArray(s.parent)) s.parent[s.key] = null; // marked for removal below
       else s.parent[s.key] = next;
     }

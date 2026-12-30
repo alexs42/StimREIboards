@@ -1,0 +1,2426 @@
+[
+  {
+    "n": 1,
+    "finding": "review:D01/M11",
+    "asset": "SEM-003",
+    "verdict": "ADDED",
+    "old": "is mandatory before ICSI",
+    "new": "was strongly advised in the 2013 EAA/EMQN guidance",
+    "why": "The cited EAA/EMQN guidance strongly advised testing at this concentration. Calling it mandatory before ICSI overstates that recommendation and presents a historical cutoff as current.",
+    "source": {
+      "doc": "",
+      "file": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4065365/",
+      "quote": "it is strongly advised in patients affected by azoospermia and severe oligozoospermia"
+    },
+    "review": {
+      "decision": "not applied",
+      "note": "By the time of the second pass this passage had already been corrected, or an earlier record of this pass covers it."
+    },
+    "apply": false
+  },
+  {
+    "n": 2,
+    "finding": "review:D01/M13",
+    "asset": "SEM-077",
+    "verdict": "ADDED",
+    "old": "Y-microdeletion testing is essential before ICSI in men with severe oligozoospermia (<5 million/mL)",
+    "new": "Y-microdeletion testing is recommended in primary infertility with azoospermia or ≤1 million/mL plus elevated FSH, testicular atrophy or diagnosed impaired sperm production",
+    "why": "Codex’s wording replaces the blanket pre-ICSI requirement below 5 million/mL with the indication in AUA/ASRM 2024 statement 13. The statement requires qualifying findings even at the lower cutoff.",
+    "source": {
+      "doc": "",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Amendment%20Summary%202024.pdf#page=3",
+      "quote": "sperm concentration ≤1 million sperm/mL when accompanied by elevated follicle-stimulating hormone, testicular atrophy, or a diagnosis of impaired sperm production."
+    },
+    "review": {
+      "decision": "not applied",
+      "note": "By the time of the second pass this passage had already been corrected, or an earlier record of this pass covers it."
+    },
+    "apply": false
+  },
+  {
+    "n": 3,
+    "finding": "review:D01/M22",
+    "asset": "TS-D01-10",
+    "verdict": "ADDED",
+    "old": "Per-Cycle LBR",
+    "new": "LBR per cycle unless otherwise specified",
+    "why": "The heading mislabels FASTT pregnancies and multicycle live births. Keeping a default identifies the otherwise unlabeled 6.2% in the natural-cycle row.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_abstracts/batch_1.txt",
+      "quote": "Per cycle pregnancy rates for \nCC/IUI, FSH/IUI, and IVF were 7.6%, 9.8%, and 30.7%, respectively."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 4,
+    "finding": "review:D01/M23",
+    "asset": "TS-D01-10",
+    "verdict": "ADDED",
+    "old": "7.6-9% per cycle; 31% cumulative",
+    "new": "7.6% pregnancy/cycle (FASTT), 8.9% LBR/cycle (cohort), 31% LBR over 3 cycles (predominantly CC)",
+    "why": "Codex’s wording separates FASTT pregnancies from cohort live births and correctly identifies the three-cycle outcome. Seven women in the oral stimulation arm received letrozole.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_abstracts/batch_1.txt",
+      "quote": "Per cycle pregnancy rates for \nCC/IUI, FSH/IUI, and IVF were 7.6%, 9.8%, and 30.7%, respectively."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 5,
+    "finding": "review:D01/M68",
+    "asset": "D01-055",
+    "verdict": "ADDED",
+    "old": "Homer et al. 2000",
+    "new": "Grimbizis et al. 2001",
+    "why": "Table XIII of Grimbizis et al. reports the 83.2% live birth rate. Only the attribution in back.keyNumbers[1] is wrong.",
+    "source": {
+      "doc": "",
+      "file": "https://www.academia.edu/169745307/Clinical_implications_of_uterine_malformations_and_hysteroscopic_treatment_results",
+      "quote": "268 (83.2%) out of 322 pregnancies resulted in a live birth (Table XIII)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 6,
+    "finding": "review:D01/M80",
+    "asset": "D07-002",
+    "verdict": "ADDED",
+    "old": "levothyroxine for SCH does NOT improve outcomes.",
+    "new": "the guideline does not address SCH management in RPL. After a euploid or untested loss in RPL, ASRM 2026 recommends levothyroxine if TSH exceeds 4 mIU/L or the laboratory upper limit.",
+    "why": "The categorical no-benefit claim contradicts the explanation and the RPL evidence for SCH. The 2024 guideline excludes SCH management in RPL.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Women with RPL who have had euploid miscarriage or no testing of miscarriage tissue should be screened for hypothyroidism with measurement of TSH and treated if TSH >4 mIU/L or the upper limit of normal in the laboratory."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 7,
+    "finding": "review:D01/M82",
+    "asset": "D07-017",
+    "verdict": "ADDED",
+    "old": "Use 4.12 mIU/L as the upper TSH limit in RPL; levothyroxine for TSH 2.5-4.0 mIU/L has no proven benefit.",
+    "new": "Use >4 mIU/L or the lab upper limit after euploid or untested loss. The 2024 SCH guideline excludes RPL care.",
+    "why": "The key conflicts with the corrected answer by using the 2024 default as an RPL cutoff. This keeps one parallel “Use” choice and rules out both fixed lower limits and omission of screening.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Women with RPL who have had euploid miscarriage or no testing of miscarriage tissue should be screened for hypothyroidism with measurement of TSH and treated if TSH >4 mIU/L or the upper limit of normal in the laboratory."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 8,
+    "finding": "review:D01/M86",
+    "asset": "TT-D07-01",
+    "verdict": "ADDED",
+    "old": "The levothyroxine is NOT indicated. Per the 2024 ASRM guideline (PCD-014), TSH 3.8 mIU/L is below the upper limit of 4.12 mIU/L and TSH between 2.5 and 4.0 is NOT associated with increased miscarriage. Levothyroxine for SCH has NOT been shown to reduce pregnancy loss.",
+    "new": "A TSH of 3.8 mIU/L within the laboratory range does not warrant levothyroxine. In RPL after a euploid or untested miscarriage, treat if TSH exceeds 4 mIU/L or the laboratory upper limit.",
+    "why": "The feedback contradicts the teaching step and branch B. ASRM reports reduced miscarriage with levothyroxine in RPL with SCH, while this patient’s in-range TSH does not justify treatment.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Women with RPL who have had euploid miscarriage or no testing of miscarriage tissue should be screened for hypothyroidism with measurement of TSH and treated if TSH >4 mIU/L or the upper limit of normal in the laboratory."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 9,
+    "finding": "review:D01/M88",
+    "asset": "D13-033",
+    "verdict": "ADDED",
+    "old": "Targeted screening for TAI 'may be considered' only in women with recurrent pregnancy loss (Grade C -- weak recommendation).",
+    "new": "The 2024 SCH guideline allowed targeted screening in RPL (Grade C, weak). The 2026 ASRM RPL opinion does not recommend thyroid antibody screening.",
+    "why": "Codex’s wording distinguishes the 2024 allowance from current RPL guidance. The board trap still presents targeted antibody screening as a current option in the very population for which ASRM now advises against it.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Given the high-quality data demonstrating no benefit of treating euthyroid women with thyroid autoimmunity, we do not recommend screening for thyroid antibodies."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 10,
+    "finding": "review:D01/M89",
+    "asset": "SEM-050",
+    "verdict": "ADDED",
+    "old": "However, the 2024 ASRM RPL guideline (PCD-014) now recommends treating overt hypothyroidism only, with TSH upper limit of 4.12 mIU/L rather than the historical 2.5 mIU/L cutoff. Board pearl: the 2.5 mIU/L threshold is outdated -- know the updated 4.12 mIU/L upper limit and that levothyroxine for SCH in pregnancy remains debated.",
+    "new": "The 2024 ASRM SCH guideline excludes RPL management. The 2026 RPL opinion recommends treatment after a euploid or untested loss if TSH is >4 mIU/L or above the laboratory upper limit.",
+    "why": "Codex’s wording corrects the misidentification of PCD-014 and replaces the wrong RPL threshold in both the sentence and the adjoining pearl.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Women with RPL who have had euploid miscarriage or no testing of miscarriage tissue should be screened for hypothyroidism with measurement of TSH and treated if TSH >4 mIU/L or the upper limit of normal in the laboratory."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 11,
+    "finding": "review:D01/M90",
+    "asset": "SEM-050",
+    "verdict": "ADDED",
+    "old": "Systematic review and meta-analysis demonstrating that levothyroxine treatment for subclinical hypothyroidism (SCH) in pregnancy reduced miscarriage risk (RR 0.62, 95% CI 0.48-0.82) but did not improve preterm birth or other obstetric outcomes.",
+    "new": "In a US retrospective cohort of pregnant women with SCH, thyroid hormone treatment was associated with lower odds of pregnancy loss (adjusted OR 0.62, 95% CI 0.48–0.82) and higher odds of preterm delivery.",
+    "why": "Codex’s wording identifies the cohort design, the adjusted odds ratio for pregnancy loss and the direction of the preterm delivery association.",
+    "source": {
+      "doc": "",
+      "file": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5266622/",
+      "quote": "lower adjusted odds of pregnancy loss (odds ratio 0.62, 95% confidence interval 0.48 to 0.82) but higher odds of preterm delivery"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 12,
+    "finding": "review:D01/M91",
+    "asset": "TS-D01-12",
+    "verdict": "ADDED",
+    "old": "After excluding the Abdel Rahman study: no improvement in pregnancy loss, clinical pregnancy (RR 1.46, 95% CI 0.86-2.48), or live birth (RR 2.05, 95% CI 0.96-4.36).",
+    "new": "In the full analysis, neither clinical pregnancy (RR 1.46, 95% CI 0.86–2.48) nor live birth (RR 2.05, 95% CI 0.96–4.36) improved significantly. Excluding Abdel Rahman also removed the apparent reduction in pregnancy loss.",
+    "why": "Codex’s wording assigns both risk ratios to the full analysis of four trials. The apparent reduction in miscarriage lost significance when the Abdel Rahman trial was excluded.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2024-Subclinical_hypothyroidism_in_the_infertile_female_population.txt",
+      "quote": "A high-quality systematic review and meta-analysis of\nfour RCTs included 787 women with SCH or TAI undergoing\nIVF treatment (74). Levothyroxine treatment was not associated with clinical pregnancy rate (RR 1.46; 95% CI 0.86–2.48)\nor LBR (RR 2.05; 95% CI 0.96–4.36). In contrast, miscarriage\nwas signiﬁcantly lower in the levothyroxine group compared\nwith the control group (RR 0.51; 95% CI 0.32–0.82). This association was driven by the results of one study that has subsequently been retracted (71). After excluding that study, this\nmeta-analysis found no improvement in pregnancy loss with\ntreatment."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 13,
+    "finding": "review:D01/M92",
+    "asset": "TT-D01-04",
+    "verdict": "ADDED",
+    "old": "The Rao meta-analysis of 4 RCTs (n=787), after excluding the problematic Abdel Rahman study, showed no improvement in pregnancy loss, clinical pregnancy rate (RR 1.46; 95% CI 0.86-2.48), or live birth rate (RR 2.05; 95% CI 0.96-4.36).",
+    "new": "In the Rao meta-analysis of 4 RCTs (n=787), neither clinical pregnancy (RR 1.46, 95% CI 0.86–2.48) nor live birth (RR 2.05, 95% CI 0.96–4.36) improved significantly. Excluding Abdel Rahman also removed the apparent reduction in pregnancy loss.",
+    "why": "Codex’s wording assigns both risk ratios to the full analysis of four trials. The apparent reduction in miscarriage lost significance when the Abdel Rahman trial was excluded.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2024-Subclinical_hypothyroidism_in_the_infertile_female_population.txt",
+      "quote": "A high-quality systematic review and meta-analysis of\nfour RCTs included 787 women with SCH or TAI undergoing\nIVF treatment (74). Levothyroxine treatment was not associated with clinical pregnancy rate (RR 1.46; 95% CI 0.86–2.48)\nor LBR (RR 2.05; 95% CI 0.96–4.36). In contrast, miscarriage\nwas signiﬁcantly lower in the levothyroxine group compared\nwith the control group (RR 0.51; 95% CI 0.32–0.82). This association was driven by the results of one study that has subsequently been retracted (71). After excluding that study, this\nmeta-analysis found no improvement in pregnancy loss with\ntreatment."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 14,
+    "finding": "review:D01/M112",
+    "asset": "TS-D06-08",
+    "verdict": "ADDED",
+    "old": "<1.5 mL) with acidic pH suggests either retrograde ejaculation or ejaculatory duct obstruction.\n\nThe diagnostic algorithm for low-volume or absent ejaculate proceeds as follows. First, confirm adequate collection technique and abstinence interval. Second, obtain a post-ejaculatory urinalysis: presence of sperm confirms retrograde ejaculation. Third, if no sperm in post-ejaculatory urine, the differential includes emission failure, ejaculatory duct obstruction, and hypogonadism. Fourth, check semen fructose: absence suggests seminal vesicle obstruction or agenesis. Fifth, if emission failure is suspected (post-RPLND, SCI, neurological disease), proceed to PVS or EEJ. Sixth, TRUS is indicated when EDO is suspected (acidic, azoospermic, <1.5 mL",
+    "new": "<1.4 mL) with acidic pH suggests either retrograde ejaculation or ejaculatory duct obstruction.\n\nThe diagnostic algorithm for low-volume or absent ejaculate proceeds as follows. First, confirm adequate collection technique and abstinence interval. Second, obtain a post-ejaculatory urinalysis: presence of sperm confirms retrograde ejaculation. Third, if no sperm in post-ejaculatory urine, the differential includes emission failure, ejaculatory duct obstruction, and hypogonadism. Fourth, check semen fructose: absence suggests seminal vesicle obstruction or agenesis. Fifth, if emission failure is suspected (post-RPLND, SCI, neurological disease), proceed to PVS or EEJ. Sixth, TRUS is indicated when EDO is suspected (acidic, azoospermic, <1.4 mL",
+    "why": "AUA/ASRM 2024 statement 23 uses <1.4 mL for suspected obstruction. Both values are in the same field, so the span preserves all intervening text and changes only the two digits.",
+    "source": {
+      "doc": "",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=28",
+      "quote": "acidic, azoospermic semen with volume <1.4 mL, with normal serum T, palpable vas deferens"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 15,
+    "finding": "review:D02/M21",
+    "asset": "TS-D12-09",
+    "verdict": "ADDED",
+    "old": "Methotrexate is ABSOLUTELY CONTRAINDICATED in heterotopic pregnancy (would terminate the desired IUP)",
+    "new": "Methotrexate is ABSOLUTELY CONTRAINDICATED when preserving a viable IUP because of the risks of pregnancy loss and embryopathy",
+    "why": "I take codex’s text because RCOG limits the contraindication to preservation of a viable IUP and the case series documents both miscarriage and survival with embryopathy. D02 #87–88 correct the same error, and D12.final.json #116 corrected only the management section, leaving knowCold[2] unchanged.",
+    "source": {
+      "doc": "",
+      "file": "https://obgyn.onlinelibrary.wiley.com/doi/full/10.1111/1471-0528.14189; https://www.ajog.org/article/S0002937811009033/pdf#page=1",
+      "quote": "Methotrexate should only be considered if the intrauterine pregnancy is nonviable or if the woman does not wish to continue with the pregnancy. […] Two pregnancies resulted in severely malformed newborns with methotrexate embryopathy; 3 women miscarried shortly after exposure"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 16,
+    "finding": "review:D02/M48",
+    "asset": "D02-012",
+    "verdict": "ADDED",
+    "old": "Multiple pregnancy: 0%",
+    "new": "In a good-prognosis cohort aged <38, multiple pregnancy rates were 0%",
+    "why": "The unqualified 0% implies zero risk after euploid eSET for the 39-year-old in the question, despite residual monozygotic twinning. Both rates came from a cohort under 38, so identifying that cohort corrects the claim without adding a second estimate.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt; src/asrm_flow/CommOp-2022-Multiple_gestation_associated_with_infertility_therapy_a.txt",
+      "quote": "In a retrospective analysis of 382 embryo transfers, similar live-birth rates were\nobserved in good-prognosis patients (<38 years old, at least\n2 frozen blastocysts) with eSET of a euploid embryo compared\nwith the transfer of 2 euploid embryos (56% vs. 57%). However, multiple pregnancy rates were signiﬁcantly higher\nwith DET (0% vs. 65%). […] Performing SET without additional embryo or endometrial testing is sufﬁcient to reduce\nthe multiple gestation rate down to the background 1–2%\nrisk of monozygotic twins in ART (74, 77, 78)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 17,
+    "finding": "review:D03/M7",
+    "asset": "D03-024",
+    "verdict": "ADDED",
+    "old": "The recommendation against thiazolidinediones and GLP-1 agonists reflects the Amsterdam consensus (2012) position based on limited safety data in reproductive-age women and teratogenicity concerns. Thiazolidinediones (pioglitazone, rosiglitazone) are FDA Category C and",
+    "new": "The Amsterdam consensus (2012) advised avoiding thiazolidinediones and expressed concern about GLP-1 analogues in women of reproductive age. Thiazolidinediones (pioglitazone, rosiglitazone) are",
+    "why": "Amsterdam advised avoiding thiazolidinediones but expressed only concern about GLP-1 analogues. The FDA removed Category C from prescription labeling, so the adverse effects can stand without that designation.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Consensus_on_womens_health_aspects_of_polycystic.txt; https://www.fda.gov/drugs/labeling-information-drug-products/pregnancy-and-lactation-labeling-resources; https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/021842s025lbl.pdf#page=9; https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/021071s052lbl.pdf#page=8",
+      "quote": "there is concern about the use of thiazolidinediones and glucagonlike peptide-1 analogues in women of\nreproductive age (47). […] Avoid\nuse of other insulin sensitizing agents such as thiazolidinediones (GPP). […] The PLLR removes pregnancy letter categories – A, B, C, D and X. […] thiazolidinediones, including pioglitazone, can cause fluid retention, which can exacerbate or lead to congestive heart failure […] thiazolidinediones, including rosiglitazone, can cause fluid retention, which can exacerbate\nor lead to congestive heart failure"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 18,
+    "finding": "review:D03/M11",
+    "asset": "D03-032",
+    "verdict": "ADDED",
+    "old": "letrozole is first-line (LBR 27.5% vs. 7.2%)",
+    "new": "letrozole is first-line",
+    "why": "The board trap pairs the letrozole arm of PPCOS II with the metformin arm of PPCOS I as though the drugs were randomized against each other. The codex edit removes only that comparison and retains the first-line recommendation.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_abstracts/batch_1.txt; src/seminal_xml/SEM-025_25006718.xml; src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "The live-birth rate was 22.5% (47 of 209 subjects) in the clomiphene \ngroup, 7.2% (15 of 208) in the metformin group […] Women who received letrozole had more cumulative live births than those who received clomiphene (103 of 374 [27.5%] vs. 72 of 376 [19.1%], P = 0.007; rate ratio for live birth, 1.44; 95% confidence interval, 1.10 to 1.87) […] Letrozole should be the ﬁrst-line pharmacological treatment for ovulation\ninduction in infertile anovulatory women with PCOS, with no other\ninfertility factors."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 19,
+    "finding": "review:D03/M23",
+    "asset": "SEM-025",
+    "verdict": "ADDED",
+    "old": ", higher ovulation rates (61.7% vs 48.3%), and lower multiple pregnancy rates",
+    "new": " and higher ovulation rates (61.7% vs 48.3%). Twin pregnancy rates did not differ significantly",
+    "why": "The summary lists fewer multiple pregnancies among the outcomes demonstrating superiority. The codex wording separates the nonsignificant twin result from the two demonstrated benefits.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_xml/SEM-025_25006718.xml",
+      "quote": "The cumulative ovulation rate was higher with letrozole than with clomiphene (834 of 1352 treatment cycles [61.7%] vs. 688 of 1425 treatment cycles [48.3%], P&lt;0.001). There were no significant between-group differences in pregnancy loss (49 of 154 pregnancies in the letrozole group [31.8%] and 30 of 103 pregnancies in the clomiphene group [29.1%]) or twin pregnancy (3.4% and 7.4%, respectively)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 20,
+    "finding": "review:D03/M24",
+    "asset": "TS-D03-01",
+    "verdict": "ADDED",
+    "old": "At any age,",
+    "new": "From one year after menarche,",
+    "why": "“At any age” includes the first year after menarche, which §1.1.1 excludes from this PCOS criterion. Only the time qualifier needs to change.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-an.txt",
+      "quote": "Normal in the first year post menarche as part of the pubertal transition.\n1 to < 3 years post menarche: < 21 or > 45 days.\n3 years post menarche to perimenopause: < 21 or > 35 days or < 8 cycles per year.\n1 year post menarche > 90 days for any one cycle."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 21,
+    "finding": "review:D03/M28",
+    "asset": "TS-D03-07",
+    "verdict": "ADDED",
+    "old": "2. Second-line: Clomiphene citrate (CC); metformin (alone or combined with CC)\n3. Third-line: Gonadotropins (low-dose step-up protocol)\n4. Fourth-line: IVF (if anovulation persists or other infertility factors)",
+    "new": "2. Second-line options include gonadotropins (low-dose step-up protocol).\n3. IVF is third-line unless other infertility factors warrant it earlier.\n\nOral alternatives to letrozole include clomiphene citrate (CC), metformin or both.",
+    "why": "Figure 2 and §5.5.5 allow gonadotropins after failed oral induction and place IVF third unless another factor warrants earlier use. Listing the oral alternatives separately avoids inserting a mandatory treatment step between letrozole and gonadotropins.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt; src/asrm_2026/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-an.txt",
+      "quote": "Clomiphene citrate + metformin\n(preferred to clomiphene alone), clomiphene,\nmetformin (low cost/low efficacy/no monitoring) […] Gonadotrophins could be second-line pharmacological therapy for women\nwith PCOS who are anovulatory and infertile, with no other infertility\nfactors and who have failed ﬁrst line oral ovulation induction. […] A low dose step-up gonadotrophin protocol should be used to optimize the chance of monofollicular development. […] In vitro fertilization (IVF) - Third line unless other infertility factors (e.g. male, tubal)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 22,
+    "finding": "review:D03/M32",
+    "asset": "TS-D03-09",
+    "verdict": "ADDED",
+    "old": "In vitro fertilization occupies the fourth tier of the PCOS ovulation induction treatment hierarchy, reserved for patients with persistent anovulation despite optimized oral agents and gonadotropin therapy, or when other infertility factors coexist.",
+    "new": "In vitro fertilization is third-line for anovulatory infertility in PCOS unless other infertility factors warrant it earlier.",
+    "why": "The codex wording corrects the fourth-tier assignment and the requirement for persistent anovulation despite both oral drugs and gonadotropins. Figure 2e allows earlier IVF for other infertility factors.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "In vitro fertilization (IVF) - Third line unless other infertility factors (e.g. male, tubal). […] In the absence of an absolute indication for in vitro fertilization (IVF)/\nintracytoplasmic sperm injection (ICSI), IVF could be offered in women\nwith PCOS and anovulatory infertility, if ﬁrst- or second-line ovulation\ninduction therapies have failed."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 23,
+    "finding": "review:D03/M36",
+    "asset": "TT-D03-01",
+    "verdict": "ADDED",
+    "old": "At any stage, a single cycle over 90 days is irregular.",
+    "new": "From one year after menarche, a single cycle over 90 days is irregular.",
+    "why": "The agy wording changes only the timing of the single-cycle criterion. Section 1.1.1 starts it one year after menarche, consistent with the preceding description of year one.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-an.txt",
+      "quote": "Normal in the first year post menarche as part of the pubertal transition.\n1 to < 3 years post menarche: < 21 or > 45 days.\n3 years post menarche to perimenopause: < 21 or > 35 days or < 8 cycles per year.\n1 year post menarche > 90 days for any one cycle."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 24,
+    "finding": "review:D04/M6",
+    "asset": "D04-004",
+    "verdict": "ADDED",
+    "old": "The Hughes 2007 Cochrane review pooled data from 15 RCTs comparing medical suppression (GnRH agonists, danazol, progestins, OCPs) to placebo or no treatment for endometriosis-related infertility. None showed benefit for pregnancy or live birth. The pooled OR of 0.85 (which actually trends toward HARM rather than benefit) is definitive Level A evidence against medical suppression for fertility.",
+    "new": "Hughes 2007 included 24 trials overall. Ovulation suppression versus placebo or no treatment showed no pregnancy benefit (overall OR 0.79, 95% CI 0.54-1.14).",
+    "why": "I take codex’s text because Hughes 2007 reports 24 trials overall and a pregnancy OR of 0.79, whereas ASRM 2012 attributes 0.85 to an earlier seven-study analysis (lines 346–349 and 716–717). In back.pearls[1], replace “15 RCTs” with “24 trials overall” at the same time.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/17636607/",
+      "quote": "Twenty four trials were included. The odds ratio for pregnancy following ovulation suppression versus placebo or no treatment for all women randomised was 0.79"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 25,
+    "finding": "review:D04/M10",
+    "asset": "D04-027",
+    "verdict": "ADDED",
+    "old": "clinical pregnancy endpoint only",
+    "new": "clinical pregnancy endpoint",
+    "why": "Sallam also analyzed miscarriage and reported a live-birth estimate based on viable pregnancy in one trial. Removing “only” keeps the clinical pregnancy endpoint attached to OR 4.28 without repeating the estimate.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/16437491/",
+      "quote": "The information on miscarriage rates came from two trials with high heterogeneity and, therefore, results of the meta-analysis were doubtful."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 26,
+    "finding": "review:D04/M12",
+    "asset": "D04-006",
+    "verdict": "ADDED",
+    "old": "vs. tubal factor), but the modest additional reduction compared to all-stage endometriosis (0.56) suggests that even mild disease carries substantial impact.",
+    "new": "vs. mild disease).",
+    "why": "The OR of 0.60 compares severe with mild disease. Comparing it directly with 0.56, which uses tubal factor as the reference, cannot establish the effect of mild disease.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "women with\nendometriosis-associated infertility had lower pregnancy\nrates with IVF than those with tubal factor infertility (OR\n0.56; 95% CI, 0.44 to 0.70) (46). In addition, pregnancy rates\nin those with severe endometriosis were lower than in those\nwith mild disease (OR, 0.60; 95% CI, 0.42 to 0.87)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 27,
+    "finding": "review:D04/M23",
+    "asset": "D04-032",
+    "verdict": "ADDED",
+    "old": "ART modifies the association: preterm birth risk with ART is lower (OR 1.24, 95% CI 0.99-1.57, not significant) than without ART (OR 1.37, significant), likely because ART pregnancies receive closer surveillance.",
+    "new": "The preterm birth OR for endometriosis was 1.24 (95% CI 0.99-1.57) with ART and 1.37 (95% CI 1.25-1.50) without ART. These estimates do not establish protection from ART.",
+    "why": "I take codex’s text because the two within-group ORs cannot establish that ART or closer surveillance lowers preterm birth risk. Remove the sentence beginning “The lower preterm birth risk” from back.explanation and replace back.pearls[1] with “Each OR compares women with and without endometriosis within the same ART stratum.”",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "Compared to women without endometriosis, the risk of preterm birth associated with endometriosis among women with ART was 1.24 (95% CI, 0.99–1.57),\nand among women without ART, 1.37 (95% CI, 1.25–1.50)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 28,
+    "finding": "review:D04/M25",
+    "asset": "TT-D04-01",
+    "verdict": "ADDED",
+    "old": "Interestingly, preterm birth risk with ART was lower and not statistically significant (OR 1.24, 95% CI 0.99-1.57), suggesting that the ART process may mitigate some of the endometriosis-specific pregnancy risk, possibly through closer monitoring and progesterone supplementation.",
+    "new": "Among women who conceived with ART, the preterm birth OR for endometriosis was 1.24 (95% CI 0.99-1.57).",
+    "why": "I take codex’s text because deleting only the speculative mechanism would leave a false comparison of preterm birth risk by mode of conception. The 1.24 estimate compares endometriosis with no endometriosis among ART pregnancies.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "Compared to women without endometriosis, the risk of preterm birth associated with endometriosis among women with ART was 1.24 (95% CI, 0.99–1.57),\nand among women without ART, 1.37 (95% CI, 1.25–1.50)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 29,
+    "finding": "review:D04/M26",
+    "asset": "D04-009",
+    "verdict": "ADDED",
+    "old": "The non-significant preterm birth association with ART (OR 1.24, CI crossing 1.0) is noteworthy because it suggests ART itself does not compound the endometriosis-related preterm birth risk -- a reassuring finding for IVF patients.",
+    "new": "Among ART pregnancies, the preterm birth estimate for endometriosis (OR 1.24, 95% CI 0.99-1.57) is compatible with both no association and increased odds.",
+    "why": "I take codex’s text because the card assigns the OR to ART itself. The interval for endometriosis within ART pregnancies cannot answer whether ART compounds the risk.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "Compared to women without endometriosis, the risk of preterm birth associated with endometriosis among women with ART was 1.24 (95% CI, 0.99–1.57),\nand among women without ART, 1.37 (95% CI, 1.25–1.50)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 30,
+    "finding": "review:D04/M37",
+    "asset": "D04-010",
+    "verdict": "ADDED",
+    "old": "Empiric SO/IUI achieves pregnancy rates (CC/IUI 9.5%, gonadotropin/IUI 15% per cycle) that exceed the spontaneous rate with surgically treated Stage I/II endometriosis, without surgical risk. The 4-cycle cumulative LBR of ~70% for SO/IUI in mild endometriosis approaches the cumulative rate expected from surgery plus natural conception.",
+    "new": "Separate trials reported per-cycle pregnancy rates of 9.5% with CC/IUI and 15% with gonadotropin/IUI. Four-cycle cumulative live birth rates with SO/IUI were similar after excision of mild endometriosis (68.2%) and in unexplained infertility (66.5%).",
+    "why": "I take codex’s text because the two per-cycle estimates come from separate trials with different controls. All three groups in the four-cycle study received SO/IUI, including those who had undergone excision.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "In a cross-over RCT\namong patients with unexplained infertility or surgically\ncorrected endometriosis, the pregnancy rate per cycle was\nsigniﬁcantly higher with four cycles of clomiphene citrate/\nIUI than with four cycles of timed intercourse (9.5% versus\n3.3%, respectively) (41). A randomized trial among 49\nwomen with stage I/II endometriosis and infertility compared three cycles of gonadotropin/IUI with six months of\nexpectant management (42). The pregnancy rate per cycle\nwas 15% in the gonadotropin/IUI group and 4.5% in the untreated group (P<0.05). Another study reported increased\nfecundity with gonadotropin therapy compared to no treatment (7.3% vs. 2.8% respectively) in women with infertility\nand minimal or mild endometriosis (43) (Table 1).\nOther studies have shown that the clinical pregnancy rate\nusing SO/IUI shortly after laparoscopic excision of minimal or\nmild endometriosis was comparable in women with unexplained infertility (some of whom likely had untreated endometriosis). The per-cycle pregnancy rates in women with\nminimal endometriosis, mild endometriosis, or unexplained\ninfertility were 21%, 18.9%, and 20.5%, respectively. Cumulative live-birth rates following 4 cycles were also comparable\namong the three groups (70.2%, 68.2%, and 66.5%, respectively) (44)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 31,
+    "finding": "review:D04/M44",
+    "asset": "D04-030",
+    "verdict": "ADDED",
+    "old": "showed a slight increase in ovarian cancer with fertility drugs overall",
+    "new": "found that some studies suggested a slight increase in ovarian cancer risk",
+    "why": "Only some studies suggested an increase, and the authors state “We conducted no meta‐analyses due to expected methodological and clinical heterogeneity.” In back.explanation replace “found a slight increase but with such extreme heterogeneity that meta-analysis results are unreliable” with “found that some studies suggested a slight increase, but heterogeneity precluded meta-analysis” and change “slight increase” in back.keyNumbers[2] to “possible slight increase in some studies”.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_xml/SEM-027_31207666.xml",
+      "quote": "However, although some studies suggested a slight increase in risks of ovarian cancer and borderline ovarian tumour, none provided moderate‐ or high‐certainty evidence, as summarised in the GRADE tables."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 32,
+    "finding": "review:D04/M53",
+    "asset": "D04-033",
+    "verdict": "ADDED",
+    "old": "ESHRE: do NOT routinely operate before ART (Strong, Moderate)",
+    "new": "ESHRE: do NOT routinely operate before ART (Strong, Low)",
+    "why": "I take codex’s text because ESHRE’s legend (lines 198–202) assigns low certainty to two filled symbols and the recommendation is strong. In back.answer, change “Moderate quality evidence” to “Low quality evidence” at the same time.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Clinicians are not recommended to routinely perform\nsurgery for ovarian endometrioma prior to ART to improve live birth rates, as the current evidence shows no\nbeneﬁt and surgery is likely to have a negative impact on\novarian reserve (Coccia et al., 2014; Hamdan et al.,\n2015a; Nickkho-Amiry et al., 2018; Şükür et al., 2021).\n\nStrong\nrecommendation\n丣丣䊊䊊"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 33,
+    "finding": "review:D04/M73",
+    "asset": "SEM-068",
+    "verdict": "ADDED",
+    "old": "implantation rates were reduced by ~20% and pregnancy rates by ~22% in moderate-severe endometriosis. Mild endometriosis showed less impairment. Board pearl: women with endometriosis should be counseled that IVF success rates may be modestly lower than for tubal factor infertility, particularly with advanced-stage disease. This evidence supports aggressive surgical staging/treatment before IVF in appropriate candidates.",
+    "new": "implantation rates were lower and the pregnancy OR was 0.56. For severe versus mild endometriosis, the pregnancy OR was 0.60. Board pearl: women with endometriosis should be counseled that IVF success rates may be modestly lower than for tubal factor infertility, particularly with advanced-stage disease.",
+    "why": "Barnhart reports pregnancy odds for two different comparisons, neither of which gives the stated rate reduction for advanced disease versus tubal factor. Retain the counseling pearl and remove the claim of surgical benefit, which ASRM finds insufficient evidence to establish (lines 599–600).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "women with\nendometriosis-associated infertility had lower pregnancy\nrates with IVF than those with tubal factor infertility (OR\n0.56; 95% CI, 0.44 to 0.70) (46). In addition, pregnancy rates\nin those with severe endometriosis were lower than in those\nwith mild disease (OR, 0.60; 95% CI, 0.42 to 0.87). This\nsame study showed that there were signiﬁcant decreases in\nfertilization and implantation rates and in the number of oocytes retrieved in patients with endometriosis."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 34,
+    "finding": "review:D05/M18",
+    "asset": "D05-015",
+    "verdict": "ADDED",
+    "old": "due to the 2% maternal mortality risk from aortic dissection.",
+    "new": "because the risk of death during pregnancy from aortic dissection or rupture may be 1% or higher.",
+    "why": "I accept agy’s wording. The explanation gives a fixed 2% risk from dissection, but ASRM identifies 2% as a historical perinatal estimate for dissection or rupture (lines 709–712) and reports 0.95% overall maternal mortality per pregnancy (lines 769–772).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Maternal_cardiovascular_morbidity_and_mortality_associated_with.txt",
+      "quote": "The risk of death during pregnancy from aortic dissection and\nrupture may be 1% or higher for individuals with TS."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 35,
+    "finding": "review:D05/M19",
+    "asset": "D05-015",
+    "verdict": "ADDED",
+    "old": "2% maternal mortality from aortic dissection",
+    "new": "risk of death during pregnancy from aortic dissection or rupture may be 1% or higher",
+    "why": "I accept agy’s wording. The pearl repeats the historical 2% figure as a current rate, and this change aligns it with the ASRM summary and the explanation in M18.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Maternal_cardiovascular_morbidity_and_mortality_associated_with.txt",
+      "quote": "The risk of death during pregnancy from aortic dissection and\nrupture may be 1% or higher for individuals with TS."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 36,
+    "finding": "review:D05/M45",
+    "asset": "TS-D05-13",
+    "verdict": "ADDED",
+    "old": "A large RCT",
+    "new": "A 60-patient RCT",
+    "why": "DITTO recruited 60 women and included 52 in its final analysis. The investigators described this as a proof-of-principle study assessing feasibility for a large trial.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/28934714/",
+      "quote": "A single centre, double blinded, placebo controlled, randomized trial was performed over two years with 60 women undergoing in-vitro fertilisation (IVF)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 37,
+    "finding": "review:D05/M46",
+    "asset": "TS-D05-13",
+    "verdict": "ADDED",
+    "old": "A single randomized controlled trial by Xu et al. (2018) showed that CoQ10 600 mg/day for 60 days before IVF in poor responders aged 35-43 improved the number of retrieved oocytes and the fertilization rate compared to placebo",
+    "new": "A randomized controlled trial by Xu et al. (2018) showed that CoQ10 600 mg/day for 60 days before IVF in poor responders under 35 improved the number of retrieved oocytes and the fertilization rate compared to no pretreatment",
+    "why": "Xu et al. enrolled women under 35 with poor ovarian reserve, and controls received no pretreatment. I removed “single” because Abdelrahman et al. also randomized poor responders in a CoQ10 trial (https://pmc.ncbi.nlm.nih.gov/articles/PMC12965276/pdf/#page=1).",
+    "source": {
+      "doc": "",
+      "file": "https://link.springer.com/article/10.1186/s12958-018-0343-0",
+      "quote": "age < 35, poor ovarian reserve parameters). The participants were randomized to the CoQ10 pre-treatment for 60 days preceding IVF-ICSI cycle or no pre-treatment."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 38,
+    "finding": "review:D05/M63",
+    "asset": "TS-D05-13",
+    "verdict": "ADDED",
+    "old": " (the largest RCT)",
+    "new": "",
+    "why": "DITTO enrolled 60 women (M45, https://pubmed.ncbi.nlm.nih.gov/28934714/). Wang et al. randomized 821 poor responders to DHEA or placebo, which rules out the claim that DITTO was the largest RCT.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/34882964/",
+      "quote": "Eligible participants were randomly assigned to receive either DHEA (n = 410) or placebo (n = 411) treatments for 4-12 weeks prior to IVF-ET"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 39,
+    "finding": "review:D06/M51",
+    "asset": "TT-D06-03",
+    "verdict": "ADDED",
+    "old": ", and up to 35% showing detectable rare sperm on extended semen analysis search.",
+    "new": ". Without intervention, an extended sperm search on repeat semen analysis detected at least rare sperm in up to 35% of men initially thought to be azoospermic.",
+    "why": "The tutorial attributes both outcomes to repair. AUA/ASRM reports 9.6% after repair and up to 35% on repeat testing alone, a distinction also needed in the deferred step 4 table entry (M52).",
+    "source": {
+      "doc": "",
+      "file": "https://www.asrm.org/practice-guidance/practice-committee-documents/diagnosis-and-treatment-of-infertility-in-men-aua-asrm-guideline-part2/",
+      "quote": "without any intervention beyond repeat semen analysis […] up to 35% of men thought to be azoospermic had at least rare sperm detectable"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 40,
+    "finding": "review:D07a/M2",
+    "asset": "D07-002",
+    "verdict": "ADDED",
+    "old": "ordering endometrial biopsy",
+    "new": "ordering endometrial biopsy for luteal dating",
+    "why": "The warning rules out biopsy even for chronic endometritis in unexplained RPL or concurrent infertility. The limitation about distinguishing fertile from infertile women concerns histologic dating (ASRM luteal phase deficiency opinion, lines 45–46).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Chronic endometritis\nRecurrent unexplained miscarriage or\nconcurrent infertility\nEndometrial biopsy with CD138 staining"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 41,
+    "finding": "review:D07a/M22",
+    "asset": "D06-033",
+    "verdict": "ADDED",
+    "old": "Both partners should be karyotyped in RPL",
+    "new": "When parental karyotyping is indicated in RPL, offer it to both partners",
+    "why": "The pearl makes karyotyping routine for all couples with RPL. ASRM limits the offer to specific miscarriage testing scenarios and lists both partners in Table 1.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Screening for parental balanced structural chromosomal rearrangements should be offered when an unbalanced structural chromosome rearrangement is detected in miscarriage testing or when no chromosomal testing of miscarriages is available."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 42,
+    "finding": "review:D07a/M25",
+    "asset": "D06-017",
+    "verdict": "ADDED",
+    "old": "In the setting of RPL (2+ clinical losses)",
+    "new": "In the setting of RPL (2+ pregnancy losses)",
+    "why": "I chose Codex’s text because the parenthesis defines RPL using a clinical confirmation requirement that excludes biochemical losses. The male infertility guideline also says “two or more losses” (statement 4).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "ASRM defines recurrent pregnancy loss (RPL) as the spontaneous loss of two or more pregnancies, excluding confirmed molar or ectopic pregnancies. Pregnancies confirmed by urinary or blood HCG are sufficient."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 43,
+    "finding": "review:D07a/M28",
+    "asset": "TS-D07-02",
+    "verdict": "ADDED",
+    "old": "Treatment of APS in pregnancy is first-line",
+    "new": "APS with prior thrombosis requires therapeutic anticoagulation in pregnancy. For obstetric APS without prior thrombosis, one regimen is",
+    "why": "The sentence assigns prophylactic dosing to thrombotic APS as well. Restricting the UFH regimen to obstetric APS without prior thrombosis preserves the dosing example and the LMWH discussion that follows.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Although studies are small and inconsistent, a meta-analysis on the treatment of obstetric APS without a history of clot demonstrated the benefit of treatment with low-dose aspirin and prophylactic dose heparin/low molecular weight heparin (LMWH) (85). Current consensus guidelines recommend treating women with a history of thrombotic events and APS with therapeutic anticoagulation (86)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 44,
+    "finding": "review:D07a/M41",
+    "asset": "D07-036",
+    "verdict": "ADDED",
+    "old": "APS is the exception -- positive APS panel leads to proven treatment with aspirin + heparin",
+    "new": "For confirmed obstetric APS, use low-dose aspirin plus heparin. One positive aPL panel is insufficient for diagnosis.",
+    "why": "I chose Codex’s text because a single positive panel cannot establish the diagnosis that warrants treatment. ASRM requires a clinical criterion and persistent antibodies and lists aspirin plus heparin for APS in Table 2.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Antiphospholipid syndrome (APS) is an acquired thrombophilia, the diagnosis of which requires the presence of certain clinical criteria (i.e., thrombotic events and adverse pregnancy outcomes, including miscarriage) and the detection of persistent, circulating antiphospholipid antibodies (aPL) in the plasma on more than one occasion at least 12 weeks apart (80)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 45,
+    "finding": "review:D07a/M59",
+    "asset": "D07-010",
+    "verdict": "ADDED",
+    "old": "live birth is about 86% with treatment versus about 52% untreated.",
+    "new": "live birth was 86% in one bromocriptine trial, but her individual probability is unknown.",
+    "why": "The key contradicts back.answer by predicting her outcome with either drug from one bromocriptine study (Hirahara et al., Table 2, https://www.fertstert.org/article/S0015028298001642/pdf#page=4). The amended choice retains a numerical outcome and remains the sole first-line treatment among the four options.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "However, there is no high-quality evidence either linking prolactin disturbances to RPL or documenting a benefit of dopamine agonist treatments on the prevention of future miscarriages in women with RPL."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 46,
+    "finding": "review:D07a/M60",
+    "asset": "D07-017",
+    "verdict": "ADDED",
+    "old": "Use 4.12 mIU/L as the upper TSH limit in RPL; levothyroxine for TSH 2.5-4.0 mIU/L has no proven benefit.",
+    "new": "Use TSH >4 mIU/L or above the lab upper limit after euploid or untested loss. The 2024 guideline excluded RPL treatment.",
+    "why": "The key turns the 2024 nonpregnant reference limit into an RPL treatment threshold despite the scope exclusion in the 2024 SCH guideline (lines 114–117). Only this option matches back.answer and back.edgeCases, and all four choices begin with “Use” and specify a threshold or its absence.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Women with RPL who have had euploid miscarriage or no testing of miscarriage tissue should be screened for hypothyroidism with measurement of TSH and treated if TSH >4 mIU/L or the upper limit of normal in the laboratory."
+    },
+    "review": {
+      "decision": "not applied",
+      "note": "By the time of the second pass this passage had already been corrected, or an earlier record of this pass covers it."
+    },
+    "apply": false
+  },
+  {
+    "n": 47,
+    "finding": "review:D07a/M63",
+    "asset": "KN-128",
+    "verdict": "ADDED",
+    "old": "vs. 52.4% untreated (N=64)",
+    "new": "vs. 52.4% untreated (18/21 vs. 11/21 pregnancies in Hirahara et al., 1998)",
+    "why": "I chose Codex’s text because the original trial reports the live births among 21 conceptions in each arm. The 64 women identified in screening were not the denominator for these percentages.",
+    "source": {
+      "doc": "",
+      "file": "https://www.fertstert.org/article/S0015028298001642/pdf#page=4",
+      "quote": "21 | 18 (85.7%) | 3 (14.3%)* |\n| Not treated with bromocriptine (n = 22) | 21 | 11 (52.4%)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 48,
+    "finding": "review:D07a/M67",
+    "asset": "D07-005",
+    "verdict": "ADDED",
+    "old": "The first RCT of septoplasty for infertility (n=80) showed no LBR difference (31% vs. 35%), though it was terminated early. For RPL specifically,",
+    "new": "The first RCT of septoplasty enrolled women with infertility, pregnancy loss or preterm birth (n=80) and found no significant LBR difference (31% vs. 35%). Overall,",
+    "why": "ASRM describes three indications for the RCT (lines 599–608) and reports the pooled OR of 0.45 overall. TRUST randomized 80 women against a planned minimum of 68 and identifies a different trial as the one that stopped for poor recruitment (https://academic.oup.com/humrep/article/36/5/1260/6208126).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "In addition to the RCT, 10 observational studies met the\ninclusion criterion of comparing patients undergoing hysteroscopic septum incision to expectant management (50). For\nthe 1,589 participants included in the meta-analysis, a statistically signiﬁcant reduction in the rate of miscarriage in those\nundergoing septum correction was noted overall (pooled OR\n0.45; 95% CI: 0.22–0.90)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 49,
+    "finding": "review:D07a/M81",
+    "asset": "TS-D10-13",
+    "verdict": "ADDED",
+    "old": "The strong data for hysteroscopic correction apply to RPL, not to unexplained infertility.",
+    "new": "Evidence that hysteroscopic septum incision improves outcomes in RPL remains limited.",
+    "why": "ASRM classifies the surgical evidence as limited or conflicting in Table 2. The pooled miscarriage result covers several indications and cannot establish strong evidence specific to RPL.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Although associations exist between congenital and acquired abnormalities and poor pregnancy outcomes, data supporting a clear positive impact of surgical management remain limited."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 50,
+    "finding": "review:D07a/M87",
+    "asset": "SEM-031",
+    "verdict": "ADDED",
+    "old": "Systematic review of septate uterus outcomes showing high baseline miscarriage rate (44.3%) and low live birth rate (50.9%) in untreated patients, improving to miscarriage rate 14.5% and live birth rate 83.2% after hysteroscopic metroplasty. These observational data drove widespread adoption of septoplasty for RPL. Board pearl: the 83.2% post-septoplasty LBR is from observational data only (Homer et al. 2000); the first RCT",
+    "new": "Homer et al. found improved pregnancy outcomes after hysteroscopic septoplasty in a meta-analysis of retrospective studies. The first RCT",
+    "why": "The entry attributes rates from separate Grimbizis series to Homer, then repeats the attribution in the pearl (Grimbizis et al., Tables VIII and XIII, https://www.academia.edu/169745307/Clinical_implications_of_uterine_malformations_and_hysteroscopic_treatment_results). Keep Homer’s actual retrospective finding and the existing randomized comparison.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/10632403/",
+      "quote": "A metaanalysis of published retrospective data comparing pregnancy outcome before and after hysteroscopic septoplasty indicated a marked improvement after surgery."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 51,
+    "finding": "review:D07a/M92",
+    "asset": "D07-012",
+    "verdict": "ADDED",
+    "old": "has been studied in RPL with some positive data from the LOTUS trials",
+    "new": "was studied in the LOTUS trials for luteal support in IVF",
+    "why": "LOTUS I and II examined IVF luteal support, and LOTUS II expressly excluded women with RPL. The trials cannot support the claimed RPL benefit.",
+    "source": {
+      "doc": "",
+      "file": "https://academic.oup.com/humrep/article-pdf/33/12/2212/26597842/dey306.pdf",
+      "quote": "Lotus I and Lotus II demonstrate that oral dydrogesterone is as efficacious as MVP (capsules or gel) for luteal phase support in fresh-cycle IVF"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 52,
+    "finding": "review:D07a/M95",
+    "asset": "D07-030",
+    "verdict": "ADDED",
+    "old": "Women with documented luteal phase deficiency (short luteal phase on BBT charts, low mid-luteal progesterone) may benefit from progesterone regardless of number of prior losses, but luteal phase deficiency diagnosis itself is controversial",
+    "new": "A short luteal phase on BBT charts and low mid-luteal progesterone do not reliably diagnose luteal phase deficiency or establish that progesterone will help",
+    "why": "ASRM specifically identifies the combined testing strategy and treatment response as unresolved. The existing advice against biopsy dating remains valid.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/diagnosis-and-treatment-of-luteal-phase-deciency-a-committee-opinion.txt",
+      "quote": "Histological dating of the endometrium with endometrial biopsies is not recommended.\nAdditional research is needed to determine if testing modalities, such as combined testing (i.e., luteal progesterone measurement and luteal phase length <10 days for the diagnosis of LPD), identifies a subgroup of patients with poorer reproductive outcomes and, if so, whether treatment improves outcomes."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 53,
+    "finding": "review:D07a/M97",
+    "asset": "D07-037",
+    "verdict": "ADDED",
+    "old": "For women with exactly two prior losses (not three), the PRISM subgroup data are less convincing, and the recommendation is weaker.",
+    "new": "PRISM grouped one and two previous miscarriages. ESHRE’s conditional recommendation applies to three or more losses with bleeding in a subsequent pregnancy.",
+    "why": "I chose agy’s text because PRISM grouped “one or two” previous miscarriages (https://www.ncbi.nlm.nih.gov/books/n/ukhta2433/pdf/#page=26), and ESHRE makes no separate weaker recommendation for exactly two losses.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2023-RPL_Update.txt",
+      "quote": "Vaginal progesterone may improve live birth rate in\nwomen with three or more pregnancy losses and vaginal\nblood loss in a subsequent pregnancy (Conditional;"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 54,
+    "finding": "review:D07a/M100",
+    "asset": "TS-D07-11",
+    "verdict": "ADDED",
+    "old": "start vaginal micronized progesterone 400 mg twice daily immediately and continue through 16 weeks.",
+    "new": "discuss whether to use vaginal micronized progesterone. PRISM studied 400 mg twice daily from presentation through 16 weeks.",
+    "why": "Automatic treatment contradicts the shared decision in section 3 and knowCold[9]. The regimen is the trial protocol (src/seminal_abstracts/batch_1.txt, PMID 31067371).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Vaginal progesterone may be considered in early pregnancy in the setting of vaginal bleeding and/or recurrent unexplained miscarriage using a shared decision-making model."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 55,
+    "finding": "review:D07a/M116",
+    "asset": "D07-026",
+    "verdict": "ADDED",
+    "old": "Some centers use LMWH instead of UFH for APS in pregnancy, which has lower HIT risk but is not the ASRM first-line recommendation.",
+    "new": "For obstetric APS without prior thrombosis, low-dose aspirin may be combined with prophylactic UFH or LMWH. HIT is less frequent with LMWH.",
+    "why": "ASRM includes both heparins in the obstetric regimen. The relative HIT risk agrees with pearls[2] and the ASH guideline (https://pmc.ncbi.nlm.nih.gov/articles/PMC6258919/), while management of suspected HIT requires the separate revision in M114.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Although studies are small and inconsistent, a meta-analysis on the treatment of obstetric APS without a history of clot demonstrated the benefit of treatment with low-dose aspirin and prophylactic dose heparin/low molecular weight heparin (LMWH) (85)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 56,
+    "finding": "review:D07b/M1",
+    "asset": "D07-017",
+    "verdict": "ADDED",
+    "old": "Use 4.12 mIU/L as the upper TSH limit in RPL; levothyroxine for TSH 2.5-4.0 mIU/L has no proven benefit.",
+    "new": "Use >4 mIU/L or the lab upper limit to treat after euploid or untested loss. ASRM 2024 did not assess SCH therapy in RPL.",
+    "why": "The key substitutes the nonpregnant reference limit for the treatment threshold given in back.answer and back.edgeCases. The revised choice preserves the parallel format and is the only one consistent with ASRM 2026 and the scope of the 2024 SCH guideline (src/asrm_flow/PractG-2024-Subclinical_hypothyroidism_in_the_infertile_female_population.txt, lines 114–117).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Women with RPL who have had euploid miscarriage or no testing of miscarriage tissue should be screened for hypothyroidism with measurement of TSH and treated if TSH >4 mIU/L or the upper limit of normal in the laboratory."
+    },
+    "review": {
+      "decision": "not applied",
+      "note": "By the time of the second pass this passage had already been corrected, or an earlier record of this pass covers it."
+    },
+    "apply": false
+  },
+  {
+    "n": 57,
+    "finding": "review:D07b/M24",
+    "asset": "D07-026",
+    "verdict": "ADDED",
+    "old": "Some centers use LMWH instead of UFH for APS in pregnancy, which has lower HIT risk but is not the ASRM first-line recommendation.",
+    "new": "Before HIT is suspected, standard therapy for obstetric APS without prior thrombosis is low-dose aspirin plus prophylactic UFH or LMWH.",
+    "why": "Codex’s text corrects the exclusion of prophylactic LMWH from standard obstetric APS therapy and distinguishes prophylaxis from management of suspected HIT.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Although studies are small and inconsistent, a meta-analysis on the treatment of obstetric APS without a history of clot demonstrated the benefit of treatment with low-dose aspirin and prophylactic dose heparin/low molecular weight heparin (LMWH) (85)."
+    },
+    "review": {
+      "decision": "not applied",
+      "note": "By the time of the second pass this passage had already been corrected, or an earlier record of this pass covers it."
+    },
+    "apply": false
+  },
+  {
+    "n": 58,
+    "finding": "review:D07b/M31",
+    "asset": "KN-128",
+    "verdict": "ADDED",
+    "old": "(N=64)",
+    "new": "(21 pregnancies per group)",
+    "why": "Hirahara’s Table 2 calculates the percentages among women who conceived. The 64 patients initially identified were never the outcome denominator.",
+    "source": {
+      "doc": "",
+      "file": "https://www.fertstert.org/article/S0015028298001642/pdf#page=4",
+      "quote": "| Treated with bromocriptine (n = 24) | 21 | 18 (85.7%) | 3 (14.3%)* |\n| Not treated with bromocriptine (n = 22) | 21 | 11 (52.4%) | 10 (47.6%) |"
+    },
+    "review": {
+      "decision": "not applied",
+      "note": "By the time of the second pass this passage had already been corrected, or an earlier record of this pass covers it."
+    },
+    "apply": false
+  },
+  {
+    "n": 59,
+    "finding": "review:D07b/M37",
+    "asset": "D01-019",
+    "verdict": "ADDED",
+    "old": "Self-reported losses are only 71% accurate",
+    "new": "Hospital records verified 71% of self-reported clinical pregnancy losses in one study",
+    "why": "The 71% measures hospital verification of reported clinical losses, so missing documentation cannot establish inaccuracy. D07b corrects the same statistic elsewhere and D01 has no record on this pearl.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Evaluation_and_treatment_of_recurrent_pregnancy_loss.txt",
+      "quote": "In one study, only\n71% of self-reported clinical pregnancy\nlosses could be veriﬁed in hospital records (4)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 60,
+    "finding": "review:D07b/M38",
+    "asset": "TS-D07-01",
+    "verdict": "ADDED",
+    "old": "Self-reported losses only 71% accurate",
+    "new": "Hospital records verified 71% of self-reported clinical pregnancy losses in one study",
+    "why": "Only 71% of reported clinical losses could be verified in hospital records. Missing documentation cannot establish inaccuracy.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Evaluation_and_treatment_of_recurrent_pregnancy_loss.txt",
+      "quote": "In one study, only\n71% of self-reported clinical pregnancy\nlosses could be veriﬁed in hospital records (4)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 61,
+    "finding": "review:D07b/M39",
+    "asset": "TT-D07-01",
+    "verdict": "ADDED",
+    "old": "self-reported pregnancy losses are only 71% accurate",
+    "new": "in one study, hospital records verified 71% of self-reported clinical pregnancy losses",
+    "why": "Codex’s text identifies what hospital records could verify and restricts the denominator to clinical losses. The reported proportion cannot measure the accuracy of all losses.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Evaluation_and_treatment_of_recurrent_pregnancy_loss.txt",
+      "quote": "In one study, only\n71% of self-reported clinical pregnancy\nlosses could be veriﬁed in hospital records (4)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 62,
+    "finding": "review:D07b/M42",
+    "asset": "TS-D07-05",
+    "verdict": "ADDED",
+    "old": "The prognosis data from ESHRE are also testable: risk of recurrence after 2 losses is 26%, after 3 losses is 28%, and rises to 30-40% after 4 or more.",
+    "new": "ESHRE bases prognosis on maternal age and the complete pregnancy history, including the number and sequence of losses and live births.",
+    "why": "Codex’s text corrects the attribution of a fixed recurrence schedule to ESHRE. Table II specifies age and the full pregnancy sequence, and the same misattribution recurs outside this passage in knowCold[11].",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2023-RPL_Update.txt",
+      "quote": "The Guideline Development Group (GDG) recommends\nto base prognosis on woman’s age and her complete pregnancy history, including number of previous pregnancy\nlosses, live births, and their sequence."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 63,
+    "finding": "review:D07b/M47",
+    "asset": "D07-002",
+    "verdict": "ADDED",
+    "old": "ordering endometrial biopsy",
+    "new": "ordering endometrial biopsy for luteal dating",
+    "why": "A blanket warning against biopsy covers an ASRM indication for CD138 staining in recurrent unexplained miscarriage or concurrent infertility. The stated inability to distinguish fertility status concerns luteal dating (src/asrm_2026/diagnosis-and-treatment-of-luteal-phase-deciency-a-committee-opinion.txt, line 46).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Chronic endometritis\nRecurrent unexplained miscarriage or\nconcurrent infertility\nEndometrial biopsy with CD138 staining"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 64,
+    "finding": "review:D07b/M48",
+    "asset": "TS-D07-01",
+    "verdict": "ADDED",
+    "old": "the correct male RPL workup is",
+    "new": "the AUA/ASRM male infertility guideline recommends",
+    "why": "Calling both tests the single correct workup conflicts with the selective indications in this topic’s ASRM 2026 summary. Attributing the pair to the male infertility guideline resolves that conflict.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "19. For couples with RPL, men should be evaluated with karyotype (Expert Opinion) and sperm DNA fragmentation."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 65,
+    "finding": "review:D07b/M52",
+    "asset": "TS-D07-06",
+    "verdict": "ADDED",
+    "old": "ESHRE 2023 upgrade: inherited thrombophilia testing from Conditional to Strong against (reflecting ALIFE2/SPIN/HABENOX)",
+    "new": "ESHRE advises against routine inherited thrombophilia screening for RPL",
+    "why": "ESHRE retained the conditional screening recommendation (src/eshre_flow/ESHRE-2023-RPL_Update.txt, lines 180–186). Removing the invented upgrade here leaves two other occurrences for the editor in sections[2] and boardTraps[5].",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2018-RPL_Original.txt",
+      "quote": "For women with RPL, we suggest not to screen for\nhereditary thrombophilia unless in the context of research,\nor in women with additional risk factors for thrombophilia\n(Bradley et al., 2012).\n\nConditional\n⊕⊕⊕○"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 66,
+    "finding": "review:D07b/M53",
+    "asset": "TS-D07-07",
+    "verdict": "ADDED",
+    "old": "ESHRE 2023: inherited thrombophilia testing upgraded from Conditional to Strong AGAINST for RPL",
+    "new": "ESHRE advises against routine inherited thrombophilia screening for RPL",
+    "why": "ESHRE retained the conditional screening recommendation (src/eshre_flow/ESHRE-2023-RPL_Update.txt, lines 180–186). The same false upgrade remains in sections[2] outside this item.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2018-RPL_Original.txt",
+      "quote": "For women with RPL, we suggest not to screen for\nhereditary thrombophilia unless in the context of research,\nor in women with additional risk factors for thrombophilia\n(Bradley et al., 2012).\n\nConditional\n⊕⊕⊕○"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 67,
+    "finding": "review:D07b/M54",
+    "asset": "D07-036",
+    "verdict": "ADDED",
+    "old": "for inherited thrombophilia carriers with RPL based on the ALIFE2, SPIN, and HABENOX trials showing no benefit",
+    "new": "solely for RPL in women with inherited thrombophilia",
+    "why": "ESHRE listed ALIFE2 as pending (https://www.eshre.eu/-/media/sitecore-files/Guidelines/Recurrent-pregnancy-loss/2022/ESHRE-RPL-Guideline-_-Update-2022_-Final-Version-January-2023_v2.pdf#page=108). Its prophylaxis recommendation and the ASRM 2026 RPL opinion (lines 199 and 203) distinguish treatment for RPL from VTE prevention.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2018-RPL_Original.txt",
+      "quote": "For women with hereditary thrombophilia and a history\nof RPL, we suggest not to use antithrombotic prophylaxis\nunless in the context of research, or if indicated for\nvenous thromboembolism (VTE) prevention (Skeith\net al., 2016)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 68,
+    "finding": "review:D07b/M62",
+    "asset": "D07-037",
+    "verdict": "ADDED",
+    "old": "and the recommendation is weaker",
+    "new": "and ESHRE’s conditional recommendation does not extend to this group",
+    "why": "Figure 2 reports a separate two-loss estimate with a confidence interval crossing 1 (https://pure-oai.bham.ac.uk/ws/files/100916681/1_s2.0_S0002937819327620_main.pdf#page=5). ESHRE gives no weaker recommendation for this group.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2023-RPL_Update.txt",
+      "quote": "Vaginal progesterone may improve live birth rate in\nwomen with three or more pregnancy losses and vaginal\nblood loss in a subsequent pregnancy (Conditional;\n丣丣丣䊊)"
+    },
+    "review": {
+      "decision": "not applied",
+      "note": "By the time of the second pass this passage had already been corrected, or an earlier record of this pass covers it."
+    },
+    "apply": false
+  },
+  {
+    "n": 69,
+    "finding": "review:D07b/M63",
+    "asset": "TS-D07-11",
+    "verdict": "ADDED",
+    "old": "An individual patient data (IPD) meta-analysis combining PROMISE and PRISM data (Coomarasamy et al., Cochrane 2020) confirmed the subgroup finding: first-trimester progesterone supplementation increases live birth rates in women with early pregnancy bleeding AND a history of three or more prior miscarriages. The effect is absent in women with fewer prior losses and in women without current bleeding. This creates a two-criteria framework: the benefit requires both a history of recurrent loss (>=3) AND presentation with early pregnancy bleeding.",
+    "new": "A post hoc PRISM analysis also favored progesterone in women with early pregnancy bleeding and at least one prior miscarriage. This analysis did not establish a minimum number of losses required for benefit.",
+    "why": "The 2020 review appeared in AJOG (https://pubmed.ncbi.nlm.nih.gov/32008730/). The post hoc PRISM result for any prior loss does not establish that benefit requires three losses.",
+    "source": {
+      "doc": "",
+      "file": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7355406/",
+      "quote": "the subgroup of participants with early pregnancy bleeding and any number of previous miscarriage(s) (75% in the progesterone group vs. 70% in the placebo group"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 70,
+    "finding": "review:D07b/M65",
+    "asset": "TS-D07-11",
+    "verdict": "ADDED",
+    "old": "start vaginal micronized progesterone 400 mg twice daily immediately and continue",
+    "new": "discuss whether to use vaginal micronized progesterone 400 mg twice daily",
+    "why": "The instruction to start immediately conflicts with ASRM 2026 and the topic’s own shared decision language. PRISM supplies the regimen (src/seminal_abstracts/batch_1.txt, lines 1012–1016).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Vaginal progesterone may be considered in early pregnancy in the setting of vaginal bleeding and/or recurrent unexplained miscarriage using a shared decision-making model."
+    },
+    "review": {
+      "decision": "not applied",
+      "note": "By the time of the second pass this passage had already been corrected, or an earlier record of this pass covers it."
+    },
+    "apply": false
+  },
+  {
+    "n": 71,
+    "finding": "review:D07b/M69",
+    "asset": "TS-D07-10",
+    "verdict": "ADDED",
+    "old": "the aneuploidy rate is low at this age (OR 1.31)",
+    "new": "the adjusted OR of 1.31 concerns live birth with PGT-A among women under 35 already undergoing FET",
+    "why": "agy’s text corrects the endpoint. The adjusted odds compare live birth with versus without PGT-A in FET cycles and cannot measure aneuploidy prevalence.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "The analysis was limited to couples with RPL, defined as a history of three or more miscarriages, undergoing FET with a primary outcome of live birth. In women with a diagnosis of RPL, the adjusted odds ratio (aOR) of live birth with FET with PGT-A vs. without PGT-A was 1.31 (95% CI: 1.12, 1.52) for age <35 years"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 72,
+    "finding": "review:D07b/M74",
+    "asset": "D07-005",
+    "verdict": "ADDED",
+    "old": "the Homer et al. 2000 systematic review of observational studies",
+    "new": "observational studies summarized by ASRM in 2012",
+    "why": "ASRM 2012 attributes the rate to Grimbizis et al. (2001), reference 50. The separate Homer attribution in back.keyNumbers[1] also needs attention.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Evaluation_and_treatment_of_recurrent_pregnancy_loss.txt",
+      "quote": "(50). A\nhigh incidence of pregnancy loss occurred in patients with\nseptate (n ¼ 499, 44.3% loss), bicornuate (n ¼ 627, 36.0%\nloss), and arcuate (n ¼ 241, 25.7% loss) uteri. Correction of\nseptate defects in particular may have beneﬁcial effects\n(n ¼ 366, live birth rate 83.2%, range from 77.4% to 90.9%)\nand should be considered in women with RPL."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 73,
+    "finding": "review:D07b/M75",
+    "asset": "D07-019",
+    "verdict": "ADDED",
+    "old": "before-after data (Homer et al. 2000)",
+    "new": "series summarized by ASRM in 2012",
+    "why": "ASRM 2012 reports a postoperative rate from Grimbizis et al. (2001), reference 50, without a paired before-and-after comparison. The same erroneous Homer attribution remains in back.keyNumbers[3].",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Evaluation_and_treatment_of_recurrent_pregnancy_loss.txt",
+      "quote": "(50). A\nhigh incidence of pregnancy loss occurred in patients with\nseptate (n ¼ 499, 44.3% loss), bicornuate (n ¼ 627, 36.0%\nloss), and arcuate (n ¼ 241, 25.7% loss) uteri. Correction of\nseptate defects in particular may have beneﬁcial effects\n(n ¼ 366, live birth rate 83.2%, range from 77.4% to 90.9%)\nand should be considered in women with RPL."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 74,
+    "finding": "review:D07b/M88",
+    "asset": "SEM-031",
+    "verdict": "ADDED",
+    "old": "Systematic review of septate uterus outcomes showing high baseline miscarriage rate (44.3%) and low live birth rate (50.9%) in untreated patients, improving to miscarriage rate 14.5% and live birth rate 83.2% after hysteroscopic metroplasty. These observational data drove widespread adoption of septoplasty for RPL. Board pearl: the 83.2% post-septoplasty LBR is from observational data only (Homer et al. 2000); the",
+    "new": "Homer et al. found improved pregnancy outcomes after hysteroscopic septoplasty in a meta-analysis of retrospective studies. The",
+    "why": "Both numerical attributions confuse Homer’s retrospective comparison with the separate series in Grimbizis et al. (2001), ASRM 2012 reference 50 (src/asrm_flow/CommOp-2012-Evaluation_and_treatment_of_recurrent_pregnancy_loss.txt, lines 454–460 and 838). Keep the citation about Homer’s own finding.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/10632403/",
+      "quote": "A metaanalysis of published retrospective data comparing pregnancy outcome before and after hysteroscopic septoplasty indicated a marked improvement after surgery."
+    },
+    "review": {
+      "decision": "not applied",
+      "note": "By the time of the second pass this passage had already been corrected, or an earlier record of this pass covers it."
+    },
+    "apply": false
+  },
+  {
+    "n": 75,
+    "finding": "review:D07b/M90",
+    "asset": "TS-D07-04",
+    "verdict": "ADDED",
+    "old": "The first RCT for infertility (n=80) showed no LBR difference (31% vs. 35%, terminated early).",
+    "new": "TRUST randomized 80 women with subfertility, pregnancy loss or preterm birth and found no significant live birth difference (31% vs. 35%).",
+    "why": "Codex’s text corrects the trial population and removes the early-stop claim. TRUST randomized 80 against a planned minimum of 68 (https://academic.oup.com/humrep/article/36/5/1260/6208126), and the investigators identify a different six-patient trial as stopping early (https://academic.oup.com/humrep/article/36/9/2627/6324812).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Although not designed to specifically assess a role for septum resection in RPL, a multicenter, international randomized controlled trial (RCT) comparing septum resection vs. no resection in women with a history of subfertility, one prior early miscarriage or history of preterm birth and a documented uterine septum did not find an improvement in live birth rate (LBR) with septum resection (31%) compared with expectant management (35%) (RR 0.88, 95% CI 0.47 to 1.65) (52)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 76,
+    "finding": "review:D07b/M91",
+    "asset": "D07-005",
+    "verdict": "ADDED",
+    "old": "The first RCT of septoplasty for infertility (n=80) showed no LBR difference (31% vs. 35%), though it was terminated early.",
+    "new": "TRUST randomized 80 women with subfertility, pregnancy loss or preterm birth and found no significant live birth difference (31% vs. 35%).",
+    "why": "Codex’s text corrects the trial population and removes the early-stop claim. TRUST randomized 80 against a planned minimum of 68 (https://academic.oup.com/humrep/article/36/5/1260/6208126), and the investigators identify a different six-patient trial as stopping early (https://academic.oup.com/humrep/article/36/9/2627/6324812).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "Although not designed to specifically assess a role for septum resection in RPL, a multicenter, international randomized controlled trial (RCT) comparing septum resection vs. no resection in women with a history of subfertility, one prior early miscarriage or history of preterm birth and a documented uterine septum did not find an improvement in live birth rate (LBR) with septum resection (31%) compared with expectant management (35%) (RR 0.88, 95% CI 0.47 to 1.65) (52)."
+    },
+    "review": {
+      "decision": "not applied",
+      "note": "By the time of the second pass this passage had already been corrected, or an earlier record of this pass covers it."
+    },
+    "apply": false
+  },
+  {
+    "n": 77,
+    "finding": "review:D07b/M103",
+    "asset": "TS-D07-05",
+    "verdict": "ADDED",
+    "old": "recommended based on the ALIFE2, SPIN, and HABENOX trials",
+    "new": "recommended",
+    "why": "ESHRE cites de Jong for unexplained RPL. ALIFE2 studied inherited thrombophilia and was published after the update’s search closed (https://pubmed.ncbi.nlm.nih.gov/37271152/).",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2018-RPL_Original.txt",
+      "quote": "Heparin or low dose aspirin are not recommended, as there\nis evidence that they do not improve live birth rate in\nwomen with unexplained RPL (de Jong et al., 2014).\n\nStrong\n⊕⊕⊕○"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 78,
+    "finding": "review:D08/M9",
+    "asset": "TS-D02-06",
+    "verdict": "ADDED",
+    "old": "PGT-A adoption",
+    "new": "PGT use in IVF cycles",
+    "why": "SART counted IVF cycles using any PGT. Only the metric label is wrong.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "On the\nbasis of national data from the Society\nfor Assisted Reproductive Technology\n(SART), the proportion of IVF cycles\nusing PGT has increased from 14% in\n2014 to 44% in 2019 (5, 6)."
+    },
+    "review": {
+      "decision": "not applied",
+      "note": "By the time of the second pass this passage had already been corrected, or an earlier record of this pass covers it."
+    },
+    "apply": false
+  },
+  {
+    "n": 79,
+    "finding": "review:D08/M12",
+    "asset": "D08-003",
+    "verdict": "ADDED",
+    "old": "lowers LBR in donor-oocyte cycles and is not recommended",
+    "new": "is not routinely recommended",
+    "why": "ASRM advises against routine use in donor cycles, and the SART association cannot establish the harm still claimed in back.explanation. The revised key is the only choice covering all four settings and matches the three distractors in form and length.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "A retrospective cohort study on the\nbasis of the SART database (2005–2013) suggested that the\nuse of PGT-A is associated with reduced live-birth rates in\ndonor oocyte cycles (odds ratio [OR], 0.65, 95% CI, 0.53–\n0.80; P< .001) (24). […] Overall, the totality of evidence argues against\nthe routine use of PGT-A in donor egg cycles."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 80,
+    "finding": "review:D08/M23",
+    "asset": "D08-006",
+    "verdict": "ADDED",
+    "old": "20-40% aneuploid cells",
+    "new": "20–39% estimated aneuploidy (40% cutoff)",
+    "why": "Both ranges currently include 40%. In the example with a 40% cutoff, ESHRE assigns 40% to the high range and describes the level as an estimate.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2022-Chromosomal_Mosaicism.txt",
+      "quote": "A cut-off of 40% divides the ‘putative ...\n.\nmosaic embryos’ into low-range mosaic (abnormal cells between 20 ..\n.\nand 39%) and high-range mosaic embryos (abnormal cells between ..\n.\n40% and 80%). […] As the exact level of mosaicism cannot be reliably determined"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 81,
+    "finding": "review:D08/M24",
+    "asset": "D08-036",
+    "verdict": "ADDED",
+    "old": "is more likely to represent a DNA amplification artifact than true biological mosaicism, resulting in higher pregnancy rates and lower rates of actual fetal aneuploidy. This is because segmental changes often arise from mitotic breakage-fusion-bridge cycles in trophectoderm cells during culture, producing artifacts that are not present in the ICM.",
+    "new": "on PGT-A may reflect test artifact more often than whole-chromosome mosaicism. Most prospective transfer studies report higher ongoing pregnancy rates with segmental findings. Whether the risk of persistent fetal aneuploidy differs is unknown.",
+    "why": "ASRM compares segmental with whole-chromosome findings and explicitly leaves fetal risk unresolved. The second sentence also conflates a biological mitotic event with an amplification artifact.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "Segmental mosaic aneuploidy may be more likely than whole chromosome mosaic aneuploidy to represent\na false-positive result due to test artifact (2). […] Most prospective MET studies have found higher ongoing pregnancy rates for embryos with segmental\nmosaic aneuploidy as compared with whole chromosome mosaics (23, 25, 27). […] There is currently not enough data to determine whether embryos with segmental vs whole chromosome\nmosaic aneuploidy have different risks of resulting in persisting fetal aneuploidy."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 82,
+    "finding": "review:D08/M32",
+    "asset": "TT-D08-02",
+    "verdict": "ADDED",
+    "old": "including unreported PGT data, meaning masking strategies may not fully shield patients from information about their embryos",
+    "new": "but ASRM describes access to unreported PGT data as unresolved",
+    "why": "ASRM leaves the right to unreported laboratory data unresolved, so the tutorial cannot treat access to masked results as guaranteed.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "Clinics should additionally\nconsider the impact of the 21st Century Cures Act, which enables patients to have on-demand access to their medical records, including laboratory test results (54). Whether patients\nhave the right to access unreported or ‘‘raw’’ (uninterpreted)\ndata from the laboratory remains unclear and controversial\n(55)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 83,
+    "finding": "review:D08/M33",
+    "asset": "TS-D08-03",
+    "verdict": "ADDED",
+    "old": "records including unreported PGT data)",
+    "new": "records, although ASRM describes access to unreported PGT data as unresolved)",
+    "why": "This parenthesis guarantees access to unreported PGT data even though ASRM calls it unresolved. The correction agrees with boardTraps[4], which describes access as a possibility.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "Clinics should additionally\nconsider the impact of the 21st Century Cures Act, which enables patients to have on-demand access to their medical records, including laboratory test results (54). Whether patients\nhave the right to access unreported or ‘‘raw’’ (uninterpreted)\ndata from the laboratory remains unclear and controversial\n(55)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 84,
+    "finding": "review:D08/M38",
+    "asset": "TS-D08-05",
+    "verdict": "ADDED",
+    "old": "mandated by ESHRE include: the 1-3% misdiagnosis rate, mosaicism as an inherent biological phenomenon, the possibility that no embryos may be suitable for transfer, options for undiagnosed/non-transferable embryos (donation to research or disposal), and the need for",
+    "new": "recommended by ESHRE include the centre’s test-specific misdiagnosis rate, mosaicism as an inherent biological phenomenon, the possibility that no embryos may be suitable for transfer, options for undiagnosed/non-transferable embryos (donation to research or disposal), and the option of",
+    "why": "ESHRE recommends counseling with in-house error rates for the test used. The guideline describes 1–3% as achievable and prenatal confirmation as an option.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Organisation.txt",
+      "quote": "These recommendations are not intended as\nthe only approved standard of practice, nor are they legally binding. […] the possibility of a misdiagnosis; error rates expressed as false\nnegative or positive results should be based on ‘in-house’ workup and follow-up analysis for speciﬁc diagnostic tests or strategies;\n− the option and possible recommendation for prenatal diagnosis\n(in case of pregnancy) for conﬁrmation of the PGT result."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 85,
+    "finding": "review:D08/M45",
+    "asset": "D08-040",
+    "verdict": "ADDED",
+    "old": "if only PGT-M results guide transfer selection, half of transferred unaffected embryos will fail to implant or result in miscarriage due to aneuploidy. Concurrent PGT-A adds the ploidy assessment, further reducing the transfer pool but improving per-transfer outcomes.",
+    "new": "PGT-M alone cannot exclude aneuploidy as a cause of implantation failure or miscarriage. Concurrent PGT-A can further reduce the transfer pool.",
+    "why": "I chose agy’s text because it preserves the lead-in. The 50% is the proportion of tested embryos with aneuploidy, and the study establishes neither a 50% failure rate after transfer nor a per-transfer benefit.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "One study compared outcomes of PGT-M/PGT-A\nvs. PGT-M alone and found that 50% of PGT-M-unaffected\nembryos were aneuploid (mean maternal age 32.4 years)\n(51). Accordingly, the investigators reported an implantation\nrate of 75% vs. 53% (P¼ .19) and live-birth rates of 59.4% vs.\n37.5% in the PGT-M/PGT-A group, with miscarriage rates of\n20% vs. 40% (P¼.56). Patients undergoing PGT-M/PGT-A ultimately will have fewer embryos remaining for transfer after\ntesting, but potentially will have a better assessment of their\noverall reproductive potential."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 86,
+    "finding": "review:D08/M55",
+    "asset": "TT-D08-03",
+    "verdict": "ADDED",
+    "old": "report only embryo classifications (affected/unaffected), without revealing whether the patient carries the mutation. For this to work, patients must not learn ANY cycle outcome details",
+    "new": "report transfer suitability without disclosing the reason for exclusion. Before IVF, the team and patient should agree on whether to disclose each cycle outcome",
+    "why": "Reporting an affected embryo could reveal the parent’s Huntington disease status. ASRM describes withholding the reason for exclusion and agreeing before IVF on which cycle outcomes to disclose.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Cases in which\na direct nondisclosure approach is used (i.e., the PGT laboratory does not disclose whether embryos are excluded because\nof a positive PGT-M result vs. chromosomal aneuploidy) can\nbe challenging for the IVF clinic. […] In vitro fertilization providers are encouraged to discuss\nthe patient’s preferences for cycle outcome disclosure before\ninitiation of IVF, agree on which outcome measures will\nand will not be disclosed to the patient"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 87,
+    "finding": "review:D08/M56",
+    "asset": "TT-D08-03",
+    "verdict": "ADDED",
+    "old": "The nondisclosure protocol requires that patients cannot learn",
+    "new": "In direct nondisclosure, patients are traditionally advised to avoid learning",
+    "why": "ASRM describes withholding cycle details as traditional advice for direct nondisclosure. Calling it a requirement conflicts with the disclosure plan in step 8.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Therefore, it is traditionally recommended that patients\npursuing direct nondisclosure testing do not learn any details\nof their IVF cycle outcome […] In vitro fertilization providers are encouraged to discuss\nthe patient’s preferences for cycle outcome disclosure before\ninitiation of IVF, agree on which outcome measures will\nand will not be disclosed to the patient"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 88,
+    "finding": "review:D08/M68",
+    "asset": "D08-037",
+    "verdict": "ADDED",
+    "old": "RPL Committee Opinion 2012",
+    "new": "RPL Committee Opinion 2012 (PGT-SR data from the 2026 update)",
+    "why": "The answer and key numbers attribute the PGT-SR figures to the 2026 opinion. ASRM-PCD-069 identifies the 2012 opinion and links to its replacement through supersededBy, so the label must distinguish the two.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "This replaces the previous document, titled, ‟Evaluation and treatment of recurrent pregnancy loss: a committee opinion,’’ last published in 2012. (Fertil Steril ® 2026;125:1023–41.; © 2026 by American Society for Reproductive Medicine.) […] A large, retrospective study of 194 couples with a reciprocal translocation and RPL who underwent 265 PGT-SR cycles described a LBR of 56% per euploid transfer and 38% per started cycle"
+    },
+    "review": {
+      "decision": "not applied",
+      "note": "The passage is the label of a citation chip, which must match the title of the entry it opens; the build check flagged the change and the editor withdrew it."
+    },
+    "apply": false
+  },
+  {
+    "n": 89,
+    "finding": "review:D08/M83",
+    "asset": "D08-016",
+    "verdict": "ADDED",
+    "old": "Clinics MUST have nondiscrimination policies -- transferring only male or only female embryos is unethical.",
+    "new": "Clinics MUST have nondiscrimination policies. A clinic policy of always transferring embryos of one sex is unethical.",
+    "why": "I chose Codex’s text because ASRM’s conclusion explicitly requires nondiscrimination policies. The prohibition concerns a standing clinic rule, leaving room for the medical indication in back.edgeCases.",
+    "source": {
+      "doc": "",
+      "file": "https://www.asrm.org/practice-guidance/ethics-opinions/disclosure-of-sex-when-incidentally-revealed-as-part-of-preimplantation-genetic-testing-pgt-an-ethics-committee-opinion-2018/",
+      "quote": "would be unethical for a clinic to have a policy to always transfer embryos of one sex or the other […] Clinics must have nondiscrimination policies"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 90,
+    "finding": "review:D09/M2",
+    "asset": "D09-002",
+    "verdict": "ADDED",
+    "old": "damage begins at ~2 Gy",
+    "new": "oocyte LD50 <2 Gy",
+    "why": "The explanation already identifies the 2 Gy figure as the oocyte LD50. Relabeling it corrects the false onset claim and preserves the keyed approximation.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/12525451/",
+      "quote": "Solving g(z) = 50 gives an LD(50) of 1.99."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 91,
+    "finding": "review:D09/M4",
+    "asset": "TS-D09-01",
+    "verdict": "ADDED",
+    "old": "Adult ovarian damage begins at approximately 2 Gy with failure likely",
+    "new": "The estimated human oocyte LD50 is <2 Gy. Adult ovarian failure is likely",
+    "why": "The source models about 50% oocyte loss at 2 Gy. Calling that dose the onset of injury also conflicts with the Wallace citation in this summary.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/12525451/",
+      "quote": "LD(50) of the human oocyte to be <2 Gy."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 92,
+    "finding": "review:D09/M19",
+    "asset": "TT-D09-01",
+    "verdict": "ADDED",
+    "old": "damage begins at approximately 2 Gy and ovarian failure becomes likely above 6 Gy to the pelvis. Prepubertal ovaries are more resistant, with failure occurring above 20 Gy. For male spermatogenesis, the threshold is remarkably low at just 0.1 Gy, making it the most radiosensitive reproductive tissue. Leydig cells are more resistant, requiring greater than 20 Gy for damage.",
+    "new": "the estimated oocyte LD50 is <2 Gy and ovarian failure becomes likely above 6 Gy to the pelvis. Prepubertal ovaries are more resistant, with failure occurring above 20 Gy. For male spermatogenesis, the threshold is remarkably low at just 0.1 Gy, making it the most radiosensitive reproductive tissue. Leydig cells are more resistant.",
+    "why": "The tutorial mistakes the oocyte LD50 for the onset of injury and states that Leydig damage requires over 20 Gy. Direct testicular irradiation impaired hormone production at lower doses.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/12525451/; https://research.regionh.dk/en/publications/effect-of-graded-testicular-doses-of-radiotherapy-in-patients-tre/",
+      "quote": "LD(50) of 1.99. […] Impairment of hormone production […] 14 to 20 Gy."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 93,
+    "finding": "review:D09/M20",
+    "asset": "TT-D09-01",
+    "verdict": "ADDED",
+    "old": "damage begins at ~2 Gy",
+    "new": "oocyte LD50 <2 Gy",
+    "why": "The checkpoint repeats the onset error in M19. Identifying the oocyte LD50 preserves the failure estimates and the comparison with spermatogenesis.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/12525451/",
+      "quote": "LD(50) of 1.99."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 94,
+    "finding": "review:D09/M34",
+    "asset": "TS-D09-04",
+    "verdict": "ADDED",
+    "old": "; >40 = 30-40+",
+    "new": "",
+    "why": "The overview gives 1–2% per oocyte above 40. Even at 2%, 40 independent attempts yield about 55%, so the stated 30–40 range cannot support the 70% claim under the cited model.",
+    "source": {
+      "doc": "",
+      "file": "https://academic.oup.com/humrep/article/32/4/853/2968357",
+      "quote": "the probabilities of each mature oocyte resulting in a live birth are statistically independent."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 95,
+    "finding": "review:D09/M36",
+    "asset": "TS-D09-10",
+    "verdict": "ADDED",
+    "old": "LBR per oocyte thawed is approximately 5-7% in that age group (ASRM PCD-001).",
+    "new": "LBR per warmed oocyte was 7.4% before age 30 and 7.0% at ages 30-34 in Doyle 2016 (ASRM PCD-034).",
+    "why": "I chose Codex’s text. PCD-001 reports births per returning patient, while PCD-034 gives the per-oocyte estimates for both groups under 35.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2021-Evidence-based_outcomes_after_oocyte_cryopreservation_for_donor.txt",
+      "quote": "The authors estimated live birth efﬁciency per\nwarmed oocyte by age group and found that oocyte efﬁciency\ndecreased with increasing age (7.4% for women <30 years,\n7.0% for women 30–34 years, 6.5% for women 35–37 years,\n5.2% for women R38 years)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 96,
+    "finding": "review:D09/M42",
+    "asset": "TT-D09-02",
+    "verdict": "ADDED",
+    "old": "(15-20, 20-25, 25-30+, 30-40+ by age bracket)",
+    "new": "(15-20, 20-25, 25-30+ by age bracket)",
+    "why": "I chose Codex’s text. The last example repeats the erroneous pooled over-40 target in M47, which neither Goldman’s year-specific model nor Cobo’s older cohort supplies.",
+    "source": {
+      "doc": "",
+      "file": "https://academic.oup.com/humrep/article/33/12/2222/5151364",
+      "quote": "the plateau is reached much earlier in older patients, and success rates almost half (~50% CLBR)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 97,
+    "finding": "review:D09/M43",
+    "asset": "TT-D09-02",
+    "verdict": "ADDED",
+    "old": " (Modeling Estimates, Goldman 2017/Cobo 2018)",
+    "new": "",
+    "why": "Two cells explicitly cite Doyle’s cohort efficiencies. Removing the parenthetical avoids attributing every cell to Goldman and Cobo.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2021-Evidence-based_outcomes_after_oocyte_cryopreservation_for_donor.txt",
+      "quote": "The authors estimated live birth efﬁciency per\nwarmed oocyte by age group and found that oocyte efﬁciency\ndecreased with increasing age (7.4% for women <30 years,\n7.0% for women 30–34 years, 6.5% for women 35–37 years,\n5.2% for women R38 years)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 98,
+    "finding": "review:D09/M47",
+    "asset": "TT-D09-02",
+    "verdict": "ADDED",
+    "old": "30-40+ (diminishing returns)",
+    "new": "No pooled estimate for >40",
+    "why": "At the row’s upper rate of 2%, 40 independent attempts yield about 55%, well below the 70% target. Goldman reports single years above 35, and Cobo’s curves split at 35.",
+    "source": {
+      "doc": "",
+      "file": "https://academic.oup.com/humrep/article/32/4/853/2968357; https://academic.oup.com/humrep/article/33/12/2222/5151364",
+      "quote": "stratified by year above age 35. […] ≤35 year. in green and >35 year. in blue"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 99,
+    "finding": "review:D09/M54",
+    "asset": "D09-003",
+    "verdict": "ADDED",
+    "old": "For leukemia, timing harvest after preconditioning chemotherapy reduces contamination risk (18 transplants, 9 live births, zero recurrences).",
+    "new": "In the six-patient leukemia series, tissue was banked in remission before conditioning. The 2024 review reported 9 live births and no leukemia relapses across 18 cases.",
+    "why": "Conditioning followed banking, so it could not clear the stored cortex. Table 3 includes repeat births to individual patients, which is why the count of nine refers to births.",
+    "source": {
+      "doc": "",
+      "file": "https://www.ajog.org/article/S0002937823006026/pdf#page=6",
+      "quote": "were in remission and scheduled for conditioning chemotherapy […] 18 cases overall, with 9 cases resulting in live births, with no report of leukemia relapse"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 100,
+    "finding": "review:D09/M56",
+    "asset": "D09-013",
+    "verdict": "ADDED",
+    "old": "However, when tissue is removed after preconditioning chemotherapy (which reduces or eliminates circulating malignant cells), the evidence is reassuring: 18 transplants with 9 live births and zero recurrences. The single reported recurrence in OTC history",
+    "new": "In the six-patient leukemia series, tissue was banked in remission before conditioning. The 2024 review reported 9 live births and no leukemia relapses across 18 cases. The recurrence cited by ASRM",
+    "why": "The stem and mechanism already place banking before conditioning. A later cohort reported an ALL relapse of uncertain graft origin, so the statement is limited to the recurrence ASRM cited, and back.keyNumbers[1] needs the same limit.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/37666382/; src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt; https://haematologica.org/article/view/12173",
+      "quote": "induced into remission by nongonadotoxic induction chemotherapy before undergoing ovarian tissue cryopreservation. […] One case of recurrent cancer has been reported posttransplant in a patient who had ovarian tissue frozen/transplanted in the setting of an ovarian granulosa cell tumor (42). […] Patient n. 7 experienced a medullary relapse of B-cell ALL 13.7 months post OTT"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 101,
+    "finding": "review:D09/M58",
+    "asset": "D09-013",
+    "verdict": "ADDED",
+    "old": "the data show zero recurrences when tissue is removed after preconditioning chemo",
+    "new": "the 2024 review reported no leukemia relapses in 18 cases",
+    "why": "The trap attributes the absence of relapse to a harvest sequence the series did not use. Retain the card’s dated result and its advice to weigh risks and benefits.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/37666382/; src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Following cryopreservation […] all women received high-dose multiagent alkylating preconditioning chemotherapy […] There have been 18 reported transplants in leukemic patients with nine resulting in live births, and there have been no cases of recurrence (49)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 102,
+    "finding": "review:D09/M65",
+    "asset": "D09-036",
+    "verdict": "ADDED",
+    "old": ", especially when tissue was harvested after preconditioning chemotherapy",
+    "new": " and oncology review",
+    "why": "The series banked tissue before conditioning, and ASRM supports oncology review before reimplantation. The same timing error in back.answer needs a separate correction.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/37666382/; src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Following cryopreservation […] all women received high-dose multiagent alkylating preconditioning chemotherapy […] Before undertaking ovarian tissue cryopreservation or transplantation, consultation with the patient's medical oncologist is appropriate to understand risks related to transplantation and potential options for tissue screening (46, 47)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 103,
+    "finding": "review:D09/M67",
+    "asset": "TS-D09-03",
+    "verdict": "ADDED",
+    "old": "The leukemia data are particularly reassuring: 18 transplants with 9 live births and ZERO recurrences. The key detail is that the tissue was removed after preconditioning chemotherapy",
+    "new": "The 2024 review reported 9 live births and no leukemia relapses across 18 cases. In the six-patient series, tissue was banked in remission before conditioning",
+    "why": "The summary’s own evidence section separates the 18 reviewed cases from the six patients in remission at collection. Conditioning came after banking, while the proposed effect of initial therapy remains a hypothesis.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/37666382/; src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Following cryopreservation of 66% to 100% of an ovarian cortex with a slow freezing method, all women received high-dose multiagent alkylating preconditioning chemotherapy […] There have been 18 reported transplants in leukemic patients with nine resulting in live births, and there have been no cases of recurrence (49)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 104,
+    "finding": "review:D09/M127",
+    "asset": "TS-D09-03",
+    "verdict": "ADDED",
+    "old": "mean time to first ovulation at approximately 19 weeks",
+    "new": "a median time of 19 weeks to FSH <25 IU/L",
+    "why": "I chose Codex’s text. Khattak measured the median time to FSH recovery, whereas the passage reports mean time to first ovulation.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/35199164/",
+      "quote": "The median time to return of FSH to a value <25 IU/l was 19 weeks"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 105,
+    "finding": "review:D09/M128",
+    "asset": "TS-D09-03",
+    "verdict": "ADDED",
+    "old": "at a mean of 19 weeks post-transplant, and an average duration of ovarian function",
+    "new": "(median time to FSH <25 IU/L, 19 weeks), and a median duration of graft function",
+    "why": "The 2022 review reports both intervals as medians and supports the recovery proportion. The mean still appears in knowCold[3], outside this span.",
+    "source": {
+      "doc": "",
+      "file": "https://academic.oup.com/humupd/article-pdf/28/3/400/43518401/dmac003.pdf#page=4",
+      "quote": "A decrease in FSH below 25 IU/l was achieved in 72% (135/187 women). […] The median time to return of FSH to a value <25 IU/l was 19 weeks […] The median duration of graft function was 2.5 years"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 106,
+    "finding": "review:D10/M18",
+    "asset": "D10-043",
+    "verdict": "ADDED",
+    "old": "The answer depends entirely on the external contour: normal = U2 (resectable), abnormal = U3 (not resectable hysteroscopically).",
+    "new": "A complete septum with a normal external contour (U2b) is amenable to hysteroscopic incision. In bicorporeal septate uterus (U3c), only the septate component is amenable to hysteroscopic incision.",
+    "why": "I chose codex because the blanket exclusion of hysteroscopy for U3 contradicts back.edgeCases. CONUTA permits hysteroscopic treatment of the septate element in U3c.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2013-Mullerian_Classification_CONUTA.txt; src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "Septate is defined as the uterus with normal outline and an internal indentation at the fundal midline exceeding 50 % of the uterine wall thickness. […] Class U2b or complete septate uterus characterized by the existence of a septum fully dividing the uterine cavity up to the level of the internal cervical os. […] Class U3c or bicorporeal septate uterus characterized by the presence of an absorption defect in addition to the main fusion defect. […] these patients could be partially treated by hysteroscopic cross section of the septate element of the defect. […] It is recommended to offer hysteroscopic septum incision to patients with a septum and a history of recurrent miscarriage in a shared decision-making model"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 107,
+    "finding": "review:D10/M19",
+    "asset": "D10-014",
+    "verdict": "ADDED",
+    "old": "Peritoneal non-closure (~16% adhesion rate) produces fewer adhesions than closure (~22%).",
+    "new": "Laparotomy closure-site adhesions occurred in ~16% without peritoneal closure and ~22% with closure (NS).",
+    "why": "I chose agy because the laparotomy study found no significant difference at the incision site. The general claim that non-closure reduces adhesions also conflicts with the cesarean finding in back.pearls[2].",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2019-Postoperative_adhesions_in_gynecologic_surgery_a_committee.txt; https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=2964783&retmode=xml",
+      "quote": "Whether parietal peritoneal closure is necessary or advisable remains controversial (36–39). Evidence suggests that the incidence of adhesions at the site of closure after laparotomy is approximately 22% with peritoneal closure and 16% without peritoneal closure (36). […] However, parietal peritoneal closure at primary cesarean delivery has been observed to yield signiﬁcantly fewer dense and ﬁlmy adhesions (39). […] incidence of these adhesions was not statistically different"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 108,
+    "finding": "review:D10/M22",
+    "asset": "D10-034",
+    "verdict": "ADDED",
+    "old": "Peritoneal NON-closure has lower adhesion rates (~16%) than closure (~22%) because suturing causes additional trauma and ischemia to the peritoneal edge.",
+    "new": "Laparotomy closure-site adhesions occurred in ~16% without peritoneal closure and ~22% with closure (NS).",
+    "why": "I chose agy because the study found no significant difference and the pearl attributes a preventive effect to avoiding suture trauma. The observed rates apply to the laparotomy site.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2019-Postoperative_adhesions_in_gynecologic_surgery_a_committee.txt; https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=2964783&retmode=xml",
+      "quote": "Whether parietal peritoneal closure is necessary or advisable remains controversial (36–39). Evidence suggests that the incidence of adhesions at the site of closure after laparotomy is approximately 22% with peritoneal closure and 16% without peritoneal closure (36). […] incidence of these adhesions was not statistically different"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 109,
+    "finding": "review:D10/M23",
+    "asset": "TS-D10-06",
+    "verdict": "ADDED",
+    "old": "non-closure produces approximately 16% adhesion incidence at the closure site versus approximately 22% with closure, favoring non-closure",
+    "new": "after laparotomy, closure-site adhesions occurred in approximately 16% without peritoneal closure and 22% with closure, a nonsignificant difference",
+    "why": "The nonsignificant laparotomy comparison establishes no benefit from non-closure. Keep the introduction and the separate cesarean finding.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2019-Postoperative_adhesions_in_gynecologic_surgery_a_committee.txt; https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=2964783&retmode=xml",
+      "quote": "Whether parietal peritoneal closure is necessary or advisable remains controversial (36–39). Evidence suggests that the incidence of adhesions at the site of closure after laparotomy is approximately 22% with peritoneal closure and 16% without peritoneal closure (36). […] incidence of these adhesions was not statistically different"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 110,
+    "finding": "review:D10/M25",
+    "asset": "D01-018",
+    "verdict": "ADDED",
+    "old": "biopsy of the resected segment reveals salpingitis isthmica nodosa or obliterative fibrosis in 93% of cases, indicating true structural disease",
+    "new": "presume anatomic occlusion and stop the attempt. In one surgical series, 93% of excised segments were abnormal, most commonly showing obliterative fibrosis, chronic salpingitis or salpingitis isthmica nodosa",
+    "why": "I chose agy because a failed attempt ends without biopsy and the 93% figure covers abnormalities in excised segments, including chronic salpingitis as in back.pearls[1]. D10-F006 records 27–29 correct the same error and D01 has no overlapping record or finding.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-Role_of_tubal_surgery_in_the_era.txt; https://pubmed.ncbi.nlm.nih.gov/1936314/",
+      "quote": "If the obstruction is not overcome by tubal cannulation with gentle pressure, a true anatomic occlusion is assumed, and the procedure is terminated. Excision of the proximal tubes in cases of failed tubal cannulation revealed salpingitis isthmica nodosa, chronic salpingitis, or obliterative ﬁbrosis in 93% of patients (25). […] excised cornual and isthmic tubal segments revealed abnormalities in 93% of specimens. […] Obliterative fibrosis (61%), chronic salpingitis (57%), and salpingitis isthmica nodosa (42%)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 111,
+    "finding": "review:D10/M30",
+    "asset": "TS-D10-04",
+    "verdict": "ADDED",
+    "old": "proceed to IVF",
+    "new": "if bilateral occlusion persists, favor IVF over resection and microsurgical anastomosis",
+    "why": "The blanket IVF directive conflicts with boardTraps[4] on isolated unilateral occlusion. ASRM expresses a preference over reconstructive surgery when intervention is needed.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-Role_of_tubal_surgery_in_the_era.txt",
+      "quote": "Excision of the proximal tubes in cases of failed tubal cannulation revealed salpingitis isthmica nodosa, chronic salpingitis, or obliterative ﬁbrosis in 93% of patients (25). In these cases, IVF is preferred over resection and microsurgical anastomosis. […] Therefore, there is no requirement for intervention with a unilateral proximal tubal obstruction with no distal abnormalities."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 112,
+    "finding": "review:D10/M55",
+    "asset": "TS-D10-08",
+    "verdict": "ADDED",
+    "old": "hypotonic solutions (glycine, sorbitol, mannitol)",
+    "new": "hypotonic solutions (glycine, sorbitol)",
+    "why": "I chose codex because the BSGE/ESGE guideline classifies 5% mannitol as isotonic. Removing that example preserves both valid hypotonic media.",
+    "source": {
+      "doc": "",
+      "file": "https://esge.org/wp-content/uploads/2025/04/2016-ESGE-BSGE-Guideliens-on-distension-media.pdf#page=8",
+      "quote": "isotonic are 0.9 % normal saline, Ringer’s lactate and 5 % mannitol. […] hypotonic are 1.5 % Glycine, 3 % sorbitol and 5 % dextrose"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 113,
+    "finding": "review:D10/M62",
+    "asset": "TS-D10-11",
+    "verdict": "ADDED",
+    "old": "reaches zero",
+    "new": "falls into the laboratory’s nonpregnant range",
+    "why": "A literal zero sets a different stopping rule from the assay-defined nonpregnant level used by ACOG and the multidose paragraph. The original timing describes a possible duration.",
+    "source": {
+      "doc": "",
+      "file": "https://gynerisq.fr/wp-content/uploads/2018/12/ACOG-2018_GEU.pdf#page=7",
+      "quote": "hCG levels should be serially monitored until a nonpregnancy level (based upon the reference laboratory assay) is reached (51)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 114,
+    "finding": "review:D10/M68",
+    "asset": "TS-D10-01",
+    "verdict": "ADDED",
+    "old": "The addition of categories 2, 7, 8, and 9",
+    "new": "The numbers here indicate list order only. The addition of the last three groups",
+    "why": "MAC identifies the last three entries as additions, while the text also counts cervical agenesis. Keep the existing list and make its numbering local to the topic.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "In addition, the categories were modiﬁed to include three additional groups: longitudinal vaginal septum, transverse vaginal septum, and complex anomalies. […] Unlike the AFS classiﬁcation, anomaly categories are no longer numbered but instead are identiﬁed by descriptive terminology:"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 115,
+    "finding": "review:D10/M70",
+    "asset": "TS-D10-13",
+    "verdict": "ADDED",
+    "old": "While the septate uterus (Category 6)",
+    "new": "Category numbers here refer to the order of names in ASRM’s unnumbered list. While the septate uterus",
+    "why": "The numbered labels in the prose and table imply official MAC codes. The first reference can explain that these numbers follow the order of the ASRM list, which differs from the order of discussion here.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "Unlike the AFS classiﬁcation, anomaly categories are no longer numbered but instead are identiﬁed by descriptive terminology:"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 116,
+    "finding": "review:D10/M71",
+    "asset": "TT-D10-01",
+    "verdict": "ADDED",
+    "old": "MAC Category",
+    "new": "Position in step 1 list",
+    "why": "I chose codex because the header incorrectly presents numbers as MAC categories. All six values match the list in step 1, and the separate reference to category 9 in step 5 needs the same interpretation.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "Unlike the AFS classiﬁcation, anomaly categories are no longer numbered but instead are identiﬁed by descriptive terminology:"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 117,
+    "finding": "review:D11/M23",
+    "asset": "D11-028",
+    "verdict": "ADDED",
+    "old": "its consent-form-defined process and seek legal guidance",
+    "new": "its written disposition policy developed with legal counsel",
+    "why": "The board trap makes separate legal consultation a prerequisite for each case. ASRM advises seeking counsel when developing the policy, as the revised answer explains.",
+    "source": {
+      "doc": "",
+      "file": "https://www.asrm.org/practice-guidance/ethics-opinions/disposition-of-unclaimed-embryos-an-ethics-committee-opinion-2021/",
+      "quote": "Programs should seek legal advice about developing and communicating these policies"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 118,
+    "finding": "review:D11/M25",
+    "asset": "TS-D14-02",
+    "verdict": "ADDED",
+    "old": "The six disposition options that must be presented are: (1) continued cryostorage, (2) thaw and discard, (3) donation to another patient or couple for reproduction, (4) donation for research, (5) compassionate transfer (non-viable transfer for emotional closure)",
+    "new": "Topics for discussion include (1) continued cryostorage, (2) thaw and discard, (3) donation to another patient or couple for reproduction, (4) donation for research, (5) compassionate transfer, if offered (transfer of potentially viable embryos when pregnancy is neither intended nor expected)",
+    "why": "ASRM describes possible disposition choices and allows clinics to decline compassionate transfer. The embryos may be viable even though pregnancy is neither intended nor expected.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/compassionate-transfer-patient-requests-for-embryo-transfer-for-nonreproductive-purposes.txt",
+      "quote": "Patient requests to transfer potentially viable embryos into their bodies in a location or at a time when pregnancy is not expected to occur, and when pregnancy is not the intended outcome, is deemed a request for ‘‘compassionate transfer.’’ […] It is ethical for physicians to honor or decline such requests if they do so in a nondiscriminatory and unbiased manner. […] Dispositional options for supernumerary embryos may include: donation for research or training; donation to another individual or couple for the purpose of reproduction; laboratory discard; continued storage; and release to patients for disposal outside of the clinic (2)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 119,
+    "finding": "review:D11/M26",
+    "asset": "TS-D14-10",
+    "verdict": "ADDED",
+    "old": "The fundamental principle is that embryo disposition consent must be obtained BEFORE embryos are created. The six disposition options that must be presented are: (1) continued cryostorage, (2) thaw and discard, (3) donation to another patient or couple for reproduction, (4) donation for research, (5) compassionate transfer (non-viable transfer for emotional closure), and (6) disposition in case of death, divorce, separation, incapacitation, or inability to agree between partners. These six options form a closed set for board purposes.",
+    "new": "Obtain written disposition instructions before treatment or at cryopreservation. Discuss continued storage, thaw and discard, donation for reproduction or research, and the clinic’s policy on compassionate transfer. This involves transferring potentially viable embryos when pregnancy is neither intended nor expected. Address death, divorce, separation, incapacity and disagreement between partners.",
+    "why": "I chose Codex’s text because ASRM permits instructions at cryopreservation and lists options beyond the purported closed set. Calling the transfer nonviable also contradicts the summary’s warning about unintended implantation.",
+    "source": {
+      "doc": "",
+      "file": "https://www.asrm.org/practice-guidance/ethics-opinions/disposition-of-unclaimed-embryos-an-ethics-committee-opinion-2021/; src/asrm_2026/compassionate-transfer-patient-requests-for-embryo-transfer-for-nonreproductive-purposes.txt; https://www.law.cornell.edu/nyctap/I98_0049.htm",
+      "quote": "before the first treatment cycle (3), at the time of cryopreservation, or both (4). […] Patient requests to transfer potentially viable embryos into their bodies in a location or at a time when pregnancy is not expected to occur, and when pregnancy is not the intended outcome, is deemed a request for ‘‘compassionate transfer.’’ […] Dispositional options for supernumerary embryos may include: donation for research or training; donation to another individual or couple for the purpose of reproduction; laboratory discard; continued storage; and release to patients for disposal outside of the clinic (2). […] Clinics should develop policies and procedures for handling requests for compassionate transfer of embryos, including requirements for written informed consent, and make these written policies available to all patients. […] death, disappearance or incapacity of one or both partners"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 120,
+    "finding": "review:D11/M29",
+    "asset": "D11-029",
+    "verdict": "ADDED",
+    "old": "gestational carrier age limit of 45",
+    "new": "preferred age range of 21–45 years",
+    "why": "Calling 45 a cutoff conflicts with ASRM’s stated preference and the card’s first key number, which allows older carriers after risk disclosure.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2022-Recommendations_for_practices_using_gestational_carriers_a.txt",
+      "quote": "Carriers must be of legal age, and preferably between the\nages of 21 and 45 years. Certain situations may dictate\nthe use of a carrier older than 45 years, but all parties\ninvolved must be informed about the potential risks of\npregnancy with advancing maternal age."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 121,
+    "finding": "review:D11/M30",
+    "asset": "D11-029",
+    "verdict": "ADDED",
+    "old": "Mortality risk is approximately 5-7x higher than for women aged 25-29.",
+    "new": "US data show higher maternal mortality at ages 45–49 and 50–54 than at ages 25–29.",
+    "why": "I chose Codex’s text because Table 1 shows that both older age groups had more than seven times the maternal mortality rate at ages 25–29. The replacement preserves the outcome and comparison group.",
+    "source": {
+      "doc": "",
+      "file": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0316578&type=printable",
+      "quote": "Maternal Deaths per 100,000 Births […] 25–29 4,673 (22.0) 22,582,967 (28.0) 20.7 […] 45–49 863 (4.1) 138,733 (0.2) 622.1 […] 50–54 941 (4.4) 11,771 (0.0) 7,994.2"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 122,
+    "finding": "review:D11/M46",
+    "asset": "TS-D11-03",
+    "verdict": "ADDED",
+    "old": "using either the PAI",
+    "new": "using an instrument such as the PAI",
+    "why": "The prose requires one of two named inventories. ASRM lists them as examples, consistent with the abbreviated parenthetical lists elsewhere in the summary.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2022-Recommendations_for_practices_using_gestational_carriers_a.txt",
+      "quote": "The evaluation includes standardized, empirically validated\ntesting that is designed for the assessment and/or screening\nof mental and behavioral disorders, which should adhere to\nthe established standards of professional and ethical practice (12). The examples of assessments include personality\ninventories (i.e., Personality Assessment Inventory, Minnesota Multiphasic Personality Inventory) (13, 14)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 123,
+    "finding": "review:D11/M51",
+    "asset": "D11-013",
+    "verdict": "ADDED",
+    "old": "Sperm washing reduces but does not eliminate transmission.",
+    "new": "Whether sperm washing reduces CMV transmission risk is unknown.",
+    "why": "I chose Codex’s text because the card turns a laboratory finding into a claim of fewer recipient infections. The study measured residual viral DNA, and Santos et al. explicitly state that the effect of washing on clinical transmission is unknown.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/21848886/; https://pmc.ncbi.nlm.nih.gov/articles/PMC11841285/",
+      "quote": "PS gradient failed to remove CMV in 89.36% […] the impact of standard sperm washing […] in reducing CMV transmission risk during fertility treatment is unknown."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 124,
+    "finding": "review:D11/M56",
+    "asset": "TT-D11-01",
+    "verdict": "ADDED",
+    "old": "120 days from symptom onset; Zika diagnosis -- 6 months",
+    "new": "120 days from symptom onset or diagnosis, whichever is later",
+    "why": "Counting from onset alone ends the West Nile deferral early when diagnosis comes later, and FDA withdrew its Zika screening guidance. The smallpox entry already mentions both 21 days and scab separation.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt; https://www.fda.gov/vaccines-blood-biologics/tissue-tissue-products/information-human-cell-tissue-and-cellular-and-tissue-based-product-hctp-establishments-regarding",
+      "quote": "Individuals who have had a medical diagnosis or suspicion\nof West Nile virus (WNV) infection (on the basis of symptoms and/or laboratory test results or conﬁrmed WNV\nviremia) should be deferred for 120 days after the onset\nof symptoms or diagnosis, whichever is later. […] Because ZIKV is no longer an RCDAD, HCT/P establishments may discontinue screening donors for ZIKV and revise their relevant procedures to reflect this change."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 125,
+    "finding": "review:D12/M22",
+    "asset": "D12-025",
+    "verdict": "ADDED",
+    "old": "Always check LH on trigger day in patients with hypothalamic suppression:",
+    "new": "In patients with hypothalamic suppression, if trigger-day LH is measured,",
+    "why": "ESHRE §15.2.4 advises against trigger-day LH testing in the agonist-triggered freeze-all cycle this card recommends. Codex’s wording removes the mandate and preserves the risk estimate corrected by D01 record 93.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "It is not recommended to measure serum oestradiol,\nprogesterone or luteinizing hormone levels on the day of a\nGnRH agonist trigger in freeze-all cycles. [2025]"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 126,
+    "finding": "review:D12/M27",
+    "asset": "D12-031",
+    "verdict": "ADDED",
+    "old": "This is entirely preventable",
+    "new": "A suboptimal response cannot be ruled out",
+    "why": "Meyer et al. estimated a residual 0.2% suboptimal response rate even if agonist-only triggering were restricted to patients with trigger-day LH ≥0.5. The pearl’s guarantee contradicts that finding.",
+    "source": {
+      "doc": "",
+      "file": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=26149355&retmode=xml",
+      "quote": "would have reduced the rate of suboptimal response from 5.2% to 0.2%."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 127,
+    "finding": "review:D13/M14",
+    "asset": "D13-034",
+    "verdict": "ADDED",
+    "old": " Why is the combined RR (64.7) far greater than the product of individual RRs?",
+    "new": "",
+    "why": "The second question treats a crude odds ratio of 64.7 as an RR and asks for a mechanistic explanation of its excess over a product computed with OC estimates from other studies. I accept agy’s deletion because the remaining question has one best answer, the dual effect on the APC pathway, and three plausible, parallel distractors.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2016-Combined_hormonal_contraception_and_the_risk_of.txt and https://stacks.cdc.gov/view/cdc/261419/cdc_261419_DS2.pdf#page=3",
+      "quote": "RR of VTE (16, 17):\nNon-use vs. 1st generation (norethindrone COC) users: 3.2 (95% CI, 2.0–5.1)\nNon-use vs. 2nd generation (levonorgestrel COC) users: 2.8 (95% CI, 2.0–4.1)\n[…]\nFactor V Leiden: 2.6 no OC, 64.7 1st/2nd generation, 29.6 3rd generation\nOther heritable thrombophilia: 2.6 no OC, 63.3 1st/2nd generation; 52.5\n3rd generation (28)\n[…]\nFactor V Leiden   COC   Cases/controls   VTE crude OR (95% CI)\n[…]\nYes   1st and 2nd gen   9/1   64.7 (6.0-693.8)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 128,
+    "finding": "review:D13/M15",
+    "asset": "D13-034",
+    "verdict": "ADDED",
+    "old": "CHC concurrently depletes protein S by 15-30%, further impairing whatever residual APC activity exists. The result is that the dominant natural anticoagulant pathway is functionally ablated. Third-generation progestins (desogestrel, gestodene) produce slightly greater protein S reduction than levonorgestrel, explaining why FVL + 3rd-gen CHC (RR 29.6) differs from FVL + 1st/2nd-gen (RR 64.7).",
+    "new": "COCs can lower protein S and further impair APC-mediated anticoagulation.",
+    "why": "I accept agy’s full replacement because the trial found varying degrees of APC resistance and little change in total protein S on levonorgestrel, whereas the card claims functional ablation and a 15–30% fall. Greater APC resistance with desogestrel cannot explain the lower third-generation point estimate in the card’s pearl.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/14551147/ and https://ashpublications.org/blood/article-pdf/103/3/927/1695219/zh800304000927.pdf (Table 2 and discussion) and src/asrm_flow/PractG-2016-Combined_hormonal_contraception_and_the_risk_of.txt",
+      "quote": "Compared with levonorgestrel, desogestrel-containing OCs significantly decreased protein S and increased activated protein C (APC) resistance in both groups.\n[…]\ntotal protein S hardly changes\n[…]\nFactor V Leiden: 2.6 no OC, 64.7 1st/2nd generation, 29.6 3rd generation"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 129,
+    "finding": "review:D13/M67",
+    "asset": "SEM-110",
+    "verdict": "ADDED",
+    "old": "2.5-4.0 for current users vs non-users. Risk was highest in the first year of use and declined with continued use. Synergistic risk with factor V Leiden (OR ~35 for OCP + FVL heterozygosity)",
+    "new": "3.10 for users vs non-users and 15.62 for the combination of OCP use and factor V Leiden",
+    "why": "Wu et al. reported pooled ORs of 3.10 for OC use and 15.62 for OC use with FVL, without separate analyses by zygosity or year of use. The estimate near 35 came from the individual Leiden study.",
+    "source": {
+      "doc": "",
+      "file": "https://eprints.gla.ac.uk/4271/1/oral2contraceptives_hormone_replacement.pdf#page=5 and src/seminal_abstracts/batch_2.txt and src/seminal_abstracts/batch_1.txt",
+      "quote": "among oral contraceptive users were almost three times greater\nthan that of non-users (OR 3.10; 95% CI 2.17 to 4.42).\n[…]\nFor oral contraceptive \nuse, significant associations of the risk of venous thromboembolism were found \nin women with factor V Leiden (OR 15.62; 95%CI 8.66 to 28.15)\n[…]\nCompared with women who did not use oral \ncontraceptives and were not carriers of the mutation, the risk of thrombosis \namong those with both risk factors was increased more than 30-fold (34.7 \n[7.8-154])."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 130,
+    "finding": "review:D15/M15",
+    "asset": "D15-028",
+    "verdict": "ADDED",
+    "old": "with minimum 30 cases -- this dataset meets that threshold for ICSI but is marginal for IVF (12 cases)",
+    "new": "and suggests 30 cases as an initial guide. This dataset includes 30 ICSI cases but only 12 IVF cases",
+    "why": "Vienna leaves the minimum to each laboratory based on indicator stability. The comparison incorrectly treats 30 ICSI cases as passing a fixed threshold and 12 IVF cases as falling short.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2017-Vienna_Consensus_Lab_KPIs.txt",
+      "quote": "Regarding frequency of data collection for indicators, it was the\nconsensus opinion that this should be done, ideally, on a monthly\nbasis. However, it was recognized that this is not always practical,\nbased on caseload, and therefore either a longer timeframe or a\nspeciﬁc predetermined number of cases might be used instead.\nThe minimum number will depend on the stability of the indicator\nand will need to be developed by the laboratory, although an initial\ndataset of 30 cases could be used as a guideline."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 131,
+    "finding": "review:D15/M18",
+    "asset": "TS-D15-05",
+    "verdict": "ADDED",
+    "old": ", with a minimum dataset of 30 cases per evaluation period",
+    "new": " and suggests 30 cases as an initial guide",
+    "why": "Vienna recommends monthly collection but lets the laboratory set the minimum. The sentence turns a suggested starting sample into a requirement for every evaluation period.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2017-Vienna_Consensus_Lab_KPIs.txt",
+      "quote": "Regarding frequency of data collection for indicators, it was the\nconsensus opinion that this should be done, ideally, on a monthly\nbasis. However, it was recognized that this is not always practical,\nbased on caseload, and therefore either a longer timeframe or a\nspeciﬁc predetermined number of cases might be used instead.\nThe minimum number will depend on the stability of the indicator\nand will need to be developed by the laboratory, although an initial\ndataset of 30 cases could be used as a guideline."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 132,
+    "finding": "review:D15/M19",
+    "asset": "TS-D15-05",
+    "verdict": "ADDED",
+    "old": "Monthly KPI data collection recommended; minimum dataset of 30 cases per evaluation",
+    "new": "Monthly KPI data collection recommended, with 30 cases as an initial guide",
+    "why": "I accept codex’s wording. It preserves the monthly data collection recommendation and corrects the same false minimum as M18.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2017-Vienna_Consensus_Lab_KPIs.txt",
+      "quote": "Regarding frequency of data collection for indicators, it was the\nconsensus opinion that this should be done, ideally, on a monthly\nbasis. However, it was recognized that this is not always practical,\nbased on caseload, and therefore either a longer timeframe or a\nspeciﬁc predetermined number of cases might be used instead.\nThe minimum number will depend on the stability of the indicator\nand will need to be developed by the laboratory, although an initial\ndataset of 30 cases could be used as a guideline."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  },
+  {
+    "n": 133,
+    "finding": "review:D15/M26",
+    "asset": "TS-D15-10",
+    "verdict": "ADDED",
+    "old": "NO LBR difference (RR 0.95, 0.85-1.07)",
+    "new": "no clear difference in live birth or ongoing pregnancy",
+    "why": "Cochrane found no clear difference overall, and the OR of 0.91 applies only to three trials comparing still time-lapse images with conventional assessment. The same unsupported RR remains in sections[2].content (deferred M25).",
+    "source": {
+      "doc": "",
+      "file": "https://www.cochrane.org/evidence/CD011320_time-lapse-systems-embryo-incubation-and-embryo-assessment-couples-undergoing-vitro-fertilisation; src/eshre_flow/ESHRE-2023-ART_Add_Ons.txt",
+      "quote": "There is insufficient good-quality evidence of differences in live birth or ongoing pregnancy […] From available data, no significant difference was\nobserved when comparing TLI with morphological assessment of\nstill TLI images versus conventional incubation and assessment\nwith regards to LBR/OPR (OR 0.91; 95% CI 0.67 to 1.23; 3 RCTs;\nn ¼ 826; I2 ¼ 33%; low-quality evidence)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting set the text."
+    }
+  },
+  {
+    "n": 134,
+    "finding": "review:D15/M47",
+    "asset": "TS-D15-08",
+    "verdict": "ADDED",
+    "old": "Anonymous donors go through the full eligibility determination process with quarantine before any tissue is released.",
+    "new": "Anonymous sperm and oocyte donors must be eligible. The six-month quarantine applies to anonymous donor sperm.",
+    "why": "I accept agy’s wording. The blanket statement conflicts with the overview and conflates the hold pending donor eligibility with the six-month quarantine for anonymous donor sperm.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt; https://www.law.cornell.edu/cfr/text/21/1271.60",
+      "quote": "Nondirected (anonymous)\nsperm donor […] 6-mo quarantine with\nrepeat infectious-disease\ntesting\nU Must be eligible to use\ntissue […] Nondirected (anonymous): must be eligible\nto use tissue […] Quarantine of oocytes is not required\nby the FDA for nondirected or directed donation. […] You must quarantine semen from anonymous donors until the retesting required under § 1271.85(d) is complete."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Second pass: both reviewers proposed a correction of this passage in different words; vetting chose between them."
+    }
+  }
+]

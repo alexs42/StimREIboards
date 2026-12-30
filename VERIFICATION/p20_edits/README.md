@@ -6,7 +6,7 @@ Each JSON file in this folder is a packet of text corrections that has been appl
 node _apply_content_edits.js VERIFICATION/p20_edits/<packet>.json --write
 ```
 
-Running a packet again changes nothing. Without `--write` the script only reports.
+Without `--write` the script only reports. Running a packet again changes nothing: a record whose correction is already in place is counted as done. The packets were applied in the order listed in `ORDER.txt`, and `node _replay_content_edits.js` rebuilds the data from the v0.99 files plus all packets and confirms that the result is identical to the data files in the repository.
 
 ## How a packet is made
 
@@ -51,8 +51,24 @@ Rules applied throughout: only errors are corrected; well-written, mostly correc
 | `D12.json` | v0.99.8 | OHSS and complications of ART (22 findings). LH below 15 IU/L is a post-trigger response measure, not a trigger-day risk factor; follitropin delta dosing and its trial endpoints; severe versus critical OHSS features and the order of resuscitation; race is described as a risk marker in registry data, not a dosing rule; the Davies birth-defect statistics recomputed from the paper; methotrexate in heterotopic pregnancy; cancer counselling follows the 2024 guideline; cancellation thresholds in ovulation induction. | 100 | 17 |
 | `D03.json` | v0.99.8 | PCOS (18 findings; drafted by Codex, reviewed by agy and a separate Codex run). The 2023 international guideline replaces the 2012 consensus where they differ: miscarriage risk is increased compared with women without PCOS; GLP-1 agonists may be used for weight management; adolescent criteria; metformin is not for OHSS prevention in antagonist cycles; letrozole versus clomiphene results stated by endpoint; the OHSS tutorial no longer offers a dual trigger to the high-risk patient. | 90 | 4 |
 | `D02.json` | v0.99.9 | ART (12 findings; drafted by Codex, reviewed by agy and a separate Codex run). STAR and the Yan trial reported by their endpoints; PGT adoption figures cover all PGT; prenatal testing after mosaic transfer is offered and the mosaic ranking follows the ASRM table; blastocyst versus cleavage-stage live birth is the pooled estimate; the live-birth comparison and monozygotic-twin rates are no longer reversed; Davies malformation figures; Y-deletion inheritance; heterotopic pregnancy; the ASRM embryo-transfer table and "favorable prognosis" criteria; 5T penetrance rises with TG12 or TG13. | 111 | 18 |
+| `S2.json` | v0.99.10 | Second pass, all domains. Passages that both reviewers independently wanted corrected but worded differently, vetted one by one. Examples: IVF is third-line for anovulatory PCOS (2023 guideline); Turner syndrome mortality "1% or higher"; closure-site adhesion figures; mannitol is not a hypotonic distension medium; hepatitis C donor testing; several trial descriptions. | 122 | 12 |
+
+## What was proposed and not applied
+
+`not_applied.json` lists 610 corrections that reviewers proposed and that were not applied and not judged wrong:
+
+| Status | Count | Meaning |
+|---|---|---|
+| one reviewer only; not vetted | 353 | Proposed by Codex or by agy alone for a passage outside the flagged findings. Never checked by anyone else. |
+| deferred at vetting | 138 | The passage may be wrong, but the governing document was not on hand (drug labels, ACOG and Endocrine Society guidelines, FDA rules, the ISSCR guidelines), or the fix would rebuild a quiz item. |
+| left to another packet | 72 | Vetting found that another domain's packet owned the passage. Not re-checked afterwards. |
+| held by the editor | 47 | Accepted at vetting and held back: see Open points. |
+
+These are leads for a later round, not established errors.
 
 ## Open points
+
+- **GLP-1 drugs and pregnancy.** Reviewers proposed replacing "pregnancy category X" with wording from the 2023 PCOS guideline (effective contraception; safety data lacking). The ASRM 2021 obesity opinion that the app cites uses "category X", and an earlier correction restored it; held.
 
 - **Radiation thresholds (fertility preservation).** No document in the working set gives the four dose thresholds the app teaches. They were left as the standard teaching figures; reviewers' proposals to soften them from case reports were not applied.
 
