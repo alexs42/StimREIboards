@@ -701,7 +701,7 @@
           {
             "label": "GnRH antagonist protocol, low-dose gonadotropins (100-150 IU) with letrozole co-treatment, GnRH agonist trigger, cabergoline from trigger day, freeze-all",
             "optimal": true,
-            "feedback": "Correct. This is the comprehensive OHSS prevention strategy for this extremely high-risk patient. Antagonist protocol enables agonist trigger (0% vs. 31% OHSS in high-risk RCT). Low-dose gonadotropins with letrozole co-treatment reduces OHSS (OR 0.21). Cabergoline from trigger day provides additional protection (RR 0.38). Freeze-all eliminates late-onset OHSS (OR 0.26). Metformin could also be considered given PCOS, though its benefit is limited to agonist protocols."
+            "feedback": "Correct. This is the comprehensive OHSS prevention strategy for this extremely high-risk patient. Antagonist protocol enables agonist trigger (0% vs. 31% OHSS in high-risk RCT). Low-dose gonadotropins with letrozole co-treatment reduces OHSS (OR 0.21). Cabergoline from trigger day provides additional protection (RR 0.38). Freeze-all eliminates late-onset OHSS (OR 0.26). Do not add metformin solely for OHSS prevention in this antagonist cycle."
           },
           {
             "label": "GnRH antagonist protocol, moderate-dose gonadotropins, dual trigger (agonist + low-dose hCG 1,500 IU), fresh transfer",
@@ -1153,13 +1153,13 @@
         "id": "s3",
         "type": "teach",
         "heading": "Adolescent PCOS: Do Not Overdiagnose",
-        "content": "Adolescent PCOS diagnosis differs from adult diagnosis because normal pubertal physiology mimics PCOS features. The 2023 international guideline requires only hyperandrogenism PLUS ovulatory dysfunction for adolescent PCOS diagnosis, and advises AGAINST using ultrasound or AMH for PCOM assessment in this age group due to poor specificity. Specifically: biochemical hyperandrogenemia (not just clinical acne or mild hirsutism), PLUS oligomenorrhea persisting at least 2 years post-menarche OR primary amenorrhea by age 16. Ovarian morphology is NOT used. Why exclude PCOM? Because multi-follicular ovaries on ultrasound are common in normal adolescents, physiologically elevated AMH overlaps with PCOS values, 85% of cycles are anovulatory in the first year post-menarche, and 59% remain anovulatory in the third year. Adolescent acne is common and nonspecific. Irregular cycles in the first 2 years are physiologically normal. The irregular cycle definitions also vary by life stage: in year 1 post-menarche, variable cycles are expected and normal. From 1 to under 3 years post-menarche, irregular is defined as under 21 or over 45 days. From 3 years post-menarche to perimenopause, irregular means under 21 or over 35 days, or fewer than 8 cycles per year. At any stage, a single cycle over 90 days is irregular. Primary amenorrhea is defined as no menses by age 15 or more than 3 years post-thelarche."
+        "content": "Adolescent PCOS diagnosis differs from adult diagnosis because normal pubertal physiology mimics PCOS features. The 2023 international guideline requires only hyperandrogenism PLUS ovulatory dysfunction for adolescent PCOS diagnosis, and advises AGAINST using ultrasound or AMH for PCOM assessment in this age group due to poor specificity. Assess for clinical or biochemical hyperandrogenism and apply the cycle definitions below after excluding mimics. Ovarian morphology is NOT used. Why exclude PCOM? Because multi-follicular ovaries on ultrasound are common in normal adolescents, physiologically elevated AMH overlaps with PCOS values, 85% of cycles are anovulatory in the first year post-menarche, and 59% remain anovulatory in the third year. Adolescent acne is common and nonspecific. The irregular cycle definitions also vary by life stage: in year 1 post-menarche, variable cycles are expected and normal. From 1 to under 3 years post-menarche, irregular is defined as under 21 or over 45 days. From 3 years post-menarche to perimenopause, irregular means under 21 or over 35 days, or fewer than 8 cycles per year. At any stage, a single cycle over 90 days is irregular. Primary amenorrhea is defined as no menses by age 15 or more than 3 years post-thelarche."
       },
       {
         "id": "s4",
         "type": "checkpoint",
         "prompt": "A 14-year-old with acne and irregular periods (menarche at age 12, now 2 years post-menarche) has an ovarian volume of 8 mL and total testosterone at the upper limit of normal. Does she have PCOS?",
-        "reveal": "No. She does not meet the adolescent diagnostic criteria. Adolescent PCOS requires BOTH: (1) biochemical hyperandrogenemia -- her testosterone is at the upper limit, not clearly elevated; and (2) oligomenorrhea persisting at least 2 years post-menarche -- she is exactly at the 2-year mark, and 59% of cycles are still anovulatory at this point in normal development. Ovarian volume is NOT a diagnostic criterion in adolescents -- the 2023 guideline advises against using ultrasound or AMH for PCOM assessment in this age group. Additionally, acne alone is NOT a reliable indicator of hyperandrogenism per ASRM. She should be monitored longitudinally but not yet diagnosed."
+        "reveal": "The history does not establish adolescent PCOS. Diagnosis requires hyperandrogenism (clinical or biochemical) and ovulatory dysfunction. Her testosterone is at the upper limit of normal, and neither acne severity nor cycle length is specified. At 2 years post-menarche, cycles <21 or >45 days are irregular. Ovarian volume is NOT a diagnostic criterion in adolescents -- the 2023 guideline advises against using ultrasound or AMH for PCOM assessment in this age group. Additionally, acne alone is NOT a reliable indicator of hyperandrogenism per ASRM. She should be monitored longitudinally but not yet diagnosed."
       },
       {
         "id": "s5",
@@ -1175,7 +1175,7 @@
           {
             "label": "Start metformin 500 mg and titrate to 1500 mg for both metabolic benefit and ovulation induction",
             "optimal": false,
-            "feedback": "Metformin is appropriate for her metabolic profile (BMI 33, PCOS) and the 2023 guideline acknowledges it can improve clinical pregnancy and live birth in anovulatory PCOS, but letrozole is significantly more effective (LBR 27.5% vs. metformin 7.2%). Letrozole should be first-line for fertility, with metformin added for metabolic management given her BMI."
+            "feedback": "Metformin is appropriate for her metabolic profile (BMI 33, PCOS) and the 2023 guideline acknowledges it can improve clinical pregnancy and live birth in anovulatory PCOS, but letrozole is more effective for ovulation induction. Letrozole should be first-line for fertility, with metformin added for metabolic management given her BMI."
           },
           {
             "label": "Start letrozole for ovulation induction as first-line fertility treatment, and add metformin for metabolic management given her BMI of 33",
@@ -1247,7 +1247,7 @@
               "75g OGTT (fasting + 2-hour)",
               "At PCOS diagnosis",
               "Every 1-3 years regardless of BMI",
-              "Fasting >126 or 2-hr >200 = DM; 2-hr 140-199 = IGT"
+              "Plasma glucose (mg/dL): fasting >=126 or 2-hr >=200 = DM (confirm unless hyperglycemia is unequivocal); 2-hr 140-199 = IGT"
             ],
             [
               "Fasting glucose or HbA1c",
@@ -1490,13 +1490,13 @@
         "id": "s1",
         "type": "teach",
         "heading": "Why PCOS Is the Highest-Risk Group for OHSS",
-        "content": "PCOS patients are consistently identified as the highest-risk group for OHSS across all studies. The mechanism is straightforward: PCOS women have supraphysiologic numbers of antral follicles, elevated AMH levels (often dramatically so), and exaggerated gonadotropin sensitivity. AMH in OHSS patients is 6-fold higher than in age- and weight-matched controls. When these patients receive gonadotropins for either ovulation induction or IVF, the multifollicular response can trigger a cascade mediated by vascular endothelial growth factor (VEGF), leading to massive third-spacing of fluid. The timing of OHSS matters clinically: early-onset OHSS occurs 4-7 days after hCG trigger and usually resolves with menses (self-limiting), while late-onset OHSS appears 9 or more days post-trigger, is driven by pregnancy-produced hCG, and follows a more severe and prolonged course. The critical implication: preventing late-onset OHSS requires eliminating the endogenous hCG source, which means either preventing pregnancy in the trigger cycle (freeze-all) or avoiding the initial hCG trigger altogether (agonist trigger). The five Grade A interventions form a layered prevention strategy: antagonist protocol, agonist trigger, luteal support with agonist trigger, cabergoline, and freeze-all."
+        "content": "PCOS patients are consistently identified as the highest-risk group for OHSS across all studies. The mechanism is straightforward: PCOS women have supraphysiologic numbers of antral follicles, elevated AMH levels (often dramatically so), and exaggerated gonadotropin sensitivity. AMH in OHSS patients is 6-fold higher than in age- and weight-matched controls. When these patients receive gonadotropins for either ovulation induction or IVF, the multifollicular response can trigger a cascade mediated by vascular endothelial growth factor (VEGF), leading to massive third-spacing of fluid. The timing of OHSS matters clinically: early-onset OHSS occurs 4-7 days after hCG trigger and usually resolves with menses (self-limiting), while late-onset OHSS appears 9 or more days post-trigger, is driven by pregnancy-produced hCG, and follows a more severe and prolonged course. The critical implication: freeze-all prevents pregnancy-driven late-onset OHSS by avoiding the endogenous hCG rise associated with fresh transfer. The five Grade A interventions form a layered prevention strategy: antagonist protocol, agonist trigger, luteal support with agonist trigger, cabergoline, and freeze-all."
       },
       {
         "id": "s2",
         "type": "teach",
         "heading": "The PCOS-Specific Prevention Toolbox",
-        "content": "Several interventions have PCOS-specific data worth knowing for boards. Metformin reduces OHSS in PCOS patients using GnRH agonist protocols: RR 0.44 (95% CI 0.26-0.77). However, metformin is NOT effective in antagonist protocols, which limits its practical utility since antagonist protocols are the default recommendation. This means metformin for OHSS prevention is relevant only in the increasingly rare scenario where an agonist protocol is chosen for a PCOS patient. For IVF in PCOS, the integrated prevention strategy should include: antagonist protocol (OR 0.61 for OHSS), low starting gonadotropin dose (100 IU/day reduced any OHSS from 11.8% to 5.2%), possible oral co-treatment with letrozole or clomiphene to reduce gonadotropin needs (OHSS OR 0.21), GnRH agonist trigger when high response is evident (substantially reduces OHSS risk), cabergoline 0.25-0.5 mg/day starting on trigger day for 8 days (RR 0.38), and freeze-all when risk remains high (OR 0.26). Agonist trigger followed by low-dose hCG (1,500 IU 35 hours later) with intensive luteal support offers a middle ground for PCOS patients who prefer fresh transfer: OHSS 5% versus 14% (P=0.047) with comparable pregnancy rates. However, this retains some OHSS risk and should not be used in the highest-risk patients."
+        "content": "Several interventions have PCOS-specific data worth knowing for boards. Metformin reduces OHSS in PCOS patients using GnRH agonist protocols: RR 0.44 (95% CI 0.26-0.77). However, metformin is NOT effective in antagonist protocols, which limits its practical utility since antagonist protocols are the default recommendation. This means metformin for OHSS prevention is relevant only in the increasingly rare scenario where an agonist protocol is chosen for a PCOS patient. For IVF in PCOS, the integrated prevention strategy should include: antagonist protocol (OR 0.61 for OHSS), low starting gonadotropin dose (100 vs. 150 IU/day reduced any OHSS from 11.8% to 5.2% in women with AFC >15 without PCOS), possible oral co-treatment with letrozole or clomiphene to reduce gonadotropin needs (OHSS OR 0.21), GnRH agonist trigger when high response is evident (substantially reduces OHSS risk), cabergoline 0.25-0.5 mg/day starting on trigger day for 8 days (RR 0.38), and freeze-all when risk remains high (OR 0.26). Agonist trigger followed by low-dose hCG (1,500 IU 35 hours later) with intensive luteal support offers a middle ground for PCOS patients who prefer fresh transfer: OHSS 5% versus 14% (P=0.047) with comparable pregnancy rates. However, this retains some OHSS risk and should not be used in the highest-risk patients."
       },
       {
         "id": "s3",
@@ -1509,14 +1509,14 @@
             "feedback": "An undetectable LH on trigger day is a risk factor for suboptimal agonist response. Overall, 5.2% of patients have a suboptimal response to agonist trigger, but this rises to 25% when LH is undetectable on the trigger day. This could result in inadequate oocyte maturation and poor retrieval."
           },
           {
-            "label": "Risk of suboptimal agonist response -- consider higher agonist dose or dual trigger",
+            "label": "Risk of suboptimal agonist response",
             "optimal": true,
-            "feedback": "Correct. When LH is undetectable on trigger day, 25% of patients have a suboptimal response (LH <15 post-trigger). Risk factors include lower baseline FSH/LH, prolonged OCP use, and irregular menses -- all common in PCOS. Options include using a higher agonist dose, repeating the agonist dose if response is poor, or using a dual trigger. However, in this extremely high-risk patient (28 follicles, E2 4,800), even low-dose hCG with dual trigger carries risk. A higher agonist dose may be the safest option, with repeat LH monitoring 4 hours post-trigger to confirm response. Proceed with freeze-all regardless."
+            "feedback": "Correct. When LH is undetectable on trigger day, 25% of patients have a suboptimal response (LH <15 post-trigger). Risk factors include lower baseline FSH/LH, prolonged OCP use, and irregular menses -- all common in PCOS. Significant pituitary suppression warrants caution with an agonist trigger. In this extremely high-risk patient (28 follicles, E2 4,800), even low-dose hCG with dual trigger carries risk. ESHRE conditionally recommends against dual trigger in high responders. Proceed with freeze-all regardless."
           },
           {
             "label": "Switch to hCG trigger to ensure adequate oocyte maturation",
             "optimal": false,
-            "feedback": "An hCG trigger in this patient (28 follicles >=10mm, E2 4,800, PCOS) would be extremely dangerous. In the high-risk RCT, hCG trigger produced 31% OHSS versus 0% with agonist trigger. The suboptimal agonist response can be managed by dose adjustment or repeat dosing, not by switching to the very agent that causes OHSS."
+            "feedback": "An hCG trigger in this patient (28 follicles >=10mm, E2 4,800, PCOS) would be extremely dangerous. In the high-risk RCT, hCG trigger produced 31% OHSS versus 0% with agonist trigger."
           }
         ]
       },
@@ -1542,7 +1542,7 @@
               "High (PCOS for IVF, AMH 3.4-10)",
               "AMH >3.4, AFC >24",
               "Antagonist + low-dose gon + letrozole co-tx + cabergoline",
-              "Dual trigger + fresh possible; lean toward freeze-all"
+              "GnRH agonist trigger + freeze-all"
             ],
             [
               "Very High (PCOS for IVF, AMH >10)",

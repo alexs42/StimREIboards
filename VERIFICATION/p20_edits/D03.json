@@ -1,0 +1,1791 @@
+[
+  {
+    "n": 1,
+    "finding": "D03-F001",
+    "asset": "D03-001",
+    "verdict": "CONFIRMED",
+    "old": "the more stringent adolescent criteria (which do require all 3)",
+    "new": "the adolescent criteria, which require both hyperandrogenism and ovulatory dysfunction and exclude PCOM",
+    "why": "The 2023 adolescent criteria specify two required features and exclude ovarian morphology from diagnosis.",
+    "source": {
+      "doc": "International PCOS guideline 2023, Discussion",
+      "file": "src/asrm_2026/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-an.txt",
+      "quote": "In adolescents, both hyperandrogenism and ovulatory dysfunction are required, with ultrasound and AMH not recommended due to poor specificity."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 2,
+    "finding": "D03-F002",
+    "asset": "D03-003",
+    "verdict": "CONFIRMED",
+    "old": "oligomenorrhea persisting >=2 years post-menarche, which technically meets the two required criteria",
+    "new": "some cycles >45 days at 2.5 years post-menarche, meeting the irregularity criterion",
+    "why": "The 2023 definition uses cycle length by time since menarche. At 1 to <3 years, the upper limit is 45 days, with no two-year waiting period.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.1.1",
+      "file": "src/asrm_2026/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-an.txt",
+      "quote": "Normal in the first year post menarche as part of the pubertal transition.\n1 to < 3 years post menarche: < 21 or > 45 days.\n3 years post menarche to perimenopause: < 21 or > 35 days or < 8 cycles per year.\n1 year post menarche > 90 days for any one cycle.\nPrimary amenorrhea by age 15 or > 3 years post thelarche (breast development)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 3,
+    "finding": "D03-F002",
+    "asset": "D03-003",
+    "verdict": "CONFIRMED",
+    "old": "acne is NOT a reliable hyperandrogenism indicator (only hirsutism qualifies)",
+    "new": "her moderate acne is a weak predictor in isolation",
+    "why": "The guideline accepts clinical or biochemical hyperandrogenism and specifically includes severe acne and hirsutism in adolescent assessment.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.3.2–1.3.3",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Healthcare professionals could recognize that female pattern hair loss and\nacne in isolation (without hirsutism) are relatively weak predictors of\nbiochemical hyperandrogenism. […] and severe acne and hirsutism in\nadolescents."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 4,
+    "finding": "D03-F002",
+    "asset": "D03-003",
+    "verdict": "CONFIRMED",
+    "old": "The 2023 guideline recommends re-evaluation after further maturation rather than premature labeling.",
+    "new": "Exclude other causes before diagnosing PCOS.",
+    "why": "Exclusion of mimics is required. Routine deferral solely for further maturation is not a diagnostic criterion.",
+    "source": {
+      "doc": "International PCOS guideline 2023, Figure 1",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "FIGURE 1\nStep 1: Irregular cycles + clinical hyperandrogenism\n(exclude other causes)* = diagnosis\nStep 2: If no clinical hyperandrogenism\nTest for biochemical hyperandrogenism (exclude other causes)* = diagnosis\nStep 3: If ONLY irregular cycles OR hyperandrogenism\nAdolescents ultrasound is not indicated = consider at risk of PCOS and reassess later"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 5,
+    "finding": "D03-F002",
+    "asset": "D03-003",
+    "verdict": "CONFIRMED",
+    "old": "Biochemical hyperandrogenism (not merely clinical signs) is required because acne and alopecia have poor specificity; only hirsutism is a reliable clinical hyperandrogenism marker.",
+    "new": "Hyperandrogenism may be clinical or biochemical. Assess for severe acne and hirsutism in adolescents.",
+    "why": "The guideline accepts clinical or biochemical hyperandrogenism and specifically includes severe acne and hirsutism in adolescent assessment.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.3.3 and Figure 1",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "severe acne and hirsutism in\nadolescents. […] Step 1: Irregular cycles + clinical hyperandrogenism\n(exclude other causes)* = diagnosis\nStep 2: If no clinical hyperandrogenism\nTest for biochemical hyperandrogenism (exclude other causes)* = diagnosis"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 6,
+    "finding": "D03-F002",
+    "asset": "D03-003",
+    "verdict": "CONFIRMED",
+    "old": "the oligomenorrhea threshold (>=2 years) is technically met",
+    "new": "cycles longer than 45 days are irregular",
+    "why": "The 2023 definition uses cycle length by time since menarche. At 1 to <3 years, the upper limit is 45 days, with no two-year waiting period.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.1.1",
+      "file": "src/asrm_2026/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-an.txt",
+      "quote": "Normal in the first year post menarche as part of the pubertal transition.\n1 to < 3 years post menarche: < 21 or > 45 days.\n3 years post menarche to perimenopause: < 21 or > 35 days or < 8 cycles per year.\n1 year post menarche > 90 days for any one cycle.\nPrimary amenorrhea by age 15 or > 3 years post thelarche (breast development)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 7,
+    "finding": "D03-F002",
+    "asset": "D03-003",
+    "verdict": "CONFIRMED",
+    "old": "Acne as a hyperandrogenism marker is another trap: it is NOT reliable.",
+    "new": "Acne in isolation is a weak predictor of biochemical hyperandrogenism.",
+    "why": "The guideline qualifies the predictive value of isolated acne. Severe acne is a clinical sign to assess in adolescents.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.3.2",
+      "file": "src/asrm_2026/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-an.txt",
+      "quote": "Healthcare professionals could recognize that female pattern hair loss and acne in isolation (without hirsutism) are relatively weak predictors of biochemical hyperandrogenism."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The warning fits the moderate acne in this stem and §1.3.2. Record 5 already covers the separate assessment of severe acne, so the proposed wording adds precision only."
+    }
+  },
+  {
+    "n": 8,
+    "finding": "D03-F002",
+    "asset": "D03-003",
+    "verdict": "CONFIRMED",
+    "old": "Oligomenorrhea >=2 years post-menarche",
+    "new": "Irregular cycles at 1 to <3 years post-menarche: <21 or >45 days",
+    "why": "The 2023 definition uses cycle length by time since menarche. At 1 to <3 years, the upper limit is 45 days, with no two-year waiting period.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.1.1",
+      "file": "src/asrm_2026/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-an.txt",
+      "quote": "Normal in the first year post menarche as part of the pubertal transition.\n1 to < 3 years post menarche: < 21 or > 45 days.\n3 years post menarche to perimenopause: < 21 or > 35 days or < 8 cycles per year.\n1 year post menarche > 90 days for any one cycle.\nPrimary amenorrhea by age 15 or > 3 years post thelarche (breast development)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 9,
+    "finding": "D03-F002",
+    "asset": "D03-003",
+    "verdict": "CONFIRMED",
+    "old": "Acne and alopecia are NOT reliable hyperandrogenism markers in any age group -- only hirsutism qualifies",
+    "new": "Acne and female pattern hair loss in isolation are weak predictors of biochemical hyperandrogenism",
+    "why": "The guideline calls these weak predictors in isolation. The absolute exclusion across age groups overstates the evidence.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.3.2–1.3.3",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Healthcare professionals could recognize that female pattern hair loss and\nacne in isolation (without hirsutism) are relatively weak predictors of\nbiochemical hyperandrogenism. […] and severe acne and hirsutism in\nadolescents."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 10,
+    "finding": "D03-F002",
+    "asset": "D03-022",
+    "verdict": "CONFIRMED",
+    "old": "at 1.5 years post-menarche, she has not met the >=2 year oligomenorrhea persistence criterion",
+    "new": "at 1.5 years post-menarche, cycles <21 or >45 days are irregular",
+    "why": "The 2023 definition uses cycle length by time since menarche. At 1 to <3 years, the upper limit is 45 days, with no two-year waiting period.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.1.1",
+      "file": "src/asrm_2026/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-an.txt",
+      "quote": "Normal in the first year post menarche as part of the pubertal transition.\n1 to < 3 years post menarche: < 21 or > 45 days.\n3 years post menarche to perimenopause: < 21 or > 35 days or < 8 cycles per year.\n1 year post menarche > 90 days for any one cycle.\nPrimary amenorrhea by age 15 or > 3 years post thelarche (breast development)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 11,
+    "finding": "D03-F002",
+    "asset": "D03-037",
+    "verdict": "CONFIRMED",
+    "old": "requires only: (1) biochemical hyperandrogenemia (present -- elevated testosterone), and (2) oligomenorrhea persisting >=2 years post-menarche (need to confirm timing)",
+    "new": "requires clinical or biochemical hyperandrogenism (elevated testosterone here) and irregular cycles assessed by time since menarche (confirm timing), after exclusion of mimics",
+    "why": "The adolescent criteria allow clinical or biochemical evidence and require cycle assessment according to time since menarche after excluding mimics.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.1.1 and Figure 1",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "1 to < 3 years post menarche: < 21 or > 45 days. […] FIGURE 1\nStep 1: Irregular cycles + clinical hyperandrogenism\n(exclude other causes)* = diagnosis\nStep 2: If no clinical hyperandrogenism\nTest for biochemical hyperandrogenism (exclude other causes)* = diagnosis"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 12,
+    "finding": "D03-F002",
+    "asset": "TS-D03-02",
+    "verdict": "CONFIRMED",
+    "old": "hyperandrogenemia -- biochemical elevation of androgens, not just clinical signs such as acne, which is nearly ubiquitous in adolescence; and (2) persistent oligomenorrhea (>=2 years post-menarche) or primary amenorrhea by age 16",
+    "new": "clinical or biochemical hyperandrogenism and (2) ovulatory dysfunction assessed using the cycle definitions below, after exclusion of mimics",
+    "why": "The adolescent criteria allow clinical or biochemical evidence and require cycle assessment according to time since menarche after excluding mimics.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.1.1 and Figure 1",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "1 to < 3 years post menarche: < 21 or > 45 days. […] FIGURE 1\nStep 1: Irregular cycles + clinical hyperandrogenism\n(exclude other causes)* = diagnosis\nStep 2: If no clinical hyperandrogenism\nTest for biochemical hyperandrogenism (exclude other causes)* = diagnosis"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 13,
+    "finding": "D03-F002",
+    "asset": "TS-D03-02",
+    "verdict": "CONFIRMED",
+    "old": "The key requirement is documented biochemical hyperandrogenemia",
+    "new": "When clinical signs are minimal or absent, assess biochemical hyperandrogenism",
+    "why": "Biochemical assessment has particular value when clinical signs are minimal or absent.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.2.5",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "For the detection of hyperandrogenism in PCOS, the assessment of\nbiochemical hyperandrogenism is of greatest value in patients with\nminimal or no clinical signs of hyperandrogenism (i.e., hirsutism)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 14,
+    "finding": "D03-F002",
+    "asset": "TS-D03-02",
+    "verdict": "CONFIRMED",
+    "old": "Clinical hyperandrogenism (hirsutism) supports but is less specific in adolescence given that acne and mild hirsutism can be normal pubertal variants. Acne alone is NOT sufficient for the hyperandrogenism criterion in adolescents.",
+    "new": "Assess for severe acne and hirsutism as clinical signs of hyperandrogenism in adolescents.",
+    "why": "The guideline accepts clinical or biochemical hyperandrogenism and specifically includes severe acne and hirsutism in adolescent assessment.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.3.3",
+      "file": "src/asrm_2026/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-an.txt",
+      "quote": "A comprehensive history and physical examination should be completed for symptoms and signs of clinical hyperandrogenism, including acne, female pattern hair loss and hirsutism in adults, and severe acne and hirsutism in\nadolescents."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 15,
+    "finding": "D03-F002",
+    "asset": "TS-D03-02",
+    "verdict": "CONFIRMED",
+    "old": "Biochemical required",
+    "new": "Clinical or biochemical",
+    "why": "The adolescent criteria allow clinical or biochemical evidence and require cycle assessment according to time since menarche after excluding mimics.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.1.1 and Figure 1",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "1 to < 3 years post menarche: < 21 or > 45 days. […] FIGURE 1\nStep 1: Irregular cycles + clinical hyperandrogenism\n(exclude other causes)* = diagnosis\nStep 2: If no clinical hyperandrogenism\nTest for biochemical hyperandrogenism (exclude other causes)* = diagnosis"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 16,
+    "finding": "D03-F002",
+    "asset": "TS-D03-02",
+    "verdict": "CONFIRMED",
+    "old": ">=2 years post-menarche or amenorrhea by 16",
+    "new": "Thresholds by time since menarche or primary amenorrhea by 15 or >3 years post-thelarche",
+    "why": "The guideline stratifies cycles by time since menarche and defines primary amenorrhea by age 15 or >3 years after thelarche.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.1.1",
+      "file": "src/asrm_2026/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-an.txt",
+      "quote": "Normal in the first year post menarche as part of the pubertal transition.\n1 to < 3 years post menarche: < 21 or > 45 days.\n3 years post menarche to perimenopause: < 21 or > 35 days or < 8 cycles per year.\n1 year post menarche > 90 days for any one cycle.\nPrimary amenorrhea by age 15 or > 3 years post thelarche (breast development)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 17,
+    "finding": "D03-F002",
+    "asset": "TS-D03-02",
+    "verdict": "CONFIRMED",
+    "old": "Biochemical hyperandrogenemia required -- clinical signs alone (acne, mild hirsutism) are insufficient",
+    "new": "Clinical or biochemical hyperandrogenism required",
+    "why": "The adolescent criteria allow clinical or biochemical evidence and require cycle assessment according to time since menarche after excluding mimics.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.1.1 and Figure 1",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "1 to < 3 years post menarche: < 21 or > 45 days. […] FIGURE 1\nStep 1: Irregular cycles + clinical hyperandrogenism\n(exclude other causes)* = diagnosis\nStep 2: If no clinical hyperandrogenism\nTest for biochemical hyperandrogenism (exclude other causes)* = diagnosis"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 18,
+    "finding": "D03-F002",
+    "asset": "TS-D03-02",
+    "verdict": "CONFIRMED",
+    "old": "Oligomenorrhea must persist >=2 years post-menarche OR primary amenorrhea by age 16",
+    "new": "Cycle thresholds depend on time since menarche. Primary amenorrhea by age 15 or >3 years post-thelarche",
+    "why": "The guideline stratifies cycles by time since menarche and defines primary amenorrhea by age 15 or >3 years after thelarche.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.1.1",
+      "file": "src/asrm_2026/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-an.txt",
+      "quote": "Normal in the first year post menarche as part of the pubertal transition.\n1 to < 3 years post menarche: < 21 or > 45 days.\n3 years post menarche to perimenopause: < 21 or > 35 days or < 8 cycles per year.\n1 year post menarche > 90 days for any one cycle.\nPrimary amenorrhea by age 15 or > 3 years post thelarche (breast development)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 19,
+    "finding": "D03-F002",
+    "asset": "TS-D03-02",
+    "verdict": "CONFIRMED",
+    "old": "Diagnosing PCOS in a girl less than 2 years post-menarche based on irregular cycles",
+    "new": "Diagnosing PCOS based on irregular cycles in the first year post-menarche",
+    "why": "The 2023 definition uses cycle length by time since menarche. At 1 to <3 years, the upper limit is 45 days, with no two-year waiting period.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.1.1",
+      "file": "src/asrm_2026/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-an.txt",
+      "quote": "Normal in the first year post menarche as part of the pubertal transition.\n1 to < 3 years post menarche: < 21 or > 45 days.\n3 years post menarche to perimenopause: < 21 or > 35 days or < 8 cycles per year.\n1 year post menarche > 90 days for any one cycle.\nPrimary amenorrhea by age 15 or > 3 years post thelarche (breast development)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 20,
+    "finding": "D03-F002",
+    "asset": "TS-D03-02",
+    "verdict": "CONFIRMED",
+    "old": "Using acne as sufficient evidence",
+    "new": "Using mild acne as sufficient evidence",
+    "why": "The guideline accepts clinical or biochemical hyperandrogenism and specifically includes severe acne and hirsutism in adolescent assessment.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.3.3",
+      "file": "src/asrm_2026/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-an.txt",
+      "quote": "A comprehensive history and physical examination should be completed for symptoms and signs of clinical hyperandrogenism, including acne, female pattern hair loss and hirsutism in adults, and severe acne and hirsutism in\nadolescents."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 21,
+    "finding": "D03-F002",
+    "asset": "TS-D03-02",
+    "verdict": "CONFIRMED",
+    "old": "Biochemical confirmation is required",
+    "new": "Assess for severe acne and hirsutism. Test for biochemical hyperandrogenism if clinical signs are absent",
+    "why": "The guideline accepts clinical or biochemical hyperandrogenism and specifically includes severe acne and hirsutism in adolescent assessment.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.3.3 and Figure 1",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "severe acne and hirsutism in\nadolescents. […] Step 1: Irregular cycles + clinical hyperandrogenism\n(exclude other causes)* = diagnosis\nStep 2: If no clinical hyperandrogenism\nTest for biochemical hyperandrogenism (exclude other causes)* = diagnosis"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 22,
+    "finding": "D03-F002",
+    "asset": "TT-D03-01",
+    "verdict": "CONFIRMED",
+    "old": "Specifically: biochemical hyperandrogenemia (not just clinical acne or mild hirsutism), PLUS oligomenorrhea persisting at least 2 years post-menarche OR primary amenorrhea by age 16.",
+    "new": "Assess for clinical or biochemical hyperandrogenism and apply the cycle definitions below after excluding mimics.",
+    "why": "The adolescent criteria allow clinical or biochemical evidence and require cycle assessment according to time since menarche after excluding mimics.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.1.1 and Figure 1",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "1 to < 3 years post menarche: < 21 or > 45 days. […] FIGURE 1\nStep 1: Irregular cycles + clinical hyperandrogenism\n(exclude other causes)* = diagnosis\nStep 2: If no clinical hyperandrogenism\nTest for biochemical hyperandrogenism (exclude other causes)* = diagnosis"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 23,
+    "finding": "D03-F002",
+    "asset": "TT-D03-01",
+    "verdict": "CONFIRMED",
+    "old": "Irregular cycles in the first 2 years are physiologically normal. ",
+    "new": "",
+    "why": "The 2023 definition uses cycle length by time since menarche. At 1 to <3 years, the upper limit is 45 days, with no two-year waiting period.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.1.1",
+      "file": "src/asrm_2026/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-an.txt",
+      "quote": "Normal in the first year post menarche as part of the pubertal transition.\n1 to < 3 years post menarche: < 21 or > 45 days.\n3 years post menarche to perimenopause: < 21 or > 35 days or < 8 cycles per year.\n1 year post menarche > 90 days for any one cycle.\nPrimary amenorrhea by age 15 or > 3 years post thelarche (breast development)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 24,
+    "finding": "D03-F002",
+    "asset": "TT-D03-01",
+    "verdict": "CONFIRMED",
+    "old": "No. She does not meet the adolescent diagnostic criteria. Adolescent PCOS requires BOTH: (1) biochemical hyperandrogenemia -- her testosterone is at the upper limit, not clearly elevated; and (2) oligomenorrhea persisting at least 2 years post-menarche -- she is exactly at the 2-year mark, and 59% of cycles are still anovulatory at this point in normal development.",
+    "new": "The history does not establish adolescent PCOS. Diagnosis requires hyperandrogenism (clinical or biochemical) and ovulatory dysfunction. Her testosterone is at the upper limit of normal, and neither acne severity nor cycle length is specified. At 2 years post-menarche, cycles <21 or >45 days are irregular.",
+    "why": "The checkpoint provides neither cycle length nor a clear androgen abnormality. The age-specific limits apply at two years after menarche.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.1.1 and Figure 1",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "1 to < 3 years post menarche: < 21 or > 45 days. […] FIGURE 1\nStep 1: Irregular cycles + clinical hyperandrogenism\n(exclude other causes)* = diagnosis\nStep 2: If no clinical hyperandrogenism\nTest for biochemical hyperandrogenism (exclude other causes)* = diagnosis"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 25,
+    "finding": "D03-F002",
+    "asset": "TT-D03-01",
+    "verdict": "CONFIRMED",
+    "old": "Additionally, acne alone is NOT a reliable indicator of hyperandrogenism per ASRM.",
+    "new": "Assess for clinical hyperandrogenism, including severe acne and hirsutism.",
+    "why": "The checkpoint requires a clinical assessment of severe acne and hirsutism. Acne severity is unspecified in this case.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.3.3 and Figure 1",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "severe acne and hirsutism in\nadolescents. […] Step 1: Irregular cycles + clinical hyperandrogenism\n(exclude other causes)* = diagnosis\nStep 2: If no clinical hyperandrogenism\nTest for biochemical hyperandrogenism (exclude other causes)* = diagnosis"
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The checkpoint expressly says “acne alone,” which the consensus identifies as a poor marker. Record 24 already flags the missing severity history, so the warning remains accurate."
+    }
+  },
+  {
+    "n": 26,
+    "finding": "D03-F003",
+    "asset": "D03-004",
+    "verdict": "CONFIRMED",
+    "old": ">45 days is allowed in the 1-3 year post-menarchal window",
+    "new": ">45 days is irregular from 1 to <3 years post-menarche",
+    "why": "The explanation reverses the upper threshold. Cycles longer than 45 days are irregular from 1 to <3 years after menarche.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.1.1",
+      "file": "src/asrm_2026/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-an.txt",
+      "quote": "Normal in the first year post menarche as part of the pubertal transition.\n1 to < 3 years post menarche: < 21 or > 45 days.\n3 years post menarche to perimenopause: < 21 or > 35 days or < 8 cycles per year.\n1 year post menarche > 90 days for any one cycle.\nPrimary amenorrhea by age 15 or > 3 years post thelarche (breast development)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 27,
+    "finding": "D03-F004",
+    "asset": "D03-007",
+    "verdict": "CONFIRMED",
+    "old": "listing metformin as a fertility agent -- it does improve live birth vs. placebo (7.2% LBR, PPCOS I) but is significantly inferior to letrozole (27.5%) or clomiphene (22.5%) as monotherapy",
+    "new": "assuming metformin and clomiphene are equally effective -- in PPCOS I, live birth was lower with metformin alone (7.2%) than with clomiphene alone (22.5%)",
+    "why": "PPCOS I had no placebo-only arm. The 7.2% rate was for metformin monotherapy, and the active comparator was clomiphene.",
+    "source": {
+      "doc": "Legro et al., PPCOS I, NEJM 2007, PMID 17287476",
+      "file": "src/seminal_abstracts/batch_1.txt",
+      "quote": "clomiphene citrate plus placebo, extended-release metformin \nplus placebo, or a combination of metformin and clomiphene […] The live-birth rate was 22.5% (47 of 209 subjects) in the clomiphene \ngroup, 7.2% (15 of 208) in the metformin group"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 28,
+    "finding": "D03-F005",
+    "asset": "D03-008",
+    "verdict": "CONFIRMED",
+    "old": "It does reduce OHSS risk during IVF cycles (OR 0.44)",
+    "new": "It may reduce OHSS risk in GnRH agonist IVF protocols (RR 0.44), with no demonstrated benefit in antagonist protocols",
+    "why": "ASRM limits the OHSS prevention benefit to GnRH agonist stimulation. Antagonist cycles do not show the same benefit.",
+    "source": {
+      "doc": "ASRM OHSS prevention guideline 2023, Metformin",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "A meta-analysis of 12 studies made\nup of 1,516 participants demonstrated that the risk of OHSS\nwas signiﬁcantly lower in patients with PCOS who were given\nmetformin (RR 0.44, 95% CI 0.26–0.77) compared with controls (102). […] in the setting of GnRH agonists but not\nantagonist stimulation protocols. (Grade B)"
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 29,
+    "finding": "D03-F005",
+    "asset": "D03-030",
+    "verdict": "CONFIRMED",
+    "old": "Metformin co-treatment during stimulation has also been shown to reduce OHSS incidence in PCOS (OR 0.44, 95% CI 0.26-0.73).",
+    "new": "ASRM reports reduced OHSS risk with metformin (pooled RR 0.44, 95% CI 0.26-0.77). The benefit applies to GnRH agonist protocols. Do not add metformin solely for OHSS prevention in this antagonist cycle.",
+    "why": "ASRM reports the pooled estimate as a risk ratio and distinguishes agonist from antagonist stimulation. This patient is in an antagonist cycle.",
+    "source": {
+      "doc": "ASRM OHSS prevention guideline 2023, Metformin",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "A meta-analysis of 12 studies […] the risk of OHSS\nwas signiﬁcantly lower in patients with PCOS who were given\nmetformin (RR 0.44, 95% CI 0.26–0.77) compared with controls (102). […] in the setting of GnRH agonists but not\nantagonist stimulation protocols. […] It is not recommended to administer metformin for the sole\npurpose of reducing the incidence of OHSS in GnRH antagonist cycles"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 30,
+    "finding": "D03-F005",
+    "asset": "D03-030",
+    "verdict": "CONFIRMED",
+    "old": "Metformin OHSS reduction OR 0.44",
+    "new": "Metformin OHSS RR 0.44 (agonist protocols only)",
+    "why": "ASRM reports the pooled estimate as a risk ratio and distinguishes agonist from antagonist stimulation. This patient is in an antagonist cycle.",
+    "source": {
+      "doc": "ASRM OHSS prevention guideline 2023, Metformin",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "A meta-analysis of 12 studies made\nup of 1,516 participants demonstrated that the risk of OHSS\nwas signiﬁcantly lower in patients with PCOS who were given\nmetformin (RR 0.44, 95% CI 0.26–0.77) compared with controls (102). […] in the setting of GnRH agonists but not\nantagonist stimulation protocols. (Grade B)"
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 31,
+    "finding": "D03-F005",
+    "asset": "D03-032",
+    "verdict": "CONFIRMED",
+    "old": "metabolic benefit and OHSS risk reduction if she proceeds to gonadotropins or IVF",
+    "new": "metabolic benefit. For OHSS prevention, consider metformin if she undergoes IVF with a long GnRH agonist protocol",
+    "why": "The long GnRH agonist IVF protocol is the setting for this recommendation. The metabolic indication stands independently.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 5.7.5.1",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Adjunct metformin therapy could be used before and/or during FSH ovarian\nstimulation in women with PCOS undergoing IVF/ICSI treatment with\nGnRH agonist long protocol, to reduce the risk of developing ovarian\nhyperstimulation syndrome and miscarriage."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 32,
+    "finding": "D03-F005",
+    "asset": "D03-032",
+    "verdict": "CONFIRMED",
+    "old": "OHSS risk reduction during IVF (OR 0.44)",
+    "new": "OHSS risk reduction during IVF with GnRH agonist protocols (RR 0.44)",
+    "why": "ASRM limits the OHSS prevention benefit to GnRH agonist stimulation. Antagonist cycles do not show the same benefit.",
+    "source": {
+      "doc": "ASRM OHSS prevention guideline 2023, Metformin",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "A meta-analysis of 12 studies made\nup of 1,516 participants demonstrated that the risk of OHSS\nwas signiﬁcantly lower in patients with PCOS who were given\nmetformin (RR 0.44, 95% CI 0.26–0.77) compared with controls (102). […] in the setting of GnRH agonists but not\nantagonist stimulation protocols. (Grade B)"
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 33,
+    "finding": "D03-F005",
+    "asset": "D03-032",
+    "verdict": "CONFIRMED",
+    "old": "Metformin reduces OHSS risk (OR 0.44) -- a valid reason to continue during IVF, but not a fertility indication",
+    "new": "Metformin reduces OHSS risk with GnRH agonist stimulation (RR 0.44), with no demonstrated benefit in antagonist cycles",
+    "why": "ASRM limits the OHSS prevention benefit to GnRH agonist stimulation. Antagonist cycles do not show the same benefit.",
+    "source": {
+      "doc": "ASRM OHSS prevention guideline 2023, Metformin",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "A meta-analysis of 12 studies made\nup of 1,516 participants demonstrated that the risk of OHSS\nwas signiﬁcantly lower in patients with PCOS who were given\nmetformin (RR 0.44, 95% CI 0.26–0.77) compared with controls (102). […] in the setting of GnRH agonists but not\nantagonist stimulation protocols. (Grade B)"
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 34,
+    "finding": "D03-F006",
+    "asset": "D03-009",
+    "verdict": "PARTLY",
+    "old": "because they are teratogenic (Category X)",
+    "new": "when pregnancy is possible because of the risk of undervirilization of a male fetus",
+    "why": "The clinical warning concerns possible undervirilization of a male fetus. Counsel on effective contraception whenever pregnancy is possible.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.6.3",
+      "file": "src/asrm_2026/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-an.txt",
+      "quote": "healthcare professionals must educate and counsel women and adolescents, parents/s or guardian/s, regarding the risks of incomplete development of external genital structures of male fetuses (undervirilization) when anti-androgens are used. To prevent this, women who can get pregnant should be strongly counselled to use effective contraception"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 35,
+    "finding": "D03-F006",
+    "asset": "D03-038",
+    "verdict": "PARTLY",
+    "old": "all anti-androgen therapies used in PCOS management are FDA Category X (teratogenic)",
+    "new": "anti-androgens carry a risk of undervirilization of a male fetus",
+    "why": "The clinical warning concerns possible undervirilization of a male fetus. Counsel on effective contraception whenever pregnancy is possible.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.6.3",
+      "file": "src/asrm_2026/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-an.txt",
+      "quote": "healthcare professionals must educate and counsel women and adolescents, parents/s or guardian/s, regarding the risks of incomplete development of external genital structures of male fetuses (undervirilization) when anti-androgens are used. To prevent this, women who can get pregnant should be strongly counselled to use effective contraception"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 36,
+    "finding": "D03-F006",
+    "asset": "D03-038",
+    "verdict": "PARTLY",
+    "old": "Spironolactone: Category X",
+    "new": "",
+    "why": "The FDA removed the letter categories from prescription labeling. The adjacent item and board trap already cover the fetal risk.",
+    "source": {
+      "doc": "FDA pregnancy and lactation labeling final rule, Fed Regist 2014, PMID 25509060",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/25509060/",
+      "quote": "The final rule requires the removal of the pregnancy categories A, B, C, D, and X from all human prescription drug and biological product labeling."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 37,
+    "finding": "D03-F007",
+    "asset": "D03-012",
+    "verdict": "CONFIRMED",
+    "old": "Gestational diabetes risk is very high (40-50%), and miscarriage is not higher than in other subfertile populations",
+    "new": "Gestational diabetes risk is increased, and miscarriage is more common than in pregnancies without PCOS",
+    "why": "The stem asks about women without PCOS. The 2023 guideline lists miscarriage among the increased risks, whereas the historical comparison was restricted to subfertile populations.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.10.2",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Healthcare professionals should recognize that pregnant women with PCOS\nhave an increased risk of: […] Higher gestational weight gain. […] Miscarriage. […] Gestational diabetes. […] Hypertension in pregnancy and preeclampsia."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 38,
+    "finding": "D03-F007",
+    "asset": "D03-012",
+    "verdict": "CONFIRMED",
+    "old": "Fetal macrosomia is associated.",
+    "new": "PCOS does not increase the risk of fetal macrosomia.",
+    "why": "The guideline specifically excludes increased macrosomia and LGA risk from the PCOS pregnancy risk profile.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.10.4",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Women with PCOS should be considered as not having an increased risk of\nlarge for gestational age babies, macrosomia and instrumental delivery."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 39,
+    "finding": "D03-F007",
+    "asset": "D03-012",
+    "verdict": "CONFIRMED",
+    "old": "Miscarriage rate is NOT increased above other subfertile populations",
+    "new": "Miscarriage risk is increased compared with women without PCOS",
+    "why": "The stem asks about women without PCOS. The 2023 guideline lists miscarriage among the increased risks, whereas the historical comparison was restricted to subfertile populations.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.10.2",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Healthcare professionals should recognize that pregnant women with PCOS\nhave an increased risk of: […] Higher gestational weight gain. […] Miscarriage. […] Gestational diabetes. […] Hypertension in pregnancy and preeclampsia."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 40,
+    "finding": "D03-F007",
+    "asset": "D03-012",
+    "verdict": "CONFIRMED",
+    "old": "while PCOS patients historically appeared to have higher absolute miscarriage rates than the general fertile population, controlled studies comparing PCOS to other subfertile women (who share the selection biases of older age, higher BMI, and treatment exposure) show comparable rates. The elevated miscarriage rates in earlier literature likely reflected confounding by obesity, advanced age, and ART use rather than PCOS-specific effects.",
+    "new": "the 2023 guideline recognizes increased miscarriage risk in women with PCOS compared with women without PCOS.",
+    "why": "The stem asks about women without PCOS. The 2023 guideline lists miscarriage among the increased risks, whereas the historical comparison was restricted to subfertile populations.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.10.2",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Healthcare professionals should recognize that pregnant women with PCOS\nhave an increased risk of: […] Higher gestational weight gain. […] Miscarriage. […] Gestational diabetes. […] Hypertension in pregnancy and preeclampsia."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 41,
+    "finding": "D03-F007",
+    "asset": "D03-012",
+    "verdict": "CONFIRMED",
+    "old": "Stating that PCOS increases miscarriage risk is the trap. The correct answer is that miscarriage is NOT increased above other subfertile populations -- the apparent elevation is confounded by BMI and age.",
+    "new": "The trap is substituting other subfertile women for the comparator in the stem. Miscarriage risk is increased compared with women without PCOS.",
+    "why": "The stem asks about women without PCOS. The 2023 guideline lists miscarriage among the increased risks, whereas the historical comparison was restricted to subfertile populations.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.10.2",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Healthcare professionals should recognize that pregnant women with PCOS\nhave an increased risk of: […] Higher gestational weight gain. […] Miscarriage. […] Gestational diabetes. […] Hypertension in pregnancy and preeclampsia."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 42,
+    "finding": "D03-F007",
+    "asset": "D03-012",
+    "verdict": "CONFIRMED",
+    "old": "Miscarriage: NOT increased vs. other subfertile women",
+    "new": "Miscarriage: increased vs. women without PCOS",
+    "why": "The stem asks about women without PCOS. The 2023 guideline lists miscarriage among the increased risks, whereas the historical comparison was restricted to subfertile populations.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.10.2",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Healthcare professionals should recognize that pregnant women with PCOS\nhave an increased risk of: […] Higher gestational weight gain. […] Miscarriage. […] Gestational diabetes. […] Hypertension in pregnancy and preeclampsia."
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 43,
+    "finding": "D03-F007",
+    "asset": "D03-012",
+    "verdict": "CONFIRMED",
+    "old": "PCOS miscarriage rate is comparable to other subfertile populations -- the apparent elevation is confounded by BMI and age",
+    "new": "PCOS is associated with increased miscarriage risk vs. pregnancies without PCOS",
+    "why": "The stem asks about women without PCOS. The 2023 guideline lists miscarriage among the increased risks, whereas the historical comparison was restricted to subfertile populations.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.10.2",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Healthcare professionals should recognize that pregnant women with PCOS\nhave an increased risk of: […] Higher gestational weight gain. […] Miscarriage. […] Gestational diabetes. […] Hypertension in pregnancy and preeclampsia."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 44,
+    "finding": "D03-F007",
+    "asset": "TS-D03-10",
+    "verdict": "CONFIRMED",
+    "old": "Fetal macrosomia is also associated with PCOS, particularly in the context of GDM.",
+    "new": "The 2023 guideline does not identify increased risk of macrosomia or LGA with PCOS.",
+    "why": "The guideline specifically excludes increased macrosomia and LGA risk from the PCOS pregnancy risk profile.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.10.4",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Women with PCOS should be considered as not having an increased risk of\nlarge for gestational age babies, macrosomia and instrumental delivery."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 45,
+    "finding": "D03-F007",
+    "asset": "TS-D03-10",
+    "verdict": "CONFIRMED",
+    "old": " -- PCOS does NOT increase miscarriage risk above the baseline seen in women undergoing fertility treatment. However, obesity",
+    "new": ". The 2023 guideline identifies increased miscarriage risk compared with women without PCOS. Obesity",
+    "why": "The 2023 guideline recognizes increased miscarriage risk in PCOS pregnancies. The older subfertility comparison does not settle the general comparison.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.10.2",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Healthcare professionals should recognize that pregnant women with PCOS\nhave an increased risk of: […] Higher gestational weight gain. […] Miscarriage. […] Gestational diabetes. […] Hypertension in pregnancy and preeclampsia."
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 46,
+    "finding": "D03-F007",
+    "asset": "TS-D03-10",
+    "verdict": "CONFIRMED",
+    "old": "Miscarriage | Comparable to subfertile | NOT increased above subfertile baseline",
+    "new": "Miscarriage (Amsterdam consensus, 2012) | Comparable after ovulation induction | Other infertile populations",
+    "why": "The comparison in this historical row concerns miscarriage after ovulation induction. Labeling the population and year distinguishes it from current general counseling.",
+    "source": {
+      "doc": "Amsterdam ESHRE/ASRM PCOS consensus 2012, Pregnancy",
+      "file": "src/asrm_flow/CommOp-2012-Consensus_on_womens_health_aspects_of_polycystic.txt",
+      "quote": "Miscarriage\nrates after induction of ovulation mirror those found in\nother infertile populations (level A)."
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "AMEND -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 47,
+    "finding": "D03-F007",
+    "asset": "TS-D03-10",
+    "verdict": "CONFIRMED",
+    "old": "Miscarriage in PCOS: NOT increased above other subfertile populations",
+    "new": "Miscarriage in PCOS: increased vs. women without PCOS",
+    "why": "The 2023 guideline recognizes increased miscarriage risk in PCOS pregnancies. The older subfertility comparison does not settle the general comparison.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.10.2",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Healthcare professionals should recognize that pregnant women with PCOS\nhave an increased risk of: […] Higher gestational weight gain. […] Miscarriage. […] Gestational diabetes. […] Hypertension in pregnancy and preeclampsia."
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 48,
+    "finding": "D03-F007",
+    "asset": "TS-D03-10",
+    "verdict": "CONFIRMED",
+    "old": "Stating that PCOS increases miscarriage risk",
+    "new": "Dismissing the increased miscarriage risk in PCOS",
+    "why": "The 2023 guideline recognizes increased miscarriage risk in PCOS pregnancies. The older subfertility comparison does not settle the general comparison.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.10.2",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Healthcare professionals should recognize that pregnant women with PCOS\nhave an increased risk of: […] Higher gestational weight gain. […] Miscarriage. […] Gestational diabetes. […] Hypertension in pregnancy and preeclampsia."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 49,
+    "finding": "D03-F007",
+    "asset": "TS-D03-10",
+    "verdict": "CONFIRMED",
+    "old": "It does NOT above the subfertile baseline",
+    "new": "The 2023 guideline recognizes increased risk vs. women without PCOS",
+    "why": "The 2023 guideline recognizes increased miscarriage risk in PCOS pregnancies. The older subfertility comparison does not settle the general comparison.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.10.2",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Healthcare professionals should recognize that pregnant women with PCOS\nhave an increased risk of: […] Higher gestational weight gain. […] Miscarriage. […] Gestational diabetes. […] Hypertension in pregnancy and preeclampsia."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 50,
+    "finding": "D03-F008",
+    "asset": "D03-015",
+    "verdict": "CONFIRMED",
+    "old": "the two non-hyperandrogenic phenotypes (C and D)",
+    "new": "the two additional phenotypes (hyperandrogenic C and non-hyperandrogenic D)",
+    "why": "Phenotype C includes hyperandrogenism. Only D lacks it, as the preceding explanation states.",
+    "source": {
+      "doc": "Metabolic syndrome and metabolic risk profile according to polycystic ovary syndrome phenotype, PMID 27071345",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/27071345/",
+      "quote": "hyperandrogenism (H), oligo/anovulation (O) and PCO appearance (P) […] phenotype C, H + P; phenotype D, O + P."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 51,
+    "finding": "D03-F009",
+    "asset": "D03-020",
+    "verdict": "CONFIRMED",
+    "old": "Do not diagnose PCOS after menopause, because cycles, testosterone and ovarian morphology all normalize with age",
+    "new": "Assess for PCOS after menopause based on longstanding oligo-amenorrhea with hyperandrogenism during the reproductive years",
+    "why": "The 2023 guideline permits consideration after menopause from a prior diagnosis or qualifying reproductive history. Hyperandrogenism may persist.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.7.2–1.7.3",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Healthcare professionals could consider that both clinical and biochemical\nhyperandrogenism persist in the postmenopause for women with PCOS.\nPCOS diagnosis could be considered postmenopause if there is a past\ndiagnosis, or a long-term history of oligo-amenorrhoea with\nhyperandrogenism and/or PCOM, during the earlier reproductive years\n(age 20-40)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D03-F009",
+    "asset": "D03-020",
+    "verdict": "CONFIRMED",
+    "old": "Diagnose PCOS after menopause if prior irregular cycles are paired with current hyperandrogenemia or persistent PCOM",
+    "new": "Assess for PCOS after menopause only if current hyperandrogenemia and PCOM accompany prior irregular cycles",
+    "why": "Persistent PCOM could imply prior PCOM and make the original distractor overlap with the corrected key. Requiring current findings is unambiguously wrong because qualifying reproductive history can suffice.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.7.2–1.7.3",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Healthcare professionals could consider that both clinical and biochemical\nhyperandrogenism persist in the postmenopause for women with PCOS.\nPCOS diagnosis could be considered postmenopause if there is a past\ndiagnosis, or a long-term history of oligo-amenorrhoea with\nhyperandrogenism and/or PCOM, during the earlier reproductive years\n(age 20-40)."
+    },
+    "n": 52,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 53,
+    "finding": "D03-F009",
+    "asset": "D03-020",
+    "verdict": "CONFIRMED",
+    "old": "PCOS CANNOT be properly diagnosed post-menopause.",
+    "new": "PCOS can be considered post-menopause given a prior diagnosis or longstanding oligo-amenorrhea with hyperandrogenism and/or PCOM during the reproductive years.",
+    "why": "The 2023 guideline permits consideration after menopause from a prior diagnosis or qualifying reproductive history. Hyperandrogenism may persist.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.7.2–1.7.3",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Healthcare professionals could consider that both clinical and biochemical\nhyperandrogenism persist in the postmenopause for women with PCOS.\nPCOS diagnosis could be considered postmenopause if there is a past\ndiagnosis, or a long-term history of oligo-amenorrhoea with\nhyperandrogenism and/or PCOM, during the earlier reproductive years\n(age 20-40)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 54,
+    "finding": "D03-F009",
+    "asset": "D03-020",
+    "verdict": "CONFIRMED",
+    "old": "Post-menopausal PCOS diagnosis is impossible because the defining features of PCOS (menstrual irregularity, PCOM, hyperandrogenism) all normalize with aging and menopause.",
+    "new": "Her history of irregular cycles and hirsutism in her 30s supports considering PCOS if longstanding. Clinical or biochemical hyperandrogenism may persist after menopause.",
+    "why": "The 2023 guideline permits consideration after menopause from a prior diagnosis or qualifying reproductive history. Hyperandrogenism may persist.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.7.2–1.7.3",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Healthcare professionals could consider that both clinical and biochemical\nhyperandrogenism persist in the postmenopause for women with PCOS.\nPCOS diagnosis could be considered postmenopause if there is a past\ndiagnosis, or a long-term history of oligo-amenorrhoea with\nhyperandrogenism and/or PCOM, during the earlier reproductive years\n(age 20-40)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 55,
+    "finding": "D03-F009",
+    "asset": "D03-020",
+    "verdict": "CONFIRMED",
+    "old": "Cycles normalize because",
+    "new": "Cycles may normalize because",
+    "why": "The older consensus describes improvement in oligo-ovulation before menopause as possible. It does not make normalization universal.",
+    "source": {
+      "doc": "Amsterdam ESHRE/ASRM PCOS consensus 2012, Menopause",
+      "file": "src/asrm_flow/CommOp-2012-Consensus_on_womens_health_aspects_of_polycystic.txt",
+      "quote": "Age may improve many manifestations of PCOS, including\nnormalizing ovarian size and morphology, T levels, and\noligo-ovulation before menopause (level B)."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "REJECT -> REJECT",
+      "decision": "rejected",
+      "note": "Both reviewers: the original should stand. The answer already says cycles often normalize. After edit 54, the sentence explains a possible improvement and says the remaining follicles may ovulate more reliably. Adding “may” again would only soften the prose."
+    }
+  },
+  {
+    "n": 56,
+    "finding": "D03-F009",
+    "asset": "D03-020",
+    "verdict": "CONFIRMED",
+    "old": "Attempting to diagnose PCOS in a postmenopausal woman is always wrong.",
+    "new": "Ignoring the reproductive history when assessing PCOS after menopause is a trap.",
+    "why": "The 2023 guideline permits consideration after menopause from a prior diagnosis or qualifying reproductive history. Hyperandrogenism may persist.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.7.2–1.7.3",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Healthcare professionals could consider that both clinical and biochemical\nhyperandrogenism persist in the postmenopause for women with PCOS.\nPCOS diagnosis could be considered postmenopause if there is a past\ndiagnosis, or a long-term history of oligo-amenorrhoea with\nhyperandrogenism and/or PCOM, during the earlier reproductive years\n(age 20-40)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 57,
+    "finding": "D03-F009",
+    "asset": "D03-020",
+    "verdict": "CONFIRMED",
+    "old": ", but the PCOS label itself cannot be newly applied after menopause.",
+    "new": ". New, severe or worsening hyperandrogenism should prompt evaluation for androgen-secreting tumors and ovarian hyperthecosis.",
+    "why": "New, severe or worsening hyperandrogenism after menopause warrants consideration of a tumor or ovarian hyperthecosis.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.7.4",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Further investigations should be considered to rule out androgen-secreting\ntumours and ovarian hyperthecosis in postmenopausal women presenting\nwith new-onset, severe or worsening hyperandrogenism including\nhirsutism."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 58,
+    "finding": "D03-F009",
+    "asset": "D03-020",
+    "verdict": "CONFIRMED",
+    "old": "PCOS cannot be diagnosed postmenopause -- all defining features normalize with aging",
+    "new": "Consider PCOS postmenopause based on the reproductive history -- hyperandrogenism may persist",
+    "why": "The 2023 guideline permits consideration after menopause from a prior diagnosis or qualifying reproductive history. Hyperandrogenism may persist.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.7.2–1.7.3",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Healthcare professionals could consider that both clinical and biochemical\nhyperandrogenism persist in the postmenopause for women with PCOS.\nPCOS diagnosis could be considered postmenopause if there is a past\ndiagnosis, or a long-term history of oligo-amenorrhoea with\nhyperandrogenism and/or PCOM, during the earlier reproductive years\n(age 20-40)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 59,
+    "finding": "D03-F009",
+    "asset": "TS-D03-12",
+    "verdict": "CONFIRMED",
+    "old": "PCOS cannot be properly diagnosed post-menopause",
+    "new": "PCOS can be considered post-menopause based on a prior diagnosis or longstanding reproductive-age oligo-amenorrhea with hyperandrogenism and/or PCOM",
+    "why": "The 2023 guideline permits consideration after menopause from a prior diagnosis or qualifying reproductive history. Hyperandrogenism may persist.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.7.2–1.7.3",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Healthcare professionals could consider that both clinical and biochemical\nhyperandrogenism persist in the postmenopause for women with PCOS.\nPCOS diagnosis could be considered postmenopause if there is a past\ndiagnosis, or a long-term history of oligo-amenorrhoea with\nhyperandrogenism and/or PCOM, during the earlier reproductive years\n(age 20-40)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 60,
+    "finding": "D03-F009",
+    "asset": "TS-D03-13",
+    "verdict": "CONFIRMED",
+    "old": "PCOS cannot be properly diagnosed post-menopause",
+    "new": "PCOS can be considered post-menopause based on a prior diagnosis or longstanding reproductive-age oligo-amenorrhea with hyperandrogenism and/or PCOM",
+    "all": true,
+    "why": "The 2023 guideline permits consideration after menopause from a prior diagnosis or qualifying reproductive history. Hyperandrogenism may persist.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.7.2–1.7.3",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Healthcare professionals could consider that both clinical and biochemical\nhyperandrogenism persist in the postmenopause for women with PCOS.\nPCOS diagnosis could be considered postmenopause if there is a past\ndiagnosis, or a long-term history of oligo-amenorrhoea with\nhyperandrogenism and/or PCOM, during the earlier reproductive years\n(age 20-40)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 61,
+    "finding": "D03-F010",
+    "asset": "D03-022",
+    "verdict": "CONFIRMED",
+    "old": "A value of 8.2 ng/mL could be entirely physiologic in a 14-year-old. For this patient, correct adolescent PCOS diagnostic assessment requires only: (1) biochemical hyperandrogenemia (present -- elevated testosterone), and (2) oligomenorrhea persisting >=2 years post-menarche (not yet met at 1.5 years).",
+    "new": "This patient has mild acne without documented hirsutism or biochemical hyperandrogenism. The history does not establish PCOS.",
+    "why": "The stem specifies “oligomenorrhea 1.5 years post-menarche and mild acne” and supplies neither laboratory result. The guideline calls for assessment of severe acne and hirsutism.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.3.3",
+      "file": "src/asrm_2026/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-an.txt",
+      "quote": "A comprehensive history and physical examination should be completed for symptoms and signs of clinical hyperandrogenism, including acne, female pattern hair loss and hirsutism in adults, and severe acne and hirsutism in\nadolescents."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 62,
+    "finding": "D03-F011",
+    "asset": "D03-024",
+    "verdict": "PARTLY",
+    "old": "What does the ASRM consensus say about these agents in reproductive-age PCOS women?",
+    "new": "What is the current role of these agents in reproductive-age women with PCOS?",
+    "why": "The original question specifically solicits the historical consensus. The current weight management recommendation changes the answer.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.5.1",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Anti-obesity medications including liraglutide, semaglutide, both glucagonlike peptide-1 (GLP-1) receptor agonists and orlistat, could be considered,\nin addition to active lifestyle intervention, for the management of higher\nweight in adults with PCOS as per general population guidelines."
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 63,
+    "finding": "D03-F011",
+    "asset": "D03-024",
+    "verdict": "PARTLY",
+    "old": "Avoid GLP-1 analogues and thiazolidinediones in reproductive-age PCOS, and use lifestyle first and metformin second",
+    "new": "Use lifestyle first, with GLP-1 agonists as adjuncts for weight management in eligible adults with PCOS",
+    "why": "The guideline supports adjunctive GLP-1 therapy for higher weight in adults. The other choices propose routine insulin sensitization or fertility treatment.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.5.1",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Anti-obesity medications including liraglutide, semaglutide, both glucagonlike peptide-1 (GLP-1) receptor agonists and orlistat, could be considered,\nin addition to active lifestyle intervention, for the management of higher\nweight in adults with PCOS as per general population guidelines."
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 64,
+    "finding": "D03-F011",
+    "asset": "D03-024",
+    "verdict": "PARTLY",
+    "old": "Thiazolidinediones and GLP-1 analogues should be AVOIDED in reproductive-age women with PCOS.",
+    "new": "Thiazolidinediones should be AVOIDED in reproductive-age women with PCOS. GLP-1 agonists may be considered for higher weight in adults alongside lifestyle intervention, with effective contraception when pregnancy is possible.",
+    "why": "Effective contraception is required when pregnancy is possible. Reproductive age alone does not exclude GLP-1 treatment for higher weight.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.5.1–4.5.2",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "(GLP-1) receptor agonists and orlistat, could be considered,\nin addition to active lifestyle intervention, for the management of higher\nweight in adults with PCOS as per general population guidelines.\nHealthcare professionals should ensure concurrent effective contraception\nwhen pregnancy is possible for women who take GLP-1 receptor\nagonists, as pregnancy safety data are lacking."
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 65,
+    "finding": "D03-F011",
+    "asset": "D03-024",
+    "verdict": "PARTLY",
+    "old": "have more recent data showing promising metabolic effects in PCOS but were not addressed in the 2023 guideline update, and animal teratogenicity data limits their use in women planning pregnancy",
+    "new": "are options in the 2023 guideline for weight management alongside lifestyle intervention in adults with PCOS, following general population guidelines",
+    "why": "The 2023 guideline specifically permits GLP-1 receptor agonists alongside active lifestyle intervention for higher weight in adults under general population guidance.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.5.1",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Anti-obesity medications including liraglutide, semaglutide, both glucagonlike peptide-1 (GLP-1) receptor agonists and orlistat, could be considered,\nin addition to active lifestyle intervention, for the management of higher\nweight in adults with PCOS as per general population guidelines."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 66,
+    "finding": "D03-F011",
+    "asset": "D03-024",
+    "verdict": "PARTLY",
+    "old": "Prescribing GLP-1 agonists or TZDs to reproductive-age PCOS women is not guideline-supported.",
+    "new": "Distinguish weight management from treatment of insulin resistance in PCOS.",
+    "why": "The 2023 recommendation addresses higher weight in adults. It does not establish GLP-1 agonists as routine insulin sensitizers for PCOS.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.5.1",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Anti-obesity medications including liraglutide, semaglutide, both glucagonlike peptide-1 (GLP-1) receptor agonists and orlistat, could be considered,\nin addition to active lifestyle intervention, for the management of higher\nweight in adults with PCOS as per general population guidelines."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 67,
+    "finding": "D03-F011",
+    "asset": "D03-024",
+    "verdict": "PARTLY",
+    "old": "TZDs and GLP-1 agonists are avoided in reproductive-age PCOS due to limited safety data and teratogenicity concerns",
+    "new": "GLP-1 agonists require effective contraception when pregnancy is possible because pregnancy safety data are lacking",
+    "why": "Effective contraception is required when pregnancy is possible. Reproductive age alone does not exclude GLP-1 treatment for higher weight.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.5.2",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Healthcare professionals should ensure concurrent effective contraception\nwhen pregnancy is possible for women who take GLP-1 receptor\nagonists, as pregnancy safety data are lacking."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 68,
+    "finding": "D03-F011",
+    "asset": "TS-D03-06",
+    "verdict": "PARTLY",
+    "old": "thiazolidinediones (e.g., pioglitazone) and GLP-1 analogues should be avoided in reproductive-age PCOS women per the Amsterdam consensus.",
+    "new": "the Amsterdam consensus cautioned against thiazolidinediones (e.g., pioglitazone) and GLP-1 analogues in reproductive-age women. The 2023 guideline permits consideration of GLP-1 agonists for higher weight in adults with PCOS alongside lifestyle intervention under general population guidelines.",
+    "why": "The 2023 guideline specifically permits GLP-1 receptor agonists alongside active lifestyle intervention for higher weight in adults under general population guidance.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.5.1",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Anti-obesity medications including liraglutide, semaglutide, both glucagonlike peptide-1 (GLP-1) receptor agonists and orlistat, could be considered,\nin addition to active lifestyle intervention, for the management of higher\nweight in adults with PCOS as per general population guidelines."
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 69,
+    "finding": "D03-F011",
+    "asset": "TS-D03-06",
+    "verdict": "PARTLY",
+    "old": "Thiazolidinediones and GLP-1 analogues: avoid in reproductive-age PCOS women",
+    "new": "Avoid thiazolidinediones in reproductive-age PCOS women. For higher weight in adults, consider GLP-1 agonists with effective contraception when pregnancy is possible",
+    "why": "Effective contraception is required when pregnancy is possible. Reproductive age alone does not exclude GLP-1 treatment for higher weight.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.5.1–4.5.2",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "(GLP-1) receptor agonists and orlistat, could be considered,\nin addition to active lifestyle intervention, for the management of higher\nweight in adults with PCOS as per general population guidelines.\nHealthcare professionals should ensure concurrent effective contraception\nwhen pregnancy is possible for women who take GLP-1 receptor\nagonists, as pregnancy safety data are lacking."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 70,
+    "finding": "D03-F011",
+    "asset": "TS-D03-08",
+    "verdict": "PARTLY",
+    "old": "The Amsterdam consensus advised avoiding both TZDs and GLP-1 analogues in reproductive-age PCOS women.",
+    "new": "The 2023 guideline allows consideration of GLP-1 agonists for higher weight in adults alongside lifestyle intervention, with effective contraception when pregnancy is possible.",
+    "why": "Effective contraception is required when pregnancy is possible. Reproductive age alone does not exclude GLP-1 treatment for higher weight.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.5.1–4.5.2",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "(GLP-1) receptor agonists and orlistat, could be considered,\nin addition to active lifestyle intervention, for the management of higher\nweight in adults with PCOS as per general population guidelines.\nHealthcare professionals should ensure concurrent effective contraception\nwhen pregnancy is possible for women who take GLP-1 receptor\nagonists, as pregnancy safety data are lacking."
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 71,
+    "finding": "D03-F011",
+    "asset": "TS-D03-08",
+    "verdict": "PARTLY",
+    "old": "Avoid TZDs and GLP-1 analogues in reproductive-age PCOS women",
+    "new": "Avoid TZDs in reproductive-age PCOS women. GLP-1 agonists are an option for higher weight in adults",
+    "why": "The 2023 guideline specifically permits GLP-1 receptor agonists alongside active lifestyle intervention for higher weight in adults under general population guidance.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.5.1",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Anti-obesity medications including liraglutide, semaglutide, both glucagonlike peptide-1 (GLP-1) receptor agonists and orlistat, could be considered,\nin addition to active lifestyle intervention, for the management of higher\nweight in adults with PCOS as per general population guidelines."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 72,
+    "finding": "D03-F011",
+    "asset": "TS-D03-08",
+    "verdict": "PARTLY",
+    "old": "Recommending a TZD or GLP-1 agonist as an alternative to metformin in a reproductive-age PCOS patient",
+    "new": "Excluding GLP-1 agonists for weight management solely because a patient with PCOS is of reproductive age",
+    "why": "The indication determines whether GLP-1 therapy is appropriate. The original trap implied that reproductive age alone rules it out.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.5.1",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Anti-obesity medications including liraglutide, semaglutide, both glucagonlike peptide-1 (GLP-1) receptor agonists and orlistat, could be considered,\nin addition to active lifestyle intervention, for the management of higher\nweight in adults with PCOS as per general population guidelines."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> REJECT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The trap concerns routine substitution for metformin, which ASRM distinguishes from weight-loss drugs. Section 4.5.1 supports GLP-1 agonists for a separate indication, so retain the trap with the corrected explanation in 73."
+    }
+  },
+  {
+    "n": 73,
+    "finding": "D03-F011",
+    "asset": "TS-D03-08",
+    "verdict": "PARTLY",
+    "old": "Both are contraindicated or strongly cautioned",
+    "new": "Avoid TZDs for PCOS insulin resistance. The GLP-1 recommendation concerns adjunctive weight management alongside lifestyle intervention in adults",
+    "why": "The 2023 recommendation addresses higher weight in adults. It does not establish GLP-1 agonists as routine insulin sensitizers for PCOS.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Consensus_on_womens_health_aspects_of_polycystic.txt; src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Avoid\nuse of other insulin sensitizing agents such as thiazolidinediones (GPP). […] Anti-obesity medications including liraglutide, semaglutide, both glucagonlike peptide-1 (GLP-1) receptor agonists and orlistat, could be considered,\nin addition to active lifestyle intervention, for the management of higher\nweight in adults with PCOS as per general population guidelines."
+    },
+    "authorNew": "GLP-1 agonists can be considered alongside lifestyle intervention for higher weight in adults",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. The blanket warning conflicts with the GLP-1 option in records 70–71. The reviewer’s text answers both parts of the retained trap and preserves the TZD precaution, with contraception already covered in record 70."
+    }
+  },
+  {
+    "n": 74,
+    "finding": "D03-F012",
+    "asset": "D03-030",
+    "verdict": "CONFIRMED",
+    "old": "the sustained 6-day half-life of exogenous hCG",
+    "new": "the sustained LH receptor stimulation produced by exogenous hCG",
+    "why": "The mechanistic comparison concerns how long LH receptors are stimulated. The six-day figure is incorrectly labeled a half-life.",
+    "source": {
+      "doc": "ASRM OHSS prevention guideline 2023, Trigger",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "Human chorionic gonadotropin has a longer half-life than LH, leading to sustained stimulation of the LH receptor even after postretrieval."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 75,
+    "finding": "D03-F012",
+    "asset": "D03-030",
+    "verdict": "CONFIRMED",
+    "old": "hCG half-life ~6 days vs. endogenous LH surge ~24-36h",
+    "new": "hCG elimination half-life ~32-33 h",
+    "why": "The crossover study measured a mean elimination half-life of 32–33 hours. LH surge duration is a separate measure.",
+    "source": {
+      "doc": "Pregnyl pharmacokinetics, randomized crossover study, Hum Reprod 1998, PMID 9688371",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/9688371/",
+      "quote": "The elimination half-life (t(1/2)) was on average 32-33 h, irrespective of the treatment regimen."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 76,
+    "finding": "D03-F013",
+    "asset": "D03-031",
+    "verdict": "CONFIRMED",
+    "old": ", though metformin's metabolic benefit does not translate to improved fertility outcomes",
+    "new": ". In isolated anovulatory infertility due to PCOS, metformin can improve clinical pregnancy and live birth rates, although more effective ovulation induction agents are available",
+    "why": "The 2023 recommendation recognizes clinical pregnancy and live-birth benefit in isolated anovulatory infertility while acknowledging more effective agents.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 5.4.1.1",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Metformin versus placebo\nMetformin could be used alone, in women with PCOS with anovulatory\ninfertility and no other infertility factors, to improve clinical pregnancy and\nlive birth rates, whilst informing women that there are more effective\novulation agents."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 77,
+    "finding": "D03-F014",
+    "asset": "D03-036",
+    "verdict": "PARTLY",
+    "old": "persistent thickened endometrium (>12 mm) despite progestogen therapy",
+    "new": "excessive endometrial thickness",
+    "why": "The guideline identifies prolonged untreated amenorrhea as a risk factor and excessive thickness as a reason to consider biopsy. It gives no universal 12 mm threshold or prerequisite of failed progestogen therapy.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.11.3, 1.11.5",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "Long-standing untreated amenorrhea, higher weight, type 2 diabetes and\npersistent thickened endometrium are additional to PCOS as risk factors\nfor endometrial hyperplasia and endometrial cancer. […] When excessive endometrial thickness is detected, consideration of a biopsy\nwith histological analysis and withdrawal bleed is indicated."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 78,
+    "finding": "D03-F014",
+    "asset": "D03-036",
+    "verdict": "PARTLY",
+    "old": "a progestogen withdrawal bleed should be induced, and if the endometrium does not thin appropriately, biopsy is indicated",
+    "new": "consider endometrial biopsy with histologic assessment and a withdrawal bleed",
+    "why": "The guideline calls for consideration of biopsy and withdrawal bleeding when excessive thickness is detected. It does not require waiting for a response.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 1.11.5",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "When excessive endometrial thickness is detected, consideration of a biopsy\nwith histological analysis and withdrawal bleed is indicated."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 79,
+    "finding": "D03-F015",
+    "asset": "KN-065",
+    "verdict": "CONFIRMED",
+    "old": "hepatotoxicity risk",
+    "new": "meningioma risk",
+    "why": "The cyproterone threshold reflects meningioma risk. The guideline lists hepatotoxicity for other anti-androgens.",
+    "source": {
+      "doc": "International PCOS guideline 2023, 4.6.5",
+      "file": "src/asrm_2026/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-an.txt",
+      "quote": "Cyproterone acetate at doses ≧ 10mg is not advised due to an increased risk including for meningioma.\nFinasteride has an increased risk of liver toxicity.\nFlutamide and bicalutamide have an increased risk of severe liver toxicity."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 80,
+    "finding": "D03-F016",
+    "asset": "TT-D03-02",
+    "verdict": "CONFIRMED",
+    "old": "Fasting >126 or 2-hr >200 = DM",
+    "new": "Plasma glucose (mg/dL): fasting >=126 or 2-hr >=200 = DM (confirm unless hyperglycemia is unequivocal)",
+    "why": "Both plasma glucose boundaries are inclusive. The ADA requires confirmation in the absence of unequivocal hyperglycemia.",
+    "source": {
+      "doc": "ADA Standards of Care in Diabetes 2026, Table 2.1 and footnote",
+      "file": "https://diabetesjournals.org/care/article-pdf/49/Supplement_1/S27/848854/dc26s002.pdf#page=2",
+      "quote": "FPG | ≥126 mg/dL […] 2-h PG | ≥200 mg/dL […] In the absence of unequivocal hyperglycemia, diagnosis requires two abnormal results"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 81,
+    "finding": "D03-F017",
+    "asset": "TT-D03-04",
+    "verdict": "CONFIRMED",
+    "old": "preventing late-onset OHSS requires eliminating the endogenous hCG source, which means either preventing pregnancy in the trigger cycle (freeze-all) or avoiding the initial hCG trigger altogether (agonist trigger)",
+    "new": "freeze-all prevents pregnancy-driven late-onset OHSS by avoiding the endogenous hCG rise associated with fresh transfer",
+    "why": "Avoiding exogenous trigger hCG does not eliminate the pregnancy-derived hCG rise after fresh transfer. Deferring transfer addresses that source.",
+    "source": {
+      "doc": "ASRM OHSS prevention guideline 2023, Freeze-only cycles",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "Elective cryopreservation of all embryos and their subsequent transfer in nonstimulated cycles can be used to avoid the endogenous hCG rise associated with a fresh transfer cycle, which can exacerbate late-onset OHSS symptoms and duration. Early small RCTs found that elective cryopreservation prevents late-onset OHSS (105, 106)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 82,
+    "finding": "D03-F018",
+    "asset": "TT-D03-04",
+    "verdict": "PARTLY",
+    "old": "Risk of suboptimal agonist response -- consider higher agonist dose or dual trigger",
+    "new": "Risk of suboptimal agonist response",
+    "why": "The question asks what an undetectable LH implies. The study identified the risk of a suboptimal surge and did not compare rescue regimens.",
+    "source": {
+      "doc": "ASRM OHSS prevention guideline 2023, Trigger",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "A retrospective cohort analysis of 500 cycles attempted to identify patients at risk for suboptimal LH surge (LH <15) after triggering with GnRH agonist alone (n = 73) or in combination with low-dose hCG (n = 427) (79). […] Specifically, they reported a 25% chance of suboptimal response when the LH level was undetectable on the day of the trigger."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 83,
+    "finding": "D03-F018",
+    "asset": "TT-D03-04",
+    "verdict": "PARTLY",
+    "old": "Options include using a higher agonist dose, repeating the agonist dose if response is poor, or using a dual trigger. However, in this extremely high-risk patient",
+    "new": "Significant pituitary suppression warrants caution with an agonist trigger. In this extremely high-risk patient",
+    "why": "ASRM identifies undetectable trigger-day LH as a risk marker and cautions against relying on an agonist with significant pituitary suppression. The cohort does not establish a dose escalation or repeat-dose protocol.",
+    "source": {
+      "doc": "ASRM OHSS prevention guideline 2023, Trigger",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "As such, patients who exhibit signs of significant suppression of the hypothalamic-pituitary axis may not be good candidates for GnRH agonists for final maturation; this strategy should be avoided or used with caution in this patient population."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 84,
+    "finding": "D03-F018",
+    "asset": "TT-D03-04",
+    "verdict": "PARTLY",
+    "old": "A higher agonist dose may be the safest option, with repeat LH monitoring 4 hours post-trigger to confirm response.",
+    "new": "ESHRE conditionally recommends against dual trigger in high responders.",
+    "why": "ESHRE conditionally recommends against dual trigger in high responders. The cited risk data do not establish a safest agonist dose or a four-hour LH protocol.",
+    "source": {
+      "doc": "ESHRE Ovarian Stimulation for IVF/ICSI 2025, ch. 19",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "The addition of hCG to GnRH agonist as a dual trigger for\nfinal oocyte maturation is probably not recommended for\nhigh responders. [2025]"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 85,
+    "finding": "D03-F018",
+    "asset": "TT-D03-04",
+    "verdict": "PARTLY",
+    "old": " The suboptimal agonist response can be managed by dose adjustment or repeat dosing, not by switching to the very agent that causes OHSS.",
+    "new": "",
+    "why": "ASRM identifies undetectable trigger-day LH as a risk marker and cautions against relying on an agonist with significant pituitary suppression. The cohort does not establish a dose escalation or repeat-dose protocol.",
+    "source": {
+      "doc": "ASRM OHSS prevention guideline 2023, Trigger",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "As such, patients who exhibit signs of significant suppression of the hypothalamic-pituitary axis may not be good candidates for GnRH agonists for final maturation; this strategy should be avoided or used with caution in this patient population."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 86,
+    "finding": "D03-F018",
+    "asset": "TT-D03-04",
+    "verdict": "PARTLY",
+    "old": "Dual trigger + fresh possible; lean toward freeze-all",
+    "new": "GnRH agonist trigger + freeze-all",
+    "why": "ESHRE recommends agonist trigger with freeze-all in women at risk of OHSS and advises against routine dual trigger in high responders.",
+    "source": {
+      "doc": "ESHRE Ovarian Stimulation for IVF/ICSI 2025, ch. 19",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "A GnRH agonist trigger is recommended for final oocyte\nmaturation in women at risk of OHSS combined with a\nfreeze-all strategy to minimise the risk of severe OHSS. […] The addition of hCG to GnRH agonist as a dual trigger for\nfinal oocyte maturation is probably not recommended for\nhigh responders. [2025]"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 87,
+    "finding": "review:M1",
+    "asset": "D03-003",
+    "verdict": "ADDED",
+    "old": "59% of girls still have anovulatory cycles in year 3",
+    "new": "up to 59% of cycles are still anovulatory in year 3",
+    "why": "Amsterdam reports an upper bound for the proportion of cycles. The explanation switches the denominator to girls, whereas the answer counts cycles.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Consensus_on_womens_health_aspects_of_polycystic.txt",
+      "quote": "85% of menstrual cycles are anovulatory\nduring the ﬁrst year after menarche, and up to 59% of cycles\nare still anovulatory during the third year after menarche (34)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 88,
+    "finding": "review:M4",
+    "asset": "D03-007",
+    "verdict": "ADDED",
+    "old": "which demonstrated letrozole superiority for all three endpoints: ovulation rate (61.7% vs. 48.3%), cumulative live birth rate (27.5% vs. 19.1%, P=0.007), and lower multiple pregnancy rate (3.4% vs. 7.4%).",
+    "new": "which showed higher ovulation (61.7% vs. 48.3%) and cumulative live birth rates (27.5% vs. 19.1%, P=0.007) with letrozole. Twin pregnancy rates did not differ significantly (3.4% vs. 7.4%).",
+    "why": "PPCOS II demonstrated superiority for ovulation and live birth. The numerical difference in twins was nonsignificant, so the mechanism discussed later cannot be counted as a third proven benefit.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_xml/SEM-025_25006718.xml",
+      "quote": "Women who received letrozole had more cumulative live births than those who received clomiphene (103 of 374 [27.5%] vs. 72 of 376 [19.1%], P = 0.007; rate ratio for live birth, 1.44; 95% confidence interval, 1.10 to 1.87) […] The cumulative ovulation rate was higher with letrozole than with clomiphene (834 of 1352 treatment cycles [61.7%] vs. 688 of 1425 treatment cycles [48.3%], P&lt;0.001). […] There were no significant between-group differences in pregnancy loss (49 of 154 pregnancies in the letrozole group [31.8%] and 30 of 103 pregnancies in the clomiphene group [29.1%]) or twin pregnancy (3.4% and 7.4%, respectively)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 89,
+    "finding": "review:M13",
+    "asset": "D03-034",
+    "verdict": "ADDED",
+    "old": "Letrozole demonstrated superiority over clomiphene for: ovulation rate (61.7% vs. 48.3%), cumulative live birth rate (27.5% vs. 19.1%, P=0.007), and lower multiple pregnancy rate (3.4% vs. 7.4%).",
+    "new": "Letrozole improved ovulation (61.7% vs. 48.3%) and cumulative live birth (27.5% vs. 19.1%, P=0.007) over clomiphene. Twin pregnancy rates did not differ significantly (3.4% vs. 7.4%).",
+    "why": "The key correctly identifies the ovulation and live-birth advantages. The answer adds an unsupported claim of superiority for twins, although the reported percentages themselves are accurate.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_xml/SEM-025_25006718.xml",
+      "quote": "Women who received letrozole had more cumulative live births than those who received clomiphene (103 of 374 [27.5%] vs. 72 of 376 [19.1%], P = 0.007; rate ratio for live birth, 1.44; 95% confidence interval, 1.10 to 1.87) […] The cumulative ovulation rate was higher with letrozole than with clomiphene (834 of 1352 treatment cycles [61.7%] vs. 688 of 1425 treatment cycles [48.3%], P&lt;0.001). […] There were no significant between-group differences in pregnancy loss (49 of 154 pregnancies in the letrozole group [31.8%] and 30 of 103 pregnancies in the clomiphene group [29.1%]) or twin pregnancy (3.4% and 7.4%, respectively)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 90,
+    "finding": "review:M27",
+    "asset": "TS-D03-07",
+    "verdict": "ADDED",
+    "old": "Metformin can improve LBR but only 7.2% vs. letrozole 27.5% and CC 22.5%; it is second-line per the 2023 guideline",
+    "new": "Letrozole is preferred. In PPCOS I, live birth was lower with metformin than with clomiphene (7.2% vs. 22.5%).",
+    "why": "The trap combines the letrozole arm of PPCOS II with two PPCOS I arms. The correction follows record 27 and keeps the guideline preference for letrozole separate from the randomized comparison.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_abstracts/batch_1.txt; src/seminal_xml/SEM-025_25006718.xml; src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "The live-birth rate was 22.5% (47 of 209 subjects) in the clomiphene \ngroup, 7.2% (15 of 208) in the metformin group, and 26.8% (56 of 209) in the \ncombination-therapy group (P<0.001 for metformin vs. both clomiphene and \ncombination therapy; P=0.31 for clomiphene vs. combination therapy). […] Women who received letrozole had more cumulative live births than those who received clomiphene (103 of 374 [27.5%] vs. 72 of 376 [19.1%], P = 0.007; rate ratio for live birth, 1.44; 95% confidence interval, 1.10 to 1.87) […] Letrozole should be the ﬁrst-line pharmacological treatment for ovulation\ninduction in infertile anovulatory women with PCOS, with no other\ninfertility factors."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 91,
+    "finding": "review:M29",
+    "asset": "TS-D03-08",
+    "verdict": "ADDED",
+    "old": "Metformin can improve LBR but only 7.2% vs. letrozole 27.5%; it is second-line per the 2023 guideline",
+    "new": "Metformin can improve live birth but was inferior to clomiphene in PPCOS I (7.2% vs. 22.5%). Letrozole is preferred first-line.",
+    "why": "The 7.2% and 27.5% live-birth rates came from separate trials. As in record 27, clomiphene is the valid PPCOS I comparator, and §§5.3.1 and 5.4.1.1 support the remaining treatment advice.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_abstracts/batch_1.txt; src/seminal_xml/SEM-025_25006718.xml; src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt",
+      "quote": "The live-birth rate was 22.5% (47 of 209 subjects) in the clomiphene \ngroup, 7.2% (15 of 208) in the metformin group, and 26.8% (56 of 209) in the \ncombination-therapy group (P<0.001 for metformin vs. both clomiphene and \ncombination therapy; P=0.31 for clomiphene vs. combination therapy). […] Women who received letrozole had more cumulative live births than those who received clomiphene (103 of 374 [27.5%] vs. 72 of 376 [19.1%], P = 0.007; rate ratio for live birth, 1.44; 95% confidence interval, 1.10 to 1.87) […] Metformin could be used alone, in women with PCOS with anovulatory\ninfertility and no other infertility factors, to improve clinical pregnancy and\nlive birth rates, whilst informing women that there are more effective\novulation agents. […] Letrozole should be the ﬁrst-line pharmacological treatment for ovulation\ninduction in infertile anovulatory women with PCOS, with no other\ninfertility factors."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 92,
+    "finding": "review:M35",
+    "asset": "TT-D02-01",
+    "verdict": "ADDED",
+    "old": "Metformin could also be considered given PCOS, though its benefit is limited to agonist protocols.",
+    "new": "Do not add metformin solely for OHSS prevention in this antagonist cycle.",
+    "why": "This branch uses antagonist stimulation with an agonist trigger, so proposing metformin solely for OHSS prevention conflicts with ASRM guidance and record 29. D02 record 73 edits only the preceding freeze-all sentence.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "It is not recommended to administer metformin for the sole\npurpose of reducing the incidence of OHSS in GnRH\nantagonist cycles because most studies do not report a\nsigniﬁcant reduction in rates of OHSS in women with\nPCOS who were given metformin. Metformin may, however, be considered for OHSS risk reduction among women\nwith PCOS using a GnRH-agonist protocol."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 93,
+    "finding": "review:M37",
+    "asset": "TT-D03-01",
+    "verdict": "ADDED",
+    "old": "letrozole is significantly more effective (LBR 27.5% vs. metformin 7.2%)",
+    "new": "letrozole is more effective for ovulation induction",
+    "why": "The feedback infers statistical significance from separate PPCOS II and PPCOS I arms. Figure 2d supports the efficacy comparison, and step 5 already gives the within-trial clomiphene result.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2023-Recommendations_from_the_2023_International_Evidence-based_Guideline.txt; src/seminal_xml/SEM-025_25006718.xml; src/seminal_abstracts/batch_1.txt",
+      "quote": "Compared to letrozole, metformin has lower efficacy, cost and multiple pregnancy rate and\ngonadotrophins have higher efficacy, cost and multiple pregnancy rate. Both may be an\nalternative first line choice for informed women. […] Women who received letrozole had more cumulative live births than those who received clomiphene (103 of 374 [27.5%] vs. 72 of 376 [19.1%], P = 0.007; rate ratio for live birth, 1.44; 95% confidence interval, 1.10 to 1.87) […] The live-birth rate was 22.5% (47 of 209 subjects) in the clomiphene \ngroup, 7.2% (15 of 208) in the metformin group, and 26.8% (56 of 209) in the \ncombination-therapy group (P<0.001 for metformin vs. both clomiphene and \ncombination therapy; P=0.31 for clomiphene vs. combination therapy)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 94,
+    "finding": "review:M39",
+    "asset": "TT-D03-04",
+    "verdict": "ADDED",
+    "old": "low starting gonadotropin dose (100 IU/day reduced any OHSS from 11.8% to 5.2%)",
+    "new": "low starting gonadotropin dose (100 vs. 150 IU/day reduced any OHSS from 11.8% to 5.2% in women with AFC >15 without PCOS)",
+    "why": "Step 2 expressly introduces PCOS-specific data and attaches these event rates to IVF in PCOS. The trial excluded PCOS, so the effect estimate needs its actual population and comparator.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "In another multicentered RCT of women with regular\nmenstrual cycles, no PCOS, and an AFC >15, the participants\nwere randomized to a ﬁxed low FSH dose of 100 IU per day or\na standard FSH dose of 150 IU per day (49). In both groups,\ndose adjustment was allowed in subsequent cycles (a\nmaximum of 25 IU in the reduced group and 50 IU in the\nstandard group). The occurrence of any grade of OHSS was\nlower after a lower FSH dose (5.2% vs. 11.8%, risk ratio\n[RR] 0.44, {95% CI 0.28–0.71}, P¼ .001)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  }
+]

@@ -1,0 +1,2248 @@
+[
+  {
+    "n": 1,
+    "finding": "D12-F001",
+    "asset": "D12-001",
+    "verdict": "PARTLY",
+    "old": "WBC >15,000/mL",
+    "new": "WBC >15,000",
+    "why": "ASRM prints these thresholds as \">15,000 mL\" and \">25,000 mL\" (no slash), and the table it reproduces from Fiedler & Ezcurra gives the counts with no unit. A count per mL is supported by neither and is physiologically out by a factor of 1,000. The unit is removed, as in the rest of the app, rather than replaced, because no source at hand prints /µL.",
+    "source": {
+      "doc": "Fiedler K, Ezcurra D. Reprod Biol Endocrinol 2012;10:32, Table 1 (the table ASRM reproduces); doi:10.1186/1477-7827-10-32",
+      "file": "PubMed Central PMC3403873 (PMID 22531097); ASRM print of the same rows: src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "Fiedler & Ezcurra, Table 1: \"Elevated WBC (>15000)\" and \"WBC >25000\" (no unit). ASRM Table 1: \"Hemoconcentration (Hct >41%) Elevated WBC (>15,000 mL) Severe hemoconcentration (Hct >45%) WBC >25,000 mL\""
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 2,
+    "finding": "D12-F001",
+    "asset": "TS-D12-01",
+    "verdict": "PARTLY",
+    "old": "WBC >15,000/mL",
+    "new": "WBC >15,000",
+    "why": "ASRM prints these thresholds as \">15,000 mL\" and \">25,000 mL\" (no slash), and the table it reproduces from Fiedler & Ezcurra gives the counts with no unit. A count per mL is supported by neither and is physiologically out by a factor of 1,000. The unit is removed, as in the rest of the app, rather than replaced, because no source at hand prints /µL.",
+    "source": {
+      "doc": "Fiedler K, Ezcurra D. Reprod Biol Endocrinol 2012;10:32, Table 1 (the table ASRM reproduces); doi:10.1186/1477-7827-10-32",
+      "file": "PubMed Central PMC3403873 (PMID 22531097); ASRM print of the same rows: src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "Fiedler & Ezcurra, Table 1: \"Elevated WBC (>15000)\" and \"WBC >25000\" (no unit). ASRM Table 1: \"Hemoconcentration (Hct >41%) Elevated WBC (>15,000 mL) Severe hemoconcentration (Hct >45%) WBC >25,000 mL\""
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 3,
+    "finding": "D12-F001",
+    "asset": "TT-D12-02",
+    "verdict": "PARTLY",
+    "old": "WBC >15,000/mL",
+    "new": "WBC >15,000",
+    "why": "ASRM prints these thresholds as \">15,000 mL\" and \">25,000 mL\" (no slash), and the table it reproduces from Fiedler & Ezcurra gives the counts with no unit. A count per mL is supported by neither and is physiologically out by a factor of 1,000. The unit is removed, as in the rest of the app, rather than replaced, because no source at hand prints /µL.",
+    "source": {
+      "doc": "Fiedler K, Ezcurra D. Reprod Biol Endocrinol 2012;10:32, Table 1 (the table ASRM reproduces); doi:10.1186/1477-7827-10-32",
+      "file": "PubMed Central PMC3403873 (PMID 22531097); ASRM print of the same rows: src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "Fiedler & Ezcurra, Table 1: \"Elevated WBC (>15000)\" and \"WBC >25000\" (no unit). ASRM Table 1: \"Hemoconcentration (Hct >41%) Elevated WBC (>15,000 mL) Severe hemoconcentration (Hct >45%) WBC >25,000 mL\""
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 4,
+    "finding": "D12-F001",
+    "asset": "KN-205",
+    "verdict": "PARTLY",
+    "old": ">25,000/mL",
+    "new": ">25,000",
+    "why": "ASRM prints these thresholds as \">15,000 mL\" and \">25,000 mL\" (no slash), and the table it reproduces from Fiedler & Ezcurra gives the counts with no unit. A count per mL is supported by neither and is physiologically out by a factor of 1,000. The unit is removed, as in the rest of the app, rather than replaced, because no source at hand prints /µL.",
+    "source": {
+      "doc": "Fiedler K, Ezcurra D. Reprod Biol Endocrinol 2012;10:32, Table 1 (the table ASRM reproduces); doi:10.1186/1477-7827-10-32",
+      "file": "PubMed Central PMC3403873 (PMID 22531097); ASRM print of the same rows: src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "Fiedler & Ezcurra, Table 1: \"Elevated WBC (>15000)\" and \"WBC >25000\" (no unit). ASRM Table 1: \"Hemoconcentration (Hct >41%) Elevated WBC (>15,000 mL) Severe hemoconcentration (Hct >45%) WBC >25,000 mL\""
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 5,
+    "finding": "D12-F002",
+    "asset": "D12-003",
+    "verdict": "PARTLY",
+    "old": "Black patients carry an independent OHSS risk (OR 2.93 for severe) even when AMH and AFC fall below standard thresholds, so race-blind cutoffs underestimate their risk.",
+    "new": "Black race was associated with higher OHSS risk in a SART database study (2.93 for severe OHSS vs. white women), but ASRM notes that markers of ovarian reserve are better predictors of OHSS risk than demographics.",
+    "why": "The registry figure is right, but nothing in the guideline says the association holds below the AMH and AFC thresholds or that cutoffs should differ by race; ASRM ranks ovarian reserve markers above demographics.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "Although demographics may provide preliminary data for risk stratiﬁcation, markers of ovarian reserve have consistently proven to be better predictors of OHSS risk (30)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "AMEND -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 6,
+    "finding": "D12-F002",
+    "asset": "D12-022",
+    "verdict": "PARTLY",
+    "old": "Black race carries an independent risk (OR 2.93 for severe) possibly mediated by polymorphisms in VEGF or VEGFR-2 genes, differences in hCG clearance kinetics, or variations in endothelial tight junction protein expression. Each factor independently increases the number of granulosa cells exposed to hCG or the magnitude of the VEGF response per cell.",
+    "new": "Black race was associated with severe OHSS in the SART cohort (adjusted OR 2.93 vs. White women). The mechanism is unknown.",
+    "why": "The proposed genetic and pharmacokinetic mechanisms have no source. ASRM reports the registry association and grades the evidence for any genetic predisposition to OHSS as insufficient.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "There is insufﬁcient evidence that a genetic predisposition may play a role in the propensity for OHSS. (Grade C)"
+    },
+    "authorNew": "Black race was associated with higher risk in a SART database study (2.93 for severe OHSS vs. white women); the mechanism is not established, and ASRM finds insufficient evidence for a genetic predisposition to OHSS (Grade C). The ovarian factors each increase the number of granulosa cells exposed to hCG or the magnitude of the VEGF response per cell.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. I retain my shorter amendment. The preceding sentences say AMH reflects the follicle pool and AFC measures it. Both proposed longer versions then make each marker cause more granulosa cells or more VEGF per cell. ASRM describes predictors and finds insufficient genetic evidence."
+    }
+  },
+  {
+    "n": 7,
+    "finding": "D12-F002",
+    "asset": "D12-022",
+    "verdict": "PARTLY",
+    "old": "represents a convergence of independent risk factors, each multiplicative rather than simply additive. The racial disparity (OR 2.93 for severe OHSS in Black patients) persists after controlling for BMI and PCOS status, suggesting a genetic or pharmacogenomic component to OHSS susceptibility that is not captured by standard ovarian reserve markers.",
+    "new": "represents a convergence of risk factors. The racial disparity (2.93 for severe OHSS in Black women) is an adjusted odds ratio from a SART registry cohort of 214,219 cycles (2004-2006), an observational association; ASRM considers markers of ovarian reserve better predictors of OHSS risk than demographics.",
+    "why": "Neither the guideline nor the registry abstract supports a multiplicative interaction, adjustment for BMI and PCOS, or a genetic component. The abstract reports adjusted odds ratios without naming the covariates.",
+    "source": {
+      "doc": "Luke B, et al. Fertil Steril 2010;94:1399-404 (the SART study ASRM cites); doi:10.1016/j.fertnstert.2009.05.092",
+      "file": "PubMed PMID 19591989 (abstract)",
+      "quote": "The population included 214,219 ART cycles performed during 2004 to 2006 and reported to the Society for Assisted Reproductive Technology Clinic Outcomes Reporting System Online database. [...] MAIN OUTCOME MEASURE(S): Risk factors for developing OHSS, and its effect on achieving a pregnancy and live birth, as adjusted odds ratios."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 8,
+    "finding": "D12-F002",
+    "asset": "D12-027",
+    "verdict": "PARTLY",
+    "old": "These demographic modifiers operate independently of traditional ovarian response markers (AMH, AFC, follicle count, E2).",
+    "new": "The racial figures are observational associations (adjusted odds ratios from a SART registry cohort); ASRM considers markers of ovarian reserve better predictors of OHSS risk than demographics.",
+    "why": "Independence from AMH, AFC, follicle count and estradiol is not shown by the registry study or stated by ASRM, which ranks ovarian reserve markers above demographics.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "Although demographics may provide preliminary data for risk stratiﬁcation, markers of ovarian reserve have consistently proven to be better predictors of OHSS risk (30)."
+    },
+    "authorNew": "These are observational associations (adjusted odds ratios from a SART registry cohort); ASRM considers markers of ovarian reserve better predictors of OHSS risk than demographics.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. I accept agy’s wording. ASRM attributes the racial estimates to reference 2 and the age finding in hospitalized patients to reference 21. “These” incorrectly sweeps both into SART. Naming the racial figures preserves the author’s comparison of predictors."
+    }
+  },
+  {
+    "n": 9,
+    "finding": "D12-F002",
+    "asset": "D12-027",
+    "verdict": "PARTLY",
+    "old": "The OR 2.93 for severe OHSS in Black women is not fully explained by differences in PCOS prevalence, BMI, or ovarian response parameters -- suggesting biological differences in VEGF signaling, inflammatory response, or vascular permeability regulation. This has clinical implications: Black patients undergoing IVF may warrant more conservative stimulation protocols and a lower threshold for implementing prevention strategies.",
+    "new": "The 2.93 for severe OHSS in Black women is an adjusted odds ratio from a SART registry cohort (214,219 cycles, 2004-2006); the reason for the disparity is not established, and ASRM finds insufficient evidence for a genetic predisposition to OHSS (Grade C). ASRM directs risk-reducing strategies at patients with elevated AMH, PCOS, and anticipated high oocyte yields and makes no race-specific stimulation recommendation.",
+    "why": "The explanation turned a registry association into a biological difference and a race-based stimulation rule. ASRM does neither: it targets prevention by AMH, PCOS and anticipated oocyte yield.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "It is recommended to counsel patients with elevated AMH levels, PCOS, and anticipated high oocyte yields that they are at increased risk for OHSS. Strategies to reduce OHSS risk should be implemented in this patient population"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 10,
+    "finding": "D12-F002",
+    "asset": "D12-027",
+    "verdict": "PARTLY",
+    "old": " ASRM explicitly notes that ethnicity-based aneuploidy risk stratification is NOT indicated for PGT-A, but the OHSS racial data DO influence stimulation planning.",
+    "new": "",
+    "why": "The OHSS guideline contains no statement that racial data should influence stimulation planning; the sentence is removed.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "It is recommended to counsel patients with elevated AMH levels, PCOS, and anticipated high oocyte yields that they are at increased risk for OHSS. Strategies to reduce OHSS risk should be implemented in this patient population"
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. Record 9 separates preliminary risk assessment from race-specific dosing. The registry authors support considering demographic factors in planning, and ASRM supports the PGT-A statement."
+    }
+  },
+  {
+    "n": 11,
+    "finding": "D12-F002",
+    "asset": "D12-027",
+    "verdict": "PARTLY",
+    "old": "The biological basis for racial OHSS disparities is incompletely understood. Proposed mechanisms include: differences in VEGF gene polymorphisms affecting receptor density or ligand production, variation in renin-angiotensin system activity (contributing to fluid regulation), and differences in inflammatory cytokine profiles.",
+    "new": "The biological basis for racial OHSS disparities is not established. ASRM finds insufficient evidence that a genetic predisposition plays a role in OHSS (Grade C), citing a small case-control study of the FSH receptor N680S variant and a case series of FLT4 variants.",
+    "why": "The listed mechanisms have no source. The guideline cites only two small genetic studies, neither tied to race, and grades the evidence as insufficient.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "the follicle-stimulating hormone (FSH) receptor N680S variant associated with increased odds of developing OHSS (odds ratio [OR] 1.7, 95% conﬁdence interval [CI] 1.025–2.839) in a small case-control study (28). Additionally, a case series of 4 individuals with OHSS who underwent whole exome sequencing reported a novel association between variants in the FLT4 gene"
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 12,
+    "finding": "D12-F002",
+    "asset": "D12-027",
+    "verdict": "PARTLY",
+    "old": "OHSS racial disparities are independent of ovarian response parameters",
+    "new": "OHSS racial disparities are observational registry associations; ovarian reserve markers are better predictors",
+    "why": "Independence from ovarian response parameters is not shown; ASRM ranks ovarian reserve markers above demographics.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "Although demographics may provide preliminary data for risk stratiﬁcation, markers of ovarian reserve have consistently proven to be better predictors of OHSS risk (30)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 13,
+    "finding": "D12-F002",
+    "asset": "D12-027",
+    "verdict": "PARTLY",
+    "old": "These demographic factors should modify the threshold for implementing prevention strategies",
+    "new": "Demographics give preliminary risk stratification; prevention is directed by AMH, PCOS, and anticipated oocyte yield",
+    "why": "ASRM gives demographics a preliminary role and directs prevention at patients with elevated AMH, PCOS and anticipated high oocyte yields.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "It is recommended to counsel patients with elevated AMH levels, PCOS, and anticipated high oocyte yields that they are at increased risk for OHSS. Strategies to reduce OHSS risk should be implemented in this patient population"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 14,
+    "finding": "D12-F002",
+    "asset": "D12-027",
+    "verdict": "PARTLY",
+    "old": "Common mistake: ignoring demographic risk factors and basing OHSS risk assessment solely on ovarian response markers. Race and age modify risk independently and should influence clinical decision-making about prevention strategies.",
+    "new": "Common mistake: ignoring demographic associations altogether, or treating them as stronger predictors than ovarian reserve markers. Demographics provide preliminary risk stratification; AMH, AFC, and ovarian response are the better predictors and direct prevention.",
+    "why": "The trap taught that race should independently change prevention decisions. ASRM says demographics give preliminary stratification and ovarian reserve markers predict better.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "Although demographics may provide preliminary data for risk stratiﬁcation, markers of ovarian reserve have consistently proven to be better predictors of OHSS risk (30)."
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 15,
+    "finding": "D12-F002",
+    "asset": "D12-027",
+    "verdict": "PARTLY",
+    "old": "The racial disparity data support a lower threshold for maximal prevention in this population.",
+    "new": "The indication rests on her PCOS, AFC, and AMH; ASRM makes no race-specific prevention recommendation.",
+    "why": "No ASRM recommendation sets a prevention threshold by race; the patient described already meets the PCOS, AFC and AMH criteria.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "It is recommended to counsel patients with elevated AMH levels, PCOS, and anticipated high oocyte yields that they are at increased risk for OHSS. Strategies to reduce OHSS risk should be implemented in this patient population"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 16,
+    "finding": "D12-F002",
+    "asset": "TS-D12-01",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "TS-D12-01 (clinical detail, knowCold[8]) and TT-D12-01 (step 1) only report the registry figures (any OHSS 1.88, severe 2.93, Hispanic 0.79) as the guideline does, with no mechanism or race-based threshold. The key and keyNumbers of D12-003, D12-022 and D12-027 do the same and are left. The two-patient stem of D12-027 is a scenario, not a statement of fact, and is left as written.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "Compared with white women, the risk of developing OHSS was increased for Black women (any OHSS, 1.88; severe OHSS, 2.93) and decreased for Hispanic women (any OHSS, 0.79) (2)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 17,
+    "finding": "D12-F003",
+    "asset": "TT-D12-01",
+    "apply": false,
+    "verdict": "ALREADY-FIXED",
+    "why": "Corrected by packets/P1_trigger.final.json (records 18-21, 26-29, 35-40, 45, 48): D12-025, TS-D12-01, TS-D12-06 and TT-D12-01 steps 4, 6 and 9 now give hCG 1,500 IU 35 hours after the trigger; DEF-029 was judged correct there. One point left open by that packet's reviewers (D12-025 edge case) is the next record.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 18,
+    "finding": "D12-F003",
+    "asset": "D12-025",
+    "verdict": "PARTLY",
+    "old": "For low-dose hCG added to an agonist trigger, the hCG dose must be carefully titrated -- 1,500 IU provides luteal support while minimizing OHSS. Higher doses (>2,000 IU) increase OHSS risk.",
+    "new": "Low-dose hCG added to an agonist trigger reintroduces OHSS risk even at low doses -- with 1,000 IU given at trigger, moderate-to-severe OHSS was 8% vs. 0% with agonist alone in one retrospective study.",
+    "why": "ASRM gives no titration rule and no 2,000 IU threshold. It reports more OHSS when 1,000 IU is added at trigger, and ESHRE 2025 cites similar rates with 1,000 and 2,000 IU (1.5% and 1.4% vs. 0% with agonist alone).",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "The addition of supplemental hCG at the trigger may, however, increase the risk of OHSS, as reported in a retrospective study of 174 cycles with GnRH-agonist-only trigger (leuprolide acetate 4 mg) (n ¼ 108) vs. dual trigger (leuprolide acetate 4 mg and hCG 1,000 IU) (n ¼ 66) (moderate-to-severe OHSS of 0 vs. 8%)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 19,
+    "finding": "D12-F004",
+    "asset": "D12-008",
+    "verdict": "CONFIRMED",
+    "old": "AMH/BMI-based dosing",
+    "new": "AMH/weight-based dosing",
+    "why": "The trial dosed follitropin delta by AMH and body weight (0.10-0.19 µg/kg/d when AMH is 15 pmol/L or more), not BMI. The ASRM guideline itself writes \"AMH levels and BMI\" when describing this trial; the trial is the source for its own regimen, and TT-D12-01 step 3 and D02-059 already say body weight.",
+    "source": {
+      "doc": "Nyboe Andersen A, et al. (ESTHER-1). Fertil Steril 2017;107:387-96.e4; doi:10.1016/j.fertnstert.2016.10.033. This is reference 47 of the ASRM guideline, whose own text says \"AMH levels and BMI\"",
+      "file": "PubMed PMID 27912901 (abstract)",
+      "quote": "follitropin delta, a new human recombinant FSH with individualized dosing based on serum antimüllerian hormone (AMH) and body weight [...] Follitropin delta (AMH <15 pmol/L: 12 μg/d; AMH ≥15 pmol/L: 0.10-0.19 μg/kg/d; maximum 12 μg/d)"
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "AMEND -> AMEND",
+      "decision": "accepted",
+      "note": "Reviewers differed; vetting kept the author's text. ESTHER-1 used weight. Summing the moderate and severe events in Oudshoorn Table III gives 6/456 versus 16/474 cycles (1.3% versus 3.4%), so the combined endpoint is defensible even though severe OHSS alone did not differ."
+    }
+  },
+  {
+    "n": 20,
+    "finding": "D12-F004",
+    "asset": "D12-008",
+    "verdict": "CONFIRMED",
+    "old": "(individualized by AMH/BMI)",
+    "new": "(individualized by AMH/body weight)",
+    "why": "The trial dosed follitropin delta by AMH and body weight (0.10-0.19 µg/kg/d when AMH is 15 pmol/L or more), not BMI. The ASRM guideline itself writes \"AMH levels and BMI\" when describing this trial; the trial is the source for its own regimen, and TT-D12-01 step 3 and D02-059 already say body weight.",
+    "source": {
+      "doc": "Nyboe Andersen A, et al. (ESTHER-1). Fertil Steril 2017;107:387-96.e4; doi:10.1016/j.fertnstert.2016.10.033. This is reference 47 of the ASRM guideline, whose own text says \"AMH levels and BMI\"",
+      "file": "PubMed PMID 27912901 (abstract)",
+      "quote": "follitropin delta, a new human recombinant FSH with individualized dosing based on serum antimüllerian hormone (AMH) and body weight [...] Follitropin delta (AMH <15 pmol/L: 12 μg/d; AMH ≥15 pmol/L: 0.10-0.19 μg/kg/d; maximum 12 μg/d)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 21,
+    "finding": "D12-F004",
+    "asset": "D12-008",
+    "verdict": "CONFIRMED",
+    "old": "Individualized dosing based on AMH and BMI",
+    "new": "Individualized dosing based on AMH and body weight",
+    "why": "The trial dosed follitropin delta by AMH and body weight (0.10-0.19 µg/kg/d when AMH is 15 pmol/L or more), not BMI. The ASRM guideline itself writes \"AMH levels and BMI\" when describing this trial; the trial is the source for its own regimen, and TT-D12-01 step 3 and D02-059 already say body weight.",
+    "source": {
+      "doc": "Nyboe Andersen A, et al. (ESTHER-1). Fertil Steril 2017;107:387-96.e4; doi:10.1016/j.fertnstert.2016.10.033. This is reference 47 of the ASRM guideline, whose own text says \"AMH levels and BMI\"",
+      "file": "PubMed PMID 27912901 (abstract)",
+      "quote": "follitropin delta, a new human recombinant FSH with individualized dosing based on serum antimüllerian hormone (AMH) and body weight [...] Follitropin delta (AMH <15 pmol/L: 12 μg/d; AMH ≥15 pmol/L: 0.10-0.19 μg/kg/d; maximum 12 μg/d)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 22,
+    "finding": "D12-F004",
+    "asset": "D12-008",
+    "verdict": "CONFIRMED",
+    "old": "BMI affects drug pharmacokinetics",
+    "new": "body weight affects follitropin delta exposure",
+    "why": "The trial dosed follitropin delta by AMH and body weight (0.10-0.19 µg/kg/d when AMH is 15 pmol/L or more), not BMI. The ASRM guideline itself writes \"AMH levels and BMI\" when describing this trial; the trial is the source for its own regimen, and TT-D12-01 step 3 and D02-059 already say body weight.",
+    "source": {
+      "doc": "Nyboe Andersen A, et al. (ESTHER-1). Fertil Steril 2017;107:387-96.e4; doi:10.1016/j.fertnstert.2016.10.033. This is reference 47 of the ASRM guideline, whose own text says \"AMH levels and BMI\"",
+      "file": "PubMed PMID 27912901 (abstract)",
+      "quote": "follitropin delta, a new human recombinant FSH with individualized dosing based on serum antimüllerian hormone (AMH) and body weight [...] Follitropin delta (AMH <15 pmol/L: 12 μg/d; AMH ≥15 pmol/L: 0.10-0.19 μg/kg/d; maximum 12 μg/d)"
+    },
+    "authorNew": "the dose is scaled per kg of body weight",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. I retain the pharmacokinetic explanation. ESTHER-1 used “AMH <15 pmol/L: 12 μg/d” (https://pubmed.ncbi.nlm.nih.gov/27912901/). The unqualified per-kilogram statement fails for that fixed-dose branch, whereas exposure depends on weight."
+    }
+  },
+  {
+    "n": 23,
+    "finding": "D12-F004",
+    "asset": "D12-008",
+    "verdict": "CONFIRMED",
+    "old": "AMH-and-BMI algorithm",
+    "new": "AMH-and-body-weight algorithm",
+    "why": "The trial dosed follitropin delta by AMH and body weight (0.10-0.19 µg/kg/d when AMH is 15 pmol/L or more), not BMI. The ASRM guideline itself writes \"AMH levels and BMI\" when describing this trial; the trial is the source for its own regimen, and TT-D12-01 step 3 and D02-059 already say body weight.",
+    "source": {
+      "doc": "Nyboe Andersen A, et al. (ESTHER-1). Fertil Steril 2017;107:387-96.e4; doi:10.1016/j.fertnstert.2016.10.033. This is reference 47 of the ASRM guideline, whose own text says \"AMH levels and BMI\"",
+      "file": "PubMed PMID 27912901 (abstract)",
+      "quote": "follitropin delta, a new human recombinant FSH with individualized dosing based on serum antimüllerian hormone (AMH) and body weight [...] Follitropin delta (AMH <15 pmol/L: 12 μg/d; AMH ≥15 pmol/L: 0.10-0.19 μg/kg/d; maximum 12 μg/d)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 24,
+    "finding": "D12-F004",
+    "asset": "D12-028",
+    "verdict": "CONFIRMED",
+    "old": "100 to 150 IU starts and AMH/BMI-based algorithms",
+    "new": "100 to <150 IU starts and AMH/weight-based algorithms",
+    "why": "The trial dosed follitropin delta by AMH and body weight (0.10-0.19 µg/kg/d when AMH is 15 pmol/L or more), not BMI. The ASRM guideline itself writes \"AMH levels and BMI\" when describing this trial; the trial is the source for its own regimen, and TT-D12-01 step 3 and D02-059 already say body weight. Distractor 2 of this card (\"baseline AMH and BMI do not predict OHSS reliably\") is left: it is not about the dosing algorithm and stays wrong.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/27912901/ and src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "individualized dosing based on serum antimüllerian hormone (AMH) and body weight\n[…]\nA reduced gonadotropin dose (100 to <150 IU) is probably recommended to decrease the risk of OHSS in predicted high responders. […] The RCT by Oudshoorn et al., including 521 predicted high responders, compared ovarian stimulation with 100 IU FSH (n=255) to ovarian stimulation with 150 IU FSH (n=266)"
+    },
+    "authorNew": "AMH/weight-based algorithms",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. The key claims an OHSS benefit for the whole range. Although 150 IU is below the clinic’s usual 225 IU, it was the conventional comparator in the cited trial and is excluded from ESHRE’s reduced range for predicted high responders."
+    }
+  },
+  {
+    "n": 25,
+    "finding": "D12-F004",
+    "asset": "D12-028",
+    "verdict": "CONFIRMED",
+    "old": "individualized by AMH/BMI produced",
+    "new": "individualized by AMH/body weight produced",
+    "why": "The trial dosed follitropin delta by AMH and body weight (0.10-0.19 µg/kg/d when AMH is 15 pmol/L or more), not BMI. The ASRM guideline itself writes \"AMH levels and BMI\" when describing this trial; the trial is the source for its own regimen, and TT-D12-01 step 3 and D02-059 already say body weight.",
+    "source": {
+      "doc": "Nyboe Andersen A, et al. (ESTHER-1). Fertil Steril 2017;107:387-96.e4; doi:10.1016/j.fertnstert.2016.10.033. This is reference 47 of the ASRM guideline, whose own text says \"AMH levels and BMI\"",
+      "file": "PubMed PMID 27912901 (abstract)",
+      "quote": "follitropin delta, a new human recombinant FSH with individualized dosing based on serum antimüllerian hormone (AMH) and body weight [...] Follitropin delta (AMH <15 pmol/L: 12 μg/d; AMH ≥15 pmol/L: 0.10-0.19 μg/kg/d; maximum 12 μg/d)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 26,
+    "finding": "D12-F004",
+    "asset": "D12-033",
+    "verdict": "CONFIRMED",
+    "old": "individualized dosing with AMH/BMI (follitropin delta: 50% less OHSS)",
+    "new": "individualized dosing with AMH/body weight (follitropin delta: 50% less moderate-severe OHSS)",
+    "why": "The trial dosed follitropin delta by AMH and body weight (0.10-0.19 µg/kg/d when AMH is 15 pmol/L or more), not BMI. The ASRM guideline itself writes \"AMH levels and BMI\" when describing this trial; the trial is the source for its own regimen, and TT-D12-01 step 3 and D02-059 already say body weight.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/27912901/ and src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt and https://www.rbmojournal.com/article/S1472-6483%2818%2930661-8/fulltext",
+      "quote": "individualized dosing based on serum antimüllerian hormone (AMH) and body weight\n[…]\nThe individualized, fixed-dose follitropin delta arm demonstrated a 50% lower incidence of moderate and severe OHSS vs. the conventional follitropin alpha arm (OR 0.50, 95% CI 0.26–0.97, P= .036), with no significant difference in live birth rates.\n[…]\nModerate/severe OHSS  | 14 (2.1)  | 27 (4.1)  | 0.50 (0.26–0.97)  | 0.036"
+    },
+    "authorNew": "individualized dosing with AMH/body weight (follitropin delta",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. The exact 50% estimate belongs to moderate or severe OHSS over three cycles. Leaving it unqualified would attach that number to the any-grade endpoint used for the adjacent 100 IU comparison."
+    }
+  },
+  {
+    "n": 27,
+    "finding": "D12-F004",
+    "asset": "TS-D12-01",
+    "verdict": "CONFIRMED",
+    "old": "individualized by AMH/BMI",
+    "new": "individualized by AMH/body weight",
+    "why": "The trial dosed follitropin delta by AMH and body weight (0.10-0.19 µg/kg/d when AMH is 15 pmol/L or more), not BMI. The ASRM guideline itself writes \"AMH levels and BMI\" when describing this trial; the trial is the source for its own regimen, and TT-D12-01 step 3 and D02-059 already say body weight.",
+    "source": {
+      "doc": "Nyboe Andersen A, et al. (ESTHER-1). Fertil Steril 2017;107:387-96.e4; doi:10.1016/j.fertnstert.2016.10.033. This is reference 47 of the ASRM guideline, whose own text says \"AMH levels and BMI\"",
+      "file": "PubMed PMID 27912901 (abstract)",
+      "quote": "follitropin delta, a new human recombinant FSH with individualized dosing based on serum antimüllerian hormone (AMH) and body weight [...] Follitropin delta (AMH <15 pmol/L: 12 μg/d; AMH ≥15 pmol/L: 0.10-0.19 μg/kg/d; maximum 12 μg/d)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 28,
+    "finding": "D12-F004",
+    "asset": "TS-D12-06",
+    "verdict": "CONFIRMED",
+    "old": "AMH/BMI",
+    "new": "AMH/body weight",
+    "why": "The trial dosed follitropin delta by AMH and body weight (0.10-0.19 µg/kg/d when AMH is 15 pmol/L or more), not BMI. The ASRM guideline itself writes \"AMH levels and BMI\" when describing this trial; the trial is the source for its own regimen, and TT-D12-01 step 3 and D02-059 already say body weight. Two occurrences (prevention section and knowCold[6]).",
+    "source": {
+      "doc": "Nyboe Andersen A, et al. (ESTHER-1). Fertil Steril 2017;107:387-96.e4; doi:10.1016/j.fertnstert.2016.10.033. This is reference 47 of the ASRM guideline, whose own text says \"AMH levels and BMI\"",
+      "file": "PubMed PMID 27912901 (abstract)",
+      "quote": "follitropin delta, a new human recombinant FSH with individualized dosing based on serum antimüllerian hormone (AMH) and body weight [...] Follitropin delta (AMH <15 pmol/L: 12 μg/d; AMH ≥15 pmol/L: 0.10-0.19 μg/kg/d; maximum 12 μg/d)"
+    },
+    "all": true,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 29,
+    "finding": "D12-F004",
+    "asset": "TS-D03-09",
+    "verdict": "CONFIRMED",
+    "old": "based on AMH and BMI (follitropin delta",
+    "new": "based on AMH and body weight (follitropin delta",
+    "why": "The trial dosed follitropin delta by AMH and body weight (0.10-0.19 µg/kg/d when AMH is 15 pmol/L or more), not BMI. The ASRM guideline itself writes \"AMH levels and BMI\" when describing this trial; the trial is the source for its own regimen, and TT-D12-01 step 3 and D02-059 already say body weight. TS-D03-09 is a D03 topic that states the same fact.",
+    "source": {
+      "doc": "Nyboe Andersen A, et al. (ESTHER-1). Fertil Steril 2017;107:387-96.e4; doi:10.1016/j.fertnstert.2016.10.033. This is reference 47 of the ASRM guideline, whose own text says \"AMH levels and BMI\"",
+      "file": "PubMed PMID 27912901 (abstract)",
+      "quote": "follitropin delta, a new human recombinant FSH with individualized dosing based on serum antimüllerian hormone (AMH) and body weight [...] Follitropin delta (AMH <15 pmol/L: 12 μg/d; AMH ≥15 pmol/L: 0.10-0.19 μg/kg/d; maximum 12 μg/d)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 30,
+    "finding": "D12-F005",
+    "asset": "D12-029",
+    "verdict": "PARTLY",
+    "old": "identify the lab parameters that indicate critical-grade disease",
+    "new": "identify the findings that indicate critical-grade disease",
+    "why": "In the ASRM table, Hct >45%, WBC >25,000, Cr >1.6, Na <135 and K >5 are severe laboratory features and oliguria is a severe clinical feature; low blood pressure, weight gain >1 kg in 24 h, anuria or acute renal failure and thrombosis are critical, and the only laboratory entry for critical is \"worsening of findings\". The question presupposed laboratory cutoffs for critical disease, which the classification does not have.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45 (asrm.org page)",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "Severe hemoconcentration (Hct >45%) WBC >25,000 mL CrCl <50 mL/min Cr >1.6 mg/dL Na+ <135 mEq/L K+ >5 mEq/L Elevated liver enzymes Critical Low blood/central venous pressure Pleural effusion Rapid weight gain (>1 kg in 24 h) Syncope Severe abdominal pain Venous thrombosis Anuria/acute renal failure"
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "accepted",
+      "note": "Reviewers differed; vetting kept the author's text. The stem supplies a single set of severe laboratory values. Asking for findings allows both clinical complications and a worsening laboratory trend, so the author’s minimal edit suffices."
+    }
+  },
+  {
+    "n": 31,
+    "finding": "D12-F005",
+    "asset": "D12-029",
+    "verdict": "PARTLY",
+    "old": "This is critical-grade OHSS. Critical indicators: Cr >1.6 (1.8), Na <135 (132), K >5 (5.4), hypotension, tachycardia, oliguria.",
+    "new": "This is at least severe OHSS with hemodynamic instability. Hct 47%, WBC 26,000, Cr 1.8, Na 132 and K 5.4 meet severe laboratory criteria. Oliguria and hypotension warrant urgent escalation. Massive hydrothorax, acute renal failure or worsening laboratory findings would indicate critical disease.",
+    "why": "In the ASRM table, Hct >45%, WBC >25,000, Cr >1.6, Na <135 and K >5 are severe laboratory features and oliguria is a severe clinical feature; low blood pressure, weight gain >1 kg in 24 h, anuria or acute renal failure and thrombosis are critical, and the only laboratory entry for critical is \"worsening of findings\". The grade (critical) is right; the list of what makes it critical was not.",
+    "source": {
+      "doc": "",
+      "file": "https://integration.asrm.org/globalassets/_asrm/practice-guidance/practice-guidelines/pdf/prevention_and_treatment_of_moderate_to_severe_ohss.pdf#page=2 and https://img.medsci.cn/webeditor/uploadfile/201610/20161011110822985.pdf#page=2 and src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt and https://obgyn.onlinelibrary.wiley.com/doi/full/10.1111/1471-0528.70195",
+      "quote": "Low blood/central venous pressure\nPleural effusion\nRapid weight gain (>1 kg in 24 h)\nSyncope\nSevere abdominal pain\nVenous thrombosis\nCritical    Anuria/acute renal failure    Worsening of findings\n[…]\nCritical    Anuria/acute renal failure    Worsening of findings\n[…]\nSevere hemoconcentration (Hct >45%)\nWBC >25,000 mL\nCrCl <50 mL/min\nCr >1.6 mg/dL\nNa+ <135 mEq/L\nK+ >5 mEq/L\nElevated liver enzymes […] Massive hydrothorax\nArterial thrombosis\nAdult respiratory distress syndrome\nSepsis\nWorsening of findings […] Critical\nLow blood/central venous pressure\nPleural effusion\nRapid weight gain (>1 kg in 24 h)\n[…]\nTachycardia or hypotension."
+    },
+    "authorNew": "This is critical-grade OHSS: hypotension (low blood pressure) is a critical feature in the ASRM classification. Her Hct >45% (47%), WBC >25,000 (26,000), Cr >1.6 (1.8), Na <135 (132), and K >5 (5.4) meet the severe laboratory thresholds and oliguria is a severe clinical feature; the laboratory criterion for critical disease is worsening of these findings.",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. The numeric results are severe, and a single set cannot demonstrate deterioration. “At least severe” captures the instability and avoids relying on the disputed placement of hypotension in the web and journal tables."
+    }
+  },
+  {
+    "n": 32,
+    "finding": "D12-F005",
+    "asset": "D12-029",
+    "verdict": "PARTLY",
+    "old": "This patient's labs demonstrate the severe-to-critical transition:",
+    "new": "This patient's labs meet the severe laboratory thresholds:",
+    "why": "In the ASRM table, Hct >45%, WBC >25,000, Cr >1.6, Na <135 and K >5 are severe laboratory features and oliguria is a severe clinical feature; low blood pressure, weight gain >1 kg in 24 h, anuria or acute renal failure and thrombosis are critical, and the only laboratory entry for critical is \"worsening of findings\". Brings the explanation into line with the corrected answer and with the card's own key numbers, which already label these values severe.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45 (asrm.org page)",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "Severe hemoconcentration (Hct >45%) WBC >25,000 mL CrCl <50 mL/min Cr >1.6 mg/dL Na+ <135 mEq/L K+ >5 mEq/L Elevated liver enzymes Critical Low blood/central venous pressure Pleural effusion Rapid weight gain (>1 kg in 24 h) Syncope Severe abdominal pain Venous thrombosis Anuria/acute renal failure"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 33,
+    "finding": "D12-F005",
+    "asset": "D12-029",
+    "verdict": "PARTLY",
+    "old": "Oliguria is the most important clinical indicator of critical disease",
+    "new": "Oliguria is a severe feature; anuria or acute renal failure marks critical disease",
+    "why": "In the ASRM table, Hct >45%, WBC >25,000, Cr >1.6, Na <135 and K >5 are severe laboratory features and oliguria is a severe clinical feature; low blood pressure, weight gain >1 kg in 24 h, anuria or acute renal failure and thrombosis are critical, and the only laboratory entry for critical is \"worsening of findings\".",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45 (asrm.org page)",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "Severe hemoconcentration (Hct >45%) WBC >25,000 mL CrCl <50 mL/min Cr >1.6 mg/dL Na+ <135 mEq/L K+ >5 mEq/L Elevated liver enzymes Critical Low blood/central venous pressure Pleural effusion Rapid weight gain (>1 kg in 24 h) Syncope Severe abdominal pain Venous thrombosis Anuria/acute renal failure"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 34,
+    "finding": "D12-F005",
+    "asset": "D12-024",
+    "verdict": "PARTLY",
+    "old": "Critical OHSS indicators in this patient include: Hct >45%, WBC >25,000, weight gain >1 kg/24 hours, bilateral pleural effusions, and the late onset (>=9 days post-trigger, pregnancy-driven).",
+    "new": "Hct >45% and WBC >25,000 are severe laboratory features. ASRM’s online table lists rapid weight gain >1 kg/24 hours and pleural effusion as critical features. Onset >=9 days after trigger indicates late-onset OHSS.",
+    "why": "In the ASRM table, Hct >45%, WBC >25,000, Cr >1.6, Na <135 and K >5 are severe laboratory features and oliguria is a severe clinical feature; low blood pressure, weight gain >1 kg in 24 h, anuria or acute renal failure and thrombosis are critical, and the only laboratory entry for critical is \"worsening of findings\". Late onset is a timing category, not a severity criterion.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt and https://www.asrm.org/practice-guidance/practice-committee-documents/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023/ and https://img.medsci.cn/webeditor/uploadfile/201610/20161011110822985.pdf#page=2",
+      "quote": "Critical\nLow blood/central venous pressure\nPleural effusion\nRapid weight gain (>1 kg in 24 h) […] Late-onset OHSS typically begins at least 9 days after the hCG trigger in response to the rising hCG of pregnancy, is more severe, and significantly lengthens the course of OHSS. […] Severe hemoconcentration (Hct >45%)\nWBC >25,000 mL\nCrCl <50 mL/min\nCr >1.6 mg/dL\nNa+ <135 mEq/L\nK+ >5 mEq/L\nElevated liver enzymes\n[…]\nLow blood/central venous pressure\n[…]\nCritical    Anuria/acute renal failure    Worsening of findings"
+    },
+    "authorNew": "Severity indicators in this patient include: Hct >45% and WBC >25,000 (severe laboratory criteria), weight gain >1 kg/24 hours (critical), bilateral pleural effusions, and the late onset (>=9 days post-trigger, pregnancy-driven).",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. This separates severe laboratory findings from timing and explicitly attributes the disputed features to ASRM’s online table. The printed row starts later, and diagnosing arterial thrombosis from the vignette alone would overstate the evidence."
+    }
+  },
+  {
+    "n": 35,
+    "finding": "D12-F005",
+    "asset": "TT-D12-02",
+    "verdict": "PARTLY",
+    "old": "given her critical features (dyspnea at rest, bilateral pleural effusions, Cr 1.8)",
+    "new": "given her dyspnea at rest, bilateral pleural effusions and Cr 1.8",
+    "why": "In the ASRM table, Hct >45%, WBC >25,000, Cr >1.6, Na <135 and K >5 are severe laboratory features and oliguria is a severe clinical feature; low blood pressure, weight gain >1 kg in 24 h, anuria or acute renal failure and thrombosis are critical, and the only laboratory entry for critical is \"worsening of findings\". Severe dyspnea and Cr >1.6 are severe features; only the pleural effusion appears in the critical row.",
+    "source": {
+      "doc": "",
+      "file": "https://integration.asrm.org/globalassets/_asrm/practice-guidance/practice-guidelines/pdf/prevention_and_treatment_of_moderate_to_severe_ohss.pdf#page=2 and https://img.medsci.cn/webeditor/uploadfile/201610/20161011110822985.pdf#page=2 and src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "Severe dyspnea\n[…]\nPleural effusion\nRapid weight gain (>1 kg in 24 h)\n[…]\nHydrothorax\nSevere dyspnea\nOliguria/anuria […] Severe hemoconcentration (Hct >45%)\nWBC >25,000 mL\nCrCl <50 mL/min\nCr >1.6 mg/dL\nNa+ <135 mEq/L\nK+ >5 mEq/L\nElevated liver enzymes […] Critical\nLow blood/central venous pressure\nPleural effusion\nRapid weight gain (>1 kg in 24 h)"
+    },
+    "authorNew": "given her severe-to-critical features (dyspnea at rest, bilateral pleural effusions, Cr 1.8)",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose a text of its own. Cr >1.6 and severe dyspnea are severe features. Keeping the patient’s findings without a collective grade avoids the conflicting placement of pleural effusion in the print and web tables."
+    }
+  },
+  {
+    "n": 36,
+    "finding": "D12-F005",
+    "asset": "D12-001",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "D12-001 (key, answer, key numbers), TS-D12-01, TS-D12-02, TT-D12-02 steps 1, 2 and 8, KN-203 to KN-208 and KN-215 assign each threshold to the same stage as the ASRM table (asrm.org edition, where the critical row begins at \"Low blood/central venous pressure\"). D12-009 calls a patient with severe laboratory values and a critical-range weight gain \"severe to critical\" and says which feature is which; that is defensible. The D12-001 edge case (\"classification requires BOTH clinical and laboratory features\") paraphrases the guideline sentence quoted here and is left.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "Ovarian hyperstimulation syndrome is staged (mild, moderate, severe, or critical) by the severity of symptoms and laboratory ﬁndings."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "no-change",
+      "note": "Reviewers differed; vetting kept the author's text. The pearl matches the current ASRM web table and KN-215. The printed table places rapid weight gain above the critical row, but the conflicting society versions make the original defensible."
+    }
+  },
+  {
+    "n": 37,
+    "finding": "D12-F006",
+    "asset": "D12-011",
+    "verdict": "PARTLY",
+    "old": "lower baseline FSH/LH, LH <15 on trigger day, irregular menses, prolonged OCP use.",
+    "new": "lower baseline FSH/LH, low LH on trigger day, irregular menses, prolonged OCP use.",
+    "why": "LH <15 is the definition of a suboptimal response measured after the trigger. The risk markers before it are lower baseline FSH and LH and a lower (or undetectable) LH on the day of trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "The investigators reported a 5.2% rate of suboptimal response overall and found it was correlated with lower FSH and LH levels at baseline as well as lower LH levels on the day of the GnRH agonist trigger. Speciﬁcally, they reported a 25% chance of suboptimal response when the LH level was undetectable on the day of the trigger."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 38,
+    "finding": "D12-F006",
+    "asset": "D12-011",
+    "verdict": "PARTLY",
+    "old": "If post-trigger LH is checked at 4 hours and returns at 12 mIU/mL, the decision to administer rescue hCG (1,000-1,500 IU) must be made urgently because oocyte maturation may be incomplete, but the rescue hCG reintroduces OHSS risk. An alternative rescue strategy is a repeat agonist trigger dose 12 hours later, which avoids hCG exposure but has limited evidence.",
+    "new": "If next-morning LH is 12 mIU/mL, the response is suboptimal. Promptly reassess the need for hCG retriggering, taking her OHSS risk into account.",
+    "why": "The <15 cutoff was defined on a sample drawn the morning after the trigger; the source gives no basis for applying it to a 4-hour value. The stem of this card already uses a next-morning LH.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt and https://pubmed.ncbi.nlm.nih.gov/26149355/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC8956771/ and https://pubmed.ncbi.nlm.nih.gov/35306603/",
+      "quote": "GnRH agonist trigger (triptorelin 0.4 mg) with additional luteal support (1,500 IU hCG 35 hours after trigger […] The addition of supplemental hCG at the trigger may, however, increase the risk of OHSS\n[…]\na serum luteinizing hormone (LH) level <15 mIU/mL on the morning after trigger.\n[…]\nThere is insufficient data to support retrigger with a second dose of GnRHa 12 h following the initial trigger.\n[…]\nRetriggering with hCG may be considered in patients with suboptimal response according to post-trigger LH"
+    },
+    "authorNew": "If post-trigger LH is checked the next morning and returns at 12 mIU/mL",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. Meyer’s cutoff applies the next morning. A fixed dose for luteal support and a scheduled second agonist dose are not established rescue protocols for a low post-trigger LH."
+    }
+  },
+  {
+    "n": 39,
+    "finding": "D12-F006",
+    "asset": "D12-031",
+    "verdict": "PARTLY",
+    "old": "lower baseline FSH/LH, LH <15 on trigger day, irregular menses, and prolonged OCP use.",
+    "new": "lower baseline FSH/LH, low LH on trigger day, irregular menses, and prolonged OCP use.",
+    "why": "LH <15 is the definition of a suboptimal response measured after the trigger. The risk markers before it are lower baseline FSH and LH and a lower (or undetectable) LH on the day of trigger.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "The investigators reported a 5.2% rate of suboptimal response overall and found it was correlated with lower FSH and LH levels at baseline as well as lower LH levels on the day of the GnRH agonist trigger. Speciﬁcally, they reported a 25% chance of suboptimal response when the LH level was undetectable on the day of the trigger."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 40,
+    "finding": "D12-F006",
+    "asset": "TT-D12-01",
+    "verdict": "PARTLY",
+    "old": "lower baseline FSH/LH ratios, LH <15 on trigger day,",
+    "new": "lower baseline FSH and LH levels, low or undetectable LH on trigger day,",
+    "why": "LH <15 is the definition of a suboptimal response measured after the trigger. The risk markers before it are lower baseline FSH and LH and a lower (or undetectable) LH on the day of trigger. The guideline speaks of FSH and LH levels, not a ratio.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "The investigators reported a 5.2% rate of suboptimal response overall and found it was correlated with lower FSH and LH levels at baseline as well as lower LH levels on the day of the GnRH agonist trigger. Speciﬁcally, they reported a 25% chance of suboptimal response when the LH level was undetectable on the day of the trigger."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 41,
+    "finding": "D12-F006",
+    "asset": "D12-025",
+    "apply": false,
+    "verdict": "LEFT TO THE D01 PACKET",
+    "why": "D12-025 pearls[3] (\"LH <15 predicts 25% suboptimal response\") is wrong as flagged, and packets/D01.json record 93 (D01-F013) already replaces it with \"an undetectable LH carries a 25% chance of suboptimal response (post-trigger LH <15)\". No second edit is written here, to avoid two packets changing the same words.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "The investigators reported a 5.2% rate of suboptimal response overall and found it was correlated with lower FSH and LH levels at baseline as well as lower LH levels on the day of the GnRH agonist trigger. Speciﬁcally, they reported a 25% chance of suboptimal response when the LH level was undetectable on the day of the trigger."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 42,
+    "finding": "D12-F006",
+    "asset": "TS-D12-06",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "D12-005 and TS-D12-06 give 5.2% overall, 25% with an undetectable trigger-day LH, and the baseline and history risk factors as the guideline does. \"10-12 hours\" (TS-D12-06) and \"12 hours\" (D12-031, TT-D12-01 step 5) are fair renderings of the study's morning-after sample following an evening trigger and are left; the \">15\" versus \">=15\" boundary in D12-031 is also left.",
+    "source": {
+      "doc": "Meyer L, et al. Fertil Steril 2015;104:637-42 (reference 79 of the ASRM guideline); doi:10.1016/j.fertnstert.2015.06.011",
+      "file": "PubMed PMID 26149355 (abstract)",
+      "quote": "Suboptimal response to GnRH-agonist trigger, as defined by a serum luteinizing hormone (LH) level <15 mIU/mL on the morning after trigger."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 43,
+    "finding": "D12-F007",
+    "asset": "D12-024",
+    "apply": false,
+    "verdict": "UNVERIFIED",
+    "why": "The card does send the patient to vascular surgery or interventional radiology at once. Whether it should also teach therapeutic anticoagulation and revascularisation, and whether the aside \"(not unfractionated heparin, to avoid the need for monitoring)\" is wrong, cannot be settled from src/: the 2023 ASRM guideline has no treatment section, and the one management guideline I could quote says only what follows. No edit. (The sentence listing \"critical OHSS indicators\" in the same field is corrected under D12-F005.)",
+    "source": {
+      "doc": "Shmorgun D, Claman P; SOGC-CFAS. J Obstet Gynaecol Can 2011;33:1156-62; doi:10.1016/S1701-2163(16)35085-X",
+      "file": "PubMed PMID 22082791 (abstract)",
+      "quote": "10. Women with severe ovarian hyperstimulation syndrome should be considered for treatment with prophylactic doses of anticoagulants. (II-2B) 11. Critical ovarian hyperstimulation syndrome should be managed by a multidisciplinary team, according to the end organ affected. (III-C)."
+    },
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting chose a text of its own. The warning against unfractionated heparin conflates routine OHSS prophylaxis with treatment of acute limb ischemia. Distinguish immediate vascular evaluation from therapeutic anticoagulation on diagnosis."
+    }
+  },
+  {
+    "n": 44,
+    "finding": "D12-F008",
+    "asset": "D12-025",
+    "verdict": "CONFIRMED",
+    "old": "the GnRH agonist trigger eliminates early-onset OHSS (0% vs. 31% in high-risk RCT)",
+    "new": "the GnRH agonist trigger substantially reduces early-onset OHSS (0% vs. 31% for any OHSS in a high-risk RCT)",
+    "why": "One trial had no OHSS in the agonist arm, but across eight RCTs the effect is a reduction (OR 0.15), not elimination, and the guideline recommends the agonist trigger \"to reduce the risk\".",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt and src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "Triggering final oocyte maturation with GnRH agonist significantly reduces the risk of early-onset OHSS in patients at risk of OHSS.\n[…]\nnone of the patients in the GnRH agonist trigger group developed any form of OHSS compared with 31% (10/32) of the patients who received hCG (64)."
+    },
+    "authorNew": "the GnRH agonist trigger substantially reduces early-onset OHSS (0% vs. 31% in high-risk RCT)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. The parenthetical comparison would still label a trial result for any OHSS as an early-onset rate. This corrects the endpoint in parallel with M30 and removes the prevention guarantee."
+    }
+  },
+  {
+    "n": 45,
+    "finding": "D12-F008",
+    "asset": "D12-025",
+    "verdict": "CONFIRMED",
+    "old": "Freeze-all is the cleanest solution: it eliminates both early and late OHSS risk (no trigger hCG + no pregnancy hCG)",
+    "new": "Freeze-all after an agonist trigger is the cleanest solution: it minimizes both early and late OHSS risk (no trigger hCG + no pregnancy hCG)",
+    "why": "Freeze-all alone does nothing for early OHSS, and even with an agonist trigger ESHRE speaks of minimising, not eliminating, the risk.",
+    "source": {
+      "doc": "ESHRE guideline: ovarian stimulation for IVF/ICSI, update 2025",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "A GnRH agonist trigger is recommended for final oocyte maturation in women at risk of OHSS combined with a freeze-all strategy to minimise the risk of severe OHSS."
+    },
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted",
+      "note": "Reviewers differed; vetting kept the author's text. The author adds the missing agonist trigger and replaces the guarantee with risk minimization. The parenthesis describes the planned cycle without a fresh transfer, so exceptional spontaneous conception does not warrant a second rewrite."
+    }
+  },
+  {
+    "n": 46,
+    "finding": "D12-F008",
+    "asset": "D12-025",
+    "verdict": "CONFIRMED",
+    "old": "Freeze-all eliminates BOTH early and late OHSS risk -- the safest strategy for high-risk patients",
+    "new": "Agonist trigger with freeze-all minimizes BOTH early and late OHSS risk -- the safest strategy for high-risk patients",
+    "why": "Freeze-all lowers OHSS risk without eliminating it, and it is the agonist trigger, not freeze-all, that acts on early OHSS.",
+    "source": {
+      "doc": "ESHRE guideline: ovarian stimulation for IVF/ICSI, update 2025",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "The current evidence suggests that not performing a fresh embryo transfer lowers the OHSS risk for women at risk of OHSS, without completely eliminating the condition."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 47,
+    "finding": "D12-F008",
+    "asset": "D12-025",
+    "verdict": "CONFIRMED",
+    "old": "It eliminates early-onset only.",
+    "new": "It substantially reduces early-onset OHSS only.",
+    "why": "Same point: pooled trial data show a large reduction (OR 0.15), not elimination.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "ﬁnal oocyte triggering with an agonist resulted in a lower incidence of OHSS in fresh autologous cycles (OR 0.15, 95% CI 0.05–0.47; 8 RCTs, 989 women)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 48,
+    "finding": "D12-F008",
+    "asset": "SEM-154",
+    "verdict": "CONFIRMED",
+    "old": "This trial established that GnRH agonist trigger eliminates OHSS but requires modified luteal support.",
+    "new": "The authors attributed the poorer pregnancy outcomes after agonist trigger to probable luteal phase deficiency.",
+    "why": "The trial enrolled normogonadotrophic patients and its abstract reports no OHSS outcome; the finding it established is the luteal phase deficiency.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_abstracts/batch_2.txt",
+      "quote": "Luteal support consisted of micronized progesterone vaginally, 90 mg a day, and estradiol, 4 mg a day per os. […] loss was seen in the GnRH agonist group, most probably due to a luteal phase deficiency."
+    },
+    "authorNew": "This trial established that GnRH agonist trigger requires modified luteal support.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. Both trial arms received the same luteal support. Humaidan compared triggers, inferred a probable luteal deficit and did not test modified support or establish elimination of OHSS."
+    }
+  },
+  {
+    "n": 49,
+    "finding": "D12-F008",
+    "asset": "SEM-155",
+    "verdict": "PARTLY",
+    "old": "Key distinction: eliminates early OHSS; late OHSS only occurs if fresh transfer is performed.",
+    "new": "Key distinction: agonist triggering substantially reduces early OHSS, but pregnancy can still drive late OHSS.",
+    "why": "The review did find no OHSS in the agonist arms of nine RCTs, and the entry still says so. The closing board pearl generalised that to elimination, which the pooled data in the ASRM guideline do not support.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "ﬁnal oocyte triggering with an agonist resulted in a lower incidence of OHSS in fresh autologous cycles (OR 0.15, 95% CI 0.05–0.47; 8 RCTs, 989 women)"
+    },
+    "authorNew": "Key distinction: substantially reduces early OHSS;",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The second clause still makes fresh transfer necessary for late OHSS. Fu et al. report pregnancy with late severe OHSS in an IVF cycle in which all embryos were frozen. This directly refutes “only”."
+    }
+  },
+  {
+    "n": 50,
+    "finding": "D12-F009",
+    "asset": "D12-025",
+    "verdict": "PARTLY",
+    "old": "(~24-36 hours vs. hCG's ~6-day half-life)",
+    "new": "(~24-36 hours, vs. sustained LH-receptor stimulation from hCG with its longer half-life)",
+    "why": "\"~6-day half-life\" gives a duration of action as a half-life; ten other D12 assets give about 33 hours. No document in src/ states a numeric half-life for hCG, so the figure is removed and the guideline's own wording used rather than substituting a number from memory.",
+    "source": {
+      "doc": "ASRM Practice Committee. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. Fertil Steril 2024;121:230-45",
+      "file": "src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "Human chorionic gonadotropin has a longer half-life than LH, leading to sustained stimulation of the LH receptor even after postretrieval."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 51,
+    "finding": "D12-F010",
+    "asset": "D12-028",
+    "verdict": "CONFIRMED",
+    "old": "For this patient with AMH 8.5 (>3-fold risk threshold) and PCOS, a starting dose of 100-150 IU is appropriate.",
+    "new": "For this patient with AMH 8.5 ng/mL and PCOS, a reduced starting dose of 100 to <150 IU is appropriate.",
+    "why": "The >3-fold risk was reported for AMH >10 ng/mL; 8.5 ng/mL is below it, as the key numbers of the same card say.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt and src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "an AMH level of >10 ng/mL was associated with a >three-fold risk for OHSS compared with women whose AMH levels were elevated to a lesser extent at >5 ng/mL (32).\n[…]\nA reduced gonadotropin dose (100 to <150 IU) is probably recommended to decrease the risk of OHSS in predicted high responders."
+    },
+    "authorNew": "For this patient with AMH 8.5 (above the 6.95 ng/mL cutoff but below the >10 ng/mL level tied to >3-fold risk) and PCOS",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. The card assigns the >10 ng/mL risk estimate to 8.5. The shorter answer removes that error and keeps the proposed reduced range consistent with the key in record 24."
+    }
+  },
+  {
+    "n": 52,
+    "finding": "D12-F011",
+    "asset": "D12-029",
+    "verdict": "CONFIRMED",
+    "old": "Treat this as critical OHSS with ICU care, IV albumin, ultrasound-guided paracentesis",
+    "new": "Treat unstable severe OHSS with ICU care, IV crystalloid, albumin if needed, ultrasound-guided paracentesis",
+    "why": "The albumin-first sequence has no source. The one management guideline I could quote (SOGC-CFAS) starts hydration with crystalloid and adds colloid only if end-organ perfusion is not maintained, which is also what TS-D12-02, TS-D12-07 and TT-D12-02 teach. (The 2023 ASRM guideline has no treatment section, and its 2016 predecessor is in src/ only as a one-line abstract.) The key now names crystalloid; both fluid distractors stay wrong (crystalloid alone without drainage; albumin instead of drainage).",
+    "source": {
+      "doc": "",
+      "file": "https://img.medsci.cn/webeditor/uploadfile/201610/20161011110822985.pdf#page=10 and https://pubmed.ncbi.nlm.nih.gov/22082791/ and https://obgyn.onlinelibrary.wiley.com/doi/full/10.1111/1471-0528.70195 and https://img.medsci.cn/webeditor/uploadfile/201610/20161011110822985.pdf#page=2 and https://pmc.ncbi.nlm.nih.gov/articles/PMC2868304/",
+      "quote": "fluid resuscitation, supportive care, paracentesis, and prophylactic anticoagulation are recommended.\n[…]\nIntravenous hydration should be initiated with a crystalloid solution\n[…]\nHuman albumin may be used for correction of dehydration in women with severe OHSS with persistent haemoconcentration, despite volume replacement with intravenous crystalloids […] Paracentesis should be carried out under ultrasound guidance\n[…]\nCritical    Anuria/acute renal failure    Worsening of findings\n[…]\nOccasionally, patients may need intensive care unit admission for thromboembolic complications, renal failure, or if invasive hemodynamic monitoring is indicated"
+    },
+    "authorNew": "ICU care, crystalloid then albumin if needed, ultrasound-guided paracentesis",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. The key should reflect the hemodynamic instability in record 31 and the crystalloid-first sequence in records 53–55. The alternatives still offer outpatient care, crystalloid alone or albumin in place of drainage."
+    }
+  },
+  {
+    "n": 53,
+    "finding": "D12-F011",
+    "asset": "D12-029",
+    "verdict": "CONFIRMED",
+    "old": "(2) IV albumin 25% followed by crystalloid to restore intravascular volume (albumin draws third-space fluid back into the vasculature).",
+    "new": "(2) Isotonic crystalloid to restore intravascular volume and end-organ perfusion, adding IV albumin 25% if perfusion is not maintained (albumin raises plasma oncotic pressure).",
+    "why": "The albumin-first sequence has no source. The one management guideline I could quote (SOGC-CFAS) starts hydration with crystalloid and adds colloid only if end-organ perfusion is not maintained, which is also what TS-D12-02, TS-D12-07 and TT-D12-02 teach. (The 2023 ASRM guideline has no treatment section, and its 2016 predecessor is in src/ only as a one-line abstract.)",
+    "source": {
+      "doc": "Shmorgun D, Claman P; Joint SOGC-CFAS Clinical Practice Guidelines Committee. The diagnosis and management of ovarian hyperstimulation syndrome. J Obstet Gynaecol Can 2011;33:1156-62 (reaffirmed 2017 as No. 268); doi:10.1016/S1701-2163(16)35085-X",
+      "file": "PubMed PMID 22082791 (abstract)",
+      "quote": "8. Intravenous hydration should be initiated with a crystalloid solution to prevent hemoconcentration and provide adequate end-organ perfusion. If end-organ perfusion is not maintained with a crystalloid solution, an alternate colloid solution should be administered. (II-2B)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 54,
+    "finding": "D12-F011",
+    "asset": "D12-029",
+    "verdict": "CONFIRMED",
+    "old": "Albumin 25% before crystalloid -- draws third-space fluid into the vasculature",
+    "new": "Crystalloid first -- add albumin 25% if end-organ perfusion is not maintained",
+    "why": "The albumin-first sequence has no source. The one management guideline I could quote (SOGC-CFAS) starts hydration with crystalloid and adds colloid only if end-organ perfusion is not maintained, which is also what TS-D12-02, TS-D12-07 and TT-D12-02 teach. (The 2023 ASRM guideline has no treatment section, and its 2016 predecessor is in src/ only as a one-line abstract.)",
+    "source": {
+      "doc": "Shmorgun D, Claman P; Joint SOGC-CFAS Clinical Practice Guidelines Committee. The diagnosis and management of ovarian hyperstimulation syndrome. J Obstet Gynaecol Can 2011;33:1156-62 (reaffirmed 2017 as No. 268); doi:10.1016/S1701-2163(16)35085-X",
+      "file": "PubMed PMID 22082791 (abstract)",
+      "quote": "8. Intravenous hydration should be initiated with a crystalloid solution to prevent hemoconcentration and provide adequate end-organ perfusion. If end-organ perfusion is not maintained with a crystalloid solution, an alternate colloid solution should be administered. (II-2B)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 55,
+    "finding": "D12-F011",
+    "asset": "D12-029",
+    "verdict": "CONFIRMED",
+    "old": "Common mistake: treating OHSS with aggressive crystalloid alone. Without albumin or paracentesis, crystalloid simply third-spaces and worsens the problem.",
+    "new": "Common mistake: giving albumin first, or persisting with crystalloid alone. Hydration starts with crystalloid; colloid is added if end-organ perfusion is not maintained, and tense ascites is drained.",
+    "why": "The albumin-first sequence has no source. The one management guideline I could quote (SOGC-CFAS) starts hydration with crystalloid and adds colloid only if end-organ perfusion is not maintained, which is also what TS-D12-02, TS-D12-07 and TT-D12-02 teach. (The 2023 ASRM guideline has no treatment section, and its 2016 predecessor is in src/ only as a one-line abstract.) The claim that crystalloid without albumin \"worsens the problem\" has no source either.",
+    "source": {
+      "doc": "Shmorgun D, Claman P; Joint SOGC-CFAS Clinical Practice Guidelines Committee. The diagnosis and management of ovarian hyperstimulation syndrome. J Obstet Gynaecol Can 2011;33:1156-62 (reaffirmed 2017 as No. 268); doi:10.1016/S1701-2163(16)35085-X",
+      "file": "PubMed PMID 22082791 (abstract)",
+      "quote": "8. Intravenous hydration should be initiated with a crystalloid solution to prevent hemoconcentration and provide adequate end-organ perfusion. If end-organ perfusion is not maintained with a crystalloid solution, an alternate colloid solution should be administered. (II-2B)"
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 56,
+    "finding": "D12-F011",
+    "asset": "TS-D12-02",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "TS-D12-02, TS-D12-07 and TT-D12-02 start with isotonic crystalloid and reserve albumin for large-volume paracentesis or failure of crystalloid, in line with the guideline quoted. Only D12-029 had the sequence reversed.",
+    "source": {
+      "doc": "Shmorgun D, Claman P; Joint SOGC-CFAS Clinical Practice Guidelines Committee. The diagnosis and management of ovarian hyperstimulation syndrome. J Obstet Gynaecol Can 2011;33:1156-62 (reaffirmed 2017 as No. 268); doi:10.1016/S1701-2163(16)35085-X",
+      "file": "PubMed PMID 22082791 (abstract)",
+      "quote": "8. Intravenous hydration should be initiated with a crystalloid solution to prevent hemoconcentration and provide adequate end-organ perfusion. If end-organ perfusion is not maintained with a crystalloid solution, an alternate colloid solution should be administered. (II-2B)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 57,
+    "finding": "D12-F012",
+    "asset": "D12-035",
+    "verdict": "CONFIRMED",
+    "old": "the 2020 guideline stated dopamine agonists (cabergoline, albumin) were NOT recommended as additional measures when GnRH agonist trigger was used (GPP)",
+    "new": "the 2020 guideline stated that cabergoline or albumin were NOT recommended as additional preventive measures when GnRH agonist trigger was used (GPP)",
+    "why": "Albumin is not a dopamine agonist. The 2020 recommendation names cabergoline or albumin as two separate additional measures.",
+    "source": {
+      "doc": "ESHRE guideline: ovarian stimulation for IVF/ICSI (2020)",
+      "file": "src/eshre_flow/ESHRE-2020-Ovarian_Stimulation_IVF.txt",
+      "quote": "Cabergoline or albumin as additional preventive GPP measures for OHSS is not recommended when GnRH agonist is used for triggering ﬁnal oocyte maturation."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 58,
+    "finding": "D12-F013",
+    "asset": "SEM-155",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "The entry reproduces the abstract exactly: \"risk difference 5% (with 95% CI: -0.07 to 0.02)\". The mismatch between estimate and interval is in the published abstract, not a transcription error in the app, and the corrected figures cannot be derived from the abstract. Whether to keep an interval that is inconsistent as printed is an editorial choice (see open questions).",
+    "source": {
+      "doc": "Humaidan P, Kol S, Papanikolaou EG. Hum Reprod Update 2011;17:510-24 (abstract)",
+      "file": "src/seminal_abstracts/batch_2.txt",
+      "quote": "RESULTS: In fresh IVF cycles with ET (9 RCTs) no OHSS was reported after GnRHa triggering [0% incidence in the GnRHa group: risk difference 5% (with 95% CI: -0.07 to 0.02)]."
+    },
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting chose codex's text. The abstract places +0.05 outside its own confidence interval. Figure 3 on page 513 gives the pooled difference, while 0/375 and 17/370 (4.6%) support retaining the preceding crude comparison."
+    }
+  },
+  {
+    "n": 59,
+    "finding": "D12-F014",
+    "asset": "TS-D12-03",
+    "apply": false,
+    "verdict": "UNVERIFIED",
+    "why": "TS-D12-03 lists local injection of \"KCl or methotrexate\" for the ectopic component, while its own knowCold[2], TS-D12-09 and TT-D12-03 name KCl only. No document in src/ deals with heterotopic pregnancy, the RCOG ectopic guideline has no abstract on PubMed, and the only quotable literature shows that local methotrexate has in fact been used. I could not quote a source that forbids it, so no edit; the inconsistency inside the app is real and is listed under open questions.",
+    "source": {
+      "doc": "Sgayer I, et al. Ginekol Pol 2024;95:650-6 (literature review of interstitial heterotopic pregnancy after IVF); doi:10.5603/gpl.93808",
+      "file": "PubMed PMID 38874193 (abstract)",
+      "quote": "Only two women had been medically treated with local KCL or methotrexate, while 83% underwent surgical treatment."
+    },
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting chose codex's text. The explicit goal is preservation of the intrauterine pregnancy. RCOG §5.8 warns about local methotrexate exposure as well as systemic treatment and permits local potassium chloride in selected stable patients."
+    }
+  },
+  {
+    "n": 60,
+    "finding": "D12-F015",
+    "asset": "TT-D12-05",
+    "verdict": "PARTLY",
+    "old": "Conventional IVF alone had a non-significantly elevated OR of 1.24 (95% CI 1.09-1.41).",
+    "new": "IVF with or without ICSI had an adjusted OR of 1.24 (95% CI 1.09-1.41); for conventional IVF alone the adjusted OR was 1.07 (95% CI 0.90-1.26).",
+    "why": "In Davies 2012 the adjusted odds ratio for IVF alone was 1.07 (0.90-1.26), not significant. The figure 1.24 (1.09-1.41), which is significant, is ASRM's adjusted estimate for IVF with or without ICSI. The app gave 1.24 to conventional IVF alone and called it non-significant.",
+    "source": {
+      "doc": "Davies MJ, et al. N Engl J Med 2012;366:1803-13 (doi:10.1056/NEJMoa1008095), and ASRM Practice Committee, ICSI for nonmale factor indications (2026 edition)",
+      "file": "PubMed PMID 22559061 (abstract); src/asrm_2026/intracytoplasmic-sperm-injection-for-nonmale-factor-indications-a-committee-opinion-2026.txt",
+      "quote": "Davies: \"The corresponding odds ratios with in vitro fertilization (IVF) (165 birth defects, 7.2%) were 1.26 (95% CI, 1.07 to 1.48) and 1.07 (95% CI, 0.90 to 1.26)\". ASRM: \"the risk of major birth defects after IVF (with or without ICSI) had an odds ratio of 1.24 (95% CI, 1.09–1.41) after adjustment for several potential confounders (69).\""
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 61,
+    "finding": "D12-F015",
+    "asset": "TT-D12-05",
+    "verdict": "PARTLY",
+    "old": "1.24 (NS after adjustment)",
+    "new": "1.06 (NS after adjustment)",
+    "why": "In Davies 2012 the adjusted odds ratio for IVF alone was 1.07 (0.90-1.26), not significant. The figure 1.24 (1.09-1.41), which is significant, is ASRM's adjusted estimate for IVF with or without ICSI. The app gave 1.24 to conventional IVF alone and called it non-significant.",
+    "source": {
+      "doc": "Davies MJ, et al. Reproductive technologies and the risk of birth defects. N Engl J Med 2012;366:1803-13; doi:10.1056/NEJMoa1008095",
+      "file": "PubMed PMID 22559061 (abstract)",
+      "quote": "The corresponding odds ratios with in vitro fertilization (IVF) (165 birth defects, 7.2%) were 1.26 (95% CI, 1.07 to 1.48) and 1.07 (95% CI, 0.90 to 1.26), and the odds ratios with intracytoplasmic sperm injection (ICSI) (139 defects, 9.9%) were 1.77 (95% CI, 1.47 to 2.12) and 1.57 (95% CI, 1.30 to 1.90)."
+    },
+    "authorNew": "1.07 (NS after adjustment)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The heading is IVF Singleton. I verified Davies Table 4, where the adjusted singleton OR is 1.06. The 1.07 estimate in the abstract is for all IVF births and remains appropriate in the prose."
+    }
+  },
+  {
+    "n": 62,
+    "finding": "D12-F015",
+    "asset": "TT-D12-05",
+    "verdict": "PARTLY",
+    "old": "while conventional IVF was not significant after adjustment (OR 1.24)",
+    "new": "while conventional IVF was not significant after adjustment (OR 1.07)",
+    "why": "In Davies 2012 the adjusted odds ratio for IVF alone was 1.07 (0.90-1.26), not significant. The figure 1.24 (1.09-1.41), which is significant, is ASRM's adjusted estimate for IVF with or without ICSI. The app gave 1.24 to conventional IVF alone and called it non-significant.",
+    "source": {
+      "doc": "Davies MJ, et al. Reproductive technologies and the risk of birth defects. N Engl J Med 2012;366:1803-13; doi:10.1056/NEJMoa1008095",
+      "file": "PubMed PMID 22559061 (abstract)",
+      "quote": "The corresponding odds ratios with in vitro fertilization (IVF) (165 birth defects, 7.2%) were 1.26 (95% CI, 1.07 to 1.48) and 1.07 (95% CI, 0.90 to 1.26), and the odds ratios with intracytoplasmic sperm injection (ICSI) (139 defects, 9.9%) were 1.77 (95% CI, 1.47 to 2.12) and 1.57 (95% CI, 1.30 to 1.90)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 63,
+    "finding": "D12-F015",
+    "asset": "TT-D12-05",
+    "verdict": "PARTLY",
+    "old": "conventional IVF OR: 1.24 (not significant after adjustment)",
+    "new": "conventional IVF OR: 1.07 (not significant after adjustment)",
+    "why": "In Davies 2012 the adjusted odds ratio for IVF alone was 1.07 (0.90-1.26), not significant. The figure 1.24 (1.09-1.41), which is significant, is ASRM's adjusted estimate for IVF with or without ICSI. The app gave 1.24 to conventional IVF alone and called it non-significant.",
+    "source": {
+      "doc": "Davies MJ, et al. Reproductive technologies and the risk of birth defects. N Engl J Med 2012;366:1803-13; doi:10.1056/NEJMoa1008095",
+      "file": "PubMed PMID 22559061 (abstract)",
+      "quote": "The corresponding odds ratios with in vitro fertilization (IVF) (165 birth defects, 7.2%) were 1.26 (95% CI, 1.07 to 1.48) and 1.07 (95% CI, 0.90 to 1.26), and the odds ratios with intracytoplasmic sperm injection (ICSI) (139 defects, 9.9%) were 1.77 (95% CI, 1.47 to 2.12) and 1.57 (95% CI, 1.30 to 1.90)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 64,
+    "finding": "D12-F015",
+    "asset": "KN-037",
+    "verdict": "PARTLY",
+    "old": "vs. IVF-only OR 1.24; confounded by male factor",
+    "new": "vs. IVF-only adjusted OR 1.07 (0.90-1.26, NS); IVF with or without ICSI 1.24 (1.09-1.41); confounded by male factor",
+    "why": "In Davies 2012 the adjusted odds ratio for IVF alone was 1.07 (0.90-1.26), not significant. The figure 1.24 (1.09-1.41), which is significant, is ASRM's adjusted estimate for IVF with or without ICSI. The app gave 1.24 to conventional IVF alone and called it non-significant. KN-037 is also named in D02-F007.",
+    "source": {
+      "doc": "Davies MJ, et al. N Engl J Med 2012;366:1803-13 (doi:10.1056/NEJMoa1008095), and ASRM Practice Committee, ICSI for nonmale factor indications (2026 edition)",
+      "file": "PubMed PMID 22559061 (abstract); src/asrm_2026/intracytoplasmic-sperm-injection-for-nonmale-factor-indications-a-committee-opinion-2026.txt",
+      "quote": "Davies: \"The corresponding odds ratios with in vitro fertilization (IVF) (165 birth defects, 7.2%) were 1.26 (95% CI, 1.07 to 1.48) and 1.07 (95% CI, 0.90 to 1.26)\". ASRM: \"the risk of major birth defects after IVF (with or without ICSI) had an odds ratio of 1.24 (95% CI, 1.09–1.41) after adjustment for several potential confounders (69).\""
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 65,
+    "finding": "D12-F015",
+    "asset": "D06-015",
+    "verdict": "PARTLY",
+    "old": "higher than conventional IVF OR 1.24 (1.09-1.41)",
+    "new": "higher than conventional IVF OR 1.07 (0.90-1.26, NS)",
+    "why": "In Davies 2012 the adjusted odds ratio for IVF alone was 1.07 (0.90-1.26), not significant. The figure 1.24 (1.09-1.41), which is significant, is ASRM's adjusted estimate for IVF with or without ICSI. The app gave 1.24 to conventional IVF alone and called it non-significant. D06-015 is a D06 card stating the same figure; the D06 packet does not touch this pearl.",
+    "source": {
+      "doc": "Davies MJ, et al. Reproductive technologies and the risk of birth defects. N Engl J Med 2012;366:1803-13; doi:10.1056/NEJMoa1008095",
+      "file": "PubMed PMID 22559061 (abstract)",
+      "quote": "The corresponding odds ratios with in vitro fertilization (IVF) (165 birth defects, 7.2%) were 1.26 (95% CI, 1.07 to 1.48) and 1.07 (95% CI, 0.90 to 1.26), and the odds ratios with intracytoplasmic sperm injection (ICSI) (139 defects, 9.9%) were 1.77 (95% CI, 1.47 to 2.12) and 1.57 (95% CI, 1.30 to 1.90)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 66,
+    "finding": "D12-F015",
+    "asset": "D06-016",
+    "verdict": "PARTLY",
+    "old": "the lower birth defect OR for conventional IVF (1.24 vs. 1.57)",
+    "new": "the lower birth defect OR for conventional IVF (1.07, not significant, vs. 1.57)",
+    "why": "In Davies 2012 the adjusted odds ratio for IVF alone was 1.07 (0.90-1.26), not significant. The figure 1.24 (1.09-1.41), which is significant, is ASRM's adjusted estimate for IVF with or without ICSI. The app gave 1.24 to conventional IVF alone and called it non-significant. D06-016 is a D06 card stating the same figure; its distractor \"birth-defect OR near 1.24\" is about ICSI, stays wrong and is left.",
+    "source": {
+      "doc": "Davies MJ, et al. Reproductive technologies and the risk of birth defects. N Engl J Med 2012;366:1803-13; doi:10.1056/NEJMoa1008095",
+      "file": "PubMed PMID 22559061 (abstract)",
+      "quote": "The corresponding odds ratios with in vitro fertilization (IVF) (165 birth defects, 7.2%) were 1.26 (95% CI, 1.07 to 1.48) and 1.07 (95% CI, 0.90 to 1.26), and the odds ratios with intracytoplasmic sperm injection (ICSI) (139 defects, 9.9%) were 1.77 (95% CI, 1.47 to 2.12) and 1.57 (95% CI, 1.30 to 1.90)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 67,
+    "finding": "D12-F015",
+    "asset": "D06-016",
+    "verdict": "PARTLY",
+    "old": "IVF-only birth defect OR: 1.24 (1.09-1.41) -- lower than ICSI 1.57",
+    "new": "IVF-only birth defect OR: 1.07 (0.90-1.26, NS) -- lower than ICSI 1.57",
+    "why": "In Davies 2012 the adjusted odds ratio for IVF alone was 1.07 (0.90-1.26), not significant. The figure 1.24 (1.09-1.41), which is significant, is ASRM's adjusted estimate for IVF with or without ICSI. The app gave 1.24 to conventional IVF alone and called it non-significant.",
+    "source": {
+      "doc": "Davies MJ, et al. Reproductive technologies and the risk of birth defects. N Engl J Med 2012;366:1803-13; doi:10.1056/NEJMoa1008095",
+      "file": "PubMed PMID 22559061 (abstract)",
+      "quote": "The corresponding odds ratios with in vitro fertilization (IVF) (165 birth defects, 7.2%) were 1.26 (95% CI, 1.07 to 1.48) and 1.07 (95% CI, 0.90 to 1.26), and the odds ratios with intracytoplasmic sperm injection (ICSI) (139 defects, 9.9%) were 1.77 (95% CI, 1.47 to 2.12) and 1.57 (95% CI, 1.30 to 1.90)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 68,
+    "finding": "D12-F015",
+    "asset": "TS-D12-03",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "TS-D12-03 attributes 1.24 (1.09-1.41) to ART overall and 1.57 (1.30-1.90) to ICSI, which is how ASRM reports them (IVF with or without ICSI, after adjustment). No change.",
+    "source": {
+      "doc": "ASRM Practice Committee. Intracytoplasmic sperm injection for nonmale factor indications: a committee opinion (2026 edition, asrm.org)",
+      "file": "src/asrm_2026/intracytoplasmic-sperm-injection-for-nonmale-factor-indications-a-committee-opinion-2026.txt",
+      "quote": "the risk of major birth defects after IVF (with or without ICSI) had an odds ratio of 1.24 (95% CI, 1.09–1.41) after adjustment for several potential confounders (69). When the women undergoing IVF alone were separated from those also undergoing ICSI, only those undergoing ICSI still had an increased odds ratio for birth defects (1.57; 95% CI, 1.30–1.90)."
+    },
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "no-change",
+      "note": "Vetting chose codex's text. IVF and ICSI account for (165+139)/(2301+1407) = 304/3708 affected births (8.20%), excluding GIFT, a separate ART procedure. The geometric midpoint of the adjusted limits, √(1.09×1.41) = 1.240, checks the reported OR without refitting the model."
+    }
+  },
+  {
+    "n": 69,
+    "finding": "D12-F015",
+    "asset": "TS-D02-02",
+    "apply": false,
+    "verdict": "LEFT TO THE D02 PACKET",
+    "why": "D02-028 (answer, explanation, key number, edge case), TS-D02-02 (clinical detail, landmark trials, knowCold[2]) and TS-D02-07 (clinical detail, knowCold[3]) carry the same \"IVF-only OR 1.24\" and are named in D02-F007, so they are left to that packet. The figures to use are in the two sources quoted in records for TT-D12-05 and KN-037: IVF alone 1.07 (0.90-1.26), IVF with or without ICSI 1.24 (1.09-1.41), ICSI 1.57 (1.30-1.90).",
+    "source": {
+      "doc": "Davies MJ, et al. Reproductive technologies and the risk of birth defects. N Engl J Med 2012;366:1803-13; doi:10.1056/NEJMoa1008095",
+      "file": "PubMed PMID 22559061 (abstract)",
+      "quote": "The corresponding odds ratios with in vitro fertilization (IVF) (165 birth defects, 7.2%) were 1.26 (95% CI, 1.07 to 1.48) and 1.07 (95% CI, 0.90 to 1.26), and the odds ratios with intracytoplasmic sperm injection (ICSI) (139 defects, 9.9%) were 1.77 (95% CI, 1.47 to 2.12) and 1.57 (95% CI, 1.30 to 1.90)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 70,
+    "finding": "D12-F016",
+    "asset": "TS-D12-04",
+    "verdict": "CONFIRMED",
+    "old": "Assuming clomiphene and letrozole have equal multiple rates. Letrozole has a significantly lower multiple pregnancy rate (OR 0.69, though NS), which is why it is preferred as first-line.",
+    "new": "Claiming that letrozole significantly lowers the multiple pregnancy rate. The difference from clomiphene is not significant (1.3% vs. 1.7%; OR 0.69, 95% CI 0.41-1.16); letrozole is preferred as first-line because it increases live birth (OR 1.68) without increasing multiples.",
+    "why": "\"Significantly lower ... though NS\" contradicts itself; the interval includes 1. ASRM says letrozole raises live birth without increasing multiples.",
+    "source": {
+      "doc": "ASRM Practice Committee. Multiple gestation associated with infertility therapy: a committee opinion. Fertil Steril 2022;117:498-511",
+      "file": "src/asrm_flow/CommOp-2022-Multiple_gestation_associated_with_infertility_therapy_a.txt",
+      "quote": "letrozole compared to clomiphene citrate (CC) increased live birth rates (OR 1.68;95% CI 1.42– 1.99) without increasing the multiple pregnancy rate (1.7% with CC vs 1.3% with letrozole; OR 0.69%;95% CI 0.41– 1.16) (88)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 71,
+    "finding": "D12-F016",
+    "asset": "TT-D12-04",
+    "verdict": "CONFIRMED",
+    "old": "this dual advantage of higher efficacy with lower multiple risk is why letrozole has become the first-line agent",
+    "new": "higher efficacy without a higher multiple risk is why letrozole has become the first-line agent",
+    "why": "A lower multiple risk was not shown (OR 0.69, 95% CI 0.41-1.16); the sentence before it already says \"not significant\".",
+    "source": {
+      "doc": "ASRM Practice Committee. Multiple gestation associated with infertility therapy: a committee opinion. Fertil Steril 2022;117:498-511",
+      "file": "src/asrm_flow/CommOp-2022-Multiple_gestation_associated_with_infertility_therapy_a.txt",
+      "quote": "letrozole compared to clomiphene citrate (CC) increased live birth rates (OR 1.68;95% CI 1.42– 1.99) without increasing the multiple pregnancy rate (1.7% with CC vs 1.3% with letrozole; OR 0.69%;95% CI 0.41– 1.16) (88)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 72,
+    "finding": "D12-F017",
+    "asset": "TS-D12-04",
+    "verdict": "CONFIRMED",
+    "old": "Reducing quadruplets or higher to twins is well-supported: preterm at less than 28 weeks drops from 9.8% to 2.9% (OR 0.30); preterm at less than 32 weeks from 25.1% to 8.9% (OR 0.36). Reducing triplets to twins is more nuanced but generally improves outcomes.",
+    "new": "MFPR appears to benefit quadruplet and higher-order pregnancies by prolonging gestation. For triplets reduced to twins versus unreduced triplets, preterm delivery at less than 28 weeks drops from 9.8% to 2.9% (OR 0.30) and at less than 32 weeks from 25.1% to 8.9% (OR 0.36), with similar pregnancy loss before 24 weeks (7% vs. 7.4%).",
+    "why": "The 9.8% to 2.9% and 25.1% to 8.9% figures come from a meta-analysis of triplets reduced to twins versus unreduced triplets. For quadruplets and above ASRM says only that reduction appears to prolong gestation.",
+    "source": {
+      "doc": "ASRM Practice Committee. Multiple gestation associated with infertility therapy: a committee opinion. Fertil Steril 2022;117:498-511",
+      "file": "src/asrm_flow/CommOp-2022-Multiple_gestation_associated_with_infertility_therapy_a.txt",
+      "quote": "the pregnancy loss rate at <24 weeks was similar in triplet pregnancies reduced to twins and in unreduced triplets (7% vs. 7.4%; OR 0.95, 95% CI 0.66–1.4). However, the preterm delivery rate at <28 weeks was signiﬁcantly lower in the reduced triplets (2.9% vs. 9.8%; OR 0.30, 95% CI 0.18–0.5), as was the rate of preterm delivery at <32 weeks (8.9% vs. 25.1%; OR 0.36, 95% CI, 0.27–0.46) (109)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 73,
+    "finding": "D12-F017",
+    "asset": "TS-D12-04",
+    "verdict": "CONFIRMED",
+    "old": "Quad+ to twins: <28 wk PTB OR 0.30; <32 wk OR 0.36",
+    "new": "Triplets to twins: <28 wk PTB OR 0.30; <32 wk OR 0.36",
+    "why": "The 9.8% to 2.9% and 25.1% to 8.9% figures come from a meta-analysis of triplets reduced to twins versus unreduced triplets. For quadruplets and above ASRM says only that reduction appears to prolong gestation.",
+    "source": {
+      "doc": "ASRM Practice Committee. Multiple gestation associated with infertility therapy: a committee opinion. Fertil Steril 2022;117:498-511",
+      "file": "src/asrm_flow/CommOp-2022-Multiple_gestation_associated_with_infertility_therapy_a.txt",
+      "quote": "the pregnancy loss rate at <24 weeks was similar in triplet pregnancies reduced to twins and in unreduced triplets (7% vs. 7.4%; OR 0.95, 95% CI 0.66–1.4). However, the preterm delivery rate at <28 weeks was signiﬁcantly lower in the reduced triplets (2.9% vs. 9.8%; OR 0.30, 95% CI 0.18–0.5), as was the rate of preterm delivery at <32 weeks (8.9% vs. 25.1%; OR 0.36, 95% CI, 0.27–0.46) (109)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 74,
+    "finding": "D12-F017",
+    "asset": "TT-D12-04",
+    "verdict": "CONFIRMED",
+    "old": "The data on benefit are strongest for quadruplets or higher reduced to twins: preterm delivery at less than 28 weeks drops from 9.8% to 2.9% (OR 0.30); preterm at less than 32 weeks from 25.1% to 8.9% (OR 0.36). Triplet reduction to twins also generally improves outcomes but the analysis is more nuanced.",
+    "new": "MFPR appears to benefit quadruplet and higher-order pregnancies by prolonging gestation. The quantified data are for triplets reduced to twins versus unreduced triplets: preterm delivery at less than 28 weeks drops from 9.8% to 2.9% (OR 0.30) and preterm at less than 32 weeks from 25.1% to 8.9% (OR 0.36), with similar pregnancy loss before 24 weeks (7% vs. 7.4%).",
+    "why": "The 9.8% to 2.9% and 25.1% to 8.9% figures come from a meta-analysis of triplets reduced to twins versus unreduced triplets. For quadruplets and above ASRM says only that reduction appears to prolong gestation.",
+    "source": {
+      "doc": "ASRM Practice Committee. Multiple gestation associated with infertility therapy: a committee opinion. Fertil Steril 2022;117:498-511",
+      "file": "src/asrm_flow/CommOp-2022-Multiple_gestation_associated_with_infertility_therapy_a.txt",
+      "quote": "several analyses have shown that MFPR does appear to beneﬁt quadruplet and higher-order pregnancies wherein the procedure clearly prolongs the length of gestation for the remaining fetuses (109, 110, 120). Moreover, the results of one meta-analysis of 11 nonrandomized studies of triplet pregnancies of varying quality (109) showed"
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 75,
+    "finding": "D12-F018",
+    "asset": "TS-D12-05",
+    "verdict": "PARTLY",
+    "old": "FVL (RR 2.6) x OC (RR ~4) does not equal 6.6 -- it equals 64.7.",
+    "new": "FVL (RR 2.6) + OC (RR ~4) would be 6.6 if additive -- the observed joint RR with first/second-generation OCs is 64.7.",
+    "why": "6.6 is the sum of the two figures, not their product (10.4), so the multiplication sign was wrong, and 64.7 is a separately observed estimate for the two exposures together, not the result of a calculation. The figures themselves match the guideline table, which also gives 2.8 to 3.8 for OC use alone.",
+    "source": {
+      "doc": "ASRM Practice Committee. Combined hormonal contraception and the risk of venous thromboembolism: a guideline. Fertil Steril 2017;107:43-51",
+      "file": "src/asrm_flow/PractG-2016-Combined_hormonal_contraception_and_the_risk_of.txt",
+      "quote": "Factor V Leiden: 2.6 no OC, 64.7 1st/2nd generation, 29.6 3rd generation"
+    },
+    "apply": false,
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "rejected",
+      "note": "The same passage of TS-D12-05 was already corrected by the endocrinology-fundamentals packet (invented arithmetic for factor V Leiden with oral contraceptives)."
+    }
+  },
+  {
+    "n": 76,
+    "finding": "D12-F019",
+    "asset": "TS-D12-10",
+    "verdict": "CONFIRMED",
+    "old": "Vaginal preparation before retrieval with povidone-iodine or chlorhexidine is practiced at most programs, though evidence for its independent contribution to infection prevention beyond antibiotic prophylaxis is limited. The use of chlorhexidine for vaginal cleansing before retrieval is preferred by some practitioners due to concerns about povidone-iodine embryotoxicity, though the data on this point are mixed and concentrations used for vaginal prep may be insufficient to affect follicular fluid.",
+    "new": "Vaginal cleansing before retrieval is commonly done with warmed normal saline. Other preparations (0.5% chlorhexidine, povidone-iodine) are used, but ESHRE (2019) finds no evidence of safety or superiority over saline and cautions that these agents may not be safe for oocytes; povidone-iodine has been shown to be toxic to murine oocytes and embryos.",
+    "why": "ESHRE says vaginal cleansing before oocyte pick-up is commonly done with normal saline, that there is no evidence on safety or superiority of chlorhexidine or povidone-iodine, and that these agents may not be safe for oocytes. The topic presented the antiseptics as the standard.",
+    "source": {
+      "doc": "ESHRE Working Group on Ultrasound in ART. Recommendations for good practice in ultrasound: oocyte pick up. Hum Reprod Open 2019;hoz025",
+      "file": "src/eshre_flow/ESHRE-2019-Oocyte_Pickup_Ultrasound.txt",
+      "quote": "Vaginal cleansing is commonly done with (warmed) normal saline (Ludwig et al., 2006; Tobler et al., 2014). Other vaginal preparations are used (e.g. 0.5% chlorhexidine solution, povidone iodine or culture medium), but there is no evidence on safety or superiority to normal saline. Furthermore, these agents may act on the cell membrane and not be safe for oocytes (Mangram et al., 1999)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 77,
+    "finding": "D12-F019",
+    "asset": "TS-D12-10",
+    "verdict": "CONFIRMED",
+    "old": "Vaginal prep with povidone-iodine or chlorhexidine before retrieval is standard practice",
+    "new": "Vaginal cleansing before retrieval: normal saline is usual; chlorhexidine or povidone-iodine lack evidence of safety or superiority and may not be safe for oocytes (ESHRE 2019)",
+    "why": "ESHRE says vaginal cleansing before oocyte pick-up is commonly done with normal saline, that there is no evidence on safety or superiority of chlorhexidine or povidone-iodine, and that these agents may not be safe for oocytes. The topic presented the antiseptics as the standard.",
+    "source": {
+      "doc": "ESHRE Working Group on Ultrasound in ART. Recommendations for good practice in ultrasound: oocyte pick up. Hum Reprod Open 2019;hoz025",
+      "file": "src/eshre_flow/ESHRE-2019-Oocyte_Pickup_Ultrasound.txt",
+      "quote": "Vaginal cleansing is commonly done with (warmed) normal saline (Ludwig et al., 2006; Tobler et al., 2014). Other vaginal preparations are used (e.g. 0.5% chlorhexidine solution, povidone iodine or culture medium), but there is no evidence on safety or superiority to normal saline. Furthermore, these agents may act on the cell membrane and not be safe for oocytes (Mangram et al., 1999)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 78,
+    "finding": "D12-F020",
+    "asset": "TS-D12-14",
+    "verdict": "CONFIRMED",
+    "old": "The current evidence, accumulated over three decades and summarized in ASRM guidance (PCD-049, 2020), is clear on the central point: the preponderance of data does not demonstrate an association between ovarian stimulation agents and invasive ovarian cancer or invasive breast cancer. This conclusion has been reinforced by multiple large cohort studies, registry analyses, and meta-analyses, and represents the consensus position of ASRM, ESHRE, and NICE.",
+    "new": "ASRM's 2020 position (PCD-049) was that the preponderance of data did not demonstrate an association between ovarian stimulation agents and invasive ovarian or breast cancer. The 2024 ASRM guideline on fertility drugs and cancer (PCD-007) revised this: studies published since 2016 demonstrate an association with ovarian cancer, and women should be informed that there may be an increased risk, although it is likely to be small (approximately 3 more cases per 100,000 person-years) and may reflect underlying endometriosis, infertility, or nulliparity. There does not appear to be an increased risk of breast cancer.",
+    "why": "The 2024 ASRM guideline on fertility drugs and cancer, which this topic cites, replaced the earlier reassurance: women should be told there may be a small increased risk of ovarian cancer and of borderline tumours, with no apparent increase in breast cancer and a caution against more than 10 cycles of clomiphene. The guideline says nothing of an ESHRE or NICE consensus.",
+    "source": {
+      "doc": "ASRM Practice Committee. Fertility drugs and cancer: a guideline. Fertil Steril 2024;122:406-20",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "at the time of the publication, there was not sufﬁcient evidence to conclude whether there was an association between fertility treatment and invasive ovarian cancer. After the publication of this guideline, several additional studies have been published in this area that demonstrate an association."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 79,
+    "finding": "D12-F020",
+    "asset": "TS-D12-14",
+    "verdict": "CONFIRMED",
+    "old": "explain why early studies generated concern that subsequent research has not confirmed",
+    "new": "explain why any association is difficult to attribute to the drugs themselves",
+    "why": "The 2024 ASRM guideline on fertility drugs and cancer, which this topic cites, replaced the earlier reassurance: women should be told there may be a small increased risk of ovarian cancer and of borderline tumours, with no apparent increase in breast cancer and a caution against more than 10 cycles of clomiphene. Later research did find an association; what remains uncertain is its cause.",
+    "source": {
+      "doc": "ASRM Practice Committee. Fertility drugs and cancer: a guideline. Fertil Steril 2024;122:406-20",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "In addition, it is difﬁcult to determine whether this risk is related to underlying endometriosis, female infertility, or nulliparity, which has previously been associated with an increased risk of ovarian cancer"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 80,
+    "finding": "D12-F020",
+    "asset": "TS-D12-14",
+    "verdict": "CONFIRMED",
+    "old": "Borderline ovarian tumors (BOTs) represent the one area where a possible association with ovarian stimulation has not been fully excluded.",
+    "new": "Borderline ovarian tumors (BOTs) are another area where a possible association with ovarian stimulation has not been fully excluded.",
+    "why": "The 2024 ASRM guideline on fertility drugs and cancer, which this topic cites, replaced the earlier reassurance: women should be told there may be a small increased risk of ovarian cancer and of borderline tumours, with no apparent increase in breast cancer and a caution against more than 10 cycles of clomiphene.",
+    "source": {
+      "doc": "ASRM Practice Committee. Fertility drugs and cancer: a guideline. Fertil Steril 2024;122:406-20",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "Women should be informed that there may be an increased risk of BOTs associated with ART. This increase in risk may be because of underlying infertility or nulliparity"
+    },
+    "authorNew": "Borderline ovarian tumors (BOTs) are the other area where ASRM advises counseling about a possible increased risk with ART.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The overview addresses cancer generally. “The other area” still implies only two counseling signals and would conflict with the thyroid counseling in M43. I retain “another” to remove that exclusivity."
+    }
+  },
+  {
+    "n": 81,
+    "finding": "D12-F020",
+    "asset": "TS-D12-14",
+    "verdict": "CONFIRMED",
+    "old": "Studies that adequately control for eventual parity consistently show no independent effect of fertility drugs.",
+    "new": "Even so, recent large registry studies report a small excess (Danish cohort HR 1.20, 95% CI 1.10-1.31; British cohort SIR 1.40, 95% CI 1.24-1.58, absolute excess 3.4 per 100,000 person-years), confined largely to women with endometriosis or low parity.",
+    "why": "The 2024 ASRM guideline on fertility drugs and cancer, which this topic cites, replaced the earlier reassurance: women should be told there may be a small increased risk of ovarian cancer and of borderline tumours, with no apparent increase in breast cancer and a caution against more than 10 cycles of clomiphene. The Danish figure is quoted in the same section of the guideline (\"hazard ratio [HR], 1.20; 95% CI, 1.10-1.31\"), with the excess found only among women with endometriosis.",
+    "source": {
+      "doc": "ASRM Practice Committee. Fertility drugs and cancer: a guideline. Fertil Steril 2024;122:406-20",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "There was an increased risk of invasive ovarian cancer (264 observed cases vs. 188.1 expected; standardized incidence ratio [SIR], 1.40; 95% CI, 1.24–1.58; absolute excess risk, 3.4 cases per 100,000 person-years; 95% CI, 2.0–4.9). Increased risks of ovarian tumors were noted to be limited to women with endometriosis, low parity, or both."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 82,
+    "finding": "D12-F020",
+    "asset": "TS-D12-14",
+    "verdict": "CONFIRMED",
+    "old": "The current consensus is that ovarian stimulation does not increase breast cancer risk.",
+    "new": "ASRM's 2024 position is that there does not appear to be an increased risk of breast cancer with ART, but prolonged clomiphene use (>10 cycles) should be avoided.",
+    "why": "The 2024 ASRM guideline on fertility drugs and cancer, which this topic cites, replaced the earlier reassurance: women should be told there may be a small increased risk of ovarian cancer and of borderline tumours, with no apparent increase in breast cancer and a caution against more than 10 cycles of clomiphene.",
+    "source": {
+      "doc": "ASRM Practice Committee. Fertility drugs and cancer: a guideline. Fertil Steril 2024;122:406-20",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "Women should be informed that there does not appear to be an increased risk of breast cancer associated with ART treatments. Prolonged (>10 cycles) clomiphene use should be avoided"
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The paragraph is about overall breast cancer risk after IVF and already notes uncertain subgroup findings. Record 83 gives the separate clomiphene duration warning in counseling."
+    }
+  },
+  {
+    "n": 83,
+    "finding": "D12-F020",
+    "asset": "TS-D12-14",
+    "verdict": "CONFIRMED",
+    "old": "Counseling patients about cancer risk after ovarian stimulation should reflect the evidence: ovarian stimulation does not increase the risk of invasive ovarian or breast cancer based on current evidence with up to 20+ years of follow-up. A possible modest association with borderline ovarian tumors exists but the clinical significance is limited given the excellent prognosis of BOTs.",
+    "new": "Counseling patients about cancer risk after ovarian stimulation should follow the 2024 ASRM guideline: there may be a small increased risk of invasive ovarian cancer (approximately 3 more cases per 100,000 person-years) and of borderline ovarian tumors, which may reflect underlying infertility or nulliparity rather than treatment; there does not appear to be an increased risk of breast cancer, and prolonged clomiphene use (>10 cycles) should be avoided.",
+    "why": "The 2024 ASRM guideline on fertility drugs and cancer, which this topic cites, replaced the earlier reassurance: women should be told there may be a small increased risk of ovarian cancer and of borderline tumours, with no apparent increase in breast cancer and a caution against more than 10 cycles of clomiphene.",
+    "source": {
+      "doc": "ASRM Practice Committee. Fertility drugs and cancer: a guideline. Fertil Steril 2024;122:406-20",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "There is weak/moderate evidence that fertility treatment is associated with ovarian cancer. Given signiﬁcant heterogeneity between studies, it is difﬁcult to approximate the effect size; however, the overall risk is likely to be small (approximately 3 more cases per 100,000 person-years)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 84,
+    "finding": "D12-F020",
+    "asset": "TS-D12-14",
+    "verdict": "CONFIRMED",
+    "old": "Preponderance of data does NOT demonstrate association between ovarian stimulation and invasive ovarian or breast cancer",
+    "new": "ASRM 2024: possible small increase in ovarian cancer risk with fertility treatment (~3 more cases per 100,000 person-years); no apparent increase in breast cancer risk",
+    "why": "The 2024 ASRM guideline on fertility drugs and cancer, which this topic cites, replaced the earlier reassurance: women should be told there may be a small increased risk of ovarian cancer and of borderline tumours, with no apparent increase in breast cancer and a caution against more than 10 cycles of clomiphene.",
+    "source": {
+      "doc": "ASRM Practice Committee. Fertility drugs and cancer: a guideline. Fertil Steril 2024;122:406-20",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "There is weak/moderate evidence that fertility treatment is associated with ovarian cancer. Given signiﬁcant heterogeneity between studies, it is difﬁcult to approximate the effect size; however, the overall risk is likely to be small (approximately 3 more cases per 100,000 person-years)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 85,
+    "finding": "D12-F020",
+    "asset": "TS-D12-14",
+    "verdict": "CONFIRMED",
+    "old": "Nulliparity (not fertility drugs) is the primary ovarian cancer risk factor in infertile populations",
+    "new": "Endometriosis, infertility, and nulliparity confound the association; ASRM cannot tell how much of the risk is due to treatment",
+    "why": "The 2024 ASRM guideline on fertility drugs and cancer, which this topic cites, replaced the earlier reassurance: women should be told there may be a small increased risk of ovarian cancer and of borderline tumours, with no apparent increase in breast cancer and a caution against more than 10 cycles of clomiphene. ASRM does not exonerate the drugs or rank nulliparity first.",
+    "source": {
+      "doc": "ASRM Practice Committee. Fertility drugs and cancer: a guideline. Fertil Steril 2024;122:406-20",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "In addition, it is difﬁcult to determine whether this risk is related to underlying endometriosis, female infertility, or nulliparity, which has previously been associated with an increased risk of ovarian cancer"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 86,
+    "finding": "D12-F020",
+    "asset": "TS-D12-14",
+    "verdict": "CONFIRMED",
+    "old": "Studies controlling for eventual parity show no independent effect of fertility medications",
+    "new": "Excess ovarian cancer risk in recent cohorts was largely limited to women with endometriosis or low parity",
+    "why": "The 2024 ASRM guideline on fertility drugs and cancer, which this topic cites, replaced the earlier reassurance: women should be told there may be a small increased risk of ovarian cancer and of borderline tumours, with no apparent increase in breast cancer and a caution against more than 10 cycles of clomiphene.",
+    "source": {
+      "doc": "ASRM Practice Committee. Fertility drugs and cancer: a guideline. Fertil Steril 2024;122:406-20",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "There was an increased risk of invasive ovarian cancer (264 observed cases vs. 188.1 expected; standardized incidence ratio [SIR], 1.40; 95% CI, 1.24–1.58; absolute excess risk, 3.4 cases per 100,000 person-years; 95% CI, 2.0–4.9). Increased risks of ovarian tumors were noted to be limited to women with endometriosis, low parity, or both."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 87,
+    "finding": "D12-F020",
+    "asset": "TS-D12-14",
+    "verdict": "CONFIRMED",
+    "old": "Subsequent large cohort studies with 20+ years of follow-up have not confirmed the early concern; the preponderance of data shows no association.",
+    "new": "The 2024 ASRM guideline does advise informing women of a possible increased risk, but it rests on recent registry cohorts and is small (approximately 3 more cases per 100,000 person-years), with endometriosis, infertility, and nulliparity as likely contributors.",
+    "why": "The 2024 ASRM guideline on fertility drugs and cancer, which this topic cites, replaced the earlier reassurance: women should be told there may be a small increased risk of ovarian cancer and of borderline tumours, with no apparent increase in breast cancer and a caution against more than 10 cycles of clomiphene.",
+    "source": {
+      "doc": "ASRM Practice Committee. Fertility drugs and cancer: a guideline. Fertil Steril 2024;122:406-20",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "There is weak/moderate evidence that fertility treatment is associated with ovarian cancer. Given signiﬁcant heterogeneity between studies, it is difﬁcult to approximate the effect size; however, the overall risk is likely to be small (approximately 3 more cases per 100,000 person-years)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 88,
+    "finding": "D12-F020",
+    "asset": "TS-D12-14",
+    "verdict": "CONFIRMED",
+    "old": "BOTs are biologically distinct, carry excellent prognosis, and a possible modest association does not extend to invasive disease.",
+    "new": "BOTs are biologically distinct and carry excellent prognosis; ASRM 2024 counsels separately about a possible small increase in invasive ovarian cancer.",
+    "why": "The 2024 ASRM guideline on fertility drugs and cancer, which this topic cites, replaced the earlier reassurance: women should be told there may be a small increased risk of ovarian cancer and of borderline tumours, with no apparent increase in breast cancer and a caution against more than 10 cycles of clomiphene.",
+    "source": {
+      "doc": "ASRM Practice Committee. Fertility drugs and cancer: a guideline. Fertil Steril 2024;122:406-20",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "Women should be informed that there may be an increased risk of ovarian cancer associated with fertility treatment. Given signiﬁcant heterogeneity between studies, it is difﬁcult to approximate the effect size; however, the overall risk is likely to be small."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 89,
+    "finding": "D12-F020",
+    "asset": "TS-D12-14",
+    "verdict": "CONFIRMED",
+    "old": "Nulliparity itself is a known ovarian cancer risk factor; when parity is controlled, no independent drug effect is demonstrated.",
+    "new": "Nulliparity and endometriosis are known ovarian cancer risk factors; ASRM 2024 states it is difficult to determine whether the small excess risk is related to them or to treatment.",
+    "why": "The 2024 ASRM guideline on fertility drugs and cancer, which this topic cites, replaced the earlier reassurance: women should be told there may be a small increased risk of ovarian cancer and of borderline tumours, with no apparent increase in breast cancer and a caution against more than 10 cycles of clomiphene.",
+    "source": {
+      "doc": "ASRM Practice Committee. Fertility drugs and cancer: a guideline. Fertil Steril 2024;122:406-20",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "In addition, it is difﬁcult to determine whether this risk is related to underlying endometriosis, female infertility, or nulliparity, which has previously been associated with an increased risk of ovarian cancer"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 90,
+    "finding": "D12-F020",
+    "asset": "D12-018",
+    "verdict": "PARTLY",
+    "old": "No demonstrated cancer risk from ovarian stimulation agents.",
+    "new": "Donor-specific cancer data are limited but reassuring; the 2024 ASRM guideline notes a possible small increase in ovarian cancer risk with fertility treatment.",
+    "why": "The sentence follows the 2020 donor opinion, which relied on the 2016 cancer guideline. The 2024 guideline now reports an association with ovarian cancer and calls the one donor survey reassuring but insufficient.",
+    "source": {
+      "doc": "ASRM Practice Committee. Fertility drugs and cancer: a guideline. Fertil Steril 2024;122:406-20",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "There were no reports of ovarian or uterine cancer and only 1 case of breast cancer in the cohort, with a mean follow-up time after the donation of 11.2 years. This study is reassuring regarding the risk of ovarian cancer in oocyte donors; however, further large studies are needed to ensure this risk is minimal."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The explanation addresses a seventh oocyte donation. The current evidence has not demonstrated an excess among donors, so the broader infertility-treatment counseling would add context only."
+    }
+  },
+  {
+    "n": 91,
+    "finding": "D12-F020",
+    "asset": "TT-D12-05",
+    "verdict": "PARTLY",
+    "old": "but the preponderance of epidemiologic data does not demonstrate an association between ovarian stimulation agents and invasive ovarian or breast cancers. Borderline ovarian tumors may show a weak association in some studies, but the data are inconsistent and confounded by nulliparity.",
+    "new": "and the 2020 donor opinion found that the preponderance of data did not demonstrate an association with invasive ovarian or breast cancers. The 2024 ASRM guideline on fertility drugs and cancer, however, advises informing women that fertility treatment may carry a small increased risk of ovarian cancer and of borderline ovarian tumors, possibly attributable to underlying infertility or nulliparity; a survey of 429 former donors (mean follow-up 11.2 years) reported no ovarian cancer, but larger studies are needed.",
+    "why": "The step gave the 2020 donor opinion as the present state of evidence. The 2020 wording is kept as history and the 2024 recommendation and the donor survey it cites are added.",
+    "source": {
+      "doc": "ASRM Practice Committee. Fertility drugs and cancer: a guideline. Fertil Steril 2024;122:406-20",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "There were no reports of ovarian or uterine cancer and only 1 case of breast cancer in the cohort, with a mean follow-up time after the donation of 11.2 years. This study is reassuring regarding the risk of ovarian cancer in oocyte donors; however, further large studies are needed to ensure this risk is minimal."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 92,
+    "finding": "D12-F020",
+    "asset": "TT-D12-05",
+    "verdict": "PARTLY",
+    "old": "no demonstrated cancer association",
+    "new": "donor cancer data limited but reassuring",
+    "why": "Summary line brought into agreement with the corrected step 7.",
+    "source": {
+      "doc": "ASRM Practice Committee. Fertility drugs and cancer: a guideline. Fertil Steril 2024;122:406-20",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "There were no reports of ovarian or uterine cancer and only 1 case of breast cancer in the cohort, with a mean follow-up time after the donation of 11.2 years. This study is reassuring regarding the risk of ovarian cancer in oocyte donors; however, further large studies are needed to ensure this risk is minimal."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> REJECT",
+      "decision": "rejected",
+      "note": "Both reviewers: the original should stand. The summary starts with “Oocyte donors”. No demonstrated donor association is consistent with the survey and with the revised step 7. Adding the limits on follow-up would be useful context but would correct no error."
+    }
+  },
+  {
+    "n": 93,
+    "finding": "D12-F021",
+    "asset": "TT-D12-01",
+    "apply": false,
+    "verdict": "ALREADY-FIXED",
+    "why": "packets/P1_trigger.final.json (records 36, 38, 43, 44) made \"GnRH agonist trigger alone with freeze-all\" the branch marked best in step 4 and rewrote the feedback of both branches; data/ now shows steps[3].branches[2].optimal = true. That agrees with ESHRE 2025, quoted here. One related statement in D12-015 is corrected in the next two records.",
+    "source": {
+      "doc": "ESHRE guideline: ovarian stimulation for IVF/ICSI, update 2025",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "A GnRH agonist trigger is recommended for final oocyte maturation in women at risk of OHSS combined with a freeze-all strategy to minimise the risk of severe OHSS."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 94,
+    "finding": "D12-F021",
+    "asset": "D12-015",
+    "verdict": "PARTLY",
+    "old": "agonist trigger for high-risk, dual trigger if fresh transfer needed, start cabergoline on trigger day",
+    "new": "agonist trigger for high-risk, start cabergoline on trigger day",
+    "why": "For high responders ESHRE 2025 advises against adding hCG to the agonist as a dual trigger, and ASRM reports more OHSS with it. What ASRM recommends for a fresh transfer after an agonist trigger is adequate luteal support; the trial regimen was hCG 1,500 IU 35 hours after the trigger.",
+    "source": {
+      "doc": "ESHRE guideline: ovarian stimulation for IVF/ICSI, update 2025",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "The addition of hCG to GnRH agonist as a dual trigger for final oocyte maturation is probably not recommended for high responders. [2025]"
+    },
+    "authorNew": "agonist trigger for high-risk, with low-dose hCG rescue and intensive luteal support if fresh transfer is pursued, start cabergoline on trigger day",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. Both reviewers selected the deletion. The fresh-transfer option is covered in the next tier and ASRM places the studied 1,500 IU dose 35 hours later. ESHRE discourages concurrent hCG for high responders."
+    }
+  },
+  {
+    "n": 95,
+    "finding": "D12-F021",
+    "asset": "D12-015",
+    "verdict": "PARTLY",
+    "old": "At trigger: agonist OR dual trigger",
+    "new": "At trigger: agonist trigger",
+    "why": "Key number and its echo in the explanation brought into line with the corrected answer.",
+    "source": {
+      "doc": "ESHRE guideline: ovarian stimulation for IVF/ICSI, update 2025",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "The addition of hCG to GnRH agonist as a dual trigger for final oocyte maturation is probably not recommended for high responders. [2025]"
+    },
+    "all": true,
+    "authorNew": "At trigger: agonist trigger (low-dose hCG rescue if fresh transfer)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. I accept agy’s shorter wording for both occurrences. The tier already supplies the risk context. Moving delayed luteal rescue into the trigger instruction would misstate timing."
+    }
+  },
+  {
+    "n": 96,
+    "finding": "D12-F022",
+    "asset": "TT-D12-03",
+    "verdict": "CONFIRMED",
+    "old": "The elevated hCG and presence of a yolk sac in the adnexal mass confirm the ectopic is a living pregnancy, not a corpus luteum.",
+    "new": "The yolk sac within the adnexal mass identifies an ectopic gestational sac rather than a corpus luteum; it would be termed a live ectopic pregnancy only if embryonic cardiac activity were seen.",
+    "why": "A yolk sac shows that the mass is a gestation, not that it is alive: ESHRE reserves \"live ectopic pregnancy\" for an embryo with cardiac activity. The hCG level proves nothing here because the intrauterine pregnancy also produces it, so that clause is dropped.",
+    "source": {
+      "doc": "ESHRE working group on Ectopic Pregnancy. Terminology for describing normally sited and ectopic pregnancies on ultrasound. Hum Reprod Open 2020;hoaa055",
+      "file": "src/eshre_flow/ESHRE-2020-Ectopic_Pregnancy_Terminology.txt",
+      "quote": "• Consensus: An ectopic pregnancy which contains an embryo/foetus [...] with evidence of heart pulsations should be described as a live ec- [...] topic pregnancy. ([...] marks column-layout dots in the text file)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 97,
+    "finding": "review:M1",
+    "asset": "D12-022",
+    "verdict": "ADDED",
+    "old": "Identify PCOS, AMH 8.5, AFC 28, Black race, and age over 40 as independent modifiers of OHSS risk and severity.",
+    "new": "Identify PCOS, AMH 8.5, AFC 28 and Black race as OHSS risk markers, with age >40 linked to complications in hospitalized severe cases.",
+    "why": "Calling all five independent repeats the error removed by records 6–7. The age association concerns complications among hospitalized severe cases.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt and src/asrm_flow/PractG-2023-Prevention_of_moderate_and_severe_ovarian_hyperstimulation.txt",
+      "quote": "Compared with white women, the risk of developing OHSS was increased for Black women (any OHSS, 1.88; severe OHSS, 2.93) and decreased for Hispanic women (any OHSS, 0.79) (2). Although younger age has been associated with an increased risk of OHSS (13–20), among individuals hospitalized with severe OHSS, age >40 years has been associated with an increased risk for life-threatening complications (21). […] AFC >24\nAMH level >3.4 ng/mL\n[…]\nIt is recommended to counsel patients with elevated AMH levels, PCOS, and anticipated high oocyte yields that they are at increased risk for OHSS."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 98,
+    "finding": "review:M20",
+    "asset": "TT-D12-02",
+    "verdict": "ADDED",
+    "old": "End-organ failure markers",
+    "new": "Worsening of severe laboratory findings",
+    "why": "This cell purports to give the critical laboratory criterion. Requiring markers of organ failure would miss the worsening laboratory findings specified in both ASRM tables.",
+    "source": {
+      "doc": "",
+      "file": "https://img.medsci.cn/webeditor/uploadfile/201610/20161011110822985.pdf#page=2 and src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "Critical    Anuria/acute renal failure    Worsening of findings\n[…]\nWorsening of findings"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 99,
+    "finding": "review:M23",
+    "asset": "D12-031",
+    "verdict": "ADDED",
+    "old": "Prevention: check LH on the day of trigger; if low, consider adding a rescue hCG dose (dual trigger) or converting to hCG trigger with appropriate OHSS prevention.",
+    "new": "Assess pituitary suppression before choosing a trigger. If substantial, use an agonist trigger with caution or consider an alternative after assessing OHSS risk.",
+    "why": "The advice applies routine LH testing and possible dual triggering to a high responder. ESHRE advises against trigger-day testing in freeze-all cycles and discourages dual triggering here, while ASRM supports caution with pituitary suppression.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt and src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "patients who exhibit signs of significant suppression of the hypothalamic-pituitary axis may not be good candidates for GnRH agonists for final maturation; this strategy should be avoided or used with caution in this patient population.\n[…]\nIt is not recommended to measure serum oestradiol, progesterone or luteinizing hormone levels on the day of a GnRH agonist trigger in freeze-all cycles. […] The addition of hCG to GnRH agonist as a dual trigger for final oocyte maturation is probably not recommended for high responders."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 100,
+    "finding": "review:M24",
+    "asset": "D12-031",
+    "verdict": "ADDED",
+    "old": "This is a preventable complication through LH monitoring on trigger day.",
+    "new": "A low trigger-day LH may signal increased risk.",
+    "why": "A risk marker with overlapping values cannot itself prevent an inadequate surge. The absolute claim in pearls[3] remains for the separate review of M27.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt and src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "Serum levels of oestradiol, progesterone and luteinizing hormone levels largely overlap in cycles with and without an adequate response to a GnRH agonist trigger, hence they do not have a discriminatory value.\n[…]\nThe investigators reported a 5.2% rate of suboptimal response overall and found it was correlated with lower FSH and LH levels at baseline as well as lower LH levels on the day of the GnRH agonist trigger. Specifically, they reported a 25% chance of suboptimal response when the LH level was undetectable on the day of the trigger."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 101,
+    "finding": "review:M25",
+    "asset": "D12-031",
+    "verdict": "ADDED",
+    "old": "Always check LH on the day of planned agonist trigger in patients with risk factors",
+    "new": "ESHRE advises against measuring trigger-day LH in agonist-triggered freeze-all cycles",
+    "why": "“Always” includes freeze-all cycles, precisely the setting in which ESHRE recommends against trigger-day LH testing. This does not change the next-morning response threshold.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "It is not recommended to measure serum oestradiol, progesterone or luteinizing hormone levels on the day of a GnRH agonist trigger in freeze-all cycles."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 102,
+    "finding": "review:M26",
+    "asset": "D12-031",
+    "verdict": "ADDED",
+    "old": "If LH is undetectable, add rescue hCG (dual trigger) or convert to hCG trigger",
+    "new": "Undetectable trigger-day LH warrants reassessing pituitary suppression and OHSS risk",
+    "why": "An undetectable pre-trigger LH predicts a suboptimal response in only one quarter of cycles. Automatic hCG exposure in this high responder conflicts with the safety advice in records 94–95.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt and src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "The investigators reported a 5.2% rate of suboptimal response overall and found it was correlated with lower FSH and LH levels at baseline as well as lower LH levels on the day of the GnRH agonist trigger. Specifically, they reported a 25% chance of suboptimal response when the LH level was undetectable on the day of the trigger. […] patients who exhibit signs of significant suppression of the hypothalamic-pituitary axis may not be good candidates for GnRH agonists for final maturation; this strategy should be avoided or used with caution in this patient population. […] The addition of supplemental hCG at the trigger may, however, increase the risk of OHSS, as reported in a retrospective study of 174 cycles with GnRH-agonist-only trigger (leuprolide acetate 4 mg) (n = 108) vs. dual trigger (leuprolide acetate 4 mg and hCG 1,000 IU) (n = 66) (moderate-to-severe OHSS of 0 vs. 8%)\n[…]\nThe addition of hCG to GnRH agonist as a dual trigger for final oocyte maturation is probably not recommended for high responders."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 103,
+    "finding": "review:M28",
+    "asset": "D12-011",
+    "verdict": "ADDED",
+    "old": "Emptied follicle syndrome",
+    "new": "Empty follicle syndrome",
+    "why": "The defined entity is empty follicle syndrome. “Emptied” misnames the diagnosis and conflicts with the term used in D12-031.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt and https://pubmed.ncbi.nlm.nih.gov/35306603/",
+      "quote": "Risk factors, management, and future fertility of empty follicle syndrome\n[…]\nincreased risk for empty follicle syndrome"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 104,
+    "finding": "review:M29",
+    "asset": "D12-025",
+    "verdict": "ADDED",
+    "old": "Agonist trigger prevents early-onset but NOT late-onset OHSS (if pregnancy occurs)",
+    "new": "Agonist trigger reduces early OHSS risk. Pregnancy can still cause late OHSS.",
+    "why": "This pearl repeats the categorical early prevention claim corrected in records 44 and 47. It must distinguish reduced early risk from pregnancy-driven late disease.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt and src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "Triggering final oocyte maturation with GnRH agonist significantly reduces the risk of early-onset OHSS in patients at risk of OHSS.\n[…]\nLate-onset OHSS typically begins at least 9 days after the hCG trigger in response to the rising hCG of pregnancy, is more severe, and significantly lengthens the course of OHSS."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 105,
+    "finding": "review:M30",
+    "asset": "D12-025",
+    "verdict": "ADDED",
+    "old": "Agonist trigger OHSS: 0% vs. 31% (early-onset)",
+    "new": "Agonist vs. hCG trigger: 0% vs. 31% any OHSS in the high-risk RCT",
+    "why": "The trial counted any form of OHSS. Assigning all ten events to the early-onset subgroup mislabels the comparison.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "none of the patients in the GnRH agonist trigger group developed any form of OHSS compared with 31% (10/32) of the patients who received hCG (64)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 106,
+    "finding": "review:M33",
+    "asset": "D12-025",
+    "verdict": "ADDED",
+    "old": "22 follicles, E2 >4,800, PCOS",
+    "new": "22 follicles, E2 4,800, PCOS",
+    "why": "The stem gives exactly 4,800 pg/mL. The strict inequality in the answer changes the case value, which is already above the ASRM threshold.",
+    "source": {
+      "doc": "",
+      "file": "data/_cards_new_A.json (D12-025, front.stem) and src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "22 follicles >=12 mm and E2 of 4,800 pg/mL on day of trigger decision.\n[…]\nElevated estradiol at trigger (>3,500 pg/mL)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 107,
+    "finding": "review:M40",
+    "asset": "TT-D12-01",
+    "verdict": "ADDED",
+    "old": "No cumulative LBR difference (OR 0.95)",
+    "new": "No difference in cumulative ongoing pregnancy (OR 0.95)",
+    "why": "The OR of 0.95 belongs to cumulative ongoing pregnancy as stated in step 7. The same meta-analysis found a cumulative live birth OR of 1.08.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt and src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "cumulative ongoing pregnancy rate (OR 0.95, 95% CI 0.75–1.19\n[…]\nthey found no difference in cumulative live birth rate and pooled for all embryo stages at transfer (OR 1.08, 95% CI 0.95-1.22; 8 RCTs, 4712 women)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 108,
+    "finding": "review:M43",
+    "asset": "TS-D12-14",
+    "verdict": "ADDED",
+    "old": "For other cancers (thyroid, melanoma, colon), scattered reports of modest associations have appeared in individual studies but have not been confirmed in subsequent analyses.",
+    "new": "ASRM advises counseling about possible increased thyroid cancer risk, particularly with heavy clomiphene exposure. Data are insufficient for melanoma, and fertility drugs have no demonstrated association with colon cancer.",
+    "why": "The denial of subsequent confirmation is false for thyroid cancer. ASRM reports a positive meta-analysis and gives separate recommendations for thyroid cancer, melanoma and colon cancer.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "Women should be informed that there may be an increased risk of thyroid cancer associated with fertility treatment, speciﬁcally clomiphene use among those most heavily exposed […] Women should be informed that there are insufﬁcient data to determine whether fertility drugs are associated with an increased risk of malignant melanoma […] Women should be informed that fertility drugs are not associated with an increased risk of colon cancer […] signiﬁcant positive association between thyroid cancer risk and the use of fertility drugs among women with infertility"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 109,
+    "finding": "review:M44",
+    "asset": "TS-D12-14",
+    "verdict": "ADDED",
+    "old": "For invasive epithelial ovarian cancer, the Dutch cohort study (>25,000 women with >20-year follow-up) found no increased risk after IVF compared to subfertile women who did not undergo IVF (HR 0.96, 95% CI 0.71-1.30).",
+    "new": "After a median 24 years of follow-up in the Dutch cohort, ovarian cancer risk did not differ significantly between ART-treated and subfertile non-ART women (adjusted HR 1.02, 95% CI 0.70-1.50).",
+    "why": "The long-term Dutch cohort reports 1.02 for the comparison with subfertile women without ART. The general-population SIR and the earlier Dutch cohort estimate answer different questions.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/33769500/ and src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "age- and parity-adjusted hazard ratio [HR] = 1.02, 95% CI = 0.70 to 1.50 […] After a median follow-up of 24 years\n[…]\nthe rate of invasive ovarian cancer did not increase (HR, 1.51; 95% CI, 0.65–\n3.54) compared with that in the subfertility group (32)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 110,
+    "finding": "review:M45",
+    "asset": "TS-D12-14",
+    "verdict": "ADDED",
+    "old": "Dutch IVF cohort (>25,000 women, >20-year follow-up): no increased ovarian cancer risk (HR 0.96, CI 0.71-1.30)",
+    "new": "Dutch cohort, ART vs. subfertile non-ART women: ovarian cancer HR 1.02 (95% CI 0.70-1.50)",
+    "why": "The same incorrect HR and interval recur in the recall item. This preserves the subfertile comparison used in M44.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/33769500/",
+      "quote": "age- and parity-adjusted hazard ratio [HR] = 1.02, 95% CI = 0.70 to 1.50"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 111,
+    "finding": "review:M59",
+    "asset": "D01-040",
+    "verdict": "ADDED",
+    "old": "Letrozole has a notably lower multiple rate than clomiphene with comparable or superior live birth outcomes.",
+    "new": "Letrozole-IUI and clomiphene-IUI have similar pregnancy and multiple-gestation rates in unexplained infertility.",
+    "why": "The explanation generalizes one cohort’s result into a comparative advantage, contrary to ASRM’s direct comparison. D01 record 31 addresses a different field, and the same overstatement remains in edgeCases.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2020-Evidence-based_treatments_for_couples_with_unexplained_infertility.txt",
+      "quote": "There is strong evidence that there is no signiﬁcant difference in pregnancy rates or multiple-gestation pregnancy rate following letrozole with IUI as compared to clomiphene citrate with IUI. […] Multiple-pregnancy rates were signiﬁcantly higher in the clomiphene (4.6%, RR 6.2, 95% 2.1‒18.3) and gonadotropin (3.9%, RR 5.3, 95% CI 1.7‒16.1) groups compared with natural cycles (0.7%), but not in the letrozole group (1.3%, RR 1.7, 95% CI 0.4‒7.7) (19)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 112,
+    "finding": "review:M61",
+    "asset": "TS-D01-09",
+    "verdict": "ADDED",
+    "old": "Letrozole preferred over CC for PCOS: higher LBR, lower multiple-gestation rate",
+    "new": "Letrozole preferred over CC for PCOS: higher LBR without a significant increase in multiples",
+    "why": "The recall line makes lower multiple risk a reason to prefer letrozole in PCOS, the same error corrected by record 71. The interval crosses 1, and D01 does not edit this line.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2022-Multiple_gestation_associated_with_infertility_therapy_a.txt and src/seminal_xml/SEM-025_25006718.xml",
+      "quote": "letrozole compared to clomiphene citrate (CC) increased live birth rates (OR 1.68;95% CI 1.42–\n1.99) without increasing the multiple pregnancy rate (1.7% with CC vs 1.3% with letrozole; OR 0.69%;95% CI 0.41–\n1.16)\n[…]\nAlthough the twin pregnancy rate was lower with letrozole than with clomiphene, our study was underpowered to detect a significant between-group difference"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 113,
+    "finding": "review:M62",
+    "asset": "TS-D12-04",
+    "verdict": "ADDED",
+    "old": "cycle cancellation when >2 follicles >=16 mm or >=3 follicles >=14 mm in women under 40 (from a retrospective cohort of 50,473 cycles)",
+    "new": "consider cycle cancellation in women under 40 if >2 follicles are >=16 mm or >3 follicles are >=14 mm",
+    "why": "The 50,473-cycle cohort identified risk at three follicles ≥14 mm. ASRM advises considering cancellation above three, a distinction also needed in the evidence section and knowCold[5].",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2022-Multiple_gestation_associated_with_infertility_therapy_a.txt and https://www.asrm.org/practice-guidance/practice-committee-documents/multiple-gestation-associated-with-infertility-therapy-a-committee-opinion-2022/",
+      "quote": "It is recommended that cycle cancellation should be considered if >2 follicles R16 mm develop or >3 follicles R14 mm develop in non-ART treatments in women <40 years of age. […] a retrospective cohort study with 50,473 OI/OS and IUI cycles concluded there was a marked increased risk of multiple gestation if proceeding with IUI in women younger than age 40 years with >2 follicles R14 mm (100).\n[…]\n>2 follicles ≥16 mm develop or >3 follicles ≥14 mm develop"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 114,
+    "finding": "review:M63",
+    "asset": "TT-D12-04",
+    "verdict": "ADDED",
+    "old": "Cycle cancellation is recommended when more than 2 follicles reach 16 mm or 3 or more follicles reach 14 mm in women under 40 years undergoing OI or OS. This recommendation derives from a large retrospective cohort of 50,473 cycles that established clear follicle-number thresholds.",
+    "new": "Consider cycle cancellation in women under 40 undergoing OI or OS if more than 2 follicles reach 16 mm or more than 3 reach 14 mm.",
+    "why": "ASRM advises considering cancellation above three follicles at 14 mm. Remove the next sentence attributing the rule to a cohort measuring risk above two, and flag the repeated cutoff in step 8.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2022-Multiple_gestation_associated_with_infertility_therapy_a.txt and https://www.asrm.org/practice-guidance/practice-committee-documents/multiple-gestation-associated-with-infertility-therapy-a-committee-opinion-2022/",
+      "quote": "It is recommended that cycle cancellation should be considered if >2 follicles R16 mm develop or >3 follicles R14 mm develop in non-ART treatments in women <40 years of age. […] a retrospective cohort study with 50,473 OI/OS and IUI cycles concluded there was a marked increased risk of multiple gestation if proceeding with IUI in women younger than age 40 years with >2 follicles R14 mm (100).\n[…]\n>2 follicles ≥16 mm develop or >3 follicles ≥14 mm develop"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 115,
+    "finding": "review:M64",
+    "asset": "TS-D12-03",
+    "verdict": "ADDED",
+    "old": "This would kill the intrauterine pregnancy. Use salpingectomy or local injection.",
+    "new": "Methotrexate risks pregnancy loss or embryopathy. To preserve the IUP, use salpingectomy or, in selected stable patients, local KCl.",
+    "why": "Methotrexate can leave a continuing pregnancy with embryopathy. Naming KCl also keeps the local option consistent with record 59.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/21907957/ and https://obgyn.onlinelibrary.wiley.com/doi/full/10.1111/1471-0528.14189",
+      "quote": "Two pregnancies resulted in severely malformed newborns with methotrexate embryopathy; 3 women miscarried shortly after exposure\n[…]\nLocal injection of potassium chloride or hyperosmolar glucose with aspiration of the sac contents is an option for clinically stable women. […] Surgical removal of the ectopic pregnancy is the method of choice for haemodynamically unstable women"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 116,
+    "finding": "review:M65",
+    "asset": "TS-D12-09",
+    "verdict": "ADDED",
+    "old": "Methotrexate, the standard medical treatment for ectopic pregnancy, is absolutely contraindicated because it is teratogenic and embryotoxic, and would terminate the desired IUP. Systemic methotrexate is therefore never an option in heterotopic pregnancy.",
+    "new": "Avoid systemic and local methotrexate when the viable IUP is desired because of the risks of loss and embryopathy.",
+    "why": "Exposure can lead to loss or survival with embryopathy, and the guideline distinguishes a desired viable IUP from other situations. The same guarantee of loss remains in knowCold[2] and boardTraps[0].truth.",
+    "source": {
+      "doc": "",
+      "file": "https://obgyn.onlinelibrary.wiley.com/doi/full/10.1111/1471-0528.14189 and https://pubmed.ncbi.nlm.nih.gov/21907957/",
+      "quote": "Methotrexate should only be considered if the intrauterine pregnancy is nonviable or if the woman does not wish to continue with the pregnancy. […] even local injection will affect the intrauterine pregnancy.\n[…]\nTwo pregnancies resulted in severely malformed newborns with methotrexate embryopathy; 3 women miscarried shortly after exposure"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 117,
+    "finding": "review:M66",
+    "asset": "TT-D12-03",
+    "verdict": "ADDED",
+    "old": "Systemic methotrexate would terminate the viable intrauterine pregnancy.",
+    "new": "Systemic methotrexate risks loss of the intrauterine pregnancy or severe embryopathy.",
+    "why": "The contraindication in the preceding sentence stands. This corrects the guaranteed outcome, since surviving infants with severe embryopathy have been documented.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/21907957/",
+      "quote": "Two pregnancies resulted in severely malformed newborns with methotrexate embryopathy; 3 women miscarried shortly after exposure"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  }
+]
