@@ -1,12 +1,12 @@
 # Stim Room for the Boards
 
-**Version:** v0.99.3 (beta) | **Author:** Aleks S & the Agentic Swarm | **Inspired by a request from Liz R.**
+**Version:** v0.99.4 (beta) | **Author:** Aleks S & the Agentic Swarm | **Inspired by a request from Liz R.**
 
 > "remember to bring your towel when hitchhiking through the universe of REI boards"
 
 A comprehensive, interactive study application for **Reproductive Endocrinology and Infertility (REI) fellowship board preparation** (ABOG subspecialty oral/certifying exam). Independently authored study notes and teaching syntheses informed by published ASRM guidelines and landmark literature.
 
-**Single-file HTML application** — open `StimREIboards_v0_99_3.html` in any browser. No server, no dependencies, no installation.
+**Single-file HTML application** — open `StimREIboards_v0_99_4.html` in any browser. No server, no dependencies, no installation.
 
 ## What's Inside
 
@@ -107,7 +107,7 @@ Study notes are informed by published ASRM practice committee documents, ethics 
 
 **Not done:** the clinical content has been reviewed against source text in targeted passes, not line by line. Open items:
 
-- Nine source documents have a newer ASRM edition, flagged in the app. The cards and topics written from the older editions, including recurrent pregnancy loss (2026 opinion), have not been re-derived.
+- Nine source documents have a newer ASRM edition, flagged in the app. Recurrent pregnancy loss was brought into line with the 2026 opinion in v0.99.4 wherever a flagged finding touched the difference; the other superseded documents have been corrected only where a finding raised the point.
 - 104 cards have no board trap after generic filler text was removed.
 - In several domains the keyed quiz option is still the longest of the four more often than chance.
 - Key findings of seminal papers, other than the 26 that were rewritten, have not been checked figure by figure against the papers.

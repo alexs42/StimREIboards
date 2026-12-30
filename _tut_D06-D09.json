@@ -449,7 +449,7 @@
         "id": "s1",
         "type": "teach",
         "heading": "Defining RPL and Setting the Framework",
-        "content": "Recurrent pregnancy loss is defined as two or more failed clinical pregnancies, where clinical pregnancy requires documentation by ultrasonography or histopathology, not just a positive hCG. This distinction matters because biochemical losses are not included. The ASRM guideline allows evaluation to proceed after two first-trimester losses, while epidemiological studies should use three or more losses. The numbers that anchor RPL epidemiology are: 15-25% of all recognized pregnancies end in clinically recognized loss; fewer than 5% of women experience two consecutive miscarriages; and only 1% experience three or more. The most sobering statistic is that up to 50% of RPL cases have no identified etiology despite a complete workup. However, the prognosis is not as bleak as it sounds: even without an identified cause, the chance for future successful pregnancy exceeds 50-60% depending on maternal age and parity. A critical methodological point: self-reported pregnancy losses are only 71% accurate, so verification with medical records is important when constructing the history. The workup is targeted and evidence-based, and knowing the specific tests to order and the ones to avoid is essential."
+        "content": "ASRM (2026) defines RPL as two or more spontaneous pregnancy losses, excluding confirmed molar or ectopic pregnancies. Urine or blood hCG suffices, so biochemical losses now count. The 2012 opinion required ultrasound or histopathologic evidence. Losses need not be consecutive. Offer chromosome analysis of miscarriage tissue at the second miscarriage when feasible. The numbers that anchor RPL epidemiology are: 15-25% of all recognized pregnancies end in clinically recognized loss; fewer than 5% of women experience two consecutive miscarriages; and only 1% experience three or more. The most sobering statistic is that up to 50% of RPL cases have no identified etiology despite a complete workup. However, the prognosis is not as bleak as it sounds: even without an identified cause, the chance for future successful pregnancy exceeds 50-60% depending on maternal age and parity. A critical methodological point: self-reported pregnancy losses are only 71% accurate, so verification with medical records is important when constructing the history. The workup is targeted and evidence-based, and knowing the specific tests to order and the ones to avoid is essential."
       },
       {
         "id": "s2",
@@ -464,12 +464,12 @@
           "rows": [
             [
               "Genetic",
-              "Peripheral karyotype BOTH parents",
+              "Array-based chromosome analysis of miscarriage tissue (all patients); karyotype BOTH parents if it shows an unbalanced rearrangement or losses were untested",
               "Routine sperm FISH for ploidy"
             ],
             [
               "Immunologic",
-              "Lupus anticoagulant, anticardiolipin IgG/IgM, anti-beta2-glycoprotein I",
+              "Lupus anticoagulant, anticardiolipin IgG/IgM, anti-beta2-glycoprotein I (when clinical criteria for APS are met)",
               "ANA, CD16 NK cells, non-standardized aPL panels, IVIG"
             ],
             [
@@ -479,12 +479,12 @@
             ],
             [
               "Endocrine",
-              "TSH (upper limit 4.12; old <2.5 target superseded by 2024 PCD-014), prolactin",
+              "TSH with risk factors or symptoms, euploid miscarriage or no miscarriage testing. Fasting prolactin for symptoms such as galactorrhea or anovulation.",
               "Antithyroid antibodies (without TSH elevation), routine T4"
             ],
             [
               "Male factor",
-              "Karyotype + sperm DNA fragmentation",
+              "Sperm DNA fragmentation (may be considered); karyotype together with the female partner when indicated",
               "Standard semen parameters (not predictive of RPL)"
             ],
             [
@@ -494,7 +494,7 @@
             ],
             [
               "Thrombophilia",
-              "Only if personal VTE history or first-degree relative with thrombophilia",
+              "No inherited thrombophilia screen for RPL. Assess any independent VTE indication separately.",
               "Routine inherited thrombophilia screening"
             ]
           ]
@@ -510,12 +510,12 @@
         "id": "s4",
         "type": "teach",
         "heading": "The TSH Cutoff and Endocrine Assessment",
-        "content": "The RPL endocrine evaluation centers on TSH and prolactin. CRITICAL 2024 UPDATE: The 2024 ASRM subclinical hypothyroidism guideline (PCD-014) significantly changed thyroid management. The older <2.5 mIU/L RPL target is NO LONGER recommended. Key findings: (1) TSH between 2.5 and 4.0 mIU/L is NOT associated with increased miscarriage risk; (2) levothyroxine treatment for subclinical hypothyroidism has NOT been shown to reduce pregnancy loss or improve live birth outcomes; (3) the current upper limit is 4.12 mIU/L when lab-specific cutoffs are unavailable. The prior evidence for the <2.5 target was driven largely by the Abdel Rahman 2011 study, which was excluded for data integrity concerns. Only overt hypothyroidism (TSH above upper limit with low free T4) warrants treatment. Hyperprolactinemia warrants treatment with bromocriptine, which achieves an 85.7% live birth rate (N=64) compared to 52.4% untreated. Diabetes status also matters: well-controlled diabetes mellitus is NOT a risk factor for RPL, but uncontrolled diabetes IS associated with increased loss. Empiric progesterone supplementation may benefit women with three or more consecutive prior losses, though the evidence is insufficient for sporadic miscarriage. Routine endometrial biopsy is not recommended because it cannot reliably distinguish fertile from infertile women."
+        "content": "The RPL endocrine evaluation centers on TSH; under the 2026 ASRM RPL opinion prolactin is tested only with symptoms such as galactorrhea or anovulation. Treat overt hypothyroidism (elevated TSH with low free T4). The 2024 ASRM guideline on subclinical hypothyroidism excludes RPL management. In RPL after a euploid or untested miscarriage, ASRM (2026) recommends levothyroxine if TSH exceeds 4 mIU/L or the laboratory upper limit. Treat ovulatory dysfunction due to hyperprolactinemia with a dopamine agonist. The 2012 ASRM opinion cited one small randomized study reporting live birth in 85.7% of pregnancies with bromocriptine versus 52.4% without treatment. ASRM 2026 finds no high-quality evidence of miscarriage prevention and no demonstrated RPL benefit in the absence of an ovulatory disorder. Diabetes status also matters: well-controlled diabetes mellitus is NOT a risk factor for RPL, but uncontrolled diabetes IS associated with increased loss. Vaginal progesterone may be considered in early pregnancy with vaginal bleeding and/or recurrent unexplained miscarriage through shared decision-making (ASRM 2026). Routine endometrial biopsy is not recommended because it cannot reliably distinguish fertile from infertile women."
       },
       {
         "id": "s5",
         "type": "scenario",
-        "prompt": "A 33-year-old woman with three first-trimester losses has a TSH of 3.8 mIU/L and a prolactin of 52 ng/mL (elevated). Her karyotype and her partner's karyotype are normal. aPL antibodies are negative. Sonohysterography is normal. What treatments do you initiate?",
+        "prompt": "A 33-year-old woman with three first-trimester losses has oligomenorrhea, a TSH of 3.8 mIU/L and a prolactin of 52 ng/mL (elevated, confirmed on repeat testing). Her karyotype and her partner's karyotype are normal. aPL antibodies are negative. Sonohysterography is normal. What treatments do you initiate?",
         "branches": [
           {
             "label": "A: Levothyroxine to target TSH <2.5 AND bromocriptine for hyperprolactinemia",
@@ -525,12 +525,12 @@
           {
             "label": "B: Bromocriptine for hyperprolactinemia only; TSH 3.8 does NOT require levothyroxine per 2024 ASRM guideline",
             "optimal": true,
-            "feedback": "Correct. Per the 2024 ASRM SCH guideline (PCD-014), TSH 3.8 mIU/L is within the normal range (upper limit 4.12 mIU/L). SCH at 2.5-4.0 is NOT associated with increased miscarriage, and levothyroxine for SCH has NOT been shown to reduce pregnancy loss. The prolactin of 52 does require treatment: bromocriptine achieves 85.7% LBR versus 52.4% untreated. Also consider empiric progesterone given three or more consecutive losses."
+            "feedback": "Correct. Her TSH of 3.8 mIU/L is below 4 mIU/L (and below the 4.12 mIU/L default nonpregnant upper limit). ASRM 2026 recommends levothyroxine after euploid or untested miscarriage if TSH exceeds 4 mIU/L or the laboratory upper limit. The confirmed hyperprolactinemia with ovulatory dysfunction does warrant a dopamine agonist; without an ovulatory disorder, the 2026 ASRM opinion finds no evidence that treating it helps."
           },
           {
             "label": "C: No treatment; her TSH is within normal limits and prolactin may be a stress response",
             "optimal": false,
-            "feedback": "Half right, half wrong. Her TSH of 3.8 IS within normal limits per the 2024 guideline (upper limit 4.12), so no levothyroxine is needed. However, a prolactin of 52 is significantly elevated and unlikely to represent a stress artifact. Bromocriptine treatment is indicated with excellent RPL outcome data (85.7% LBR)."
+            "feedback": "Half right, half wrong. Her TSH of 3.8 IS within normal limits per the 2024 guideline (upper limit 4.12), so no levothyroxine is needed. However, the prolactin elevation persists on repeat testing and is accompanied by oligomenorrhea. A dopamine agonist is indicated for hyperprolactinemia causing ovulatory dysfunction."
           }
         ]
       },
@@ -538,7 +538,7 @@
         "id": "s6",
         "type": "teach",
         "heading": "Anatomic Assessment and the Septate Uterus",
-        "content": "Uterine anomalies are found in 12.6% of RPL patients compared to 4.3% in the general fertile population, a nearly threefold increase. The septate uterus commands attention because it is simultaneously the most common anomaly in RPL AND the most treatable. Its pregnancy loss rate is 44.3%, the highest among anomaly types (bicornuate 36.0%, arcuate 25.7%). Observational data report an 83.2% live birth rate (range 77.4-90.9%) after hysteroscopic septum correction in RPL patients (Homer et al. 2000). However, the 2024 ASRM guideline (PCD-010) notes that no RCT has demonstrated a live-birth benefit, and septum resection for RPL is framed as a shared decision rather than a categorical recommendation. Anatomic assessment should be performed via HSG, sonohysterography, or hysteroscopy. The board-relevant teaching point is the hierarchy: septate (44.3% loss, correctable) versus bicornuate (36.0%, not correctable hysteroscopically) versus arcuate (25.7%, usually no intervention). Distinguishing a septate from a bicornuate uterus is clinically essential because management differs completely. Three-dimensional ultrasound or MRI can differentiate fundal contour (smooth in septate, indented in bicornuate) when clinical imaging is ambiguous."
+        "content": "Uterine anomalies are found in 12.6% of RPL patients compared to 4.3% in the general fertile population, a nearly threefold increase. The septate uterus commands attention because it is simultaneously the most common anomaly in RPL AND the most treatable. Its pregnancy loss rate is 44.3%, the highest among anomaly types (bicornuate 36.0%, arcuate 25.7%). Observational data report an 83.2% live birth rate (range 77.4-90.9%) after hysteroscopic septum correction in mixed populations (Grimbizis et al. 2001). However, the 2024 ASRM guideline (PCD-010) notes that no RCT has demonstrated a live-birth benefit, and septum resection for RPL is framed as a shared decision rather than a categorical recommendation. Anatomic assessment should be performed via HSG, sonohysterography, or hysteroscopy. The board-relevant teaching point is the hierarchy: septate (44.3% loss, correctable) versus bicornuate (36.0%, not correctable hysteroscopically) versus arcuate (25.7%, usually no intervention). Distinguishing a septate from a bicornuate uterus is clinically essential because management differs completely. Three-dimensional ultrasound or MRI can differentiate fundal contour (smooth in septate, indented in bicornuate) when clinical imaging is ambiguous."
       },
       {
         "id": "s7",
@@ -556,7 +556,7 @@
         "id": "s9",
         "type": "summary",
         "heading": "Takeaways",
-        "content": "RPL is defined as 2+ failed clinical (not biochemical) pregnancies. The workup has five components: parental karyotypes, aPL antibodies (3 specific tests), anatomic assessment, TSH (upper limit 4.12 per 2024 PCD-014; old <2.5 target superseded) plus prolactin, and male karyotype plus DNA fragmentation. Up to 50% remain unexplained but carry >50-60% success on next attempt. Six categories of testing are explicitly NOT recommended. Septate uterus is the most common and most treatable anomaly (83.2% LBR post-repair in observational data; no RCT live-birth evidence; shared decision per 2024 ASRM). APS is the only proven treatable cause (aspirin + heparin = 74.3% LBR).",
+        "content": "ASRM 2026 includes biochemical losses among the two or more losses defining RPL. Offer miscarriage tissue chromosome analysis when feasible and uterine cavity evaluation. Order parental karyotypes, aPL testing and sperm DNA fragmentation testing selectively. Check prolactin for symptoms and TSH for risk factors, symptoms or euploid or untested miscarriage. After euploid or untested miscarriage, treat if TSH exceeds 4 mIU/L or the laboratory upper limit. Up to 50% remain unexplained but carry >50-60% success on next attempt. Six categories of testing are explicitly NOT recommended. Septate uterus is the most common and most treatable anomaly (83.2% LBR post-repair in observational data; no RCT live-birth evidence; shared decision per 2024 ASRM). APS is the only proven treatable cause (aspirin + heparin = 74.3% LBR).",
         "testCards": [
           "D07-001",
           "D07-002",
@@ -617,7 +617,7 @@
             ],
             [
               "Pregnancy morbidity Type 2",
-              "One or more unexplained fetal deaths >10 weeks (morphologically normal fetus)"
+              "One or more unexplained fetal deaths >=10 weeks (morphologically normal fetus)"
             ],
             [
               "Pregnancy morbidity Type 3",
@@ -670,7 +670,7 @@
         "id": "s7",
         "type": "summary",
         "heading": "Takeaways",
-        "content": "APS is the only proven treatable cause of RPL, present in 8-42% of RPL patients (mean 15%). Test with exactly three assays: lupus anticoagulant, anticardiolipin IgG/IgM, anti-beta2-glycoprotein I. Confirm positivity at 12+ weeks. First-line treatment is aspirin plus heparin BID (74.3% LBR vs. 42.9% aspirin alone). Prednisone and IVIG are explicitly NOT recommended. Inherited thrombophilias are NOT confirmed RPL causes; routine screening is not indicated.",
+        "content": "aPL are found in 8-42% of RPL patients (mean 15%). APS requires clinical criteria and persistent qualifying aPL. Test with exactly three assays: lupus anticoagulant, anticardiolipin IgG/IgM, anti-beta2-glycoprotein I. Confirm positivity at 12+ weeks. First-line treatment is aspirin plus heparin BID (74.3% LBR vs. 42.9% aspirin alone). Prednisone and IVIG are explicitly NOT recommended. Inherited thrombophilias are NOT confirmed RPL causes; routine screening is not indicated.",
         "testCards": [
           "D07-004",
           "D07-005",
@@ -726,7 +726,7 @@
           {
             "label": "B: Counsel favorable prognosis (>60% next success), offer empiric progesterone and supportive care, reserve PGT-A for older patients",
             "optimal": true,
-            "feedback": "Correct. At 31 with unexplained RPL, the prognosis is favorable (>60% next success). Expectant management achieves pregnancy faster than PGT-A (3.0 vs. 6.5 months). Empiric progesterone may benefit women with 3+ consecutive losses. Supportive care with regular follow-up is evidence-based. PGT-A becomes more relevant with advancing age where aneuploidy rates rise significantly."
+            "feedback": "Correct. At 31 with unexplained RPL, the prognosis is favorable (>60% next success). Expectant management achieves pregnancy faster than PGT-A (3.0 vs. 6.5 months). Vaginal progesterone may be offered in early pregnancy for recurrent unexplained miscarriage through shared decision-making (ASRM 2026), although PROMISE showed no significant benefit in this setting. Supportive care with regular follow-up is evidence-based. PGT-A becomes more relevant with advancing age where aneuploidy rates rise significantly."
           },
           {
             "label": "C: Order additional testing including NK cells and thrombophilia panel to find the cause",
@@ -784,7 +784,7 @@
         "id": "s5",
         "type": "teach",
         "heading": "Chromosomal Factors: Balanced Translocations and the IVF/PGD Question",
-        "content": "Parental balanced translocations are found in 2-5% of RPL couples, making karyotyping of both partners a standard part of the workup. When a balanced translocation is identified, the question of IVF with preimplantation genetic diagnosis (PGD/PGT-SR) inevitably arises. The ASRM data are surprisingly sobering: IVF/PGD achieves a 31-35% live birth rate per cycle, while natural conception for balanced translocation carriers yields a 55-74% cumulative live birth rate over multiple pregnancies. The guideline conclusion is that there are insufficient data demonstrating that IVF/PGD improves outcomes for translocation carriers. This does not mean IVF/PGD is never appropriate, but it means the default should not be automatic IVF referral. Counseling should include the natural cumulative success rate, the per-cycle IVF success rate, and the emotional and financial costs of IVF. For couples who have experienced many losses and the emotional toll is severe, IVF/PGD may reduce the number of losses experienced even if cumulative live birth is similar."
+        "content": "Parental balanced translocations are found in 2-5% of RPL couples, which is why both partners are karyotyped when miscarriage tissue shows an unbalanced rearrangement or was never tested (ASRM 2026). When a balanced translocation is identified, the question of IVF with preimplantation genetic diagnosis (PGD/PGT-SR) inevitably arises. The ASRM data are surprisingly sobering: IVF/PGD achieves a 31-35% live birth rate per cycle, while natural conception for balanced translocation carriers yields a 55-74% cumulative live birth rate over multiple pregnancies. The guideline conclusion is that there are insufficient data demonstrating that IVF/PGD improves outcomes for translocation carriers. This does not mean IVF/PGD is never appropriate, but it means the default should not be automatic IVF referral. Counseling should include the natural cumulative success rate, the per-cycle IVF success rate, and the emotional and financial costs of IVF. For couples who have experienced many losses and the emotional toll is severe, IVF/PGD may reduce the number of losses experienced even if cumulative live birth is similar."
       },
       {
         "id": "s6",
@@ -796,7 +796,7 @@
         "id": "s7",
         "type": "summary",
         "heading": "Takeaways",
-        "content": "Up to 50% of RPL is unexplained, but prognosis is >50-60% for next success. Supportive care (TLC) achieves 85% LBR in dedicated clinics. Empiric progesterone may help women with 3+ consecutive losses. PGT-A for RPL is not cost-effective and takes longer than expectant management (6.5 vs. 3.0 months); benefit increases with age (OR 1.31 at <35 to 3.8 at >42). Balanced translocation carriers: natural conception cumulative LBR (55-74%) outperforms per-cycle IVF/PGD (31-35%).",
+        "content": "Up to 50% of RPL is unexplained, but prognosis is >50-60% for next success. Supportive care (TLC) achieves 85% LBR in dedicated clinics. Vaginal progesterone may be offered by shared decision (ASRM 2026); the trial benefit was in women with 3+ losses and bleeding (PRISM). PGT-A for RPL is not cost-effective and takes longer than expectant management (6.5 vs. 3.0 months); benefit increases with age (OR 1.31 at <35 to 3.8 at >42). Balanced translocation carriers: natural conception cumulative LBR (55-74%) outperforms per-cycle IVF/PGD (31-35%).",
         "testCards": [
           "D07-009",
           "D07-010",

@@ -503,7 +503,7 @@
       "12 weeks"
     ],
     "front": {
-      "stem": "A 32-year-old woman with three first-trimester losses has a single positive anticardiolipin IgG at 28 GPL (medium-positive). Lupus anticoagulant and anti-beta2-glycoprotein I are negative. Repeat testing at 6 weeks shows anticardiolipin IgG is now 12 GPL (low-positive).",
+      "stem": "A 32-year-old woman with three consecutive unexplained losses before 10 weeks has a single positive anticardiolipin IgG at 48 GPL (medium-positive). Lupus anticoagulant and anti-beta2-glycoprotein I are negative. Repeat testing at 6 weeks shows anticardiolipin IgG is now 12 GPL (low-positive).",
       "question": "Does she meet criteria for antiphospholipid syndrome? What is the required confirmatory interval?",
       "distractors": [
         "Diagnose APS now because one medium-titer anticardiolipin result plus RPL is sufficient for classification.",
@@ -514,7 +514,7 @@
     },
     "back": {
       "answer": "She does NOT yet meet APS criteria. International consensus requires that positive aPL antibodies be confirmed at least 12 WEEKS apart (not 6 weeks). The 6-week repeat is insufficient for confirmatory diagnosis. She needs retesting at >=12 weeks from the initial positive.",
-      "explanation": "The revised Sapporo (Sydney) classification criteria for APS require BOTH a clinical criterion (vascular thrombosis or pregnancy morbidity) AND a laboratory criterion (positive aPL on two occasions at least 12 weeks apart). The 12-week interval is critical because transient aPL positivity occurs in infections, medications, and other inflammatory conditions. Only persistent positivity confirms the autoimmune process. This patient has three losses meeting the clinical criterion, but her laboratory confirmation is incomplete because the tests were only 6 weeks apart. She needs repeat testing at >=12 weeks from the initial draw. The decline from medium-positive to low-positive is concerning because it may represent a transient result -- but the diagnosis cannot be excluded until properly timed confirmatory testing is performed. In the meantime, empiric aspirin is reasonable given her RPL history, but the full heparin + aspirin regimen for APS should await confirmed diagnosis.",
+      "explanation": "The revised Sapporo (Sydney) classification criteria for APS require BOTH a clinical criterion (vascular thrombosis or pregnancy morbidity) AND a laboratory criterion (positive aPL on two occasions at least 12 weeks apart). The 12-week interval is critical because transient aPL positivity occurs in infections, medications, and other inflammatory conditions. Only persistent positivity confirms the autoimmune process. This patient has three losses meeting the clinical criterion, but her laboratory confirmation is incomplete because the tests were only 6 weeks apart. She needs repeat testing at >=12 weeks from the initial draw. The decline from medium-positive to low-positive is concerning because it may represent a transient result -- but the diagnosis cannot be excluded until properly timed confirmatory testing is performed. In the meantime, empiric aspirin is not indicated on the basis of her RPL history alone, and the heparin + aspirin regimen for APS should await confirmed diagnosis.",
       "mechanism": "Antiphospholipid antibodies (aPL) are autoantibodies directed against phospholipid-binding proteins, primarily beta-2 glycoprotein I and prothrombin. In APS, these antibodies activate endothelial cells, monocytes, and platelets, promoting a prothrombotic state. In pregnancy, aPL directly injure trophoblast cells, inhibit trophoblast invasion of the spiral arteries, activate complement at the placental surface, and cause placental thrombosis and infarction. The 12-week confirmatory interval distinguishes persistent autoantibody production (true APS) from transient aPL elevations caused by infections (especially viral) or other acute inflammatory states.",
       "keyNumbers": [
         "Confirmatory interval: >=12 weeks between positive tests",
@@ -563,30 +563,30 @@
       "stem": "A 29-year-old woman has had three positive home pregnancy tests (hCG-only, no ultrasound documentation) followed by bleeding at 5-6 weeks. She has never had an ultrasound-confirmed pregnancy.",
       "question": "Does she meet the ASRM definition of RPL? How has this definition evolved, and why is the distinction important?",
       "distractors": [
-        "Do label biochemical-only losses as ASRM RPL because any positive hCG pregnancy counts toward the total.",
+        "Do not label biochemical-only losses as ASRM RPL because 2+ losses must be documented by ultrasound or histology.",
         "Do delay ASRM RPL evaluation until there are 3 ultrasound-confirmed losses with fetal cardiac activity.",
-        "Do label any pregnancy loss as ASRM RPL because the clinical-versus-biochemical distinction is obsolete."
+        "Do label any pregnancy loss, including ectopic and molar pregnancies, as ASRM RPL because every loss counts equally."
       ],
-      "correctChoice": "Do not label biochemical-only losses as ASRM RPL; ASRM requires 2+ clinical pregnancies documented by ultrasound or histology."
+      "correctChoice": "Do label hCG-confirmed biochemical losses as ASRM RPL; ASRM no longer requires ultrasound or histologic documentation of 2+ losses."
     },
     "back": {
-      "answer": "She does NOT meet the ASRM definition of RPL. ASRM defines RPL as two or more failed CLINICAL pregnancies, which must be documented by ultrasonography or histopathology -- NOT by hCG testing alone. Biochemical-only losses (positive hCG without ultrasound or tissue confirmation) do not qualify.",
-      "explanation": "This distinction matters because the etiology and recurrence risk of biochemical losses differs fundamentally from clinical pregnancy losses. Biochemical losses (estimated 20-30% of all conceptions) are overwhelmingly caused by chromosomal abnormalities in the conceptus and rarely reflect treatable maternal pathology. Clinical losses (documented by US or histopathology) are more likely to involve maternal factors such as uterine anomalies, APS, or endocrine disorders that can be identified and treated. The ASRM 2012 committee opinion explicitly requires clinical documentation, while epidemiological studies should use three or more losses. Self-reported pregnancy losses have only 71% accuracy when compared to medical records, further supporting the requirement for objective documentation. The evolution from the traditional definition (three or more consecutive losses) to the current standard (two or more clinical losses) reflects evidence that recurrence risk after two losses is clinically significant enough to warrant evaluation, and that requiring consecutiveness was overly restrictive.",
+      "answer": "She DOES meet the current ASRM definition of RPL. The 2026 ASRM committee opinion defines RPL as the spontaneous loss of two or more pregnancies, excluding confirmed molar or ectopic pregnancies; pregnancies confirmed by urinary or blood hCG are sufficient, and ultrasound or tissue confirmation is not required. Under the 2012 opinion, which required clinical pregnancies documented by ultrasonography or histopathology, she would not have qualified.",
+      "explanation": "ASRM 2026 includes biochemical losses because their impact on recurrence risk is similar to that of clinical losses and access to early ultrasound varies. The 2012 opinion required ultrasound or histopathologic confirmation for clinical evaluation and suggested three or more losses for epidemiologic studies. In the study it cited, hospital records verified 71% of self-reported clinical pregnancy losses. ASRM 2026 accepts urine or blood hCG and does not require consecutive losses.",
       "mechanism": "Biochemical pregnancies represent very early implantation that fails before the gestational sac becomes visible on ultrasound (typically by 5 weeks). At this stage, failure is usually driven by severe chromosomal abnormalities in the embryo that prevent organized embryonic development. Clinical pregnancies, by contrast, have progressed past initial implantation to form organized tissue -- their loss is more likely to reflect maternal factors (immunologic, anatomic, endocrine) or less severe chromosomal abnormalities that permit some development before failure.",
       "keyNumbers": [
-        "RPL = >=2 failed CLINICAL pregnancies",
+        "RPL = >=2 pregnancy losses (ASRM 2026)",
         "Clinical = documented by US or histopathology",
-        "Self-reported losses: only 71% accurate",
+        "Hospital records verified 71% of self-reported clinical pregnancy losses in one study",
         "<5% of women experience 2 consecutive losses; 1% experience >=3",
         "15-25% of all clinically recognized pregnancies result in loss"
       ],
       "pearls": [
-        "Biochemical losses do NOT count toward the RPL definition",
+        "Biochemical losses DO count toward the 2026 ASRM RPL definition",
         "The shift from 3 to 2 losses as the threshold for evaluation was a major guideline evolution",
         "71% accuracy of self-reported losses underscores the need for documentation"
       ],
-      "boardTrap": "Board examiners specifically present biochemical-only losses to test whether candidates correctly apply the ASRM definition. Initiating a full RPL workup for biochemical losses alone is the wrong answer.",
-      "edgeCases": "Recurrent biochemical losses may warrant karyotyping and basic hormonal evaluation on clinical grounds even though they do not formally meet the RPL definition. Some experts argue that repeated biochemical losses with documented rising hCG suggest a distinct pathophysiology (implantation failure) that warrants evaluation, but this is not guideline-supported.",
+      "boardTrap": "Board examiners specifically present biochemical-only losses to test whether candidates correctly apply the ASRM definition. Under the 2026 definition these losses count, so declining to evaluate her because no pregnancy was seen on ultrasound is the wrong answer.",
+      "edgeCases": "Confirmed ectopic and molar pregnancies remain excluded from the count. When no miscarriage tissue has been tested, the 2026 opinion offers parental karyotypes and TSH screening.",
       "citations": [
         {
           "id": "ASRM-PCD-069",
@@ -634,7 +634,7 @@
       "keyNumbers": [
         "Inherited thrombophilia screening: NOT recommended for RPL",
         "Exception: personal VTE history or first-degree relative with thrombophilia",
-        "APS prevalence in RPL: 8-42% (mean 15%) -- THIS is the treatable cause, not inherited thrombophilia"
+        "aPL prevalence in RPL: 8-42% (mean 15%) -- APS is the treatable cause, not inherited thrombophilia"
       ],
       "pearls": [
         "Inherited thrombophilias vs. APS: the board tests whether you can distinguish these two categories -- only APS has a proven RPL treatment",
@@ -698,7 +698,7 @@
         "LMWH can also cause HIT though less frequently than UFH"
       ],
       "boardTrap": "The trap is attributing the thrombocytopenia to benign gestational thrombocytopenia or APS itself without considering HIT in a patient on heparin. Any significant platelet decline on heparin mandates HIT evaluation.",
-      "edgeCases": "Some centers use LMWH instead of UFH for APS in pregnancy, which has lower HIT risk but is not the ASRM first-line recommendation. Catastrophic APS (multi-organ failure) is rare but life-threatening and requires plasma exchange, IV immunoglobulin, and high-dose anticoagulation in addition to aspirin.",
+      "edgeCases": "Some centers use LMWH instead of UFH for APS in pregnancy, which has lower HIT risk but is not the ASRM first-line recommendation.",
       "citations": [
         {
           "id": "ASRM-PCD-069",
@@ -755,7 +755,7 @@
         "Maternal cell contamination can produce a false 46,XX normal result -- important limitation of POC testing",
         "Recurrent aneuploid losses in women >38-40 may simply reflect the high baseline aneuploidy rate, not a specific pathology"
       ],
-      "boardTrap": "The trap is interpreting a single aneuploid POC result as the 'cause' of RPL and stopping further workup. Each loss is independent; an aneuploid third loss does not explain why the first two occurred. Full RPL workup should proceed regardless of POC results.",
+      "boardTrap": "The trap is ordering the full RPL panel regardless of the POC result. Under the 2026 ASRM stepwise algorithm an aneuploid result explains that loss and limits further testing (aPL testing is not recommended when all miscarriages are aneuploid), whereas a euploid or untested loss prompts the selective workup; provider judgment applies to her two earlier untested losses.",
       "edgeCases": "Recurrent triploidy in POC (69,XXX or 69,XXY) may suggest abnormal fertilization patterns and warrants ICSI consideration. Recurrent same trisomy may suggest parental germline mosaicism for that chromosome. If parental karyotype reveals a balanced translocation, POC testing showing the corresponding unbalanced product is confirmatory.",
       "citations": [
         {
@@ -800,7 +800,7 @@
     },
     "back": {
       "answer": "Unexplained RPL (up to 50% of cases have no identified etiology). Prognosis for the next pregnancy is >50-60% live birth rate. The most effective intervention is 'tender-loving care' (TLC) -- frequent supportive visits, early ultrasound confirmation, psychological support, and reassurance.",
-      "explanation": "The finding that prognosis is favorable despite negative workup is one of the most important counseling points in RPL. The 'tender-loving care' approach was demonstrated in a landmark (non-randomized) study showing 85% LBR with intensive supportive care vs. 36% without. While not an RCT, the magnitude of the difference and biological plausibility (stress reduction, improved compliance, earlier detection of complications) make this a key recommendation. TLC includes weekly or biweekly clinic visits in the first trimester, early viability ultrasound, accessible provider communication, psychological counseling referral, and explicit reassurance about the positive prognosis. Empiric progesterone supplementation may benefit women with >=3 consecutive prior losses based on subgroup analyses (notably the PROMISE and PRISM trials), but evidence remains mixed. PGT-A for RPL is specifically NOT recommended -- expectant management achieves pregnancy faster (3.0 vs. 6.5 months) and is more cost-effective. IVIG, paternal leukocyte immunization, and prednisone are all ineffective for unexplained RPL.",
+      "explanation": "The finding that prognosis is favorable despite negative workup is one of the most important counseling points in RPL. The 'tender-loving care' approach was demonstrated in a landmark (non-randomized) study showing 85% LBR with intensive supportive care vs. 36% without. While not an RCT, the magnitude of the difference and biological plausibility (stress reduction, improved compliance, earlier detection of complications) make this a key recommendation. TLC includes weekly or biweekly clinic visits in the first trimester, early viability ultrasound, accessible provider communication, psychological counseling referral, and explicit reassurance about the positive prognosis. Vaginal progesterone may benefit women with >=3 prior losses who bleed in early pregnancy, based on the PRISM subgroup analysis (PROMISE was negative), but evidence remains mixed. PGT-A for RPL is specifically NOT recommended -- expectant management achieves pregnancy faster (3.0 vs. 6.5 months) and is more cost-effective. IVIG, paternal leukocyte immunization, and prednisone are all ineffective for unexplained RPL.",
       "mechanism": "The favorable prognosis in unexplained RPL reflects the stochastic nature of early pregnancy loss. Even in women with RPL, each pregnancy is an independent event, and the probability that any given pregnancy will be chromosomally normal and viable remains substantial. The high loss rate in RPL populations may partly reflect ascertainment bias -- women who seek evaluation after two losses include those whose losses were sporadic and who would have succeeded regardless. The TLC mechanism likely involves psychoneuroimmune pathways: reduced cortisol and catecholamine levels, improved endometrial receptivity, and better health behaviors.",
       "keyNumbers": [
         "Unexplained RPL: up to 50% of cases",
@@ -857,14 +857,14 @@
       "correctChoice": "Confirm septate versus bicornuate on 3D imaging; septate loss rate is 44.3%, and resection has about 83.2% live birth in observational series."
     },
     "back": {
-      "answer": "Step 1: Confirm septate vs. bicornuate -- 3D sonohysterography or MRI can distinguish them by evaluating the fundal contour (convex/flat in septate; indented >1 cm in bicornuate). Step 2: Septate uterus has the highest miscarriage rate (44.3%) but is the most treatable anomaly. Step 3: Hysteroscopic metroplasty (septum incision) is an outpatient procedure with 83.2% LBR in observational data (Homer et al. 2000); however, no RCT has demonstrated live-birth benefit, and the 2024 ASRM guideline frames resection as a shared decision. Step 4: Bicornuate uterus (36% loss rate) is managed conservatively or with abdominal metroplasty (Strassmann procedure) in refractory cases -- hysteroscopic correction is NOT possible.",
-      "explanation": "The septate uterus is the most common Mullerian anomaly in RPL patients and the most clinically important because it is the only anomaly easily correctable by a minimally invasive approach. The septum is composed of relatively avascular fibromuscular tissue with poor decidualization capacity, leading to implantation failure and pregnancy loss when the embryo implants on the septum. Hysteroscopic metroplasty incises the septum under direct visualization, converting the uterine cavity from divided to unified. Observational data (Homer et al. 2000) report improvement from 44.3% loss rate to 83.2% LBR, but the first RCT (TRUST trial) showed no LBR difference, and the 2024 ASRM guideline frames septum resection as a shared decision rather than a categorical recommendation. By contrast, bicornuate uterus involves a fundal muscular defect creating two separate horns -- this cannot be corrected hysteroscopically because the fundal indentation is myometrial, not septal. The Strassmann procedure (abdominal or laparoscopic unification) is reserved for severe cases and carries higher morbidity. Distinguishing the two requires assessment of the FUNDAL contour: a septate uterus has a normal convex or flat fundal contour externally, while a bicornuate uterus has a fundal cleft >1 cm.",
-      "mechanism": "The septum develops from incomplete resorption of the fused Mullerian ducts during weeks 9-12 of embryonic development. The septal tissue is fibrous with poor vascular supply and deficient progesterone receptors, creating a hostile implantation surface. Embryos that implant on the septum have inadequate decidualization and placentation, leading to first- or second-trimester loss. Second-trimester losses (as in this patient) occur because the septum also restricts uterine expansion, causing cervical incompetence and preterm labor/PPROM.",
+      "answer": "Step 1: Confirm septate vs. bicornuate -- 3D sonohysterography or MRI can distinguish them by evaluating the fundal contour (convex/flat in septate; indented >1 cm in bicornuate). Step 2: Septate uterus has the highest miscarriage rate (44.3%) but is the most treatable anomaly. Step 3: Hysteroscopic metroplasty (septum incision) is an outpatient procedure with 83.2% LBR in observational series (Grimbizis et al., 2001); however, no RCT has demonstrated live-birth benefit, and the 2024 ASRM guideline frames resection as a shared decision. Step 4: Bicornuate uterus (36% loss rate) is managed conservatively or with abdominal metroplasty (Strassmann procedure) in refractory cases -- hysteroscopic correction is NOT possible.",
+      "explanation": "The septate uterus is the most common Mullerian anomaly in RPL patients and the most clinically important because it is the only anomaly easily correctable by a minimally invasive approach. The septum is composed primarily of muscle rather than the fibrous, avascular tissue once assumed, and the exact mechanism of the associated pregnancy loss is unknown. Hysteroscopic metroplasty incises the septum under direct visualization, converting the uterine cavity from divided to unified. Observational series summarized by Grimbizis et al. (2001) report an 83.2% live birth rate after correction, but the first RCT (TRUST trial) showed no LBR difference, and the 2024 ASRM guideline frames septum resection as a shared decision rather than a categorical recommendation. By contrast, bicornuate uterus involves a fundal muscular defect creating two separate horns -- this cannot be corrected hysteroscopically because the fundal indentation is myometrial, not septal. The Strassmann procedure (abdominal or laparoscopic unification) is reserved for severe cases and carries higher morbidity. Distinguishing the two requires assessment of the FUNDAL contour: a septate uterus has a normal convex or flat fundal contour externally, while a bicornuate uterus has a fundal cleft >1 cm.",
+      "mechanism": "The septum develops from incomplete resorption of the fused Mullerian ducts during weeks 9-12 of embryonic development. The septal tissue is myometrium similar to that of the rest of the uterus, not fibrous tissue as once believed, and the exact mechanism of the poor reproductive outcomes is unknown. A septate uterus is associated with both first-trimester (RR 2.65) and second-trimester (RR 2.95) spontaneous abortion, as in this patient.",
       "keyNumbers": [
         "Septate uterus loss rate: 44.3%",
         "Bicornuate uterus loss rate: 36.0%",
         "Arcuate uterus loss rate: 25.7%",
-        "Post-metroplasty LBR: 83.2% (observational, Homer et al. 2000, range 77.4-90.9%)",
+        "Post-metroplasty LBR: 83.2% (observational, Grimbizis et al. 2001, range 77.4-90.9%)",
         "Uterine anomaly rate in RPL: 12.6% vs. 4.3% general"
       ],
       "pearls": [
@@ -873,7 +873,7 @@
         "Hysteroscopic metroplasty is outpatient with rapid recovery; abdominal metroplasty for bicornuate is major surgery"
       ],
       "boardTrap": "The classic trap is recommending hysteroscopic correction for a bicornuate uterus. This is anatomically impossible and dangerous. The other trap: missing the diagnosis entirely because the anomaly was not evaluated during RPL workup.",
-      "edgeCases": "Subseptate (partial septum) may have lower loss rates but still benefits from resection. DES-exposed T-shaped uterus is a separate entity with its own loss pattern. 3D ultrasound has ~90% concordance with MRI for distinguishing septate from bicornuate and is often the first-line imaging.",
+      "edgeCases": "Septum size or shape (partial versus complete) should not be used to predict reproductive outcome; observational studies report a similar reduction in miscarriage after metroplasty of small and large septa. DES-exposed T-shaped uterus is a separate entity with its own loss pattern. 3D transvaginal ultrasound with or without saline infusion is the first-line imaging recommended by the 2024 ASRM guideline for assessing uterine shape.",
       "citations": [
         {
           "id": "ASRM-PCD-069",
@@ -919,21 +919,21 @@
         "PROMISE and PRISM showed no benefit in any subgroup, so progesterone has no role in unexplained RPL.",
         "PROMISE supported only intramuscular progesterone, and PRISM failed because vaginal dosing was inadequate."
       ],
-      "correctChoice": "PROMISE and PRISM were negative overall, but PRISM favored vaginal progesterone in women with 3+ prior losses; use is limited to that subgroup."
+      "correctChoice": "PROMISE and PRISM were negative overall; PRISM favored progesterone in bleeding women with 3+ prior losses, and ASRM leaves use to shared decision."
     },
     "back": {
-      "answer": "The PROMISE trial (2015, n=836, >=3 losses) showed no significant difference in LBR overall (65.8% progesterone vs. 63.3% placebo). The PRISM trial (2019, n=4,153, >=1 loss with current bleeding) found a non-significant primary result but a PRE-SPECIFIED subgroup analysis showed benefit in women with >=3 prior losses (72% vs. 57% LBR). ASRM supports empiric progesterone only for women with >=3 consecutive prior losses.",
-      "explanation": "The progesterone story in RPL illustrates how subgroup analyses influence clinical practice. Neither large RCT demonstrated significant benefit in its primary analysis (all-comer RPL populations). However, both the PROMISE and PRISM trials showed consistent signals of benefit in the subgroup with three or more losses. The PRISM >=3 loss subgroup result (72% vs. 57%, absolute difference 15%, RR 1.28, 95% CI 1.08-1.51) was from a pre-specified analysis and is biologically plausible: women with multiple losses are more likely to have luteal insufficiency or endometrial receptivity defects that progesterone supplementation could address. The ASRM 2012 committee opinion, written before these trials, stated that empiric progesterone 'may benefit' women with >=3 consecutive losses -- the trial data subsequently supported this cautious recommendation. Importantly, progesterone did NOT help women with only one prior loss (the majority of PRISM participants), which is why blanket prescribing for all prior miscarriage is not supported.",
+      "answer": "The PROMISE trial (2015, n=836, >=3 losses) showed no significant difference in LBR overall (65.8% progesterone vs. 63.3% placebo). The PRISM trial (2019, n=4,153, early pregnancy bleeding regardless of miscarriage history) found a non-significant primary result but a PRE-SPECIFIED subgroup analysis showed benefit in women with >=3 prior losses (72% vs. 57% LBR). ASRM (2026) states that vaginal progesterone may be considered in early pregnancy with vaginal bleeding and/or recurrent unexplained miscarriage, through shared decision-making.",
+      "explanation": "The progesterone story in RPL illustrates how subgroup analyses influence clinical practice. Neither large RCT demonstrated significant benefit in its primary analysis (unexplained RPL in PROMISE; early pregnancy bleeding in PRISM). However, both trials showed a gradient of greater benefit with more prior losses, which was inconclusive in PROMISE and significant in PRISM. The PRISM >=3 loss subgroup result (72% vs. 57%, absolute difference 15%, RR 1.28, 95% CI 1.08-1.51) was from a pre-specified analysis and is biologically plausible: women with multiple losses are more likely to have luteal insufficiency or endometrial receptivity defects that progesterone supplementation could address. The ASRM 2012 committee opinion, written before these trials, stated that empiric progesterone 'may benefit' women with >=3 consecutive losses -- PROMISE then tested empiric progesterone in women with three or more losses and was negative, and the 2026 opinion replaces the statement with shared decision-making for vaginal progesterone in early pregnancy with bleeding and/or recurrent unexplained miscarriage. Importantly, PRISM enrolled only women with bleeding, and those with no prior loss (the majority of participants) showed no benefit, which is why blanket prescribing for all prior miscarriage is not supported.",
       "mechanism": "Progesterone maintains the secretory endometrium, supports decidualization, suppresses myometrial contractility, and modulates the immune response at the maternal-fetal interface (promoting Treg differentiation and suppressing Th1/NK cell cytotoxicity). In women with RPL, luteal phase deficiency or suboptimal endometrial progesterone receptor expression may create a hostile implantation environment. Supplemental progesterone may compensate for these subclinical deficiencies, but only in the subset of women where this mechanism is operative -- explaining why the benefit is concentrated in the highest-risk subgroup.",
       "keyNumbers": [
         "PROMISE trial (2015, n=836): 65.8% vs. 63.3% LBR (NS)",
         "PRISM trial (2019, n=4,153): primary endpoint NS",
         "PRISM >=3 losses subgroup: 72% vs. 57% LBR",
-        "ASRM: empiric progesterone for >=3 consecutive losses"
+        "ASRM 2026: vaginal progesterone may be considered with early-pregnancy bleeding and/or unexplained RPL (shared decision)"
       ],
       "pearls": [
-        "Neither PROMISE nor PRISM showed overall benefit -- the signal is in the >=3 loss subgroup only",
-        "ASRM already recommended empiric progesterone for >=3 losses before the trials confirmed it",
+        "Neither trial showed significant overall benefit. The PRISM signal was strongest with bleeding and >=3 prior losses.",
+        "ASRM 2012 said empiric progestogen 'may be of some potential benefit' after >=3 consecutive losses; PROMISE then tested empiric progesterone after >=3 losses and was negative",
         "Vaginal micronized progesterone is the studied formulation -- not oral or IM"
       ],
       "boardTrap": "The trap is citing PRISM as proof that progesterone helps all miscarriage patients. The primary endpoint was negative. The >=3 loss subgroup was pre-specified but remains a subgroup analysis, not the primary result.",
@@ -1839,7 +1839,7 @@
         "She qualifies only because of the 14-week fetal death; severe preeclampsia with birth at 32 weeks is not an APS criterion.",
         "She qualifies only if she also has prior thrombosis because pregnancy criteria alone are insufficient for APS testing."
       ],
-      "correctChoice": "She qualifies because APS criteria include 3 losses under 10 weeks, 1 fetal death over 10 weeks, or 1 birth before 34 weeks for placental disease."
+      "correctChoice": "She qualifies because APS criteria include 3 losses under 10 weeks, 1 fetal death at 10+ weeks, or 1 birth before 34 weeks for placental disease."
     },
     "back": {
       "answer": "Yes, she meets clinical criteria for APS testing. The three PREGNANCY-SPECIFIC clinical criteria from the revised Sapporo (Sydney) classification are: (1) Three or more unexplained consecutive spontaneous abortions <10 weeks (after excluding anatomic, hormonal, chromosomal causes), (2) One or more unexplained fetal deaths >=10 weeks with normal morphology, (3) One or more premature births <34 weeks due to severe preeclampsia, eclampsia, or placental insufficiency. She satisfies BOTH criterion 2 (fetal death at 14 weeks) and criterion 3 (delivery at 32 weeks for severe preeclampsia). Only ONE clinical criterion needs to be met.",
@@ -1848,7 +1848,7 @@
       "keyNumbers": [
         "APS criterion 1: >=3 consecutive losses <10 weeks",
         "APS criterion 2: >=1 fetal death >=10 weeks (normal morphology)",
-        "APS criterion 3: >=1 premature birth <34 weeks for preeclampsia/eclampsia/placental insufficiency",
+        "APS criterion 3 requires birth of a morphologically normal neonate before 34 weeks for severe preeclampsia, eclampsia or placental insufficiency.",
         "Lab criteria: positive aPL confirmed >=12 weeks apart"
       ],
       "pearls": [
@@ -2010,30 +2010,30 @@
     ],
     "front": {
       "stem": "A woman with RPL is found to have a prolactin level of 62 ng/mL (elevated). TSH is 2.0 mIU/L (normal). She has regular menses and no galactorrhea.",
-      "question": "Should hyperprolactinemia be treated in this RPL patient, and what outcome is expected?",
+      "question": "Should hyperprolactinemia be treated in this RPL patient, and what is the evidence?",
       "distractors": [
-        "Observe without treatment because regular cycles show prolactin is not contributing meaningfully to RPL.",
+        "Treat with bromocriptine despite regular menses because it raises live birth to about 86% versus about 52% untreated.",
         "Delay treatment until MRI excludes a macroadenoma because microadenomas do not affect pregnancy loss.",
         "Start cabergoline only after bromocriptine failure because dopamine agonists do not meaningfully change live birth."
       ],
-      "correctChoice": "Treat hyperprolactinemia even with regular menses; bromocriptine raises live birth to about 86% versus about 52% untreated."
+      "correctChoice": "Withhold dopamine agonists because treating hyperprolactinemia without ovulatory dysfunction has no proven benefit in RPL."
     },
     "back": {
-      "answer": "YES. Hyperprolactinemia should be treated in RPL patients. Bromocriptine treatment in RPL-associated hyperprolactinemia produces an 85.7% live birth rate (N=64) vs. 52.4% untreated. The mechanism involves normalization of the luteal phase and improvement of endometrial receptivity.",
-      "explanation": "Hyperprolactinemia is one of the identified treatable causes of RPL, though less commonly discussed than APS. TSH and prolactin screening are both part of the recommended RPL workup. Elevated prolactin disrupts the HPO axis by suppressing GnRH pulsatility, which can impair follicular development, luteal function, and endometrial receptivity -- even when menstrual cycles appear regular. The study of 64 RPL patients with hyperprolactinemia treated with bromocriptine showed a dramatic improvement in live birth rate (85.7% vs. 52.4% untreated). While this is not an RCT and the sample size is small, the magnitude of the effect and the biological plausibility support treatment. Pituitary MRI is reasonable to exclude macroadenoma but should not delay treatment of the hyperprolactinemia itself. Bromocriptine is the dopamine agonist with the most pregnancy safety data, though cabergoline is also used. Both normalize prolactin by directly stimulating dopamine D2 receptors on lactotroph cells.",
-      "mechanism": "Prolactin exerts negative feedback on GnRH neurons in the arcuate nucleus, reducing GnRH pulse frequency. This disrupts the precisely timed LH and FSH secretion patterns required for normal folliculogenesis, ovulation, and corpus luteum function. Even when menstrual cyclicity is maintained, the subtle hormonal perturbations can shorten the luteal phase, reduce progesterone output, and impair endometrial decidualization -- creating a suboptimal implantation environment that contributes to early pregnancy loss.",
+      "answer": "No. A single incidental elevation without evidence of ovulatory dysfunction does not justify a dopamine agonist to prevent miscarriage. ASRM 2026 reserves prolactin testing in RPL for coexisting symptoms. The 2012 ASRM opinion cited one small randomized study reporting live birth in 85.7% of pregnancies with bromocriptine versus 52.4% without treatment.",
+      "explanation": "The 2012 ASRM opinion included prolactin in the workup and cited a small randomized trial reporting live birth in 85.7% of pregnancies with bromocriptine versus 52.4% untreated. ASRM 2026 finds no high-quality evidence linking prolactin disturbances to RPL or showing that dopamine agonists prevent miscarriage. Test prolactin for coexisting symptoms such as galactorrhea or anovulation. Treat hyperprolactinemia causing ovulatory dysfunction. Bromocriptine is the dopamine agonist with the most pregnancy safety data, though cabergoline is also used. Both normalize prolactin by directly stimulating dopamine D2 receptors on lactotroph cells.",
+      "mechanism": "Prolactin exerts negative feedback on GnRH neurons in the arcuate nucleus, reducing GnRH pulse frequency. This disrupts the precisely timed LH and FSH secretion patterns required for normal folliculogenesis, ovulation, and corpus luteum function. A resulting luteal phase defect has been proposed as the link to pregnancy loss, but the 2026 ASRM opinion finds no high-quality evidence linking prolactin disturbances to RPL.",
       "keyNumbers": [
-        "Bromocriptine LBR in RPL + hyperprolactinemia: 85.7%",
+        "Bromocriptine LBR in RPL + hyperprolactinemia: 85.7% (single study cited in ASRM 2012)",
         "Untreated LBR: 52.4%",
-        "Study N=64",
-        "TSH upper limit (2024): 4.12 mIU/L; SCH (2.5-4.0) NOT associated with miscarriage"
+        "48 randomized, 42 conceived. ASRM 2026 finds no demonstrated RPL benefit from treatment without an ovulatory disorder.",
+        "TSH upper limit (2024): 4.12 mIU/L; TSH 2.5-4.0 NOT associated with miscarriage"
       ],
       "pearls": [
-        "Screen BOTH TSH and prolactin in RPL -- they are part of the standard workup",
+        "ASRM 2026: prolactin is tested in RPL only with symptoms (galactorrhea, anovulation); it is no longer part of the routine workup",
         "Bromocriptine has the most pregnancy safety data among dopamine agonists",
         "Regular menses does NOT exclude clinically significant hyperprolactinemia in RPL"
       ],
-      "boardTrap": "The trap is dismissing elevated prolactin in a woman with regular cycles. Even subtle HPO axis disruption from hyperprolactinemia can affect luteal function enough to cause RPL. The 85.7% vs. 52.4% LBR difference makes this a treatable cause worth identifying.",
+      "boardTrap": "The trap is starting a dopamine agonist for an incidental prolactin elevation on the strength of the 85.7% vs. 52.4% result. ASRM 2026 finds no high-quality evidence that dopamine agonists prevent miscarriage in RPL.",
       "edgeCases": "Drug-induced hyperprolactinemia (antipsychotics, metoclopramide) should be identified and managed in consultation with the prescribing physician. Some patients have macroprolactinemia (prolactin bound to IgG, producing elevated total prolactin but normal bioactive prolactin) -- this does NOT require treatment and can be identified by PEG precipitation assay.",
       "citations": [
         {
@@ -2134,28 +2134,28 @@
       "question": "How do the ESHRE and ASRM definitions of RPL differ, and does this patient qualify under each?",
       "distractors": [
         "ESHRE and ASRM both require 3 consecutive losses, so this patient qualifies under neither definition.",
-        "ESHRE and ASRM both count biochemical pregnancies, so this patient qualifies under both definitions.",
+        "ESHRE counts biochemical pregnancies, but ASRM counts only clinical losses, so this patient qualifies under ESHRE alone.",
         "ESHRE requires clinical losses, but ASRM counts biochemical pregnancies, so this patient qualifies under ASRM alone."
       ],
-      "correctChoice": "ESHRE counts 2+ nonconsecutive losses with the same partner, including biochemical losses; ASRM counts 2+ clinical losses only."
+      "correctChoice": "ESHRE and ASRM both count 2+ losses, consecutive or not, including biochemical pregnancies, so this patient qualifies under both."
     },
     "back": {
-      "answer": "Under ESHRE, RPL is defined as two or more pregnancy losses before 24 weeks, regardless of consecutiveness, including biochemical pregnancies -- so this patient qualifies. ASRM traditionally defined RPL as three or more consecutive clinical pregnancy losses but has been moving toward two or more clinical pregnancy losses. Under the older ASRM threshold she would not qualify; under the evolving definition she likely would.",
-      "explanation": "This is one of the highest-yield ESHRE vs ASRM discrepancies for boards. ESHRE 2023 (GL-004) explicitly includes biochemical pregnancies and non-consecutive losses in the RPL definition. ASRM's 2012 committee opinion (PCD-069) historically used three consecutive losses as the formal threshold, though more recent ASRM guidance has acknowledged that evaluation may be initiated after two losses, particularly when clinical risk factors are present. The practical impact is significant: a patient with two losses would receive a full RPL workup (antiphospholipid panel, thyroid screen, uterine assessment, parental karyotype consideration) under ESHRE guidelines but might have been told to 'try again' under the older ASRM framework. ESHRE's lower threshold is supported by data showing that recurrence risk after two losses is 26% -- already clinically meaningful -- and that early intervention may improve outcomes, particularly if APS is identified. The distinction between consecutive and non-consecutive losses was driven by evidence that intervening live births do not meaningfully change the recurrence risk profile.",
-      "mechanism": "The biological rationale for ESHRE's lower threshold is that the probability of identifying a treatable cause (particularly APS) is already clinically significant after two losses. The recurrence risk curve is steep between zero and two losses (10% to 26%) but flattens substantially after three (28%). Waiting for a third loss delays diagnosis of APS by months to years without meaningfully improving diagnostic yield. Including biochemical pregnancies reflects recognition that chromosomally abnormal conceptions (which cause most biochemical losses) may reflect the same underlying pathology as later clinical losses -- particularly in aneuploid loss patterns seen in advanced maternal age.",
+      "answer": "Under ESHRE, RPL is defined as two or more pregnancy losses before 24 weeks, regardless of consecutiveness, including biochemical pregnancies -- so this patient qualifies. ASRM (2026) defines RPL as the spontaneous loss of two or more pregnancies, excluding confirmed molar or ectopic pregnancies; hCG confirmation is sufficient and the losses need not be consecutive, so she qualifies under ASRM as well. Under the 2012 ASRM opinion, which required two or more clinical pregnancies documented by ultrasound or histopathology, her biochemical loss would not have counted.",
+      "explanation": "ESHRE counts losses from conception, including biochemical losses. ASRM 2012 also set a two-loss threshold but required ultrasound or histopathologic documentation. Since 2026 ASRM accepts urine or blood hCG confirmation, and neither society requires consecutive losses. This patient meets both current definitions. For prognosis, ESHRE considers age and the complete sequence of losses and live births.",
+      "mechanism": "ASRM includes biochemical losses because their impact on recurrence risk is similar to that of clinical losses.",
       "keyNumbers": [
-        "ESHRE RPL threshold: 2 or more losses (any type, non-consecutive)",
-        "ASRM traditional threshold: 3 consecutive clinical pregnancy losses (evolving to 2)",
+        "ESHRE counts >=2 pregnancy losses before 24 weeks, consecutive or otherwise, excluding identified ectopic and molar pregnancies and implantation failure.",
+        "ASRM 2026 threshold of 2 or more losses, consecutive or not. Urine or blood hCG suffices. ASRM 2012 required clinical pregnancies.",
         "Recurrence risk after 2 losses: 26%",
         "Recurrence risk after 3 losses: 28%"
       ],
       "pearls": [
         "ESHRE includes biochemical pregnancies in the RPL count; ASRM traditionally counted only clinical pregnancies",
-        "ESHRE does not require losses to be consecutive; ASRM historically required consecutiveness",
-        "The clinical difference: a patient with exactly 2 losses gets a full workup under ESHRE but may have been deferred under older ASRM criteria"
+        "Neither ESHRE nor ASRM (2026) requires losses to be consecutive",
+        "The remaining difference is the upper gestational limit: 24 weeks for ESHRE, less than 22 weeks for ASRM (2026)"
       ],
-      "boardTrap": "The trap is assuming all major societies use the same RPL definition. If the stem says 'two non-consecutive losses including a biochemical,' under ESHRE this clearly qualifies for workup. Under traditional ASRM criteria it would not. The board may test whether candidates know which society's criteria are being applied.",
-      "edgeCases": "Ectopic and molar pregnancies are excluded from the RPL definition by both societies. A patient with one ectopic and one first-trimester miscarriage has had only one RPL-qualifying loss. Also, ESHRE defines the upper gestational limit as 24 weeks, while ASRM uses the broader term 'clinical pregnancy loss' without specifying an exact gestational age cutoff in all documents.",
+      "boardTrap": "The trap is answering from the superseded 2012 ASRM definition. If the stem says 'two non-consecutive losses including a biochemical,' this qualifies under ESHRE and, since 2026, under ASRM; under the 2012 ASRM criteria the biochemical loss would not have counted. The board may test whether candidates know which edition is being applied.",
+      "edgeCases": "Ectopic and molar pregnancies are excluded from the RPL definition by both societies. A patient with one ectopic and one first-trimester miscarriage has had only one RPL-qualifying loss. Also, ESHRE defines the upper gestational limit as 24 weeks, while ASRM (2026) uses less than 22 weeks.",
       "citations": [
         {
           "id": "ESHRE-GL-004",
@@ -2208,10 +2208,10 @@
     "back": {
       "answer": "NO -- ESHRE strongly recommends AGAINST routine inherited thrombophilia screening in RPL (Strong, Low quality evidence). Testing should be considered only if the patient has a personal or family history of thromboembolic events. ASRM is more permissive, acknowledging that some clinicians test for Factor V Leiden and prothrombin G20210A in RPL patients. However, neither society recommends LMWH for inherited thrombophilia carriers with RPL based on the ALIFE2, SPIN, and HABENOX trials showing no benefit.",
       "explanation": "This is a critical ESHRE vs ASRM divergence. ESHRE takes a firm position against routine inherited thrombophilia testing in RPL (2023 update, GL-004) because: (1) the association between inherited thrombophilia and first-trimester RPL is weak and inconsistent across meta-analyses, (2) even when carriers are identified, LMWH does not improve live birth rates (ALIFE2, SPIN, HABENOX trials), meaning a positive test result changes nothing therapeutically, and (3) testing generates anxiety, cost, and overtreatment with anticoagulants that carry bleeding risk. ASRM (PCD-069) is more permissive, noting that testing may be performed as part of the RPL evaluation, though acknowledging limited therapeutic implications. The key insight is that unlike antiphospholipid syndrome -- where a positive test leads to proven treatment (aspirin + heparin) -- inherited thrombophilia testing in RPL fails the basic clinical utility test: the result does not change management. This patient has no thrombotic history, so the testing is not indicated under ESHRE criteria.",
-      "mechanism": "Inherited thrombophilias (Factor V Leiden, prothrombin G20210A, protein C/S/antithrombin III deficiency) increase venous thromboembolic risk through different mechanisms in the coagulation cascade. The theoretical link to RPL involves placental microthrombosis and impaired trophoblast invasion, but this mechanism is more plausible for late pregnancy complications (IUGR, preeclampsia, stillbirth) than for first-trimester losses, which are predominantly driven by embryonic aneuploidy. The ALIFE2 trial (n=326) randomized inherited thrombophilia carriers with RPL to LMWH vs placebo and found no difference in live birth (71% vs 67%, p=0.44), definitively closing the question of whether anticoagulation helps.",
+      "mechanism": "Inherited thrombophilias (Factor V Leiden, prothrombin G20210A, protein C/S/antithrombin III deficiency) increase venous thromboembolic risk through different mechanisms in the coagulation cascade. The theoretical link to RPL involves placental microthrombosis and impaired trophoblast invasion, but this mechanism is more plausible for late pregnancy complications (IUGR, preeclampsia, stillbirth) than for first-trimester losses, which are predominantly driven by embryonic aneuploidy. The ALIFE2 trial (n=326) randomized inherited thrombophilia carriers with RPL to LMWH vs no LMWH (open label) and found no significant difference in live birth (72% vs 71%).",
       "keyNumbers": [
         "ESHRE position: inherited thrombophilia testing NOT recommended in RPL (Strong recommendation)",
-        "ALIFE2 trial: LMWH vs placebo in thrombophilia + RPL -- no LBR difference (71% vs 67%)",
+        "ALIFE2 trial: LMWH vs no LMWH in thrombophilia + RPL -- no LBR difference (72% vs 71%)",
         "APS: the ONLY thrombophilia where testing AND treatment are both recommended in RPL",
         "ASRM: more permissive of testing but acknowledges limited therapeutic implications"
       ],
@@ -2272,22 +2272,22 @@
         "PRISM showed no subgroup benefit, so neither ESHRE nor ASRM supports progesterone in unexplained RPL.",
         "PRISM supported intramuscular progesterone specifically, so both societies prefer progesterone-in-oil over vaginal therapy."
       ],
-      "correctChoice": "PRISM was negative overall but favored vaginal progesterone in women with 3+ prior losses; ESHRE endorses this subgroup more strongly than ASRM."
+      "correctChoice": "PRISM was negative overall but favored vaginal progesterone in bleeding women with 3+ prior losses; ESHRE and ASRM both give only qualified support."
     },
     "back": {
-      "answer": "The PRISM trial (n=4,153) showed that vaginal micronized progesterone 400 mg BID from positive pregnancy test to 16 weeks did NOT improve live birth rate overall (75% vs 72%). However, in the pre-specified subgroup with three or more prior losses, LBR was significantly improved (72% vs 57%, adjusted RR 1.28, 95% CI 1.08-1.51). ESHRE (GL-004, 2023) explicitly recommends vaginal progesterone for women with unexplained RPL based on this subgroup analysis. ASRM has been more cautious in formally endorsing progesterone for RPL.",
-      "explanation": "This card tests a nuanced evidence interpretation that boards love: when a trial's primary outcome is negative but a pre-specified subgroup shows benefit. The PRISM trial was designed as a pragmatic RCT for threatened miscarriage, not specifically for RPL, but included a pre-specified subgroup analysis for women with recurrent losses. The overall trial was negative, which means progesterone does NOT benefit all women with threatened miscarriage. However, the subgroup with three or more prior losses (the most severe RPL phenotype) showed a clinically meaningful 15 percentage point improvement in live birth rate. ESHRE judged this subgroup evidence sufficient to issue a Strong recommendation (Moderate quality) for vaginal progesterone in unexplained RPL. ASRM has not issued an equivalently strong recommendation, maintaining a more cautious stance that acknowledges the evidence while stopping short of a formal endorsement. The distinction matters for boards because candidates must know: (1) the overall trial was negative, (2) the subgroup was positive, (3) the route is vaginal not IM, (4) ESHRE recommends it, and (5) ASRM is less definitive.",
+      "answer": "The PRISM trial (n=4,153) showed that vaginal micronized progesterone 400 mg BID from presentation with bleeding to 16 weeks did NOT improve live birth rate overall (75% vs 72%). However, in the pre-specified subgroup with three or more prior losses, LBR was significantly improved (72% vs 57%, adjusted RR 1.28, 95% CI 1.08-1.51). ESHRE (GL-004, 2023) states that vaginal progesterone may improve live birth rate in women with three or more pregnancy losses and vaginal bleeding in a subsequent pregnancy (Conditional recommendation). ASRM (2026) states that it may be considered in early pregnancy with vaginal bleeding and/or recurrent unexplained miscarriage, through shared decision-making.",
+      "explanation": "This card tests a nuanced evidence interpretation that boards love: when a trial's primary outcome is negative but a pre-specified subgroup shows benefit. The PRISM trial was designed as a pragmatic RCT for threatened miscarriage, not specifically for RPL, but included a pre-specified subgroup analysis for women with recurrent losses. The overall trial was negative, which means progesterone does NOT benefit all women with threatened miscarriage. However, the subgroup with three or more prior losses (the most severe RPL phenotype) showed a clinically meaningful 15 percentage point improvement in live birth rate. ESHRE judged this subgroup evidence sufficient to replace its 2017 statement that vaginal progesterone does not improve live birth in unexplained RPL with a Conditional recommendation (Moderate quality) that it may improve live birth in women with three or more losses and vaginal bleeding in a subsequent pregnancy. ASRM (2026) likewise stops short of a routine recommendation: vaginal progesterone may be considered in early pregnancy with vaginal bleeding and/or recurrent unexplained miscarriage through shared decision-making, pending further trials. Candidates must know: (1) the overall trial was negative, (2) the subgroup was positive, (3) the route is vaginal not IM, (4) the ESHRE recommendation is Conditional and requires bleeding, and (5) ASRM frames use as a shared decision.",
       "mechanism": "Progesterone promotes decidualization, suppresses myometrial contractility, and modulates the maternal immune response at the fetal-maternal interface. In RPL, luteal phase and early pregnancy progesterone support is hypothesized to correct subclinical luteal insufficiency and promote a more receptive endometrial environment. Vaginal administration achieves high endometrial tissue concentrations through the 'uterine first-pass effect' despite lower serum levels than IM injection. The 400 mg BID dosing used in PRISM produces sustained endometrial exposure. Continuing to 16 weeks covers the luteo-placental shift period when the placenta assumes progesterone production.",
       "keyNumbers": [
         "PRISM overall: LBR 75% vs 72% (NOT significant)",
         "PRISM 3+ losses subgroup: LBR 72% vs 57% (RR 1.28, CI 1.08-1.51)",
         "Dose: vaginal micronized progesterone 400 mg BID",
-        "Duration: from positive pregnancy test to 16 weeks gestation"
+        "Duration: from presentation with bleeding to 16 weeks gestation"
       ],
       "pearls": [
         "The overall PRISM trial was NEGATIVE -- progesterone does not help all women with threatened miscarriage",
         "Only the pre-specified subgroup with 3+ prior losses showed significant benefit",
-        "ESHRE recommends vaginal progesterone for unexplained RPL; ASRM is more cautious",
+        "ESHRE (Conditional): may improve live birth with 3+ losses and bleeding in a subsequent pregnancy; ASRM (2026): shared decision",
         "Route matters: vaginal (not IM) is what was studied in PRISM"
       ],
       "boardTrap": "The trap is citing PRISM as proving progesterone works for RPL without acknowledging that the primary outcome was negative. The board may test whether candidates can distinguish the overall null result from the subgroup benefit and whether they know the ESHRE vs ASRM positions.",
