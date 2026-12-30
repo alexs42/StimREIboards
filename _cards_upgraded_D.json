@@ -365,7 +365,7 @@
     },
     "back": {
       "answer": "BRCA1: RRSO ages 35-40. BRCA2: RRSO ages 40-45, both upon completion of childbearing. PGT-M for BRCA is available.",
-      "explanation": "The timing difference reflects distinct cancer penetrance: BRCA1 has 39-46% lifetime ovarian cancer risk with earlier onset (median ~50), while BRCA2 has 10-27% risk with later onset. RRSO provides 70-85% ovarian cancer risk reduction. PGT-M testing of 720 embryos showed 40.8% BRCA-negative, confirming feasibility. Early REI referral in late 20s to early 30s allows family building before the RRSO window. Ovarian stimulation does NOT increase breast or ovarian cancer risk. Letrozole co-treatment minimizes estradiol exposure. OCPs reduce ovarian cancer risk in BRCA carriers (SRR 0.50, 0.33-0.75), though the breast cancer trade-off requires individualized counseling.",
+      "explanation": "The timing difference reflects distinct cancer penetrance: Ovarian cancer risk by age 70 is 39-46% for BRCA1 carriers and 10-27% for BRCA2 carriers, with earlier onset in BRCA1 carriers. RRSO provides 70-85% ovarian cancer risk reduction. PGT-M testing of 720 embryos showed 40.8% BRCA-negative, confirming feasibility. Early REI referral in late 20s to early 30s allows family building before the RRSO window. Ovarian stimulation does NOT increase breast or ovarian cancer risk. Letrozole co-treatment minimizes estradiol exposure. OCPs reduce ovarian cancer risk in BRCA carriers (SRR 0.50, 0.33-0.75), though the breast cancer trade-off requires individualized counseling.",
       "mechanism": "BRCA1/2 encode proteins essential for homologous recombination DNA repair. Loss of heterozygosity in ovarian/fallopian tube epithelium leads to genomic instability and high-grade serous carcinoma. BRCA1 has additional roles in the Fanconi anemia pathway, explaining its earlier onset and higher penetrance compared to BRCA2.",
       "boardTrap": "Recommending identical RRSO timing for BRCA1 and BRCA2. BRCA1 has earlier cancer onset and higher penetrance, warranting earlier surgery (35-40) than BRCA2 (40-45).",
       "edgeCases": "Risk-reducing salpingectomy alone does NOT eliminate ovarian cancer risk and does NOT decrease breast cancer risk. It may be offered to women declining RRSO who want to preserve ovarian function, but completion oophorectomy should be planned.",
@@ -3756,7 +3756,7 @@
       "grade": "Expert",
       "mechanism": "Schizophrenia is polygenic with ~80% heritability. First-degree relatives share ~50% DNA, conferring ~10% risk (vs. 1% general population). The exclusion prioritizes offspring welfare by avoiding transmission of high-penetrance psychiatric risk.",
       "boardTrap": "Approving a donor with a first-degree relative who has schizophrenia. The exclusion explicitly includes FIRST-DEGREE RELATIVES.",
-      "edgeCases": "ADHD is case-by-case, not automatic exclusion. Heterozygous AR carriers are approved with disclosure.",
+      "edgeCases": "ADHD is case-by-case, not automatic exclusion. Heterozygous AR carriers without carrier health risks need not be excluded. Significant health risks to the carrier warrant case-by-case assessment.",
       "relatedCards": [
         "D11-006",
         "D11-015",
@@ -3799,7 +3799,7 @@
       ],
       "pearls": [
         "SET strongly recommended for ALL GC cycles",
-        "PAI or MMPI standardized testing required",
+        "Standardized, empirically validated psychological testing required (e.g., PAI or MMPI)",
         "Conflict of interest: no practice employee may serve as GC or IP"
       ],
       "citations": [
@@ -3941,7 +3941,7 @@
       "tissue management"
     ],
     "front": {
-      "stem": "A sperm donor tests positive for syphilis on screening. The intended parents still wish to proceed.",
+      "stem": "An intended father providing sperm for a gestational carrier cycle tests positive for syphilis on screening. The intended parents still wish to proceed.",
       "question": "Can embryos from FDA-'ineligible' contributors be transferred? What is the management?",
       "distractors": [
         "Transfer embryos from ineligible contributors only after a 12-month quarantine and repeat FDA screening",
@@ -3954,7 +3954,7 @@
       "answer": "Yes. 'Ineligible' does NOT mean excluded. Embryos from ineligible contributors CAN be transferred with: appropriate labeling + verbal consent from both intended parents and gestational carrier. For syphilis/gonorrhea/chlamydia: treat, retest, and defer 3 months post-treatment.",
       "explanation": "FDA permits use of ineligible tissue if the parties are informed and consent. ASRM strongly recommends GCs be informed and counseled when using gametes from ineligible contributors (FDA does not require this). CMV active infection: exclude until active signs are absent. The ASRM recommendation goes beyond FDA requirements for GC notification.",
       "keyNumbers": [
-        "STI deferral post-treatment: 3 months",
+        "STI deferral before creating embryos for a GC: 3 months post-treatment (gamete donors: 12 months)",
         "CMV: exclude until active signs absent"
       ],
       "pearls": [
@@ -4060,7 +4060,7 @@
     },
     "back": {
       "answer": "Yes, CMV-seropositive sperm is permissible if the female partner is also seropositive OR after informed consent from a seronegative woman. Associated newborn CMV infection risk: ~1% with no significant illness or abnormality reported.",
-      "explanation": "Multiple CMV strains exist, so superinfection is possible even in seropositive recipients. However, the risk of clinical disease in the newborn is low (~1%) and no significant illness or abnormality has been reported. CMV IgM/IgG testing is required for sperm donors only (not oocyte donors). Active CMV infection is an exclusion criterion until signs of active infection are absent.",
+      "explanation": "Multiple CMV strains exist, so superinfection is possible even in seropositive recipients. However, the associated risk of newborn CMV infection is low (~1%), and such infants appear to have no significant illness or abnormality. CMV IgM/IgG testing is required for sperm donors only (not oocyte donors). Active CMV infection is an exclusion criterion until signs of active infection are absent.",
       "keyNumbers": [
         "Newborn CMV infection risk from seropositive donor sperm: ~1%",
         "No significant illness/abnormality reported"

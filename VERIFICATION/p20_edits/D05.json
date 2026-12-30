@@ -1,0 +1,1064 @@
+[
+  {
+    "n": 1,
+    "finding": "D05-F001",
+    "asset": "TS-D05-04",
+    "verdict": "PARTLY",
+    "old": "54% of cycles cancelled (before retrieval), 50.7%",
+    "new": "54% of cycles cancelled, 50.7%",
+    "why": "The 54% is the total cancellation rate per cycle start; only 38.6% of cycles were cancelled before retrieval. The other two denominators in this sentence (retrievals) match the registry paper and stand.",
+    "source": {
+      "doc": "Seifer DB et al. Fertil Steril 2016;105:385-93 (reference 36 of the ASRM ovarian reserve opinion), PubMed abstract",
+      "file": "PubMed PMID 26515380, doi:10.1016/j.fertnstert.2015.10.004 (not in src/)",
+      "quote": "The total cancellation rate per cycle start for fresh cycles was 54%. Of these, 38.6% of the cycles were canceled before retrieval, and 3.3% of cycles obtained no oocytes at time of retrieval. Of all retrieval attempts, 50.7% had three oocytes or fewer retrieved, and 25.1% had no embryo transfer. The live-birth rates were 9.5% per cycle start."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 2,
+    "finding": "D05-F001",
+    "asset": "D05-029",
+    "verdict": "PARTLY",
+    "old": "patients may undergo multiple cycle starts before reaching retrieval",
+    "new": "patients may undergo multiple cycle starts before reaching transfer",
+    "why": "The sentence ties the 54% cancellation rate to failure to reach retrieval. The 54% is total cancellation per cycle start (38.6% before retrieval, the rest after); it is the proportion of starts that do not reach transfer.",
+    "source": {
+      "doc": "Seifer DB et al. Fertil Steril 2016;105:385-93, PubMed abstract",
+      "file": "PubMed PMID 26515380, doi:10.1016/j.fertnstert.2015.10.004 (not in src/)",
+      "quote": "The total cancellation rate per cycle start for fresh cycles was 54%. Of these, 38.6% of the cycles were canceled before retrieval, and 3.3% of cycles obtained no oocytes at time of retrieval. Of all retrieval attempts, 50.7% had three oocytes or fewer retrieved, and 25.1% had no embryo transfer."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 3,
+    "finding": "D05-F001",
+    "asset": "D05-003",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "For D05-003, TS-D05-01, TS-D05-08, TT-D05-01, TT-D05-02 and KN-085 to KN-087: the five figures are those of the ASRM opinion, and the flow is arithmetically coherent once the 54% is read as total cancellation (61.4% reach retrieval; 25.1% of those have no transfer; 46% reach transfer; 46% x 20.5% = 9.4% per start). 'Completed cycles' (D05-003) and 'those proceeding' (TT-D05-01) are loose wordings for retrieval attempts and were left.",
+    "source": {
+      "doc": "ASRM Practice Committee. Testing and interpreting measures of ovarian reserve. Fertil Steril 2020;114:1151-7",
+      "file": "src/asrm_flow/CommOp-2020-Testing_and_interpreting_measures_of_ovarian_reserve.txt",
+      "quote": "An analysis of national data assessing more than 5,000 fresh autologous cycles in which the patient’s AMH level was extremely low (<0.16 ng/mL) found that 54% of cycles were canceled, 50.7% of cycles resulted in three or fewer oocytes, and 25% had no embryo to transfer; the live birth rate was 9.5% per cycle start (20.5% per transfer) (36)."
+    },
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting chose codex's text. The explanation describes cycle completion as reaching transfer. Seifer counted all retrieval attempts, including those without transfer, for both percentages."
+    }
+  },
+  {
+    "n": 4,
+    "finding": "D05-F002",
+    "asset": "D05-012",
+    "verdict": "PARTLY",
+    "old": "BRCA without prior cancer: HRT IS recommended after risk-reducing BSO -- benefits outweigh risks",
+    "new": "BRCA1/2 without prior breast cancer — HRT is an option after risk-reducing BSO",
+    "why": "The guideline's wording for BRCA1/2 carriers without breast cancer is 'an option', which is also what this card's answer says. The pearl upgraded it to a recommendation.",
+    "source": {
+      "doc": "ESHRE/ASRM/CREWHIRL/IMS. Evidence-based guideline: premature ovarian insufficiency. Fertil Steril 2025;123:221-36",
+      "file": "src/asrm_flow/PractG-2025-Evidence-based_guideline_Premature_Ovarian_Insufficiency.txt",
+      "quote": "Women with BRCA1/2 mutations without a personal history of breast cancer should be advised that HT is an option after risk-reducing bilateral salpingo-oophorectomy."
+    },
+    "authorNew": "HRT IS an option after risk-reducing BSO",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The change to “an option” is correct, but the same pearl still guarantees net benefit. ASRM qualifies that judgment, and the joint POI guideline at lines 1115–1119 specifically names prior breast cancer. I would keep the keyed offer and use the shorter pearl."
+    }
+  },
+  {
+    "n": 5,
+    "finding": "D05-F002",
+    "asset": "D05-012",
+    "verdict": "PARTLY",
+    "old": " -- the only absolute cancer contraindication",
+    "new": "",
+    "why": "The guideline says HT is 'generally not recommended' after breast cancer (not absolute), and separately says HT should be avoided in hormone-dependent ovarian and uterine tumours, which this card's own answer lists.",
+    "source": {
+      "doc": "ESHRE/ASRM/CREWHIRL/IMS. Evidence-based guideline: premature ovarian insufficiency. Fertil Steril 2025;123:221-36",
+      "file": "src/asrm_flow/PractG-2025-Evidence-based_guideline_Premature_Ovarian_Insufficiency.txt",
+      "quote": "HT should be avoided in women with hormone dependent ovarian or uterine tumours including uterine sarcoma, endometrioid carcinoma, ovarian clear cell carcinoma, ovarian granulosa cell tumour or sex cordstromal tumours."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 6,
+    "finding": "D05-F002",
+    "asset": "D05-014",
+    "verdict": "PARTLY",
+    "old": "but HRT until natural menopause age is then essential",
+    "new": "but HRT until natural menopause age is then an option for those without a personal history of breast cancer",
+    "why": "'Essential' for all BRCA1 carriers after BSO goes beyond the guideline: HT is 'an option' in carriers without a personal history of breast cancer and is generally not recommended after breast cancer.",
+    "source": {
+      "doc": "ESHRE/ASRM/CREWHIRL/IMS. Evidence-based guideline: premature ovarian insufficiency. Fertil Steril 2025;123:221-36",
+      "file": "src/asrm_flow/PractG-2025-Evidence-based_guideline_Premature_Ovarian_Insufficiency.txt",
+      "quote": "HT is generally not recommended in women with a history of breast cancer. Women with BRCA1/2 mutations without a personal history of breast cancer should be advised that HT is an option after risk-reducing bilateral salpingo-oophorectomy."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 7,
+    "finding": "D05-F002",
+    "asset": "D05-028",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "D05-028, D05-037, TS-D05-03, TS-D05-07 and TT-D05-03 already state the cancer-specific guidance as the guideline does (option after BSO without breast cancer; generally not recommended after breast cancer; avoid in the listed hormone-dependent tumours; recommended after cervical squamous carcinoma). In D05-012 the board trap and explanation ('need HRT for primary prevention') were left: BSO before 40 is POI by the guideline's definition, and HT until the usual age of menopause is a Strong recommendation for POI.",
+    "source": {
+      "doc": "ESHRE/ASRM/CREWHIRL/IMS. Evidence-based guideline: premature ovarian insufficiency. Fertil Steril 2025;123:221-36",
+      "file": "src/asrm_flow/PractG-2025-Evidence-based_guideline_Premature_Ovarian_Insufficiency.txt",
+      "quote": "HT is recommended for women with POI until the usual age of menopause for primary prevention to reduce the risk of morbidity and mortality, whether there are estrogen deﬁciency symptoms or not."
+    },
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting chose codex's text. The explanation assumes an added breast cancer risk and credits surveillance for a guaranteed net benefit. ASRM found no apparent increase and limits this discussion to carriers without prior breast cancer, consistent with record 4."
+    }
+  },
+  {
+    "n": 8,
+    "finding": "D05-F003",
+    "asset": "TS-D05-10",
+    "verdict": "PARTLY",
+    "old": "echocardiography and, when indicated, cardiac MRI to assess aortic root dimensions",
+    "new": "both echocardiography and cardiac MRI to assess the aortic root and index the ascending aortic diameter to body surface area",
+    "why": "ASRM requires both echocardiography and MRI before conception in every individual with Turner syndrome; MRI is not reserved for selected cases.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Maternal_cardiovascular_morbidity_and_mortality_associated_with.txt",
+      "quote": "All individuals with TS attempting pregnancy on their own or pursuing ART therapy should be evaluated with both echocardiography and magnetic resonance\nimaging (MRI) within 2 years before conception\n[…]\nTherefore, the aortic size\nmeasured using MRI should be adjusted for body surface\narea and reported as the ASI.\n[…]\nthe American Heart Association\nrecommends the use of ascending ASI as the best method to\npredict absolute aortic size in these patients (13)."
+    },
+    "authorNew": "both echocardiography and cardiac MRI",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose a text of its own. ASRM requires both studies and identifies ascending ASI at lines 945–946. The parenthetical threshold immediately after “aortic root dimensions” points to the wrong measurement site under ESHRE-2024-Turner_Syndrome.txt, lines 4003–4011."
+    }
+  },
+  {
+    "n": 9,
+    "finding": "D05-F003",
+    "asset": "D05-033",
+    "verdict": "PARTLY",
+    "old": " or HRT initiation",
+    "new": "",
+    "why": "The sources tie comprehensive cardiac screening with MRI to pregnancy planning. Neither the POI guideline nor the ASRM or international Turner syndrome documents make cardiac MRI a condition of starting hormone therapy.",
+    "source": {
+      "doc": "ESHRE/ASRM/CREWHIRL/IMS. Evidence-based guideline: premature ovarian insufficiency. Fertil Steril 2025;123:221-36",
+      "file": "src/asrm_flow/PractG-2025-Evidence-based_guideline_Premature_Ovarian_Insufficiency.txt",
+      "quote": "Comprehensive cardiac screening and appropriate counselling by both a maternal-fetal medicine specialist and cardiologist with expertise in managing women with Turner Syndrome is recommended prior to planning a pregnancy, especially if oocyte or embryo donation is considered."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 10,
+    "finding": "D05-F003",
+    "asset": "TS-D05-10",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "'ASI >2.0 cm/m2 = elevated risk' (section text and Know Cold 5) is incomplete but not wrong: ASRM uses ASI >2.0 as the trigger for intensified surveillance in pregnancy. The absolute contraindication thresholds (ASI >2.5, or >=2.0 with an abnormality or risk factor) are not stated in this topic; they are taught in TS-D13-03 and D09-041. D05-015 states the pre-pregnancy cardiac screening correctly. Adding the full algorithm here would be new content, so it is left as an open question.",
+    "source": {
+      "doc": "ASRM Practice Committee. Maternal cardiovascular morbidity and mortality associated with pregnancy in individuals with Turner syndrome. Fertil Steril 2024;122:612-21",
+      "file": "src/asrm_flow/CommOp-2024-Maternal_cardiovascular_morbidity_and_mortality_associated_with.txt",
+      "quote": "periodic echocardiography or MRI and consultation with a cardiologist at 4–8-week intervals during pregnancy and in the ﬁrst month after delivery for those with ASI of >2.0 cm/m2 or any risk factors (13)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 11,
+    "finding": "D05-F004",
+    "asset": "D05-020",
+    "verdict": "PARTLY",
+    "old": "The fertile window is 3-4 days before ovulation.",
+    "new": "The fertile window is the 6-day interval ending on the day of ovulation.",
+    "why": "The card cites the natural-fertility opinion (ASRM-PCD-029), which defines the fertile window as the 6-day interval ending on the day of ovulation. '3-4 days before ovulation' is the counselling wording of the 2019 prepregnancy opinion, which this card does not cite, and it contradicts KN-026 and the keyed answer of D01-031.",
+    "source": {
+      "doc": "ASRM Practice Committee. Optimizing natural fertility: a committee opinion. Fertil Steril 2022;117:53-63",
+      "file": "src/asrm_flow/CommOp-2022-Optimizing_natural_fertility_a_committee_opinion.txt",
+      "quote": "For counseling purposes, the ‘‘fertile window’’ is best deﬁned as the 6-day interval ending on the day of ovulation (13, 14)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 12,
+    "finding": "D05-F004",
+    "asset": "D05-020",
+    "verdict": "PARTLY",
+    "old": "The fertile window of 3-4 days before ovulation reflects",
+    "new": "The fertile window, the 6-day interval ending on the day of ovulation, reflects",
+    "why": "Same statement as record 11, in the explanation.",
+    "source": {
+      "doc": "ASRM Practice Committee. Optimizing natural fertility: a committee opinion. Fertil Steril 2022;117:53-63",
+      "file": "src/asrm_flow/CommOp-2022-Optimizing_natural_fertility_a_committee_opinion.txt",
+      "quote": "For counseling purposes, the ‘‘fertile window’’ is best deﬁned as the 6-day interval ending on the day of ovulation (13, 14)."
+    },
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted",
+      "note": "Reviewers differed; vetting kept the author's text. The author gives the full ovulation-based interval, matching D01 record 87. The preceding day-12 estimate is a population example from the same opinion and assigns no fixed ovulation day to an individual."
+    }
+  },
+  {
+    "n": 13,
+    "finding": "D05-F004",
+    "asset": "D05-020",
+    "verdict": "PARTLY",
+    "old": "Fertile window is 3-4 days before ovulation -- not after",
+    "new": "Fertile window is the 6-day interval ending on the day of ovulation -- not after",
+    "why": "Same statement as record 11, in the pearl.",
+    "source": {
+      "doc": "ASRM Practice Committee. Optimizing natural fertility: a committee opinion. Fertil Steril 2022;117:53-63",
+      "file": "src/asrm_flow/CommOp-2022-Optimizing_natural_fertility_a_committee_opinion.txt",
+      "quote": "The ‘‘fertile window’’ spans the 6-day interval ending on the day of ovulation."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 14,
+    "finding": "D05-F004",
+    "asset": "KN-298",
+    "verdict": "PARTLY",
+    "old": "3-4 days before ovulation",
+    "new": "Within 2 days before ovulation",
+    "why": "KN-298 is labelled the peak fertility window and cites ASRM-PCD-029. That document places peak fecundability within 2 days before ovulation; it does not contain '3-4 days'.",
+    "source": {
+      "doc": "ASRM Practice Committee. Optimizing natural fertility: a committee opinion. Fertil Steril 2022;117:53-63",
+      "file": "src/asrm_flow/CommOp-2022-Optimizing_natural_fertility_a_committee_opinion.txt",
+      "quote": "In a study of 221 presumed fertile women, peak fecundability was observed when intercourse occurred within 2 days before ovulation (14) (Fig. 2)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 15,
+    "finding": "D05-F004",
+    "asset": "D01-031",
+    "verdict": "PARTLY",
+    "old": "(highest probability 3-4 days before ovulation)",
+    "new": "(highest probability within 2 days before ovulation)",
+    "why": "The cited opinion places peak fecundability within 2 days before ovulation. The card's own mechanism field already says 1-2 days before ovulation.",
+    "source": {
+      "doc": "ASRM Practice Committee. Optimizing natural fertility: a committee opinion. Fertil Steril 2022;117:53-63",
+      "file": "src/asrm_flow/CommOp-2022-Optimizing_natural_fertility_a_committee_opinion.txt",
+      "quote": "In a study of 221 presumed fertile women, peak fecundability was observed when intercourse occurred within 2 days before ovulation (14) (Fig. 2)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 16,
+    "finding": "D05-F004",
+    "asset": "ASRM-PCD-029",
+    "verdict": "PARTLY",
+    "old": "Fertile window is 3-4 days before ovulation.",
+    "new": "Fertile window is the 6-day interval ending on the day of ovulation.",
+    "why": "The summary of this document attributes to it a definition it does not contain.",
+    "source": {
+      "doc": "ASRM Practice Committee. Optimizing natural fertility: a committee opinion. Fertil Steril 2022;117:53-63",
+      "file": "src/asrm_flow/CommOp-2022-Optimizing_natural_fertility_a_committee_opinion.txt",
+      "quote": "For counseling purposes, the ‘‘fertile window’’ is best deﬁned as the 6-day interval ending on the day of ovulation (13, 14)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 17,
+    "finding": "D05-F004",
+    "asset": "D13-024",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "D13-024, TS-D13-09 and the summary of ASRM-PCD-055 also say '3-4 days before ovulation', but they cite the 2019 prepregnancy counselling opinion, which says exactly that. They are faithful to their source and were not edited. Whether the app should teach one definition throughout is a decision for the owner (see notes).",
+    "source": {
+      "doc": "ASRM Practice Committee and ACOG. Prepregnancy counseling. Fertil Steril 2019;111:32-42",
+      "file": "src/asrm_flow/CommOp-2019-Prepregnancy_counseling.txt",
+      "quote": "Patients desiring pregnancy should be counseled that the fertile window is having sexual intercourse in the 3–4 days before ovulation and that intercourse every 1–2 days yields the highest pregnancy rates (11)."
+    },
+    "review": {
+      "codex": "ACCEPT -> AMEND",
+      "agy": "REJECT -> REJECT",
+      "decision": "no-change",
+      "note": "Vetting: the original stands. Leave the edit to D13-F008 records 30–31, which replace all five instances on D13-024 with the six-day definition and retain the correct peak. The revised key remains the only choice with the correct age thresholds, window and frequency."
+    }
+  },
+  {
+    "n": 18,
+    "finding": "D05-F005",
+    "asset": "D05-020",
+    "verdict": "CONFIRMED",
+    "old": "The near-doubling of embryo aneuploidy rates",
+    "new": "The rise in embryo aneuploidy rates",
+    "why": "52% to 64.5% is a 12.5-point rise (ratio 1.24), not a near-doubling. The two figures themselves are correct.",
+    "source": {
+      "doc": "ASRM Practice Committees. The use of preimplantation genetic testing for aneuploidy: a committee opinion. Fertil Steril 2024;122:421-34",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "For women <35 years of age, 52.0% of embryos were aneuploid whereas for women of 35–40 years, 64.5% of embryos were aneuploid."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 19,
+    "finding": "D05-F006",
+    "asset": "D05-023",
+    "verdict": "PARTLY",
+    "old": "She should be counseled about accelerated timeline for family building and offered fertility preservation discussion.",
+    "new": "She should be counseled that this predicts lower oocyte yield with ovarian stimulation, not her current reproductive potential, and that any decision about oocyte cryopreservation rests on her reproductive plans and age rather than on AMH.",
+    "why": "A non-infertile 33-year-old with a screening AMH is told to accelerate family building and discuss fertility preservation. The cited ASRM opinion says the opposite, and D05-002 keys the same action as an error in the same patient.",
+    "source": {
+      "doc": "ASRM Practice Committee. Testing and interpreting measures of ovarian reserve. Fertil Steril 2020;114:1151-7",
+      "file": "src/asrm_flow/CommOp-2020-Testing_and_interpreting_measures_of_ovarian_reserve.txt",
+      "quote": "Markers of ovarian reserve should not be used as a fertility test for women who are not infertile or who have untested fertility. Consequently, markers of ovarian reserve should not be used to promote planned oocyte cryopreservation. Decisions regarding oocyte cryopreservation should be based on a woman’s reproductive plans and age."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 20,
+    "finding": "D05-F006",
+    "asset": "D05-023",
+    "verdict": "PARTLY",
+    "old": " and should not delay childbearing unnecessarily",
+    "new": "",
+    "why": "Advice on the timing of childbearing drawn from a screening AMH in a woman with untested fertility; removed so that the explanation agrees with the corrected answer (record 19).",
+    "source": {
+      "doc": "ASRM Practice Committee. Testing and interpreting measures of ovarian reserve. Fertil Steril 2020;114:1151-7",
+      "file": "src/asrm_flow/CommOp-2020-Testing_and_interpreting_measures_of_ovarian_reserve.txt",
+      "quote": "Markers of ovarian reserve do not predict current reproductive potential among women with unproven fertility."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 21,
+    "finding": "D05-F006",
+    "asset": "D05-023",
+    "verdict": "PARTLY",
+    "old": "However, it IS appropriate for counseling about the pace of decline and timeline for family planning.",
+    "new": "However, it IS appropriate for counseling about expected oocyte yield should she later undergo ovarian stimulation.",
+    "why": "The opinion supports AMH as a predictor of oocyte yield, not of the pace of decline or of a timeline for family planning in a woman with untested fertility.",
+    "source": {
+      "doc": "ASRM Practice Committee. Testing and interpreting measures of ovarian reserve. Fertil Steril 2020;114:1151-7",
+      "file": "src/asrm_flow/CommOp-2020-Testing_and_interpreting_measures_of_ovarian_reserve.txt",
+      "quote": "Markers of ovarian reserve have been shown to be good predictors of oocyte yield, but poor independent predictors of reproductive potential. Therefore, they should not be used as a fertility test or to deny access to infertility treatment."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 22,
+    "finding": "D05-F006",
+    "asset": "D05-023",
+    "verdict": "PARTLY",
+    "old": "but it IS informative for timeline counseling",
+    "new": "but it IS informative for expected oocyte yield with stimulation",
+    "why": "Same statement as record 21, in the pearl.",
+    "source": {
+      "doc": "ASRM Practice Committee. Testing and interpreting measures of ovarian reserve. Fertil Steril 2020;114:1151-7",
+      "file": "src/asrm_flow/CommOp-2020-Testing_and_interpreting_measures_of_ovarian_reserve.txt",
+      "quote": "Markers of ovarian reserve have been shown to be good predictors of oocyte yield, but poor independent predictors of reproductive potential."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 23,
+    "finding": "D05-F006",
+    "asset": "D05-023",
+    "verdict": "PARTLY",
+    "old": "but it does accelerate the timeline for family planning counseling.",
+    "new": "but it does predict lower oocyte yield should she later need IVF.",
+    "why": "Same statement as record 21, in the board trap.",
+    "source": {
+      "doc": "ASRM Practice Committee. Testing and interpreting measures of ovarian reserve. Fertil Steril 2020;114:1151-7",
+      "file": "src/asrm_flow/CommOp-2020-Testing_and_interpreting_measures_of_ovarian_reserve.txt",
+      "quote": "The ability of AMH and AFC to predict oocyte yield as well as poor and excessive ovarian responsiveness in IVF has been well demonstrated."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 24,
+    "finding": "D05-F006",
+    "asset": "D05-006",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "D05-006 ('her window for fertility treatments requiring oocyte retrieval is narrower') and D05-027 ('their window may be narrower') speak of treatment that depends on oocyte yield, both state that low AMH does not predict natural conception, and neither recommends action on the result. No source in src/ settles whether a low AMH shortens the period in which retrieval-based treatment remains worthwhile, so the wording was left as defensible. D05-002, TS-D05-01, TS-D05-06, TS-D05-08 and TT-D05-01 agree with the opinion.",
+    "source": {
+      "doc": "ASRM Practice Committee. Testing and interpreting measures of ovarian reserve. Fertil Steril 2020;114:1151-7",
+      "file": "src/asrm_flow/CommOp-2020-Testing_and_interpreting_measures_of_ovarian_reserve.txt",
+      "quote": "The ability of AMH and AFC to predict oocyte yield as well as poor and excessive ovarian responsiveness in IVF has been well demonstrated."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 25,
+    "finding": "D05-F007",
+    "asset": "D05-036",
+    "verdict": "CONFIRMED",
+    "old": "The association with adrenal autoimmunity occurs because steroidogenic enzymes (including 21-hydroxylase, CYP17, and side-chain cleavage enzyme) are shared between the adrenal cortex and ovarian theca cells. Antibodies targeting these shared antigens produce a polyendocrine autoimmune syndrome.",
+    "new": "The adrenal cortex and ovarian theca cells share steroidogenic enzymes, including CYP17 and side-chain cleavage enzyme. Antibodies to these enzymes can occur in autoimmune polyglandular syndromes.",
+    "why": "21-hydroxylase is the adrenal autoantigen. The antigens of steroid-producing-cell antibodies, shared with the gonad, are 17-alpha-hydroxylase and P450scc. The next sentence of the card already says 21OH-Abs mark adrenal cortex autoimmunity.",
+    "source": {
+      "doc": "Chen S et al. Autoantibodies to steroidogenic enzymes in autoimmune polyglandular syndrome, Addison's disease, and premature ovarian failure. J Clin Endocrinol Metab 1996;81:1871-6, PubMed abstract",
+      "file": "PubMed PMID 8626850, doi:10.1210/jcem.81.5.8626850 (not in src/)",
+      "quote": "this indicates that 21-OH is a major autoantigen in adrenal autoimmune disease regardless of whether the disease presents as isolated Addison's disease or APS type I or type II. Autoantibodies to 17 alpha-OH and P450scc appeared to be the major components of the steroid-producing cell antibodies measured by immunofluorescence."
+    },
+    "authorNew": "(including CYP17 and side-chain cleavage enzyme)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. I agree on removing 21-hydroxylase. The mechanism still says the shared antibodies produce the syndrome. Chen identifies antibody targets. For APS1 the genetic study explicitly states “This disorder is caused by mutations in the AIRE (autoimmune regulator) gene.” (https://pubmed.ncbi.nlm.nih.gov/197"
+    }
+  },
+  {
+    "n": 26,
+    "finding": "D05-F007",
+    "asset": "TS-D05-12",
+    "verdict": "CONFIRMED",
+    "old": ", mediated by 21-hydroxylase autoantibodies",
+    "new": "",
+    "why": "21-hydroxylase autoantibodies mark adrenal autoimmunity and prompt adrenal testing; they do not mediate the ovarian insufficiency of APS-1. The sentence that follows already gives the screening recommendation.",
+    "source": {
+      "doc": "Chen S et al. J Clin Endocrinol Metab 1996;81:1871-6, PubMed abstract",
+      "file": "PubMed PMID 8626850, doi:10.1210/jcem.81.5.8626850 (not in src/)",
+      "quote": "this indicates that 21-OH is a major autoantigen in adrenal autoimmune disease regardless of whether the disease presents as isolated Addison's disease or APS type I or type II. Autoantibodies to 17 alpha-OH and P450scc appeared to be the major components of the steroid-producing cell antibodies measured by immunofluorescence."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 27,
+    "finding": "D05-F008",
+    "asset": "TS-D05-04",
+    "verdict": "PARTLY",
+    "old": "Aggressive stimulation protocols use maximum gonadotropin doses (typically 450-600 IU FSH daily, sometimes with LH supplementation).",
+    "new": "Some high-dose protocols reviewed by ASRM in 2018 used 300-450 IU FSH daily. ESHRE 2025 recommends against doses above 300 IU/day in predicted low responders.",
+    "why": "The other three D05 assets and the ASRM poor-responder guideline describe high-dose stimulation as 300-450 IU daily; 450-600 IU is not supported as typical. ESHRE 2025 found no benefit of 600 IU over 450 IU and does not recommend more than 300 IU.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "A gonadotropin dose higher than 300 IU is not\nrecommended for predicted low responders. [2019]\n\nStrong"
+    },
+    "authorNew": "typically 300-450 IU FSH daily",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. The 300–450 IU range describes historical trial regimens in PractG-2018-Comparison_of_pregnancy_rates_for_poor_responders.txt, lines 310–311 and 437–439. Calling that range the usual maximum still teaches doses above the current ceiling for predicted low responders."
+    }
+  },
+  {
+    "n": 28,
+    "finding": "D05-F008",
+    "asset": "TS-D05-13",
+    "verdict": "PARTLY",
+    "old": "Protocol optimization -- typically involving maximum gonadotropin dosing (300-450 IU/day), the use of microdose flare or dual-stimulation (DuoStim) protocols, and combination of FSH and LH activity -- should be the first step.",
+    "new": "Review the stimulation protocol and gonadotropin dose first. ESHRE 2025 recommends against doses above 300 IU/day for predicted low responders. ASRM 2018 advises strong consideration of mild stimulation for poor responders pursuing IVF.",
+    "why": "The topic calls maximum dosing an evidence-based first step. ESHRE recommends against doses above 300 IU in predicted low responders, and the ASRM guideline this topic cites (ASRM-PCD-059) recommends strong consideration of mild stimulation.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "A gonadotropin dose higher than 300 IU is not\nrecommended for predicted low responders. [2019]\n\nStrong\n[…]\nIf GnRH agonists are used, the long GnRH agonist protocol\nis recommended over the short or ultrashort GnRH agonist\nprotocol. [updated]\n[…]\nThe combination of r-hFSH with r-hLH and r-hFSH alone are\nprobably equally recommended for low responders. [2025]\n[…]\nDouble stimulation can be used with the intention to\naccumulate oocytes or embryos when fresh transfer is\nnot planned. [updated]"
+    },
+    "authorNew": "typically involving review of gonadotropin dose (ESHRE 2025 recommends against more than 300 IU/day for predicted low responders, and ASRM 2018 advises strong consideration of mild stimulation), the use of",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. The paragraph presents flare, DuoStim and added LH as routine first steps despite ESHRE’s preference for long agonist protocols over short ones, its conditions on DuoStim and its acceptance of FSH alone. ASRM supports mild stimulation in its 2018 poor-responder guideline, lines 561–563."
+    }
+  },
+  {
+    "n": 29,
+    "finding": "D05-F008",
+    "asset": "TS-D05-13",
+    "verdict": "PARTLY",
+    "old": "Protocol optimization first: max gonadotropins (300-450 IU/day), microdose flare or DuoStim, FSH+LH combination",
+    "new": "Avoid doses >300 IU/day in predicted low responders (ESHRE 2025). Strongly consider mild stimulation for poor responders undergoing IVF (ASRM 2018).",
+    "why": "Same statement as record 28, in Know Cold.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2018-Comparison_of_pregnancy_rates_for_poor_responders.txt",
+      "quote": "In patients who are classiﬁed as poor responders and pursuing IVF, strong consideration should be given to a mild\novarian-stimulation protocol (low-dose gonadotropins\nwith or without oral agents) due to lower costs and comparable low pregnancy rates compared with traditional IVFstimulation protocols."
+    },
+    "authorNew": "Protocol optimization first: gonadotropin dose (ESHRE: no more than 300 IU/day for predicted low responders), microdose flare",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. The summary repeats the first-step regimen corrected in record 28. ESHRE 2025, lines 3774–3777, advises against exceeding 300 IU, and ASRM advises strong consideration of mild stimulation."
+    }
+  },
+  {
+    "n": 30,
+    "finding": "D05-F008",
+    "asset": "TS-D05-13",
+    "verdict": "PARTLY",
+    "old": "Protocol optimization (max dose gonadotropins, microdose flare, DuoStim, FSH+LH) should precede adjunct consideration.",
+    "new": "Review the stimulation protocol and gonadotropin dose before considering adjuncts.",
+    "why": "Same statement as record 28, in the board trap.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "If GnRH agonists are used, the long GnRH agonist protocol\nis recommended over the short or ultrashort GnRH agonist\nprotocol. [updated]\n[…]\nThe combination of r-hFSH with r-hLH and r-hFSH alone are\nprobably equally recommended for low responders. [2025]\n[…]\nDouble stimulation can be used with the intention to\naccumulate oocytes or embryos when fresh transfer is\nnot planned. [updated]"
+    },
+    "authorNew": "Protocol optimization (gonadotropin dose, microdose flare",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. Reviewing the protocol before adjuncts is defensible. The parenthetical makes selected alternatives sound like prerequisites even though ESHRE allows FSH alone and restricts DuoStim for accumulation to cycles without planned fresh transfer."
+    }
+  },
+  {
+    "n": 31,
+    "finding": "D05-F008",
+    "asset": "TS-D05-08",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "TS-D05-08 ('low AMH patients typically start at higher doses (300-450 IU/day)'), TT-D05-02 ('often 300-450 IU/day ... though the evidence for dose escalation beyond standard doses is limited') and TT-D05-01 ('an aggressive stimulation protocol ... can be discussed') describe practice without recommending it, and the 300-450 IU range is the one the ASRM guideline uses for conventional high-dose protocols. Left as written. Whether these passages should also carry the ESHRE ceiling is an open question.",
+    "source": {
+      "doc": "ASRM Practice Committee. Comparison of pregnancy rates for poor responders using IVF with mild ovarian stimulation versus conventional IVF: a guideline. Fertil Steril 2018;109:993-9",
+      "file": "src/asrm_flow/PractG-2018-Comparison_of_pregnancy_rates_for_poor_responders.txt",
+      "quote": "164 cycles (n¼136 women, mean age 40.7 years) of high-dose FSH IVF (dose varied between 300 IU and 450 IU/day) (22)."
+    },
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting chose codex's text. ASRM 2020, lines 170–172, reports comparable performance of AMH and AFC. The original calls conventional dosing the reduced OHSS-prevention regimen and gives a low-responder range above the ESHRE ceiling."
+    }
+  },
+  {
+    "n": 32,
+    "finding": "D05-F009",
+    "asset": "TS-D05-10",
+    "verdict": "CONFIRMED",
+    "old": "ASRM guidelines recommend against age-based denial of treatment.",
+    "new": "The ASRM Ethics Committee (2025) recommends that clinics strongly consider a policy declining embryo transfer above an age the program determines, applied without bias.",
+    "why": "The ASRM position is the reverse of what the text says: the Ethics Committee recommends that clinics strongly consider an age-based policy on embryo transfer, and asks that refusals be unbiased and non-discriminatory.",
+    "source": {
+      "doc": "ASRM Ethics Committee. Assisted reproduction with advancing paternal and maternal age. Fertil Steril 2025;123:999-1005",
+      "file": "src/asrm_flow/EthicsOp-2025-Assisted_reproduction_with_advancing_paternal_and_maternal.txt",
+      "quote": "As the maternal and obstetric risks of pregnancy increase with advancing age, it is recommended that clinics strongly consider having a policy that declines the transfer of an embryo to the uterus of a person at such age as a program may individually determine after a review of the relevant medical literature."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 33,
+    "finding": "D05-F010",
+    "asset": "TS-D05-10",
+    "apply": false,
+    "verdict": "ALREADY-FIXED",
+    "why": "Know Cold 4 now reads 'Advanced maternal age recipients (the women carrying the pregnancy) have increased preeclampsia, gestational HTN, GDM, and cesarean rates regardless of oocyte source'. The subject is the gestating woman, as the source has it. Nothing further is wrong in the item.",
+    "source": {
+      "doc": "ASRM Ethics Committee. Assisted reproduction with advancing paternal and maternal age. Fertil Steril 2025;123:999-1005",
+      "file": "src/asrm_flow/EthicsOp-2025-Assisted_reproduction_with_advancing_paternal_and_maternal.txt",
+      "quote": "In pregnancies resulting from IVF, it is well established that medical and obstetric complications, particularly hypertensive disorders, gestational diabetes, and intrauterine growth restriction, are signiﬁcantly increased in those who carry a pregnancy over the age of 45 years (23–26)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 34,
+    "finding": "D05-F011",
+    "asset": "TS-D05-11",
+    "verdict": "PARTLY",
+    "old": "Endometriomas <4 cm that are asymptomatic in women planning IVF should be observed -- ASRM finds no evidence supporting removal. Endometriomas >=4 cm in women planning IVF warrant consideration for removal because of access concerns for transvaginal oocyte retrieval, infection risk from transovarian needle passage through the endometrioma, and theoretical contamination of the follicular aspirate.",
+    "new": "ASRM 2012 advised considering surgery for endometriomas >4 cm for histologic diagnosis, follicle access or possible improvement in ovarian response. ESHRE 2022 advises against routine pre-ART surgery to improve live birth and allows consideration for pain or impaired follicle access.",
+    "why": "The ASRM threshold is >4 cm, not >=4 cm, and it comes from the 2012 opinion. The algorithm presents it as the current rule; ESHRE 2022 recommends against routine surgery before ART and allows it for pain or accessibility of follicles. The wording follows the D04 assets and KN-082, which already label the threshold historical.",
+    "source": {
+      "doc": "ASRM Practice Committee. Endometriosis and infertility: a committee opinion. Fertil Steril 2012;98:591-8",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "However, if the endometrioma is large (>4 cm), surgery should be considered to conﬁrm the diagnosis histologically, to improve access to follicles during oocyte retrieval, and possibly to improve ovarian response."
+    },
+    "authorNew": "Endometriomas >4 cm in women planning IVF warranted consideration for removal in the ASRM 2012 opinion (ESHRE 2022 recommends against routine pre-ART surgery, reserving it for pain or follicle accessibility) because of",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. Correcting the inequality alone leaves exactly 4 cm outside either branch. The resulting sentence also attributes a size-specific infection rationale to ASRM. Its list is histology, access and possible improvement in ovarian response. ESHRE 2022 addresses abscess risk separately from surgical indica"
+    }
+  },
+  {
+    "n": 35,
+    "finding": "D05-F011",
+    "asset": "TS-D05-11",
+    "verdict": "PARTLY",
+    "old": "Endometriomas >4 cm before IVF: consider removal for access and infection risk concerns",
+    "new": "Endometriomas >4 cm before IVF: ASRM 2012 threshold for considering removal (ESHRE 2022 recommends against routine pre-ART surgery; reserve for pain or access)",
+    "why": "Same statement as record 34, in Know Cold; wording matches TS-D04-06.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis. Hum Reprod Open 2022;2022:hoac009",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Clinicians are not recommended to routinely perform surgery for ovarian endometrioma prior to ART to improve live birth rates, as the current evidence shows no beneﬁt and surgery is likely to have a negative impact on ovarian reserve"
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 36,
+    "finding": "D05-F011",
+    "asset": "TS-D05-11",
+    "verdict": "PARTLY",
+    "old": "The surgical threshold for consideration is >4 cm.",
+    "new": "The >4 cm threshold for surgical consideration is from the ASRM 2012 opinion; ESHRE 2022 recommends against routine pre-ART surgery.",
+    "why": "Same statement as record 34, in the board trap.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis. Hum Reprod Open 2022;2022:hoac009",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Surgery for endometrioma prior to ART can be considered to improve endometriosis-associated pain or accessibility of follicles."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The preceding sentence names ASRM, and the trap concerns an asymptomatic 3 cm endometrioma. The stated threshold for consideration matches that opinion and records 34–35 already distinguish the ESHRE position."
+    }
+  },
+  {
+    "n": 37,
+    "finding": "D05-F012",
+    "asset": "TS-D05-13",
+    "verdict": "CONFIRMED",
+    "old": "Group 4 (young patients with poor reserve markers AND prior poor response)",
+    "new": "Group 4 (patients aged >=35 with poor reserve markers)",
+    "why": "POSEIDON Group 4 is the older (35 or above) patient with impaired reserve; a prior poor response is not part of its definition. TS-D05-06, D02-064 and SEM-165 already have this right.",
+    "source": {
+      "doc": "Esteves SC et al. (with Humaidan P, Alviggi C). Cumulative delivery rate per aspiration IVF/ICSI cycle in POSEIDON patients. Hum Reprod 2021;36:2157-69, PubMed abstract",
+      "file": "PubMed PMID 34179973, doi:10.1093/humrep/deab152 (not in src/)",
+      "quote": "POSEIDON patients encompassed younger (<35 years) and older (35 years or above) women with an AFC ≥5 and an unexpected poor (<4 retrieved oocytes) or suboptimal (4-9 retrieved oocytes) response to stimulation, and respective younger and older counterparts with an impaired ovarian reserve (i.e. expected poor responders; AFC <5)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 38,
+    "finding": "D05-F012",
+    "asset": "TS-D05-13",
+    "verdict": "CONFIRMED",
+    "old": "POSEIDON Group 4 (young, low reserve, prior poor response)",
+    "new": "POSEIDON Group 4 (age >=35, low reserve)",
+    "why": "Same statement as record 37, in Know Cold.",
+    "source": {
+      "doc": "Esteves SC et al. Hum Reprod 2021;36:2157-69, PubMed abstract",
+      "file": "PubMed PMID 34179973, doi:10.1093/humrep/deab152 (not in src/)",
+      "quote": "younger expected poor responder [Group 3; n = 245]: 29.4%, and older expected poor responder [Group 4; n = 623]: 12.5%."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 39,
+    "finding": "review:M7",
+    "asset": "D05-012",
+    "verdict": "ADDED",
+    "old": "BRCA carriers who undergo prophylactic BSO before natural menopause need estrogen replacement",
+    "new": "BRCA1/2 carriers without prior breast cancer who develop POI after risk-reducing BSO may use HRT",
+    "why": "The sentence extends a need for estrogen to all premenopausal BRCA carriers, including breast cancer survivors. Restrict the prevention discussion to the POI setting and preserve the option in records 4 and 6.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2025-Evidence-based_guideline_Premature_Ovarian_Insufficiency.txt",
+      "quote": "HT is generally not recommended in\nwomen with a history of breast\ncancer.\nWomen with BRCA1/2 mutations\nwithout a personal history of breast\ncancer should be advised that HT is\nan option after risk-reducing\nbilateral salpingo-oophorectomy.\n[…]\nHT is recommended for women with POI until the\nusual age of menopause for primary prevention to\nreduce the risk of morbidity and mortality, whether\nthere are estrogen deﬁciency symptoms or not."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 40,
+    "finding": "review:M8",
+    "asset": "D05-012",
+    "verdict": "ADDED",
+    "old": "Patient B has a clear contraindication: breast cancer history precludes HRT",
+    "new": "For Patient B, HRT is generally not recommended after breast cancer",
+    "why": "“Precludes” imposes the absolute exclusion removed by record 5 and conflicts with the answer. The existing rationale can remain.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2025-Evidence-based_guideline_Premature_Ovarian_Insufficiency.txt",
+      "quote": "HT is generally not recommended in\nwomen with a history of breast\ncancer."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 41,
+    "finding": "review:M10",
+    "asset": "D05-014",
+    "verdict": "ADDED",
+    "old": "39-46% lifetime",
+    "new": "39-46% by age 70",
+    "why": "The 39–46% estimate ends at age 70. The surgery age range already matches ASRM, so only the risk horizon needs changing.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2019-Reproductive_and_hormonal_considerations_in_women_at.txt",
+      "quote": "The risk of developing ovarian cancer by\nage 70 in BReast CAncer gene 1 (BRCA1) carriers is 39–46%\nand 10–27% for BReast CAncer gene 2 (BRCA2) carriers (2,\n3)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 42,
+    "finding": "review:M11",
+    "asset": "D09-006",
+    "verdict": "ADDED",
+    "old": "BRCA1 has 39-46% lifetime ovarian cancer risk with earlier onset (median ~50), while BRCA2 has 10-27% risk with later onset.",
+    "new": "Ovarian cancer risk by age 70 is 39-46% for BRCA1 carriers and 10-27% for BRCA2 carriers, with earlier onset in BRCA1 carriers.",
+    "why": "The explanation gives a lifetime estimate where ASRM and both key numbers specify cumulative risk through 70. D09 has no overlapping record or finding on this endpoint.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2019-Reproductive_and_hormonal_considerations_in_women_at.txt",
+      "quote": "The risk of developing ovarian cancer by\nage 70 in BReast CAncer gene 1 (BRCA1) carriers is 39–46%\nand 10–27% for BReast CAncer gene 2 (BRCA2) carriers (2,\n3). The risk of ovarian cancer increases after age 40, with up\nto 20% of women with pathogenic BRCA1 variants developing ovarian cancer by age 50, compared with 3% of BRCA2\n[…]\nmutation carriers (1)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 43,
+    "finding": "review:M22",
+    "asset": "TS-D05-10",
+    "verdict": "ADDED",
+    "old": "have no autologous oocyte option and are direct candidates for donor oocytes",
+    "new": "may be candidates for donor oocytes",
+    "why": "The categorical exclusion conflicts with documented autologous ART across Turner karyotypes and the fertility preservation recommendation in the Turner guideline, R 6.6. The surrounding topic already covers cardiac evaluation and intermittent ovarian activity.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Maternal_cardiovascular_morbidity_and_mortality_associated_with.txt",
+      "quote": "However, both unassisted pregnancy and pregnancy achieved using assisted reproductive technologies\n(ARTs) therapy using donor oocytes (and rarely autologous\noocytes) have been reported, and span across patients with\nTS with a range of karyotypes.\n[…]\nAlthough most individuals will need donor oocytes to\nconceive, oocyte cryopreservation (OC) and ovarian tissue\ncryopreservation (OTC) are available techniques to preserve\nfertility using autologous oocytes."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 44,
+    "finding": "review:M23",
+    "asset": "D01-031",
+    "verdict": "ADDED",
+    "old": "LH surge detection accuracy for predicting the exact ovulation day is only approximately 21%, so relying solely on OPKs for timing is suboptimal.",
+    "new": "Ovulation can occur any time within 2 days after the urinary LH surge, so an OPK does not identify the exact day of ovulation.",
+    "why": "The 21% maximum belongs to calendar apps evaluated against urinary LH testing. D01 record 83 covers a different field, but the pending D01 proposal M62 targets this sentence, so use only one replacement.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2022-Optimizing_natural_fertility_a_committee_opinion.txt",
+      "quote": "A study of 949 volunteers comparing urinary luteinizing\nhormone (LH) testing with multiple different downloadable\ncalendar apps revealed a maximum accuracy of 21% in predicting the day of ovulation (24).\n[…]\nAlthough numerous studies have validated the accuracy\nof methods for detecting the midcycle urinary LH surge\n(1, 2, 27), ovulation may occur any time within the 2 days\nthereafter (28, 29)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 45,
+    "finding": "review:M26",
+    "asset": "D13-024",
+    "verdict": "ADDED",
+    "old": "known risk factors (anovulation, tubal disease, male factor, endometriosis, age >=35)",
+    "new": "known risk factors (anovulation, tubal disease, male factor or endometriosis)",
+    "why": "Age 35 alone triggers the six-month threshold in the key, whereas the other listed conditions warrant immediate workup. D13 records 30–31 leave this field alone, and pending D01 proposal M65 makes the same edit.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/fertility-evaluation-of-infertile-women-a-committee-opinion-2026.txt",
+      "quote": "An infertility evaluation should be initiated, in heterosexual couples having regular unprotected intercourse without known factors for infertility, at 12 months in women <35 years of age and at 6 months in women aged ≥35 years. In women >40 years, a more immediate evaluation may be warranted.\nAn infertility evaluation should be initiated immediately if there is a known medical history that is associated with infertility."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 46,
+    "finding": "review:M33",
+    "asset": "TS-D05-08",
+    "verdict": "ADDED",
+    "old": "AMH is the best single predictor of the number of oocytes retrieved during controlled ovarian stimulation, surpassing age, FSH, and AFC for this purpose.",
+    "new": "AMH and AFC are comparable predictors of oocyte yield during controlled ovarian stimulation.",
+    "why": "The claim that AMH surpasses AFC contradicts ASRM’s comparison and record 31. In sections[3] and its table, the consistent comparison is “comparable to AFC”.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2020-Testing_and_interpreting_measures_of_ovarian_reserve.txt",
+      "quote": "AFC and AMH have been shown in multiple studies to be\nequivalent (23). When performed in an experienced center,\nAFC is a reasonable alternative to AMH.\n[…]\nThe ability of AMH and AFC to predict oocyte yield as well as\npoor and excessive response to gonadotropin stimulation in\nassisted reproductive technologies has been well demonstrated in numerous studies (33–35)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 47,
+    "finding": "review:M34",
+    "asset": "D05-001",
+    "verdict": "ADDED",
+    "old": "Three landmark trials (EAGER, Time to Conceive, AMIGOS) prove low AMH does not predict natural fertility",
+    "new": "Low AMH was associated with similar natural pregnancy rates in EAGeR and Time to Conceive. In AMIGOS it did not predict pregnancy after OS/IUI.",
+    "why": "The pearl counts AMIGOS as a natural conception study and Time to Conceive as a trial. For consistency the editor should also change the lead-in in back.explanation to “Three studies examined ovarian reserve markers and pregnancy in different settings”.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2020-Testing_and_interpreting_measures_of_ovarian_reserve.txt",
+      "quote": "The EAGER (Effects of Aspirin in Gestation and Reproduction) trial enrolled women aged 18–40 years with a history\nof one or more pregnancy losses (N ¼ 1,202). Women with\nlow AMH levels (<1 ng/mL) had similar cumulative pregnancy rates as women with normal values (1.0–3.5 ng/mL)\n(24). The Time to Conceive study, including a prospective\ncohort of 750 women aged 30–44 years without known history of or risk factors for infertility, found that women with\nlow AMH levels (<0.7 ng/mL) or high FSH values (>10 IU/\nL) had similar cumulative pregnancy rates after 6 and 12 cycles of attempting pregnancy compared with women with\nnormal levels (25).\n[…]\nRecently, a secondary analysis of the AMIGOS (Assessment\nof Multiple Intrauterine Gestations from Ovarian\nStimulation) trial, a randomized clinical trial that enrolled\n900 women with unexplained infertility and treated them\nwith OS/IUI, found that AMH did not predict pregnancy\nrates after OS/IUI (32)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 48,
+    "finding": "review:M35",
+    "asset": "TT-D05-01",
+    "verdict": "ADDED",
+    "old": "Three landmark studies (EAGER, Time to Conceive, AMIGOS): low AMH does NOT predict reduced natural fertility.",
+    "new": "EAGeR and Time to Conceive found similar natural pregnancy rates with low AMH. AMIGOS found AMH did not predict pregnancy after OS/IUI.",
+    "why": "The recap assigns an unassisted conception outcome to all three studies, contradicting the tutorial’s own description of stimulated IUI in AMIGOS.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2020-Testing_and_interpreting_measures_of_ovarian_reserve.txt",
+      "quote": "The EAGER (Effects of Aspirin in Gestation and Reproduction) trial enrolled women aged 18–40 years with a history\nof one or more pregnancy losses (N ¼ 1,202). Women with\nlow AMH levels (<1 ng/mL) had similar cumulative pregnancy rates as women with normal values (1.0–3.5 ng/mL)\n(24). The Time to Conceive study, including a prospective\ncohort of 750 women aged 30–44 years without known history of or risk factors for infertility, found that women with\nlow AMH levels (<0.7 ng/mL) or high FSH values (>10 IU/\nL) had similar cumulative pregnancy rates after 6 and 12 cycles of attempting pregnancy compared with women with\nnormal levels (25).\n[…]\nRecently, a secondary analysis of the AMIGOS (Assessment\nof Multiple Intrauterine Gestations from Ovarian\nStimulation) trial, a randomized clinical trial that enrolled\n900 women with unexplained infertility and treated them\nwith OS/IUI, found that AMH did not predict pregnancy\nrates after OS/IUI (32)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 49,
+    "finding": "review:M36",
+    "asset": "TS-D05-08",
+    "verdict": "ADDED",
+    "old": "Three landmark trials demonstrate that low AMH does not predict inability to conceive naturally.",
+    "new": "Two studies examined AMH and unassisted conception, and a third assessed pregnancy after OS/IUI.",
+    "why": "The paragraph groups a prospective cohort and an OS/IUI trial under three natural conception trials. The new opening matches the three study descriptions that follow.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2020-Testing_and_interpreting_measures_of_ovarian_reserve.txt",
+      "quote": "The EAGER (Effects of Aspirin in Gestation and Reproduction) trial enrolled women aged 18–40 years with a history\nof one or more pregnancy losses (N ¼ 1,202). Women with\nlow AMH levels (<1 ng/mL) had similar cumulative pregnancy rates as women with normal values (1.0–3.5 ng/mL)\n(24). The Time to Conceive study, including a prospective\ncohort of 750 women aged 30–44 years without known history of or risk factors for infertility, found that women with\nlow AMH levels (<0.7 ng/mL) or high FSH values (>10 IU/\nL) had similar cumulative pregnancy rates after 6 and 12 cycles of attempting pregnancy compared with women with\nnormal levels (25).\n[…]\nRecently, a secondary analysis of the AMIGOS (Assessment\nof Multiple Intrauterine Gestations from Ovarian\nStimulation) trial, a randomized clinical trial that enrolled\n900 women with unexplained infertility and treated them\nwith OS/IUI, found that AMH did not predict pregnancy\nrates after OS/IUI (32)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 50,
+    "finding": "review:M37",
+    "asset": "D05-018",
+    "verdict": "ADDED",
+    "old": "AMH does NOT predict IUI success -- three major trials (AMIGOS, EAGER, Time to Conceive) are definitive",
+    "new": "In AMIGOS, AMH did not predict pregnancy after OS/IUI for unexplained infertility.",
+    "why": "Only AMIGOS addressed stimulated IUI among the three studies named. ASRM explicitly calls for further research, so the claim of three definitive IUI trials fails on both counts.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2020-Testing_and_interpreting_measures_of_ovarian_reserve.txt",
+      "quote": "Recently, a secondary analysis of the AMIGOS (Assessment\nof Multiple Intrauterine Gestations from Ovarian\nStimulation) trial, a randomized clinical trial that enrolled\n900 women with unexplained infertility and treated them\nwith OS/IUI, found that AMH did not predict pregnancy\nrates after OS/IUI (32). In summary, the best evidence to\ndate suggests that markers of ovarian reserve do not predict\nthe likelihood of success following OS/IUI; however, further\nresearch is needed."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 51,
+    "finding": "review:M38",
+    "asset": "D05-018",
+    "verdict": "ADDED",
+    "old": "over 12 months.",
+    "new": "over a maximum of six menstrual cycles.",
+    "why": "The EAGeR protocol limited attempts to six menstrual cycles. Follow-up during an ensuing pregnancy does not extend the time allowed for conception.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/24118062/",
+      "quote": "Follow-up continued for ≤6 menstrual cycles while attempting to conceive."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 52,
+    "finding": "review:M39",
+    "asset": "D05-036",
+    "verdict": "ADDED",
+    "old": "The recommended autoimmune tests for non-iatrogenic POI of unknown cause are: (1) 21-hydroxylase autoantibodies (21OH-Abs) -- the primary autoimmune screening test, and (2) TSH -- for thyroid autoimmunity screening, repeated every 5 years.",
+    "new": "Screen for 21-hydroxylase autoantibodies (21OH-Abs) in POI of unknown cause. Assess thyroid function with TSH in all women at POI diagnosis, then every 5 years or when symptoms arise.",
+    "why": "The answer misclassifies TSH as a thyroid autoimmunity test. The unknown-cause restriction applies to 21OH-Abs, while thyroid function is assessed at diagnosis as the explanation indicates.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2024-POI_Guideline.txt",
+      "quote": "Screening for 21-hydroxylase autoantibodies\n(21OH-Abs) should be performed in women\nwith POI of unknown cause.\n[…]\nThyroid function should be assessed by\nmeasuring thyroid-stimulating hormone\n(TSH) at POI diagnosis. TSH measurement\nshould be repeated every 5 years or when\nsymptoms arise."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 53,
+    "finding": "review:M40",
+    "asset": "TS-D05-12",
+    "verdict": "ADDED",
+    "old": "4. If genetic tests normal: autoimmune tests\n   - 21-hydroxylase autoantibodies (21OH-Abs) -- screen in POI of UNKNOWN CAUSE only\n   - TSH at diagnosis and every 5 years",
+    "new": "4. Assess thyroid function with TSH in all patients at POI diagnosis, then every 5 years or when symptoms arise.\n   - Screen for 21-hydroxylase autoantibodies (21OH-Abs) in POI of unknown cause.",
+    "why": "The step makes normal genetics a prerequisite for TSH screening, contradicting the guideline and the table below it. In knowCold[9] the editor should also replace “autoimmune (21OH-Abs, TSH) third -> idiopathic” with “autoimmune (21OH-Abs) third -> idiopathic. Check TSH at diagnosis in all POI”.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2024-POI_Guideline.txt",
+      "quote": "Screening for 21-hydroxylase autoantibodies\n(21OH-Abs) should be performed in women\nwith POI of unknown cause.\n[…]\nThyroid function should be assessed by\nmeasuring thyroid-stimulating hormone\n(TSH) at POI diagnosis. TSH measurement\nshould be repeated every 5 years or when\nsymptoms arise."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 54,
+    "finding": "review:M41",
+    "asset": "TS-D05-08",
+    "verdict": "ADDED",
+    "old": "AMH-based dose individualization has been shown in the OPTIMIST trial to reduce OHSS without compromising live birth rates.",
+    "new": "In OPTIMIST, AFC-based FSH dosing reduced mild and moderate OHSS with similar cumulative live birth rates. AMH was assessed post hoc.",
+    "why": "OPTIMIST assigned the dosing strategies by AFC. The AMH analysis suggested similar results, but presenting it as an intervention tested in the trial misidentifies the allocation marker (https://pubmed.ncbi.nlm.nih.gov/29121350/).",
+    "source": {
+      "doc": "",
+      "file": "https://pure.amsterdamumc.nl/en/publications/individualized-fsh-dosing-based-on-ovarian-reserve-testing-in-wom/",
+      "quote": "AFC-based individualized FSH dosing\n[…]\nAMH post-hoc as a biomarker to individualize treatment.\n[…]\nIndividualized dosing reduced the occurrence of mild and moderate ovarian hyperstimulation syndrome"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 55,
+    "finding": "review:M44",
+    "asset": "TS-D05-13",
+    "verdict": "ADDED",
+    "old": "DHEA and CoQ10 may be offered",
+    "new": "ESHRE 2025 recommends against DHEA before or during ovarian stimulation in low responders. CoQ10 may be offered",
+    "why": "Offering DHEA on the premise that there is no definitive recommendation conflicts with ESHRE’s strong recommendation against its use. Retain the separate CoQ10 caveat unchanged.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "Use of DHEA before and/or during ovarian stimulation is\nnot recommended for low responders. [updated]\n\nStrong"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 56,
+    "finding": "review:M52",
+    "asset": "TS-D05-11",
+    "verdict": "ADDED",
+    "old": "(the recommendation threshold for surgical consideration is endometriomas >4 cm, where access for oocyte retrieval and infection risk from transovarian aspiration become relevant)",
+    "new": "(ASRM 2012 suggested considering surgery for endometriomas >4 cm for histologic confirmation, follicle access or possible improvement in ovarian response)",
+    "why": "The overview attributes a size-specific infection rationale to ASRM that conflicts with settled record 34. The opinion gives histology, access and possible improvement in ovarian response as reasons to consider surgery above 4 cm.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "However, if\nthe endometrioma is large (>4 cm), surgery should be considered to conﬁrm the diagnosis histologically, to improve access\nto follicles during oocyte retrieval, and possibly to improve\novarian response."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  }
+]

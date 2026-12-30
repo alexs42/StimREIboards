@@ -1,0 +1,1109 @@
+[
+  {
+    "n": 1,
+    "finding": "D11-F001, D11-F002",
+    "asset": "D11-011",
+    "verdict": "PARTLY",
+    "old": "A sperm donor tests positive for syphilis on screening.",
+    "new": "An intended father providing sperm for a gestational carrier cycle tests positive for syphilis on screening.",
+    "why": "Every other field of this card is taken from the gestational carrier opinion (verbal consent of intended parents and GC, GC counseling, 3-month deferral), but the stem names a sperm donor, for whom the 2024 donation guidance gives 12 months and, if nondirected, bars use of ineligible tissue. Naming the actor the GC opinion covers makes the key, the answer and the key number correct as written; renumbering instead would have changed four fields and left the first distractor (12-month quarantine) too close to the answer.",
+    "source": {
+      "doc": "ASRM Practice Committee. Recommendations for practices using gestational carriers: a committee opinion. Fertil Steril 2022;118:65-74",
+      "file": "src/asrm_flow/CommOp-2022-Recommendations_for_practices_using_gestational_carriers_a.txt",
+      "quote": "Individuals found to be positive for syphilis, Neisseria gonorrhoeae, or Chlamydia trachomatis should be treated, retested, and deferred from creating embryos for use in a GC for 3 months after documentation that treatment was successful before being reconsidered."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 2,
+    "finding": "D11-F001",
+    "asset": "D11-011",
+    "verdict": "PARTLY",
+    "old": "STI deferral post-treatment: 3 months",
+    "new": "STI deferral before creating embryos for a GC: 3 months post-treatment (gamete donors: 12 months)",
+    "why": "The bare number contradicted D11-005 and D11-024 (12 months). Three months is the GC opinion's rule for genetic contributors creating embryos for a GC; for donors the 2024 donation guidance gives 12 months. The key number now names both populations.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Donors found to be positive for syphilis, Neisseria gonorrhoeae, or Chlamydia trachomatis should be treated, retested, and deferred from donation for 12 months after documentation that treatment was successful before being reconsidered."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 3,
+    "finding": "D11-F001",
+    "asset": "TS-D11-02",
+    "verdict": "CONFIRMED",
+    "old": "deferred for 3 months post-treatment",
+    "new": "deferred for 12 months post-treatment",
+    "why": "This is the sperm donation topic and the sentence is about donors; the same section already gives a 12-month deferral for STI treatment. The 2024 donation guidance defers donors for 12 months; 3 months is the GC opinion's figure for genetic contributors.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Donors found to be positive for syphilis, Neisseria gonorrhoeae, or Chlamydia trachomatis should be treated, retested, and deferred from donation for 12 months after documentation that treatment was successful before being reconsidered."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 4,
+    "finding": "D11-F001",
+    "asset": "TS-D11-04",
+    "verdict": "CONFIRMED",
+    "old": "Syphilis, gonorrhea, or chlamydia positive results require treatment, retesting, and a 3-month deferral post-treatment.",
+    "new": "For gamete donors who test positive for syphilis, gonorrhea, or chlamydia, ASRM recommends treatment, retesting, and deferral from donation for 12 months after documented treatment success.",
+    "why": "The embryo donation topic cites the donation guidance, not the GC opinion. The donation guidance gives 12 months; it contains no 3-month deferral.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "May use ineligible embryos when tissue is\nlabeled appropriately\nand recipients consented […] Donors found to be positive for syphilis, Neisseria gonorrhoeae, or Chlamydia trachomatis should be treated,\nretested, and deferred from donation for 12 months after\ndocumentation that treatment was successful before being\nreconsidered."
+    },
+    "authorNew": "a 12-month deferral post-treatment",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose a text of its own. The paragraph concerns embryos already created by sexually intimate partners. Changing only the number would impose a waiting period on those embryos despite Table 3, so the sentence specifies which donors are deferred and when the interval begins."
+    }
+  },
+  {
+    "n": 5,
+    "finding": "D11-F001",
+    "asset": "TT-D11-01",
+    "verdict": "CONFIRMED",
+    "old": "deferred for 3 months post-treatment",
+    "new": "deferred for 12 months post-treatment",
+    "why": "The example is a sperm donor, and step 4 of the same tutorial already teaches 12 months for treated syphilis, gonorrhea or chlamydia. The 2024 donation guidance defers donors for 12 months.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Donors found to be positive for syphilis, Neisseria gonorrhoeae, or Chlamydia trachomatis should be treated, retested, and deferred from donation for 12 months after documentation that treatment was successful before being reconsidered."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 6,
+    "finding": "D11-F001",
+    "asset": "D11-005",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "D11-005, D11-024 and TS-D11-05 give a 12-month deferral after STI treatment for donors. That is what the 2024 donation guidance says; no change.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Individuals who had or have been treated for syphilis, gonorrhea, or chlamydia within the preceding 12 months. Deferral of donors is not necessary when there is evidence of successful treatments >12 months ago."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 7,
+    "finding": "D11-F002",
+    "asset": "TS-D11-02",
+    "verdict": "PARTLY",
+    "old": "does not mean excluded -- embryos from ineligible contributors can be transferred with appropriate labeling and verbal consent from all parties",
+    "new": "bars nondirected donation but does not mean excluded for a directed donor -- tissue from an ineligible directed donor can be used with appropriate labeling and consent from both parties",
+    "why": "In a topic about sperm donors the unqualified sentence says an ineligible nondirected donor's tissue can be used with consent. The donation guidance allows that only for directed donation; a nondirected donor must be eligible.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "When a donor is deemed ‘‘ineligible’’ on the basis of the FDA guidance detailed below, the tissue cannot be used for a nondirected (anonymous) donation. However, for a directed or known donation, the ‘‘ineligible’’ tissue may be used when both parties are aware of the theoretical infectious or genetic risk and consent to move forward with the donation."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 8,
+    "finding": "D11-F002",
+    "asset": "TS-D11-02",
+    "verdict": "PARTLY",
+    "old": "'Ineligible' does NOT mean excluded -- embryos from ineligible donors CAN be used with informed consent and labeling",
+    "new": "'Ineligible' does NOT mean excluded for a directed donor -- tissue from ineligible directed donors CAN be used with informed consent and labeling; nondirected donors must be eligible",
+    "why": "Same statement as record 7, in the board-trap list of the sperm donation topic. For a nondirected sperm donor the FDA requirement in Table 1 is 'Must be eligible to use tissue'.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Directed donors who test positive or demonstrate a risk factor for a hereditary disease are determined ‘‘ineligible’’ for nondirected donation. However, they are not prohibited from being used for directed donation according to current FDA rules, provided that both parties are aware of the theoretical infectious or genetic risk and consent to move forward with the donation."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 9,
+    "finding": "D11-F002",
+    "asset": "TT-D11-01",
+    "verdict": "PARTLY",
+    "old": "FDA 'ineligible' does NOT mean excluded. Embryos from ineligible contributors",
+    "new": "FDA 'ineligible' does NOT mean excluded, except that nondirected sperm and oocyte donors must be eligible. Embryos from other ineligible contributors",
+    "why": "The donor screening tutorial states the rule without its one exception. The donation guidance: ineligible tissue cannot be used for nondirected donation; Tables 1 and 2 give 'must be eligible to use tissue' for nondirected sperm and oocyte donors.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "When a donor is deemed ‘‘ineligible’’ on the basis of the FDA guidance detailed below, the tissue cannot be used for a nondirected (anonymous) donation. However, for a directed or known donation, the ‘‘ineligible’’ tissue may be used when both parties are aware of the theoretical infectious or genetic risk and consent to move forward with the donation."
+    },
+    "authorNew": "FDA 'ineligible' does NOT mean excluded, except that nondirected sperm and oocyte donors must be eligible. Embryos",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. I accept agy’s shorter amendment. The immediately following transfer rule would otherwise include embryos made from ineligible nondirected gamete donors. The added word “other” preserves the eligibility requirement, and the existing carrier clause is conditional."
+    }
+  },
+  {
+    "n": 10,
+    "finding": "D11-F002",
+    "asset": "TT-D11-01",
+    "verdict": "PARTLY",
+    "old": "'Ineligible' does NOT mean excluded -- informed consent allows transfer.",
+    "new": "'Ineligible' does NOT mean excluded for directed donation or GC transfer -- labeling and informed consent allow use; nondirected donors must be eligible.",
+    "why": "Summary line of the same tutorial; same unqualified statement as record 9, and it omitted the labeling that both documents require.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Nondirected (anonymous): must be eligible to use tissue U Directed: may use ineligible tissue, but must label and consent appropriately"
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 11,
+    "finding": "D11-F002",
+    "asset": "DEF-049",
+    "verdict": "PARTLY",
+    "old": "does NOT mean excluded; acceptable with informed consent",
+    "new": "does NOT mean excluded for directed donation or GC transfer (acceptable with labeling and informed consent); nondirected sperm or oocyte donation requires an eligible donor",
+    "why": "The definition repeats the GC opinion's sentence, which is true of genetic contributors in a GC arrangement, but as a stand-alone definition of FDA-ineligible donor tissue it omits that such tissue cannot be used for nondirected donation.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "When a donor is deemed ‘‘ineligible’’ on the basis of the FDA guidance detailed below, the tissue cannot be used for a nondirected (anonymous) donation. However, for a directed or known donation, the ‘‘ineligible’’ tissue may be used when both parties are aware of the theoretical infectious or genetic risk and consent to move forward with the donation."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 12,
+    "finding": "D11-F002",
+    "asset": "TS-D11-04",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "TS-D11-04 is about donated embryos created by a sexually intimate couple. For embryo donation, directed or nondirected, Table 3 of the donation guidance allows ineligible embryos with labeling and recipient consent, so the three 'ineligible' statements in this topic stand.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813 (Table 3, embryo donor, directed or nondirected)",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "May use ineligible embryos when tissue is labeled appropriately and recipients consented"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 13,
+    "finding": "D11-F003",
+    "asset": "D11-011",
+    "apply": false,
+    "verdict": "ALREADY-FIXED",
+    "why": "The U=U eligibility pathway is gone. The edge case now reads that an HIV-positive person is not eligible for nondirected donation and that an undetectable viral load concerns sexual transmission; both statements match the sources. Nothing further to change.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Individuals who initially test positive (except for treated syphilis, Neisseria gonorrhoeae, or Chlamydia trachomatis, as described above) are not eligible for nondirected (anonymous) donations."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 14,
+    "finding": "D11-F004",
+    "asset": "D11-013",
+    "verdict": "PARTLY",
+    "old": "the risk of clinical disease in the newborn is low (~1%) and no significant illness or abnormality has been reported",
+    "new": "the associated risk of newborn CMV infection is low (~1%), and such infants appear to have no significant illness or abnormality",
+    "why": "The 1% figure is the risk of newborn CMV infection, as the key, the answer and the key number of this card say. The explanation alone attached it to clinical disease.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "the associated risk of newborn CMV infection is approximately 1%, and such infants appear to have no signiﬁcant illness or other abnormality."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 15,
+    "finding": "D11-F004",
+    "asset": "KN-199",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "KN-199 and TS-D11-02 give about 1% as the risk of newborn CMV infection, which is the source's endpoint. No change.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "the associated risk of newborn CMV infection is approximately 1%, and such infants appear to have no signiﬁcant illness or other abnormality."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 16,
+    "finding": "D11-F005",
+    "asset": "D11-023",
+    "verdict": "CONFIRMED",
+    "old": "Exclude oocyte donors with a personal history of ASD or a first-degree relative with ASD, including directed donors",
+    "new": "Exclude nondirected oocyte donors with a first-degree relative with ASD, but offer genetic counselor assessment for a directed donor",
+    "why": "The vignette is a sister acting as a directed donor. The ASD criterion sits under 'Nondirected (anonymous) donor eligibility', and the guidance says these criteria may not be appropriate for directed donors, for whom it recommends a genetic counselor's family history assessment.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "It may not be appropriate to apply the above donor eligibility criteria to directed egg and sperm donors; however, it is strongly recommended that clinics and agencies offer recipients the option of a family history assessment of their directed donor with a certiﬁed genetic counselor."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 17,
+    "finding": "D11-F005",
+    "asset": "D11-023",
+    "verdict": "CONFIRMED",
+    "old": "Exclude oocyte donors with affected relatives only when the donation is nonidentified rather than directed",
+    "new": "Exclude oocyte donors with a first-degree relative with ASD whether the donation is directed or nondirected",
+    "why": "After record 16 this distractor would have been true. It now carries the former keyed position, which the guidance does not support for a directed donor.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "It may not be appropriate to apply the above donor eligibility criteria to directed egg and sperm donors; however, it is strongly recommended that clinics and agencies offer recipients the option of a family history assessment of their directed donor with a certiﬁed genetic counselor."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 18,
+    "finding": "D11-F005",
+    "asset": "D11-023",
+    "verdict": "CONFIRMED",
+    "old": "Yes, she should be excluded. ASRM guidelines exclude oocyte donors with a personal history of ASD OR a first-degree relative with ASD. This applies to both identified and nonidentified donors.",
+    "new": "Not automatically. ASRM guidance excludes nondirected oocyte donors with a personal history of ASD OR a first-degree relative with ASD, but states that it may not be appropriate to apply these eligibility criteria to directed donors. The recipients should be offered a family history assessment of the directed donor with a certified genetic counselor and give informed consent before proceeding.",
+    "why": "'This applies to both identified and nonidentified donors' is contradicted by the guidance, which limits the family-history criteria to nondirected donors and asks for counseling and informed consent when a desired donor does not meet them.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Donors with a personal history of an autism spectrum disorder or a ﬁrst-degree relative with an autism spectrum disorder should be excluded. [...] Recipients should provide informed consent to proceed with a donor whose family history contains significant health risks to the donor-conceived offspring."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 19,
+    "finding": "D11-F005",
+    "asset": "D11-023",
+    "verdict": "CONFIRMED",
+    "old": "The exclusion applies even though the intended mother (recipient) shares the same family history -- the guideline addresses the donor's eligibility, not the recipient's genetic background.",
+    "new": "The family-history exclusion criteria are minimal standards for nondirected donors -- for a directed donor, ASRM strongly recommends offering recipients a family history assessment with a certified genetic counselor.",
+    "why": "The pearl restated the wrong rule (automatic exclusion of the directed sister). The 2022 terminology opinion gives sister-to-sister egg donation as its example of recipients waiving exclusion criteria for a directed donor.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "The intentions of the above eligibility criteria are to assist clinics and agencies in developing minimal standards for nondirected donor eligibility and to safeguard recipients from selecting a donor whose family history suggests excessive genetic risks for offspring without appropriate counseling or informed consent."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 20,
+    "finding": "D11-F005",
+    "asset": "D11-023",
+    "verdict": "CONFIRMED",
+    "old": "Approving the donor because she herself does not have ASD. A first-degree relative with ASD is sufficient for exclusion per ASRM.",
+    "new": "Applying the nondirected exclusion automatically to a directed donor. A first-degree relative with ASD excludes a nondirected donor per ASRM; a directed donor calls for genetic counselor assessment and recipient informed consent.",
+    "why": "The board trap taught the opposite of the corrected answer. It now states the error the vignette is built to catch.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "It may not be appropriate to apply the above donor eligibility criteria to directed egg and sperm donors; however, it is strongly recommended that clinics and agencies offer recipients the option of a family history assessment of their directed donor with a certiﬁed genetic counselor."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 21,
+    "finding": "D11-F005",
+    "asset": "D11-007",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "D11-007, TS-D11-01 and the TT-D11-01 scenario do not say the donor is directed and do not extend the criteria to directed donors. For an unspecified (nondirected) donor a first-degree relative with serious mental illness or ASD is an exclusion, as they state.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Donors with a personal history of an autism spectrum disorder or a ﬁrst-degree relative with an autism spectrum disorder should be excluded."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 22,
+    "finding": "D11-F006",
+    "asset": "D11-024",
+    "verdict": "PARTLY",
+    "old": "for sexually intimate partners because",
+    "new": "when both parties are aware of the risk and consent, because",
+    "why": "A sexually intimate partner is not a donor, so 'directed donors for sexually intimate partners' is a contradiction and wrongly puts partner treatment under donor eligibility labeling. What allows use of an ineligible directed donor is awareness and consent of both parties; the rest of the edge case stands.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Donors are deﬁned as individuals who are not sexually intimate partners of the recipients; donor eligibility determination is required for donor sperm, donor oocytes, donor embryos, and sperm and oocyte sources when planning to use a gestational carrier."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 23,
+    "finding": "D11-F006",
+    "asset": "D11-031",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "D11-031, D11-003 and TS-D11-02 treat sexually intimate partners as outside donor rules (fresh semen only for intimate partners), and TS-D11-08 describes directed donation without calling partners donors. All match the guidance.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Donors are deﬁned as individuals who are not sexually intimate partners of the recipients; donor eligibility determination is required for donor sperm, donor oocytes, donor embryos, and sperm and oocyte sources when planning to use a gestational carrier."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 24,
+    "finding": "D11-F007",
+    "asset": "D11-026",
+    "verdict": "CONFIRMED",
+    "old": "in a population of 800,000, 25 offspring from one donor creates approximately a 1/3,200 carrier frequency, yielding a consanguinity risk of approximately 1 in 10 million per random mating",
+    "new": "it has been suggested that in a population of 800,000, limiting a single donor to no more than 25 births would avoid any significant increased risk of inadvertent consanguineous conception",
+    "why": "The guidance gives no carrier frequency and no risk figure, and 25/800,000 is 1/32,000, not 1/3,200. The invented calculation is replaced by the guidance's own statement of the rationale.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "It has been suggested that in a population of 800,000, limiting a single donor to no more than 25 births would avoid any signiﬁcant increased risk of inadvertent consanguineous conception (11)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 25,
+    "finding": "D11-F007",
+    "asset": "D11-026",
+    "apply": false,
+    "verdict": "UNVERIFIED",
+    "why": "The mechanism field describes a risk model (shared donor parent multiplied by recessive homozygosity) without numbers. The guidance gives no derivation and none is in src/, so I could neither confirm nor replace it and left it.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "It has been suggested that in a population of 800,000, limiting a single donor to no more than 25 births would avoid any signiﬁcant increased risk of inadvertent consanguineous conception (11)."
+    },
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting chose codex's text. Record 24 concerns inadvertent conception between relatives, which does not depend on offspring homozygosity. ASRM allows adjustment of the limit, and Serre et al. modeled consanguineous births and recessive disease separately (https://pubmed.ncbi.nlm.nih.gov/24345578/)."
+    }
+  },
+  {
+    "n": 26,
+    "finding": "D11-F008",
+    "asset": "D11-027",
+    "verdict": "CONFIRMED",
+    "old": "Allow cross-border reproductive care with legal counseling, anti-exploitation safeguards, verified medical standards, and ASRM-level screening",
+    "new": "Allow cross-border reproductive care with accurate answers to patient questions, conflict-of-interest disclosure, and referral for legal advice",
+    "why": "The opinion places no duty on the departure-country physician to verify overseas standards or to secure ASRM-level screening. Its duties are to answer accurately, not to misinform, to disclose conflicts and to recommend qualified legal advice.",
+    "source": {
+      "doc": "ASRM Ethics Committee. Cross-border reproductive care: an Ethics Committee opinion. Fertil Steril 2022;117:954-62",
+      "file": "src/asrm_flow/EthicsOp-2022-Cross-border_reproductive_care.txt",
+      "quote": "Physicians in departure countries have no independent duty to inform patients about opportunities for CBRC, but they must not misinform patients when responding to questions about ART options abroad."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 27,
+    "finding": "D11-F008",
+    "asset": "D11-027",
+    "verdict": "CONFIRMED",
+    "old": "considers cross-border reproductive care ethically permissible but emphasizes safeguards: informed consent about legal differences between jurisdictions, ensuring the carrier/donor is not exploited, verification of medical standards at the foreign facility, legal counseling on parentage recognition in the home jurisdiction, and screening that meets ASRM standards regardless of location.",
+    "new": "does not prohibit cross-border reproductive care; it describes its benefits and potential harms and defines limited physician duties. The departure-country physician has no independent duty to raise CBRC or to investigate the risks or benefits of treatment abroad, but when asked must present his or her knowledge accurately, must not misinform, and must disclose any conflict of interest such as a financial interest in an overseas program. Patients should be advised to consult qualified legal experts on the law of both the destination country and the home jurisdiction, including parentage, immigration, and citizenship.",
+    "why": "Verification of the foreign facility's standards, ASRM-standard screening abroad and a duty to prevent exploitation are not in the opinion, which says the departure-country physician has no duty to investigate treatment abroad. The replacement lists the duties the opinion does state.",
+    "source": {
+      "doc": "ASRM Ethics Committee. Cross-border reproductive care: an Ethics Committee opinion. Fertil Steril 2022;117:954-62",
+      "file": "src/asrm_flow/EthicsOp-2022-Cross-border_reproductive_care.txt",
+      "quote": "If a patient asks a treating physician about options for care abroad, the provider has an ethical duty to accurately present his or her knowledge about those options. [...] A physician has a duty to disclose any conﬂicts of interest, such as ﬁnancial interests in an overseas ART program."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 28,
+    "finding": "D11-F008",
+    "asset": "D11-027",
+    "verdict": "CONFIRMED",
+    "old": "The provider's obligation extends to ensuring the foreign arrangement meets basic ethical standards even though they cannot control overseas practices.",
+    "new": "The departure-country provider has no independent duty to investigate the risks or benefits of treatment abroad, but must answer questions accurately and disclose conflicts of interest.",
+    "why": "The sentence states the opposite of the opinion.",
+    "source": {
+      "doc": "ASRM Ethics Committee. Cross-border reproductive care: an Ethics Committee opinion. Fertil Steril 2022;117:954-62",
+      "file": "src/asrm_flow/EthicsOp-2022-Cross-border_reproductive_care.txt",
+      "quote": "that patient and has no duty to be informed about or disclose the risks and beneﬁts of such treatment. If a physician possesses special knowledge about a particular provider or service about which the patient inquires, a duty arises not to misinform the patient or present false information. [...] physician has no independent duty to investigate the risks or beneﬁts of treatment abroad."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 29,
+    "finding": "D11-F008",
+    "asset": "D11-027",
+    "verdict": "CONFIRMED",
+    "old": "The US physician is not absolved of ethical responsibility because the care occurs overseas. ASRM expects physicians to counsel patients about risks and verify basic ethical standards.",
+    "new": "The US (departure-country) physician has no duty to research or verify overseas care, but must not misinform a patient who asks, must disclose conflicts of interest, and should recommend qualified legal advice.",
+    "why": "The pearl asserts a duty to counsel about risks abroad and to verify standards; the opinion denies both and asks instead for honesty, disclosure and a recommendation to seek legal advice.",
+    "source": {
+      "doc": "ASRM Ethics Committee. Cross-border reproductive care: an Ethics Committee opinion. Fertil Steril 2022;117:954-62",
+      "file": "src/asrm_flow/EthicsOp-2022-Cross-border_reproductive_care.txt",
+      "quote": "physicians who have no information about CBRC have no duty to research the option for inquiring patients, nor are they duty-bound to offer the possibility of CBRC as a treatment option. [...] The patients considering CBRC should seek advice from qualiﬁed legal experts who can provide guidance on legal aspects of such activity, and providers should recommend this to their CBRC patients."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 30,
+    "finding": "D11-F008",
+    "asset": "D11-027",
+    "verdict": "CONFIRMED",
+    "old": "Assuming ASRM prohibits CBRC. The position is permissible-with-safeguards, not prohibited.",
+    "new": "Assuming ASRM prohibits CBRC, or that the US physician must vet the overseas program. Neither is true: the physician may offer guidance, has no duty to investigate care abroad, and must not misinform.",
+    "why": "'Permissible-with-safeguards' repeats the framing corrected in records 26-29; the trap now names both errors.",
+    "source": {
+      "doc": "ASRM Ethics Committee. Cross-border reproductive care: an Ethics Committee opinion. Fertil Steril 2022;117:954-62",
+      "file": "src/asrm_flow/EthicsOp-2022-Cross-border_reproductive_care.txt",
+      "quote": "The physicians who are asked to assist patients considering ART travel may, but are not obliged to, offer guidance about the options for CBRC."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> REJECT",
+      "decision": "rejected",
+      "note": "Both reviewers: the original should stand. The original trap already rules out a blanket prohibition. Local standards, informed consent and legal advice are genuine safeguards. This sentence assigns no duty to vet the overseas program, so the new text would expand a defensible summary."
+    }
+  },
+  {
+    "n": 31,
+    "finding": "D11-F008",
+    "asset": "TS-D11-07",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "TS-D11-07, TS-D11-13 and TT-D11-03 describe the departure- and destination-country duties as the opinion does (no duty to inform or investigate, must not misinform, disclose conflicts, uphold local standards, refer for legal advice). No change.",
+    "source": {
+      "doc": "ASRM Ethics Committee. Cross-border reproductive care: an Ethics Committee opinion. Fertil Steril 2022;117:954-62",
+      "file": "src/asrm_flow/EthicsOp-2022-Cross-border_reproductive_care.txt",
+      "quote": "Physicians in departure countries have no independent duty to inform patients about opportunities for CBRC, but they must not misinform patients when responding to questions about ART options abroad."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 32,
+    "finding": "D11-F009",
+    "asset": "D11-028",
+    "verdict": "PARTLY",
+    "old": "Not unilaterally without following a defined protocol. ASRM Ethics Committee (EC-027, 2021) recommends: (1) documented good-faith contact efforts over an extended period, (2) review of the original consent/disposition agreement, (3) legal counsel review, (4) if no response after exhaustive attempts, the consent form's default disposition clause may be enacted. If no default was specified, the clinic should seek legal counsel or judicial determination before acting.",
+    "new": "Review the disposition agreement for instructions covering divorce and loss of contact. Follow applicable law and the clinic’s written policy developed with legal counsel. If no instructions apply, document reasonable contact efforts over a reasonable period. If the embryos then qualify as unclaimed, ASRM permits thawing without transfer. Reproductive donation and research each require specific prior written authorization for that use.",
+    "why": "The question asks about disposal and donation. The opinion answers them differently: unclaimed embryos without written instructions may be thawed without transfer, but may not be donated. The card required a court or counsel for disposal and never answered the donation half. D14-011 and TS-D14-10 already teach this distinction.",
+    "source": {
+      "doc": "",
+      "file": "https://www.asrm.org/practice-guidance/ethics-opinions/disposition-of-unclaimed-embryos-an-ethics-committee-opinion-2021/",
+      "quote": "These attempts should be documented clearly. […] the Committee recommends that programs seek legal advice in developing their policies concerning unclaimed embryos."
+    },
+    "authorNew": "If no written instructions exist, ASRM considers it ethically permissible to dispose of unclaimed embryos by removal from storage and thawing without transfer; without specific written instructions they may not be donated for reproductive use or used in research.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose a text of its own. ASRM advises obtaining legal advice when developing policy and documenting reasonable attempts to reach people without disposition instructions. The original sequence requires exhaustive outreach and individual legal review even where clear instructions exist."
+    }
+  },
+  {
+    "n": 33,
+    "finding": "D11-F009",
+    "asset": "D11-028",
+    "verdict": "PARTLY",
+    "old": "(embryos cannot be disposed without consent)",
+    "new": "(unclaimed embryos may not be donated for reproduction or research without prior written instructions)",
+    "why": "Consent is not a prerequisite for disposing of unclaimed embryos; it is the prerequisite for donating them.",
+    "source": {
+      "doc": "ASRM Ethics Committee. Disposition of unclaimed embryos: an Ethics Committee opinion. Fertil Steril 2021;116:48-53 (PubMed abstract; the full text is not in src/)",
+      "file": "PubMed PMID 34148589, doi 10.1016/j.fertnstert.2021.02.020",
+      "quote": "In such cases, programs or facilities may dispose of unclaimed embryos by removing them from storage and thawing without transfer. In the absence of specific written instructions, unclaimed embryos may not be donated to others for reproductive use or be used in research."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 34,
+    "finding": "D11-F009",
+    "asset": "D11-028",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "The question and the keyed option (follow the written disposition protocol after documented contact efforts; do not act unilaterally) remain the best of the four choices and agree with the opinion's call for written program policies. Left unchanged. Steps (1)-(3) of the answer, including 'legal counsel review', could not be checked: only the abstract was available.",
+    "source": {
+      "doc": "ASRM Ethics Committee. Disposition of unclaimed embryos: an Ethics Committee opinion. Fertil Steril 2021;116:48-53 (PubMed abstract; the full text is not in src/)",
+      "file": "PubMed PMID 34148589, doi 10.1016/j.fertnstert.2021.02.020",
+      "quote": "Programs should create and enforce written policies addressing the designation, retention, and disposal of unclaimed embryos."
+    },
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting chose agy's text. The key makes individual legal review a prerequisite and leaves the donation question unanswered. This choice alone follows the contact protocol and distinguishes disposal from donation, with the same opening verb and comparable length to the three distractors."
+    }
+  },
+  {
+    "n": 35,
+    "finding": "D11-F010",
+    "asset": "D11-028",
+    "verdict": "CONFIRMED",
+    "old": "transferring embryos with no chance of pregnancy to provide closure -- is ethically permissible as a disposition option.",
+    "new": "transferring embryos at a time or in a location where pregnancy is not expected to occur -- is ethically permissible at a patient's request, but never without the express written informed consent of the patient and anyone else with dispositional control.",
+    "why": "The opinion says pregnancy is 'not expected', not impossible, and lists ectopic and unintended pregnancy among the risks. It also bars compassionate transfer without written consent of everyone with dispositional control, which matters in a vignette where neither party responds.",
+    "source": {
+      "doc": "ASRM Ethics Committee. Compassionate transfer: patient requests for embryo transfer for nonreproductive purposes. Fertil Steril 2026;125:411-5",
+      "file": "src/asrm_flow/EthicsOp-2026-Compassionate_transfer_patient_requests_for_embryo_transfer.txt",
+      "quote": "Under no circumstances should compassionate transfer be performed without the express written informed consent of the patient into whom the embryos are being transferred and any other individual(s) who have dispositional control over the embryos."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 36,
+    "finding": "D11-F010",
+    "asset": "D11-028",
+    "verdict": "CONFIRMED",
+    "old": "at a time when implantation will not occur",
+    "new": "at a time or in a location where pregnancy is not expected to occur",
+    "why": "'Will not occur' is contradicted by the opinion, which names the remote possibilities of ectopic pregnancy and uterine implantation leading to miscarriage or unintended pregnancy.",
+    "source": {
+      "doc": "ASRM Ethics Committee. Compassionate transfer: patient requests for embryo transfer for nonreproductive purposes. Fertil Steril 2026;125:411-5",
+      "file": "src/asrm_flow/EthicsOp-2026-Compassionate_transfer_patient_requests_for_embryo_transfer.txt",
+      "quote": "Compassionate transfer refers to patient requests to transfer embryos into their bodies in a location or at a time when pregnancy is not expected to occur and reflects their personal preferences and values. [...] the remote possibilities of pelvic infection, ectopic pregnancy, and uterine implantation, leading to miscarriage or an unintended pregnancy."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 37,
+    "finding": "D11-F011",
+    "asset": "D11-029",
+    "verdict": "PARTLY",
+    "old": "Donor oocytes eliminate aneuploidy risk but NOT gestational risk.",
+    "new": "Donor oocytes eliminate the recipient's age-related aneuploidy risk but NOT gestational risk.",
+    "why": "The pearl dropped the qualifier that the explanation of the same card carries. Embryos from young oocytes are not free of aneuploidy, and the donation guidance ties cytogenetic risk to donor age (disclosure when the donor is over 34).",
+    "source": {
+      "doc": "Franasiak JM et al. Fertil Steril 2014;101:656-663.e1 (PubMed abstract, PMID 24355045)",
+      "file": "src/seminal_abstracts/batch_3.txt",
+      "quote": "CONCLUSION(S): The lowest risk for embryonic aneuploidy was between ages 26 and 30. Both younger and older age groups had higher rates of aneuploidy and an increased risk for more complex aneuploidies."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 38,
+    "finding": "D11-F011",
+    "asset": "D11-001",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "D11-001, TS-D11-01, TS-D11-09, TT-D11-01 and KN-190 say that a donor over 34 calls for disclosure of age-related cytogenetic risk. That matches the guidance and none of them says donor oocytes remove aneuploidy risk. The explanation of D11-029 ('eliminate the age-related aneuploidy risk') is qualified and was left.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "When a prospective donor is aged >34 years, the age of the donor should be revealed to the recipient as part of the informed consent discussion concerning cytogenetic risks and the effect of donor age on pregnancy rates."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 39,
+    "finding": "D11-F012",
+    "asset": "TS-D11-09",
+    "verdict": "CONFIRMED",
+    "old": "Contemporary data from high-volume programs show comparable clinical pregnancy rates and live birth rates between fresh and frozen donor oocyte cycles when vitrification survival exceeds 85-90% and a sufficient number of oocytes (typically 6-8 mature oocytes per cohort) are allocated. However, meta-analyses",
+    "new": "Contemporary data show per-transfer pregnancy rates that are not significantly different between fresh and previously vitrified donor oocyte cycles (ASRM 2021; Strength of Evidence B), but equivalence of live birth rates has not been established: 2013-2015 SART data showed higher live birth rates with fresh oocytes per recipient cycle start (51.1% vs. 39.7%) and per transfer (56.4% vs. 45.3%). Meta-analyses",
+    "why": "The guideline supports similar per-transfer pregnancy rates only and says live birth studies are still needed; the national registry analysis it cites favored fresh oocytes. The survival and allocation thresholds given as conditions for equivalence are not in the guideline.",
+    "source": {
+      "doc": "ASRM Practice Committee. Evidence-based outcomes after oocyte cryopreservation for donor oocyte in vitro fertilization and planned oocyte cryopreservation: a guideline. Fertil Steril 2021;116:36-47",
+      "file": "src/asrm_flow/PractG-2021-Evidence-based_outcomes_after_oocyte_cryopreservation_for_donor.txt",
+      "quote": "pregnancy rates per transfer between fresh and previously vitriﬁed donor oocytes are not signiﬁcantly different. Further studies that assess live birth rates are needed. [...] signiﬁcantly higher live birth rate with fresh vs. cryopreserved oocytes per recipient cycle start (51.1% vs. 39.7%, P< .0001) and per embryo transfer (56.4% vs. 45.3%, P< .0001)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 40,
+    "finding": "D11-F012",
+    "asset": "TS-D11-09",
+    "verdict": "CONFIRMED",
+    "old": "; 85-90%+ needed for comparable outcomes to fresh",
+    "new": "; per-transfer pregnancy rates not significantly different from fresh (live birth equivalence not established)",
+    "why": "The 85-90% survival threshold for 'comparable outcomes' is not in the guideline. The clause now states what the guideline found.",
+    "source": {
+      "doc": "ASRM Practice Committee. Evidence-based outcomes after oocyte cryopreservation for donor oocyte in vitro fertilization and planned oocyte cryopreservation: a guideline. Fertil Steril 2021;116:36-47",
+      "file": "src/asrm_flow/PractG-2021-Evidence-based_outcomes_after_oocyte_cryopreservation_for_donor.txt",
+      "quote": "It is recommended to tell recipients that previously cryopreserved donor oocytes are a reasonable option compared with fresh donor oocytes, given that there is good evidence that there are no signiﬁcant differences in per transfer pregnancy rates compared with fresh donor oocytes. (Strength of Evidence: B; Strength of Recommendation: Moderate)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 41,
+    "finding": "D11-F012",
+    "asset": "TS-D11-09",
+    "verdict": "CONFIRMED",
+    "old": "Comparable outcomes require vitrification survival >85-90% and sufficient oocyte allocation (6-8 mature oocytes); program-specific data matter.",
+    "new": "Per-transfer pregnancy rates are not significantly different (ASRM 2021), but live birth equivalence is not established and 2013-2015 SART data favored fresh oocytes (51.1% vs. 39.7% per recipient cycle start); program-specific data matter.",
+    "why": "Same invented equivalence criteria as record 39, in the board-trap truth.",
+    "source": {
+      "doc": "ASRM Practice Committee. Evidence-based outcomes after oocyte cryopreservation for donor oocyte in vitro fertilization and planned oocyte cryopreservation: a guideline. Fertil Steril 2021;116:36-47",
+      "file": "src/asrm_flow/PractG-2021-Evidence-based_outcomes_after_oocyte_cryopreservation_for_donor.txt",
+      "quote": "a retrospective analysis of the Society for Assisted Reproductive Technology data from 2013–2015 identiﬁed a signiﬁcantly higher live birth rate with fresh vs. cryopreserved oocytes per recipient cycle start (51.1% vs. 39.7%, P< .0001) and per embryo transfer (56.4% vs. 45.3%, P< .0001)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 42,
+    "finding": "D11-F013",
+    "asset": "TT-D11-01",
+    "verdict": "CONFIRMED",
+    "all": true,
+    "old": ">12 months since prior psych eval (or new contract)",
+    "new": ">24 months since prior psych eval (repeat donation)",
+    "why": "Both donor cells of the table (sperm donor, oocyte donor) carried the gestational carrier rule. For donors who return for further cycles the guidance sets the threshold at more than 24 months; 'new contract' belongs to gestational carriers.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "For donors who undergo additional treatment cycles, a new full evaluation is strongly recommended when >24 months have elapsed since the prior evaluation."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 43,
+    "finding": "D11-F013",
+    "asset": "D11-014",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "D11-014 and TT-D11-02 give the gestational carrier rule (new contract, or more than a year since the last evaluation), and TS-D11-02, TS-D11-03 and TS-D11-05 give 24 months for donors. All match their sources.",
+    "source": {
+      "doc": "ASRM Practice Committee. Recommendations for practices using gestational carriers: a committee opinion. Fertil Steril 2022;118:65-74",
+      "file": "src/asrm_flow/CommOp-2022-Recommendations_for_practices_using_gestational_carriers_a.txt",
+      "quote": "An evaluation should be administered any time a new surrogacy contract is initiated, and if an evaluation was conducted over a year before the new contract, a new evaluation should be conducted."
+    },
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "no-change",
+      "note": "Reviewers differed; vetting kept the author's text. The explanation and key number summarize screening for a prospective GC. In that context the new contract and one-year lookback are defensible shorthand for assessing a returning candidate, with no separate schedule for an ongoing arrangement."
+    }
+  },
+  {
+    "n": 44,
+    "finding": "D11-F014",
+    "asset": "TT-D11-01",
+    "verdict": "CONFIRMED",
+    "old": "Exclude for personal or first-degree-relative serious mental illness, ASD, major malformations.",
+    "new": "Exclude for personal or first-degree-relative serious mental illness or ASD and for a personal major malformation (first-degree relative with one: case-by-case).",
+    "why": "The summary made a first-degree relative's major malformation an exclusion. The guidance excludes a donor who has such a malformation and considers a donor with an affected first-degree relative case by case, as D11-007 and TS-D11-01 already say.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Donors with a ﬁrst-degree relative with a major malformation of complex cause (as described above) should be considered on a case-by-case basis, taking into account the severity of the malformation, the relative risk to second-degree relatives, and the general population frequency."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 45,
+    "finding": "D11-F014",
+    "asset": "D11-007",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "D11-007 and TS-D11-01 list a first-degree relative with a major malformation under case-by-case consideration, which is what the guidance says. No change.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees. Gamete and embryo donation guidance. Fertil Steril 2024;122:799-813",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Donors with a ﬁrst-degree relative with a major malformation of complex cause (as described above) should be considered on a case-by-case basis, taking into account the severity of the malformation, the relative risk to second-degree relatives, and the general population frequency."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 46,
+    "finding": "review:M5",
+    "asset": "TS-D11-02",
+    "verdict": "ADDED",
+    "old": "CMV-positive sperm is NOT automatically excluded -- it is permissible with informed consent",
+    "new": "CMV-seropositive donor without active infection — use is permissible for seropositive recipients or with informed consent from seronegative recipients.",
+    "why": "The trap permits use on consent alone without distinguishing active CMV infection. ASRM excludes active infection even when the recipient is seropositive.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Individuals who test positive for active infection with\nCMV (positive urine or throat culture or paired serum\nsamples demonstrating a four-fold rise in IgG antibody\nand IgM antibody at least 30% of the IgG level) should\nbe excluded. Because CMV is so common, insemination\nwith semen from a CMV-seropositive man (without active\ninfection) is permissible when the female partner is also\nCMV-seropositive or after informed consent from a seronegative woman."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 47,
+    "finding": "review:M7",
+    "asset": "D11-023",
+    "verdict": "ADDED",
+    "old": "This distinction between ASD (exclude) and ADHD (case-by-case) is high-yield.",
+    "new": "For nondirected donors, personal or first-degree family history of ASD warrants exclusion, while ADHD warrants individualized assessment.",
+    "why": "The unqualified ASD exclusion conflicts with the directed sister’s revised key and first pearl in records 16–20. The nondirected qualifier preserves the ASD and ADHD distinction without creating a second answer.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Nondirected (anonymous) donor eligibility […] Donors with a personal history of an autism spectrum disorder or a ﬁrst-degree relative with an autism spectrum disorder should be excluded. […] Eligibility of donors with a personal history of, or a ﬁrstdegree relative with, attention deﬁcit hyperactivity disorder\nshould be considered on a case-by-case basis […] It may not be appropriate to apply the above donor eligibility criteria to directed egg and sperm donors; however,\nit is strongly recommended that clinics and agencies offer\nrecipients the option of a family history assessment of their\ndirected donor with a certiﬁed genetic counselor."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 48,
+    "finding": "review:M13",
+    "asset": "D11-007",
+    "verdict": "ADDED",
+    "old": "Heterozygous AR carriers are approved with disclosure.",
+    "new": "Heterozygous AR carriers without carrier health risks need not be excluded. Significant health risks to the carrier warrant case-by-case assessment.",
+    "why": "The edge case gives categorical approval after disclosure even for conditions carrying significant health risks to heterozygotes. Keep the autosomal recessive scope so the rule cannot be applied to X-linked carriers.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Donors who are heterozygous carriers of autosomal recessive conditions, with no health risks to carriers, need not be\nexcluded. […] Donors who are carriers for recessive conditions that confer\nsigniﬁcant health risks to carriers (e.g., ataxia telangiectasia, Nijmegen breakage syndrome) should be considered on\na case-by-case basis. […] When a donor carries a recessive condition, the recipient\nand reproductive partner (as appropriate) should receive\ncounseling regarding the implications of the carrier status\nspeciﬁc to the condition and should provide informed consent before proceeding with the donor."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 49,
+    "finding": "review:M19",
+    "asset": "D11-031",
+    "verdict": "ADDED",
+    "old": "All donor specimens must be quarantined and retested.",
+    "new": "FDA requires quarantine and retesting for nondirected sperm. ASRM recommends both for directed sperm.",
+    "why": "“All” and “must” erase the directed donor exemption and contradict the answer, key numbers and preceding pearl. Table 1 distinguishes the FDA requirement from ASRM’s recommendation.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Nondirected (anonymous)\nsperm donor […] 6-mo quarantine with\nrepeat infectious-disease\ntesting […] In addition, directed donor specimens are exempt from\nquarantine under the current FDA guidance, which requires\nonly testing within 7 days of donation. However, in the\nopinion of the ASRM, quarantine of directed donor specimens\nfor 35 days followed by retesting for infectious diseases is recommended."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 50,
+    "finding": "review:M22",
+    "asset": "SEM-044",
+    "verdict": "ADDED",
+    "old": "Cross-sectional analysis of SART CORS data estimating that non-US residents account for approximately 3-4% of ART cycles performed in the United States, with a disproportionate use of donor oocyte cycles and gestational carrier arrangements.",
+    "new": "In a retrospective CDC NASS analysis, the proportion of US ART cycles for non-US residents rose from 1.2% in 2006 to 2.8% in 2013. These cycles more often involved oocyte donation and gestational carriers.",
+    "why": "Levine used CDC NASS and reported an increase to 2.8% in 2013. The citation assigns the study to SART CORS and gives a range above the reported endpoints.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_xml/SEM-044_28916332.xml",
+      "quote": "Retrospective study of ART cycles reported to the Centers for Disease Control and Prevention’s National ART Surveillance System (NASS) from 2006 to 2013. […] The percentage of ART cycles performed for non-U.S. residents increased from 1.2% (n = 1,683) in 2006 to 2.8% (n = 5,381) in 2013 […] Compared with resident cycles, non-U.S. resident cycles had higher use of oocyte donation (10.6% vs. 42.6%), gestational carriers (1.6% vs. 12.4%)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 51,
+    "finding": "review:M28",
+    "asset": "D14-023",
+    "verdict": "ADDED",
+    "old": "However, categorical denial without referral is not ethically acceptable.",
+    "new": "Physicians may decline without bias and may arrange transfer of the embryos to a willing facility.",
+    "why": "The explanation makes referral an ethical condition for declining. The 2026 opinion permits an unbiased refusal and describes transfer to a willing facility as one option.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/compassionate-transfer-patient-requests-for-embryo-transfer-for-nonreproductive-purposes.txt",
+      "quote": "It is ethical for physicians to honor or decline such requests if they do so in a nondiscriminatory and unbiased manner. […] Physicians may accommodate requests for compassionate transfer either by performing it themselves or transferring the embryos to another physician or facility that is willing to provide this service."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 52,
+    "finding": "review:M39",
+    "asset": "TS-D02-08",
+    "verdict": "ADDED",
+    "old": "an RCT confirming vitrified donor oocytes equivalent to fresh (Cobo et al. 2008)",
+    "new": "a trial showing that vitrified donor oocytes were noninferior to fresh for ongoing pregnancy per randomized recipient (Cobo et al. 2010)",
+    "why": "The 2008 study compared embryo development (https://pubmed.ncbi.nlm.nih.gov/17889865/). ASRM reference 21 identifies the 2010 recipient trial, which found that “the non-inferiority of vitrified oocytes was confirmed” for ongoing pregnancy (https://pubmed.ncbi.nlm.nih.gov/20591872/).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2021-Evidence-based_outcomes_after_oocyte_cryopreservation_for_donor.txt",
+      "quote": "To evaluate pregnancy rates between fresh and vitriﬁed\noocytes, Cobo et al. (21) performed a trial of approximated\n600 recipients randomized to receive fresh (n ¼ 289) vs. cryopreserved (n ¼ 295) donor oocytes and they did not identify\na statistically signiﬁcant difference in ongoing pregnancy\nrates (43% vs. 41%, P>.05) (21). […] Cobo A, Meseguer M, Remohí J, Pellicer A. Use of cryo-banked oocytes in an\novum donation programme: a prospective, randomized, controlled, clinical\ntrial. Hum Reprod 2010;25:2239–46."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 53,
+    "finding": "review:M40",
+    "asset": "TS-D09-04",
+    "verdict": "ADDED",
+    "old": "Cobo et al. (Fertil Steril, 2008, PMID 18249384): RCT demonstrating vitrified donor oocytes equivalent to fresh, providing the technical foundation for planned OC programs.",
+    "new": "Cobo et al. (Hum Reprod, 2010, PMID 20591872) found vitrified donor oocytes noninferior to fresh for ongoing pregnancy per randomized recipient.",
+    "why": "The PMID concerns INHA variants (https://pubmed.ncbi.nlm.nih.gov/18249384/), and the 2010 trial specified “the OPR per randomized patient” (https://pubmed.ncbi.nlm.nih.gov/20591872/). Records 39–41 correct the same equivalence claim and D09 has no packet edit here, though its pending M115 overlaps.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2021-Evidence-based_outcomes_after_oocyte_cryopreservation_for_donor.txt",
+      "quote": "To evaluate pregnancy rates between fresh and vitriﬁed\noocytes, Cobo et al. (21) performed a trial of approximated\n600 recipients randomized to receive fresh (n ¼ 289) vs. cryopreserved (n ¼ 295) donor oocytes and they did not identify\na statistically signiﬁcant difference in ongoing pregnancy\nrates (43% vs. 41%, P>.05) (21). […] Cobo A, Meseguer M, Remohí J, Pellicer A. Use of cryo-banked oocytes in an\novum donation programme: a prospective, randomized, controlled, clinical\ntrial. Hum Reprod 2010;25:2239–46."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 54,
+    "finding": "review:M42",
+    "asset": "TS-D11-05",
+    "verdict": "ADDED",
+    "old": "Re-evaluation is required if more than 24 months have elapsed since the prior evaluation.",
+    "new": "For repeat donors, ASRM strongly recommends a new full evaluation if more than 24 months have elapsed since the prior evaluation.",
+    "why": "The paragraph turns a strong recommendation for returning gamete donors into a requirement and could also be read to cover carriers. The correction matches the donor interval in record 42.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "For donors who undergo additional treatment cycles, a new\nfull evaluation is strongly recommended when >24 months\nhave elapsed since the prior evaluation."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 55,
+    "finding": "review:M43",
+    "asset": "TS-D02-08",
+    "verdict": "ADDED",
+    "old": "Re-evaluation is required if more than 24 months have elapsed since prior evaluation.",
+    "new": "For repeat donors, ASRM strongly recommends a new full evaluation if more than 24 months have elapsed since the prior evaluation.",
+    "why": "ASRM strongly recommends a repeat evaluation after this interval for donors undergoing another cycle. The mandatory language in the oocyte topic changes the recommendation’s force.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "For donors who undergo additional treatment cycles, a new\nfull evaluation is strongly recommended when >24 months\nhave elapsed since the prior evaluation."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 56,
+    "finding": "review:M45",
+    "asset": "D11-008",
+    "verdict": "ADDED",
+    "old": "PAI or MMPI standardized testing required",
+    "new": "Standardized, empirically validated psychological testing required (e.g., PAI or MMPI)",
+    "why": "The pearl requires one of two named inventories. ASRM requires validated testing and gives the inventories as examples.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2022-Recommendations_for_practices_using_gestational_carriers_a.txt",
+      "quote": "A psychologic evaluation and implication counseling by\na qualified mental health professional experienced in GC\nevaluations is required for all potential GCs and their partner\nand/or primary support person or family member. […] The evaluation includes standardized, empirically validated\ntesting that is designed for the assessment and/or screening\nof mental and behavioral disorders, which should adhere to\nthe established standards of professional and ethical practice (12). The examples of assessments include personality\ninventories (i.e., Personality Assessment Inventory, Minnesota Multiphasic Personality Inventory) (13, 14)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 57,
+    "finding": "review:M47",
+    "asset": "TT-D11-02",
+    "verdict": "ADDED",
+    "old": "Mandatory psychological evaluation with PAI or MMPI standardized testing.",
+    "new": "Mandatory psychological evaluation with standardized, empirically validated testing (e.g., PAI or MMPI).",
+    "why": "The summary makes PAI or MMPI a condition of the mandatory GC evaluation. Step 2 correctly treats these instruments as examples of qualifying tests.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2022-Recommendations_for_practices_using_gestational_carriers_a.txt",
+      "quote": "A psychologic evaluation and implication counseling by\na qualified mental health professional experienced in GC\nevaluations is required for all potential GCs and their partner\nand/or primary support person or family member. […] The evaluation includes standardized, empirically validated\ntesting that is designed for the assessment and/or screening\nof mental and behavioral disorders, which should adhere to\nthe established standards of professional and ethical practice (12). The examples of assessments include personality\ninventories (i.e., Personality Assessment Inventory, Minnesota Multiphasic Personality Inventory) (13, 14)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 58,
+    "finding": "review:M62",
+    "asset": "TS-D02-08",
+    "verdict": "ADDED",
+    "old": "major congenital malformations (neural tube defects, limb deficiencies, cleft lip, cardiac malformations), and known chromosomal abnormalities.",
+    "new": "a personal history of major multifactorial malformations (neural tube defects, limb deficiencies, cleft lip, cardiac malformations), and known chromosomal abnormalities. A first-degree relative with a major multifactorial malformation warrants case-by-case assessment.",
+    "why": "The shared family-history qualifier extends exclusion to a relative’s major malformation, the error corrected in record 44. D02 has no edit to this passage, so narrow the correction to the distinction between personal and family history.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Donors with a major malformation of complex cause\n(multifactorial/polygenic), such as a neural tube defect,\nlimb deﬁciency, cleft lip, or cardiac malformation, should\nbe excluded. […] Donors with a ﬁrst-degree relative with a major malformation of complex cause (as described above) should be\nconsidered on a case-by-case basis, taking into account\nthe severity of the malformation, the relative risk to\nsecond-degree relatives, and the general population\nfrequency."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 59,
+    "finding": "review:M67",
+    "asset": "TS-D11-02",
+    "verdict": "ADDED",
+    "old": "MSM deferral: 5 years (updated from prior lifetime ban; FDA May 2023)",
+    "new": "MSM deferral: 5 years",
+    "why": "The five-year criterion was already in the January 2020 screening history. Removing the May 2023 attribution corrects the date without introducing blood donor policy into a sperm donor recall item.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Prospective\ndonors with any of the following factors should be deemed\nineligible (as of January 2020): […] Males with a history of sex with another man, or females\nwith a history of sex with a male who has had sex with\nanother male in the preceding 5 years."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  }
+]

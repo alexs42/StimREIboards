@@ -1222,12 +1222,12 @@
       "distractors": [
         "Exclude oocyte donors only if they personally have ASD or intellectual disability",
         "Exclude oocyte donors only if genetic testing identifies a pathogenic ASD-associated variant",
-        "Exclude oocyte donors with affected relatives only when the donation is nonidentified rather than directed"
+        "Exclude oocyte donors with a first-degree relative with ASD whether the donation is directed or nondirected"
       ],
-      "correctChoice": "Exclude oocyte donors with a personal history of ASD or a first-degree relative with ASD, including directed donors"
+      "correctChoice": "Exclude nondirected oocyte donors with a first-degree relative with ASD, but offer genetic counselor assessment for a directed donor"
     },
     "back": {
-      "answer": "Yes, she should be excluded. ASRM guidelines exclude oocyte donors with a personal history of ASD OR a first-degree relative with ASD. This applies to both identified and nonidentified donors.",
+      "answer": "Not automatically. ASRM guidance excludes nondirected oocyte donors with a personal history of ASD OR a first-degree relative with ASD, but states that it may not be appropriate to apply these eligibility criteria to directed donors. The recipients should be offered a family history assessment of the directed donor with a certified genetic counselor and give informed consent before proceeding.",
       "explanation": "ASD has high heritability (estimated 60-90%) with complex polygenic architecture. A first-degree relative with ASD increases the donor's risk of carrying susceptibility variants by approximately 10-20x compared to the general population. Unlike single-gene disorders that can be tested, ASD risk cannot be reliably quantified by genetic testing alone. The exclusion criterion exists because the recurrence risk in offspring is substantially elevated. This creates a particularly difficult clinical situation with intrafamilial donors, where the family is already aware of the diagnosis and the recipient (the sister) shares 50% of the donor's genetic background. Genetic counseling should address the complex dynamics of this scenario.",
       "mechanism": "ASD heritability is primarily polygenic, involving hundreds of common variants of small effect plus rare de novo variants. First-degree relatives share ~50% of their genome, including the common variant burden that contributes to ASD risk. Carrier screening panels do not capture this polygenic risk, making family history the most reliable screening tool available.",
       "keyNumbers": [
@@ -1235,10 +1235,10 @@
         "First-degree relative recurrence risk: ~10-20x baseline"
       ],
       "pearls": [
-        "The exclusion applies even though the intended mother (recipient) shares the same family history -- the guideline addresses the donor's eligibility, not the recipient's genetic background.",
-        "ADHD is NOT an automatic exclusion -- it is a case-by-case evaluation based on symptom severity and daily function impact. This distinction between ASD (exclude) and ADHD (case-by-case) is high-yield."
+        "The family-history exclusion criteria are minimal standards for nondirected donors -- for a directed donor, ASRM strongly recommends offering recipients a family history assessment with a certified genetic counselor.",
+        "ADHD is NOT an automatic exclusion -- it is a case-by-case evaluation based on symptom severity and daily function impact. For nondirected donors, personal or first-degree family history of ASD warrants exclusion, while ADHD warrants individualized assessment."
       ],
-      "boardTrap": "Approving the donor because she herself does not have ASD. A first-degree relative with ASD is sufficient for exclusion per ASRM.",
+      "boardTrap": "Applying the nondirected exclusion automatically to a directed donor. A first-degree relative with ASD excludes a nondirected donor per ASRM; a directed donor calls for genetic counselor assessment and recipient informed consent.",
       "edgeCases": "Intellectual disability of undocumented etiology in a first-degree relative is also an exclusion criterion. However, if the etiology is known and non-heritable (e.g., birth injury, meningitis), the exclusion may not apply.",
       "citations": [
         {
@@ -1296,7 +1296,7 @@
         "vCJD deferral is permanent for UK residence 1980-1996 (3+ months) and Europe 1980-present (5+ years cumulative). These are non-waivable."
       ],
       "boardTrap": "Applying blood donation MSM deferral periods to reproductive tissue donation. The regulatory frameworks differ, and tissue donation remains more conservative.",
-      "edgeCases": "Donors with a deferral condition can still be used as 'directed' donors for sexually intimate partners because the tissue is not entering the anonymous supply chain. FDA eligibility determination and 'ineligible' labeling still apply.",
+      "edgeCases": "Donors with a deferral condition can still be used as 'directed' donors when both parties are aware of the risk and consent, because the tissue is not entering the anonymous supply chain. FDA eligibility determination and 'ineligible' labeling still apply.",
       "citations": [
         {
           "id": "ASRM-PCD-005",
@@ -1402,7 +1402,7 @@
       "correctChoice": "Cap sperm donors at 25 births per 800,000 population to limit consanguinity risk"
     },
     "back": {
-      "answer": "No more than 25 births per donor per population of 800,000. The population-based denominator addresses consanguinity risk: in a population of 800,000, 25 offspring from one donor creates approximately a 1/3,200 carrier frequency, yielding a consanguinity risk of approximately 1 in 10 million per random mating.",
+      "answer": "No more than 25 births per donor per population of 800,000. The population-based denominator addresses consanguinity risk: it has been suggested that in a population of 800,000, limiting a single donor to no more than 25 births would avoid any significant increased risk of inadvertent consanguineous conception.",
       "explanation": "The 25/800,000 formula originates from population genetics modeling of consanguinity risk. In a metro area of 800,000, if 25 donor offspring are distributed randomly, the probability of two half-siblings unknowingly mating is extremely low. However, in practice, donor offspring may cluster geographically (same city, same clinic), and with direct-to-consumer DNA testing revealing donor sibling groups numbering in the hundreds in some cases, the practical enforcement of this limit has proven difficult. Sperm banks distribute nationally and internationally, complicating population-based tracking. ASRM places the reporting burden on banks and programs but acknowledges enforcement limitations.",
       "mechanism": "Consanguinity risk is calculated as the probability that two randomly selected individuals in the population share a donor parent, multiplied by the probability that their offspring is homozygous for a recessive allele shared by the donor. The 800,000 denominator normalizes the risk to a level considered acceptable by population genetics standards.",
       "keyNumbers": [
@@ -1455,15 +1455,15 @@
         "Allow cross-border reproductive care only when the destination country follows US surrogacy law",
         "Allow cross-border reproductive care only after ASRM designates approved countries and partner clinics"
       ],
-      "correctChoice": "Allow cross-border reproductive care with legal counseling, anti-exploitation safeguards, verified medical standards, and ASRM-level screening"
+      "correctChoice": "Allow cross-border reproductive care with accurate answers to patient questions, conflict-of-interest disclosure, and referral for legal advice"
     },
     "back": {
-      "answer": "ASRM Ethics Committee (EC-020, 2022) considers cross-border reproductive care ethically permissible but emphasizes safeguards: informed consent about legal differences between jurisdictions, ensuring the carrier/donor is not exploited, verification of medical standards at the foreign facility, legal counseling on parentage recognition in the home jurisdiction, and screening that meets ASRM standards regardless of location.",
-      "explanation": "Cross-border reproductive care (CBRC) is driven by legal restrictions, cost differences, and access barriers in the home country. ASRM recognizes patient autonomy in seeking care but identifies exploitation of carriers/donors in low-resource settings as the primary ethical concern. The provider's obligation extends to ensuring the foreign arrangement meets basic ethical standards even though they cannot control overseas practices. Parentage determination is the most practical risk: some states/countries do not recognize surrogacy agreements, potentially leaving intended parents without legal parentage of their child. Levine et al. (2017) documented that a significant proportion of US ART cycles involve non-US residents, demonstrating the bidirectional nature of CBRC.",
+      "answer": "ASRM Ethics Committee (EC-020, 2022) does not prohibit cross-border reproductive care; it describes its benefits and potential harms and defines limited physician duties. The departure-country physician has no independent duty to raise CBRC or to investigate the risks or benefits of treatment abroad, but when asked must present his or her knowledge accurately, must not misinform, and must disclose any conflict of interest such as a financial interest in an overseas program. Patients should be advised to consult qualified legal experts on the law of both the destination country and the home jurisdiction, including parentage, immigration, and citizenship.",
+      "explanation": "Cross-border reproductive care (CBRC) is driven by legal restrictions, cost differences, and access barriers in the home country. ASRM recognizes patient autonomy in seeking care but identifies exploitation of carriers/donors in low-resource settings as the primary ethical concern. The departure-country provider has no independent duty to investigate the risks or benefits of treatment abroad, but must answer questions accurately and disclose conflicts of interest. Parentage determination is the most practical risk: some states/countries do not recognize surrogacy agreements, potentially leaving intended parents without legal parentage of their child. Levine et al. (2017) documented that a significant proportion of US ART cycles involve non-US residents, demonstrating the bidirectional nature of CBRC.",
       "mechanism": "Ethical analysis applies the principles of autonomy (patient choice), beneficence (access to desired treatment), non-maleficence (avoiding exploitation), and justice (addressing systemic access disparities). The tension is between respecting autonomy and preventing harm to vulnerable parties (carriers/donors in countries with weak regulatory protections).",
       "keyNumbers": [],
       "pearls": [
-        "The US physician is not absolved of ethical responsibility because the care occurs overseas. ASRM expects physicians to counsel patients about risks and verify basic ethical standards.",
+        "The US (departure-country) physician has no duty to research or verify overseas care, but must not misinform a patient who asks, must disclose conflicts of interest, and should recommend qualified legal advice.",
         "Parentage issues are the most concrete risk: a child born via surrogacy abroad may have unclear legal parentage in the home jurisdiction, creating limbo situations at border crossings."
       ],
       "boardTrap": "Assuming ASRM prohibits CBRC. The position is permissible-with-safeguards, not prohibited.",
@@ -1513,16 +1513,16 @@
       "correctChoice": "Follow the written disposition protocol after documented contact efforts and legal review; do not act unilaterally without that process"
     },
     "back": {
-      "answer": "Not unilaterally without following a defined protocol. ASRM Ethics Committee (EC-027, 2021) recommends: (1) documented good-faith contact efforts over an extended period, (2) review of the original consent/disposition agreement, (3) legal counsel review, (4) if no response after exhaustive attempts, the consent form's default disposition clause may be enacted. If no default was specified, the clinic should seek legal counsel or judicial determination before acting.",
-      "explanation": "Unclaimed embryos represent one of the most vexing problems in ART. ASRM distinguishes between embryos with a clear disposition directive (honor the directive after documented contact attempts) and embryos without one. Selling embryos is ethically unacceptable under any circumstance. Compassionate transfer (EC-001, 2026) -- transferring embryos with no chance of pregnancy to provide closure -- is ethically permissible as a disposition option. The original consent form is the most important document: well-drafted forms include disposition instructions for abandonment, divorce, death, and non-payment. Clinics should require disposition directives before cryopreservation.",
-      "mechanism": "The ethical framework balances respect for patient autonomy (embryos cannot be disposed without consent) against practical reality (clinics cannot store embryos indefinitely at their own expense). The advance directive model (consent form disposition instructions) resolves most cases. Contested disposition (especially in divorce) may require judicial resolution.",
+      "answer": "Review the disposition agreement for instructions covering divorce and loss of contact. Follow applicable law and the clinic’s written policy developed with legal counsel. If no instructions apply, document reasonable contact efforts over a reasonable period. If the embryos then qualify as unclaimed, ASRM permits thawing without transfer. Reproductive donation and research each require specific prior written authorization for that use.",
+      "explanation": "Unclaimed embryos represent one of the most vexing problems in ART. ASRM distinguishes between embryos with a clear disposition directive (honor the directive after documented contact attempts) and embryos without one. Selling embryos is ethically unacceptable under any circumstance. Compassionate transfer (EC-001, 2026) -- transferring embryos at a time or in a location where pregnancy is not expected to occur -- is ethically permissible at a patient's request, but never without the express written informed consent of the patient and anyone else with dispositional control. The original consent form is the most important document: well-drafted forms include disposition instructions for abandonment, divorce, death, and non-payment. Clinics should require disposition directives before cryopreservation.",
+      "mechanism": "The ethical framework balances respect for patient autonomy (unclaimed embryos may not be donated for reproduction or research without prior written instructions) against practical reality (clinics cannot store embryos indefinitely at their own expense). The advance directive model (consent form disposition instructions) resolves most cases. Contested disposition (especially in divorce) may require judicial resolution.",
       "keyNumbers": [
         "Selling embryos: ethically unacceptable per ASRM",
         "FDA minimum record retention: 10 years",
         "ASRM recommendation: permanent records"
       ],
       "pearls": [
-        "Compassionate transfer is a recognized disposition option -- transferring embryos at a time when implantation will not occur provides psychological closure for some patients.",
+        "Compassionate transfer is a recognized disposition option -- transferring embryos at a time or in a location where pregnancy is not expected to occur provides psychological closure for some patients.",
         "The best prevention is a comprehensive disposition agreement BEFORE cryopreservation that addresses divorce, death, abandonment, and non-payment scenarios."
       ],
       "boardTrap": "Destroying embryos without following the documented disposition protocol. Even with non-payment and non-contact, the clinic must follow its consent-form-defined process and seek legal guidance.",
@@ -1582,7 +1582,7 @@
         "De novo mutations: ~2 additional per year of paternal age (Kong et al. 2012)"
       ],
       "pearls": [
-        "Donor oocytes eliminate aneuploidy risk but NOT gestational risk. A 50-year-old uterus carrying a euploid embryo still has 50-year-old vasculature.",
+        "Donor oocytes eliminate the recipient's age-related aneuploidy risk but NOT gestational risk. A 50-year-old uterus carrying a euploid embryo still has 50-year-old vasculature.",
         "Advanced paternal age is an independent risk factor that persists even when donor oocytes are used. The sperm contributor's age matters for de novo mutation risk."
       ],
       "boardTrap": "Assuming donor oocytes make maternal age irrelevant for pregnancy outcomes. Obstetric risks of advanced age persist regardless of oocyte source.",
@@ -1704,7 +1704,7 @@
       ],
       "pearls": [
         "The 35-day directed donor quarantine is an ASRM recommendation, NOT an FDA requirement. FDA requires testing but does not mandate a specific quarantine period for directed donors.",
-        "Fresh semen use is justified ONLY for sexually intimate partners. All donor specimens must be quarantined and retested."
+        "Fresh semen use is justified ONLY for sexually intimate partners. FDA requires quarantine and retesting for nondirected sperm. ASRM recommends both for directed sperm."
       ],
       "boardTrap": "Applying the 6-month nondirected quarantine to all donors. Directed donors have a shorter recommended quarantine (>35 days).",
       "edgeCases": "A sexually intimate partner providing sperm for autologous IVF is exempt from donor quarantine requirements entirely because the couple is already sharing infectious disease risk through sexual contact.",
