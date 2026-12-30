@@ -358,8 +358,8 @@
           ],
           "rows": [
             [
-              "Azoospermia or severe oligo (<5M/mL) + elevated FSH or testicular atrophy",
-              "Karyotype + Y-microdeletion analysis",
+              "Primary infertility + (azoospermia or <5M/mL) + (elevated FSH, testicular atrophy or impaired production)",
+              "Karyotype. Add Y-microdeletion analysis for azoospermia or <=1M/mL",
               "AZFa/b deletion = no sperm retrieval expected; AZFc = at least 50% retrieval success"
             ],
             [
@@ -419,9 +419,9 @@
             "feedback": "This is the classic trap. Exogenous testosterone is CONTRAINDICATED in men seeking fertility. It will suppress the HPG axis and worsen spermatogenesis, potentially to azoospermia. Use SERMs, aromatase inhibitors, or hCG to raise testosterone while preserving fertility."
           },
           {
-            "label": "Order genetic testing (karyotype + Y-microdeletion), start clomiphene citrate for low T, and refer for subinguinal microsurgical varicocelectomy",
+            "label": "Assess indications for karyotyping, start clomiphene citrate for low T, and refer for subinguinal microsurgical varicocelectomy",
             "optimal": true,
-            "feedback": "Correct comprehensive approach. With severe oligozoospermia (<5M/mL), genetic testing is indicated. Clomiphene citrate addresses the low testosterone without suppressing spermatogenesis. The clinical varicocele warrants surgical repair by subinguinal microsurgical technique (highest pregnancy rate: 42%). Additionally, NOA with varicocele repair can produce a 9.6% return of adequate motile sperm. Given the wife's age of 31, there is time for this multimodal approach before considering IVF/ICSI."
+            "feedback": "Correct comprehensive approach. He meets the concentration cutoff for karyotyping only. Check for primary infertility and elevated FSH, testicular atrophy or impaired sperm production. Clomiphene citrate addresses the low testosterone without suppressing spermatogenesis. The clinical varicocele warrants surgical repair by subinguinal microsurgical technique (highest pregnancy rate: 42%). Additionally, NOA with varicocele repair can produce a 9.6% return of adequate motile sperm. Given the wife's age of 31, there is time for this multimodal approach before considering IVF/ICSI."
           },
           {
             "label": "Proceed directly to IVF/ICSI since sperm count is severely low",
@@ -478,7 +478,7 @@
         "id": "s8",
         "type": "summary",
         "heading": "Key Takeaways: Male Factor Decision Tree",
-        "content": "Male factor contributes to 50% of infertility; both partners need concurrent evaluation. SA is the cornerstone; 1-6% harbor undiagnosed medical pathology. OA pattern: normal FSH/testes, low volume if distal or vasal agenesis; NOA pattern: normal volume, elevated FSH, small testes. CFTR testing for vasal agenesis (80% in CBAVD). Karyotype + Y-microdeletion for azoospermia/severe oligo. AZFc deletion: at least 50% retrieval success; AZFa/b: no expected retrieval. Micro-TESE is 1.5x better than conventional TESE for NOA. TESTOSTERONE MONOTHERAPY IS CONTRAINDICATED for fertility -- use SERMs, AI, or hCG. Subinguinal microsurgical varicocelectomy: 42% pregnancy rate; do NOT operate on subclinical varicoceles. Wait 12 months post-gonadotoxic therapy before assessing SA.",
+        "content": "Male factor contributes to 50% of infertility; both partners need concurrent evaluation. SA is the cornerstone; 1-6% harbor undiagnosed medical pathology. OA pattern: normal FSH/testes, low volume if distal or vasal agenesis; NOA pattern: normal volume, elevated FSH, small testes. CFTR testing for vasal agenesis (80% in CBAVD). Genetic testing cutoffs: azoospermia or <5M/mL for karyotype, azoospermia or <=1M/mL for Y-microdeletion. AZFc deletion: at least 50% retrieval success; AZFa/b: no expected retrieval. Micro-TESE is 1.5x better than conventional TESE for NOA. TESTOSTERONE MONOTHERAPY IS CONTRAINDICATED for fertility -- use SERMs, AI, or hCG. Subinguinal microsurgical varicocelectomy: 42% pregnancy rate; do NOT operate on subclinical varicoceles. Wait 12 months post-gonadotoxic therapy before assessing SA.",
         "testCards": [
           "D01-004",
           "D01-005",
@@ -701,7 +701,7 @@
           {
             "label": "GnRH antagonist protocol, low-dose gonadotropins (100-150 IU) with letrozole co-treatment, GnRH agonist trigger, cabergoline from trigger day, freeze-all",
             "optimal": true,
-            "feedback": "Correct. This is the comprehensive OHSS prevention strategy for this extremely high-risk patient. Antagonist protocol enables agonist trigger (0% vs. 31% OHSS in high-risk RCT). Low-dose gonadotropins with letrozole co-treatment reduces OHSS (OR 0.21). Cabergoline from trigger day provides additional protection (RR 0.38). Freeze-all eliminates late-onset OHSS (OR 0.26). Do not add metformin solely for OHSS prevention in this antagonist cycle."
+            "feedback": "Correct. This is the comprehensive OHSS prevention strategy for this extremely high-risk patient. Antagonist protocol enables agonist trigger (0% vs. 31% OHSS in high-risk RCT). Low-dose gonadotropins with letrozole co-treatment reduces OHSS (OR 0.21). Cabergoline from trigger day provides additional protection (RR 0.38). Freeze-all prevents pregnancy-driven late-onset OHSS (overall OHSS OR 0.26). Do not add metformin solely for OHSS prevention in this antagonist cycle."
           },
           {
             "label": "GnRH antagonist protocol, moderate-dose gonadotropins, dual trigger (agonist + low-dose hCG 1,500 IU), fresh transfer",
@@ -755,7 +755,7 @@
         "id": "s1",
         "type": "teach",
         "heading": "The Single Embryo Transfer Mandate",
-        "content": "Embryo transfer number is one of the most consequential decisions in ART because it directly determines the multiple pregnancy rate, which remains the single greatest iatrogenic risk of fertility treatment. The 2021 ASRM guideline establishes a clear framework: single euploid embryo transfer is recommended regardless of patient age. When PGT-A euploid embryos are available, one embryo should be transferred at every age category -- there is no age-based exception. The data supporting this are striking: eSET of a euploid embryo produces a 56% live birth rate versus 57% for DET of two euploid embryos (essentially identical), but the multiple pregnancy rate is 0% with eSET versus 65% with DET. The guidelines are more nuanced for untested embryos, where age-based tables apply. For patients under 35 with favorable prognosis, the recommendation is 1 cleavage-stage or 1 blastocyst embryo, identical to euploid transfer. For unfavorable prognosis patients under 35, up to 2 cleavage-stage or 2 blastocysts are permitted. The numbers increase with age for untested embryos, reaching up to 5 cleavage-stage embryos or 3 blastocysts for unfavorable prognosis women aged 41-42. Donor oocyte cycles should use the DONOR's age for these tables, not the recipient's age, and gestational carrier cycles warrant SET strongly."
+        "content": "Embryo transfer number is one of the most consequential decisions in ART because it directly determines the multiple pregnancy rate, which remains the single greatest iatrogenic risk of fertility treatment. The 2021 ASRM guideline establishes a clear framework: single euploid embryo transfer is recommended regardless of patient age. When PGT-A euploid embryos are available, one embryo should be transferred at every age category -- there is no age-based exception. The data supporting this are striking: in a retrospective study of good-prognosis patients under 38, eSET of a euploid embryo produced a 56% live birth rate versus 57% for DET of two euploid embryos (essentially identical), but the multiple pregnancy rate was 0% with eSET versus 65% with DET. The guidelines are more nuanced for untested embryos, where age-based tables apply. For patients under 35 with favorable prognosis, the recommendation is 1 cleavage-stage or 1 blastocyst embryo, identical to euploid transfer. For unfavorable prognosis patients under 35, up to 2 cleavage-stage or 2 blastocysts are permitted. The numbers increase with age for untested embryos, reaching up to 5 cleavage-stage embryos or 3 blastocysts for unfavorable prognosis women aged 41-42. Donor oocyte cycles should use the DONOR's age for these tables, not the recipient's age, and gestational carrier cycles warrant SET strongly."
       },
       {
         "id": "s2",
@@ -799,7 +799,7 @@
       {
         "id": "s3",
         "type": "scenario",
-        "prompt": "A 43-year-old recipient is undergoing donor oocyte IVF with oocytes from a 25-year-old donor. She has two untested blastocysts and requests both be transferred because of her age. How do you counsel her?",
+        "prompt": "A 43-year-old recipient with a favorable prognosis is undergoing donor oocyte IVF with oocytes from a 25-year-old donor. She has two untested blastocysts and requests both be transferred because of her age. How do you counsel her?",
         "branches": [
           {
             "label": "Transfer both since she is over 42 and the guideline permits more embryos at older ages",
@@ -835,7 +835,7 @@
         "id": "s7",
         "type": "summary",
         "heading": "Key Takeaways: ET Number Decisions",
-        "content": "Single euploid embryo transfer at ALL ages -- eSET euploid 56% LBR vs. DET euploid 57%, but multiple rate 0% vs. 65%. Donor oocyte cycles: use DONOR age, not recipient age. GC cycles: SET strongly recommended. Three Grade A ET techniques: US guidance (OR 1.47), soft catheters (RR 1.36), no bed rest (56.7% vs. 41.6%). Cervical mucus removal nearly doubles LBR (Grade B). Optimal placement: 1.5-2 cm from fundus. Blastocyst transfer improves LBR in good prognosis (OR 1.48) but increases cancellation risk (8.9% vs. 2.8%). Low-oxygen culture improves blastocyst formation. Programs may be audited and face SART expulsion for persistent high multiple rates.",
+        "content": "Single euploid embryo transfer at ALL ages -- in a retrospective <38 good-prognosis cohort, eSET achieved 56% LBR vs. 57% with DET, with 0% vs. 65% multiples. Donor oocyte cycles: use DONOR age, not recipient age. GC cycles: SET strongly recommended. Three Grade A ET techniques: US guidance (OR 1.47), soft catheters (RR 1.36), no bed rest (56.7% vs. 41.6%). Cervical mucus removal nearly doubles LBR (Grade B). Optimal placement: 1.5-2 cm from fundus. Blastocyst transfer improved live birth odds in pooled trials (OR 1.48) but increased cancellation risk in unselected patients (8.9% vs. 2.8%). Low-oxygen culture improves blastocyst formation. Programs may be audited and face SART expulsion for persistent high multiple rates.",
         "testCards": [
           "D02-004",
           "D02-005",
@@ -922,7 +922,7 @@
         "id": "s3",
         "type": "checkpoint",
         "prompt": "A 32-year-old in her first IVF cycle has 8 blastocysts. Her clinic recommends PGT-A as standard practice. Based on ASRM evidence, what should she know?",
-        "reveal": "She should know that the China RCT (n=1,212, age 20-37) found conventional IVF noninferior to PGT-A with cumulative LBR of 81.8% vs. 77.2%. At her age, aneuploidy rate is approximately 52% (STAR trial, <35), meaning about half her embryos are expected to be euploid. PGT-A would improve per-transfer efficiency but would not improve cumulative live birth rate. It would also discard approximately 1 in 6 embryos (17.1%) with reproductive potential due to mosaicism or false aneuploidy results. The decision should be shared, not routine. PGT-A has potential value in reducing time to pregnancy, reducing miscarriage rate (from 15.4% to 11.2% at her age), and enabling confident eSET. But routine PGT-A for all IVF patients cannot be recommended."
+        "reveal": "She should know that the China RCT (n=1,212, age 20-37) found conventional IVF noninferior to PGT-A with cumulative LBR of 81.8% vs. 77.2%. At her age, aneuploidy rate is approximately 52% (STAR trial, <35), meaning about half her embryos are expected to be euploid. STAR found no significant overall improvement in ongoing pregnancy per transfer. Retrospective PGT-A of stored PGT-M material would have excluded 13 of 76 embryos (17.1%) that led to live births. The decision should be shared, not routine. PGT-A has potential value in reducing time to pregnancy, reducing miscarriage rate (from 15.4% to 11.2% at her age), and enabling confident eSET. But routine PGT-A for all IVF patients cannot be recommended."
       },
       {
         "id": "s4",
@@ -944,12 +944,12 @@
           {
             "label": "Discard the mosaic embryo and start a new IVF cycle",
             "optimal": false,
-            "feedback": "Discarding a mosaic embryo in a 40-year-old with no euploid embryos remaining is premature. Low-level segmental mosaicism on a non-imprinted chromosome is the most favorable mosaic profile. The fetal aneuploidy rate from mosaic transfers is less than 1%, and segmental mosaicism is more likely a false-positive finding."
+            "feedback": "Discarding a mosaic embryo in a 40-year-old with no euploid embryos remaining is premature. Low-level and segmental findings favor pregnancy potential, but chromosome identity has no established association with outcome. The fetal aneuploidy rate from mosaic transfers is less than 1%, and segmental mosaicism is more likely a false-positive finding."
           },
           {
             "label": "Counsel about the mosaic risk profile, offer transfer with prenatal diagnostic testing (amniocentesis), and document the discussion per clinic policy",
             "optimal": true,
-            "feedback": "Correct. These findings do not establish lower fetal risk. Segmental mosaicism is more likely a false positive and carries higher pregnancy rates. The clinic must have a written policy on mosaic management. Amniocentesis (not CVS, not NIPT) is the appropriate prenatal diagnostic test because cfDNA analyzes placental DNA and cannot reliably detect mosaicism. Comprehensive counseling and documentation are essential."
+            "feedback": "Correct. These findings do not establish lower fetal risk. Segmental mosaicism is more likely a false positive and carries higher pregnancy rates. The clinic must have a written policy on mosaic management. ESHRE does not consider low-range TE mosaicism alone an indication for invasive diagnosis. If diagnosis is desired, amniocentesis samples fetal cells, whereas CVS samples placental cells. Comprehensive counseling and documentation are essential."
           },
           {
             "label": "Recommend NIPT at 10 weeks to screen the mosaic embryo pregnancy",
@@ -993,7 +993,7 @@
         "id": "s1",
         "type": "teach",
         "heading": "When Freeze-All Is Mandatory vs. Elective",
-        "content": "The freeze-all strategy has transformed IVF practice, but it is not universally superior to fresh transfer. Understanding when freeze-all is mandatory versus elective versus contraindicated requires integrating OHSS risk, embryo status, and clinical context. Freeze-all is mandatory for OHSS prevention in high-risk patients -- the evidence is unequivocal: OR 0.26 (95% CI 0.17-0.39) for OHSS reduction with no difference in cumulative ongoing pregnancy rates (OR 0.95, 95% CI 0.75-1.19). A multicenter RCT of 2,157 patients showed OHSS rates of 0.6% versus 2.0% (P=0.005) with comparable live birth rates of 48.7% versus 50.2%. Freeze-all is also mandatory when using a GnRH agonist trigger without intensive luteal support, because the rapid luteolysis from agonist trigger reduces live birth rates in fresh cycles to OR 0.47 (95% CI 0.31-0.70). Vitrification is the standard of care for both oocyte and embryo cryopreservation. Modern systems achieve approximately 100% embryo survival with pregnancy rates comparable to or exceeding fresh transfer. The cooling rate exceeds 10,000 degrees C per minute, reaching -196 degrees C in under 2 seconds. The warming rate is at least as important as the cooling rate for cell survival."
+        "content": "The freeze-all strategy has transformed IVF practice, but it is not universally superior to fresh transfer. Understanding when freeze-all is mandatory versus elective versus contraindicated requires integrating OHSS risk, embryo status, and clinical context. Freeze-all is recommended for OHSS prevention in high-risk patients -- the evidence is unequivocal: OR 0.26 (95% CI 0.17-0.39) for OHSS reduction with no difference in cumulative ongoing pregnancy rates (OR 0.95, 95% CI 0.75-1.19). A multicenter RCT of 2,157 patients showed OHSS rates of 0.6% versus 2.0% (P=0.005) with comparable live birth rates of 48.7% versus 50.2%. After a GnRH agonist trigger, use adequate luteal support for fresh transfer or freeze all embryos. In fresh autologous cycles, the odds of live birth were lower with agonist than with hCG trigger (OR 0.47, 95% CI 0.31-0.70). Vitrification is the standard of care for both oocyte and embryo cryopreservation. Modern systems achieve approximately 100% embryo survival with pregnancy rates comparable to or exceeding fresh transfer. The cooling rate exceeds 10,000 degrees C per minute, reaching -196 degrees C in under 2 seconds. The warming rate is at least as important as the cooling rate for cell survival."
       },
       {
         "id": "s2",
@@ -1008,16 +1008,16 @@
           "rows": [
             [
               "OHSS high-risk (AMH >10, PCOS, AFC >24)",
-              "Freeze-all MANDATORY",
+              "Freeze-all RECOMMENDED",
               "OR 0.26 for OHSS; no LBR difference"
             ],
             [
               "GnRH agonist trigger without intensive luteal support",
-              "Freeze-all MANDATORY",
-              "LBR drops to OR 0.47 without support"
+              "Freeze-all RECOMMENDED",
+              "Fresh transfer after agonist trigger requires adequate luteal support"
             ],
             [
-              "PGT-A performed",
+              "PGT-A with results unavailable in time for fresh transfer",
               "Freeze-all REQUIRED",
               "Results not available for fresh transfer"
             ],
@@ -1077,7 +1077,7 @@
         "id": "s6",
         "type": "summary",
         "heading": "Key Takeaways: Freeze-All Decision Making",
-        "content": "Freeze-all is mandatory for: OHSS high-risk (OR 0.26 reduction), agonist trigger without intensive luteal support (LBR OR 0.47 fresh), PGT-A cycles. Freeze-all is NOT universally superior -- normal responders do equally well with fresh transfer. Vitrification is standard of care with approximately 100% embryo survival. Cooling rate: >10,000 degrees C/min to -196 degrees C in <2 seconds. Warming rate is at least as important as cooling rate. Open vs. closed carriers: no significant difference. No LN2 disease transmission reported. Oocyte and ovarian tissue cryopreservation are no longer experimental. Random-start COS available for urgent fertility preservation.",
+        "content": "Freeze-all is recommended for high OHSS risk (OHSS OR 0.26) or when adequate luteal support is unavailable after agonist trigger. In fresh autologous cycles, the live birth OR was 0.47 for agonist versus hCG trigger. PGT-A usually entails freezing while results are pending. Freeze-all is NOT universally superior -- normal responders do equally well with fresh transfer. Vitrification is standard of care with approximately 100% embryo survival. Cooling rate: >10,000 degrees C/min to -196 degrees C in <2 seconds. Warming rate is at least as important as cooling rate. Open vs. closed carriers: no significant difference. No LN2 disease transmission reported. Oocyte and ovarian tissue cryopreservation are no longer experimental. Random-start COS available for urgent fertility preservation.",
         "testCards": [
           "D02-012",
           "D02-013",
@@ -1548,7 +1548,7 @@
               "Very High (PCOS for IVF, AMH >10)",
               "AMH >10, AFC >30, prior OHSS",
               "Antagonist + minimal gon + letrozole + agonist trigger + cabergoline + freeze-all",
-              "Freeze-all mandatory"
+              "Freeze-all recommended"
             ],
             [
               "OI cycle over-response",

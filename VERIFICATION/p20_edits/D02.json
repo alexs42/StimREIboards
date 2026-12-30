@@ -1,0 +1,2466 @@
+[
+  {
+    "n": 1,
+    "finding": "D02-F001",
+    "verdict": "PARTLY",
+    "asset": "SEM-008",
+    "apply": false,
+    "why": "The D02 trial figures and SEM-008 title and PMID stand. D08 records 12–15 already supply the pending correction to SEM-008’s erroneous age group and outcomes, and the unrelated citation links require separate review.",
+    "source": {
+      "doc": "Yan et al. Live Birth with or without Preimplantation Genetic Testing for Aneuploidy. NEJM 2021, PMID 34818479",
+      "file": "src/seminal_abstracts/batch_1.txt",
+      "quote": "we randomly assigned subfertile women with three or more good-quality blastocysts to undergo either PGT-A or conventional IVF; all the women were between 20 and 37 years of age. […] Live births occurred in 468 women (77.2%) in the PGT-A group and in 496 (81.8%) in the conventional-IVF group"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 2,
+    "finding": "D02-F002",
+    "verdict": "PARTLY",
+    "asset": "D02-005",
+    "old": "and can detect mosaicism, UPD on imprinted chromosomes (6, 7, 11, 14, 15, 20), and confirm or exclude the PGT-A finding.",
+    "new": "and can detect mosaicism and, with additional testing, UPD on imprinted chromosomes (6, 7, 11, 14, 15, 20). A normal result cannot exclude low-level or tissue-specific mosaicism.",
+    "why": "A normal amniotic sample cannot exclude low-level or tissue-specific mosaicism. UPD requires a separate analysis.",
+    "source": {
+      "doc": "ASRM 2023, Clinical management of mosaic results from PGT-A",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "mosaicism will be missed when present at a lower level or in nonplacental or nonepithelial cells. […] Uniparental disomy studies, depending on the chromosome involved […] regions of chromosomes 6, 7, 11, 14, 15, and 20 are associated with known imprinting disorders"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 3,
+    "finding": "D02-F002",
+    "verdict": "PARTLY",
+    "asset": "D02-025",
+    "old": "trisomy 16 (an imprinted chromosome)",
+    "new": "trisomy 15 (an imprinted chromosome)",
+    "why": "The case invokes chromosome-specific prenatal UPD testing. ASRM lists chromosome 15 among those with established imprinting disorders and does not include 16 in that list.",
+    "source": {
+      "doc": "ASRM 2023, Clinical management of mosaic results from PGT-A",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "Speciﬁcally, regions of chromosomes 6, 7, 11, 14, 15, and 20 are associated with known imprinting disorders, although there is less consistent literature regarding UPD for other chromosomes (40)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 4,
+    "finding": "D02-F002",
+    "verdict": "PARTLY",
+    "asset": "D02-025",
+    "old": "6, 7, 11, 14, 15, 16, 20",
+    "new": "6, 7, 11, 14, 15, 20",
+    "why": "The case invokes chromosome-specific prenatal UPD testing. ASRM lists chromosome 15 among those with established imprinting disorders and does not include 16 in that list.",
+    "source": {
+      "doc": "ASRM 2023, Clinical management of mosaic results from PGT-A",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "Speciﬁcally, regions of chromosomes 6, 7, 11, 14, 15, and 20 are associated with known imprinting disorders, although there is less consistent literature regarding UPD for other chromosomes (40)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 5,
+    "finding": "D02-F002",
+    "verdict": "PARTLY",
+    "asset": "D02-025",
+    "old": "amniocentesis recommendation at >=16 weeks",
+    "new": "the option of amniocentesis at >=16 weeks",
+    "why": "ASRM recommends offering prenatal testing and counseling. Invasive testing is a patient choice.",
+    "source": {
+      "doc": "ASRM 2023, Clinical management of mosaic results from PGT-A",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "As with all pregnancies, genetic counseling and prenatal testing should be offered to patients who conceive after MET […] Whether prenatal diagnosis is speciﬁcally recommended after MET and which tests are indicated is a matter of debate."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 6,
+    "finding": "D02-F002",
+    "verdict": "PARTLY",
+    "asset": "D02-044",
+    "old": "What prenatal testing is indicated?",
+    "new": "What prenatal testing should be offered?",
+    "why": "ASRM recommends offering prenatal testing and counseling. Invasive testing is a patient choice.",
+    "source": {
+      "doc": "ASRM 2023, Clinical management of mosaic results from PGT-A",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "As with all pregnancies, genetic counseling and prenatal testing should be offered to patients who conceive after MET […] Whether prenatal diagnosis is speciﬁcally recommended after MET and which tests are indicated is a matter of debate."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. Step 3 asks an open question about indications. Records 7–9 answer it with counseling and an offer of diagnosis, leaving the choice of amniocentesis to the patient."
+    }
+  },
+  {
+    "n": 7,
+    "finding": "D02-F002",
+    "verdict": "PARTLY",
+    "asset": "D02-044",
+    "old": "and use amniocentesis rather than cfDNA after conception.",
+    "new": "and offer amniocentesis for fetal diagnosis after conception.",
+    "why": "ASRM recommends offering prenatal testing and counseling. Invasive testing is a patient choice.",
+    "source": {
+      "doc": "ASRM 2023, Clinical management of mosaic results from PGT-A",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "As with all pregnancies, genetic counseling and prenatal testing should be offered to patients who conceive after MET […] Whether prenatal diagnosis is speciﬁcally recommended after MET and which tests are indicated is a matter of debate."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 8,
+    "finding": "D02-F002",
+    "verdict": "PARTLY",
+    "asset": "D02-044",
+    "old": "Amniocentesis is the preferred prenatal test after mosaic embryo transfer.",
+    "new": "Discuss prenatal screening and offer diagnostic testing. If diagnosis is desired, amniocentesis is preferred for fetal sampling.",
+    "why": "Discuss screening and diagnosis separately. Amniocentesis is preferred for fetal sampling if the patient chooses diagnosis.",
+    "source": {
+      "doc": "ASRM 2023, Clinical management of mosaic results from PGT-A",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "the options of screening and diagnosis be presented along with the beneﬁts and limitations speciﬁc to MET and a discussion of the patient’s goals […] although amniocentesis cannot be performed until later in gestation, it provides the major advantage of direct analysis of fetal cells."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 9,
+    "finding": "D02-F002",
+    "verdict": "PARTLY",
+    "asset": "D02-044",
+    "old": "is the preferred prenatal test after mosaic transfer",
+    "new": "is preferred if prenatal diagnosis is desired after mosaic transfer",
+    "why": "Discuss screening and diagnosis separately. Amniocentesis is preferred for fetal sampling if the patient chooses diagnosis.",
+    "source": {
+      "doc": "ASRM 2023, Clinical management of mosaic results from PGT-A",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "the options of screening and diagnosis be presented along with the beneﬁts and limitations speciﬁc to MET and a discussion of the patient’s goals […] although amniocentesis cannot be performed until later in gestation, it provides the major advantage of direct analysis of fetal cells."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 10,
+    "finding": "D02-F002",
+    "verdict": "PARTLY",
+    "asset": "TT-D02-03",
+    "old": "offer transfer with prenatal diagnostic testing (amniocentesis)",
+    "new": "offer transfer, discuss prenatal testing options if she conceives",
+    "why": "The branch describes low-range mosaicism. ESHRE recommends offering counseling and explicitly rejects this finding alone as an indication for invasive diagnosis.",
+    "source": {
+      "doc": "ESHRE 2022, Chromosomal mosaicism, prenatal testing and follow-up",
+      "file": "src/eshre_flow/ESHRE-2022-Chromosomal_Mosaicism.txt",
+      "quote": "Genetic counselling on prenatal diagnosis should be offered to all women who become pregnant following PGT […] A ﬁnding consistent with low-range mosaicism in a clinical TE biopsy does not represent an indication for invasive prenatal diagnosis."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The verb “offer” covers the proposed transfer and testing. Record 11 makes the choice of invasive diagnosis explicit, so the branch neither requires amniocentesis nor makes it a condition of transfer."
+    }
+  },
+  {
+    "n": 11,
+    "finding": "D02-F002",
+    "verdict": "PARTLY",
+    "asset": "TT-D02-03",
+    "old": "Amniocentesis (not CVS, not NIPT) is the appropriate prenatal diagnostic test because cfDNA analyzes placental DNA and cannot reliably detect mosaicism.",
+    "new": "ESHRE does not consider low-range TE mosaicism alone an indication for invasive diagnosis. If diagnosis is desired, amniocentesis samples fetal cells, whereas CVS samples placental cells.",
+    "why": "CVS is diagnostic but samples placenta. Amniocentesis better represents fetal tissues if the patient elects diagnosis.",
+    "source": {
+      "doc": "ESHRE 2022, Chromosomal mosaicism and ASRM 2023, Clinical management of mosaic results",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt; src/eshre_flow/ESHRE-2022-Chromosomal_Mosaicism.txt",
+      "quote": "Although CVS is an earlier option, there are limitations to analyzing cells that are placental in origin […] although amniocentesis cannot be performed until later in gestation, it provides the major advantage of direct analysis of fetal cells. […] A ﬁnding consistent with low-range mosaicism in a clinical TE biopsy does not represent an indication for invasive prenatal diagnosis."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 12,
+    "finding": "D02-F003",
+    "verdict": "PARTLY",
+    "asset": "D02-027",
+    "old": "the male partner carries a single autosomal recessive allele for Gaucher disease (GBA). Neither partner is affected.",
+    "new": "the male partner carries a pathogenic variant for an autosomal recessive disorder without carrier manifestations. His partner screened negative for that disorder.",
+    "why": "ASRM places GBA among carrier states with manifestations. Neither partner being affected does not establish that only one is a carrier.",
+    "source": {
+      "doc": "ASRM 2023, Indications and management of PGT-M, Table 1 and recommendations",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Carrier status for autosomal recessive Alport syndrome (COL4A3 and COL4A4), Gaucher disease (GBA), ataxiatelangiectasia (ATM) […] A couple in which only 1 partner carries an autosomal recessive condition typically has an extremely low risk of an affected child (typically <1%)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 13,
+    "finding": "D02-F003",
+    "verdict": "PARTLY",
+    "asset": "D02-006",
+    "old": "Category 4 carrier-only or somatic-only.",
+    "new": "Category 4 AR carrier status without manifestations or somatic-only variants.",
+    "why": "Category 4 covers recessive carrier status without manifestations. The unqualified key also covers carrier states with manifestations.",
+    "source": {
+      "doc": "ASRM 2023, Indications and management of PGT-M, Table 1 and recommendations",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Preimplantation genetic testing should not be offered for autosomal recessive carrier status without manifestations of symptoms, combination of variants not associated with disease, pseudodeﬁciency alleles, or somatic-only variants."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> REJECT",
+      "decision": "rejected",
+      "note": "Both reviewers: the original should stand. The distractor says “carrier status alone” and the answer specifies AR carrier status without disease. In that context “carrier-only” already excludes the carrier manifestations listed separately in ASRM Table 1."
+    }
+  },
+  {
+    "n": 14,
+    "finding": "D02-F004",
+    "verdict": "CONFIRMED",
+    "asset": "D02-011",
+    "old": "pair it with eSET because live birth rises while twinning falls versus double transfer.",
+    "new": "pair it with eSET to reduce twinning despite a lower live birth rate per transfer versus DET.",
+    "why": "The live-birth advantage concerns blastocyst versus cleavage transfer. In the SART comparison with double-blastocyst transfer, eSET reduced both live birth per transfer and twinning.",
+    "source": {
+      "doc": "ASRM 2018, Blastocyst culture and transfer in clinically assisted reproduction",
+      "file": "src/asrm_flow/CommOp-2018-Blastocyst_culture_and_transfer_in_clinically_assisted.txt",
+      "quote": "In good-prognosis patients, blastocyst transfer results in increased live-birth rates compared with transfer of equal numbers of cleavage-stage embryos. […] a 10%–15% reduction in live-birth rate and 47% decrement in twinning when comparing elective single-embryo transfer (eSET) to double-blastocyst transfer (38)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 15,
+    "finding": "D02-F005",
+    "verdict": "PARTLY",
+    "asset": "D02-018",
+    "old": "eliminates iatrogenic multiple pregnancy",
+    "new": "reduces multiple pregnancy to the background risk of monozygotic twinning",
+    "why": "SET reduces the multiple pregnancy rate to the residual monozygotic twin risk.",
+    "source": {
+      "doc": "ASRM 2022, Multiple gestation associated with infertility therapy",
+      "file": "src/asrm_flow/CommOp-2022-Multiple_gestation_associated_with_infertility_therapy_a.txt",
+      "quote": "Performing SET without additional embryo or endometrial testing is sufﬁcient to reduce the multiple gestation rate down to the background 1–2% risk of monozygotic twins in ART (74, 77, 78)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 16,
+    "finding": "D02-F005",
+    "verdict": "PARTLY",
+    "asset": "D02-018",
+    "old": "multiple pregnancy falls from 65% to 0%.",
+    "new": "observed multiple pregnancy rates were 0% with eSET vs. 65% with DET.",
+    "why": "The 0% and 65% multiple pregnancy rates were observed in a retrospective comparison of good-prognosis patients under 38. They are not individual predictions.",
+    "source": {
+      "doc": "ASRM 2024, PGT-A, Elective single-embryo transfer (ref. 39)",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "In a retrospective analysis of 382 embryo transfers, similar live-birth rates were observed in good-prognosis patients (<38 years old, at least 2 frozen blastocysts) with eSET of a euploid embryo compared with the transfer of 2 euploid embryos (56% vs. 57%). However, multiple pregnancy rates were signiﬁcantly higher with DET (0% vs. 65%)."
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 17,
+    "finding": "D02-F005",
+    "verdict": "PARTLY",
+    "asset": "D02-018",
+    "old": "Multiple pregnancy: 0% with eSET",
+    "new": "Observed multiple pregnancy rates in good-prognosis patients <38: 0% with eSET",
+    "why": "The 0% and 65% multiple pregnancy rates were observed in a retrospective comparison of good-prognosis patients under 38. They are not individual predictions.",
+    "source": {
+      "doc": "ASRM 2024, PGT-A, Elective single-embryo transfer (ref. 39)",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "In a retrospective analysis of 382 embryo transfers, similar live-birth rates were observed in good-prognosis patients (<38 years old, at least 2 frozen blastocysts) with eSET of a euploid embryo compared with the transfer of 2 euploid embryos (56% vs. 57%). However, multiple pregnancy rates were signiﬁcantly higher with DET (0% vs. 65%)."
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 18,
+    "finding": "D02-F005",
+    "verdict": "PARTLY",
+    "asset": "D02-018",
+    "old": "to 'maximize her chances,' resulting in a 65% twin rate per the DET euploid data.",
+    "new": "to 'maximize her chances.' The 65% multiple pregnancy rate with DET was observed in good-prognosis patients under 38.",
+    "why": "The 0% and 65% multiple pregnancy rates were observed in a retrospective comparison of good-prognosis patients under 38. They are not individual predictions.",
+    "source": {
+      "doc": "ASRM 2024, PGT-A, Elective single-embryo transfer (ref. 39)",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "In a retrospective analysis of 382 embryo transfers, similar live-birth rates were observed in good-prognosis patients (<38 years old, at least 2 frozen blastocysts) with eSET of a euploid embryo compared with the transfer of 2 euploid embryos (56% vs. 57%). However, multiple pregnancy rates were signiﬁcantly higher with DET (0% vs. 65%)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 19,
+    "finding": "D02-F005",
+    "verdict": "PARTLY",
+    "asset": "D02-018",
+    "old": "making twins almost certain with DET",
+    "new": "making twins a substantial risk with DET",
+    "why": "The 0% and 65% multiple pregnancy rates were observed in a retrospective comparison of good-prognosis patients under 38. They are not individual predictions.",
+    "source": {
+      "doc": "ASRM 2024, PGT-A, Elective single-embryo transfer (ref. 39)",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "In a retrospective analysis of 382 embryo transfers, similar live-birth rates were observed in good-prognosis patients (<38 years old, at least 2 frozen blastocysts) with eSET of a euploid embryo compared with the transfer of 2 euploid embryos (56% vs. 57%). However, multiple pregnancy rates were signiﬁcantly higher with DET (0% vs. 65%)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 20,
+    "finding": "D02-F005",
+    "verdict": "PARTLY",
+    "asset": "D02-049",
+    "old": "eSET with euploid achieves 56% LBR",
+    "new": "In good-prognosis patients <38, euploid eSET achieved 56% LBR",
+    "why": "The 0% and 65% multiple pregnancy rates were observed in a retrospective comparison of good-prognosis patients under 38. They are not individual predictions.",
+    "source": {
+      "doc": "ASRM 2024, PGT-A, Elective single-embryo transfer (ref. 39)",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "In a retrospective analysis of 382 embryo transfers, similar live-birth rates were observed in good-prognosis patients (<38 years old, at least 2 frozen blastocysts) with eSET of a euploid embryo compared with the transfer of 2 euploid embryos (56% vs. 57%). However, multiple pregnancy rates were signiﬁcantly higher with DET (0% vs. 65%)."
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 21,
+    "finding": "D02-F005",
+    "verdict": "PARTLY",
+    "asset": "D02-049",
+    "old": "the marginal benefit of adding a second embryo is negligible (1% LBR increase) while the risk of twins increases by 65%",
+    "new": "the observed LBR difference was small (56% vs. 57%) while multiple pregnancy rates differed markedly (0% vs. 65%)",
+    "why": "The 0% and 65% multiple pregnancy rates were observed in a retrospective comparison of good-prognosis patients under 38. They are not individual predictions.",
+    "source": {
+      "doc": "ASRM 2024, PGT-A, Elective single-embryo transfer (ref. 39)",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "In a retrospective analysis of 382 embryo transfers, similar live-birth rates were observed in good-prognosis patients (<38 years old, at least 2 frozen blastocysts) with eSET of a euploid embryo compared with the transfer of 2 euploid embryos (56% vs. 57%). However, multiple pregnancy rates were signiﬁcantly higher with DET (0% vs. 65%)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 22,
+    "finding": "D02-F005",
+    "verdict": "PARTLY",
+    "asset": "TS-D02-04",
+    "old": "as eSET with a euploid embryo achieves 56% LBR",
+    "new": "as eSET with a euploid embryo in one retrospective study achieved 56% LBR",
+    "why": "The 0% and 65% multiple pregnancy rates were observed in a retrospective comparison of good-prognosis patients under 38. They are not individual predictions.",
+    "source": {
+      "doc": "ASRM 2024, PGT-A, Elective single-embryo transfer (ref. 39)",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "In a retrospective analysis of 382 embryo transfers, similar live-birth rates were observed in good-prognosis patients (<38 years old, at least 2 frozen blastocysts) with eSET of a euploid embryo compared with the transfer of 2 euploid embryos (56% vs. 57%). However, multiple pregnancy rates were signiﬁcantly higher with DET (0% vs. 65%)."
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 23,
+    "finding": "D02-F005",
+    "verdict": "PARTLY",
+    "asset": "TS-D02-04",
+    "old": "DET euploid produces 65% multiples",
+    "new": "DET euploid yielded 65% multiples in a cohort under 38",
+    "why": "The 0% and 65% multiple pregnancy rates were observed in a retrospective comparison of good-prognosis patients under 38. They are not individual predictions.",
+    "source": {
+      "doc": "ASRM 2024, PGT-A, Elective single-embryo transfer (ref. 39)",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "In a retrospective analysis of 382 embryo transfers, similar live-birth rates were observed in good-prognosis patients (<38 years old, at least 2 frozen blastocysts) with eSET of a euploid embryo compared with the transfer of 2 euploid embryos (56% vs. 57%). However, multiple pregnancy rates were signiﬁcantly higher with DET (0% vs. 65%)."
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 24,
+    "finding": "D02-F005",
+    "verdict": "PARTLY",
+    "asset": "TT-D02-02",
+    "old": "eSET of a euploid embryo produces a 56% live birth rate versus 57% for DET of two euploid embryos (essentially identical), but the multiple pregnancy rate is 0% with eSET",
+    "new": "in a retrospective study of good-prognosis patients under 38, eSET of a euploid embryo produced a 56% live birth rate versus 57% for DET of two euploid embryos (essentially identical), but the multiple pregnancy rate was 0% with eSET",
+    "why": "The 0% and 65% multiple pregnancy rates were observed in a retrospective comparison of good-prognosis patients under 38. They are not individual predictions.",
+    "source": {
+      "doc": "ASRM 2024, PGT-A, Elective single-embryo transfer (ref. 39)",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "In a retrospective analysis of 382 embryo transfers, similar live-birth rates were observed in good-prognosis patients (<38 years old, at least 2 frozen blastocysts) with eSET of a euploid embryo compared with the transfer of 2 euploid embryos (56% vs. 57%). However, multiple pregnancy rates were signiﬁcantly higher with DET (0% vs. 65%)."
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 25,
+    "finding": "D02-F005",
+    "verdict": "PARTLY",
+    "asset": "KN-053",
+    "old": "eSET euploid multiple pregnancy rate",
+    "new": "Observed eSET euploid multiple pregnancy rate (good prognosis, age <38)",
+    "why": "The 0% and 65% multiple pregnancy rates were observed in a retrospective comparison of good-prognosis patients under 38. They are not individual predictions.",
+    "source": {
+      "doc": "ASRM 2024, PGT-A, Elective single-embryo transfer (ref. 39)",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "In a retrospective analysis of 382 embryo transfers, similar live-birth rates were observed in good-prognosis patients (<38 years old, at least 2 frozen blastocysts) with eSET of a euploid embryo compared with the transfer of 2 euploid embryos (56% vs. 57%). However, multiple pregnancy rates were signiﬁcantly higher with DET (0% vs. 65%)."
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 26,
+    "finding": "D02-F005",
+    "verdict": "PARTLY",
+    "asset": "D02-026",
+    "old": "making DET nearly certain to produce twins",
+    "new": "making twin pregnancy a substantial risk with DET",
+    "why": "The donor-egg comparison reports a high twin rate with DET, far short of certainty.",
+    "source": {
+      "doc": "ASRM 2018, Blastocyst culture and transfer in clinically assisted reproduction",
+      "file": "src/asrm_flow/CommOp-2018-Blastocyst_culture_and_transfer_in_clinically_assisted.txt",
+      "quote": "In donor-egg recipients, live-birth rates were lower with eSET vs. double-embryo transfer (DET) (64% vs. 74%, P¼ .012), while twin rates were signiﬁcantly reduced (2% vs. 54%) (39)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 27,
+    "finding": "D02-F005",
+    "verdict": "PARTLY",
+    "asset": "D02-049",
+    "old": "including twin-twin transfusion, discordant growth",
+    "new": "including discordant growth",
+    "why": "Twin-to-twin transfusion depends on shared placental vascular connections. Increased dizygotic twinning alone does not establish that risk.",
+    "source": {
+      "doc": "ASRM 2022, Multiple gestation associated with infertility therapy",
+      "file": "src/asrm_flow/CommOp-2022-Multiple_gestation_associated_with_infertility_therapy_a.txt",
+      "quote": "The death of one monochorionic twin in late gestation may threaten the surviving twin owing to twin-to-twin transfusion, in which blood volume is shunted into the dying twin’s circulation through shared vascular connections within the placenta, leading to acute hypovolemia and hypotension."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 28,
+    "finding": "D02-F005",
+    "verdict": "PARTLY",
+    "asset": "TS-D02-06",
+    "old": "eSET with a euploid embryo achieves 56% LBR, identical to DET euploid (57%)",
+    "new": "In a retrospective cohort, eSET with a euploid embryo yielded 56% LBR, similar to DET euploid (57%)",
+    "why": "These are observed outcomes in a younger good-prognosis cohort. The absence of multiples after eSET in that series is not a universal rate.",
+    "source": {
+      "doc": "ASRM 2024, PGT-A, Elective single-embryo transfer (ref. 39)",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "In a retrospective analysis of 382 embryo transfers, similar live-birth rates were observed in good-prognosis patients (<38 years old, at least 2 frozen blastocysts) with eSET of a euploid embryo compared with the transfer of 2 euploid embryos (56% vs. 57%). However, multiple pregnancy rates were signiﬁcantly higher with DET (0% vs. 65%)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 29,
+    "finding": "D02-F006",
+    "verdict": "CONFIRMED",
+    "asset": "D02-020",
+    "old": "2.09% vs. 2.8%",
+    "new": "2.8% vs. 2.09%",
+    "all": true,
+    "why": "ASRM reports 2.09% for cleavage and 2.8% for extended culture. Keep its values in blastocyst-first order, explicitly attributed because the underlying MC-DA study reports slightly different figures.",
+    "source": {
+      "doc": "ASRM 2018, Blastocyst culture and transfer in clinically assisted reproduction (Monozygotic Twinning, ref. 50) and Song et al., PMID 29107981",
+      "file": "src/asrm_flow/CommOp-2018-Blastocyst_culture_and_transfer_in_clinically_assisted.txt; https://pubmed.ncbi.nlm.nih.gov/29107981/",
+      "quote": "One study demonstrated the incidence of monozygotic twins between cleavage and extended culture to be 2.09% vs. 2.8% (P¼ .008), demonstrating a small absolute risk increase (50). […] MC-DA twinning incidence […] (2.79% VS 2.02%, P = 0.008)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 30,
+    "finding": "D02-F006",
+    "verdict": "CONFIRMED",
+    "asset": "D02-020",
+    "old": "MZT: small absolute increase with blastocyst transfer",
+    "new": "MZT: small absolute increase with blastocyst transfer in nearly 9,000 IVF gestations per ASRM 2018",
+    "why": "Identify the reported comparison as ASRM’s summary of the IVF cohort. The original study abstract reports a slightly different MC-DA estimate.",
+    "source": {
+      "doc": "ASRM 2018, Blastocyst culture and transfer in clinically assisted reproduction and Song et al., PMID 29107981",
+      "file": "src/asrm_flow/CommOp-2018-Blastocyst_culture_and_transfer_in_clinically_assisted.txt; https://pubmed.ncbi.nlm.nih.gov/29107981/",
+      "quote": "a large study exploring almost 9,000 IVF gestations (50) […] One study demonstrated the incidence of monozygotic twins between cleavage and extended culture to be 2.09% vs. 2.8% (P¼ .008), demonstrating a small absolute risk increase (50). […] MC-DA twinning incidence […] (2.79% VS 2.02%, P = 0.008)."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> REJECT",
+      "decision": "rejected",
+      "note": "Both reviewers: the original should stand. Record 29 fixes the order of the ASRM figures. Song’s MC-DA comparison also shows a small increase, “2.79% VS 2.02%, P = 0.008” (https://pubmed.ncbi.nlm.nih.gov/29107981/). The disputed phrase is accurate, and the card already cites ASRM 2018."
+    }
+  },
+  {
+    "n": 31,
+    "finding": "D02-F007",
+    "verdict": "CONFIRMED",
+    "asset": "D02-028",
+    "old": "ICSI-specific birth defect OR: 1.57 (95% CI 1.30-1.90) vs. IVF-only OR 1.24 (1.09-1.41).",
+    "new": "Adjusted birth defect ORs vs. unassisted conception were 1.57 (95% CI 1.30-1.90) for ICSI and 1.07 (0.90-1.26) for IVF alone.",
+    "why": "Davies compared each technique with pregnancies without assisted conception. The adjusted OR for IVF alone was 1.07 (0.90–1.26), and the ICSI estimate was 1.57 (1.30–1.90).",
+    "source": {
+      "doc": "Davies et al. Reproductive technologies and the risk of birth defects. NEJM 2012, PMID 22559061, Results",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/22559061/",
+      "quote": "pregnancies not involving assisted conception […] multivariate-adjusted odds ratio […] (IVF) […] 1.07 (95% CI, 0.90 to 1.26) […] (ICSI) […] 1.57 (95% CI, 1.30 to 1.90)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 32,
+    "finding": "D02-F007",
+    "verdict": "CONFIRMED",
+    "asset": "D02-028",
+    "old": "IVF-only OR 1.24 (1.09-1.41)",
+    "new": "IVF-only OR 1.07 (0.90-1.26)",
+    "all": true,
+    "why": "Davies compared each technique with pregnancies without assisted conception. The adjusted OR for IVF alone was 1.07 (0.90–1.26), and the ICSI estimate was 1.57 (1.30–1.90).",
+    "source": {
+      "doc": "Davies et al. Reproductive technologies and the risk of birth defects. NEJM 2012, PMID 22559061, Results",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/22559061/",
+      "quote": "pregnancies not involving assisted conception […] multivariate-adjusted odds ratio […] (IVF) […] 1.07 (95% CI, 0.90 to 1.26) […] (ICSI) […] 1.57 (95% CI, 1.30 to 1.90)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 33,
+    "finding": "D02-F007",
+    "verdict": "CONFIRMED",
+    "asset": "D02-028",
+    "old": "The OR of 1.57 for birth defects with ICSI versus 1.24 for IVF alone is confounded by",
+    "new": "The comparison of adjusted birth defect ORs (1.57 for ICSI and 1.07 for IVF alone, each vs. unassisted conception) is confounded by",
+    "why": "Davies compared each technique with pregnancies without assisted conception. The adjusted OR for IVF alone was 1.07 (0.90–1.26), and the ICSI estimate was 1.57 (1.30–1.90).",
+    "source": {
+      "doc": "Davies et al. Reproductive technologies and the risk of birth defects. NEJM 2012, PMID 22559061, Results",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/22559061/",
+      "quote": "pregnancies not involving assisted conception […] multivariate-adjusted odds ratio […] (IVF) […] 1.07 (95% CI, 0.90 to 1.26) […] (ICSI) […] 1.57 (95% CI, 1.30 to 1.90)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 34,
+    "finding": "D02-F007",
+    "verdict": "CONFIRMED",
+    "asset": "TS-D02-02",
+    "old": "IVF alone had a non-significantly elevated OR of 1.24 (95% CI 1.09-1.41)",
+    "new": "IVF alone had a non-significantly elevated OR of 1.07 (95% CI 0.90-1.26)",
+    "why": "Davies compared each technique with pregnancies without assisted conception. The adjusted OR for IVF alone was 1.07 (0.90–1.26), and the ICSI estimate was 1.57 (1.30–1.90).",
+    "source": {
+      "doc": "Davies et al. Reproductive technologies and the risk of birth defects. NEJM 2012, PMID 22559061, Results",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/22559061/",
+      "quote": "pregnancies not involving assisted conception […] multivariate-adjusted odds ratio […] (IVF) […] 1.07 (95% CI, 0.90 to 1.26) […] (ICSI) […] 1.57 (95% CI, 1.30 to 1.90)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 35,
+    "finding": "D02-F007",
+    "verdict": "CONFIRMED",
+    "asset": "TS-D02-02",
+    "old": "IVF-only OR 1.24",
+    "new": "IVF-only OR 1.07",
+    "all": true,
+    "why": "Davies compared each technique with pregnancies without assisted conception. The adjusted OR for IVF alone was 1.07 (0.90–1.26), and the ICSI estimate was 1.57 (1.30–1.90).",
+    "source": {
+      "doc": "Davies et al. Reproductive technologies and the risk of birth defects. NEJM 2012, PMID 22559061, Results",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/22559061/",
+      "quote": "pregnancies not involving assisted conception […] multivariate-adjusted odds ratio […] (IVF) […] 1.07 (95% CI, 0.90 to 1.26) […] (ICSI) […] 1.57 (95% CI, 1.30 to 1.90)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 36,
+    "finding": "D02-F007",
+    "verdict": "CONFIRMED",
+    "asset": "TS-D02-07",
+    "old": "IVF without ICSI had OR 1.24 (95% CI 1.09-1.41)",
+    "new": "IVF without ICSI had OR 1.07 (95% CI 0.90-1.26)",
+    "why": "Davies compared each technique with pregnancies without assisted conception. The adjusted OR for IVF alone was 1.07 (0.90–1.26), and the ICSI estimate was 1.57 (1.30–1.90).",
+    "source": {
+      "doc": "Davies et al. Reproductive technologies and the risk of birth defects. NEJM 2012, PMID 22559061, Results",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/22559061/",
+      "quote": "pregnancies not involving assisted conception […] multivariate-adjusted odds ratio […] (IVF) […] 1.07 (95% CI, 0.90 to 1.26) […] (ICSI) […] 1.57 (95% CI, 1.30 to 1.90)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 37,
+    "finding": "D02-F007",
+    "verdict": "CONFIRMED",
+    "asset": "TS-D02-07",
+    "old": "IVF-only 1.24",
+    "new": "IVF-only 1.07",
+    "why": "Davies compared each technique with pregnancies without assisted conception. The adjusted OR for IVF alone was 1.07 (0.90–1.26), and the ICSI estimate was 1.57 (1.30–1.90).",
+    "source": {
+      "doc": "Davies et al. Reproductive technologies and the risk of birth defects. NEJM 2012, PMID 22559061, Results",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/22559061/",
+      "quote": "pregnancies not involving assisted conception […] multivariate-adjusted odds ratio […] (IVF) […] 1.07 (95% CI, 0.90 to 1.26) […] (ICSI) […] 1.57 (95% CI, 1.30 to 1.90)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 38,
+    "finding": "D02-F007",
+    "verdict": "CONFIRMED",
+    "asset": "D02-028",
+    "old": "The birth defect OR of 1.57 includes contributions from both",
+    "new": "The birth defect OR of 1.57 may reflect contributions from",
+    "why": "The cohort cannot establish separate causal contributions from ICSI and male factor. The explanation already acknowledges this limitation.",
+    "source": {
+      "doc": "ASRM 2026, ICSI for nonmale factor indications",
+      "file": "src/asrm_2026/intracytoplasmic-sperm-injection-for-nonmale-factor-indications-a-committee-opinion-2026.txt",
+      "quote": "However, this study included men with and without normal sperm counts. The increased rate of birth defects after IVF in men with abnormal semen analyses is well recognized, given the known chromosomal abnormalities in such men, which may have impacted the results of this study."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 39,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "D02-028",
+    "old": "ICSI-conceived offspring of fathers with Y microdeletions",
+    "new": "ICSI-conceived male offspring of fathers with Y microdeletions",
+    "why": "The obligatory transmission is to sons inheriting the affected paternal Y.",
+    "source": {
+      "doc": "Y-chromosome microdeletions and ICSI outcomes, PMID 21961234, Conclusion",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/21961234/",
+      "quote": "the inevitability of vertical transmission to male offspring."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 40,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "D02-028",
+    "old": "genetic counseling, karyotype, and Y microdeletion testing before proceeding.",
+    "new": "genetic counseling before proceeding. In primary infertility with elevated FSH, testicular atrophy or impaired sperm production, obtain a karyotype for azoospermia or <5 million sperm/mL and Y microdeletion testing for azoospermia or <=1 million/mL (AUA/ASRM 2024).",
+    "why": "Severe male factor alone does not indicate both tests. AUA/ASRM retained <5 million/mL for karyotyping and lowered the Y-microdeletion threshold to ≤1 million/mL with the same clinical qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "REJECT -> REJECT",
+      "decision": "rejected",
+      "note": "Already corrected by the infertility-evaluation packet from the 2024 AUA/ASRM amendment."
+    }
+  },
+  {
+    "n": 41,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "D01-008",
+    "old": "Karyotype + Y-microdeletion indicated for azoospermia or severe oligo <5M/mL with elevated FSH or testicular atrophy",
+    "new": "Primary infertility with elevated FSH, testicular atrophy or impaired production: karyotype for azoospermia or <5M/mL, Y-microdeletion for azoospermia or <=1M/mL",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 42,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "D01-035",
+    "old": "Severe oligozoospermia triggers genetic testing (karyotype + Y-microdeletion).",
+    "new": "In primary infertility with elevated FSH, testicular atrophy or impaired sperm production, severe oligozoospermia warrants karyotyping. Add Y-microdeletion testing at <=1 million/mL.",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 43,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "D01-035",
+    "old": "triggers a genetic workup (karyotype + Y-chromosome microdeletion)",
+    "new": "is the concentration cutoff for karyotyping",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "REJECT -> REJECT",
+      "decision": "rejected",
+      "note": "Already corrected by the infertility-evaluation packet from the 2024 AUA/ASRM amendment."
+    }
+  },
+  {
+    "n": 44,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "KN-008",
+    "old": "Triggers karyotype and Y-microdeletion genetic workup",
+    "new": "Karyotype cutoff in primary infertility with elevated FSH, testicular atrophy or impaired production. Y-microdeletion cutoff: <=1 million/mL",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 45,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "TS-D01-07",
+    "old": "triggers karyotype and Y-microdeletion analysis",
+    "new": "karyotype cutoff in primary infertility with elevated FSH, testicular atrophy or impaired sperm production, with Y-microdeletion testing at <=1 million/mL per AUA/ASRM 2024",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 46,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "TS-D01-07",
+    "old": "triggers karyotype + Y-microdeletion analysis",
+    "new": "karyotype cutoff, Y-microdeletion cutoff <=1 million/mL",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 47,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "D06-028",
+    "old": "genetic workup (karyotype + Y-microdeletion)",
+    "new": "genetic workup when indicated (karyotype, with Y-microdeletion testing at <=1 million/mL)",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 48,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "TS-D06-01",
+    "old": "or azoospermia triggering genetic evaluation with karyotype and Y-chromosome microdeletion analysis",
+    "new": "or azoospermia prompting karyotyping in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Add Y-chromosome microdeletion analysis for azoospermia or <=1 million/mL",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 49,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "TS-D06-02",
+    "old": "Karyotype analysis and Y-chromosome microdeletion testing are recommended together",
+    "new": "Karyotype analysis is recommended",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 50,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "TS-D06-02",
+    "old": "or presumed impaired sperm production (Expert Opinion). The threshold that triggers genetic testing is the severe oligozoospermia cutoff of <5 million sperm per milliliter.",
+    "new": "or impaired sperm production (Expert Opinion). With the same clinical qualifiers, Y-chromosome microdeletion testing is recommended for azoospermia or <=1 million sperm/mL (AUA/ASRM 2024).",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 51,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "TS-D06-02",
+    "old": "Genetic testing trigger: <5 million sperm/mL (severe oligozoospermia threshold)",
+    "new": "Concentration cutoffs: karyotype <5 million sperm/mL, Y-microdeletion <=1 million/mL",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 52,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "TS-D06-02",
+    "old": "the <5 million/mL genetic testing threshold",
+    "new": "the <5 million/mL karyotype threshold",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The trap distinguishes severe from mild oligozoospermia. Karyotyping is genetic testing, and nothing here assigns its cutoff to Y testing once records 49–51 separate the indications."
+    }
+  },
+  {
+    "n": 53,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "TS-D06-11",
+    "old": "Testing is indicated for men with azoospermia or severe oligozoospermia (<5 million/mL) who have elevated FSH, testicular atrophy, or presumed impaired sperm production (Expert Opinion).",
+    "new": "In primary infertility with elevated FSH, testicular atrophy or impaired sperm production, testing is indicated for azoospermia or <=1 million sperm/mL (AUA/ASRM 2024).",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 54,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "TS-D06-11",
+    "old": "Testing trigger: azoospermia or severe oligozoospermia <5 million/mL with elevated FSH or testicular atrophy",
+    "new": "Testing trigger: primary infertility with elevated FSH, testicular atrophy or impaired sperm production and either azoospermia or <=1 million sperm/mL",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 55,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "TS-D06-11",
+    "old": "the <5 million/mL genetic testing threshold",
+    "new": "the <=1 million/mL Y-microdeletion testing threshold",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 56,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "TS-D06-11",
+    "old": "Genetic testing (karyotype + Y microdeletion) is triggered at <5 million/mL (severe oligozoospermia), not at <15 million/mL.",
+    "new": "The concentration cutoffs are <5 million/mL for karyotype and <=1 million/mL for Y microdeletion testing.",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 57,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "TS-D08-04",
+    "old": "Y chromosome microdeletion testing is recommended for men with severe oligospermia (less than 5 million/mL) or nonobstructive azoospermia.",
+    "new": "Y chromosome microdeletion testing is recommended in primary infertility for azoospermia or <=1 million sperm/mL with elevated FSH, testicular atrophy or impaired sperm production.",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "REJECT -> REJECT",
+      "decision": "rejected",
+      "note": "Already corrected by the infertility-evaluation packet from the 2024 AUA/ASRM amendment."
+    }
+  },
+  {
+    "n": 58,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "SEM-074",
+    "old": "including hormone levels, karyotype, and Y-microdeletion testing",
+    "new": "including hormone levels and, when indicated, karyotype and Y-microdeletion testing",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 59,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "TT-D01-03",
+    "old": "Azoospermia or severe oligo (<5M/mL) + elevated FSH or testicular atrophy",
+    "new": "Primary infertility + (azoospermia or <5M/mL) + (elevated FSH, testicular atrophy or impaired production)",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 60,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "TT-D01-03",
+    "old": "Karyotype + Y-microdeletion analysis",
+    "new": "Karyotype. Add Y-microdeletion analysis for azoospermia or <=1M/mL",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 61,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "TT-D06-01",
+    "old": "Azoospermia or severe oligo (<5M/mL) + elevated FSH or testicular atrophy",
+    "new": "Primary infertility + (azoospermia or <5M/mL) + (elevated FSH, testicular atrophy or impaired production)",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 62,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "TT-D06-01",
+    "old": "Karyotype + Y-microdeletion",
+    "new": "Karyotype. Add Y-microdeletion analysis for azoospermia or <=1M/mL",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 63,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "TT-D01-03",
+    "old": "Order genetic testing (karyotype + Y-microdeletion)",
+    "new": "Assess indications for karyotyping",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 64,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "TT-D01-03",
+    "old": "With severe oligozoospermia (<5M/mL), genetic testing is indicated.",
+    "new": "He meets the concentration cutoff for karyotyping only. Check for primary infertility and elevated FSH, testicular atrophy or impaired sperm production.",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 65,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "TT-D01-03",
+    "old": "Karyotype + Y-microdeletion for azoospermia/severe oligo.",
+    "new": "Genetic testing cutoffs: azoospermia or <5M/mL for karyotype, azoospermia or <=1M/mL for Y-microdeletion.",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 66,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "TT-D06-01",
+    "old": "karyotype and Y-microdeletion analysis are recommended.",
+    "new": "karyotyping is recommended. Add Y-microdeletion analysis for azoospermia or <=1 million/mL.",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 67,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "TT-D06-01",
+    "old": "karyotype and Y-microdeletion for NOA or severe oligozoospermia",
+    "new": "karyotype for NOA or severe oligozoospermia, Y-microdeletion testing for NOA or <=1 million/mL",
+    "why": "The 2024 AUA/ASRM amendment separates karyotyping (<5 million sperm/mL) from Y-microdeletion testing (≤1 million/mL) in primary infertility with elevated FSH, testicular atrophy or impaired sperm production. Both apply in azoospermia with the same qualifiers.",
+    "source": {
+      "doc": "AUA/ASRM Diagnosis and Treatment of Infertility in Men, 2024 amendment, statements 12 and 13, p. 3. Shared clinical qualifiers also in 2021 statement 12",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3; src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "karyotype testing […] <5 million sperm/mL […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL […] a diagnosis of impaired sperm production. […] for men with primary infertility and azoospermia or severe oligozoospermia (<5 million sperm/mL) with elevated FSH or testicular atrophy"
+    },
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted",
+      "note": "Reviewers differed; vetting kept the author's text. The original directs both tests throughout the severe oligozoospermia range. The author separates their cutoffs, and the preceding case and matrix in records 61, 62 and 66 already give the shared clinical criteria."
+    }
+  },
+  {
+    "n": 68,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "D01-045",
+    "old": "Is Y-chromosome microdeletion testing indicated in this patient?",
+    "new": "Under the 2021 AUA/ASRM guideline discussion, was Y-chromosome microdeletion testing indicated in this patient?",
+    "why": "D01 records 16–19 retain the original discussion and its keyed answer. Limit that question to the historical guidance because the 2024 amendment puts the vignette above the current Y-microdeletion threshold.",
+    "source": {
+      "doc": "AUA/ASRM 2021, discussion of statement 12, and 2024 amendment, statement 13",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt; https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3",
+      "quote": "Men with severe oligospermia (<5 M/mL) including NOA should be evaluated with a karyotype and Y microdeletion studies (14). […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL"
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "REJECT -> REJECT",
+      "decision": "rejected",
+      "note": "Both reviewers: the original should stand. The 2021 discussion would elicit a yes at 2 million/mL. The current question works with the 2024 answer, explanation and trap already applied by D01.final records 17–19. Dating the question to 2021 would reverse the answer."
+    }
+  },
+  {
+    "n": 69,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "D01-045",
+    "old": "Yes. Y-chromosome microdeletion testing is indicated for azoospermia OR severe oligozoospermia (<5 million/mL). This patient's concentration of 2 million/mL meets the threshold.",
+    "new": "Yes, under the 2021 discussion. His concentration of 2 million/mL exceeds the 2024 Y-microdeletion cutoff of <=1 million/mL but met the 2021 threshold of <5 million/mL.",
+    "why": "D01 records 16–19 retain the original discussion and its keyed answer. Limit that question to the historical guidance because the 2024 amendment puts the vignette above the current Y-microdeletion threshold.",
+    "source": {
+      "doc": "AUA/ASRM 2021, discussion of statement 12, and 2024 amendment, statement 13",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt; https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=3",
+      "quote": "Men with severe oligospermia (<5 M/mL) including NOA should be evaluated with a karyotype and Y microdeletion studies (14). […] Y-chromosome microdeletion analysis […] ≤1 million sperm/mL"
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "REJECT -> REJECT",
+      "decision": "rejected",
+      "note": "Already corrected by the infertility-evaluation packet from the 2024 AUA/ASRM amendment."
+    }
+  },
+  {
+    "n": 70,
+    "finding": "D02-F008",
+    "verdict": "CONFIRMED",
+    "asset": "D01-045",
+    "old": "Order Y-chromosome microdeletion testing with karyotype for sperm concentration below 5 million per mL",
+    "new": "Order Y-chromosome microdeletion testing only for azoospermia or ≤1 million/mL when clinical criteria are met",
+    "why": "The historical indication in the 2021 discussion was severe oligozoospermia. Naming that indication keeps the options parallel without presenting the former numeric cutoff as current advice.",
+    "source": {
+      "doc": "AUA/ASRM 2021, Diagnosis and Treatment of Infertility in Men, discussion of statement 12",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "Men with severe oligospermia (<5 M/mL) including NOA should be evaluated with a karyotype and Y microdeletion studies (14)."
+    },
+    "authorNew": "with karyotype for severe oligozoospermia despite normal FSH",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. Both the original and the author’s key order testing at 2 million/mL, above the amended cutoff. I retain my shorter “Order” option to match all three distractors. The alternative’s “without qualifying clinical findings” could suggest that such findings raise the cutoff."
+    }
+  },
+  {
+    "n": 71,
+    "finding": "D02-F009",
+    "verdict": "ALREADY-FIXED",
+    "asset": "D02-038",
+    "apply": false,
+    "why": "P1_trigger.final.json is applied. D02-038 attributes the 5% versus 14% result to hCG 35 hours after the agonist trigger, and DEF-029 describes simultaneous dual triggering.",
+    "source": {
+      "doc": "ASRM 2023, Prevention of moderate and severe OHSS, current ASRM text",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "additional luteal support (1,500 IU hCG 35 hours after trigger, 100 mg progesterone intramuscularly daily, and 6 mg estradiol valerate daily) […] along with a significant reduction in OHSS (5% vs. 14%; P= .047)) (78). […] low-dose hCG at the time of trigger (dual trigger)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 72,
+    "finding": "D02-F010",
+    "verdict": "PARTLY",
+    "asset": "TS-D02-09",
+    "old": "The freeze-all recommendation is for when adequate LPS cannot be ensured. Dual trigger (agonist + low-dose hCG) is another strategy preserving fresh transfer.",
+    "new": "ESHRE recommends agonist trigger with freeze-all for patients at risk of OHSS. ASRM describes dual trigger (agonist + low-dose hCG) for fresh autologous transfer, but ESHRE conditionally advises against it in high responders.",
+    "why": "ESHRE recommends agonist trigger with freeze-all for OHSS risk and conditionally advises against adding hCG at trigger in high responders. The indication for freezing extends beyond inadequate luteal support.",
+    "source": {
+      "doc": "ESHRE 2025, Ovarian Stimulation and ASRM 2023, Prevention of moderate and severe OHSS",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt; src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "The GDG recommends using GnRH agonist trigger combined with freeze-all for women at risk of OHSS. […] The addition of hCG to GnRH agonist as a dual trigger for final oocyte maturation is probably not recommended for high responders. […] pregnancy rates in fresh autologous transfer cycles are not compromised when a GnRH agonist trigger is used in combination with low-dose hCG at the time of trigger"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 73,
+    "finding": "D02-F010",
+    "verdict": "PARTLY",
+    "asset": "TT-D02-01",
+    "old": "Freeze-all eliminates late-onset OHSS (OR 0.26).",
+    "new": "Freeze-all prevents pregnancy-driven late-onset OHSS (overall OHSS OR 0.26).",
+    "why": "The OR of 0.26 concerns overall OHSS. Freeze-all prevents the pregnancy-driven late component.",
+    "source": {
+      "doc": "ASRM 2023, Prevention of moderate and severe OHSS, current ASRM text",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "Early small RCTs found that elective cryopreservation prevents late-onset OHSS (105, 106). […] A subsequent meta-analysis of 8 studies involving 4,712 patients similarly concluded that the risk of OHSS is reduced with a ‘‘freeze-only’’ strategy (OR 0.26, 95% CI 0.17–0.39)"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 74,
+    "finding": "D02-F010",
+    "verdict": "PARTLY",
+    "asset": "TT-D02-04",
+    "old": "When Freeze-All Is Mandatory vs. Elective",
+    "new": "When Freeze-All Is Recommended vs. Elective",
+    "why": "ESHRE recommends freeze-all for patients at risk of OHSS. Residual OHSS can still occur, and a strong recommendation does not make freezing mandatory.",
+    "source": {
+      "doc": "ESHRE 2025, Ovarian Stimulation, Prevention of OHSS",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "A GnRH agonist trigger is recommended for final oocyte maturation in women at risk of OHSS combined with a freeze-all strategy to minimise the risk of severe OHSS. […] The current evidence suggests that not performing a fresh embryo transfer lowers the OHSS risk for women at risk of OHSS, without completely eliminating the condition."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The heading covers a decision matrix that includes necessary deferral while awaiting results and elective freezing. Records 76, 79 and 80 correct the actual recommendations for OHSS risk and agonist trigger."
+    }
+  },
+  {
+    "n": 75,
+    "finding": "D02-F010",
+    "verdict": "PARTLY",
+    "asset": "TT-D02-04",
+    "old": "when freeze-all is mandatory versus elective",
+    "new": "when freeze-all is recommended versus elective",
+    "why": "ESHRE recommends freeze-all for patients at risk of OHSS. Residual OHSS can still occur, and a strong recommendation does not make freezing mandatory.",
+    "source": {
+      "doc": "ESHRE 2025, Ovarian Stimulation, Prevention of OHSS",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "A GnRH agonist trigger is recommended for final oocyte maturation in women at risk of OHSS combined with a freeze-all strategy to minimise the risk of severe OHSS. […] The current evidence suggests that not performing a fresh embryo transfer lowers the OHSS risk for women at risk of OHSS, without completely eliminating the condition."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The introduction names the decisions the tutorial covers, without assigning high responders to the mandatory category. Deferral can still be necessary when results will arrive too late for fresh transfer."
+    }
+  },
+  {
+    "n": 76,
+    "finding": "D02-F010",
+    "verdict": "PARTLY",
+    "asset": "TT-D02-04",
+    "old": "Freeze-all is mandatory for OHSS prevention in high-risk patients",
+    "new": "Freeze-all is recommended for OHSS prevention in high-risk patients",
+    "why": "ESHRE recommends freeze-all for patients at risk of OHSS. Residual OHSS can still occur, and a strong recommendation does not make freezing mandatory.",
+    "source": {
+      "doc": "ESHRE 2025, Ovarian Stimulation, Prevention of OHSS and case series of early OHSS after agonist trigger (PMID 39302412)",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt; https://pubmed.ncbi.nlm.nih.gov/39302412/",
+      "quote": "A GnRH agonist trigger is recommended for final oocyte maturation in women at risk of OHSS combined with a freeze-all strategy to minimise the risk of severe OHSS. […] severe early OHSS following a GnRH antagonist protocol triggered with GnRH-a […] a GnRH-a trigger followed by a freeze-all approach does not guarantee"
+    },
+    "authorNew": "Freeze-all is recommended for high-risk patients, although early OHSS can still occur",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. Both reviewers’ one-word change preserves the indication. The author’s added caveat leaves the following OHSS-reduction odds ratio attached to the claim about residual early OHSS."
+    }
+  },
+  {
+    "n": 77,
+    "finding": "D02-F010",
+    "verdict": "PARTLY",
+    "asset": "TT-D02-04",
+    "old": "no indications for mandatory freeze-all",
+    "new": "no indications for freeze-all",
+    "why": "ESHRE recommends freeze-all for patients at risk of OHSS. Residual OHSS can still occur, and a strong recommendation does not make freezing mandatory.",
+    "source": {
+      "doc": "ESHRE 2025, Ovarian Stimulation, Prevention of OHSS",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "A GnRH agonist trigger is recommended for final oocyte maturation in women at risk of OHSS combined with a freeze-all strategy to minimise the risk of severe OHSS. […] The current evidence suggests that not performing a fresh embryo transfer lowers the OHSS risk for women at risk of OHSS, without completely eliminating the condition."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. Nothing in this normal responder’s stated circumstances compels freezing. The negative statement remains true after the high-risk recommendations change."
+    }
+  },
+  {
+    "n": 78,
+    "finding": "D02-F010",
+    "verdict": "PARTLY",
+    "asset": "TT-D03-04",
+    "old": "Freeze-all mandatory",
+    "new": "Freeze-all recommended",
+    "why": "ESHRE recommends freeze-all for patients at risk of OHSS. Residual OHSS can still occur, and a strong recommendation does not make freezing mandatory.",
+    "source": {
+      "doc": "ESHRE 2025, Ovarian Stimulation, Prevention of OHSS",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt",
+      "quote": "A GnRH agonist trigger is recommended for final oocyte maturation in women at risk of OHSS combined with a freeze-all strategy to minimise the risk of severe OHSS. […] The current evidence suggests that not performing a fresh embryo transfer lowers the OHSS risk for women at risk of OHSS, without completely eliminating the condition."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 79,
+    "finding": "D02-F010",
+    "verdict": "PARTLY",
+    "asset": "TT-D02-04",
+    "old": "Freeze-all is also mandatory when using a GnRH agonist trigger without intensive luteal support, because the rapid luteolysis from agonist trigger reduces live birth rates in fresh cycles to OR 0.47 (95% CI 0.31-0.70).",
+    "new": "After a GnRH agonist trigger, use adequate luteal support for fresh transfer or freeze all embryos. In fresh autologous cycles, the odds of live birth were lower with agonist than with hCG trigger (OR 0.47, 95% CI 0.31-0.70).",
+    "why": "ASRM recommends considering freeze-only for high response and requires adequate luteal support if fresh transfer is planned after an agonist trigger. The table labels both settings mandatory.",
+    "source": {
+      "doc": "ASRM 2023, Prevention of moderate and severe OHSS, current ASRM text",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "It is recommended to add adequate luteal support if using a GnRH agonist for trigger and planning a fresh embryo transfer. […] It is recommended to consider a freeze-only cycle and subsequent frozen embryo transfer in patients at risk for OHSS on the basis of high ovarian response or elevated serum estradiol levels."
+    },
+    "authorNew": "Freeze-all is also preferred when using",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. Changing “mandatory” to “preferred” still treats a pooled trigger comparison as the effect of insufficient luteal support. The subgroup results differ, including “studies with luteal phase support without LH activity: OR 0.13, 95% CI 0.04 to 0.39” (https://pmc.ncbi.nlm.nih.gov/articles/PMC10767297/)"
+    }
+  },
+  {
+    "n": 80,
+    "finding": "D02-F010",
+    "verdict": "PARTLY",
+    "asset": "TT-D02-04",
+    "old": "Freeze-all MANDATORY",
+    "new": "Freeze-all RECOMMENDED",
+    "all": true,
+    "why": "ASRM recommends considering freeze-only for high response and requires adequate luteal support if fresh transfer is planned after an agonist trigger. The table labels both settings mandatory.",
+    "source": {
+      "doc": "ASRM 2023, Prevention of moderate and severe OHSS, current ASRM text",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "It is recommended to add adequate luteal support if using a GnRH agonist for trigger and planning a fresh embryo transfer. […] It is recommended to consider a freeze-only cycle and subsequent frozen embryo transfer in patients at risk for OHSS on the basis of high ovarian response or elevated serum estradiol levels."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 81,
+    "finding": "D02-F010",
+    "verdict": "PARTLY",
+    "asset": "TT-D02-04",
+    "old": "Freeze-all is mandatory for: OHSS high-risk (OR 0.26 reduction), agonist trigger without intensive luteal support (LBR OR 0.47 fresh), PGT-A cycles.",
+    "new": "Freeze-all is recommended for high OHSS risk (OHSS OR 0.26) or when adequate luteal support is unavailable after agonist trigger. In fresh autologous cycles, the live birth OR was 0.47 for agonist versus hCG trigger. PGT-A usually entails freezing while results are pending.",
+    "why": "ASRM recommends considering freeze-only for high response and requires adequate luteal support if fresh transfer is planned after an agonist trigger. The table labels both settings mandatory.",
+    "source": {
+      "doc": "ASRM 2023, Prevention of moderate and severe OHSS, current ASRM text",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "It is recommended to add adequate luteal support if using a GnRH agonist for trigger and planning a fresh embryo transfer. […] It is recommended to consider a freeze-only cycle and subsequent frozen embryo transfer in patients at risk for OHSS on the basis of high ovarian response or elevated serum estradiol levels."
+    },
+    "authorNew": "Freeze-all is recommended for high OHSS risk (OR 0.26 reduction) or agonist trigger without intensive luteal support (LBR OR 0.47 fresh) and mandatory for",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. Fresh euploid transfers occurred even in the NGS trial. The shorter amendment fixes that issue but still attaches 0.47 to insufficient luteal support. I retain the full replacement because the pooled estimate compares triggers across fresh autologous cycles, as in record 79."
+    }
+  },
+  {
+    "n": 82,
+    "finding": "D02-F010",
+    "verdict": "PARTLY",
+    "asset": "D03-030",
+    "old": "The freeze-all strategy is mandatory with agonist trigger because the truncated luteal phase does not support implantation.",
+    "new": "Freeze-all is preferred in this high responder. Fresh transfer after agonist trigger requires adequate luteal support.",
+    "why": "ASRM permits a fresh transfer with adequate luteal support after an agonist trigger and favors freeze-all when OHSS risk is high.",
+    "source": {
+      "doc": "ASRM 2023, Prevention of moderate and severe OHSS, current ASRM text",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "It is recommended to add adequate luteal support if using a GnRH agonist for trigger and planning a fresh embryo transfer. […] It is recommended to consider a freeze-only cycle and subsequent frozen embryo transfer in patients at risk for OHSS on the basis of high ovarian response or elevated serum estradiol levels."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 83,
+    "finding": "D02-F010",
+    "verdict": "PARTLY",
+    "asset": "D03-030",
+    "old": "Freeze-all is mandatory with agonist trigger due to inadequate luteal support",
+    "new": "Freeze-all is preferred with agonist trigger in high responders",
+    "why": "ASRM permits a fresh transfer with adequate luteal support after an agonist trigger and favors freeze-all when OHSS risk is high.",
+    "source": {
+      "doc": "ASRM 2023, Prevention of moderate and severe OHSS, current ASRM text",
+      "file": "src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "It is recommended to add adequate luteal support if using a GnRH agonist for trigger and planning a fresh embryo transfer. […] It is recommended to consider a freeze-only cycle and subsequent frozen embryo transfer in patients at risk for OHSS on the basis of high ovarian response or elevated serum estradiol levels."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 84,
+    "finding": "D02-F011",
+    "verdict": "CONFIRMED",
+    "asset": "D02-053",
+    "old": "an adnexal mass with a ring of fire sign on Doppler.",
+    "new": "a second gestational sac in the right tube, separate from the ovary, with embryonic cardiac activity. She is hemodynamically stable with no evidence of rupture and wishes to continue the intrauterine pregnancy.",
+    "why": "Vascularity alone does not establish the second gestation. The vignette specifies an active tubal pregnancy and the clinical context for preserving the IUP.",
+    "source": {
+      "doc": "Transvaginal sonography of heterotopic pregnancy after IVF-ET (PMID 23610036) and unruptured tubal heterotopic pregnancy (PMID 17342494)",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/23610036/; https://pubmed.ncbi.nlm.nih.gov/17342494/",
+      "quote": "a yolk sac and/or fetal pole with or without cardiac activity in an extrauterine sac. […] Unruptured tubal HP with positive cardiac activity"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 85,
+    "finding": "D02-F011",
+    "verdict": "CONFIRMED",
+    "asset": "D02-053",
+    "old": "is a classic finding for ectopic pregnancy.",
+    "new": "can also occur with a corpus luteum.",
+    "why": "The Doppler sign is nonspecific because a corpus luteum can also have a vascular wall.",
+    "source": {
+      "doc": "Atri 2003, Ectopic pregnancy versus corpus luteum cyst revisited, PMID 14620888",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/14620888/",
+      "quote": "Seventy-six ectopic pregnancies showed color vascularity, and 40 showed corpus luteum cysts with vascular walls."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> REJECT",
+      "decision": "rejected",
+      "note": "Both reviewers: the original should stand. Atri found vascularity in both ectopics and corpora lutea. Calling the sign classic does not claim specificity. Record 84 independently establishes the tubal gestation, so naming the alternative diagnosis is optional."
+    }
+  },
+  {
+    "n": 86,
+    "finding": "D02-F011",
+    "verdict": "CONFIRMED",
+    "asset": "D02-053",
+    "old": "manage surgically because methotrexate",
+    "new": "manage surgically because systemic methotrexate",
+    "why": "The contraindication concerns systemic exposure when preserving the viable IUP. It does not rule out all local interventions.",
+    "source": {
+      "doc": "Intrauterine methotrexate exposure (PMID 21907957) and cervical heterotopic pregnancy (PMID 21518129)",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/21907957/; https://pubmed.ncbi.nlm.nih.gov/21518129/",
+      "quote": "first-trimester exposure to methotrexate may result in the birth of severely malformed babies or fetal demise. […] the possible adverse effect of systemically applied methotrexate."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "REJECT -> REJECT",
+      "decision": "rejected",
+      "note": "Both reviewers: the original should stand. The key already specifies a viable IUP. ACOG Box 1 and ASRM 2013 Table 1 both list “Intrauterine pregnancy” as an absolute contraindication (https://www.sciencedirect.com/science/article/pii/S0015028213007073). A local cervical case does not establish a safe exception for this tubal pregnancy."
+    }
+  },
+  {
+    "n": 87,
+    "finding": "D02-F011",
+    "verdict": "CONFIRMED",
+    "asset": "D02-053",
+    "old": "methotrexate is ABSOLUTELY CONTRAINDICATED because it would harm",
+    "new": "systemic methotrexate is ABSOLUTELY CONTRAINDICATED because it could harm",
+    "why": "The contraindication concerns systemic exposure when preserving the viable IUP. It does not rule out all local interventions.",
+    "source": {
+      "doc": "Intrauterine methotrexate exposure (PMID 21907957) and cervical heterotopic pregnancy (PMID 21518129)",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/21907957/; https://pubmed.ncbi.nlm.nih.gov/21518129/",
+      "quote": "first-trimester exposure to methotrexate may result in the birth of severely malformed babies or fetal demise. […] the possible adverse effect of systemically applied methotrexate."
+    },
+    "review": {
+      "codex": "ACCEPT -> ACCEPT",
+      "agy": "REJECT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 88,
+    "finding": "D02-F011",
+    "verdict": "CONFIRMED",
+    "asset": "D02-053",
+    "old": "Methotrexate is ABSOLUTELY CONTRAINDICATED in heterotopic pregnancy",
+    "new": "Systemic methotrexate is ABSOLUTELY CONTRAINDICATED when preserving a viable IUP",
+    "why": "The contraindication concerns systemic exposure when preserving the viable IUP. It does not rule out all local interventions.",
+    "source": {
+      "doc": "Intrauterine methotrexate exposure (PMID 21907957) and cervical heterotopic pregnancy (PMID 21518129)",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/21907957/; https://pubmed.ncbi.nlm.nih.gov/21518129/",
+      "quote": "first-trimester exposure to methotrexate may result in the birth of severely malformed babies or fetal demise. […] the possible adverse effect of systemically applied methotrexate."
+    },
+    "review": {
+      "codex": "ACCEPT -> ACCEPT",
+      "agy": "AMEND -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 89,
+    "finding": "D02-F011",
+    "verdict": "CONFIRMED",
+    "asset": "D02-053",
+    "old": "The critical management distinction is that ALL medical treatments for ectopic (methotrexate, expectant management) are contraindicated when a viable IUP coexists.",
+    "new": "Expectant management is inappropriate for this symptomatic tubal pregnancy with cardiac activity but has been used in selected stable patients with a nonprogressing ectopic component.",
+    "why": "Expectant management has been used for selected stable patients with a nonprogressing ectopic component. This symptomatic tubal gestation has cardiac activity.",
+    "source": {
+      "doc": "Heterotopic pregnancy cohort (PMID 35648227) and CNGOF/SCGP tubal ectopic pregnancy guideline (PMID 41183782)",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/35648227/; https://pubmed.ncbi.nlm.nih.gov/41183782/",
+      "quote": "Expectant management was considered when the patient was stable, and the attending physician decided that the ectopic pregnancy did not continue to develop. […] not to consider expectant management for patients with symptomatic tubal ectopic pregnancy, nor for patients with active tubal ectopic pregnancy"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 90,
+    "finding": "D02-F011",
+    "verdict": "CONFIRMED",
+    "asset": "D02-053",
+    "old": "expectant management of the ectopic component.",
+    "new": "expectant management of this symptomatic tubal pregnancy.",
+    "why": "Expectant management has been used for selected stable patients with a nonprogressing ectopic component. This symptomatic tubal gestation has cardiac activity.",
+    "source": {
+      "doc": "Heterotopic pregnancy cohort (PMID 35648227) and CNGOF/SCGP tubal ectopic pregnancy guideline (PMID 41183782)",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/35648227/; https://pubmed.ncbi.nlm.nih.gov/41183782/",
+      "quote": "Expectant management was considered when the patient was stable, and the attending physician decided that the ectopic pregnancy did not continue to develop. […] not to consider expectant management for patients with symptomatic tubal ectopic pregnancy, nor for patients with active tubal ectopic pregnancy"
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 91,
+    "finding": "D02-F012",
+    "verdict": "PARTLY",
+    "asset": "TS-D02-04",
+    "old": "Age >=38 | eSET still recommended (Strong) | DET allowed (up to 2 blastocysts for 38-40)",
+    "new": "Age 38-40 | eSET still recommended (Strong) | Untested cleavage/blastocyst: up to 3/2 favorable, 4/3 unfavorable",
+    "why": "Table 1 gives separate ceilings for untested embryos by stage and prognosis. The PDF text renders the upper-limit symbol as %.",
+    "source": {
+      "doc": "ASRM/SART 2021, Guidance on the limits to the number of embryos to transfer, Table 1 and recommendations",
+      "file": "src/asrm_flow/CommOp-2021-Guidance_on_the_limits_to_the_number.txt",
+      "quote": "Age Prognosis Cleavage stage embryos Euploida Other Favorableb Embryos not Euploda or Favorableb Blastocysts Euploida Other Favorableb Embryos not Euploida or Favorableb <35 35-37 38-40 41-42 1 1 %2 1 1 %3 1 %3 %4 1 %4 %5 1 1 %2 1 1 %2 1 %2 %3 1 %3 %3"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 92,
+    "finding": "D02-F012",
+    "verdict": "PARTLY",
+    "asset": "TS-D02-04",
+    "old": "Age >=41 | eSET (Strong) | Up to 3 cleavage / 2 blastocyst (unfavorable)",
+    "new": "Age 41-42 | eSET (Strong) | Untested cleavage/blastocyst: up to 4/3 favorable, 5/3 unfavorable",
+    "why": "Table 1 gives separate ceilings for untested embryos by stage and prognosis. The PDF text renders the upper-limit symbol as %.",
+    "source": {
+      "doc": "ASRM/SART 2021, Guidance on the limits to the number of embryos to transfer, Table 1 and recommendations",
+      "file": "src/asrm_flow/CommOp-2021-Guidance_on_the_limits_to_the_number.txt",
+      "quote": "Age Prognosis Cleavage stage embryos Euploida Other Favorableb Embryos not Euploda or Favorableb Blastocysts Euploida Other Favorableb Embryos not Euploida or Favorableb <35 35-37 38-40 41-42 1 1 %2 1 1 %3 1 %3 %4 1 %4 %5 1 1 %2 1 1 %2 1 %2 %3 1 %3 %3"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 93,
+    "finding": "D02-F012",
+    "verdict": "PARTLY",
+    "asset": "TS-D02-04",
+    "old": "Limited circumstances (>42, non-euploid)",
+    "new": "E.g., up to 3 untested cleavage embryos at 35-37 with unfavorable prognosis",
+    "why": "Table 1 gives separate ceilings for untested embryos by stage and prognosis. The PDF text renders the upper-limit symbol as %.",
+    "source": {
+      "doc": "ASRM/SART 2021, Guidance on the limits to the number of embryos to transfer, Table 1 and recommendations",
+      "file": "src/asrm_flow/CommOp-2021-Guidance_on_the_limits_to_the_number.txt",
+      "quote": "Age Prognosis Cleavage stage embryos Euploida Other Favorableb Embryos not Euploda or Favorableb Blastocysts Euploida Other Favorableb Embryos not Euploida or Favorableb <35 35-37 38-40 41-42 1 1 %2 1 1 %3 1 %3 %4 1 %4 %5 1 1 %2 1 1 %2 1 %2 %3 1 %3 %3"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 94,
+    "finding": "D02-F012",
+    "verdict": "PARTLY",
+    "asset": "TS-D02-04",
+    "old": "| Donor oocytes | eSET mandatory",
+    "new": "| Age >=43 | eSET (Strong) | Insufficient data for an untested autologous limit. Euploid: 1 at any age |\n| Donor oocytes | eSET mandatory",
+    "why": "ASRM separates age 43 and above for autologous cycles. The single-euploid recommendation is age independent.",
+    "source": {
+      "doc": "ASRM/SART 2021, Guidance on the limits to the number of embryos to transfer, Table 1 and recommendations and ESHRE 2024, Number of embryos to transfer",
+      "file": "src/asrm_flow/CommOp-2021-Guidance_on_the_limits_to_the_number.txt; src/eshre_flow/ESHRE-2024-Embryo_Transfer_Number.txt",
+      "quote": "Transfer of a euploid embryo should be limited to one, regardless of patient age. […] In women R43 years of age, there are insufﬁcient data to recommend a limit on the number of embryos to transfer when the patient uses her own oocytes. […] Women aged 38 years or more should receive eSET (Veleva et al., 2006; Niinimaki et al., 2013; Tannus et al., 2017; Mejia et al., 2021). Strong"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 95,
+    "finding": "D02-F012",
+    "verdict": "PARTLY",
+    "asset": "D02-012",
+    "old": "if she has no surplus embryos for cryopreservation, she does not meet favorable criteria, and",
+    "new": "if she meets no favorable criteria,",
+    "why": "The absence of surplus embryos alone does not determine prognosis. A prior live birth after transfer of a sibling embryo also qualifies in a fresh cycle.",
+    "source": {
+      "doc": "ASRM/SART 2021, Guidance on the limits to the number of embryos to transfer, Table 1 and recommendations",
+      "file": "src/asrm_flow/CommOp-2021-Guidance_on_the_limits_to_the_number.txt",
+      "quote": "Other Favorable ¼ Any ONE of these criteria: Fresh cycle: expectation of 1 or more high-quality embryos available for cryopreservation or previous live birth after a prior transfer with sibling embryo(s); FET cycle: availability of vitriﬁed day-5 or day-6 blastocysts, euploid embryos, 1st FET cycle, or previous live birth after an IVF cycle."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 96,
+    "finding": "D02-F012",
+    "verdict": "PARTLY",
+    "asset": "D02-012",
+    "old": "The distinction between favorable and unfavorable prognosis hinges on whether surplus embryos exist, not just embryo quality.",
+    "new": "In fresh cycles, favorable criteria include expected surplus high-quality embryos for cryopreservation or a prior live birth after sibling embryo transfer.",
+    "why": "The absence of surplus embryos alone does not determine prognosis. A prior live birth after transfer of a sibling embryo also qualifies in a fresh cycle.",
+    "source": {
+      "doc": "ASRM/SART 2021, Guidance on the limits to the number of embryos to transfer, Table 1 and recommendations",
+      "file": "src/asrm_flow/CommOp-2021-Guidance_on_the_limits_to_the_number.txt",
+      "quote": "Other Favorable ¼ Any ONE of these criteria: Fresh cycle: expectation of 1 or more high-quality embryos available for cryopreservation or previous live birth after a prior transfer with sibling embryo(s); FET cycle: availability of vitriﬁed day-5 or day-6 blastocysts, euploid embryos, 1st FET cycle, or previous live birth after an IVF cycle."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 97,
+    "finding": "D02-F012",
+    "verdict": "PARTLY",
+    "asset": "TT-D02-02",
+    "old": "A 43-year-old recipient is undergoing donor oocyte IVF",
+    "new": "A 43-year-old recipient with a favorable prognosis is undergoing donor oocyte IVF",
+    "why": "Donor age under 38 warrants one embryo in the favorable stratum. Specify that stratum for the tutorial’s one-blastocyst limit.",
+    "source": {
+      "doc": "ASRM/SART 2021, Guidance on the limits to the number of embryos to transfer, Table 1 and recommendations",
+      "file": "src/asrm_flow/CommOp-2021-Guidance_on_the_limits_to_the_number.txt",
+      "quote": "In donor-oocyte cycles, the age of the donor should be used to determine the appropriate number of embryos to transfer. For example, when the donor is <38 years of age and other favorable criteria exist, single-embryo transfer should be planned."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 98,
+    "finding": "D02-F012",
+    "verdict": "PARTLY",
+    "asset": "TT-D02-02",
+    "old": "the <35 guideline limits transfer",
+    "new": "the <35 favorable-prognosis guideline limits transfer",
+    "why": "Donor age under 38 warrants one embryo in the favorable stratum. Specify that stratum for the tutorial’s one-blastocyst limit.",
+    "source": {
+      "doc": "ASRM/SART 2021, Guidance on the limits to the number of embryos to transfer, Table 1 and recommendations",
+      "file": "src/asrm_flow/CommOp-2021-Guidance_on_the_limits_to_the_number.txt",
+      "quote": "In donor-oocyte cycles, the age of the donor should be used to determine the appropriate number of embryos to transfer. For example, when the donor is <38 years of age and other favorable criteria exist, single-embryo transfer should be planned."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. Record 97 establishes favorable prognosis. For this recipient with a 25-year-old donor the single-blastocyst answer correctly applies the donor’s age and the specified prognosis."
+    }
+  },
+  {
+    "n": 99,
+    "finding": "D02-F012",
+    "verdict": "PARTLY",
+    "asset": "D02-012",
+    "old": "The 'favorable prognosis' definition (surplus embryos available for cryopreservation)",
+    "new": "One 'favorable prognosis' criterion (surplus high-quality embryos expected for cryopreservation)",
+    "why": "Surplus embryos are one route to favorable status. They do not define it by themselves.",
+    "source": {
+      "doc": "ASRM/SART 2021, Guidance on the limits to the number of embryos to transfer, Table 1 and recommendations",
+      "file": "src/asrm_flow/CommOp-2021-Guidance_on_the_limits_to_the_number.txt",
+      "quote": "Other Favorable ¼ Any ONE of these criteria: Fresh cycle: expectation of 1 or more high-quality embryos available for cryopreservation or previous live birth after a prior transfer with sibling embryo(s); FET cycle: availability of vitriﬁed day-5 or day-6 blastocysts, euploid embryos, 1st FET cycle, or previous live birth after an IVF cycle."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 100,
+    "finding": "review:M1",
+    "asset": "D02-025",
+    "verdict": "ADDED",
+    "old": "Per ASRM risk ranking, >=3 mosaic chromosomes reduce pregnancy potential significantly.",
+    "new": "Prospective data associate mosaic findings on >=3 chromosomes with lower pregnancy potential than findings on one or two.",
+    "why": "ASRM explicitly disclaims a ranking based on Table 2. The observed association with chromosome count matches the card’s answer and its warning about prediction.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "There is currently no evidence-based method to predict the\nrisk of an adverse outcome or rank mosaic embryos for\ntransfer on the basis of the factors outlined in Table 2. […] Current prospective MET data indicate reduced pregnancy potential of embryos reported as mosaic for 3 or\nmore chromosomes as compared with those with one or 2 mosaic ﬁndings (12, 29)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 101,
+    "finding": "review:M4",
+    "asset": "TT-D02-03",
+    "verdict": "ADDED",
+    "old": "Low-level segmental mosaicism on a non-imprinted chromosome is the most favorable mosaic profile.",
+    "new": "Low-level and segmental findings favor pregnancy potential, but chromosome identity has no established association with outcome.",
+    "why": "Calling this the most favorable profile assigns predictive value to chromosome identity. The association with pregnancy potential is consistent with D08.final record 134 in the adjoining branch.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "most studies have found a lower percentage of mosaicism to be\nassociated with a higher implantation and ongoing pregnancy rate (24, 29). […] Most prospective MET studies have found higher ongoing pregnancy rates for embryos with segmental\nmosaic aneuploidy as compared with whole chromosome mosaics (23, 25, 27). […] There is no known correlation between speciﬁc mosaic chromosomes and the reproductive outcome\n(success rate or risk to fetus/neonate)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 102,
+    "finding": "review:M5",
+    "asset": "D08-005",
+    "verdict": "ADDED",
+    "old": "For prenatal testing after MET, amniocentesis (>=16 weeks) is the recommended test because it directly analyzes FETAL cells.",
+    "new": "Offer prenatal testing after MET. If fetal diagnosis is desired, amniocentesis (>=16 weeks) directly samples fetal cells.",
+    "why": "The explanation prescribes a single test for all pregnancies after MET. D02 records 7–9 and 11 correct the same error, and D08-F006 left this sentence untouched in D08.final.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt; src/eshre_flow/ESHRE-2022-Chromosomal_Mosaicism.txt",
+      "quote": "As with all pregnancies, genetic counseling and prenatal\ntesting should be offered to patients who conceive after\nMET […] Whether prenatal diagnosis is speciﬁcally recommended after\nMET and which tests are indicated is a matter of debate. […] Amniocentesis is typically performed beginning at 16 weeks of gestation and involves sampling fetal epithelial cells isolated from amniotic ﬂuid. […] A ﬁnding consistent with low-range mosaicism in a clinical TE biopsy does not represent an indication for invasive prenatal diagnosis."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 103,
+    "finding": "review:M6",
+    "asset": "SEM-074",
+    "verdict": "ADDED",
+    "old": "Study of 1,035 men presenting for infertility evaluation finding that 1-6% had significant previously undiagnosed medical pathology including testicular cancer, pituitary tumors, and genetic conditions.",
+    "new": "Honig et al. identified significant medical pathology in 13 of 1,236 men (1.1%) presenting for infertility evaluation.",
+    "why": "Honig’s 13 cases among 1,236 patients give 1.0518%, which rounds to 1.1%. Both the denominator and the range attributed to this series were wrong.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/7926114/",
+      "quote": "The identification of significant medical pathology was uncovered in 13 of 1,236 patients (1.1%) presenting to a male infertility clinic."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 104,
+    "finding": "review:M10",
+    "asset": "TS-D06-02",
+    "verdict": "ADDED",
+    "old": "particularly in combination with a shorter TG repeat tract",
+    "new": "particularly in combination with TG12 or TG13",
+    "why": "With 5T, 12 or 13 TG repeats occurred in 97/107 affected versus 6/27 unaffected individuals. Correcting the reversed association preserves D06’s offspring-risk counseling.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/14685937/",
+      "quote": "91% (97 of 107) of affected individuals had 12 or 13 TG repeats, versus only 22% (6 of 27) of unaffected individuals"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 105,
+    "finding": "review:M11",
+    "asset": "TT-D06-02",
+    "verdict": "ADDED",
+    "old": "particularly with shorter TG repeat tracts",
+    "new": "particularly with TG12 or TG13",
+    "why": "The CBAVD study found enrichment of TG12-5T and TG13-5T in cases. This corrects repeat length alone and preserves the inheritance counseling in D06.final.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/32216241/",
+      "quote": "the CBAVD patients showed obviously increased rates of the TG12-5T haplotype […] The TG12_13-5T haplotype was found to be highly correlated with CBAVD."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 106,
+    "finding": "review:M13",
+    "asset": "TT-D02-04",
+    "verdict": "ADDED",
+    "old": "PGT-A performed",
+    "new": "PGT-A with results unavailable in time for fresh transfer",
+    "why": "The matrix makes PGT-A itself sufficient to require freezing, contrary to record 81 and the randomized fresh-transfer arm. The timing condition makes both neighboring cells accurate.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "most PGT-A cycles require cryopreservation […] One prospective single-center\nRCT randomized 179 patients planning PGT-A with NGS at\nthe time of hCG to either ‘‘freeze-all’’ or fresh day 6 embryo\ntransfer (46). […] A per protocol analysis included 46 patients who underwent a fresh euploid blastocyst transfer and 61 patients\nwho underwent a frozen and thawed euploid blastocyst transfer."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 107,
+    "finding": "review:M15",
+    "asset": "TT-D02-04",
+    "verdict": "ADDED",
+    "old": "LBR drops to OR 0.47 without support",
+    "new": "Fresh transfer after agonist trigger requires adequate luteal support",
+    "why": "The pooled OR compares triggers across support regimens and cannot quantify the effect of withholding support. Record 79 already gives that comparison, so the matrix rationale should state the condition for fresh transfer.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_xml/SEM-021_25358904.xml; src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "In fresh autologous cycles, GnRH agonists were associated with a lower live birth rate than was seen with HCG (OR 0.47, 95% CI 0.31 to 0.70; five RCTs, 532 women […] It is recommended to add adequate luteal support if using a GnRH agonist for trigger and planning a fresh embryo transfer."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 108,
+    "finding": "review:M17",
+    "asset": "TS-D02-01",
+    "verdict": "ADDED",
+    "old": "Without intensive luteal support or freeze-all, LBR drops by more than 50% (OR 0.47).",
+    "new": "In fresh autologous cycles, agonist versus hCG trigger reduced live birth odds by 53% (OR 0.47).",
+    "why": "The five trials yield a pooled OR of 0.466. The 53% decrease is in live birth odds with agonist versus hCG trigger, whereas the original attributes a probability reduction of over half to withholding support.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_xml/SEM-021_25358904.xml; https://pmc.ncbi.nlm.nih.gov/articles/PMC10767297/#CD008046-fig-0008",
+      "quote": "In fresh autologous cycles, GnRH agonists were associated with a lower live birth rate than was seen with HCG (OR 0.47, 95% CI 0.31 to 0.70; five RCTs, 532 women […] for a woman with a 31% chance of achieving live birth with the use of HCG, the chance of a live birth with the use of an GnRH agonist would be between 12% and 24%."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 109,
+    "finding": "review:M18",
+    "asset": "TS-D12-01",
+    "verdict": "ADDED",
+    "old": "that otherwise reduces LBR by >50% (OR 0.47)",
+    "new": "when fresh transfer is planned",
+    "why": "The OR does not establish a fall of over 50% in live birth probability. Retain the rapid luteolysis rationale and specify when ASRM recommends support.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_xml/SEM-021_25358904.xml; src/asrm_2026/prevention-of-moderate-and-severe-ovarian-hyperstimulation-syndrome-a-guideline-2023.txt",
+      "quote": "In fresh autologous cycles, GnRH agonists were associated with a lower live birth rate than was seen with HCG (OR 0.47, 95% CI 0.31 to 0.70; five RCTs, 532 women […] This lower birth rate is hypothesized to be because of the rapid luteolysis caused by the insufficient duration of LH receptor activation of the corpora luteal cysts. […] It is recommended to add adequate luteal support if using a GnRH agonist for trigger and planning a fresh embryo transfer."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 110,
+    "finding": "review:M24",
+    "asset": "TT-D12-04",
+    "verdict": "ADDED",
+    "old": "She has two day-5 blastocysts (not PGT-A tested)",
+    "new": "In this fresh cycle she has two high-quality, untested day-5 blastocysts suitable for cryopreservation,",
+    "why": "Two blastocysts alone do not establish that a high-quality embryo will be available to freeze. Supplying that missing premise in the case makes both feedback branches consistent with Table 1 and M44 while preserving SET as the best choice.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-Guidance_on_the_limits_to_the_number.txt",
+      "quote": "Other Favorable ¼ Any ONE of these criteria: Fresh cycle: expectation of 1 or more high-quality embryos available for cryopreservation or previous live birth after a prior transfer with sibling embryo(s) […] 2. Patients <35 years of age should be strongly encouraged to receive a single-embryo transfer, regardless of\nthe embryo stage."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 111,
+    "finding": "review:M25",
+    "asset": "KN-053",
+    "verdict": "ADDED",
+    "old": "ASRM-PCD-033",
+    "new": "ASRM-PCD-008",
+    "why": "Both IDs resolve. ASRM-PCD-033 gives transfer limits, whereas ASRM-PCD-008 reports all three multiple pregnancy rates in reference 39.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "In a retrospective analysis of 382 embryo transfers, similar live-birth rates were\nobserved in good-prognosis patients (<38 years old, at least\n2 frozen blastocysts) with eSET of a euploid embryo compared\nwith the transfer of 2 euploid embryos (56% vs. 57%). However, multiple pregnancy rates were signiﬁcantly higher\nwith DET (0% vs. 65%). […] Live-birth rates following DET of untested blastocysts were not signiﬁcantly different from eSET\nof a euploid embryo (66% vs. 56%, respectively); however,\nthe multiple pregnancy rate was signiﬁcantly higher in the […] DET group (45% vs. 0%) (39)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 112,
+    "finding": "review:M27",
+    "asset": "D02-044",
+    "verdict": "ADDED",
+    "old": "The mosaic embryos should be ranked -- the low-level monosomy 4 is preferable (lower % mosaicism, single chromosome, non-imprinted).",
+    "new": "The low-level, single-chromosome finding favors the monosomy 4 embryo for pregnancy potential.",
+    "why": "ASRM does not endorse a mandatory ranking or a preference by chromosome identity. The complex embryo’s mosaic percentage is unspecified, so a direct comparison of reported levels is unwarranted.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "There is currently no evidence-based method to predict the\nrisk of an adverse outcome or rank mosaic embryos for\ntransfer on the basis of the factors outlined in Table 2. […] There is no known correlation between speciﬁc mosaic chromosomes and the reproductive outcome\n(success rate or risk to fetus/neonate). […] most studies have found a lower percentage of mosaicism to be\nassociated with a higher implantation and ongoing pregnancy rate (24, 29). […] Current prospective MET data indicate reduced pregnancy potential of embryos reported as mosaic for 3 or\nmore chromosomes as compared with those with one or 2 mosaic ﬁndings (12, 29)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 113,
+    "finding": "review:M28",
+    "asset": "TT-D02-03",
+    "verdict": "ADDED",
+    "old": "PGT-A would improve per-transfer efficiency but would not improve cumulative live birth rate. It would also discard approximately 1 in 6 embryos (17.1%) with reproductive potential due to mosaicism or false aneuploidy results.",
+    "new": "STAR found no significant overall improvement in ongoing pregnancy per transfer. Retrospective PGT-A of stored PGT-M material would have excluded 13 of 76 embryos (17.1%) that led to live births.",
+    "why": "STAR found no significant overall per-transfer benefit, and retrospective testing classified 13/76 embryos that produced live births (17.1%) as untransferable. The preceding sentence already reports Yan’s cumulative outcome.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_abstracts/batch_2.txt; src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt; https://pubmed.ncbi.nlm.nih.gov/35275308/",
+      "quote": "MAIN OUTCOME MEASURE(S): Ongoing pregnancy rate (OPR) at 20 weeks' gestation per \nembryo transfer. […] The OPR was equivalent between \nthe two arms, with no significant difference per embryo transfer (50% [137/274] \nvs. 46% [143/313]) […] In one study,\nretrospective NGS-based PGT-A testing of stored genetic material from PGT-M cases that resulted in unremarkable live\nbirth of 76 infants revealed that 1 in 6 embryos (17.1%)\nwith reproductive potential would have been discarded\nbecause of mosaicism or false aneuploidy if PGT-A was\nused before transfer (52). […] the untransferable rate was 17.1% (13/76) and 29.4% (5/17), respectively."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 114,
+    "finding": "review:M31",
+    "asset": "TS-D02-06",
+    "verdict": "ADDED",
+    "old": "PGT-A adoption",
+    "new": "Share of IVF cycles using any PGT",
+    "why": "ASRM 2024 reports the proportion of IVF cycles using any PGT. Assigning the full series to PGT-A changes the numerator.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "the proportion of IVF cycles\nusing PGT has increased from 14% in\n2014 to 44% in 2019 (5, 6)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 115,
+    "finding": "review:M34",
+    "asset": "D02-011",
+    "verdict": "ADDED",
+    "old": "The implantation advantage (OR 1.48 for LBR in good-prognosis patients)",
+    "new": "The pooled live birth advantage per transfer (OR 1.48)",
+    "why": "The 1.48 estimate is a pooled live birth OR, and the review excluded implantation rates from pooling. Keep the selection mechanism but identify the measured outcome.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2018-Blastocyst_culture_and_transfer_in_clinically_assisted.txt",
+      "quote": "Pooling of implantation rate data could not be\nincluded due to issues with validity. […] livebirth rate per embryo transfer (live-birth rate, >20 weeks) […] There was low-quality evidence for higher live-birth rate after blastocyst transfers (OR\n1.48, CI 1.20–1.82; 13 RCTs, 1,630 women, I2 ¼ 45%). […] There was no\ndifference between blastocyst- and cleavage-stage transfer\nbased on number of embryos transferred, prognosis, or day\nof randomization."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 116,
+    "finding": "review:M35",
+    "asset": "TS-D02-03",
+    "verdict": "ADDED",
+    "old": "Blastocyst vs. cleavage LBR in good prognosis: OR 1.48 (95% CI 1.20-1.82, Cochrane 27 RCTs)",
+    "new": "Blastocyst vs. cleavage-stage transfer, pooled live birth OR 1.48 (95% CI 1.20-1.82, 13 RCTs)",
+    "why": "Only 13 of the 27 trials contributed live birth data. Pooling those trials across prognostic groups gives an OR of 1.477 (95% CI 1.200–1.818).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2018-Blastocyst_culture_and_transfer_in_clinically_assisted.txt; https://www.aab.org/images/CRBSymposium/Racowsky-Culture%20of%20Blastocysts.pdf#page=27",
+      "quote": "There was low-quality evidence for higher live-birth rate after blastocyst transfers (OR\n1.48, CI 1.20–1.82; 13 RCTs, 1,630 women, I2 ¼ 45%). […] 13 of 27 studies reported live-birth rate […] There was no\ndifference between blastocyst- and cleavage-stage transfer\nbased on number of embryos transferred, prognosis, or day\nof randomization."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 117,
+    "finding": "review:M36",
+    "asset": "KN-039",
+    "verdict": "ADDED",
+    "old": "(good prognosis)",
+    "new": "(pooled)",
+    "why": "The parameter labels the pooled estimate as a good-prognosis subgroup result. The separate context field correctly gives the clinical recommendation.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2018-Blastocyst_culture_and_transfer_in_clinically_assisted.txt",
+      "quote": "There was low-quality evidence for higher live-birth rate after blastocyst transfers (OR\n1.48, CI 1.20–1.82; 13 RCTs, 1,630 women, I2 ¼ 45%). […] There was no\ndifference between blastocyst- and cleavage-stage transfer\nbased on number of embryos transferred, prognosis, or day\nof randomization. […] In good-prognosis patients, blastocyst transfer results in\nincreased live-birth rates compared with transfer of equal\nnumbers of cleavage-stage embryos."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 118,
+    "finding": "review:M37",
+    "asset": "D02-047",
+    "verdict": "ADDED",
+    "old": "Blastocyst LBR advantage (good prognosis)",
+    "new": "Blastocyst vs. cleavage LBR (pooled)",
+    "why": "The parenthesis assigns the 13-trial estimate to a subgroup. Relabeling it preserves the correct OR and interval.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2018-Blastocyst_culture_and_transfer_in_clinically_assisted.txt",
+      "quote": "There was low-quality evidence for higher live-birth rate after blastocyst transfers (OR\n1.48, CI 1.20–1.82; 13 RCTs, 1,630 women, I2 ¼ 45%). […] There was no\ndifference between blastocyst- and cleavage-stage transfer\nbased on number of embryos transferred, prognosis, or day\nof randomization."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 119,
+    "finding": "review:M38",
+    "asset": "D02-035",
+    "verdict": "ADDED",
+    "old": "Good-prognosis patients, however, benefit from blastocyst selection (OR 1.48 for LBR), creating a clear clinical stratification.",
+    "new": "ASRM supports blastocyst transfer in good-prognosis patients. The pooled live birth OR was 1.48, with no demonstrated interaction by prognosis.",
+    "why": "The pooled OR cannot demonstrate different treatment effects by prognosis. Retain ASRM’s clinical recommendation without implying that the subgroup analysis proved an interaction or that the groups had identical gains.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2018-Blastocyst_culture_and_transfer_in_clinically_assisted.txt",
+      "quote": "In good-prognosis patients, blastocyst transfer results in\nincreased live-birth rates compared with transfer of equal\nnumbers of cleavage-stage embryos. […] There was low-quality evidence for higher live-birth rate after blastocyst transfers (OR\n1.48, CI 1.20–1.82; 13 RCTs, 1,630 women, I2 ¼ 45%). […] There was no\ndifference between blastocyst- and cleavage-stage transfer\nbased on number of embryos transferred, prognosis, or day\nof randomization."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 120,
+    "finding": "review:M39",
+    "asset": "TT-D02-02",
+    "verdict": "ADDED",
+    "old": "Blastocyst transfer improves LBR in good prognosis (OR 1.48) but increases cancellation risk",
+    "new": "Blastocyst transfer improved live birth odds in pooled trials (OR 1.48) but increased cancellation risk in unselected patients",
+    "why": "The existing sentence also assigns the higher cancellation rate to good-prognosis patients. ASRM reports that increase in unselected patients, while the live birth OR pools 13 trials.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2018-Blastocyst_culture_and_transfer_in_clinically_assisted.txt",
+      "quote": "There was low-quality evidence for higher live-birth rate after blastocyst transfers (OR\n1.48, CI 1.20–1.82; 13 RCTs, 1,630 women, I2 ¼ 45%). […] There was no\ndifference between blastocyst- and cleavage-stage transfer\nbased on number of embryos transferred, prognosis, or day\nof randomization. […] Consequently, the incidence of cancelled transfers is\nsigniﬁcantly higher in unselected patients randomized to\nextended culture (16 RCTs: 8.9% vs. 2.8%, blastocyst vs.\ncleavage stage, respectively; OR 2.85; 95% CI 1.97–4.11)\nbut is not different in good-prognosis patients (OR 1.50;\n95% CI 0.79–2.84; 9 RCTs [32])."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 121,
+    "finding": "review:M40",
+    "asset": "TS-D02-04",
+    "verdict": "ADDED",
+    "old": "Cervical Mucus Removal RCT (Visser)",
+    "new": "Cervical Mucus Removal RCT (Moini)",
+    "why": "ASRM attributes the trial with these pregnancy and live birth rates to reference 66, Moini et al. The investigator named in the heading is wrong.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2017-Performing_the_embryo_transfer_a_guideline.txt",
+      "quote": "The RCT showed improved\nclinical pregnancy rate (39.2% study vs 22.6% controls,\nP< .001) and live-birth rate (33.6% study vs 17.4% controls,\nP< .001) with the removal of cervical mucus (66). […] Moini A, Kiani K, Bahmanabadi A, Akhoond M, Akhlaghi A. Improvement\nin pregnancy rate by removal of cervical discharge prior to embryo transfer\nin ICSI cycles: a randomised clinical trial. Aust N Z J Obstet Gynaecol 2011;\n51:315–20, Level I."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 122,
+    "finding": "review:M41",
+    "asset": "TS-D02-04",
+    "verdict": "ADDED",
+    "old": "with a cohort confirming OR 2.18 (95% CI 1.32-3.58)",
+    "new": "with a cohort reporting a clinical pregnancy OR of 2.18 (95% CI 1.32-3.58)",
+    "why": "The cohort’s 63/143 versus 38/143 clinical pregnancies give an OR of 2.176 (95% CI 1.324–3.576). The preceding trial result concerns live birth.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2017-Performing_the_embryo_transfer_a_guideline.txt; https://www.academia.edu/20682515/Removal_of_cervical_mucus_prior_to_embryo_transfer_improves_pregnancy_rates_in_women_undergoing_assisted_reproduction",
+      "quote": "The RCT showed improved\nclinical pregnancy rate (39.2% study vs 22.6% controls,\nP< .001) and live-birth rate (33.6% study vs 17.4% controls,\nP< .001) with the removal of cervical mucus (66). […] The clinical\npregnancy rate was signiﬁcantly higher in the group that had\nmucus aspiration compared with the group with no aspiration\n(P¼ .003; OR ¼ 2.18, 95% CI ¼ 1.32–3.58) in the cohort study\n(67). […] pregnancies in group (A) (63/143) than group (B) (38/143)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 123,
+    "finding": "review:M42",
+    "asset": "TS-D02-04",
+    "verdict": "ADDED",
+    "old": "'Favorable prognosis' requires any one of: expectation of surplus embryos for cryo, prior IVF live birth, vitrified day-5/6 blastocysts, first FET, or euploid embryos.",
+    "new": "For fresh untested transfers, favorable criteria are expected high-quality surplus embryos for cryopreservation or a previous live birth after sibling embryo transfer. FET criteria include vitrified day-5/6 blastocysts, euploid embryos, first FET or prior IVF live birth.",
+    "why": "The list lets any surplus embryo or prior IVF live birth qualify a fresh transfer. Table 1 requires expected high-quality surplus for the first criterion or a live birth after sibling embryo transfer for the second, consistent with record 96.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-Guidance_on_the_limits_to_the_number.txt",
+      "quote": "Other Favorable ¼ Any ONE of these criteria: Fresh cycle: expectation of 1 or more high-quality embryos available for cryopreservation or previous live birth after a prior transfer with sibling embryo(s); FET cycle: availability of vitriﬁed day-5 or day-6 blastocysts, euploid embryos, 1st FET cycle, or previous live birth after an IVF cycle."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 124,
+    "finding": "review:M43",
+    "asset": "TS-D12-04",
+    "verdict": "ADDED",
+    "old": "Favorable prognosis requires any one of: surplus embryos for cryo, prior IVF live birth, vitrified day-5/6 blastocysts, first FET, or euploid embryos.",
+    "new": "For fresh untested transfers, favorable criteria are expected high-quality surplus embryos for cryopreservation or a previous live birth after sibling embryo transfer. FET criteria include vitrified day-5/6 blastocysts, euploid embryos, first FET or prior IVF live birth.",
+    "why": "The sheet defines eligibility for the ASRM table using a single list for both cycle types. This makes prior IVF live birth alone sufficient in a fresh cycle and drops the quality requirement for surplus embryos.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-Guidance_on_the_limits_to_the_number.txt",
+      "quote": "Other Favorable ¼ Any ONE of these criteria: Fresh cycle: expectation of 1 or more high-quality embryos available for cryopreservation or previous live birth after a prior transfer with sibling embryo(s); FET cycle: availability of vitriﬁed day-5 or day-6 blastocysts, euploid embryos, 1st FET cycle, or previous live birth after an IVF cycle."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 125,
+    "finding": "review:M44",
+    "asset": "TT-D12-04",
+    "verdict": "ADDED",
+    "old": "Favorable prognosis requires any one of: surplus embryos available for cryopreservation, prior IVF live birth, vitrified day 5/6 blastocysts, first FET cycle, or euploid embryos.",
+    "new": "For fresh untested transfers, favorable criteria are expected high-quality surplus embryos for cryopreservation or a previous live birth after sibling embryo transfer. FET criteria include vitrified day-5/6 blastocysts, euploid embryos, first FET or prior IVF live birth.",
+    "why": "The tutorial treats any surplus embryo as sufficient in a fresh cycle and applies frozen-cycle criteria indiscriminately. Table 1 separates these criteria, which determine the classification in the later case.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-Guidance_on_the_limits_to_the_number.txt",
+      "quote": "Other Favorable ¼ Any ONE of these criteria: Fresh cycle: expectation of 1 or more high-quality embryos available for cryopreservation or previous live birth after a prior transfer with sibling embryo(s); FET cycle: availability of vitriﬁed day-5 or day-6 blastocysts, euploid embryos, 1st FET cycle, or previous live birth after an IVF cycle."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 126,
+    "finding": "review:M52",
+    "asset": "TT-D02-02",
+    "verdict": "ADDED",
+    "old": "Single euploid embryo transfer at ALL ages -- eSET euploid 56% LBR vs. DET euploid 57%, but multiple rate 0% vs. 65%.",
+    "new": "Single euploid embryo transfer at ALL ages -- in a retrospective <38 good-prognosis cohort, eSET achieved 56% LBR vs. 57% with DET, with 0% vs. 65% multiples.",
+    "why": "The takeaway ties the rates to all ages. The age-independent SET recommendation needs to be distinguished from the younger cohort’s observed multiples (0/133 versus 11/17).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-Guidance_on_the_limits_to_the_number.txt; src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt; https://pmc.ncbi.nlm.nih.gov/articles/PMC6541681/?report=classic",
+      "quote": "1. Transfer of a euploid embryo should be limited to one,\nregardless of patient age. […] In a retrospective analysis of 382 embryo transfers, similar live-birth rates were\nobserved in good-prognosis patients (<38 years old, at least\n2 frozen blastocysts) with eSET of a euploid embryo compared\nwith the transfer of 2 euploid embryos (56% vs. 57%). However, multiple pregnancy rates were signiﬁcantly higher\nwith DET (0% vs. 65%)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 127,
+    "finding": "review:M56",
+    "asset": "SEM-003",
+    "verdict": "ADDED",
+    "old": "Board pearl: Y-microdeletion testing is mandatory before ICSI for severe oligozoospermia (<5 million/mL) because AZFc deletions will be transmitted to all male offspring.",
+    "new": "Board pearl: Under AUA/ASRM 2024, Y-microdeletion testing is recommended in primary infertility for azoospermia or <=1 million/mL with elevated FSH, testicular atrophy, or impaired sperm production, and AZFc deletions are transmitted to all male offspring.",
+    "why": "A blanket mandate below 5 million/mL would include the patient at 2 million/mL in D01-045 despite D02 record 70. The revised pearl separates testing indications from the risk to sons.",
+    "source": {
+      "doc": "",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=23; https://pubmed.ncbi.nlm.nih.gov/21961234/",
+      "quote": "primary infertility and azoospermia or sperm concentration ≤1 million sperm/mL […] elevated follicle-stimulating hormone, testicular atrophy, or a diagnosis of impaired sperm production. […] the inevitability of vertical transmission to male offspring."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 128,
+    "finding": "review:M57",
+    "asset": "SEM-077",
+    "verdict": "ADDED",
+    "old": "Y-microdeletion testing is essential before ICSI in men with severe oligozoospermia (<5 million/mL) because AZF deletions are heritable.",
+    "new": "AUA/ASRM 2024 recommends Y-microdeletion testing in primary infertility with elevated FSH, testicular atrophy or diagnosed impaired sperm production if there is azoospermia or a sperm concentration <=1 million/mL.",
+    "why": "The pearl extends testing to the entire severe oligozoospermia range. State the shared clinical criteria alongside the amended cutoff, as the surrounding sentences already explain inheritance.",
+    "source": {
+      "doc": "",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Amendment%20Summary%202024.pdf#page=3",
+      "quote": "primary infertility and azoospermia or sperm concentration ≤1 million sperm/mL […] elevated follicle-stimulating hormone, testicular atrophy, or a diagnosis of impaired sperm production."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 129,
+    "finding": "review:M60",
+    "asset": "SEM-210",
+    "verdict": "ADDED",
+    "old": "maximum 2 embryos for ages 38-40; maximum 3 for ages 41-42; no more than 5 for ages >42",
+    "new": "for untested embryos, up to 3 cleavage / 2 blastocysts (favorable) or 4 cleavage / 3 blastocysts (unfavorable) at ages 38-40, up to 4 cleavage / 3 blastocysts (favorable) or 5 cleavage / 3 blastocysts (unfavorable) at ages 41-42, and insufficient data for an autologous limit at >=43",
+    "why": "The cited 2017 table and its 2021 successor agree on the limits by stage and prognosis. Five is the unfavorable cleavage-stage ceiling at 41–42, and neither edition sets an autologous ceiling from 43 onward.",
+    "source": {
+      "doc": "",
+      "file": "https://www.sciencedirect.com/science/article/pii/S0015028217302273; src/asrm_flow/CommOp-2021-Guidance_on_the_limits_to_the_number.txt",
+      "quote": "In women ≥43 years of age, there are insufficient data to recommend a limit […] TABLE 1\nRecommendations for the limit to the number of embryos to transfer\nAge\nPrognosis\nCleavage stage embryos\nEuploida\nOther Favorableb\nEmbryos not Euploda or Favorableb\nBlastocysts\nEuploida\nOther Favorableb\nEmbryos not Euploida or Favorableb\n\n<35\n\n35-37\n\n38-40\n\n41-42\n\n1\n1\n%2\n\n1\n1\n%3\n\n1\n%3\n%4\n\n1\n%4\n%5\n\n1\n1\n%2\n\n1\n1\n%2\n\n1\n%2\n%3\n\n1\n%3\n%3 […] 5. In women R43 years of age, there are insufﬁcient data\nto recommend a limit on the number of embryos to\ntransfer when the patient uses her own oocytes."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  }
+]

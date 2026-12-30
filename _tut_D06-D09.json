@@ -36,7 +36,7 @@
           {
             "label": "B: Karyotype and Y-chromosome microdeletion analysis",
             "optimal": true,
-            "feedback": "Correct. For primary infertility with azoospermia or severe oligozoospermia (<5 million/mL) plus elevated FSH, testicular atrophy, or impaired production, karyotype and Y-microdeletion analysis are recommended. These will identify Klinefelter syndrome (found in ~11% of azoospermic men) and AZF deletions (found in 10-15% of azoospermic men), both of which directly alter prognosis and counseling."
+            "feedback": "Correct. For primary infertility with azoospermia or severe oligozoospermia (<5 million/mL) plus elevated FSH, testicular atrophy, or impaired production, karyotyping is recommended. Add Y-microdeletion analysis for azoospermia or <=1 million/mL. These will identify Klinefelter syndrome (found in ~11% of azoospermic men) and AZF deletions (found in 10-15% of azoospermic men), both of which directly alter prognosis and counseling."
           },
           {
             "label": "C: Sperm DNA fragmentation and antisperm antibody testing",
@@ -57,8 +57,8 @@
           ],
           "rows": [
             [
-              "Azoospermia or severe oligo (<5M/mL) + elevated FSH or testicular atrophy",
-              "Karyotype + Y-microdeletion",
+              "Primary infertility + (azoospermia or <5M/mL) + (elevated FSH, testicular atrophy or impaired production)",
+              "Karyotype. Add Y-microdeletion analysis for azoospermia or <=1M/mL",
               "Klinefelter in ~11% of azoospermic; AZF deletions in 10-15%"
             ],
             [
@@ -128,7 +128,7 @@
         "id": "s10",
         "type": "summary",
         "heading": "Takeaways",
-        "content": "The male evaluation algorithm starts with concurrent assessment and semen analysis. Genetic testing is triggered by specific clinical findings: karyotype and Y-microdeletion for NOA or severe oligozoospermia; CFTR for vasal agenesis. AZF deletion subtype dictates whether micro-TESE is offered (AZFc: yes, 50-70%; AZFa/AZFb: no). Six common tests are explicitly not recommended in the initial workup. Male infertility is also a health screening opportunity, with 1-6% harboring significant undiagnosed pathology.",
+        "content": "The male evaluation algorithm starts with concurrent assessment and semen analysis. Genetic testing is triggered by specific clinical findings: karyotype for NOA or severe oligozoospermia, Y-microdeletion testing for NOA or <=1 million/mL; CFTR for vasal agenesis. AZF deletion subtype dictates whether micro-TESE is offered (AZFc: yes, 50-70%; AZFa/AZFb: no). Six common tests are explicitly not recommended in the initial workup. Male infertility is also a health screening opportunity, with 1-6% harboring significant undiagnosed pathology.",
         "testCards": [
           "D06-001",
           "D06-002",
@@ -177,7 +177,7 @@
         "id": "s3",
         "type": "teach",
         "heading": "CBAVD, CFTR, and the Cystic Fibrosis Connection",
-        "content": "Congenital bilateral absence of the vas deferens (CBAVD) is present in 1-2% of infertile men and represents a genital form of cystic fibrosis. Between 70 and 80% of men with CBAVD carry at least one identifiable CFTR mutation, and approximately 50% carry two mutations (compound heterozygous or homozygous). The 5T allele, a splice variant in intron 8, is a commonly identified variant, particularly with shorter TG repeat tracts. CFTR mutations are also found in 20% of congenital unilateral absence (CUAVD) and 21% of idiopathic epididymal obstruction. When a male partner carries a CFTR mutation, recommend genetic evaluation of the female partner. With a carrier mother, the probability of inheriting CFTR variants from both parents is 25% if the father has a variant on one allele and 50% if he has variants on both. Clinical expression varies with the variant pair and may be absent. Residual carrier risk after a negative CFTR panel depends on pretest probability and panel sensitivity. The renal system must also be evaluated: unilateral vasal agenesis carries a 26-75% rate of ipsilateral renal anomalies, while bilateral agenesis carries a 10% rate. Renal ultrasonography is therefore recommended for all patients with vasal agenesis."
+        "content": "Congenital bilateral absence of the vas deferens (CBAVD) is present in 1-2% of infertile men and represents a genital form of cystic fibrosis. Between 70 and 80% of men with CBAVD carry at least one identifiable CFTR mutation, and approximately 50% carry two mutations (compound heterozygous or homozygous). The 5T allele, a splice variant in intron 8, is a commonly identified variant, particularly with TG12 or TG13. CFTR mutations are also found in 20% of congenital unilateral absence (CUAVD) and 21% of idiopathic epididymal obstruction. When a male partner carries a CFTR mutation, recommend genetic evaluation of the female partner. With a carrier mother, the probability of inheriting CFTR variants from both parents is 25% if the father has a variant on one allele and 50% if he has variants on both. Clinical expression varies with the variant pair and may be absent. Residual carrier risk after a negative CFTR panel depends on pretest probability and panel sensitivity. The renal system must also be evaluated: unilateral vasal agenesis carries a 26-75% rate of ipsilateral renal anomalies, while bilateral agenesis carries a 10% rate. Renal ultrasonography is therefore recommended for all patients with vasal agenesis."
       },
       {
         "id": "s4",

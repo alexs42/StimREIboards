@@ -102,7 +102,7 @@
     "id": "KN-008",
     "parameter": "Severe oligozoospermia threshold",
     "value": "<5 million/mL",
-    "context": "Triggers karyotype and Y-microdeletion genetic workup",
+    "context": "Karyotype cutoff in primary infertility with elevated FSH, testicular atrophy or impaired production. Y-microdeletion cutoff: <=1 million/mL",
     "source": "ASRM-PCD-045",
     "domain": 1,
     "category": "diagnostic_threshold",
@@ -536,7 +536,7 @@
   },
   {
     "id": "KN-039",
-    "parameter": "Blastocyst vs. cleavage LBR (good prognosis)",
+    "parameter": "Blastocyst vs. cleavage LBR (pooled)",
     "value": "OR 1.48 (1.20-1.82)",
     "context": "Evidence supports blastocyst transfer in good-prognosis patients",
     "source": "ASRM-PCD-056",
@@ -732,10 +732,10 @@
   },
   {
     "id": "KN-053",
-    "parameter": "eSET euploid multiple pregnancy rate",
+    "parameter": "Observed eSET euploid multiple pregnancy rate (good prognosis, age <38)",
     "value": "0%",
     "context": "vs. 65% with DET euploid, vs. 45% DET untested",
-    "source": "ASRM-PCD-033",
+    "source": "ASRM-PCD-008",
     "domain": 2,
     "category": "complication_rate",
     "tags": [
