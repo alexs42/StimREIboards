@@ -327,7 +327,7 @@
   {
     "id": "KN-024",
     "parameter": "Clomiphene cancer threshold",
-    "value": ">2,000 mg cumulative or >7-10 cycles",
+    "value": ">2,000 mg cumulative or >7 cycles",
     "context": "Endometrial cancer risk RR 1.69 above this threshold",
     "source": "ASRM-PCD-007",
     "domain": 1,
@@ -1447,10 +1447,10 @@
   },
   {
     "id": "KN-104",
-    "parameter": "Low total motile count (IUI futility threshold)",
+    "parameter": "Low total motile count (reduced IUI success)",
     "value": "<5 million",
     "context": "Consider IVF/ICSI instead of IUI when TMC below threshold",
-    "source": "ASRM-PCD-045",
+    "source": "ASRM-PCD-044",
     "domain": 6,
     "category": "diagnostic_threshold",
     "tags": [
@@ -3671,7 +3671,7 @@
     "id": "KN-263",
     "parameter": "Transgender women sperm concentration on hormones",
     "value": "2.4 million/mL",
-    "context": "Mean sperm concentration maintained on feminizing hormones",
+    "context": "Median sperm concentration during feminizing hormone therapy in the Adeleye cohort",
     "source": "ASRM-EC-029",
     "domain": 13,
     "category": "diagnostic_threshold",

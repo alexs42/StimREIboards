@@ -1,0 +1,1442 @@
+[
+  {
+    "finding": "D06-F001",
+    "asset": "D06-002",
+    "verdict": "CONFIRMED",
+    "old": "A single abnormal SA should be confirmed with a repeat after at least one full spermatogenic cycle (~72-74 days, rounded to 'at least one month' in guidelines).",
+    "new": "A single abnormal SA should be confirmed with a repeat obtained at least one month later, because semen parameters vary substantially from ejaculate to ejaculate.",
+    "why": "The app ties the one-month repeat interval to the length of spermatogenesis. The guideline gives the interval as at least one month and bases it on ejaculate-to-ejaculate variability; 72-74 days is not \"rounded\" to one month.",
+    "source": {
+      "doc": "AUA/ASRM guideline: Diagnosis and treatment of infertility in men, part I. Fertil Steril 2021;115:54-61",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "In the interpretation of the SA, the clinician should remember that semen parameters are highly variable biological measures and may vary substantially from ejaculate to ejaculate. Therefore, at least two SAs, ideally obtained at least one month apart, are important to obtain, especially if the ﬁrst SA has abnormal parameters."
+    },
+    "n": 1,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F001",
+    "asset": "D06-002",
+    "verdict": "CONFIRMED",
+    "old": "This explains why repeat SA should wait at least one month (to capture a different spermatogenic wave) and why recovery after gonadotoxic injury takes months to years.",
+    "new": "This explains why recovery after gonadotoxic injury takes months to years.",
+    "why": "The duration of spermatogenesis does not explain the one-month repeat interval, which the guideline bases on ejaculate-to-ejaculate variability; the clause is removed and the rest of the sentence kept.",
+    "source": {
+      "doc": "AUA/ASRM guideline: Diagnosis and treatment of infertility in men, part I. Fertil Steril 2021;115:54-61",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "In the interpretation of the SA, the clinician should remember that semen parameters are highly variable biological measures and may vary substantially from ejaculate to ejaculate. Therefore, at least two SAs, ideally obtained at least one month apart, are important to obtain, especially if the ﬁrst SA has abnormal parameters."
+    },
+    "n": 2,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F001",
+    "asset": "D06-002",
+    "verdict": "CONFIRMED",
+    "old": "SA minimum interval between samples: 1 month (one spermatogenic cycle)",
+    "new": "SA minimum interval between samples: 1 month",
+    "why": "One month is not one spermatogenic cycle (the same card gives 72-74 days). The interval itself is correct.",
+    "source": {
+      "doc": "AUA/ASRM guideline: Diagnosis and treatment of infertility in men, part I. Fertil Steril 2021;115:54-61",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "In the interpretation of the SA, the clinician should remember that semen parameters are highly variable biological measures and may vary substantially from ejaculate to ejaculate. Therefore, at least two SAs, ideally obtained at least one month apart, are important to obtain, especially if the ﬁrst SA has abnormal parameters."
+    },
+    "n": 3,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F001",
+    "asset": "TT-D06-01",
+    "verdict": "CONFIRMED",
+    "old": "at least one month should separate repeat samples to account for the 74-day spermatogenic cycle",
+    "new": "at least one month should separate repeat samples because semen parameters vary substantially from ejaculate to ejaculate",
+    "why": "The app ties the one-month repeat interval to the length of spermatogenesis. The guideline gives the interval as at least one month and bases it on ejaculate-to-ejaculate variability; 72-74 days is not \"rounded\" to one month.",
+    "source": {
+      "doc": "AUA/ASRM guideline: Diagnosis and treatment of infertility in men, part I. Fertil Steril 2021;115:54-61",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "In the interpretation of the SA, the clinician should remember that semen parameters are highly variable biological measures and may vary substantially from ejaculate to ejaculate. Therefore, at least two SAs, ideally obtained at least one month apart, are important to obtain, especially if the ﬁrst SA has abnormal parameters."
+    },
+    "n": 4,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F001",
+    "asset": "TS-D01-07",
+    "verdict": "CONFIRMED",
+    "old": "is recommended to account for the 72-day spermatogenesis cycle and natural variation",
+    "new": "is recommended to account for the substantial ejaculate-to-ejaculate variation in semen parameters",
+    "why": "Same wrong rationale in a D01 topic (not named in the finding; found with grep). The guideline bases the one-month interval on variability between ejaculates only.",
+    "source": {
+      "doc": "AUA/ASRM guideline: Diagnosis and treatment of infertility in men, part I. Fertil Steril 2021;115:54-61",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "In the interpretation of the SA, the clinician should remember that semen parameters are highly variable biological measures and may vary substantially from ejaculate to ejaculate. Therefore, at least two SAs, ideally obtained at least one month apart, are important to obtain, especially if the ﬁrst SA has abnormal parameters."
+    },
+    "n": 5,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F001",
+    "asset": "KN-111",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "KN-111 (\"At least one month between semen analysis samples\") matches the guideline and gives no rationale. Also left unchanged: D06-025 (72-74 days is used there for post-chemotherapy recovery, not for the repeat interval), TS-D06-01 (already separates the one-month repeat, justified by biological variability, from the 72-day cycle), TS-D06-09 and TS-D06-13 (3 months to judge the effect of an exposure or a therapy).",
+    "source": {
+      "doc": "AUA/ASRM guideline: Diagnosis and treatment of infertility in men, part I. Fertil Steril 2021;115:54-61",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "In the interpretation of the SA, the clinician should remember that semen parameters are highly variable biological measures and may vary substantially from ejaculate to ejaculate. Therefore, at least two SAs, ideally obtained at least one month apart, are important to obtain, especially if the ﬁrst SA has abnormal parameters."
+    },
+    "n": 6,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "finding": "D06-F002",
+    "asset": "D06-006",
+    "verdict": "CONFIRMED",
+    "old": "Partner CFTR testing is MANDATORY (not optional) because if both partners carry CFTR mutations, there is a 25% risk of classic cystic fibrosis in offspring.",
+    "new": "Recommend CFTR testing for the female partner. With a carrier mother, the probability of inheriting CFTR variants from both parents is 25% if the father has a variant on one allele and 50% if he has variants on both. Clinical expression varies with the variant pair and may be absent.",
+    "why": "A flat 25% risk of classic CF does not follow for a man with CBAVD: about half carry variants on both alleles, and the guideline gives 25% when each partner carries one mutation and up to 50% when the man has mutations in both alleles. The phenotype (classic CF versus a CFTR-related disorder) depends on the variant pair; 5T opposite a CF mutation is the commonest CBAVD genotype.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt and src/seminal_abstracts/batch_2.txt",
+      "quote": "For men who harbor a CFTR mutation, genetic evaluation of the female partner should be recommended. […] 25% if both partners are carriers, and up to 50% if the male has mutations in both alleles with a female partner who is a carrier […] The 5T allele mutation has a wide range of clinical presentations, occurring in patients with CBAVD or moderate forms of cystic fibrosis and in fertile men."
+    },
+    "n": 7,
+    "authorNew": "Partner CFTR testing is MANDATORY (not optional) because if she is also a carrier, the risk of an affected child is 25% when the man carries a single mutation and up to 50% when he carries mutations on both alleles; whether that child has classic CF or a CFTR-related disorder such as CBAVD depends on the variant combination.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. With a heterozygous mother, transmission from both parents is ½ × ½ or 1 × ½. The guideline recommends partner evaluation, and the card’s 5T example precludes assigning those probabilities to disease. The question, answer and board trap still use compulsory wording outside this span."
+    }
+  },
+  {
+    "finding": "D06-F002",
+    "asset": "D06-006",
+    "verdict": "CONFIRMED",
+    "old": "25% CF risk if both partners carry CFTR mutations",
+    "new": "With a carrier partner, the chance of biallelic CFTR variants is 25% if he has one variant allele and 50% if he has two.",
+    "why": "Key number brought into line with the corrected explanation and with the guideline.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt and src/seminal_abstracts/batch_2.txt",
+      "quote": "25% if both partners are carriers, and up to 50% if the male has mutations in both alleles with a female partner who is a carrier […] The 5T allele mutation has a wide range of clinical presentations, occurring in patients with CBAVD or moderate forms of cystic fibrosis and in fertile men."
+    },
+    "n": 8,
+    "authorNew": "Affected-offspring risk with a carrier partner: 25% (one paternal mutation), up to 50% (mutations on both alleles)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. A carrier mother transmits her variant half the time. Paternal transmission is ½ or 1, so the 25% and 50% figures in the key describe biallelic inheritance, consistent with record 7."
+    }
+  },
+  {
+    "finding": "D06-F002",
+    "asset": "TS-D06-02",
+    "verdict": "CONFIRMED",
+    "old": "When a male partner carries any CFTR mutation, genetic evaluation of the female partner is mandatory. If both partners carry CFTR mutations, there is a 25% risk of classic cystic fibrosis in offspring plus additional risk of CBAVD.",
+    "new": "When a male partner carries a CFTR mutation, recommend genetic evaluation of the female partner. With a carrier mother, the probability of inheriting CFTR variants from both parents is 25% if the father has a variant on one allele and 50% if he has variants on both. Clinical expression varies with the variant pair and may be absent.",
+    "why": "A flat 25% risk of classic CF does not follow for a man with CBAVD: about half carry variants on both alleles, and the guideline gives 25% when each partner carries one mutation and up to 50% when the man has mutations in both alleles. The phenotype (classic CF versus a CFTR-related disorder) depends on the variant pair; 5T opposite a CF mutation is the commonest CBAVD genotype.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt and https://pubmed.ncbi.nlm.nih.gov/14685937/",
+      "quote": "For men who harbor a CFTR mutation, genetic evaluation of the female partner should be recommended. […] 25% if both partners are carriers, and up to 50% if the male has mutations in both alleles with a female partner who is a carrier […] 5T can result in male infertility, nonclassic cystic fibrosis, or a normal phenotype."
+    },
+    "n": 9,
+    "authorNew": "If the female partner is also a carrier, the risk of an affected child is 25% when the man carries a single mutation and up to 50% when he carries mutations on both alleles; whether that child has classic CF or a CFTR-related disorder such as CBAVD depends on the variant combination.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. The preceding sentence makes screening compulsory. The two parental transmission probabilities give 25% or 50% biallelic inheritance, and the 5T phenotypes preclude adding a separate CBAVD probability to a fixed classic CF risk."
+    }
+  },
+  {
+    "finding": "D06-F002",
+    "asset": "TS-D06-02",
+    "verdict": "CONFIRMED",
+    "old": "If male carries CFTR mutation, female partner testing is MANDATORY (25% CF risk if both carry)",
+    "new": "If the man carries a CFTR variant, recommend partner testing. With a carrier partner, the chance of biallelic inheritance is 25% if he has one variant allele and 50% if he has two.",
+    "why": "Know-cold item brought into line with the corrected section text and with the guideline.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt and src/seminal_abstracts/batch_2.txt",
+      "quote": "For men who harbor a CFTR mutation, genetic evaluation of the female partner should be recommended. […] 25% if both partners are carriers, and up to 50% if the male has mutations in both alleles with a female partner who is a carrier […] The 5T allele mutation has a wide range of clinical presentations, occurring in patients with CBAVD or moderate forms of cystic fibrosis and in fertile men."
+    },
+    "n": 10,
+    "authorNew": "If male carries CFTR mutation, female partner testing is MANDATORY (affected-offspring risk 25% if both are carriers; up to 50% if he has mutations on both alleles)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. The summary must match record 9. Both calculations require a carrier partner and measure transmission, while the clinical recommendation concerns partner evaluation."
+    }
+  },
+  {
+    "finding": "D06-F002",
+    "asset": "TT-D06-01",
+    "verdict": "CONFIRMED",
+    "old": "25% CF risk if both carry mutations",
+    "new": "With a carrier partner, the chance of inheriting two variants is 25% for one paternal variant allele and 50% for two.",
+    "why": "Table cell brought into line with the guideline, which gives both figures.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt and src/seminal_abstracts/batch_2.txt",
+      "quote": "25% if both partners are carriers, and up to 50% if the male has mutations in both alleles with a female partner who is a carrier […] The 5T allele mutation has a wide range of clinical presentations, occurring in patients with CBAVD or moderate forms of cystic fibrosis and in fertile men."
+    },
+    "n": 11,
+    "authorNew": "Affected child: 25% if both are carriers; up to 50% if he has mutations on both alleles",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. The row identifies only the paternal result. With a carrier partner, multiplying her ½ transmission probability by his ½ or 1 gives the two genotype probabilities. The neighboring testing cell still says “mandatory”."
+    }
+  },
+  {
+    "finding": "D06-F002",
+    "asset": "TT-D06-02",
+    "verdict": "CONFIRMED",
+    "old": "When a male partner carries any CFTR mutation, testing of the female partner is mandatory, not optional. If both partners carry CFTR mutations, there is a 25% risk of classic CF in offspring plus additional risk of CBAVD.",
+    "new": "When a male partner carries a CFTR mutation, recommend genetic evaluation of the female partner. With a carrier mother, the probability of inheriting CFTR variants from both parents is 25% if the father has a variant on one allele and 50% if he has variants on both. Clinical expression varies with the variant pair and may be absent.",
+    "why": "A flat 25% risk of classic CF does not follow for a man with CBAVD: about half carry variants on both alleles, and the guideline gives 25% when each partner carries one mutation and up to 50% when the man has mutations in both alleles. The phenotype (classic CF versus a CFTR-related disorder) depends on the variant pair; 5T opposite a CF mutation is the commonest CBAVD genotype.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt and src/seminal_abstracts/batch_2.txt",
+      "quote": "For men who harbor a CFTR mutation, genetic evaluation of the female partner should be recommended. […] 25% if both partners are carriers, and up to 50% if the male has mutations in both alleles with a female partner who is a carrier […] The 5T allele mutation has a wide range of clinical presentations, occurring in patients with CBAVD or moderate forms of cystic fibrosis and in fertile men."
+    },
+    "n": 12,
+    "authorNew": "If the female partner is also a carrier, the risk of an affected child is 25% when the man carries a single mutation and up to 50% when he carries mutations on both alleles; whether that child has classic CF or a CFTR-related disorder such as CBAVD depends on the variant combination.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. The tutorial includes 5T and leads into the R117H case. Its general rule must distinguish 25% or 50% biallelic inheritance from variable penetrance and reflect the recommendation for partner evaluation. The step 8 recap retains the compulsory wording."
+    }
+  },
+  {
+    "finding": "D06-F002",
+    "asset": "TT-D06-02",
+    "verdict": "CONFIRMED",
+    "old": "With both partners carrying CFTR mutations, there is a 25% risk of CF or CFTR-related disorder in offspring.",
+    "new": "Because he carries a variant on each allele, half of their children will inherit two CFTR variants (25% F508del/R117H, 25% 5T/R117H).",
+    "why": "The scenario father carries F508del and 5T on opposite alleles, so every child inherits one of them; with a heterozygous R117H mother, half the children (not a quarter) inherit two variants: F508del/R117H 25%, 5T/R117H 25%, F508del carrier 25%, 5T carrier 25%. The guideline itself gives \"up to 50%\" for a man with mutations in both alleles.",
+    "source": {
+      "doc": "AUA/ASRM guideline: Diagnosis and treatment of infertility in men, part I. Fertil Steril 2021;115:54-61",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "In cases where the male patient has a mutation in the CFTR gene and the partner is also a carrier, there is a risk of an affected offspring (25% if both partners are carriers, and up to 50% if the male has mutations in both alleles with a female partner who is a carrier)."
+    },
+    "n": 13,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F002",
+    "asset": "TT-D06-02",
+    "verdict": "CONFIRMED",
+    "old": "B: Counsel 25% risk of CF or CFTR-related disorder; offer PGT-M and genetic counseling",
+    "new": "B: Explain the 50% chance of two CFTR variants and discuss PGT-M",
+    "why": "The scenario father carries F508del and 5T on opposite alleles, so every child inherits one of them; with a heterozygous R117H mother, half the children (not a quarter) inherit two variants: F508del/R117H 25%, 5T/R117H 25%, F508del carrier 25%, 5T carrier 25%. The guideline itself gives \"up to 50%\" for a man with mutations in both alleles. Branch B stays the best answer; no flag changes.",
+    "source": {
+      "doc": "",
+      "file": "data/_tut_D06-D09.json and src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "A man with CBAVD tests positive for F508del on one allele and the 5T allele on the other. His female partner's expanded CFTR panel returns showing she carries the R117H variant. […] 5T allele or other modifying variants associated with cystic ﬁbrosis related conditions (CFTR) […] Acceptance of PGT-M by patients should be optional."
+    },
+    "n": 14,
+    "authorNew": "B: Counsel a 50% chance of two CFTR variants, phenotype depending on the pair; offer PGT-M and genetic counseling",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. The father transmits F508del or 5T with equal probability, and the mother transmits R117H half the time. F508del/R117H and 5T/R117H each occur in 25% of conceptions. B gives the 50% combined genotype probability without predicting disease or cueing the answer by length."
+    }
+  },
+  {
+    "finding": "D06-F002",
+    "asset": "TT-D06-02",
+    "verdict": "CONFIRMED",
+    "old": "When both partners carry CFTR mutations, offspring face a 25% risk of inheriting two mutations, potentially resulting in classic CF or a CFTR-related disorder.",
+    "new": "Each child inherits paternal F508del or 5T. With maternal R117H heterozygosity, F508del/R117H, 5T/R117H, F508del alone and 5T alone each have a 25% probability. Thus 50% inherit variants from both parents.",
+    "why": "The scenario father carries F508del and 5T on opposite alleles, so every child inherits one of them; with a heterozygous R117H mother, half the children (not a quarter) inherit two variants: F508del/R117H 25%, 5T/R117H 25%, F508del carrier 25%, 5T carrier 25%. The guideline itself gives \"up to 50%\" for a man with mutations in both alleles.",
+    "source": {
+      "doc": "AUA/ASRM guideline: Diagnosis and treatment of infertility in men, part I. Fertil Steril 2021;115:54-61",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "In cases where the male patient has a mutation in the CFTR gene and the partner is also a carrier, there is a risk of an affected offspring (25% if both partners are carriers, and up to 50% if the male has mutations in both alleles with a female partner who is a carrier)."
+    },
+    "n": 15,
+    "authorNew": "He carries a variant on each allele, so every child inherits F508del or 5T; had she screened negative, all would simply be carriers. With her heterozygous R117H, four genotypes are equally likely (25% each): F508del/R117H, 5T/R117H, F508del carrier and 5T carrier. The resulting 50% chance of two variants is a genotype probability, not a 50% risk of classic CF.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The four genotype probabilities are correct. The claim that a negative screen would make every child a simple carrier contradicts the residual risk in step 3. The mother’s actual R117H result suffices for the calculation."
+    }
+  },
+  {
+    "finding": "D06-F002",
+    "asset": "TT-D06-02",
+    "verdict": "CONFIRMED",
+    "old": "The phenotype depends on the specific mutation combination (F508del/R117H may cause milder disease than F508del/F508del, but risk is real).",
+    "new": "F508del/R117H is predominantly mild, ranging from asymptomatic to (rarely) classic CF according to the intron 8 poly-T tract in cis with R117H; 5T/R117H is less predictable still, since even opposite a severe mutation 5T produces CBAVD, nonclassic CF or a normal phenotype depending on its TG repeat number.",
+    "why": "Separates the clinical phenotype from the genotype probability, for the two compound genotypes the scenario can produce. Each statement is from the genotype-phenotype studies quoted.",
+    "source": {
+      "doc": "Thauvin-Robinet C et al. J Med Genet 2009;46:752-8 (PMID 19880712); Kiesewetter S et al. Nat Genet 1993;5:274-8 (PMID 7506096); Groman JD et al. Am J Hum Genet 2004;74:176-9 (PMID 14685937)",
+      "file": "PubMed abstracts, PMID 19880712, 7506096, 14685937",
+      "quote": "R117H, whose disease phenotype varies from asymptomatic to classical CF [...] The disease phenotype was predominantly mild; one child had classical CF [...] A close association is shown between chromosome background of the R117H mutation and phenotype. [...] When found in trans with a severe CFTR mutation, 5T can result in male infertility, nonclassic cystic fibrosis, or a normal phenotype."
+    },
+    "n": 16,
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "AMEND -> REJECT",
+      "decision": "rejected",
+      "note": "Both reviewers: the original should stand. The original only says F508del/R117H may be milder. The French series supports that comparison. I agree with agy that the TG study did not rank 5T/R117H predictability, but the extra genotype detail would expand a defensible sentence."
+    }
+  },
+  {
+    "finding": "D06-F002",
+    "asset": "D01-006",
+    "verdict": "CONFIRMED",
+    "old": "their offspring faces 25% risk of cystic fibrosis",
+    "new": "the chance of a child inheriting variants from both parents is 25% if only one paternal allele carries a variant and 50% if both do",
+    "why": "Same statement in a D01 card (named in the finding for reconciliation). The sentence before it says the man may carry a second mutation, which is the case in which the guideline gives up to 50%.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt and src/seminal_abstracts/batch_2.txt",
+      "quote": "25% if both partners are carriers, and up to 50% if the male has mutations in both alleles with a female partner who is a carrier […] The 5T allele mutation has a wide range of clinical presentations, occurring in patients with CBAVD or moderate forms of cystic fibrosis and in fertile men."
+    },
+    "n": 17,
+    "authorNew": "the risk of an affected child is 25%, and up to 50% if he carries mutations on both alleles",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. The preceding sentence allows a second paternal variant on the opposite allele. This doubles paternal transmission from ½ to 1, giving 25% or 50% inheritance from both parents with a carrier mother. The 5T/TG finding does not determine phenotype."
+    }
+  },
+  {
+    "finding": "D02-F003",
+    "asset": "D02-027",
+    "verdict": "PARTLY",
+    "old": "A couple where both partners carry a CFTR mutation (she has F508del, he has 5T/TG12) considers PGT-M to avoid classic CF. Their embryos face a 25% risk of compound heterozygosity causing classic CF, plus additional risk of CBAVD in males inheriting 5T alone. PGT-M is Category 1 (childhood-onset, severe) for classic CF.",
+    "new": "A couple where both partners carry a CFTR variant (she has F508del, he has 5T/TG12) considers PGT-M. Each embryo has a 25% chance of compound heterozygosity (F508del with 5T/TG12), a genotype associated with CBAVD in males or nonclassic CF rather than classic CF; an embryo inheriting 5T alone is a carrier. Classic CF (e.g., p.F508del) is Category 1 (childhood-onset, severe), whereas the 5T allele is listed with the mild variants of Category 3.",
+    "why": "Only the CFTR statement of this finding is handled here (consistency with D06-F002). 25% is the probability of the F508del/5T genotype, not of classic CF: 5T in trans with a severe mutation gives male infertility, nonclassic CF or a normal phenotype, and ASRM lists the 5T allele under mild variants, not under the childhood-onset severe category. 5T alone is carrier status.",
+    "source": {
+      "doc": "Groman JD et al. Am J Hum Genet 2004;74:176-9 (PMID 14685937); ASRM Practice Committee. Indications and management of PGT-M. Fertil Steril 2023;120:61-71, Table 1",
+      "file": "PubMed abstract, PMID 14685937 ; src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "When found in trans with a severe CFTR mutation, 5T can result in male infertility, nonclassic cystic fibrosis, or a normal phenotype. [...] individuals with 5T adjacent to either 12 or 13 TG repeats were substantially more likely to exhibit an abnormal phenotype [...] Table 1, Mild genetic variants: 5T allele or other modifying variants associated with cystic ﬁbrosis related conditions (CFTR)"
+    },
+    "n": 18,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D08-F020",
+    "asset": "TS-D08-04",
+    "verdict": "CONFIRMED",
+    "old": "and 50% of their partners will carry at least one CFTR variant given standard population carrier frequencies",
+    "new": "and genetic evaluation of the female partner is recommended",
+    "why": "Partners carry a CFTR variant at the population frequency the same paragraph gives (1 in 25 to 1 in 29), not 50%. The 50% in the guideline is the offspring risk when the man has mutations in both alleles and the partner is a carrier.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt and https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=25",
+      "quote": "For men who harbor a CFTR mutation, genetic evaluation of the female partner should be recommended. […] should recommend genetic evaluation of the female partner."
+    },
+    "n": 19,
+    "authorNew": "and their partners must be screened, because a carrier partner means a 25% risk of an affected child, and up to 50% when the man has mutations in both alleles",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. Population carrier frequencies in this paragraph cannot give a 50% carrier rate among partners. The amendment recommends evaluation for partners of men with vasal agenesis. D08 record 123 leaves this passage to D06."
+    }
+  },
+  {
+    "finding": "D06-F003",
+    "asset": "D06-008",
+    "verdict": "CONFIRMED",
+    "old": "All male offspring from ICSI with Klinefelter sperm will have normal 46,XY karyotype (the extra X is not transmitted because meiosis typically produces haploid sperm).",
+    "new": "The great majority of children born after ICSI with Klinefelter sperm are chromosomally normal (the extra X is not usually transmitted because meiosis typically produces haploid sperm), but genetic counseling should still be offered.",
+    "why": "A normal karyotype cannot be guaranteed, and the card itself says \"typically\" in its board trap and pearl. The published series report that the great majority of children are chromosomally normal and still advise genetic counseling.",
+    "source": {
+      "doc": "Greco E et al. Birth of 16 healthy children after ICSI in cases of nonmosaic Klinefelter syndrome. Hum Reprod 2013;28:1155-60",
+      "file": "PubMed abstract, PMID 23493114",
+      "quote": "In support of this finding, at present, the great majority of children born from nonmosaic KS patients are chromosomally normal. [...] However, until conclusive information is available, such couples should be offered extensive genetic counseling."
+    },
+    "n": 20,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "accepted",
+      "note": "Reviewers differed; vetting kept the author's text. Greco supports the usual normal karyotype and the counseling recommendation. The parenthesis describes typical haploid sperm without specifying when X loss occurs, leaving the timing error in the board trap to M16."
+    }
+  },
+  {
+    "finding": "D06-F003",
+    "asset": "TS-D06-12",
+    "verdict": "PARTLY",
+    "old": "the very low risk of 47,XXY in offspring (estimated 1-2%, not the 50% that might be naively expected), the slightly increased risk of sex chromosome aneuploidy overall (0.8-1.0% vs 0.2% general population)",
+    "new": "the low observed risk of 47,XXY in offspring, the reported prevalence of sex chromosome abnormalities after ICSI (0.8-1.0% vs 0.2% in the general IVF population)",
+    "why": "No source for a 1-2% offspring risk of 47,XXY could be found (the cited ASRM document is not among the sources; the published series give no such figure). The number is removed and replaced by what the series report. In the section text the ICSI-wide sex chromosome figure is also labelled as such, so it is not read as a Klinefelter-specific rate.",
+    "source": {
+      "doc": "Greco E et al. Birth of 16 healthy children after ICSI in cases of nonmosaic Klinefelter syndrome. Hum Reprod 2013;28:1155-60",
+      "file": "PubMed abstract, PMID 23493114",
+      "quote": "In support of this finding, at present, the great majority of children born from nonmosaic KS patients are chromosomally normal. [...] However, until conclusive information is available, such couples should be offered extensive genetic counseling."
+    },
+    "n": 21,
+    "authorNew": "the low risk of 47,XXY in offspring (the great majority of children born are chromosomally normal, not the 50% that might be naively expected), the slightly increased risk of sex chromosome aneuploidy in ICSI offspring generally (0.8-1.0% vs 0.2% general population)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. Removing the unsupported XXY percentage is appropriate. The 2008 opinion explicitly uses the general IVF population as the comparator for sex chromosome abnormalities. The replacement still assigns 0.2% to the general population."
+    }
+  },
+  {
+    "finding": "D06-F003",
+    "asset": "TS-D06-12",
+    "verdict": "PARTLY",
+    "old": "Offspring 47,XXY risk is very low (1-2%), not 50% -- meiotic error is not systematically repeated",
+    "new": "Most children of men with Klinefelter syndrome have normal karyotypes.",
+    "why": "No source for a 1-2% offspring risk of 47,XXY could be found (the cited ASRM document is not among the sources; the published series give no such figure). The number is removed and replaced by what the series report. In the section text the ICSI-wide sex chromosome figure is also labelled as such, so it is not read as a Klinefelter-specific rate.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/34751018/ and https://pubmed.ncbi.nlm.nih.gov/19443454/",
+      "quote": "Chromosome analysis of the 21 newborns was normal. […] Focal spermatogenesis originates in euploid germ cells"
+    },
+    "n": 22,
+    "authorNew": "Offspring 47,XXY risk is low (great majority chromosomally normal), not 50%",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. The series support a predominance of normal karyotypes without establishing a 1–2% XXY rate. The entire bullet needs replacing because recurrence of the original nondisjunction does not explain segregation in the father’s germ cells."
+    }
+  },
+  {
+    "finding": "D06-F003",
+    "asset": "TS-D06-12",
+    "verdict": "PARTLY",
+    "old": "The risk is only 1-2%. The extra X chromosome in the father arose from a meiotic nondisjunction event that is not systematically repeated in subsequent meioses.",
+    "new": "Most children born to Klinefelter fathers have normal karyotypes. Focal spermatogenesis can arise from euploid germ cells.",
+    "why": "No source for a 1-2% offspring risk of 47,XXY could be found (the cited ASRM document is not among the sources; the published series give no such figure). The number is removed and replaced by what the series report. In the section text the ICSI-wide sex chromosome figure is also labelled as such, so it is not read as a Klinefelter-specific rate.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/34751018/ and https://pubmed.ncbi.nlm.nih.gov/19443454/",
+      "quote": "Chromosome analysis of the 21 newborns was normal. […] all the 92 meiotic spermatocytes analyzed with FISH were euploid, 46,XY"
+    },
+    "n": 23,
+    "authorNew": "The great majority of children born to Klinefelter fathers are chromosomally normal.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. The reported karyotypes argue against 50% XXY transmission. The biopsy findings support a euploid origin for some foci without requiring that every focus arise in that way."
+    }
+  },
+  {
+    "finding": "D06-F004",
+    "asset": "D06-015",
+    "verdict": "CONFIRMED",
+    "old": "(4) cryopreserved/vitrified oocytes (zona hardening impairs conventional fertilization), and (5) in vitro matured (IVM) oocytes.",
+    "new": "and (4) cryopreserved/vitrified oocytes.",
+    "why": "ASRM does not list IVM oocytes among the non-male-factor settings in which ICSI may be of benefit (PGT-M, prior poor or failed fertilization, cryopreserved oocytes): ICSI raises fertilization of IVM oocytes, but implantation and clinical pregnancy rates were higher after conventional insemination. The 2020 and 2026 editions agree, and the D02 cards already teach this.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/intracytoplasmic-sperm-injection-for-nonmale-factor-indications-a-committee-opinion-2026.txt and https://pubmed.ncbi.nlm.nih.gov/22926844/",
+      "quote": "ICSI without male factor infertility may be of benefit for select patients undergoing IVF with PGT-M, prior poor/no fertilization with conventional insemination, or previously cryopreserved oocytes. […] There were no differences in oocyte survival, zona pellucida solubility (hardening) or the number of cortical granules between the vitrified-warmed and fresh oocytes."
+    },
+    "n": 24,
+    "authorNew": "and (4) cryopreserved/vitrified oocytes (zona hardening impairs conventional fertilization). For in vitro matured (IVM) oocytes, ICSI raises fertilization, but implantation and clinical pregnancy rates appear higher with conventional insemination.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. Removing IVM aligns the indication list with record 25 and ASRM’s conclusions. The categorical explanation for vitrified oocytes also fails in a human comparison that found no difference in zona hardening."
+    }
+  },
+  {
+    "finding": "D06-F004",
+    "asset": "D06-015",
+    "verdict": "CONFIRMED",
+    "old": "ICSI IS indicated for: surgically retrieved sperm, prior failed fertilization, PGT-M, cryopreserved oocytes, IVM oocytes",
+    "new": "ICSI IS indicated for: surgically retrieved sperm, prior failed fertilization, PGT-M, cryopreserved oocytes",
+    "why": "ASRM does not list IVM oocytes among the non-male-factor settings in which ICSI may be of benefit (PGT-M, prior poor or failed fertilization, cryopreserved oocytes): ICSI raises fertilization of IVM oocytes, but implantation and clinical pregnancy rates were higher after conventional insemination. The 2020 and 2026 editions agree, and the D02 cards already teach this.",
+    "source": {
+      "doc": "ASRM Practice Committee. Intracytoplasmic sperm injection for nonmale factor indications: a committee opinion (2026 edition, asrm.org)",
+      "file": "src/asrm_2026/intracytoplasmic-sperm-injection-for-nonmale-factor-indications-a-committee-opinion-2026.txt",
+      "quote": "ICSI appears to improve fertilization rates of IVM oocytes, although implantation and clinical pregnancy rates appear higher in IVM oocytes inseminated conventionally. [...] ICSI without male factor infertility may be of benefit for select patients undergoing IVF with PGT-M, prior poor/no fertilization with conventional insemination, or previously cryopreserved oocytes."
+    },
+    "n": 25,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F004",
+    "asset": "D06-021",
+    "verdict": "CONFIRMED",
+    "old": "Use ICSI for surgically retrieved sperm, prior fertilization failure, PGT-M, vitrified oocytes, and IVM oocytes",
+    "new": "Use ICSI for surgically retrieved sperm, prior fertilization failure, PGT-M, and vitrified oocytes",
+    "why": "ASRM does not list IVM oocytes among the non-male-factor settings in which ICSI may be of benefit (PGT-M, prior poor or failed fertilization, cryopreserved oocytes): ICSI raises fertilization of IVM oocytes, but implantation and clinical pregnancy rates were higher after conventional insemination. The 2020 and 2026 editions agree, and the D02 cards already teach this. The key stays the only option made of accepted indications and stays within the length of the distractors.",
+    "source": {
+      "doc": "ASRM Practice Committee. Intracytoplasmic sperm injection for nonmale factor indications: a committee opinion (2026 edition, asrm.org)",
+      "file": "src/asrm_2026/intracytoplasmic-sperm-injection-for-nonmale-factor-indications-a-committee-opinion-2026.txt",
+      "quote": "ICSI appears to improve fertilization rates of IVM oocytes, although implantation and clinical pregnancy rates appear higher in IVM oocytes inseminated conventionally. [...] ICSI without male factor infertility may be of benefit for select patients undergoing IVF with PGT-M, prior poor/no fertilization with conventional insemination, or previously cryopreserved oocytes."
+    },
+    "n": 26,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F004",
+    "asset": "D06-021",
+    "verdict": "CONFIRMED",
+    "old": "(4) cryopreserved/vitrified oocytes (zona pellucida hardening), and (5) in vitro matured (IVM) oocytes.",
+    "new": "and (4) cryopreserved/vitrified oocytes (zona pellucida hardening).",
+    "why": "ASRM does not list IVM oocytes among the non-male-factor settings in which ICSI may be of benefit (PGT-M, prior poor or failed fertilization, cryopreserved oocytes): ICSI raises fertilization of IVM oocytes, but implantation and clinical pregnancy rates were higher after conventional insemination. The 2020 and 2026 editions agree, and the D02 cards already teach this.",
+    "source": {
+      "doc": "ASRM Practice Committee. Intracytoplasmic sperm injection for nonmale factor indications: a committee opinion (2026 edition, asrm.org)",
+      "file": "src/asrm_2026/intracytoplasmic-sperm-injection-for-nonmale-factor-indications-a-committee-opinion-2026.txt",
+      "quote": "ICSI appears to improve fertilization rates of IVM oocytes, although implantation and clinical pregnancy rates appear higher in IVM oocytes inseminated conventionally. [...] ICSI without male factor infertility may be of benefit for select patients undergoing IVF with PGT-M, prior poor/no fertilization with conventional insemination, or previously cryopreserved oocytes."
+    },
+    "n": 27,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F004",
+    "asset": "D06-021",
+    "verdict": "CONFIRMED",
+    "old": "IVM oocytes also have altered zona properties. Prior total fertilization failure (TFF) is an absolute indication because it demonstrates inability of conventional insemination to achieve fertilization in that specific couple -- ICSI bypasses whatever barrier exists.",
+    "new": "After prior total fertilization failure (TFF) with conventional IVF, ICSI can reduce the risk of recurrent fertilization failure.",
+    "why": "ASRM does not list IVM oocytes among the non-male-factor settings in which ICSI may be of benefit (PGT-M, prior poor or failed fertilization, cryopreserved oocytes): ICSI raises fertilization of IVM oocytes, but implantation and clinical pregnancy rates were higher after conventional insemination. The 2020 and 2026 editions agree, and the D02 cards already teach this.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/intracytoplasmic-sperm-injection-for-nonmale-factor-indications-a-committee-opinion-2026.txt",
+      "quote": "The use of ICSI in IVF after prior total failed fertilization with normal semen analysis in a prior IVF cycle is advocated to reduce the risk of subsequent failed fertilization. […] subsequent fertilization rates using IVF/conventional insemination again ranged from 30% to 97%"
+    },
+    "n": 28,
+    "authorNew": "IVM oocytes are not on this list: ICSI raises their fertilization rate, but implantation and clinical pregnancy rates appear higher with conventional insemination.",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. Records 26, 27 and 29 leave four indications. The adjoining claim that prior total failure proves permanent inability to fertilize is also false. Conventional insemination achieved fertilization in subsequent cycles."
+    }
+  },
+  {
+    "finding": "D06-F004",
+    "asset": "D06-021",
+    "verdict": "CONFIRMED",
+    "old": "These five indications represent cases",
+    "new": "These four indications represent cases",
+    "why": "Count follows the removal of IVM oocytes from the list.",
+    "source": {
+      "doc": "ASRM Practice Committee. Intracytoplasmic sperm injection for nonmale factor indications: a committee opinion (2026 edition, asrm.org)",
+      "file": "src/asrm_2026/intracytoplasmic-sperm-injection-for-nonmale-factor-indications-a-committee-opinion-2026.txt",
+      "quote": "ICSI appears to improve fertilization rates of IVM oocytes, although implantation and clinical pregnancy rates appear higher in IVM oocytes inseminated conventionally. [...] ICSI without male factor infertility may be of benefit for select patients undergoing IVF with PGT-M, prior poor/no fertilization with conventional insemination, or previously cryopreserved oocytes."
+    },
+    "n": 29,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F005",
+    "asset": "D06-016",
+    "verdict": "CONFIRMED",
+    "old": "which regulates IGF2 and H19 gene expression",
+    "new": "which regulates KCNQ1OT1 and CDKN1C expression",
+    "why": "KvDMR1 is the imprinting centre of 11p15.5 domain 2 (KCNQ1OT1/CDKN1C). IGF2 and H19 belong to domain 1, which has its own imprinting centre.",
+    "source": {
+      "doc": "Choufani S, Shuman C, Weksberg R. Beckwith-Wiedemann syndrome. Am J Med Genet C Semin Med Genet 2010;154C:343-54",
+      "file": "PubMed abstract, PMID 20803657",
+      "quote": "BWS is caused by epigenetic or genomic alterations which disrupt genes in one or both of the two imprinted domains on chromosome 11p15.5. [...] Normally in domain 1, insulin-like growth factor 2 (IGF2) and the untranslated mRNA H19 are monoallelically expressed. [...] In domain 2, CDKN1C, a growth repressor, and an untranslated RNA, KCNQ1OT1, are normally expressed monoallelically."
+    },
+    "n": 30,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F005",
+    "asset": "D06-027",
+    "verdict": "CONFIRMED",
+    "old": "BWS results from disrupted expression at the IGF2/H19 locus on 11p15, where",
+    "new": "BWS results from disrupted imprinting at 11p15.5, where",
+    "why": "The sentence placed KvDMR1 at the IGF2/H19 locus. The two are separate imprinted domains; the rest of the sentence (KvDMR1, KCNQ1OT1, CDKN1C) is correct and is kept.",
+    "source": {
+      "doc": "Choufani S, Shuman C, Weksberg R. Beckwith-Wiedemann syndrome. Am J Med Genet C Semin Med Genet 2010;154C:343-54",
+      "file": "PubMed abstract, PMID 20803657",
+      "quote": "BWS is caused by epigenetic or genomic alterations which disrupt genes in one or both of the two imprinted domains on chromosome 11p15.5. [...] Normally in domain 1, insulin-like growth factor 2 (IGF2) and the untranslated mRNA H19 are monoallelically expressed. [...] In domain 2, CDKN1C, a growth repressor, and an untranslated RNA, KCNQ1OT1, are normally expressed monoallelically."
+    },
+    "n": 31,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F005",
+    "asset": "D06-027",
+    "verdict": "CONFIRMED",
+    "old": "Russell-Silver syndrome (11p15 hypermethylation or chromosome 7 maternal UPD)",
+    "new": "Russell-Silver syndrome (11p15 ICR1 hypomethylation or chromosome 7 maternal UPD)",
+    "why": "The 11p15 defect in Silver-Russell syndrome is loss of methylation (demethylation of ICR1), not hypermethylation. TS-D08-07 already states hypomethylation.",
+    "source": {
+      "doc": "Gicquel C et al. Epimutation of the telomeric imprinting center region on chromosome 11p15 in Silver-Russell syndrome. Nat Genet 2005;37:1003-7",
+      "file": "PubMed abstract, PMID 16086014",
+      "quote": "We identified an epimutation (demethylation) in the telomeric imprinting center region ICR1 of the 11p15 region in several individuals with clinically typical SRS. This epigenetic defect is associated with, and probably responsible for, relaxation of imprinting and biallelic expression of H19 and downregulation of IGF2."
+    },
+    "n": 32,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F006",
+    "asset": "D06-019",
+    "verdict": "CONFIRMED",
+    "old": "SSRIs (dapoxetine is the only FDA-approved SSRI for PE; off-label use of paroxetine, sertraline, fluoxetine is common)",
+    "new": "SSRIs (none is FDA-approved for PE; off-label use of paroxetine, sertraline, fluoxetine is common)",
+    "why": "No drug is FDA-approved for premature ejaculation; the AUA/SMSNA guideline states that all pharmacotherapy for PE is off-label. The dapoxetine claim is removed.",
+    "source": {
+      "doc": "Shindel AW et al. Disorders of Ejaculation: An AUA/SMSNA Guideline. J Urol 2022;207:504-12",
+      "file": "PubMed abstract, PMID 34961344",
+      "quote": "Several psychological health, behavioral, and pharmacotherapy options exist for both PE and DE; however, none of these pharmacotherapy options have achieved approval from the United States Food and Drug Administration and their use in the treatment of PE and DE is considered off-label."
+    },
+    "n": 33,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F007",
+    "asset": "D06-022",
+    "verdict": "CONFIRMED",
+    "old": "(2) trisomy 14 uniparental disomy",
+    "new": "(2) uniparental disomy 14",
+    "why": "\"Trisomy 14 uniparental disomy\" joins two different states. The risk recognised for Robertsonian translocations involving chromosome 14 is uniparental disomy 14, as TS-D06-02 already words it.",
+    "source": {
+      "doc": "ESHRE PGT Consortium good practice recommendations for the detection of structural and numerical chromosomal aberrations. Hum Reprod Open 2020",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Structural_Numerical.txt",
+      "quote": "There is an increased risk of UPD in carriers of chromosomal rearrangements when clinically relevant chromosomes (i.e. 6,7,11,14,15,20) are involved in the imbalance or a Robertsonian translocation, which involves chromosomes 14 or 15 (Kotzot, 2008)."
+    },
+    "n": 34,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F007",
+    "asset": "TT-D06-02",
+    "verdict": "CONFIRMED",
+    "old": "Robertsonian translocation carriers face increased risk of trisomy 13 or trisomy 14 uniparental disomy in offspring",
+    "new": "Carriers of rob(13;14) face increased risk of trisomy 13 or uniparental disomy 14 in offspring",
+    "why": "\"Trisomy 14 uniparental disomy\" joins two different states. The risk recognised for Robertsonian translocations involving chromosome 14 is uniparental disomy 14, as TS-D06-02 already words it.",
+    "source": {
+      "doc": "ESHRE PGT Consortium good practice recommendations for the detection of structural and numerical chromosomal aberrations. Hum Reprod Open 2020",
+      "file": "src/eshre_flow/ESHRE-2020-PGT_Structural_Numerical.txt",
+      "quote": "There is an increased risk of UPD in carriers of chromosomal rearrangements when clinically relevant chromosomes (i.e. 6,7,11,14,15,20) are involved in the imbalance or a Robertsonian translocation, which involves chromosomes 14 or 15 (Kotzot, 2008)."
+    },
+    "n": 35,
+    "authorNew": "trisomy 13 or uniparental disomy 14 in offspring",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The previous sentence gives rob(13;14) as one example. The next sentence makes a claim about carriers generally. ESHRE conditions UPD risk on the chromosomes involved, so the repaired wording still wrongly includes carriers of, for example, rob(21;22)."
+    }
+  },
+  {
+    "finding": "D06-F008",
+    "asset": "D06-033",
+    "verdict": "PARTLY",
+    "old": "Only alternate segregation produces viable gametes.",
+    "new": "Only alternate segregation produces normal or balanced gametes.",
+    "why": "Sperm from adjacent segregation exist and fertilise (10-23% of carriers' sperm in FISH studies); they are unbalanced, not non-viable, which is what the next sentences of the card go on to say. The rest of the answer stands.",
+    "source": {
+      "doc": "Ogur G et al. Chromosomal segregation in spermatozoa of 14 Robertsonian translocation carriers. Mol Hum Reprod 2006;12:209-15",
+      "file": "PubMed abstract, PMID 16524928",
+      "quote": "Most of the spermatozoa results from alternate segregation (range: 76-89.47%). There is, however, still much unbalanced spermatozoa resulting from adjacent segregation mode (range: 10.24-23.41%)."
+    },
+    "n": 36,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F008",
+    "asset": "D06-022",
+    "verdict": "PARTLY",
+    "old": "The preferential loss of unbalanced gametes through meiotic arrest explains why",
+    "new": "The predominance of alternate segregation in carriers' sperm (76-89% in FISH studies) helps explain why",
+    "why": "Same misconception as in D06-033: unbalanced gametes are not eliminated by meiotic arrest. Sperm FISH shows non-random segregation with 76-89% alternate products and 10-23% unbalanced sperm. The theoretical 33% and the empiric risks in the sentence are left as they are.",
+    "source": {
+      "doc": "Ogur G et al. Chromosomal segregation in spermatozoa of 14 Robertsonian translocation carriers. Mol Hum Reprod 2006;12:209-15",
+      "file": "PubMed abstract, PMID 16524928",
+      "quote": "Most of the spermatozoa results from alternate segregation (range: 76-89.47%). There is, however, still much unbalanced spermatozoa resulting from adjacent segregation mode (range: 10.24-23.41%)."
+    },
+    "n": 37,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F009",
+    "asset": "D06-023",
+    "verdict": "CONFIRMED",
+    "old": "complete their final meiotic division only at ovulation",
+    "new": "complete their final meiotic division only at fertilization",
+    "why": "Meiosis II is completed, with extrusion of the second polar body, in response to fertilization; the ovulated oocyte is arrested at metaphase II.",
+    "source": {
+      "doc": "International Glossary on Infertility and Fertility Care, 2025 (asrm.org), entry \"Polar bodies\"",
+      "file": "src/asrm_2026/the-international-glossary-on-infertility-and-fertility-care-2025.txt",
+      "quote": "The first polar body is extruded at telophase I and normally contains only chromosomes with duplicated chromatids (2c); the second polar body is extruded in response to fertilization or in response to parthenogenetic activation and normally contains chromosomes comprised of single chromatids (1c)."
+    },
+    "n": 38,
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted",
+      "note": "Reviewers differed; vetting kept the author's text. The contrast with ongoing spermatogonial divisions concerns normal reproductive physiology. Fertilization corrects the timing of meiosis II, and laboratory parthenogenetic activation does not require a qualification here."
+    }
+  },
+  {
+    "finding": "D06-F010",
+    "asset": "D06-026",
+    "verdict": "CONFIRMED",
+    "old": "increased aromatase activity converting T to E2, increased SHBG, central suppression from hyperestrogenemia",
+    "new": "increased aromatase activity converting T to E2, insulin-mediated suppression of SHBG, central suppression from hyperestrogenemia",
+    "why": "SHBG is suppressed, not increased, in men with obesity (by insulin), which lowers total testosterone.",
+    "source": {
+      "doc": "ASRM Practice Committee. Obesity and reproduction: a committee opinion. Fertil Steril 2021;116:1266-85",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "Suppression of sex hormone-binding globulin by insulin in men with obesity increases androgen availability for estrogen aromatization, which may lead to reduced gonadotropin secretion (122, 137, 141, 156, 157). Simulta- neously, men with obesity have decreased total and bioavailable testosterone levels"
+    },
+    "n": 39,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F011",
+    "asset": "D06-028",
+    "verdict": "PARTLY",
+    "old": "Below what total motile count is IUI considered futile, and what should be recommended instead?",
+    "new": "Below what total motile count is IUI unlikely to succeed, and what should be recommended instead?",
+    "why": "The 5 million figure is kept, but it is not a futility threshold: pregnancy rates fall gradually and continuously with falling motile count and pregnancies occur well below it, and the card's own answer and explanation say \"unlikely to succeed\", \"should be considered\" and \"no universally agreed-upon cutoff\". The AUA/ASRM part II text is not among the sources, so its exact wording could not be quoted. The question now uses the wording of the card's answer; options and key are unchanged.",
+    "source": {
+      "doc": "Muthigi A et al. Clarifying the relationship between total motile sperm counts and intrauterine insemination pregnancy rates. Fertil Steril 2021;115:1454-60 (92,471 cycles); Ombelet W et al. Reprod Biomed Online 2014;28:300-9 (systematic review)",
+      "file": "PubMed abstracts, PMID 33610321 and 24456701",
+      "quote": "IUI pregnancy is optimized with TMSC of ≥9 × 10^6, below which the rates gradually decline. Although rare, pregnancies were achieved with TMSC of <0.25 × 10^6. Since the decline in pregnancy is gradual and continuous, there is no specific threshold above which IUI should be recommended. [...] total motile sperm count in the native sperm sample: cut-off value of 5-10 million"
+    },
+    "n": 40,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F011",
+    "asset": "D06-020",
+    "verdict": "PARTLY",
+    "old": "Low total motile count <5 million: consider IVF/ICSI (IUI futility threshold)",
+    "new": "Low total motile count <5 million: consider IVF/ICSI (IUI success reduced)",
+    "why": "The 5 million figure is kept, but it is not a futility threshold: pregnancy rates fall gradually and continuously with falling motile count and pregnancies occur well below it, and the card's own answer and explanation say \"unlikely to succeed\", \"should be considered\" and \"no universally agreed-upon cutoff\". The AUA/ASRM part II text is not among the sources, so its exact wording could not be quoted.",
+    "source": {
+      "doc": "Muthigi A et al. Clarifying the relationship between total motile sperm counts and intrauterine insemination pregnancy rates. Fertil Steril 2021;115:1454-60 (92,471 cycles); Ombelet W et al. Reprod Biomed Online 2014;28:300-9 (systematic review)",
+      "file": "PubMed abstracts, PMID 33610321 and 24456701",
+      "quote": "IUI pregnancy is optimized with TMSC of ≥9 × 10^6, below which the rates gradually decline. Although rare, pregnancies were achieved with TMSC of <0.25 × 10^6. Since the decline in pregnancy is gradual and continuous, there is no specific threshold above which IUI should be recommended. [...] total motile sperm count in the native sperm sample: cut-off value of 5-10 million"
+    },
+    "n": 41,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F011",
+    "asset": "KN-104",
+    "verdict": "PARTLY",
+    "old": "Low total motile count (IUI futility threshold)",
+    "new": "Low total motile count (reduced IUI success)",
+    "why": "The 5 million figure is kept, but it is not a futility threshold: pregnancy rates fall gradually and continuously with falling motile count and pregnancies occur well below it, and the card's own answer and explanation say \"unlikely to succeed\", \"should be considered\" and \"no universally agreed-upon cutoff\". The AUA/ASRM part II text is not among the sources, so its exact wording could not be quoted. The value (<5 million) and the context line (\"Consider IVF/ICSI...\") are unchanged.",
+    "source": {
+      "doc": "Muthigi A et al. Clarifying the relationship between total motile sperm counts and intrauterine insemination pregnancy rates. Fertil Steril 2021;115:1454-60 (92,471 cycles); Ombelet W et al. Reprod Biomed Online 2014;28:300-9 (systematic review)",
+      "file": "PubMed abstracts, PMID 33610321 and 24456701",
+      "quote": "IUI pregnancy is optimized with TMSC of ≥9 × 10^6, below which the rates gradually decline. Although rare, pregnancies were achieved with TMSC of <0.25 × 10^6. Since the decline in pregnancy is gradual and continuous, there is no specific threshold above which IUI should be recommended. [...] total motile sperm count in the native sperm sample: cut-off value of 5-10 million"
+    },
+    "n": 42,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F011",
+    "asset": "TT-D06-03",
+    "verdict": "PARTLY",
+    "old": "The total motile sperm count threshold for IUI futility is less than 5 million, below which IVF/ICSI should be recommended.",
+    "new": "IUI success is reduced when the total motile sperm count is below 5 million, and IVF/ICSI should then be considered.",
+    "why": "The 5 million figure is kept, but it is not a futility threshold: pregnancy rates fall gradually and continuously with falling motile count and pregnancies occur well below it, and the card's own answer and explanation say \"unlikely to succeed\", \"should be considered\" and \"no universally agreed-upon cutoff\". The AUA/ASRM part II text is not among the sources, so its exact wording could not be quoted. \"Should be recommended\" is brought back to \"considered\", as the cards and topics word it.",
+    "source": {
+      "doc": "Muthigi A et al. Clarifying the relationship between total motile sperm counts and intrauterine insemination pregnancy rates. Fertil Steril 2021;115:1454-60 (92,471 cycles); Ombelet W et al. Reprod Biomed Online 2014;28:300-9 (systematic review)",
+      "file": "PubMed abstracts, PMID 33610321 and 24456701",
+      "quote": "IUI pregnancy is optimized with TMSC of ≥9 × 10^6, below which the rates gradually decline. Although rare, pregnancies were achieved with TMSC of <0.25 × 10^6. Since the decline in pregnancy is gradual and continuous, there is no specific threshold above which IUI should be recommended. [...] total motile sperm count in the native sperm sample: cut-off value of 5-10 million"
+    },
+    "n": 43,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F011",
+    "asset": "TS-D06-14",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "TS-D06-01 (\"associated with reduced IUI success and should prompt consideration of IVF/ICSI\") and TS-D06-14 (post-wash >5-10 million \"adequate\" for IUI; <5 million \"consider IVF/ICSI\") already use the supported wording. On pre-wash versus post-wash: published cut-offs are 5-10 million for the native sample and 0.8-5 million for the inseminating motile count after washing, with no standardisation, so neither the raw-ejaculate count in D06-028 nor the post-wash count in TS-D06-14 is wrong.",
+    "source": {
+      "doc": "Ombelet W et al. Semen quality and prediction of IUI success in male subfertility: a systematic review. Reprod Biomed Online 2014;28:300-9",
+      "file": "PubMed abstract, PMID 24456701",
+      "quote": "Sperm parameters most frequently examined were: (i) inseminating motile count after washing: cut-off value between 0.8 and 5 million; (ii) sperm morphology using strict criteria: cut-off value ⩾5% normal morphology; (iii) total motile sperm count in the native sperm sample: cut-off value of 5-10 million"
+    },
+    "n": 44,
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting chose codex's text. Part II discusses low motile counts after processing and consideration of IVF/ICSI. Both reviewers correctly change only the reference, since Part I lacks that treatment advice."
+    }
+  },
+  {
+    "finding": "D06-F012",
+    "asset": "TS-D06-08",
+    "verdict": "PARTLY",
+    "all": true,
+    "old": "above T6",
+    "new": "at or above T6",
+    "why": "The level at risk is T6 or rostral, as D06-037 states; \"above T6\" (four places in this topic) would exclude the T6 patient of that card.",
+    "source": {
+      "doc": "Ibrahim E, Brackett NL, Lynne CM. Advances in the management of infertility in men with spinal cord injury. Asian J Androl 2016;18:382-90",
+      "file": "PubMed Central full text, PMC4854086 (PMID 27048781)",
+      "quote": "Spinal cord injuries at or rostral to T6 may disrupt the supra-spinal inhibition of the sympathetic outflow, and men with such injuries are susceptible to AD during any assisted ejaculation procedure. Pretreatment with 10–20 mg nifedipine sublingually or orally will mitigate the elevated blood pressure in most patients."
+    },
+    "n": 45,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F012",
+    "asset": "D06-037",
+    "verdict": "PARTLY",
+    "old": "Some SCI men can achieve ejaculation with at-home PVS after training, enabling IUI with partner without clinic visits.",
+    "new": "Some SCI men can achieve ejaculation with at-home PVS once the couple has demonstrated safe technique in the clinic, enabling intravaginal insemination at home.",
+    "why": "Home PVS is used for intravaginal (in-home) insemination, not IUI, and only after the couple has shown in the clinic that they can do it safely.",
+    "source": {
+      "doc": "Ibrahim E, Brackett NL, Lynne CM. Advances in the management of infertility in men with spinal cord injury. Asian J Androl 2016;18:382-90",
+      "file": "PubMed Central full text, PMC4854086 (PMID 27048781)",
+      "quote": "Intravaginal insemination is the least expensive and closest to normal conception of the currently available ART techniques. This method involves collecting semen and introducing it into the vagina. If semen collection involves PVS, the couple should be taught how to perform PVS, and should demonstrate their ability to safely perform PVS in the clinic before attempting PVS at home."
+    },
+    "n": 46,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F012",
+    "asset": "TS-D06-08",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "The drug sentence (\"if hypertension persists, sublingual nifedipine or intravenous nitroprusside\") and the nifedipine pearl in D06-037 are left as they are. The finding's objection to nifedipine was from memory; the spinal-cord-injury fertility literature pretreats men at risk with nifedipine 10-20 mg sublingually or orally, and the Consortium for Spinal Cord Medicine guideline, as quoted in a 2023 review, lists nifedipine among the rapid-onset, short-duration agents to consider when non-drug measures fail. Nitroprusside is named in a 2022 review, not in the guideline passage retrieved; the guideline full text itself could not be obtained.",
+    "source": {
+      "doc": "Solinsky R. PM R 2023;15:1519-23 (PMID 37545115), quoting the 2021 Consortium for Spinal Cord Medicine guideline; Ibrahim E et al. Fertil Steril 2021;115:1344-6 (PMID 33712290)",
+      "file": "PubMed Central full text PMC10841367 (retrieved by a delegated lookup); PubMed abstract PMID 33712290",
+      "quote": "consider the use of an antihypertensive agent (such as nitropaste, nifedipine, hydralazine, or sublingual clonidine) with rapid onset and short duration [...] Patients with history of autonomic dysreflexia or their level of injury is T6 or rostral are pretreated with 10-20 mg of nifedipine sublingually 10 minutes before stimulation."
+    },
+    "n": 47,
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting chose agy's text. Appendix 2, footnote 3 advises against sublingual nifedipine, and pretreatment studies cannot establish a rescue route. Recommendations 2.12–2.13 support considering rapid, short-acting treatment for persistent adult systolic pressure at this level."
+    }
+  },
+  {
+    "finding": "D06-F013",
+    "asset": "TS-D06-05",
+    "verdict": "CONFIRMED",
+    "old": "All of these medical therapies are off-label for male infertility -- clomiphene, letrozole, anastrozole, hCG, and FSH are not FDA-approved for this indication. This off-label status should be discussed with patients as part of informed consent.",
+    "new": "Clomiphene, letrozole, and anastrozole are off-label in men, as is empiric gonadotropin therapy for idiopathic infertility; hCG and FSH are FDA-approved only for infertility due to gonadotropin deficiency (hypogonadotropic hypogonadism). Off-label status should be discussed with patients as part of informed consent.",
+    "why": "hCG and FSH are FDA-approved for infertility due to gonadotropin deficiency (hypogonadotropic hypogonadism), the use this same topic calls the treatment of choice. Off-label status applies to clomiphene, letrozole and anastrozole in men and to empiric treatment of idiopathic infertility.",
+    "source": {
+      "doc": "Dabaja AA, Schlegel PN. Medical treatment of male infertility. Transl Androl Urol 2014;3:9-16",
+      "file": "PubMed abstract PMID 26816749; Table 1 from the PubMed Central full text PMC4708300 (retrieved by a delegated lookup)",
+      "quote": "in most instances medical therapy represents off-label use that is not specifically approved by the FDA [...] Table 1: Human chorionic-gonadotropin (hCG) … Available, FDA approved for treatment of infertility due to gonadotropin deficiency [...] recombinant human follicle-stimulating hormone (rhFSH) … Available, FDA approved for treatment of infertility due to gonadotropin deficiency"
+    },
+    "n": 48,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F013",
+    "asset": "TS-D06-05",
+    "verdict": "CONFIRMED",
+    "old": "All medical therapies for male infertility are off-label",
+    "new": "SERMs and aromatase inhibitors are off-label in men; hCG and FSH are FDA-approved only for gonadotropin deficiency (HH)",
+    "why": "hCG and FSH are FDA-approved for infertility due to gonadotropin deficiency (hypogonadotropic hypogonadism), the use this same topic calls the treatment of choice. Off-label status applies to clomiphene, letrozole and anastrozole in men and to empiric treatment of idiopathic infertility.",
+    "source": {
+      "doc": "Dabaja AA, Schlegel PN. Medical treatment of male infertility. Transl Androl Urol 2014;3:9-16",
+      "file": "PubMed abstract PMID 26816749; Table 1 from the PubMed Central full text PMC4708300 (retrieved by a delegated lookup)",
+      "quote": "in most instances medical therapy represents off-label use that is not specifically approved by the FDA [...] Table 1: Human chorionic-gonadotropin (hCG) … Available, FDA approved for treatment of infertility due to gonadotropin deficiency [...] recombinant human follicle-stimulating hormone (rhFSH) … Available, FDA approved for treatment of infertility due to gonadotropin deficiency"
+    },
+    "n": 49,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F013",
+    "asset": "TS-D06-05",
+    "verdict": "CONFIRMED",
+    "old": "Testosterone CONTRAINDICATED, Clomiphene/Letrozole/hCG/FSH Off-Label Use",
+    "new": "Testosterone CONTRAINDICATED, Clomiphene/Letrozole Off-Label Use, hCG/FSH for HH",
+    "why": "Subtitle listed hCG and FSH as off-label without qualification. hCG and FSH are FDA-approved for infertility due to gonadotropin deficiency (hypogonadotropic hypogonadism), the use this same topic calls the treatment of choice. Off-label status applies to clomiphene, letrozole and anastrozole in men and to empiric treatment of idiopathic infertility.",
+    "source": {
+      "doc": "Dabaja AA, Schlegel PN. Medical treatment of male infertility. Transl Androl Urol 2014;3:9-16",
+      "file": "PubMed abstract PMID 26816749; Table 1 from the PubMed Central full text PMC4708300 (retrieved by a delegated lookup)",
+      "quote": "in most instances medical therapy represents off-label use that is not specifically approved by the FDA [...] Table 1: Human chorionic-gonadotropin (hCG) … Available, FDA approved for treatment of infertility due to gonadotropin deficiency [...] recombinant human follicle-stimulating hormone (rhFSH) … Available, FDA approved for treatment of infertility due to gonadotropin deficiency"
+    },
+    "n": 50,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F013",
+    "asset": "TS-D06-05",
+    "verdict": "CONFIRMED",
+    "old": "one absolute prohibition and a set of off-label alternatives",
+    "new": "one absolute prohibition and a set of largely off-label alternatives",
+    "why": "Opening sentence brought into line with the corrected paragraph: most, not all, of the alternatives are off-label.",
+    "source": {
+      "doc": "Dabaja AA, Schlegel PN. Medical treatment of male infertility. Transl Androl Urol 2014;3:9-16",
+      "file": "PubMed abstract PMID 26816749; Table 1 from the PubMed Central full text PMC4708300 (retrieved by a delegated lookup)",
+      "quote": "in most instances medical therapy represents off-label use that is not specifically approved by the FDA [...] Table 1: Human chorionic-gonadotropin (hCG) … Available, FDA approved for treatment of infertility due to gonadotropin deficiency [...] recombinant human follicle-stimulating hormone (rhFSH) … Available, FDA approved for treatment of infertility due to gonadotropin deficiency"
+    },
+    "n": 51,
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F014",
+    "asset": "TS-D06-13",
+    "verdict": "CONFIRMED",
+    "old": "If LH/FSH are low or inappropriately normal with low testosterone, pituitary MRI is indicated to exclude a mass lesion.",
+    "new": "If LH/FSH are low or inappropriately normal with low testosterone, pituitary MRI is indicated to exclude a mass lesion when prolactin is persistently elevated, total testosterone is below 150 ng/dL, other pituitary deficiencies are present, or there are symptoms of mass effect.",
+    "why": "Guidelines do not call for pituitary MRI in every man with low testosterone and low or normal gonadotropins. The Endocrine Society and AUA criteria are persistent hyperprolactinemia, total testosterone below 150 ng/dL, panhypopituitarism, or symptoms of mass effect. D06-026 (MRI when prolactin is elevated) already agrees and is unchanged.",
+    "source": {
+      "doc": "Al-Sharefi A, Quinton R. Current national and international guidelines for the management of male hypogonadism. Endocrinol Metab (Seoul) 2020;35:526-40, quoting the Endocrine Society 2018 guideline and summarising the AUA guideline",
+      "file": "PubMed Central full text PMC7520594 (PMID 32981295; retrieved by a delegated lookup)",
+      "quote": "by performing this procedure in men with panhypopituitarism, persistent hyperprolactinemia, serum TT 150 ng/dL (5.2 nmol/L), or symptoms of tumor mass effect [...] the AUA and BSSM recommended pituitary imaging only if PL is persistently elevated and/or in the presence of severe biochemical T deficiency (<5.2 nmol/L, <150 ng/dL)."
+    },
+    "n": 52,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F014",
+    "asset": "TS-D06-13",
+    "verdict": "CONFIRMED",
+    "old": "If low T with low/normal LH/FSH: order pituitary MRI to exclude mass lesion",
+    "new": "If low T with low/normal LH/FSH: pituitary MRI for persistent hyperprolactinemia, total T <150 ng/dL, panhypopituitarism, or mass-effect symptoms",
+    "why": "Guidelines do not call for pituitary MRI in every man with low testosterone and low or normal gonadotropins. The Endocrine Society and AUA criteria are persistent hyperprolactinemia, total testosterone below 150 ng/dL, panhypopituitarism, or symptoms of mass effect. D06-026 (MRI when prolactin is elevated) already agrees and is unchanged.",
+    "source": {
+      "doc": "Al-Sharefi A, Quinton R. Current national and international guidelines for the management of male hypogonadism. Endocrinol Metab (Seoul) 2020;35:526-40, quoting the Endocrine Society 2018 guideline and summarising the AUA guideline",
+      "file": "PubMed Central full text PMC7520594 (PMID 32981295; retrieved by a delegated lookup)",
+      "quote": "by performing this procedure in men with panhypopituitarism, persistent hyperprolactinemia, serum TT 150 ng/dL (5.2 nmol/L), or symptoms of tumor mass effect [...] the AUA and BSSM recommended pituitary imaging only if PL is persistently elevated and/or in the presence of severe biochemical T deficiency (<5.2 nmol/L, <150 ng/dL)."
+    },
+    "n": 53,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F014",
+    "asset": "TS-D06-13",
+    "verdict": "CONFIRMED",
+    "old": "Prolactin measurement and pituitary MRI are mandatory in the HH workup.",
+    "new": "Prolactin measurement is mandatory in the HH workup, and persistent hyperprolactinemia is an indication for pituitary MRI.",
+    "why": "Guidelines do not call for pituitary MRI in every man with low testosterone and low or normal gonadotropins. The Endocrine Society and AUA criteria are persistent hyperprolactinemia, total testosterone below 150 ng/dL, panhypopituitarism, or symptoms of mass effect. D06-026 (MRI when prolactin is elevated) already agrees and is unchanged.",
+    "source": {
+      "doc": "Al-Sharefi A, Quinton R. Current national and international guidelines for the management of male hypogonadism. Endocrinol Metab (Seoul) 2020;35:526-40, quoting the Endocrine Society 2018 guideline and summarising the AUA guideline",
+      "file": "PubMed Central full text PMC7520594 (PMID 32981295; retrieved by a delegated lookup)",
+      "quote": "by performing this procedure in men with panhypopituitarism, persistent hyperprolactinemia, serum TT 150 ng/dL (5.2 nmol/L), or symptoms of tumor mass effect [...] the AUA and BSSM recommended pituitary imaging only if PL is persistently elevated and/or in the presence of severe biochemical T deficiency (<5.2 nmol/L, <150 ng/dL)."
+    },
+    "n": 54,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D06-F015",
+    "asset": "TT-D06-01",
+    "apply": false,
+    "verdict": "ALREADY-FIXED",
+    "why": "The finding concerns the display of scenario prompts, which was repaired in the application after the review. In the data all five scenario steps (TT-D06-01 steps[3] and steps[6], TT-D06-02 steps[3], TT-D06-03 steps[1] and steps[5]) carry their vignette in `prompt`, each with branches and one branch flagged optimal. No wrong text belongs to this finding; the CFTR content of TT-D06-02 steps[3] is corrected under D06-F002.",
+    "source": {
+      "doc": "App data as it stands",
+      "file": "data/_tut_D06-D09.json",
+      "quote": "A 38-year-old man has azoospermia with FSH of 22 mIU/mL (elevated), bilateral testicular atrophy (10 mL each), and testosterone of 240 ng/dL. His vas deferens is palpable bilaterally. Which genetic tests do you order?"
+    },
+    "n": 55,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 56,
+    "finding": "review:M2",
+    "asset": "D06-006",
+    "verdict": "ADDED",
+    "old": "The 5T allele reduces CFTR mRNA splicing efficiency, producing enough functional protein for lung/pancreas but insufficient for normal Wolffian duct development.",
+    "new": "The 5T allele reduces CFTR mRNA splicing efficiency. Clinical expression varies with the adjacent TG repeat length and the variant in trans.",
+    "why": "The sentence predicts duct failure and pulmonary sparing from 5T alone. Chillón documented fertile men as well as patients with CF, and the repeat tract modifies expression with a second variant.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_abstracts/batch_2.txt and https://pubmed.ncbi.nlm.nih.gov/34196078/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC8268680/",
+      "quote": "The 5T allele mutation has a wide range of clinical presentations, occurring in patients with CBAVD or moderate forms of cystic fibrosis and in fertile men. […] The 5T allele, causing alternative splicing and reduced protein activity, is modulated by the adjacent TG repeat element […] When paired with a known CF-causing variant, 5T and 11TG variants in cis rarely confer an increased risk for CAVD in males"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 57,
+    "finding": "review:M3",
+    "asset": "D06-006",
+    "verdict": "ADDED",
+    "old": "Even if the standard CFTR panel is negative, residual carrier risk is approximately 1-2% due to undetectable rare mutations.",
+    "new": "Residual carrier risk after a negative CFTR panel depends on pretest probability and panel sensitivity.",
+    "why": "ACOG 691 Table 2 gives a residual risk of 1/200 (0.5%) for a non-Hispanic white individual after a negative 23-variant panel. The fraction of mutations missed in men with CBAVD cannot establish a universal 1–2% carrier probability.",
+    "source": {
+      "doc": "",
+      "file": "https://genetyca-icm.com/wp-content/uploads/2018/11/ACOG-co691-Carrier-Screening-for-Genetic-Conditions.pdf#page=6 and src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Non-Hispanic white 88 1/25 1/200 […] carrier frequency, autosomal recessive inheritance, the detection rate of the screen, and the residual risk after a negative result."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 58,
+    "finding": "review:M4",
+    "asset": "D06-006",
+    "verdict": "ADDED",
+    "old": "Even if standard CFTR panel is negative, residual carrier risk is ~1-2% due to rare mutations",
+    "new": "Residual carrier risk after a negative CFTR panel depends on pretest probability and panel sensitivity.",
+    "why": "The pearl repeats the same error as M3. ACOG 691 Table 2 gives a post-test risk of 1/380 in the Ashkenazi Jewish population.",
+    "source": {
+      "doc": "",
+      "file": "https://genetyca-icm.com/wp-content/uploads/2018/11/ACOG-co691-Carrier-Screening-for-Genetic-Conditions.pdf#page=6 and src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Ashkenazi Jewish 94 1/24 1/380 […] carrier frequency, autosomal recessive inheritance, the detection rate of the screen, and the residual risk after a negative result."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 59,
+    "finding": "review:M6",
+    "asset": "TS-D06-02",
+    "verdict": "ADDED",
+    "old": "Even when the standard CFTR panel is negative, there remains a residual carrier risk of 1-2% due to rare undetectable mutations.",
+    "new": "Residual carrier risk after a negative CFTR panel depends on pretest probability and panel sensitivity.",
+    "why": "Even the highest post-test estimate in ACOG 691 Table 2 is 1/170, below 1%. The topic gives no prior probability or test performance that would establish its fixed range.",
+    "source": {
+      "doc": "",
+      "file": "https://genetyca-icm.com/wp-content/uploads/2018/11/ACOG-co691-Carrier-Screening-for-Genetic-Conditions.pdf#page=6 and src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "African American 64 1/61 1/170 […] carrier frequency, autosomal recessive inheritance, the detection rate of the screen, and the residual risk after a negative result."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 60,
+    "finding": "review:M8",
+    "asset": "TT-D06-02",
+    "verdict": "ADDED",
+    "old": "Even when the standard CFTR panel is negative, residual carrier risk is approximately 1-2% due to rare undetectable mutations.",
+    "new": "Residual carrier risk after a negative CFTR panel depends on pretest probability and panel sensitivity.",
+    "why": "At 49% detection and a pretest risk of 1/94, ACOG 691 Table 2 gives a residual risk of 1/180. The tutorial’s 1–2% range is too high for every group in that table.",
+    "source": {
+      "doc": "",
+      "file": "https://genetyca-icm.com/wp-content/uploads/2018/11/ACOG-co691-Carrier-Screening-for-Genetic-Conditions.pdf#page=6 and src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Asian American 49 1/94 1/180 […] carrier frequency, autosomal recessive inheritance, the detection rate of the screen, and the residual risk after a negative result."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 61,
+    "finding": "review:M15",
+    "asset": "SEM-079",
+    "verdict": "ADDED",
+    "old": "uniquely associated with CBAVD",
+    "new": "associated with CBAVD",
+    "why": "Chillón described other phenotypes, so exclusivity is false. Retain the mild-variant classification from ASRM Table 1 and delete only the claim of uniqueness.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_abstracts/batch_2.txt and src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "The 5T allele mutation has a wide range of clinical presentations, occurring in patients with CBAVD or moderate forms of cystic fibrosis and in fertile men. […] 5T allele or other modifying variants associated with cystic ﬁbrosis related conditions (CFTR)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 62,
+    "finding": "review:M16",
+    "asset": "D06-008",
+    "verdict": "ADDED",
+    "old": "Offspring typically have normal karyotypes because the extra X is lost during meiosis.",
+    "new": "Focal spermatogenesis can arise from 46,XY germ cells.",
+    "why": "The trap places X loss during meiosis, contradicting the mechanism on this card. A single X was already detectable in spermatogonia in foci of spermatogenesis.",
+    "source": {
+      "doc": "",
+      "file": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11153587/ and https://pubmed.ncbi.nlm.nih.gov/11925377/",
+      "quote": "the spermatogonia expressed XIST despite having only one X-chromosome. […] positive for both 46,XY and 47,XXY spermatogonia in their seminiferous tubules."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 63,
+    "finding": "review:M19",
+    "asset": "TS-D06-12",
+    "verdict": "ADDED",
+    "old": "ICSI sex chromosome aneuploidy in offspring: 0.8-1.0% vs 0.2% general population (ASRM-PC-082)",
+    "new": "Sex chromosome abnormalities after ICSI: 0.8-1.0% vs 0.2% in the general IVF population (ASRM-PC-082)",
+    "why": "ASRM-PC-082, p. S182, identifies the comparator specifically. Leaving the general population in the recall item would contradict the settled counseling text in record 21.",
+    "source": {
+      "doc": "",
+      "file": "https://arizonafertility.com/wp-content/uploads/Arizona_Fertility_Genetic_considerations_of_ICSI.pdf#page=1",
+      "quote": "0.2% in the general IVF population"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 64,
+    "finding": "review:M20",
+    "asset": "D06-016",
+    "verdict": "ADDED",
+    "old": "ICSI offspring sex chromosome aneuploidy: 0.8-1.0% vs. 0.2% general population (3-4x).",
+    "new": "Sex chromosome abnormalities occurred in 0.8-1.0% of ICSI offspring vs. 0.2% in the general IVF population (4-5x).",
+    "why": "Record 21 and the 2008 committee opinion identify the general IVF comparison group. Dividing the endpoints by 0.2% gives 4 and 5, so both the comparator and the reported multiple are wrong.",
+    "source": {
+      "doc": "",
+      "file": "https://arizonafertility.com/wp-content/uploads/Arizona_Fertility_Genetic_considerations_of_ICSI.pdf#page=1",
+      "quote": "0.8% to 1.0% in ICSI offspring vs. 0.2% in the general IVF population"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 65,
+    "finding": "review:M21",
+    "asset": "D06-016",
+    "verdict": "ADDED",
+    "old": "Sex chromosome aneuploidy: 0.8-1.0% vs. 0.2% (3-4x)",
+    "new": "Sex chromosome abnormalities after ICSI vs. general IVF: 0.8-1.0% vs. 0.2% (4-5x)",
+    "why": "The key repeats the arithmetic error in the answer. The displayed rates yield ratios of 0.8/0.2 = 4 and 1.0/0.2 = 5 for the comparison verified in M20.",
+    "source": {
+      "doc": "",
+      "file": "https://arizonafertility.com/wp-content/uploads/Arizona_Fertility_Genetic_considerations_of_ICSI.pdf#page=1 and review/D06.decisions.auto.json",
+      "quote": "0.8% to 1.0% […] the reported prevalence of sex chromosome abnormalities after ICSI (0.8-1.0% vs 0.2% in the general IVF population)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 66,
+    "finding": "review:M22",
+    "asset": "D06-016",
+    "verdict": "ADDED",
+    "old": "What are the risks of chromosomal abnormalities and birth defects in ICSI offspring compared to the general population?",
+    "new": "How do reported sex chromosome abnormality rates after ICSI compare with general IVF rates, and how do birth-defect odds compare with unassisted conception?",
+    "why": "The question assigns one comparator to two estimates with different reference groups. Only the existing key gives both the reported chromosome rates and the adjusted birth-defect OR of 1.57, and the three distractors remain parallel and incorrect.",
+    "source": {
+      "doc": "",
+      "file": "https://arizonafertility.com/wp-content/uploads/Arizona_Fertility_Genetic_considerations_of_ICSI.pdf#page=1 and https://pubmed.ncbi.nlm.nih.gov/22559061/",
+      "quote": "general IVF population […] pregnancies not involving assisted conception […] 1.57 (95% CI, 1.30 to 1.90)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 67,
+    "finding": "review:M27",
+    "asset": "D06-021",
+    "verdict": "ADDED",
+    "old": "in vitrified oocytes, it occurs artificially during the freezing/warming process, making the zona impenetrable to conventional insemination.",
+    "new": "in vitrified oocytes, premature hardening may impair sperm penetration.",
+    "why": "The assertion that vitrification makes the zona impenetrable rules out the conventional fertilization observed in the cited study. ASRM describes impaired fertilization as a possibility.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/intracytoplasmic-sperm-injection-for-nonmale-factor-indications-a-committee-opinion-2026.txt",
+      "quote": "it is thought that cryopreservation may alter the oolemma and/ or zona pellucida, potentially reducing fertilization rates or increasing polyspermy rates with conventional insemination. […] retaining the cumulus for vitrification of oocytes may improve fertilization rates after conventional insemination compared with ICSI"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 68,
+    "finding": "review:M28",
+    "asset": "D06-021",
+    "verdict": "ADDED",
+    "old": "ICSI for cryopreserved oocytes is standard, not optional -- zona hardening prevents conventional fertilization",
+    "new": "ICSI is preferred for cryopreserved oocytes.",
+    "why": "The pearl makes ICSI compulsory and conventional fertilization impossible. The committee documents a preference and reports successful conventional insemination, consistent with M27.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/intracytoplasmic-sperm-injection-for-nonmale-factor-indications-a-committee-opinion-2026.txt",
+      "quote": "ICSI has been the preferred method of fertilizing cryopreserved oocytes. […] retaining the cumulus for vitrification of oocytes may improve fertilization rates after conventional insemination compared with ICSI"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 69,
+    "finding": "review:M35",
+    "asset": "D06-033",
+    "verdict": "ADDED",
+    "old": "six possible segregation patterns",
+    "new": "four possible segregation patterns",
+    "why": "The answer enumerates four modes of segregation in this rob(13;14) case. Six counts the gamete types from 2:1 segregation alone, so the list can stand with a one-word correction.",
+    "source": {
+      "doc": "",
+      "file": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9551382/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC4729106/",
+      "quote": "modes of alternate, adjacent I, adjacent II, and 3:0 […] 2:1 segregation of a trivalent produces six types of gametes"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 70,
+    "finding": "review:M36",
+    "asset": "D06-033",
+    "verdict": "ADDED",
+    "old": "with trisomy or monosomy for chromosomes 13 or 14",
+    "new": "with disomy or nullisomy for chromosome 13 or 14",
+    "why": "The gametes carry two or zero copies of the relevant chromosome material, with trisomy or monosomy arising after normal fertilization. The sperm study supports retaining the two adjacent modes.",
+    "source": {
+      "doc": "",
+      "file": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9551382/",
+      "quote": "Adjacent segregation produces four aneuploid gametes (nullisomy 13, disomy 13, nullisomy 14, and disomy 14)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 71,
+    "finding": "review:M38",
+    "asset": "TS-D08-10",
+    "verdict": "ADDED",
+    "old": "During meiosis, a Robertsonian translocation carrier can produce six possible gamete types: normal, balanced carrier, monosomy 13, monosomy 14, trisomy 13, and trisomy 14.",
+    "new": "For rob(13;14), 2:1 segregation can yield normal or balanced gametes, or gametes disomic or nullisomic for chromosome 13 or 14.",
+    "why": "This repeats the gamete versus zygote error from M36 and assigns chromosome 13/14 products to Robertsonian carriers generally. D08 records 115–117 concern pregnancy outcomes and leave this segregation passage untouched.",
+    "source": {
+      "doc": "",
+      "file": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4729106/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC12185763/ and https://pubmed.ncbi.nlm.nih.gov/16524928/",
+      "quote": "Adjacent segregation however leads to two types of disomic and two types of nullisomic gametes. […] an alternate pattern (resulting in normal or balanced gametes) […] 14 Rob translocation carriers, seven der(13;14), two der(13;15), two der(14;15), two der(14;21) and one der(21;22)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 72,
+    "finding": "review:M43",
+    "asset": "D06-028",
+    "verdict": "ADDED",
+    "old": "With fewer than 5 million motile sperm, the probability of sufficient numbers reaching the ampulla of the fallopian tube falls below the threshold for practical success, making ICSI (which requires only a single motile sperm per oocyte) the more efficient approach.",
+    "new": "At low post-wash motile sperm counts, IUI pregnancy rates decline gradually as the count falls.",
+    "why": "The mechanism reinstates the hard cutoff removed by record 40. Muthigi observed a gradual decline at low post-wash counts and no association at 9 million or higher, so the replacement specifies the low range.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/33610321/",
+      "quote": "the relationship between postwash TMSC and clinical pregnancy […] declined gradually as TMSC decreased. […] there is no specific threshold above which IUI should be recommended."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 73,
+    "finding": "review:M48",
+    "asset": "KN-104",
+    "verdict": "ADDED",
+    "old": "ASRM-PCD-045",
+    "new": "ASRM-PCD-044",
+    "why": "Both IDs exist. ASRM-PCD-044 covers the treatment decision and post-processing count in Part II, while ASRM-PCD-045 identifies the diagnostic Part I.",
+    "source": {
+      "doc": "",
+      "file": "https://www.asrm.org/practice-guidance/practice-committee-documents/diagnosis-and-treatment-of-infertility-in-men-aua-asrm-guideline-part2/ and data/_citations.json",
+      "quote": "<5 million motile sperm after processing […] Evaluation and Treatment of Male Infertility (AUA/ASRM Part 2) […] Diagnostic Evaluation of the Infertile Male (AUA/ASRM Part 1)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 74,
+    "finding": "review:M53",
+    "asset": "D06-026",
+    "verdict": "ADDED",
+    "old": "Elevated prolactin in the setting of secondary hypogonadism warrants pituitary MRI to rule out prolactinoma.",
+    "new": "Persistent unexplained hyperprolactinemia in secondary hypogonadism warrants pituitary MRI.",
+    "why": "The sentence would trigger MRI even for a transient or drug-related elevation. The amendment requires persistent elevation without an exogenous explanation for this indication, consistent with records 52–54.",
+    "source": {
+      "doc": "",
+      "file": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf#page=36",
+      "quote": "For persistently elevated prolactin levels above the normal value without an exogenous etiology, pituitary MRI is indicated."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 75,
+    "finding": "review:M54",
+    "asset": "D06-026",
+    "verdict": "ADDED",
+    "old": "Check prolactin if hypogonadotropic hypogonadism + decreased libido",
+    "new": "Check prolactin for hypogonadotropic hypogonadism or decreased libido",
+    "why": "The plus sign joins two independent indications into one combined criterion. Part I allows either indication, and record 54 calls for prolactin testing in hypogonadotropic hypogonadism even without a libido complaint.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "PRL evaluation for men with hypogonadotropic hypogonadism or decreased libido."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  }
+]

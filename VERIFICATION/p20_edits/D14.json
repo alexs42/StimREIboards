@@ -1,0 +1,845 @@
+[
+  {
+    "n": 1,
+    "finding": "D14-F001",
+    "asset": "D14-008",
+    "verdict": "CONFIRMED",
+    "old": "ovarian tissue cryopreservation is the only experimental option.",
+    "new": "ovarian tissue cryopreservation is the only nonexperimental option for those assigned female at birth, and testicular tissue cryopreservation remains experimental for those assigned male at birth.",
+    "why": "Ovarian tissue cryopreservation is no longer experimental and is the only nonexperimental option before puberty for those assigned female at birth. The sentence also left out prepubertal testicular tissue cryopreservation, which ASRM's 2026 documents still class as experimental (source2).",
+    "source": {
+      "doc": "ASRM Practice Committee, Fertility care and family building for LGBTQ+ individuals: a committee opinion (2026)",
+      "file": "src/asrm_2026/fertility-care-and-family-building-for-lgbtq-individuals-a-committee-opinion-2026.txt",
+      "quote": "OTC is an accepted option for fertility preservation and is no longer considered experimental (91). OTC is the only nonexperimental option for fertility preservation in prepubertal people AFAB and is now routinely utilized in adults prior to gonadotoxic therapy, with more than 180 live births reported in the literature (91, 92)."
+    },
+    "source2": {
+      "doc": "ASRM Ethics Committee, Fertility preservation and reproduction in patients facing gonadotoxic therapies or gonadectomy (2026)",
+      "file": "src/asrm_flow/EthicsOp-2026-Fertility_preservation_and_reproduction_in_patients_facing.txt",
+      "quote": "Assisted reproductive options include gamete, embryo, and ovarian and testicular tissue cryopreservation. For prepubertal boys, testicular tissue cryopreservation is currently considered experimental."
+    },
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted",
+      "note": "Reviewers differed; vetting kept the author's text. The author corrects both tissue classifications and preserves the usual clinical distinction between gamete banking and tissue banking before puberty. ASRM’s isolated report of stimulation in a child with mosaic Turner syndrome does not change that rule."
+    }
+  },
+  {
+    "n": 2,
+    "finding": "D14-F001",
+    "asset": "TS-D11-11",
+    "verdict": "CONFIRMED",
+    "old": "as only experimental gamete preservation options are available prior to puberty.",
+    "new": "as ovarian tissue cryopreservation is the only nonexperimental option available prior to puberty and testicular tissue cryopreservation remains investigational.",
+    "why": "The same outdated fact in another asset (not named by the finding): before puberty ovarian tissue cryopreservation is nonexperimental and only testicular tissue cryopreservation is still investigational, as this topic's own knowCold[4] says.",
+    "source": {
+      "doc": "ASRM Practice Committee, Fertility preservation in patients with medical indications: a committee opinion (2026), Summary",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Ovarian tissue cryopreservation is currently the principal method to cryopreserve gametes in prepubertal girls. Testicular tissue cryopreservation is currently considered investigational in prepubertal boys."
+    },
+    "source2": {
+      "doc": "ASRM Practice Committee, Fertility care and family building for LGBTQ+ individuals: a committee opinion (2026)",
+      "file": "src/asrm_2026/fertility-care-and-family-building-for-lgbtq-individuals-a-committee-opinion-2026.txt",
+      "quote": "OTC is an accepted option for fertility preservation and is no longer considered experimental (91). OTC is the only nonexperimental option for fertility preservation in prepubertal people AFAB"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 3,
+    "finding": "D14-F002",
+    "asset": "D14-010",
+    "verdict": "PARTLY",
+    "old": "Retrieval should proceed urgently (within 24-36 hours) if requested, because the biological window is narrow. Use should be delayed by a mandatory waiting period to ensure thoughtful decision-making.",
+    "new": "Without documented authorization, consider only a surviving reproductive partner's request. Programs may decline and should not proceed over a known objection. If approved, retrieve sperm promptly. Allow individualized time for grieving and counseling before deciding on use.",
+    "why": "A request alone does not authorise retrieval: the 2026 opinion, which replaces the 2018 one the card cites, confines it to a surviving partner's request with no known objection by the deceased, says such a request need not be honored, and lets clinics decline. The trap's retrieval-versus-use point is unchanged.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/posthumous-reproduction-an-ethics-committee-opinion-2026.txt",
+      "quote": "In the absence of written or documented authorization from the decedent, fertility clinics open to considering requests for PAR should only collect or agree to use reproductive tissue when initiated by the surviving partner."
+    },
+    "source2": {
+      "doc": "same document, Key Points",
+      "file": "src/asrm_2026/posthumous-reproduction-an-ethics-committee-opinion-2026.txt",
+      "quote": "Posthumous use of reproductive tissue is ethically justifiable in the absence of prior written authorization only if requested by the surviving reproductive partner, provided there is no known evidence that the deceased objected to such use."
+    },
+    "source3": {
+      "doc": "same document, last section",
+      "file": "src/asrm_2026/posthumous-reproduction-an-ethics-committee-opinion-2026.txt",
+      "quote": "It would be ethically reasonable to decline a request for posthumous gamete retrieval."
+    },
+    "authorNew": "Retrieval, once a program has agreed to a surviving partner's request and there is no known objection by the deceased, should proceed urgently (within 24-36 hours), because the biological window is narrow.",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. ASRM limits undocumented requests to the surviving reproductive partner and allows a program to decline. The adjacent sentence also needs correction because ASRM calls for prompt retrieval decisions and individualized time for grieving and counseling before use (lines 49 and 57)."
+    }
+  },
+  {
+    "n": 4,
+    "finding": "D14-F003",
+    "asset": "D14-011",
+    "apply": false,
+    "verdict": "ALREADY-FIXED",
+    "why": "The three-part ABA standard (5 years since creation, diligent contact efforts, participants' prior written acknowledgment) now stands in D14-011 back.answer and back.explanation, KN-272 context, TS-D14-10 sections[0] and knowCold[2], and TT-D14-02 steps[4]. Two shortened forms remain and do not contradict it: D14-011 back.mechanism (5 years plus contact efforts) and the TT-D14-02 steps[6] summary (\"5 years (ABA)\"). No edit is proposed for them because neither the 2021 ASRM opinion on unclaimed embryos nor the ABA Model Act is in src/, so the third condition cannot be quoted from a primary source. See notes, Open questions.",
+    "source": {
+      "doc": "SECONDARY ONLY (AI-written extract; the primary text is not in src/): ASRM Ethics Committee, Disposition of unclaimed embryos (2021)",
+      "file": "knowledgebase/ASRM-EC-027_disposition_unclaimed_embryos.md",
+      "quote": "American Bar Association Model Act on ART (Section 504) states facilities may deem embryos unclaimed if at least 5 years have passed since creation, diligent contact efforts have been made, and participants acknowledged in writing the possibility of unclaimed status."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "no-change",
+      "note": "Reviewers differed; vetting kept the author's text. The answer and explanation already give all three ABA conditions. The mechanism discusses disposition of embryos already described as unclaimed and never says that time and contact attempts alone establish that status."
+    }
+  },
+  {
+    "n": 5,
+    "finding": "D14-F004",
+    "asset": "D14-019",
+    "verdict": "CONFIRMED",
+    "old": "Unlike oogenesis (where all divisions are completed before birth)",
+    "new": "Unlike oogenesis (where all mitotic divisions are completed before birth)",
+    "why": "Only the mitotic divisions are complete before birth: meiosis resumes at nuclear maturation and the second polar body is extruded at fertilization. Oocyte number peaks in fetal life and does not regenerate (source2), which is the contrast with spermatogonial mitosis that the sentence draws.",
+    "source": {
+      "doc": "The International Glossary on Infertility and Fertility Care, 2025 (entry: Polar bodies)",
+      "file": "src/asrm_2026/the-international-glossary-on-infertility-and-fertility-care-2025.txt",
+      "quote": "The first polar body is extruded at telophase I and normally contains only chromosomes with duplicated chromatids (2c); the second polar body is extruded in response to fertilization or in response to parthenogenetic activation and normally contains chromosomes comprised of single chromatids (1c)."
+    },
+    "source2": {
+      "doc": "ASRM Practice Committee, Testing and interpreting measures of ovarian reserve: a committee opinion (2020)",
+      "file": "src/asrm_flow/CommOp-2020-Testing_and_interpreting_measures_of_ovarian_reserve.txt",
+      "quote": "human oocytes peak in number during fetal life, undergo ovulation or atresia thereafter, and do not regenerate."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 6,
+    "finding": "D14-F004",
+    "asset": "D14-027",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "D14-027 does not make the error. back.answer says oocytes \"complete their mitotic divisions before birth and arrest in meiosis I until ovulation\" and back.mechanism says \"mitotic divisions complete in fetal life\" followed by meiotic arrest until ovulation; both agree with the glossary. The compressed account of meiotic resumption is defensible in a card about paternal age.",
+    "source": {
+      "doc": "The International Glossary on Infertility and Fertility Care, 2025 (entry: Nuclear maturation)",
+      "file": "src/asrm_2026/the-international-glossary-on-infertility-and-fertility-care-2025.txt",
+      "quote": "The process during which the oocyte resumes meiosis and progresses from prophase I to metaphase II."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 7,
+    "finding": "D14-F005",
+    "asset": "D14-021",
+    "verdict": "PARTLY",
+    "old": "is recommended after ALL PGT results",
+    "new": "should be offered after ALL PGT results",
+    "why": "back.explanation, back.mechanism and back.pearls were already repaired; this top-level pearl still turned the offer into a recommendation. ASRM says prenatal diagnosis is offered, that whether it is recommended after mosaic embryo transfer is debated, and that after PGT-M it \"should be offered\" (source2).",
+    "source": {
+      "doc": "ASRM Practice Committee and Genetic Counseling Professional Group, Clinical management of mosaic results from preimplantation genetic testing for aneuploidy of blastocysts: a committee opinion (2023)",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "The American College of Obstetricians and Gynecologists recommends that prenatal diagnosis be offered to all pregnant people (51), including pregnancies conceived from IVF with PGT-A, regardless of the statistical risk for fetal aneuploidy. Whether prenatal diagnosis is speciﬁcally recommended after MET and which tests are indicated is a matter of debate."
+    },
+    "source2": {
+      "doc": "ASRM Practice Committee, Indications and management of preimplantation genetic testing for monogenic conditions: a committee opinion (2023)",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Given technical limitations that may result in embryo misdiagnosis, prenatal testing should be offered for pregnancies conceived using PGT-M to conﬁrm the embryo testing results and screen for other fetal anomalies unrelated to the indication for PGT-M."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 8,
+    "finding": "D14-F006",
+    "asset": "D14-025",
+    "verdict": "PARTLY",
+    "old": "If the husband were HIV-positive (even with an undetectable viral load), the calculus shifts dramatically toward Tier 3 because the harm risk is material and the wife's consent is clearly compromised.",
+    "new": "If the husband withholds his positive HIV status, even with an undetectable viral load, that information is material to his wife's decision about using his sperm. If nondisclosure prevents informed consent, the clinician should decline treatment (Tier 3).",
+    "why": "The conclusion stands: ASRM treats an undisclosed HIV-positive sperm source as a case in which informed consent cannot be obtained (source3). The reason given was wrong: with an undetectable viral load there is \"effectively no risk of transmitting HIV through sex\" (source2) and strategies \"perhaps almost eliminate\" transmission, so what is material is the information, not the size of the risk.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/EthicsOp-2023-Informed_consent_in_assisted_reproduction.txt",
+      "quote": "An example would be a male partner's request not to provide\ninformation about his HIV status to a partner or gestational\ncarrier when his sperm are to be used in fertility treatment,\nor a female not sharing the fact that she carries an X-linked\ndisorder. In such cases, when informed consent cannot be obtained, providers should ethically decline to provide care (24)."
+    },
+    "source2": {
+      "doc": "ASRM Practice Committee, Recommendations for reducing the risk of viral transmission during fertility treatment with the use of autologous gametes: a committee opinion (2023), Conclusions",
+      "file": "src/asrm_flow/CommOp-2023-Recommendations_for_reducing_the_risk_of_viral.txt",
+      "quote": "People with HIV who take antiretroviral therapy as prescribed and achieve and maintain an undetectable viral load have effectively no risk of transmitting HIV through sex."
+    },
+    "source3": {
+      "doc": "ASRM Ethics Committee, Informed consent in assisted reproduction (2023), the card's citation ASRM-EC-016",
+      "file": "src/asrm_flow/EthicsOp-2023-Informed_consent_in_assisted_reproduction.txt",
+      "quote": "An example would be a male partner's request not to provide information about his HIV status to a partner or gestational carrier when his sperm are to be used in fertility treatment, or a female not sharing the fact that she carries an X-linked disorder. In such cases, when informed consent cannot be obtained, providers should ethically decline to provide care (24)."
+    },
+    "authorNew": "because his HIV status is material to the wife's decision to undergo treatment with his sperm and her consent is clearly compromised",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. The stem establishes concealment of the affair only. ASRM’s HIV example turns on withholding material information about the sperm source, and the 2024 opinion calls for refusal if that prevents informed consent (src/asrm_flow/EthicsOp-2024-Ethical_obligations_in_fertility_treatment_when_intimate.txt, lines 147–152 and 368–372)."
+    }
+  },
+  {
+    "n": 9,
+    "finding": "D14-F007",
+    "asset": "D14-028",
+    "verdict": "PARTLY",
+    "old": "with a focused in-person visit for physical examination and ultrasound.",
+    "new": "with a focused in-person visit for physical examination.",
+    "why": "With oligozoospermia and no examination finding, scrotal ultrasound is not part of the initial male evaluation, so it should not be named as a component of the optimal visit. The rest of the answer agrees with the telemedicine opinion (source2).",
+    "source": {
+      "doc": "AUA/ASRM, Diagnosis and treatment of infertility in men: guideline (2021), statement 21",
+      "file": "src/asrm_flow/PractG-2021-Diagnosis_and_Treatment_of_Infertility_in_Men.txt",
+      "quote": "21. Scrotal ultrasound should not be routinely performed in the initial evaluation of the infertile male. (Expert Opinion)"
+    },
+    "source2": {
+      "doc": "ASRM Ethics Committee, Ethical considerations for telemedical delivery of fertility care (2024)",
+      "file": "src/asrm_flow/EthicsOp-2024-Ethical_considerations_for_telemedical_delivery_of_fertility.txt",
+      "quote": "Likewise, the physical examination is important in cases of male infertility to evaluate for testicular size, masses, vas presence, and the presence of varicoceles. The role of ultrasound as a substitute for in-person physical male examinations is under evaluation."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 10,
+    "finding": "D14-F008",
+    "asset": "D14-030",
+    "apply": false,
+    "verdict": "UNVERIFIED",
+    "why": "Neither the ASRM embryo-research position statement (ASRM-EC-030, 2020) nor the text of the Dickey-Wicker rider is in src/ (all src/ folders searched for \"Dickey\", \"14-day\", \"primitive streak\", \"federal fund\"), so the 14-day limit, the scope of the rider and whether ASRM has changed its position cannot be checked against a primary source. The finding is mainly about item construction (\"a university with NIH funding\" does not say that this protocol is NIH-funded); the keyed answer states the legal ground as a funding bar, and the board trap already separates a funding bar from a ban on research. See notes, Open questions.",
+    "source": {
+      "doc": "SECONDARY ONLY (AI-written extract; the primary text is not in src/): ASRM Ethics in Embryo Research Task Force and Ethics Committee, Ethics in embryo research (2020)",
+      "file": "knowledgebase/ASRM-EC-030_ethics_embryo_research.md",
+      "quote": "Research on intact human embryos has traditionally been limited to the first 14 days of development (prior to formation of the primitive streak), a standard adopted internationally. The document discusses whether this limit should be reconsidered given scientific advances."
+    },
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting chose codex's text. University funding alone does not establish that NIH funds support this protocol. The agreed stem specifies both use of NIH funds and planned discard, which independently triggers § 508(a)(2) regardless of culture duration."
+    }
+  },
+  {
+    "n": 11,
+    "finding": "D14-F009",
+    "asset": "D14-034",
+    "verdict": "PARTLY",
+    "old": "Tay-Sachs is the paradigm case because it is invariably fatal, causes extreme suffering, and has 100% clinical certainty (no phenotypic variability).",
+    "new": "Infantile Tay-Sachs disease illustrates ESHRE's concern that severe suffering could make life intolerable for the child.",
+    "why": "Removes an unsupported absolute and adds nothing. \"No phenotypic variability\" is in no source, is not ESHRE's criterion (a life \"intolerable for the child\"; the same sentence extends conditional access to CF and Usher syndrome) and conflicts with the card's own \"Infantile form\" mechanism and \"Infantile Tay-Sachs\" key number. No document in src/ describes the HEXA phenotype spectrum, so the finding's fuller fix (specifying infantile disease in the stem and answer) is not made; \"fatal\" and certain penetrance are sourced (source2).",
+    "source": {
+      "doc": "ESHRE Ethics Committee, The ethics of preconception expanded carrier screening in patients seeking assisted reproduction (2021)",
+      "file": "src/eshre_flow/ESHRE-2021-Ethics_Carrier_Screening.txt",
+      "quote": "such conditional access may be justified both in exceptional cases of disorders that would make life intolerable for the child (e.g. Tay Sachs disease, Canavan disease, Herlitz junctional epidermolysis bullosa), and with regard to conditions that may not involve unbearable suffering, but nonetheless greatly restrict the range of life plans that humans typically value and choose"
+    },
+    "source2": {
+      "doc": "ASRM Ethics Committee, Transfer of embryos affected by monogenic conditions: an Ethics Committee opinion (2025)",
+      "file": "src/asrm_flow/EthicsOp-2025-Transfer_of_embryos_affected_by_monogenic_conditions.txt",
+      "quote": "Results of PGT-M include the detection of gene mutations that always lead to disease (i.e., genetic mutations that cause Tay-Sachs disease)"
+    },
+    "authorNew": "and has 100% clinical certainty.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. I accept the shorter wording that agy also adopted in round two. ASRM’s phrase “always lead to disease” refers to mutations (src/asrm_flow/EthicsOp-2025-Transfer_of_embryos_affected_by_monogenic_conditions.txt, lines 57–62). Penetrance does not establish a uniform course, and ESHRE’s criterion is th"
+    }
+  },
+  {
+    "n": 12,
+    "finding": "D14-F010",
+    "asset": "TS-D14-12",
+    "verdict": "PARTLY",
+    "old": "(e.g., X-linked muscular dystrophy, hemophilia, fragile X)",
+    "new": "(e.g., X-linked muscular dystrophy, hemophilia)",
+    "why": "Fragile X is the wrong example: daughters with a full mutation can be affected, so selecting female embryos does not prevent the disease, as the same topic says in its ESHRE section. The other two examples and the medical/nonmedical distinction stand.",
+    "source": {
+      "doc": "ESHRE Ethics Committee, The ethics of preconception expanded carrier screening in patients seeking assisted reproduction (2021)",
+      "file": "src/eshre_flow/ESHRE-2021-Ethics_Carrier_Screening.txt",
+      "quote": "Furthermore, the phenotype—especially the possible intellectual disability—of future daughters with an FM is notably difficult to predict."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "accepted",
+      "note": "Reviewers differed; vetting kept the author's text. Removing fragile X resolves the conflict with the topic’s own account of affected daughters. The remaining phrase describes the medical purpose of sex selection, without promising that every carrier daughter will be asymptomatic, consistent with ASRM’s distinction between indications (https://www.asrm.org/practice-guidance/ethics-opinions/use-of-reproductive-technology-for-sex-selection-for-nonmedical-reasons-an-ethics-committee-opinion-2022/)."
+    }
+  },
+  {
+    "n": 13,
+    "finding": "review:M1",
+    "asset": "TS-D11-11",
+    "verdict": "ADDED",
+    "old": "Prepubertal testicular tissue cryopreservation and ovarian tissue cryopreservation for prepubertal children remain investigational.",
+    "new": "Before puberty, ovarian tissue cryopreservation is established and testicular tissue cryopreservation remains investigational.",
+    "why": "The overview still calls both techniques investigational and conflicts with settled record 2 in the same topic. D11 has no overlapping edit.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Ovarian tissue cryopreservation is currently the principal method to cryopreserve gametes in prepubertal girls.\nTesticular tissue cryopreservation is currently considered investigational in prepubertal boys."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 14,
+    "finding": "review:M8",
+    "asset": "D02-051",
+    "verdict": "ADDED",
+    "old": "the 2026 guideline reclassified it",
+    "new": "ASRM had already removed the experimental designation in 2019",
+    "why": "ASRM removed the experimental designation in 2019 and retained that classification in 2026. D02 has no overlapping record, but pending D09 M147 covers this same board trap, so apply only one version.",
+    "source": {
+      "doc": "",
+      "file": "https://integration.asrm.org/practice-guidance/practice-committee-documents/fertility-preservation-in-patients-undergoing-gonadotoxic-therapy-or-gonadectomy-a-committee-opinion-2019/",
+      "quote": "Ovarian tissue banking is an acceptable fertility-preservation technique and is no longer considered experimental."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 15,
+    "finding": "review:M14",
+    "asset": "D14-008",
+    "verdict": "ADDED",
+    "old": "Programs should not deny care for transgender identity alone; testosterone suppresses ovulation but usually preserves follicles and future fertility",
+    "new": "Programs should not deny care for transgender identity alone, and pregnancy can occur after testosterone use despite its ovulation-suppressing effects",
+    "why": "The key makes a frequency claim about preserved future fertility that ASRM expressly leaves unresolved. Reported pregnancies support the revised choice, and it remains the only choice consistent with equal access (https://www.asrm.org/practice-guidance/ethics-opinions/access-to-fertility-services-by-transgender-and-nonbinary-persons-an-ethics-committee-opinion-2021/).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/fertility-care-and-family-building-for-lgbtq-individuals-a-committee-opinion-2026.txt",
+      "quote": "Although medically assisted and nonmedically assisted pregnancies have been reported in people who have used testosterone for gender affirmation, the total impact of testosterone on future fertility is not known (67)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 16,
+    "finding": "review:M15",
+    "asset": "TS-D11-11",
+    "verdict": "ADDED",
+    "old": "cortical follicle distribution preserved",
+    "new": "ovarian histology findings are mixed",
+    "why": "The recap presents a uniform histologic result despite conflicting studies, including a higher proportion of nongrowing follicles in a controlled comparison (https://pmc.ncbi.nlm.nih.gov/articles/PMC10160535/). Keep the separate observation about stimulation and pregnancies.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/fertility-care-and-family-building-for-lgbtq-individuals-a-committee-opinion-2026.txt",
+      "quote": "Unfortunately, conflicting findings have been reported in the limited literature and are limited to ex vivo studies on testosterone-exposed ovaries. Positive findings include normal folliculogenesis in response to follicle-stimulating hormone stimulation, normal cortical follicle distribution, and normal meiotic spindles in oocytes."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 17,
+    "finding": "review:M16",
+    "asset": "TT-D14-02",
+    "verdict": "ADDED",
+    "old": "testosterone effects on ovaries show normal cortical follicle distribution preserved; and transgender women on hormones maintain a mean 2.4 million sperm/mL.",
+    "new": "studies of testosterone-exposed ovaries report mixed findings. In the Adeleye study, median sperm concentration during feminizing hormone therapy was 2.4 million/mL.",
+    "why": "Adeleye reports group medians, with current users last in the comparison. ASRM also describes “conflicting findings” for testosterone-exposed ovaries (src/asrm_2026/fertility-care-and-family-building-for-lgbtq-individuals-a-committee-opinion-2026.txt, line 73).",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/30312673/",
+      "quote": "Median semen parameters for each group were as follows:"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 18,
+    "finding": "review:M19",
+    "asset": "KN-263",
+    "verdict": "ADDED",
+    "old": "Mean sperm concentration maintained on feminizing hormones",
+    "new": "Median sperm concentration during feminizing hormone therapy in the Adeleye cohort",
+    "why": "The paper reports the concentration as a cohort median. The editor should check the separate diagnostic-threshold tag and source assignment against SEM-046.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/30312673/",
+      "quote": "Median semen parameters"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 19,
+    "finding": "review:M21",
+    "asset": "D14-010",
+    "verdict": "ADDED",
+    "old": "Retrieval is urgent (24-36 hour window); USE requires a mandatory waiting period -- do not conflate the two timelines",
+    "new": "Sperm retrieval is time-sensitive. Allow individualized time for grieving and counseling before deciding on use.",
+    "why": "The pearl repeats the compulsory interval corrected in record 3, whereas ASRM recommends individualized time. Align back.pearls[1] and the waiting-period sentence in back.explanation before publication.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/posthumous-reproduction-an-ethics-committee-opinion-2026.txt",
+      "quote": "The length of time that this process takes will vary, and an individualized approach should be considered, with input from mental health professionals and in consideration of any legal deadlines in applicable state law (37)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 20,
+    "finding": "review:M22",
+    "asset": "TS-D14-04",
+    "verdict": "ADDED",
+    "old": "The mandatory waiting period applies to USE, not RETRIEVAL.",
+    "new": "Allow time for grieving and counseling before deciding on use. The retrieval decision is urgent.",
+    "why": "ASRM recommends time for grief and counseling before use and treats the decision to retrieve as urgent. The same mandatory wording remains in knowCold[3] for editorial alignment.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/posthumous-reproduction-an-ethics-committee-opinion-2026.txt",
+      "quote": "Psychological counseling, including assessment of emotional readiness, before posthumous reproduction is strongly recommended, and the surviving partner should wait until enough time has elapsed after the death to allow for grieving and psychological counseling to take place."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 21,
+    "finding": "review:M23",
+    "asset": "TS-D14-04",
+    "verdict": "ADDED",
+    "old": "Consent hierarchy: written directive (strongest) > written retrieval-only > verbal > inferred > known objection (prohibitive)",
+    "new": "Plans to have a child during life do not establish posthumous consent. Without documented authorization, consider only a surviving reproductive partner's request and respect any known objection.",
+    "why": "The ranking credits inferred consent, although ASRM expressly rejects relying on lifetime plans as evidence of posthumous consent. The overview’s five-level hierarchy also needs editorial alignment.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/posthumous-reproduction-an-ethics-committee-opinion-2026.txt",
+      "quote": "An individual’s demonstrated intention to have a child while alive should not be construed as evidence of consent for posthumous reproduction."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 22,
+    "finding": "review:M24",
+    "asset": "TS-D14-04",
+    "verdict": "ADDED",
+    "old": "Sperm retrieval: must occur within 24-36 hours of death (ideally <12-24 hours)",
+    "new": "If approved, aim to retrieve sperm within 24 hours of death. Viable sperm have been recovered beyond 36 hours.",
+    "why": "The 24-hour target is supported by the clinical recommendation at https://pubmed.ncbi.nlm.nih.gov/22862141/. The Barda series and a separate series with retrieval at 48 hours (https://pubmed.ncbi.nlm.nih.gov/26384405/) contradict a hard 36-hour cutoff.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/40897384/",
+      "quote": "Viable sperm were successfully retrieved in 25 of 28 cases (89%) up to 37 h post-mortem under optimal conditions."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 23,
+    "finding": "review:M26",
+    "asset": "ASRM-EC-023",
+    "verdict": "ADDED",
+    "old": "Sperm retrieval window is 24-36 hours.",
+    "new": "Decisions on retrieval are time-sensitive. Retrieval does not commit anyone to subsequent use.",
+    "why": "This is a summary of the 2018 opinion, which distinguishes urgent retrieval decisions from later use without stating a 24–36-hour window. Its successor makes the same distinction (src/asrm_2026/posthumous-reproduction-an-ethics-committee-opinion-2026.txt, lines 18 and 57).",
+    "source": {
+      "doc": "",
+      "file": "https://integration.asrm.org/practice-guidance/ethics-opinions/posthumous-retrieval-and-use-of-gametes-or-embryos-an-ethics-committee-opinion-2018/",
+      "quote": "decisions to retrieve the gametes must be made quickly, whereas decisions about their use in reproduction may occur at a later time."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 24,
+    "finding": "review:M27",
+    "asset": "D14-019",
+    "verdict": "ADDED",
+    "old": " versus approximately 25 divisions by age 20, explaining the accumulation of replication errors. The doubling time of approximately 16 years reflects the linear relationship between age and number of cell divisions.",
+    "new": ", allowing replication errors to accumulate. Kong et al. estimated a 16.5-year doubling time for paternal de novo mutations in their exponential model.",
+    "why": "The estimated division count at age 20 is 150 (https://pmc.ncbi.nlm.nih.gov/articles/PMC3480822/), whereas the card uses 25 for mutations. Remove the erroneous comparison, correct the model and flag the same division error in pearls[0].",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_pdf/22914163_Kong_2012.txt",
+      "quote": "A\n                                  third model fitted (blue curve in Fig. 2) assumes that the maternal mutation rate is a constant\n                                  at 14.2 and paternal mutations increase exponentially. This explains 97.1% (90% CI:\n                                  [84.3%, 100%]) of the remaining variation and the rate of paternal mutations is estimated to\n                                  increase by 4.28% per year, which corresponds to doubling every 16.5 years and increasing\n                                  by 8 fold in 50 years."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 25,
+    "finding": "review:M28",
+    "asset": "D14-019",
+    "verdict": "ADDED",
+    "old": "ASRM recommends counseling over categorical restrictions, with gender equity in the application of any age-based policies.",
+    "new": "ASRM recommends counseling and urges clinics to consider a program-specific upper age limit for the person undergoing embryo transfer.",
+    "why": "ASRM urges consideration of a clinic-specific age limit for embryo transfer alongside counseling, with no universal cutoff. Pending D05 M47 targets this same sentence, so use one version and align back.pearls[0].",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/EthicsOp-2025-Assisted_reproduction_with_advancing_paternal_and_maternal.txt",
+      "quote": "As the maternal and obstetric risks of pregnancy increase\nwith advancing age, it is recommended that clinics strongly\nconsider having a policy that declines the transfer of an embryo to the uterus of a person at such age as a program may\nindividually determine after a review of the relevant medical\nliterature."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 26,
+    "finding": "review:M32",
+    "asset": "D14-021",
+    "verdict": "ADDED",
+    "old": "ASRM requires PGT consent to address six specific elements:",
+    "new": "Relevant pretest counseling topics include",
+    "why": "ASRM’s pretest guidance varies by modality and includes issues outside this teaching list. Remove the attribution of a fixed six-item mandate without adding a second checklist.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "In the case of\nPGT-A, possible outcomes including no result, embryos\nwith results consistent with mosaicism or segmental aneuploidy, and misdiagnosis are important to discuss before\ntesting. The counseling ought to include the alternate\noption of not performing PGT-A."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 27,
+    "finding": "review:M33",
+    "asset": "D14-021",
+    "verdict": "ADDED",
+    "old": "concordance between trophectoderm biopsy and inner cell mass is approximately 95-98%",
+    "new": "a mosaic trophectoderm result may be discordant with the inner cell mass",
+    "why": "In this mosaic-result vignette, overall concordance cannot serve as a mosaic-specific estimate of false positives or false negatives. ESHRE explicitly leaves concordance with the inner cell mass unresolved.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2022-Chromosomal_Mosaicism.txt",
+      "quote": "It is clear\nthat more studies are needed to determine concordance rates between TE with a mosaic result and ICM to confirm any clinical validity\nof detecting mosaicism."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 28,
+    "finding": "review:M34",
+    "asset": "D14-021",
+    "verdict": "ADDED",
+    "old": "Mosaic results are reported in 5-20% of biopsied blastocysts",
+    "new": "Mosaic results vary in frequency among PGT-A laboratories",
+    "why": "The quoted 5–20% interval excludes both ends of ASRM’s reported range, which is specific to results without concurrent nonmosaic aneuploidy. State the laboratory dependence here and flag the same interval in pearls[0].",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Clinical_management_of_mosaic_results_from_preimplantation.txt",
+      "quote": "The rate of\nmosaic results (without concurrent nonmosaic aneuploidy)\nin the clinical testing of trophectoderm is between 2% and\n>20% (9, 15), depending on multiple factors (Table 1) (16,\n17)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 29,
+    "finding": "review:M35",
+    "asset": "D14-021",
+    "verdict": "ADDED",
+    "old": "mosaicism (different chromosomal complements in inner cell mass versus trophectoderm)",
+    "new": "mosaicism (two or more chromosomally distinct cell lines in one embryo)",
+    "why": "The parenthetical definition incorrectly requires discordance between two embryonic compartments. ASRM defines mosaicism by distinct cell populations within one embryo.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_preimplantation_genetic_testing_for.txt",
+      "quote": "Mosaicism refers to 2 or more cell populations with different\nchromosomal complements being present within the same\nembryo."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 30,
+    "finding": "review:M36",
+    "asset": "TS-D14-02",
+    "verdict": "ADDED",
+    "old": "the recommendation for confirmatory prenatal testing even after PGT",
+    "new": "the offer of prenatal testing in pregnancies conceived after PGT",
+    "why": "The consent section repeats the error corrected by record 7. ASRM calls for offering prenatal testing after PGT, including confirmation after PGT-M.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "Given technical limitations that may result in embryo\nmisdiagnosis, prenatal testing should be offered for pregnancies conceived using PGT-M to conﬁrm the embryo\ntesting results and screen for other fetal anomalies unrelated to the indication for PGT-M."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 31,
+    "finding": "review:M45",
+    "asset": "D14-025",
+    "verdict": "ADDED",
+    "old": "Refusing treatment (Tier 3) is the clinician's prerogative, not an obligation.",
+    "new": "If nondisclosure precludes informed consent to the proposed treatment, the clinician should decline to proceed.",
+    "why": "The judgment call is whether both partners can give informed consent, and ASRM says to decline when they cannot. Align the permissive language in back.answer and back.pearls[1] with the key and record 8.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/EthicsOp-2024-Ethical_obligations_in_fertility_treatment_when_intimate.txt",
+      "quote": "Clinicians should refuse to provide care\nwhen appropriate informed consent of either partner\nregarding the proposed treatment may not be assured."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 32,
+    "finding": "review:M46",
+    "asset": "D14-025",
+    "verdict": "ADDED",
+    "old": "ASRM explicitly states that confidentiality in fertility care is NOT absolute because 'creating life links both partners.'",
+    "new": "Protect confidentiality subject to applicable law and any valid authorization to share information.",
+    "why": "Neither opinion contains the purported quotation. ASRM recognizes a disclosure waiver and legal exceptions, and shared parenthood by itself gives no authority to disclose.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/EthicsOp-2024-Ethical_obligations_in_fertility_treatment_when_intimate.txt",
+      "quote": "In\nsuch cases, physicians are both ethically and legally bound to maintain patient confidentiality, except as otherwise provided\nby law."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 33,
+    "finding": "review:M47",
+    "asset": "D14-006",
+    "verdict": "ADDED",
+    "old": "if the clinician determines that the other partner cannot make a truly informed decision without the withheld information, the clinician may refuse to proceed. The critical principle: the clinician may refuse treatment without breaching confidentiality. Confidentiality in fertility care is not absolute because creating life inherently links both partners in genetic, legal, and social bonds that persist through the child's lifetime.",
+    "new": "the clinician should decline treatment while maintaining confidentiality as required by law.",
+    "why": "The Tier 3 heading already specifies that informed consent is impossible. The correction preserves confidentiality under the rule at lines 26–28, which also bears on the shared-parenthood claim in the mechanism and pearls.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/EthicsOp-2024-Ethical_obligations_in_fertility_treatment_when_intimate.txt",
+      "quote": "clinicians may refuse to offer care and\nshould decline to treat if full informed consent is not possible because of the lack of disclosure."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 34,
+    "finding": "review:M48",
+    "asset": "TT-D14-02",
+    "verdict": "ADDED",
+    "old": "The clinician is not obligated to breach confidentiality but IS permitted to refuse treatment. Confidentiality is not absolute in fertility care because creating life links both partners' interests.",
+    "new": "Maintain confidentiality subject to applicable law. If nondisclosure precludes informed consent to the proposed treatment, decline to proceed.",
+    "why": "The tutorial has established a failure of consent. ASRM requires declining care in that circumstance and preserves confidentiality subject to applicable law.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/EthicsOp-2024-Ethical_obligations_in_fertility_treatment_when_intimate.txt",
+      "quote": "In cases where the lack of disclosure precludes fully informed consent or has the potential to harm the patient, their intimate\npartner, or their offspring, physicians should strongly encourage disclosure. If the patient declines to allow for such disclosure,\nphysicians are ethically obligated to decline the provision of reproductive care."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 35,
+    "finding": "review:M49",
+    "asset": "ASRM-EC-014",
+    "verdict": "ADDED",
+    "old": "Three-tier framework: disclosure encouraged, confidentiality maintained, or treatment may be refused when secrecy prevents informed consent.",
+    "new": "Clinicians should decline treatment when nondisclosure precludes informed consent to the proposed care.",
+    "why": "The opinion distinguishes discretion about incomplete discussion of options from the duty to decline when consent to the proposed treatment fails. The three-tier label belongs to the teaching material.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/EthicsOp-2024-Ethical_obligations_in_fertility_treatment_when_intimate.txt",
+      "quote": "Clinicians should refuse to provide care\nwhen appropriate informed consent of either partner\nregarding the proposed treatment may not be assured. Clinicians may refuse to provide care when the explanation of\nthe range of options cannot be fully provided to one of the\npartners due to the other partner withholding relevant information about the need for the care."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 36,
+    "finding": "review:M62",
+    "asset": "D14-034",
+    "verdict": "ADDED",
+    "old": "Conversely, do not extend the directive approach to conditions with variable expression (e.g., cystic fibrosis) -- ESHRE limits it to the most severe, well-characterized disorders.",
+    "new": "Conditional access may also be justified for serious conditions that substantially restrict life plans and quality of life, including cystic fibrosis and Usher syndrome.",
+    "why": "The board trap explicitly excludes cystic fibrosis, one of ESHRE’s examples of possible conditional access. Correct this reversal with M63 and address the first pearl and last answer sentence during the M61 rewrite.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2021-Ethics_Carrier_Screening.txt",
+      "quote": "such conditional access may\nbe justified both in exceptional cases of disorders that would make life\nintolerable for the child (e.g. Tay Sachs disease, Canavan disease,\nHerlitz junctional epidermolysis bullosa), and with regard to conditions\nthat may not involve unbearable suffering, but nonetheless greatly restrict the range of life plans that humans typically value and choose,\nand in general have a huge impact on the quality of life of affected persons (e.g. CF and Usher syndrome)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 37,
+    "finding": "review:M63",
+    "asset": "D14-034",
+    "verdict": "ADDED",
+    "old": "ESHRE acknowledges these disorders 'may not involve unbearable suffering but greatly restrict life plans' and recommends a non-directive approach for this intermediate category, even for carrier couples.",
+    "new": "ESHRE cites cystic fibrosis and Usher syndrome as examples in which the impact on life plans and quality of life may justify conditional access.",
+    "why": "ESHRE expressly allows conditional access in the second welfare category and names cystic fibrosis and Usher syndrome. Retain the general observation about variable expression and correct only the attribution.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2021-Ethics_Carrier_Screening.txt",
+      "quote": "such conditional access may\nbe justified both in exceptional cases of disorders that would make life\nintolerable for the child (e.g. Tay Sachs disease, Canavan disease,\nHerlitz junctional epidermolysis bullosa), and with regard to conditions\nthat may not involve unbearable suffering, but nonetheless greatly restrict the range of life plans that humans typically value and choose,\nand in general have a huge impact on the quality of life of affected persons (e.g. CF and Usher syndrome)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 38,
+    "finding": "review:M66",
+    "asset": "D14-033",
+    "verdict": "ADDED",
+    "old": "making PGT-M or donor gametes a precondition for ART",
+    "new": "conditioning ART on the use of an appropriate preventive measure",
+    "why": "The parenthesis makes the two named methods an exhaustive precondition. ESHRE also considers prenatal diagnosis with intended termination after extensive counseling, so the requirement concerns prevention as stated in the question.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2021-Ethics_Carrier_Screening.txt",
+      "quote": "Though PGT-M may well be the most evident preventative option\nfor many carrier couples, in practice people may prefer the use of donor gametes or prenatal diagnosis instead"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 39,
+    "finding": "review:M74",
+    "asset": "TS-D14-12",
+    "verdict": "ADDED",
+    "old": "late-onset autosomal dominant disorders (e.g., Huntington's, hereditary cancer syndromes), mitochondrial disorders, or conditions with highly variable expression",
+    "new": "late-onset autosomal dominant disorders (e.g., Huntington's, hereditary cancer syndromes) or mitochondrial disorders",
+    "why": "ESHRE weighs both approaches to variable expression and calls for pretest counseling. Delete the categorical exclusion and align the repeated exclusion in knowCold[10] before publication.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2021-Ethics_Carrier_Screening.txt",
+      "quote": "Whatever the outcome of this balancing, the clinic’s handling of genetic\nvariants with a variable expression should be addressed in pre-test\ncounselling (see below)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 40,
+    "finding": "review:M76",
+    "asset": "D14-027",
+    "verdict": "ADDED",
+    "old": "KN-288",
+    "new": "KN-275",
+    "why": "KN-288 gives the emergency plan review interval. KN-275 exists and gives the annual paternal-age mutation increment tested here.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_pdf/22914163_Kong_2012.txt",
+      "quote": "The number of mutations increases with father’s age (P\n                                  = 3.6×10−19) with an estimated effect of 2.01 mutations per year"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 41,
+    "finding": "review:M77",
+    "asset": "D14-028",
+    "verdict": "ADDED",
+    "old": "KN-280",
+    "new": "KN-271",
+    "why": "KN-280 covers laboratory director qualifications. KN-271 exists and matches the estimate of reproductive-age women living in areas without ART clinics in back.keyNumbers[1].",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/28314508/",
+      "quote": "18.2 million (28.8% of the U.S. population) lived in an area (metropolitan and nonmetropolitan) with no ART clinics."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 42,
+    "finding": "review:M78",
+    "asset": "D14-030",
+    "verdict": "ADDED",
+    "old": "KN-287",
+    "new": "KN-276",
+    "why": "KN-287 is a record retention interval. KN-276 exists and identifies the 14-day embryo research rule, which remains relevant regardless of how the ethical and funding constraints are tested.",
+    "source": {
+      "doc": "",
+      "file": "https://www.isscr.org/guidelines-online/laboratory-based-human-embryonic-stem-cell-research-embryo-research-and-related-research-activities",
+      "quote": "primitive streak or 14 days from fertilization"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 43,
+    "finding": "review:M82",
+    "asset": "TS-D14-02",
+    "verdict": "ADDED",
+    "old": "PGT consent must address: false positive/negative rates, mosaic results, VUS, confirmatory prenatal testing recommendation",
+    "new": "PGT consent must address: false positive/negative rates, mosaic results, VUS, offer of confirmatory prenatal testing",
+    "why": "This separate recap still implies that patients should undergo testing. Offering confirmation matches record 7 and M36.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2023-Indications_and_management_of_preimplantation_genetic_testing.txt",
+      "quote": "prenatal testing should be offered for pregnancies conceived using PGT-M to conﬁrm the embryo\ntesting results and screen for other fetal anomalies unrelated to the indication for PGT-M."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  }
+]

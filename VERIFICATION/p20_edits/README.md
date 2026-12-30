@@ -14,7 +14,8 @@ Running a packet again changes nothing. Without `--write` the script only report
 2. **Author.** Each finding is checked against the text of the source document itself (ASRM committee documents including the 2026 editions, ESHRE guidelines, PubMed abstracts of the cited trials). Where the app is wrong, the author writes the smallest replacement that makes it right. Where the app's text is correct or defensible, the record says so and nothing changes.
 3. **Two independent reviewers** (Codex and agy) challenge every record: was the original wrong, is the replacement right, is it the smallest change, is the level kept.
 4. **Second round.** Each reviewer reads the other's objections and sources and gives a final position.
-5. **Editor.** What both reviewers accept is applied. What they still dispute is settled against the source passage, and the reason is recorded.
+5. **Vetting.** Records the reviewers still dispute, and extra corrections that both reviewers proposed in identical words for passages the author had not touched, are checked once more against the source (from v0.99.2 by a fresh Codex run with a brief that tells it to reject anything that is only a gain in precision). Extra corrections proposed by one reviewer only are set aside for a later round.
+6. **Editor.** What both reviewers accept is applied. The vetting result is followed unless the editor overrules it, and the reason is recorded in the record's `review.note`.
 
 Rules applied throughout: only errors are corrected; well-written, mostly correct text is left alone; questions stay at the level of a senior REI fellow and explanations at the level of a senior REI physician; every fact in a replacement has a quoted source.
 
@@ -22,7 +23,7 @@ Rules applied throughout: only errors are corrected; well-written, mostly correc
 
 | Field | Meaning |
 |---|---|
-| `finding` | Audit finding the record answers (for example `D02-F009`), or `reviewers` if raised during review |
+| `finding` | Audit finding the record answers (for example `D02-F009`), or `review:M12` for a correction raised during review and accepted at vetting |
 | `asset` | ID of the card, topic, tutorial, key number or definition |
 | `old`, `new` | Text replaced and its replacement, as applied. `op: "set"` records change a true/false flag instead |
 | `authorNew` | The author's first draft, kept when the applied text differs from it |
@@ -35,7 +36,13 @@ Rules applied throughout: only errors are corrected; well-written, mostly correc
 | Packet | Version | Subject | Applied | Not applied |
 |---|---|---|---|---|
 | `P1_trigger.json` | v0.99.1 | A trial result (OHSS 5% vs. 14%) was attributed to "dual trigger"; the ASRM guideline describes the trial as 1,500 IU hCG given 35 hours after a GnRH agonist trigger. Also: the OHSS tutorial now marks agonist trigger with freeze-all as the best answer for its high-risk patient. | 43 | 5 |
+| `D04.json` | v0.99.2 | Endometriosis (17 findings). Pre-IVF GnRH agonist suppression is no longer presented as improving live birth (ESHRE 2022); the Marcoux and Parazzini trials, the IVF odds ratios and the registry comparison are stated in the right direction; the 4 cm endometrioma threshold is labelled historical; leuprolide add-back is limited to the 12 months the trial studied; the EFI least-function score is described correctly. | 95 | 16 |
+| `D06.json` | v0.99.2 | Male factor (15 findings). CFTR offspring risk is now given as the chance of inheriting variants from both parents (25% or 50% with a carrier partner) with phenotype kept separate, and the tutorial scenario is recomputed genotype by genotype; Klinefelter offspring counseling, ICSI indications, Robertsonian segregation and oocyte meiosis corrected. | 70 | 5 |
+| `D14.json` | v0.99.2 | Ethics (10 findings). Posthumous reproduction follows the 2026 opinion (no fixed retrieval window, no mandatory waiting period, partner's request only absent documented authorization); partner nondisclosure ("should decline", not "may refuse"); ESHRE conditional access includes cystic fibrosis; prenatal testing after PGT is "offered"; ovarian tissue cryopreservation is no longer experimental. | 40 | 3 |
 
 ## Open points
+
+- **Held for the owner (ethics):** the reviewers proposed rewriting the teaching on the 14-day rule for embryo research (D14-030, TS-D14-05, TS-D14-13, KN-276, DEF-035) in the light of the 2021 ISSCR guidelines. The governing documents were not in the working set, so nothing was changed beyond making the D14-030 stem say that NIH funds are to be used.
+- **Citation chips.** Packets change text only. Where a corrected passage now rests on a different document from the one its citation chip opens, the chip has not been changed yet.
 
 - **Triptorelin dose in the n=190 trial (Elgindy 2018).** The ASRM guideline prints 0.4 mg. One reviewer quotes the trial's methods as 0.3 mg; the paper could not be opened to confirm. The corrected passages give no dose.

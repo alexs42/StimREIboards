@@ -1,0 +1,2143 @@
+[
+  {
+    "n": 1,
+    "finding": "D04-F001",
+    "asset": "D04-003",
+    "verdict": "CONFIRMED",
+    "old": "(P=0.006), yielding the 8.6% absolute benefit.",
+    "new": "(P=0.006); the 8.6% absolute benefit is the pooled result of the two trials.",
+    "why": "The explanation derived the 8.6% benefit from Marcoux alone (30.7% vs. 17.7% is a 13-point difference). ASRM gives 8.6% and NNT 12 as the combined result of the two RCTs.",
+    "source": {
+      "doc": "ASRM Endometriosis and infertility: a committee opinion (2012)",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "When the results are combined, there is no signiﬁcant statistical heterogeneity, and the overall absolute difference is 8.6% in favor of therapy (95% CI 2.1, 15) (37). The number needed to treat is 12 (95% CI 7, 49)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 2,
+    "finding": "D04-F001",
+    "asset": "D04-022",
+    "verdict": "CONFIRMED",
+    "old": " at 36 weeks (P=0.006), establishing the NNT of 12.",
+    "new": " at 36 weeks (P=0.006).",
+    "why": "NNT 12 was attributed to the Marcoux trial alone; in the ASRM opinion it is the result of combining Marcoux with Parazzini (the pooled statement is restored in the next sentence, edit under D04-F002).",
+    "source": {
+      "doc": "ASRM Endometriosis and infertility: a committee opinion (2012)",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "When the results are combined, there is no signiﬁcant statistical heterogeneity, and the overall absolute difference is 8.6% in favor of therapy (95% CI 2.1, 15) (37). The number needed to treat is 12 (95% CI 7, 49)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 3,
+    "finding": "D04-F001",
+    "asset": "D04-022",
+    "verdict": "CONFIRMED",
+    "old": "Marcoux 1997: surgical benefit NNT 12",
+    "new": "Marcoux 1997 + Parazzini 1999 pooled: surgical benefit NNT 12",
+    "why": "Key number attributed the pooled NNT of 12 to Marcoux alone.",
+    "source": {
+      "doc": "ASRM Endometriosis and infertility: a committee opinion (2012)",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "When the results are combined, there is no signiﬁcant statistical heterogeneity, and the overall absolute difference is 8.6% in favor of therapy (95% CI 2.1, 15) (37). The number needed to treat is 12 (95% CI 7, 49)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 4,
+    "finding": "D04-F002",
+    "asset": "D04-003",
+    "verdict": "CONFIRMED",
+    "old": "found a non-significant trend favoring surgery (19.6% vs. 22.2% at 12 months -- noting this smaller study actually found slightly less benefit)",
+    "new": "found no benefit (1-year birth rate 19.6% with treatment vs. 22.2% without)",
+    "why": "The quoted figures favor the untreated arm, not surgery; the trial concluded that it did not support a fertility benefit of ablation.",
+    "source": {
+      "doc": "Parazzini F (Gruppo Italiano per lo Studio dell'Endometriosi). Hum Reprod 1999;14:1332-4",
+      "file": "PubMed abstract, PMID 10325288 (paper not in src/)",
+      "quote": "Thus the 1 year birth rate was 10 out of 51 women (19.6%) in the resection/ablation group and 10 out of 45 women (22.2%) in the no-treatment group. In conclusion, the results of this study do not support the hypothesis that ablation of endometriotic lesions markedly improves fertility rates."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 5,
+    "finding": "D04-F002",
+    "asset": "D04-022",
+    "verdict": "CONFIRMED",
+    "old": "Second RCT confirming surgical benefit.",
+    "new": "Second, smaller RCT that showed no surgical benefit.",
+    "why": "Parazzini 1999 did not confirm a benefit; ASRM states that only one of the two RCTs demonstrated benefit.",
+    "source": {
+      "doc": "ASRM Endometriosis and infertility: a committee opinion (2012)",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "Two RCTs have evaluated effectiveness of laparoscopic surgery for Stage I or II endometriosis associated with infertility, with only one study demonstrating beneﬁt (26, 27)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 6,
+    "finding": "D04-F002",
+    "asset": "D04-022",
+    "verdict": "CONFIRMED",
+    "old": "was smaller and found a non-significant trend.",
+    "new": "was smaller and showed no benefit (1-year birth rate 19.6% vs. 22.2% untreated); the NNT of 12 comes from the two trials combined.",
+    "why": "There was no trend toward surgery in Parazzini (the point estimate favored no treatment). The pooled origin of NNT 12 is stated here (see D04-F001).",
+    "source": {
+      "doc": "Parazzini F (Gruppo Italiano per lo Studio dell'Endometriosi). Hum Reprod 1999;14:1332-4",
+      "file": "PubMed abstract, PMID 10325288 (paper not in src/)",
+      "quote": "Thus the 1 year birth rate was 10 out of 51 women (19.6%) in the resection/ablation group and 10 out of 45 women (22.2%) in the no-treatment group. In conclusion, the results of this study do not support the hypothesis that ablation of endometriotic lesions markedly improves fertility rates."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The explanation gives no direction for the nonsignificant difference. Records 5 and 3 already identify the absence of surgical benefit in the Italian trial and the pooled origin of the NNT."
+    }
+  },
+  {
+    "n": 7,
+    "finding": "D04-F002",
+    "asset": "TS-D04-03",
+    "verdict": "CONFIRMED",
+    "old": "did NOT show a statistically significant benefit for surgical treatment, though the point estimate trended in the same direction.",
+    "new": "did NOT show a benefit for surgical treatment; its point estimate slightly favored no treatment (1-year birth rate 19.6% vs. 22.2%).",
+    "why": "The Parazzini point estimate did not trend in the same direction as Marcoux: birth rate was lower in the treated arm.",
+    "source": {
+      "doc": "Parazzini F (Gruppo Italiano per lo Studio dell'Endometriosi). Hum Reprod 1999;14:1332-4",
+      "file": "PubMed abstract, PMID 10325288 (paper not in src/)",
+      "quote": "Thus the 1 year birth rate was 10 out of 51 women (19.6%) in the resection/ablation group and 10 out of 45 women (22.2%) in the no-treatment group. In conclusion, the results of this study do not support the hypothesis that ablation of endometriotic lesions markedly improves fertility rates."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 8,
+    "finding": "D04-F002",
+    "asset": "TT-D04-01",
+    "verdict": "CONFIRMED",
+    "old": "Two RCTs support laparoscopic ablation or excision with an absolute benefit of 8.6% (95% CI 2.1-15) and an NNT of 12 (95% CI 7-49).",
+    "new": "Two RCTs, only one of which individually showed benefit, give laparoscopic ablation or excision a pooled absolute benefit of 8.6% (95% CI 2.1-15) and an NNT of 12 (95% CI 7-49).",
+    "why": "The sentence implied that both trials individually supported surgery; ASRM states that only one did and that 8.6%/NNT 12 is the combined result.",
+    "source": {
+      "doc": "ASRM Endometriosis and infertility: a committee opinion (2012)",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "Two RCTs have evaluated effectiveness of laparoscopic surgery for Stage I or II endometriosis associated with infertility, with only one study demonstrating beneﬁt (26, 27)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 9,
+    "finding": "D04-F003",
+    "asset": "D04-004",
+    "verdict": "CONFIRMED",
+    "old": "DOES improve IVF outcomes (OR 4.28). These are completely different indications for the same drug class.",
+    "new": "was historically reported to increase clinical pregnancy (OR 4.28), but ESHRE 2022 does not recommend it because the live-birth benefit is uncertain. These are different questions for the same drug class.",
+    "why": "Stated as established efficacy. ASRM 2012 reported OR 4.28 for clinical pregnancy from 3 small RCTs; ESHRE 2022 recommends against extended GnRH-agonist pretreatment before ART because the benefit for live birth is uncertain (same position already adopted in D04-005 and KN-077).",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the beneﬁt is uncertain (Georgiou et al., 2019; Cao et al., 2020; Kaponis et al., 2020)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 10,
+    "finding": "D04-F003",
+    "asset": "D04-004",
+    "verdict": "CONFIRMED",
+    "old": "(DOES work, OR 4.28) is the classic board error. Same drug, different indication, opposite evidence.",
+    "new": "(historical OR 4.28 for clinical pregnancy; not recommended by ESHRE 2022) is the classic board error. Same drug, different question, different evidence.",
+    "why": "Stated as established efficacy. ASRM 2012 reported OR 4.28 for clinical pregnancy from 3 small RCTs; ESHRE 2022 recommends against extended GnRH-agonist pretreatment before ART because the benefit for live birth is uncertain (same position already adopted in D04-005 and KN-077).",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the beneﬁt is uncertain (Georgiou et al., 2019; Cao et al., 2020; Kaponis et al., 2020)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 11,
+    "finding": "D04-F003",
+    "asset": "D04-004",
+    "verdict": "CONFIRMED",
+    "old": "GnRH agonist BEFORE IVF is a completely different indication (OR 4.28) -- do not confuse the two",
+    "new": "GnRH agonist BEFORE IVF is a separate question (historical OR 4.28 for clinical pregnancy; not recommended by ESHRE 2022) -- do not confuse the two",
+    "why": "Stated as established efficacy. ASRM 2012 reported OR 4.28 for clinical pregnancy from 3 small RCTs; ESHRE 2022 recommends against extended GnRH-agonist pretreatment before ART because the benefit for live birth is uncertain (same position already adopted in D04-005 and KN-077).",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the beneﬁt is uncertain (Georgiou et al., 2019; Cao et al., 2020; Kaponis et al., 2020)."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The pearl distinguishes pretreatment before IVF from using suppression to treat infertility on its own. It gives the reported estimate without recommending a course or promising live birth, and records 9 and 10 give the current guidance."
+    }
+  },
+  {
+    "n": 12,
+    "finding": "D04-F003",
+    "asset": "D04-022",
+    "verdict": "CONFIRMED",
+    "old": "GnRH agonist before IVF yields OR 4.28.",
+    "new": "GnRH agonist before IVF, historical OR 4.28 for clinical pregnancy (not recommended by ESHRE 2022).",
+    "why": "Stated as established efficacy. ASRM 2012 reported OR 4.28 for clinical pregnancy from 3 small RCTs; ESHRE 2022 recommends against extended GnRH-agonist pretreatment before ART because the benefit for live birth is uncertain (same position already adopted in D04-005 and KN-077).",
+    "source": {
+      "doc": "ASRM Endometriosis and infertility: a committee opinion (2012)",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "A summary of three randomized controlled trials that included a total of 165 women concluded that administration VOL. 98 NO. 3 / SEPTEMBER 2012 of GnRH agonists for a period of 3–6 months prior to IVF or ICSI in women with endometriosis increases the odds of clinical pregnancy (OR 4.28, 95% CI, 2.00 to 9.15) (52)."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The full answer labels this as the finding of Sallam et al. (2006, Cochrane). The study attribution makes the figure historical even with the verb “yields.”"
+    }
+  },
+  {
+    "n": 13,
+    "finding": "D04-F003",
+    "asset": "D04-022",
+    "verdict": "CONFIRMED",
+    "old": "demonstrated the dramatic OR 4.28 for GnRH agonist pretreatment before IVF.",
+    "new": "reported an OR of 4.28 for clinical pregnancy with GnRH agonist pretreatment before IVF, which ESHRE 2022 no longer recommends because the live-birth benefit is uncertain.",
+    "why": "Stated as established efficacy. ASRM 2012 reported OR 4.28 for clinical pregnancy from 3 small RCTs; ESHRE 2022 recommends against extended GnRH-agonist pretreatment before ART because the benefit for live birth is uncertain (same position already adopted in D04-005 and KN-077).",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Fourthly, the extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis (ultralong protocol) is no longer recommended because of unclear benefits."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The subject is the 2006 review of three trials in 165 women. The adjective “dramatic” describes the size of the reported OR and makes no claim about live birth or current practice."
+    }
+  },
+  {
+    "n": 14,
+    "finding": "D04-F003",
+    "asset": "D04-022",
+    "verdict": "CONFIRMED",
+    "old": "GnRH agonist before IVF provides substantial benefit (OR 4.28)",
+    "new": "GnRH agonist before IVF showed a historical clinical-pregnancy signal (OR 4.28) that ESHRE 2022 does not accept as a live-birth benefit",
+    "why": "Stated as established efficacy. ASRM 2012 reported OR 4.28 for clinical pregnancy from 3 small RCTs; ESHRE 2022 recommends against extended GnRH-agonist pretreatment before ART because the benefit for live birth is uncertain (same position already adopted in D04-005 and KN-077).",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the beneﬁt is uncertain (Georgiou et al., 2019; Cao et al., 2020; Kaponis et al., 2020)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "AMEND -> AMEND",
+      "decision": "accepted",
+      "note": "Reviewers differed; vetting kept the author's text. The mechanism asserts substantial benefit in clinical practice. ASRM 2012 reports an OR of 4.28 for clinical pregnancy, and the author correctly separates that finding from the uncertain live-birth benefit."
+    }
+  },
+  {
+    "n": 15,
+    "finding": "D04-F003",
+    "asset": "D04-022",
+    "verdict": "CONFIRMED",
+    "old": "Sallam 2006 (GnRH agonist before IVF DOES help, OR 4.28)",
+    "new": "Sallam 2006 (GnRH agonist before IVF: historical OR 4.28 for clinical pregnancy, not recommended by ESHRE 2022)",
+    "why": "Stated as established efficacy. ASRM 2012 reported OR 4.28 for clinical pregnancy from 3 small RCTs; ESHRE 2022 recommends against extended GnRH-agonist pretreatment before ART because the benefit for live birth is uncertain (same position already adopted in D04-005 and KN-077).",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the beneﬁt is uncertain (Georgiou et al., 2019; Cao et al., 2020; Kaponis et al., 2020)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 16,
+    "finding": "D04-F003",
+    "asset": "D04-022",
+    "verdict": "CONFIRMED",
+    "old": "Hughes and Sallam: same drug class, opposite outcomes -- the defining board distinction",
+    "new": "Hughes and Sallam studied different strategies (standalone suppression vs. pre-IVF GnRH agonist pretreatment) -- the defining board distinction",
+    "why": "With the pretreatment benefit now uncertain, \"opposite outcomes\" overstates the contrast; the distinction that remains is the clinical question each review addressed.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the beneﬁt is uncertain (Georgiou et al., 2019; Cao et al., 2020; Kaponis et al., 2020)."
+    },
+    "authorNew": "Hughes and Sallam: same drug class, different questions (fertility treatment vs. pre-IVF pretreatment) -- the defining board distinction",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. Hughes pooled several types of suppression. Sallam studied GnRH agonists before IVF. Retaining “same drug class” misidentifies the pooled comparison even after correcting the Hughes estimate in M9."
+    }
+  },
+  {
+    "n": 17,
+    "finding": "D04-F003",
+    "asset": "D04-022",
+    "verdict": "CONFIRMED",
+    "old": "GnRH pretreatment OR 4.28",
+    "new": "GnRH pretreatment, historical OR 4.28 for clinical pregnancy (ESHRE 2022 does not recommend)",
+    "why": "Stated as established efficacy. ASRM 2012 reported OR 4.28 for clinical pregnancy from 3 small RCTs; ESHRE 2022 recommends against extended GnRH-agonist pretreatment before ART because the benefit for live birth is uncertain (same position already adopted in D04-005 and KN-077).",
+    "source": {
+      "doc": "ASRM Endometriosis and infertility: a committee opinion (2012)",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "A summary of three randomized controlled trials that included a total of 165 women concluded that administration VOL. 98 NO. 3 / SEPTEMBER 2012 of GnRH agonists for a period of 3–6 months prior to IVF or ICSI in women with endometriosis increases the odds of clinical pregnancy (OR 4.28, 95% CI, 2.00 to 9.15) (52)."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> REJECT",
+      "decision": "rejected",
+      "note": "Both reviewers: the original should stand. The full line begins “Sallam 2006”. Its figure agrees with the review. The missing endpoint would improve recall, but the line attributes neither a live-birth effect nor a current recommendation to the treatment."
+    }
+  },
+  {
+    "n": 18,
+    "finding": "D04-F003",
+    "asset": "D04-023",
+    "verdict": "CONFIRMED",
+    "old": "conservative surgery OR IVF-ET, with consideration of 3-6 months GnRH agonist pretreatment before IVF.",
+    "new": "conservative surgery OR IVF-ET.",
+    "why": "The management pathway still recommended considering extended GnRH-agonist pretreatment, which ESHRE 2022 advises against; ASRM 2012 names only surgery or IVF for stage III/IV.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the beneﬁt is uncertain (Georgiou et al., 2019; Cao et al., 2020; Kaponis et al., 2020)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 19,
+    "finding": "D04-F003",
+    "asset": "D04-028",
+    "verdict": "CONFIRMED",
+    "old": "preserves ovarian reserve, avoids surgical delay, and can be optimized with GnRH agonist pretreatment.",
+    "new": "preserves ovarian reserve and avoids surgical delay.",
+    "why": "The explanation still presented GnRH-agonist pretreatment as optimizing IVF, contradicting the same card's key numbers and pearls and ESHRE 2022.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the beneﬁt is uncertain (Georgiou et al., 2019; Cao et al., 2020; Kaponis et al., 2020)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 20,
+    "finding": "D04-F003",
+    "asset": "TS-D04-04",
+    "verdict": "CONFIRMED",
+    "old": "the preference for a long GnRH agonist protocol (extended down-regulation suppresses endometriotic implant activity and may improve the pelvic environment), the option for prolonged pretreatment as described above,",
+    "new": "the choice of either a GnRH agonist or antagonist protocol,",
+    "why": "Protocol list kept prolonged pretreatment as a live option although the paragraph above and ESHRE 2022 say it is not recommended.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the beneﬁt is uncertain (Georgiou et al., 2019; Cao et al., 2020; Kaponis et al., 2020)."
+    },
+    "authorNew": "the historical option of prolonged pretreatment (not recommended by ESHRE 2022, as described above),",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The author corrects the pretreatment advice, but the same list still gives a long agonist protocol preference that conflicts with the protocol section. I retain the combined span because deleting only the pretreatment clause leaves that error in place. The preceding paragraph already covers ESHRE’s "
+    }
+  },
+  {
+    "n": 21,
+    "finding": "D04-F003",
+    "asset": "TS-D04-04",
+    "verdict": "CONFIRMED",
+    "old": "the potential benefit of GnRH agonist pretreatment (with the caveat of delaying treatment by 3-6 months)",
+    "new": "the uncertain live-birth benefit of extended GnRH agonist pretreatment (which also delays treatment by 3-6 months)",
+    "why": "Counseling framework still described a potential benefit; ESHRE 2022 states the benefit is uncertain and does not recommend the intervention.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the beneﬁt is uncertain (Georgiou et al., 2019; Cao et al., 2020; Kaponis et al., 2020)."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. A potential benefit is compatible with uncertainty. The same section states the 3–6 month delay and expressly advises against extended pretreatment to improve live birth."
+    }
+  },
+  {
+    "n": 22,
+    "finding": "D04-F003",
+    "asset": "TS-D04-08",
+    "verdict": "CONFIRMED",
+    "old": "The single exception is GnRH agonist pretreatment for 3-6 months BEFORE IVF, which improves clinical pregnancy (OR 4.28) -- a pain therapy repurposed for fertility through a different mechanism (disease suppression creating a quieter pelvic environment).",
+    "new": "The historically cited exception is GnRH agonist pretreatment for 3-6 months BEFORE IVF, reported to improve clinical pregnancy (OR 4.28); ESHRE 2022 does not recommend it because the live-birth benefit is uncertain.",
+    "why": "Stated as established efficacy. ASRM 2012 reported OR 4.28 for clinical pregnancy from 3 small RCTs; ESHRE 2022 recommends against extended GnRH-agonist pretreatment before ART because the benefit for live birth is uncertain (same position already adopted in D04-005 and KN-077). The same topic's Know Cold item and board trap already say this.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the beneﬁt is uncertain (Georgiou et al., 2019; Cao et al., 2020; Kaponis et al., 2020)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 23,
+    "finding": "D04-F003",
+    "asset": "TS-D04-09",
+    "verdict": "CONFIRMED",
+    "old": "GnRH agonist pretreatment 3-6 months before IVF (OR 4.28 for pregnancy) may be a less morbid alternative to radical surgery for improving the pelvic environment.",
+    "new": "GnRH agonist pretreatment 3-6 months before IVF (historical OR 4.28 for clinical pregnancy) is not recommended by ESHRE 2022 because the live-birth benefit is uncertain.",
+    "why": "Pretreatment was offered as an alternative to surgery for deep endometriosis; no source supports that use and ESHRE 2022 advises against extended pretreatment before ART.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the beneﬁt is uncertain (Georgiou et al., 2019; Cao et al., 2020; Kaponis et al., 2020)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 24,
+    "finding": "D04-F003",
+    "asset": "TS-D04-09",
+    "verdict": "CONFIRMED",
+    "old": "GnRH agonist pretreatment 3-6 months may be a less morbid alternative to radical DIE surgery for improving IVF environment (OR 4.28)",
+    "new": "GnRH agonist pretreatment 3-6 months before IVF: historical OR 4.28 for clinical pregnancy; not recommended by ESHRE 2022 (live-birth benefit uncertain)",
+    "why": "Know Cold item restated the same unsupported recommendation.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the beneﬁt is uncertain (Georgiou et al., 2019; Cao et al., 2020; Kaponis et al., 2020)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 25,
+    "finding": "D04-F003",
+    "asset": "TS-D04-09",
+    "verdict": "CONFIRMED",
+    "old": "IVF (with possible GnRH agonist pretreatment) avoids",
+    "new": "IVF avoids",
+    "why": "Board-trap truth still paired IVF with GnRH-agonist pretreatment, which ESHRE 2022 does not recommend.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the beneﬁt is uncertain (Georgiou et al., 2019; Cao et al., 2020; Kaponis et al., 2020)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 26,
+    "finding": "D04-F003",
+    "asset": "TT-D04-01",
+    "verdict": "CONFIRMED",
+    "old": "Consider 3-6 months GnRH agonist",
+    "new": "Extended GnRH agonist pretreatment not recommended (ESHRE 2022)",
+    "why": "Management table recommended pretreatment at any stage for both age groups (two cells).",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the beneﬁt is uncertain (Georgiou et al., 2019; Cao et al., 2020; Kaponis et al., 2020)."
+    },
+    "all": true,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 27,
+    "finding": "D04-F003",
+    "asset": "TT-D04-01",
+    "verdict": "CONFIRMED",
+    "old": "OR 4.28 for clinical pregnancy (3 RCTs)",
+    "new": "Historical OR 4.28 for clinical pregnancy (3 small RCTs); live-birth benefit uncertain",
+    "why": "Evidence cell for the same table row; ASRM 2012 itself cautions that the trials are hard to extrapolate, and ESHRE 2022 judges the benefit uncertain.",
+    "source": {
+      "doc": "ASRM Endometriosis and infertility: a committee opinion (2012)",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "A summary of three randomized controlled trials that included a total of 165 women concluded that administration VOL. 98 NO. 3 / SEPTEMBER 2012 of GnRH agonists for a period of 3–6 months prior to IVF or ICSI in women with endometriosis increases the odds of clinical pregnancy (OR 4.28, 95% CI, 2.00 to 9.15) (52)."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The evidence cell correctly identifies the outcome, odds ratio and trial count. Record 26 gives the recommendation in both management cells."
+    }
+  },
+  {
+    "n": 28,
+    "finding": "D04-F003",
+    "asset": "TT-D04-01",
+    "verdict": "CONFIRMED",
+    "old": "Pre-IVF GnRH agonist 3-6 months: OR 4.28 for pregnancy (board favorite).",
+    "new": "Pre-IVF GnRH agonist 3-6 months: historical OR 4.28 for clinical pregnancy; not recommended by ESHRE 2022.",
+    "why": "Stated as established efficacy. ASRM 2012 reported OR 4.28 for clinical pregnancy from 3 small RCTs; ESHRE 2022 recommends against extended GnRH-agonist pretreatment before ART because the benefit for live birth is uncertain (same position already adopted in D04-005 and KN-077).",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the beneﬁt is uncertain (Georgiou et al., 2019; Cao et al., 2020; Kaponis et al., 2020)."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. This recall line gives the studied duration and a pregnancy OR. Calling it a board favorite implies neither a treatment recommendation nor a delivery effect."
+    }
+  },
+  {
+    "n": 29,
+    "finding": "D04-F003",
+    "asset": "TT-D04-02",
+    "verdict": "CONFIRMED",
+    "old": "Stop dienogest and proceed to IVF (with consideration of GnRH agonist pretreatment if clinical circumstances favor it)",
+    "new": "Stop dienogest and proceed to IVF",
+    "why": "The best-answer branch still built pretreatment into the plan, while its own feedback says ESHRE 2022 does not recommend it.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the beneﬁt is uncertain (Georgiou et al., 2019; Cao et al., 2020; Kaponis et al., 2020)."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The patient has moderate pelvic pain. The conditional branch and its feedback allow treatment for pain while rejecting extended suppression to improve live birth."
+    }
+  },
+  {
+    "n": 30,
+    "finding": "D04-F003",
+    "asset": "TT-D04-02",
+    "verdict": "CONFIRMED",
+    "old": "IVF (potentially with pre-IVF GnRH agonist) should be the primary approach.",
+    "new": "IVF should be the primary approach.",
+    "why": "Algorithm sentence kept pre-IVF agonist as part of the primary approach, two sentences after stating that ESHRE 2022 does not recommend it.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the beneﬁt is uncertain (Georgiou et al., 2019; Cao et al., 2020; Kaponis et al., 2020)."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The algorithm explicitly limits the optional short course to pain relief and advises against extended pretreatment for fertility. The parenthesis does not make suppression routine for patients aged 35 or older."
+    }
+  },
+  {
+    "n": 31,
+    "finding": "D04-F004",
+    "asset": "D04-004",
+    "verdict": "PARTLY",
+    "old": "During suppression, the patient CANNOT conceive.",
+    "new": "During suppression, fertility is essentially eliminated.",
+    "why": "ASRM says these treatments inhibit ovulation and that fertility is \"essentially eliminated\" during treatment; it does not call them contraceptive or say conception is impossible. Wording brought back to the source (the same domain, TS-D04-08, warns that dienogest is not a reliable contraceptive).",
+    "source": {
+      "doc": "ASRM Endometriosis and infertility: a committee opinion (2012)",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "In actuality, fertility is essentially eliminated during treatment because all medical treatments for endometriosis inhibit ovulation."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 32,
+    "finding": "D04-F004",
+    "asset": "TS-D04-08",
+    "verdict": "PARTLY",
+    "old": "and they suppress ovulation, making conception impossible during treatment.",
+    "new": "and they inhibit ovulation, so fertility is essentially eliminated during treatment.",
+    "why": "ASRM says these treatments inhibit ovulation and that fertility is \"essentially eliminated\" during treatment; it does not call them contraceptive or say conception is impossible. Wording brought back to the source (the same domain, TS-D04-08, warns that dienogest is not a reliable contraceptive).",
+    "source": {
+      "doc": "ASRM Endometriosis and infertility: a committee opinion (2012)",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "In actuality, fertility is essentially eliminated during treatment because all medical treatments for endometriosis inhibit ovulation."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 33,
+    "finding": "D04-F004",
+    "asset": "TT-D04-01",
+    "verdict": "PARTLY",
+    "old": "They also suppress ovulation, meaning the patient cannot conceive while on treatment.",
+    "new": "They also inhibit ovulation, so fertility is essentially eliminated while on treatment.",
+    "why": "ASRM says these treatments inhibit ovulation and that fertility is \"essentially eliminated\" during treatment; it does not call them contraceptive or say conception is impossible. Wording brought back to the source (the same domain, TS-D04-08, warns that dienogest is not a reliable contraceptive).",
+    "source": {
+      "doc": "ASRM Endometriosis and infertility: a committee opinion (2012)",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "In actuality, fertility is essentially eliminated during treatment because all medical treatments for endometriosis inhibit ovulation."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 34,
+    "finding": "D04-F004",
+    "asset": "TT-D04-02",
+    "verdict": "PARTLY",
+    "old": "the treatments that effectively manage endometriosis pain are contraceptive and do not improve fertility, while the treatments that improve fertility do not directly address pain",
+    "new": "suppressive hormonal treatments for endometriosis pain inhibit ovulation and do not improve fertility, while SO/IUI and IVF target fertility",
+    "why": "ASRM says these treatments inhibit ovulation and that fertility is \"essentially eliminated\" during treatment; it does not call them contraceptive or say conception is impossible. Wording brought back to the source (the same domain, TS-D04-08, warns that dienogest is not a reliable contraceptive).",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "The options for treatment of endometriosis-associated pain symptoms include analgesics, medical treatments and surgery.\nNon-pharmacological treatments are also discussed. For management of endometriosis-associated infertility, surgical treatment and/or medically assisted reproduction are feasible."
+    },
+    "authorNew": "the treatments that effectively manage endometriosis pain inhibit ovulation and do not improve fertility",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. Surgery can relieve pain and improve fertility, so both universal claims fail. Limiting the comparison to suppressive hormones and SO/IUI or IVF also matches the settled summary in record 35."
+    }
+  },
+  {
+    "n": 35,
+    "finding": "D04-F004",
+    "asset": "TT-D04-02",
+    "verdict": "PARTLY",
+    "old": "pain medications are contraceptive; fertility treatments do not address pain.",
+    "new": "suppressive hormonal treatments inhibit ovulation, while SO/IUI and IVF target fertility.",
+    "why": "ASRM says these treatments inhibit ovulation and that fertility is \"essentially eliminated\" during treatment; it does not call them contraceptive or say conception is impossible. Wording brought back to the source (the same domain, TS-D04-08, warns that dienogest is not a reliable contraceptive).",
+    "source": {
+      "doc": "ASRM Endometriosis and infertility: a committee opinion (2012)",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "In actuality, fertility is essentially eliminated during treatment because all medical treatments for endometriosis inhibit ovulation."
+    },
+    "authorNew": "suppressive pain treatments inhibit ovulation; fertility treatments do not address pain.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The summary explicitly lists surgery as a fertility treatment immediately before denying that any fertility treatment addresses pain. The author corrects the first clause only. I retain my wording for both clauses."
+    }
+  },
+  {
+    "n": 36,
+    "finding": "D04-F005",
+    "asset": "D04-006",
+    "verdict": "CONFIRMED",
+    "old": "(a 44% reduction in success)",
+    "new": "(44% lower odds of pregnancy)",
+    "why": "OR 0.56 is an odds ratio for pregnancy, not a 44% reduction in success rate.",
+    "source": {
+      "doc": "Barnhart K, Dunsmoor-Su R, Coutifaris C. Effect of endometriosis on in vitro fertilization. Fertil Steril 2002;77:1148-55",
+      "file": "PubMed abstract, PMID 12057720 (paper not in src/)",
+      "quote": "The chance of achieving pregnancy was significantly lower for endometriosis patients (odds ratio, 0.56; 95% confidence interval, 0.44-0.70) when compared with tubal factor controls. [...] resulting in a pregnancy rate that is almost one half that of women with other indications for IVF."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 37,
+    "finding": "D04-F005",
+    "asset": "D04-006",
+    "verdict": "CONFIRMED",
+    "old": "The 44% reduction vs. tubal factor proves",
+    "new": "The 44% lower odds of pregnancy vs. tubal factor suggest",
+    "why": "Same figure in the pearl: odds of pregnancy, not a rate reduction.",
+    "source": {
+      "doc": "Barnhart K, Dunsmoor-Su R, Coutifaris C. Effect of endometriosis on in vitro fertilization. Fertil Steril 2002;77:1148-55",
+      "file": "PubMed abstract, PMID 12057720 (paper not in src/)",
+      "quote": "The chance of achieving pregnancy was significantly lower for endometriosis patients (odds ratio, 0.56; 95% confidence interval, 0.44-0.70) when compared with tubal factor controls. [...] resulting in a pregnancy rate that is almost one half that of women with other indications for IVF."
+    },
+    "authorNew": "The 44% lower odds of pregnancy vs. tubal factor proves",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The OR describes an association in observational studies. The revised pearl still claims that this comparison proves a mechanism beyond anatomy. Barnhart explicitly frames the mechanism as an inference."
+    }
+  },
+  {
+    "n": 38,
+    "finding": "D04-F005",
+    "asset": "D04-029",
+    "verdict": "CONFIRMED",
+    "old": "The OR 0.56 vs. tubal factor means that for every 100 tubal factor patients who achieve a live birth from IVF, approximately 56 endometriosis patients would.",
+    "new": "The OR 0.56 vs. tubal factor is an odds ratio for pregnancy, not live birth; the meta-analysis authors summarized it as a pregnancy rate almost one half that of women with other indications for IVF.",
+    "why": "The explanation converted an odds ratio for pregnancy into live-birth counts. The endpoint was pregnancy, and the only rate statement in the paper is the authors' own summary.",
+    "source": {
+      "doc": "Barnhart K, Dunsmoor-Su R, Coutifaris C. Effect of endometriosis on in vitro fertilization. Fertil Steril 2002;77:1148-55",
+      "file": "PubMed abstract, PMID 12057720 (paper not in src/)",
+      "quote": "The chance of achieving pregnancy was significantly lower for endometriosis patients (odds ratio, 0.56; 95% confidence interval, 0.44-0.70) when compared with tubal factor controls. [...] resulting in a pregnancy rate that is almost one half that of women with other indications for IVF."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 39,
+    "finding": "D04-F005",
+    "asset": "TS-D04-04",
+    "verdict": "CONFIRMED",
+    "old": "for delivery with endometriosis compared to tubal factor infertility. This means women with endometriosis have roughly half the delivery rate per IVF cycle compared to women with tubal factor -- a clinically meaningful reduction.",
+    "new": "for pregnancy with endometriosis compared to tubal factor infertility. The authors summarized this as a pregnancy rate almost one half that of women with other indications for IVF -- a clinically meaningful reduction.",
+    "why": "Endpoint was pregnancy (ASRM: \"lower pregnancy rates with IVF ... OR 0.56\"), not delivery; the \"half\" statement is kept only as the authors' summary of pregnancy rate.",
+    "source": {
+      "doc": "Barnhart K, Dunsmoor-Su R, Coutifaris C. Effect of endometriosis on in vitro fertilization. Fertil Steril 2002;77:1148-55",
+      "file": "PubMed abstract, PMID 12057720 (paper not in src/)",
+      "quote": "The chance of achieving pregnancy was significantly lower for endometriosis patients (odds ratio, 0.56; 95% confidence interval, 0.44-0.70) when compared with tubal factor controls. [...] resulting in a pregnancy rate that is almost one half that of women with other indications for IVF."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 40,
+    "finding": "D04-F005",
+    "asset": "TS-D04-04",
+    "verdict": "CONFIRMED",
+    "old": "roughly HALF the delivery rate",
+    "new": "odds of PREGNANCY, not delivery (authors' summary: pregnancy rate almost one half)",
+    "why": "Know Cold item repeated the delivery-rate reading of an odds ratio for pregnancy.",
+    "source": {
+      "doc": "ASRM Endometriosis and infertility: a committee opinion (2012)",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "This is in contrast to a meta-analysis VOL. 98 NO. 3 / SEPTEMBER 2012 Fertility and Sterility® of observational studies which found that women with endometriosis-associated infertility had lower pregnancy rates with IVF than those with tubal factor infertility (OR 0.56; 95% CI, 0.44 to 0.70) (46)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 41,
+    "finding": "D04-F005",
+    "asset": "TT-D04-03",
+    "verdict": "CONFIRMED",
+    "old": "for pregnancy and delivery.",
+    "new": "for pregnancy.",
+    "why": "The meta-analysis outcome was pregnancy; no delivery odds ratio is reported.",
+    "source": {
+      "doc": "ASRM Endometriosis and infertility: a committee opinion (2012)",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "This is in contrast to a meta-analysis VOL. 98 NO. 3 / SEPTEMBER 2012 Fertility and Sterility® of observational studies which found that women with endometriosis-associated infertility had lower pregnancy rates with IVF than those with tubal factor infertility (OR 0.56; 95% CI, 0.44 to 0.70) (46)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 42,
+    "finding": "D04-F006",
+    "asset": "D04-006",
+    "verdict": "CONFIRMED",
+    "old": "Overall IVF delivery rates with endometriosis: 44.6% (<35 years) to 14.9% (41-42 years). Average delivery rate: 33.2% across all diagnoses.",
+    "new": "Overall IVF delivery rates per retrieval (all infertile women, not endometriosis-specific): 44.6% (<35 years) to 14.9% (41-42 years). Average delivery rate per retrieval: 33.2% for all diagnoses vs. 39.1% for endometriosis in unadjusted registry data.",
+    "why": "The age-specific rates are the overall registry rates for all infertile women, not rates in endometriosis; the registry average for endometriosis (39.1%) was omitted.",
+    "source": {
+      "doc": "ASRM Endometriosis and infertility: a committee opinion (2012)",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "A recent report on in vitro fertilization-embryo transfer (IVFET) outcomes in the United States indicates that the overall delivery rate per retrieval in infertile women ranges from 44.6% in those under 35 years of age to 14.9% in those 41– 42 years of age. The average delivery rate per retrieval for all diagnoses was 33.2%, compared with 39.1% for women with endometriosis (45)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 43,
+    "finding": "D04-F006",
+    "asset": "D04-006",
+    "verdict": "CONFIRMED",
+    "old": "The age-stratified delivery rates (44.6% under 35 to 14.9% at 41-42) follow the expected age-related decline but start from a lower baseline than non-endometriosis IVF.",
+    "new": "The age-stratified delivery rates (44.6% under 35 to 14.9% at 41-42) are overall registry figures for all infertile women; in the same unadjusted report the average was 39.1% for endometriosis versus 33.2% for all diagnoses, a contrast with the meta-analysis that ASRM suggests may be due to confounding (for example, younger age) and to non-adjudicated registry data.",
+    "why": "The registry figures do not show a lower baseline in endometriosis; in the registry the endometriosis average was higher, which ASRM suggests may reflect confounding.",
+    "source": {
+      "doc": "ASRM Endometriosis and infertility: a committee opinion (2012)",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "The discrepancy between the results from the meta-analysis and the Society for Assisted Reproductive Technology (SART) data may be due to confounding variables from unadjusted analyses (for example, women with endometriosis that undergo IVF may be younger than women that undergo IVF for other reasons) and bias resulting from use of non-adjudicated data collected in a registry (45)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 44,
+    "finding": "D04-F006",
+    "asset": "TS-D04-04",
+    "verdict": "CONFIRMED",
+    "old": "For endometriosis specifically, the average delivery rate across all age groups is approximately 33.2% compared to 39.1% for all diagnoses combined (which includes a significant proportion of tubal factor, the comparator).",
+    "new": "For endometriosis specifically, the average delivery rate per retrieval was 39.1% compared to 33.2% for all diagnoses combined; ASRM suggests this contrast with the meta-analysis may be due to confounding in unadjusted registry data (for example, younger age of women with endometriosis).",
+    "why": "The two percentages were assigned to the wrong groups: 33.2% is all diagnoses and 39.1% is endometriosis.",
+    "source": {
+      "doc": "ASRM Endometriosis and infertility: a committee opinion (2012)",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "A recent report on in vitro fertilization-embryo transfer (IVFET) outcomes in the United States indicates that the overall delivery rate per retrieval in infertile women ranges from 44.6% in those under 35 years of age to 14.9% in those 41– 42 years of age. The average delivery rate per retrieval for all diagnoses was 33.2%, compared with 39.1% for women with endometriosis (45)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 45,
+    "finding": "D04-F006",
+    "asset": "TS-D04-04",
+    "verdict": "CONFIRMED",
+    "old": "Endometriosis average delivery rate: 33.2% vs 39.1% all diagnoses",
+    "new": "Registry average delivery rate per retrieval: 39.1% endometriosis vs 33.2% all diagnoses (unadjusted)",
+    "why": "Know Cold item carried the same reversal.",
+    "source": {
+      "doc": "ASRM Endometriosis and infertility: a committee opinion (2012)",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "A recent report on in vitro fertilization-embryo transfer (IVFET) outcomes in the United States indicates that the overall delivery rate per retrieval in infertile women ranges from 44.6% in those under 35 years of age to 14.9% in those 41– 42 years of age. The average delivery rate per retrieval for all diagnoses was 33.2%, compared with 39.1% for women with endometriosis (45)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 46,
+    "finding": "D04-F006",
+    "asset": "TT-D04-03",
+    "verdict": "CONFIRMED",
+    "old": "Overall delivery rates per retrieval range from 44.6% in women under 35 to 14.9% at ages 41-42, which, while reduced compared to tubal factor, still represents the best available success rates for these patients.",
+    "new": "Overall delivery rates per retrieval in the registry range from 44.6% in women under 35 to 14.9% at ages 41-42 for all infertile women; these figures are not endometriosis-specific, and the unadjusted registry average was higher for endometriosis (39.1%) than for all diagnoses (33.2%).",
+    "why": "The age-specific rates were presented as endometriosis rates that are \"reduced compared to tubal factor\"; they are overall rates for all infertile women.",
+    "source": {
+      "doc": "ASRM Endometriosis and infertility: a committee opinion (2012)",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "A recent report on in vitro fertilization-embryo transfer (IVFET) outcomes in the United States indicates that the overall delivery rate per retrieval in infertile women ranges from 44.6% in those under 35 years of age to 14.9% in those 41– 42 years of age. The average delivery rate per retrieval for all diagnoses was 33.2%, compared with 39.1% for women with endometriosis (45)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 47,
+    "finding": "D04-F007",
+    "asset": "D04-028",
+    "verdict": "PARTLY",
+    "old": "The 3 cm endometrioma is below the consideration threshold for removal and should not impede retrieval.",
+    "new": "The 3 cm endometrioma does not require removal before IVF and should not impede retrieval.",
+    "why": "The explanation reasoned from a size threshold that the same card's answer calls historical.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Surgery for endometrioma prior to ART can be considered to improve endometriosis-associated pain or accessibility of follicles."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 48,
+    "finding": "D04-F007",
+    "asset": "TT-D04-01",
+    "verdict": "PARTLY",
+    "old": "Endometrioma >4cm",
+    "new": "Endometrioma with pain or impaired follicle access",
+    "why": "Size was still used as a current decision branch. ESHRE 2022 advises against routine endometrioma surgery before ART and names pain or follicle access as the reasons to consider it; ASRM 2012 itself notes that no study has evaluated the effect of endometrioma size. Aligned with KN-082 and the rest of the tutorial.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Surgery for endometrioma prior to ART can be considered to improve endometriosis-associated pain or accessibility of follicles."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 49,
+    "finding": "D04-F007",
+    "asset": "TT-D04-01",
+    "verdict": "PARTLY",
+    "old": "Excision preferred over drainage; decreases ovarian volume",
+    "new": "Excision preferred over drainage and decreases ovarian volume; no routine pre-ART surgery (ESHRE 2022), >4 cm is the historical ASRM 2012 threshold",
+    "why": "Size was still used as a current decision branch. ESHRE 2022 advises against routine endometrioma surgery before ART and names pain or follicle access as the reasons to consider it; ASRM 2012 itself notes that no study has evaluated the effect of endometrioma size. Aligned with KN-082 and the rest of the tutorial.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Clinicians are not recommended to routinely perform surgery for ovarian endometrioma prior to ART to improve live birth rates, as the current evidence shows no beneﬁt and surgery is likely to have a negative impact on ovarian reserve"
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> REJECT",
+      "decision": "rejected",
+      "note": "Both reviewers: the original should stand. Record 48 corrects the indication. The separate evidence cell remains accurate about ovarian volume and about the operative preference. ASRM 2012, lines 623–625, explicitly prefers resection to drainage."
+    }
+  },
+  {
+    "n": 50,
+    "finding": "D04-F007",
+    "asset": "TT-D04-01",
+    "verdict": "PARTLY",
+    "old": "Endometrioma: excision preferred over drainage; >4 cm consider removal.",
+    "new": "Endometrioma: excision preferred over drainage; no routine removal before ART (ESHRE 2022), and the >4 cm threshold (ASRM 2012) is historical.",
+    "why": "Size was still used as a current decision branch. ESHRE 2022 advises against routine endometrioma surgery before ART and names pain or follicle access as the reasons to consider it; ASRM 2012 itself notes that no study has evaluated the effect of endometrioma size. Aligned with KN-082 and the rest of the tutorial.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Clinicians are not recommended to routinely perform surgery for ovarian endometrioma prior to ART to improve live birth rates, as the current evidence shows no beneﬁt and surgery is likely to have a negative impact on ovarian reserve"
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 51,
+    "finding": "D04-F007",
+    "asset": "TT-D04-04",
+    "verdict": "PARTLY",
+    "old": "No -- asymptomatic endometriomas under 4 cm before IVF do not have evidence supporting removal",
+    "new": "No -- asymptomatic endometriomas before IVF do not have evidence supporting removal",
+    "why": "Branch label tied the answer to a 4 cm cut-off that its own feedback calls historical.",
+    "source": {
+      "doc": "ASRM Endometriosis and infertility: a committee opinion (2012)",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "However, there are no studies evaluating impact of size of the endometrioma on outcome."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The branch correctly describes the asymptomatic 3.5 cm cyst in the vignette. It draws no conclusion about larger cysts, and the feedback expressly rejects a fixed cutoff."
+    }
+  },
+  {
+    "n": 52,
+    "finding": "D04-F007",
+    "asset": "TT-D04-04",
+    "verdict": "PARTLY",
+    "old": "<4 cm, asymptomatic, pre-IVF",
+    "new": "Asymptomatic, pre-IVF",
+    "why": "Size was still used as a current decision branch. ESHRE 2022 advises against routine endometrioma surgery before ART and names pain or follicle access as the reasons to consider it; ASRM 2012 itself notes that no study has evaluated the effect of endometrioma size. Aligned with KN-082 and the rest of the tutorial.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Clinicians are not recommended to routinely perform surgery for ovarian endometrioma prior to ART to improve live birth rates, as the current evidence shows no beneﬁt and surgery is likely to have a negative impact on ovarian reserve"
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 53,
+    "finding": "D04-F007",
+    "asset": "TT-D04-04",
+    "verdict": "PARTLY",
+    "old": ">4 cm, pre-IVF",
+    "new": "Cyst impeding follicle access, pre-IVF (historically >4 cm)",
+    "why": "Size was still used as a current decision branch. ESHRE 2022 advises against routine endometrioma surgery before ART and names pain or follicle access as the reasons to consider it; ASRM 2012 itself notes that no study has evaluated the effect of endometrioma size. Aligned with KN-082 and the rest of the tutorial.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Surgery for endometrioma prior to ART can be considered to improve endometriosis-associated pain or accessibility of follicles."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 54,
+    "finding": "D04-F008",
+    "asset": "D04-010",
+    "verdict": "PARTLY",
+    "old": "(CC/IUI or gonadotropin/IUI)",
+    "new": "(clomiphene or letrozole with IUI, typically 3 or 4 cycles, then IVF if unsuccessful)",
+    "why": "For unexplained infertility the ASRM 2020 guideline recommends oral-agent OS-IUI followed by IVF and recommends against gonadotropin-IUI. The statement against diagnostic laparoscopy stands.",
+    "source": {
+      "doc": "ASRM Evidence-based treatments for couples with unexplained infertility: a guideline (2020)",
+      "file": "src/asrm_flow/PractG-2020-Evidence-based_treatments_for_couples_with_unexplained_infertility.txt",
+      "quote": "It is recommended that couples with unexplained infertility initially undergo a course (typically 3 or 4 cycles) of OS and IUI with oral agents. For those unsuccessful with OS and IUI treatments with oral agents, IVF is recommended rather than OS and IUI with gonadotropins."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 55,
+    "finding": "D04-F008",
+    "asset": "D04-025",
+    "verdict": "PARTLY",
+    "old": "either continued empiric treatment (SO/IUI for 3-4 cycles, which treats endometriosis-related subfertility empirically) or proceeding directly to IVF.",
+    "new": "empiric treatment (oral-agent SO/IUI for 3-4 cycles, which treats endometriosis-related subfertility empirically), with IVF if that course is unsuccessful.",
+    "why": "Immediate IVF was offered as an equal first step for a 30-year-old; ASRM 2020 recommends an initial course of oral-agent OS-IUI and does not support first-line IVF under 38.",
+    "source": {
+      "doc": "ASRM Evidence-based treatments for couples with unexplained infertility: a guideline (2020)",
+      "file": "src/asrm_flow/PractG-2020-Evidence-based_treatments_for_couples_with_unexplained_infertility.txt",
+      "quote": "Current evidence does not support IVF as a ﬁrst-line therapy for unexplained infertility over expectant management for 6 months or a limited course of treatment of OS with IUI in women <38 years of age."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 56,
+    "finding": "D04-F008",
+    "asset": "D04-025",
+    "verdict": "PARTLY",
+    "old": "Proceed with empiric SO and IUI or IVF rather than laparoscopy when unexplained infertility is asymptomatic and evaluation is normal",
+    "new": "Proceed with oral-agent SO and IUI, then IVF if needed, without routine diagnostic laparoscopy",
+    "why": "Keyed option brought into line with the corrected answer (sequence rather than either/or); it remains the only option that declines laparoscopy and treats.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2020-Evidence-based_treatments_for_couples_with_unexplained_infertility.txt",
+      "quote": "It is recommended that couples with unexplained infertility\ninitially undergo a course (typically 3 or 4 cycles) of OS and\nIUI with oral agents. For those unsuccessful with OS and IUI\ntreatments with oral agents, IVF is recommended rather\nthan OS and IUI with gonadotropins."
+    },
+    "authorNew": "Proceed with empiric SO and IUI, then IVF if needed, rather than laparoscopy",
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose agy's text. The shorter key gives the oral-agent sequence in record 55 and declines routine laparoscopy. At 94 characters versus 106–120 for the three distractors, it keeps the parallel “Proceed with” form without the 146-character key cue."
+    }
+  },
+  {
+    "n": 57,
+    "finding": "D04-F009",
+    "asset": "D04-020",
+    "verdict": "PARTLY",
+    "old": "Avoid prolonged clomiphene beyond about 7 cycles or 2,000 mg and move to letrozole, gonadotropins, or IVF",
+    "new": "Avoid prolonged clomiphene beyond 10 cycles and move to letrozole, gonadotropins, or IVF",
+    "why": "The keyed limit was the exposure stratum of a low-quality endometrial-cancer association, not a recommendation. The only limit ASRM 2024 recommends is to avoid prolonged use (>10 cycles).",
+    "source": {
+      "doc": "ASRM Fertility drugs and cancer: a guideline (2024)",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "Women should be informed that there does not appear to be an increased risk of breast cancer associated with ART treatments. Prolonged (>10 cycles) clomiphene use should be avoided (strength of evidence, B; strength of recommendation, weak/moderate)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 58,
+    "finding": "D04-F009",
+    "asset": "D04-020",
+    "verdict": "PARTLY",
+    "old": "Prolonged clomiphene use is associated with increased cancer risk at the following thresholds: Endometrial cancer: >2,000 mg cumulative dose or >7 treatment cycles (RR 1.69, 95% CI 1.16-2.47). Breast cancer: >10 cycles (meta-analysis). Thyroid cancer: heavy exposure (RR 2.29, 95% CI 1.08-4.82). This patient at 12 cycles and 2,400 mg has exceeded ALL thresholds. The recommended approach is to NOT use prolonged clomiphene and to transition",
+    "new": "Low-quality evidence links clomiphene exposure >2,000 mg or >7 cycles to endometrial cancer (RR 1.69 in separate analyses, 95% CI 1.16-2.47 for cycle count). A breast cancer signal underlies ASRM’s advice to avoid >10 cycles. ASRM reports a thyroid cancer association in one Danish cohort (RR 2.29, 95% CI 1.08-4.82) without a numeric cutoff. At 12 cycles and about 2,400 mg, this patient should transition",
+    "why": "The answer treated every observed association as a threshold not to be exceeded; ASRM 2024 gives one recommendation (>10 cycles) and describes the endometrial association as low-quality evidence probably explained by underlying risk factors.",
+    "source": {
+      "doc": "ASRM Fertility drugs and cancer: a guideline (2024)",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "Women should be informed that there does not appear to be an increased risk of breast cancer associated with ART treatments. Prolonged (>10 cycles) clomiphene use should be avoided (strength of evidence, B; strength of recommendation, weak/moderate)."
+    },
+    "authorNew": "is beyond these exposures. Of them, only the >10-cycle figure is an ASRM 2024 recommendation (prolonged clomiphene should be avoided); the approach is to transition",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The untouched opening still calls these thresholds, assigns the cycle-count CI to high dose as well, and puts the Danish estimate under heavy exposure. The two CIs differ. ASRM 2024, lines 798–814 and 885–887, gives one avoidance recommendation and reports the thyroid estimate for CC use. I retain t"
+    }
+  },
+  {
+    "n": 59,
+    "finding": "D04-F009",
+    "asset": "D04-020",
+    "verdict": "PARTLY",
+    "old": "For this patient who has exceeded all thresholds, immediate transition to alternative treatment is mandatory.",
+    "new": "For this patient, who is past the >10 cycles that ASRM 2024 advises avoiding, transition to alternative treatment is appropriate.",
+    "why": "\"Mandatory\" stopping thresholds are not in the guideline, which words its advice as a weak/moderate recommendation to avoid prolonged use.",
+    "source": {
+      "doc": "ASRM Fertility drugs and cancer: a guideline (2024)",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "Low-quality evidence suggests that exposure to CC as an ovary-stimulating drug in women with subfertility is associated with an increased risk of endometrial cancer, especially at cumulative doses of >2,000 mg and >7 cycles. This may largely be because of underlying risk factors in women who require treatment with CC, such as PCOS, rather than exposure to the drug itself."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 60,
+    "finding": "D04-F009",
+    "asset": "D04-020",
+    "verdict": "PARTLY",
+    "old": "Continuing clomiphene beyond 6-7 cycles without reassessing the treatment plan is the clinical error. Modern guidelines recommend letrozole as first-line and limit clomiphene to 3-6 cycles before escalating treatment.",
+    "new": "Continuing clomiphene cycle after cycle without reassessing the plan is the clinical error. Two different limits apply: escalation for lack of success comes early (typically after 3 or 4 oral-agent OS-IUI cycles in unexplained infertility, ASRM 2020), while the ASRM 2024 cancer precaution is against prolonged use (>10 cycles).",
+    "why": "The trap gave two further cycle limits (6-7 and 3-6) that are in neither guideline. Replaced by the two sourced figures, kept separate: treatment-failure escalation (ASRM 2020) and the cancer precaution (ASRM 2024).",
+    "source": {
+      "doc": "ASRM Evidence-based treatments for couples with unexplained infertility: a guideline (2020)",
+      "file": "src/asrm_flow/PractG-2020-Evidence-based_treatments_for_couples_with_unexplained_infertility.txt",
+      "quote": "It is recommended that couples with unexplained infertility initially undergo a course (typically 3 or 4 cycles) of OS and IUI with oral agents. For those unsuccessful with OS and IUI treatments with oral agents, IVF is recommended rather than OS and IUI with gonadotropins."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 61,
+    "finding": "D04-F009",
+    "asset": "KN-024",
+    "verdict": "PARTLY",
+    "old": ">2,000 mg cumulative or >7-10 cycles",
+    "new": ">2,000 mg cumulative or >7 cycles",
+    "why": "The value merged the endometrial-association stratum (>7 cycles) with the separate >10-cycle precaution; RR 1.69 belongs to >2,000 mg and >7 cycles.",
+    "source": {
+      "doc": "ASRM Fertility drugs and cancer: a guideline (2024)",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "Low-quality evidence suggests that exposure to CC as an ovary-stimulating drug in women with subfertility is associated with an increased risk of endometrial cancer, especially at cumulative doses of >2,000 mg and >7 cycles. This may largely be because of underlying risk factors in women who require treatment with CC, such as PCOS, rather than exposure to the drug itself."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 62,
+    "finding": "D04-F009",
+    "asset": "KN-024",
+    "verdict": "PARTLY",
+    "old": "Endometrial cancer risk RR 1.69 above this threshold",
+    "new": "Endometrial cancer RR 1.69 at this exposure (low-quality evidence, likely confounded); ASRM 2024 separately advises avoiding prolonged clomiphene (>10 cycles)",
+    "why": "Context now separates the observed association from the guideline precaution.",
+    "source": {
+      "doc": "ASRM Fertility drugs and cancer: a guideline (2024)",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "Women should be informed that there does not appear to be an increased risk of breast cancer associated with ART treatments. Prolonged (>10 cycles) clomiphene use should be avoided (strength of evidence, B; strength of recommendation, weak/moderate)."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. After record 61 the context correctly links RR 1.69 to the endometrial exposure groups without giving a stopping instruction. D01 record 80 proposes the identical optional expansion to this same field."
+    }
+  },
+  {
+    "n": 63,
+    "finding": "D04-F009",
+    "asset": "D04-030",
+    "verdict": "PARTLY",
+    "old": "Prolonged clomiphene use (>12 cycles) may carry independent risk.",
+    "new": "ASRM 2024 advises avoiding prolonged clomiphene use (>10 cycles), a precaution drawn from breast-cancer data.",
+    "why": "A >12-cycle ovarian-cancer threshold is in neither the ASRM 2024 guideline nor the 2019 Cochrane review the card cites; the guideline's precaution is >10 cycles and rests on a breast-cancer meta-analysis.",
+    "source": {
+      "doc": "ASRM Fertility drugs and cancer: a guideline (2024)",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "Women should be informed that there does not appear to be an increased risk of breast cancer associated with ART treatments. Prolonged (>10 cycles) clomiphene use should be avoided (strength of evidence, B; strength of recommendation, weak/moderate)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 64,
+    "finding": "D04-F009",
+    "asset": "D04-030",
+    "verdict": "PARTLY",
+    "old": " Limit clomiphene to no more than 6-12 cycles.",
+    "new": "",
+    "why": "No source gives a 6-12 cycle limit. Sentence deleted; the ASRM 2024 precaution (>10 cycles) is now stated two sentences earlier in the same answer.",
+    "source": {
+      "doc": "ASRM Fertility drugs and cancer: a guideline (2024)",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "Women should be informed that there does not appear to be an increased risk of breast cancer associated with ART treatments. Prolonged (>10 cycles) clomiphene use should be avoided (strength of evidence, B; strength of recommendation, weak/moderate)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 65,
+    "finding": "D04-F009",
+    "asset": "D04-030",
+    "verdict": "PARTLY",
+    "old": "particularly of clomiphene beyond 12 cycles",
+    "new": "particularly of clomiphene beyond 10 cycles",
+    "why": "Same figure in the explanation.",
+    "source": {
+      "doc": "ASRM Fertility drugs and cancer: a guideline (2024)",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "Women should be informed that there does not appear to be an increased risk of breast cancer associated with ART treatments. Prolonged (>10 cycles) clomiphene use should be avoided (strength of evidence, B; strength of recommendation, weak/moderate)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 66,
+    "finding": "D04-F009",
+    "asset": "D04-030",
+    "verdict": "PARTLY",
+    "old": "Limit clomiphene to 6-12 cycles",
+    "new": "Avoid prolonged clomiphene (>10 cycles; ASRM 2024)",
+    "why": "Same figure in the key numbers.",
+    "source": {
+      "doc": "ASRM Fertility drugs and cancer: a guideline (2024)",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "Women should be informed that there does not appear to be an increased risk of breast cancer associated with ART treatments. Prolonged (>10 cycles) clomiphene use should be avoided (strength of evidence, B; strength of recommendation, weak/moderate)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 67,
+    "finding": "D04-F010",
+    "asset": "D04-030",
+    "verdict": "CONFIRMED",
+    "old": "Women with bilateral endometriomas who have completed childbearing should be counseled about risk-reducing salpingo-oophorectomy, particularly if they have a family history of ovarian cancer.",
+    "new": "ESHRE 2022 advises against systematic cancer screening beyond population-based guidelines in women with endometriosis; screening according to local guidelines can be considered for those with additional risk factors such as a strong family history or specific germline mutations.",
+    "why": "No source recommends counseling about risk-reducing salpingo-oophorectomy for endometriomas, and TS-D04-11 in the same domain teaches the opposite. Replaced with what ESHRE 2022 says about extra surveillance and family history.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "In women with endometriosis, clinicians should not systematically perform cancer screening beyond the existing population-based cancer screening guidelines (Kvaskoff et al., 2021). [...] Clinicians can consider cancer screening according to local guidelines in individual patients that have additional risk factors, e.g. strong family history, speciﬁc germline mutations."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 68,
+    "finding": "D04-F011",
+    "asset": "D04-032",
+    "verdict": "CONFIRMED",
+    "old": "Miscarriage risk in endometriosis has been debated -- the ASRM committee opinion notes that miscarriage in PCOS is NOT increased above other subfertile populations, and a similar principle applies to endometriosis: the subfertility itself (not the endometriosis per se) is the confounding factor.",
+    "new": "Miscarriage risk in endometriosis has been debated: ESHRE 2022 states that there may be an increased risk of first-trimester miscarriage and ectopic pregnancy, and the ASRM committee opinion notes that it is not clear whether the obstetric associations reflect the endometriosis, the resulting infertility, or ART.",
+    "why": "The ASRM endometriosis opinion says nothing about miscarriage in PCOS, and the analogy was used to dismiss an association that ESHRE 2022 asks clinicians to be aware of. The causal caveat is kept in ASRM's own words (quote: \"It is not clear if these associations are related to the endometriosis, the resulting infertility, or the ART treatment therapy\").",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Clinicians should be aware that there may be an increased risk of ﬁrst trimester miscarriage and ectopic pregnancy in women with endometriosis (Leone Roberti Maggiore et al., 2016; Santulli et al., 2016; Kohl Schwartz et al., 2017; Saraswat et al., 2017; Yong et al., 2020)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 69,
+    "finding": "D04-F012",
+    "asset": "D04-038",
+    "verdict": "CONFIRMED",
+    "old": "which evaluates the functional status of the best remaining tube-ovary-fimbrial unit on each side.",
+    "new": "which rates the postoperative function of the tube, fimbria, and ovary on each side.",
+    "why": "The card described the least function score as the \"best remaining\" unit and the \"highest\" combination, the reverse of what the score is. The abstract defines it as the sum, over both sides, of the post-intervention function scores of tube, fimbria and ovary; the per-side lowest value is what \"least function\" denotes (see Open questions: the scoring form itself is not in src/).",
+    "source": {
+      "doc": "Adamson GD, Pasta DJ. Endometriosis fertility index. Fertil Steril 2010;94:1609-15 (abstract)",
+      "file": "src/seminal_abstracts/batch_1.txt",
+      "quote": "RESULT(S): A statistically significant variable used to create the EFI was the least function score (i.e., the sum of those scores determined intraoperatively after surgical intervention that describe the function of the tube, fimbria, and ovary on both sides)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 70,
+    "finding": "D04-F012",
+    "asset": "D04-038",
+    "verdict": "CONFIRMED",
+    "old": ", and ovary (0-4), taking the highest bilateral combination.",
+    "new": ", and ovary (0-4) after the surgical intervention, taking the lowest score on each side and summing left and right (0-8).",
+    "why": "The card described the least function score as the \"best remaining\" unit and the \"highest\" combination, the reverse of what the score is. The abstract defines it as the sum, over both sides, of the post-intervention function scores of tube, fimbria and ovary; the per-side lowest value is what \"least function\" denotes (see Open questions: the scoring form itself is not in src/).",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_abstracts/batch_1.txt",
+      "quote": "A statistically significant variable used to create the EFI was the \nleast function score (i.e., the sum of those scores determined intraoperatively \nafter surgical intervention that describe the function of the tube, fimbria, and \novary on both sides)."
+    },
+    "authorNew": ", and ovary (0-4) after the surgical intervention and is the sum of the least-function scores of the two sides.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. The local abstract defines a postoperative sum. For this bilateral case the full methods specify “the sum of the lowest function score on each side” (https://www.eege.gr/articlefiles/guidelines/Endometriosis-Fertility-Index-2010.pdf#page=2), resolving which of the three ratings enters each side’s score."
+    }
+  },
+  {
+    "n": 71,
+    "finding": "D04-F013",
+    "asset": "TS-D04-06",
+    "verdict": "CONFIRMED",
+    "old": "demonstrating that endometriomas are associated with multifocal deep vaginal, intestinal, and ureteric lesions in 17-44% of endometriosis patients.",
+    "new": "for endometriomas being a marker for deep endometriosis and for multifocal deep vaginal, intestinal, and ureteric lesions; the 17-44% in that document is the reported prevalence of endometriomas among women with endometriosis.",
+    "why": "In the source, 17-44% is how often endometriomas are found in women with endometriosis (Busacca and Vignali 2003), not how often they are accompanied by deep disease.",
+    "source": {
+      "doc": "ESGE/ESHRE/WES recommendations for the surgical treatment of endometriosis, Part 1: ovarian endometrioma (2017)",
+      "file": "src/eshre_flow/ESHRE-2017-Endometriosis_Surgery_Part1.txt",
+      "quote": "Although their exact prevalence and incidence are not known, they have been reported in 17–44% of women with endometriosis (Busacca and Vignali, 2003). The presence of ovarian endometriomas has been reported as being a marker for deep endometriosis (Redwine, 1999) and multifocal deep vaginal, intestinal and ureteric lesions (Chapron et al., 2009)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "AMEND -> AMEND",
+      "decision": "accepted",
+      "note": "Reviewers differed; vetting kept the author's text. The 17–44% figure measures endometrioma prevalence among women with endometriosis. The author separates it from the qualitative association with deep lesions and agrees with record 72."
+    }
+  },
+  {
+    "n": 72,
+    "finding": "D04-F013",
+    "asset": "TS-D04-06",
+    "verdict": "CONFIRMED",
+    "old": "endometriomas are a marker for deep endometriosis in 17-44% of cases",
+    "new": "endometriomas (reported in 17-44% of women with endometriosis) are a marker for deep endometriosis",
+    "why": "Know Cold item carried the same misattributed percentage.",
+    "source": {
+      "doc": "ESGE/ESHRE/WES recommendations for the surgical treatment of endometriosis, Part 1: ovarian endometrioma (2017)",
+      "file": "src/eshre_flow/ESHRE-2017-Endometriosis_Surgery_Part1.txt",
+      "quote": "Although their exact prevalence and incidence are not known, they have been reported in 17–44% of women with endometriosis (Busacca and Vignali, 2003). The presence of ovarian endometriomas has been reported as being a marker for deep endometriosis (Redwine, 1999) and multifocal deep vaginal, intestinal and ureteric lesions (Chapron et al., 2009)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 73,
+    "finding": "D04-F014",
+    "asset": "TS-D04-08",
+    "verdict": "PARTLY",
+    "old": "With add-back, GnRH agonist therapy can be extended safely beyond 6 months -- studies have demonstrated maintained efficacy with preserved BMD for up to 2 years. The Hornstein draw-back study showed that norethindrone acetate 5 mg daily with leuprolide fully prevented bone loss while maintaining pain relief comparable to leuprolide alone.",
+    "new": "With add-back, GnRH agonist therapy can be extended beyond 6 months: the Lupron Add-Back Study (Hornstein 1998), a 1-year trial, showed that norethindrone acetate 5 mg daily with leuprolide preserved bone density at 52 weeks (versus a 6.3% loss with leuprolide alone) while pelvic pain scores improved in all groups. ESHRE 2022 notes that evidence on the duration of GnRH agonist treatment is limited.",
+    "why": "The trial this topic names treated for 12 months; its 24-month figure is follow-up after the end of therapy (Surrey and Hornstein 2002, PMID 11978277: bone density measured \"for up to 12 and 24 months post-therapy\"). \"Safely beyond 12 months\" and \"up to 2 years\" are not supported by it, and ESHRE 2022 says evidence on duration is limited. The US label limit the finding cites could not be checked (no label text in src/).",
+    "source": {
+      "doc": "Hornstein MD, Surrey ES, Weisberg GW, Casino LA. Leuprolide acetate depot and hormonal add-back in endometriosis: a 12-month study. Obstet Gynecol 1998;91:16-24",
+      "file": "PubMed abstract, PMID 9464714 (paper not in src/)",
+      "quote": "Two hundred and one patients were enrolled in this multicenter, randomized, double-blind, 1-year trial. [...] Group A experienced a 6.3 +/- 2.3% (P < or = .001) loss in bone density after 52 weeks of treatment, whereas bone density was preserved in all three add-back groups."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "AMEND -> AMEND",
+      "decision": "accepted",
+      "note": "Vetting set this aside for want of the drug label in the working set. The editor applied the author's text: both reviewers confirmed from the trial reports that treatment lasted 12 months and that the 24-month figure is follow-up after therapy."
+    }
+  },
+  {
+    "n": 74,
+    "finding": "D04-F014",
+    "asset": "TS-D04-08",
+    "verdict": "PARTLY",
+    "old": "Norethindrone 5 mg; extends to >12 months",
+    "new": "Norethindrone acetate 5 mg; extends to 12 months",
+    "why": "The trial this topic names treated for 12 months; its 24-month figure is follow-up after the end of therapy (Surrey and Hornstein 2002, PMID 11978277: bone density measured \"for up to 12 and 24 months post-therapy\"). \"Safely beyond 12 months\" and \"up to 2 years\" are not supported by it, and ESHRE 2022 says evidence on duration is limited. The US label limit the finding cites could not be checked (no label text in src/).",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "It is recommended to prescribe women GnRH agonists to reduce endometriosis-associated pain, although evidence is limited regarding dosage or duration of treatment (Brown et al., 2010; Tang et al., 2017)."
+    },
+    "authorNew": "Norethindrone 5 mg; extends to 12 months",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Author's correction of the duration, with the formulation the trial used (both reviewers)."
+    }
+  },
+  {
+    "n": 75,
+    "finding": "D04-F014",
+    "asset": "TS-D04-08",
+    "verdict": "PARTLY",
+    "old": "with add-back: safely extended >12 months",
+    "new": "with add-back: extended to 12 months (trial data)",
+    "why": "The trial this topic names treated for 12 months; its 24-month figure is follow-up after the end of therapy (Surrey and Hornstein 2002, PMID 11978277: bone density measured \"for up to 12 and 24 months post-therapy\"). \"Safely beyond 12 months\" and \"up to 2 years\" are not supported by it, and ESHRE 2022 says evidence on duration is limited. The US label limit the finding cites could not be checked (no label text in src/).",
+    "source": {
+      "doc": "Hornstein MD, Surrey ES, Weisberg GW, Casino LA. Leuprolide acetate depot and hormonal add-back in endometriosis: a 12-month study. Obstet Gynecol 1998;91:16-24",
+      "file": "PubMed abstract, PMID 9464714 (paper not in src/)",
+      "quote": "Two hundred and one patients were enrolled in this multicenter, randomized, double-blind, 1-year trial. [...] Group A experienced a 6.3 +/- 2.3% (P < or = .001) loss in bone density after 52 weeks of treatment, whereas bone density was preserved in all three add-back groups."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "AMEND -> AMEND",
+      "decision": "accepted",
+      "note": "Vetting set this aside for want of the drug label; the editor applied the author's text, which limits the statement to the trial's 12 months."
+    }
+  },
+  {
+    "n": 76,
+    "finding": "D04-F014",
+    "asset": "TS-D04-08",
+    "verdict": "PARTLY",
+    "old": "With norethindrone 5 mg add-back, treatment can safely extend beyond 12 months with preserved BMD.",
+    "new": "With norethindrone acetate 5 mg add-back, BMD was preserved through 12 months of treatment in the Lupron Add-Back Study.",
+    "why": "The trial this topic names treated for 12 months; its 24-month figure is follow-up after the end of therapy (Surrey and Hornstein 2002, PMID 11978277: bone density measured \"for up to 12 and 24 months post-therapy\"). \"Safely beyond 12 months\" and \"up to 2 years\" are not supported by it, and ESHRE 2022 says evidence on duration is limited. The US label limit the finding cites could not be checked (no label text in src/).",
+    "source": {
+      "doc": "Hornstein MD, Surrey ES, Weisberg GW, Casino LA. Leuprolide acetate depot and hormonal add-back in endometriosis: a 12-month study. Obstet Gynecol 1998;91:16-24",
+      "file": "PubMed abstract, PMID 9464714 (paper not in src/)",
+      "quote": "Two hundred and one patients were enrolled in this multicenter, randomized, double-blind, 1-year trial. [...] Group A experienced a 6.3 +/- 2.3% (P < or = .001) loss in bone density after 52 weeks of treatment, whereas bone density was preserved in all three add-back groups."
+    },
+    "authorNew": "With norethindrone 5 mg add-back, BMD was preserved through 12 months of treatment in the Lupron Add-Back Study.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Author's correction with the formulation the trial used (both reviewers)."
+    }
+  },
+  {
+    "n": 77,
+    "finding": "D04-F015",
+    "asset": "TS-D04-08",
+    "verdict": "CONFIRMED",
+    "old": "(Myfembree, FDA-approved 2022 for uterine fibroids, with endometriosis data accumulating)",
+    "new": "(Myfembree, approved in the USA for moderate to severe endometriosis-associated pain in premenopausal women after the phase 3 SPIRIT 1 and 2 trials)",
+    "why": "The text presented the endometriosis indication as still investigational. The combination is approved in the USA for endometriosis-associated pain on the basis of two phase 3 trials. Approval years are left out because no source available here states them (see Open questions).",
+    "source": {
+      "doc": "Blair HA. Relugolix/Estradiol/Norethisterone Acetate: A Review in Endometriosis-Associated Pain. Drugs 2024;84:449-457 (review; pivotal trials: Giudice LC et al., Lancet 2022;399:2267-79, PMID 35717987)",
+      "file": "PubMed abstract, PMID 38592603 (paper not in src/)",
+      "quote": "An oral fixed-dose combination of relugolix/estradiol/norethisterone (also known as norethindrone) acetate [Myfembree (USA); Ryeqo (EU)] (hereafter referred to as relugolix combination therapy) has been approved in the USA for the management of moderate to severe pain associated with endometriosis in premenopausal women"
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "AMEND -> AMEND",
+      "decision": "accepted",
+      "note": "Vetting set this aside for want of the label; the editor applied the author's text. Both reviewers confirmed the endometriosis indication; approval years are left out."
+    }
+  },
+  {
+    "n": 78,
+    "finding": "D04-F016",
+    "asset": "TS-D04-09",
+    "verdict": "CONFIRMED",
+    "old": "intrinsic (mucosal invasion)",
+    "new": "intrinsic (infiltration of the muscular layer, with or without reaching the lumen)",
+    "why": "Intrinsic ureteral endometriosis is defined by infiltration of the muscularis; mucosal involvement is not required.",
+    "source": {
+      "doc": "ESGE/ESHRE/WES recommendations for the surgical treatment of endometriosis, Part 2: deep endometriosis (2020)",
+      "file": "src/eshre_flow/ESHRE-2020-Endometriosis_Surgery_Part2.txt",
+      "quote": "The inﬁltration of its muscular layer with or without reaching the lumen is deﬁned as intrinsic ureteral endometriosis."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 79,
+    "finding": "D04-F017",
+    "asset": "TS-D04-12",
+    "verdict": "PARTLY",
+    "old": "Rising CA-125 in a patient with known endometriosis suggests disease progression or recurrence.",
+    "new": "This correlation has not been shown to help follow-up: ESHRE 2022 found no evidence of benefit from regular long-term monitoring for early detection of recurrence.",
+    "why": "The sentence implied a surveillance use. ESHRE 2022, citing the serial CA-125 studies (Pittaway 1990; Chen 1998), found no evidence that regular monitoring helps detect recurrence.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Follow-up and psychological support should be considered in women with conﬁrmed endometriosis, particularly deep and ovarian endometriosis, although there is currently no evidence of beneﬁt of regular long-term monitoring for early detection of recurrence, complications, or malignancy (Pittaway, 1990; Matalliotakis et al., 1994; Chen et al., 1998)."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "AMEND -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. A rise can raise suspicion without making scheduled testing useful. ESHRE addresses routine follow-up, and Chen’s recurrence observation in selected patients (https://pubmed.ncbi.nlm.nih.gov/9688246/) is compatible with record 80 on unreliable treatment monitoring."
+    }
+  },
+  {
+    "n": 80,
+    "finding": "D04-F017",
+    "asset": "TS-D04-12",
+    "verdict": "PARTLY",
+    "old": "ASRM does not recommend routine CA-125 measurement for endometriosis diagnosis (consistent with the principle that laparoscopy should not be performed in asymptomatic infertile women simply to diagnose endometriosis -- if the diagnostic test itself requires surgery, a poor serum test adds little value). The role of CA-125 is adjunctive: it may support clinical suspicion in patients with symptoms and imaging findings, and it can monitor treatment response in patients with established disease.",
+    "new": "ESHRE 2022 recommends against using blood biomarkers such as CA-125 to diagnose endometriosis. CA-125 is unreliable for monitoring treatment response.",
+    "why": "The topic recommended CA-125 as a diagnostic adjunct and for monitoring, contradicting its own ESHRE section and the Strong ESHRE recommendation against biomarker diagnosis.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Clinicians should not use measurement of biomarkers in endometrial tissue, blood, menstrual or uterine ﬂuids to diagnose endometriosis"
+    },
+    "authorNew": "ESHRE 2022 recommends against using blood biomarkers such as CA-125 to diagnose endometriosis, and CA-125 has no established role in monitoring treatment response.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The treatment-monitoring assertion conflicts with Chen’s finding that CA-125 was ineffective “for monitoring therapy” (https://pubmed.ncbi.nlm.nih.gov/9688246/). I retain the combined correction because the adjacent ASRM attribution is also wrong. ASRM 2012 addresses laparoscopy at lines 550–559 and"
+    }
+  },
+  {
+    "n": 81,
+    "finding": "D04-F017",
+    "asset": "TS-D04-12",
+    "verdict": "PARTLY",
+    "old": "imaging (TVS for endometriomas, MRI for DIE mapping), and laboratory markers (CA-125 as adjunct) to build",
+    "new": "and imaging (TVS for endometriomas, MRI for DIE mapping) to build",
+    "why": "CA-125 removed from the recommended diagnostic approach, in line with ESHRE 2022.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Clinicians should not use measurement of biomarkers in endometrial tissue, blood, menstrual or uterine ﬂuids to diagnose endometriosis"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 82,
+    "finding": "D04-F017",
+    "asset": "TS-D04-12",
+    "verdict": "PARTLY",
+    "old": "CA-125 is more useful as disease burden marker in KNOWN endometriosis than as a diagnostic screening test",
+    "new": "CA-125 correlates with disease burden in known endometriosis, but ESHRE 2022 found no evidence of benefit from regular long-term monitoring",
+    "why": "Know Cold item restated the monitoring role.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Follow-up and psychological support should be considered in women with conﬁrmed endometriosis, particularly deep and ovarian endometriosis, although there is currently no evidence of beneﬁt of regular long-term monitoring for early detection of recurrence, complications, or malignancy (Pittaway, 1990; Matalliotakis et al., 1994; Chen et al., 1998)."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The comparison concerns association with disease burden versus screening performance. It gives no advice to order serial tests or to assess treatment response, so the follow-up recommendation does not refute it."
+    }
+  },
+  {
+    "n": 83,
+    "finding": "D04-F017",
+    "asset": "TS-D04-12",
+    "verdict": "PARTLY",
+    "old": "Monitoring minimal disease with CA-125 is unlikely to provide useful clinical information.",
+    "new": "ESHRE 2022 found no evidence of benefit from regular long-term monitoring for early detection of recurrence in women with confirmed endometriosis.",
+    "why": "The truth statement implied that CA-125 monitoring is useful outside Stage I; the ESHRE finding applies to confirmed endometriosis in general.",
+    "source": {
+      "doc": "ESHRE guideline: endometriosis (2022)",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Follow-up and psychological support should be considered in women with conﬁrmed endometriosis, particularly deep and ovarian endometriosis, although there is currently no evidence of beneﬁt of regular long-term monitoring for early detection of recurrence, complications, or malignancy (Pittaway, 1990; Matalliotakis et al., 1994; Chen et al., 1998)."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> REJECT",
+      "decision": "rejected",
+      "note": "Both reviewers: the original should stand. The trap concerns minimal disease. Discouraging reliance on CA-125 in this setting implies no endorsement in advanced disease. The replacement switches from response assessment to early detection of recurrence."
+    }
+  },
+  {
+    "n": 84,
+    "finding": "review:M1",
+    "asset": "D04-003",
+    "verdict": "ADDED",
+    "old": "The wider estimate of ~40 laparoscopies per additional pregnancy in unselected populations accounts for the probability of finding endometriosis at surgery (9-50%) multiplied by the NNT.",
+    "new": "At the assumed 30% prevalence in asymptomatic women with otherwise unexplained infertility, 12 / 0.30 gives about 40 laparoscopies per additional successful pregnancy.",
+    "why": "Twelve affected patients are needed for one additional successful pregnancy. At 30% prevalence that takes 12 divided by 0.30 laparoscopies, whereas multiplication gives 3.6.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "The number needed to treat is 12\n(95% CI 7, 49). Thus, for every 12 patients having Stage I/II\nendometriosis diagnosed at laparoscopy, there will be one additional successful pregnancy if ablation/resection of visible\nendometriosis is performed compared to no treatment.\nHowever, this beneﬁt would apply only to those who have endometriosis. Given the conservative estimate that approximately 30% of asymptomatic patients with otherwise\nunexplained infertility will be diagnosed with endometriosis,\nthe number of laparoscopies that need to be performed to gain\none additional pregnancy is actually 40."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 85,
+    "finding": "review:M2",
+    "asset": "TS-D04-03",
+    "verdict": "ADDED",
+    "old": "The primary outcome was pregnancy within 36 weeks of follow-up.",
+    "new": "The primary outcome was conception within 36 weeks followed by at least 20 weeks of gestation.",
+    "why": "The stated primary endpoint would count early losses. ASRM specifies both the 36-week window and continuation to 20 weeks for the Canadian trial.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "the Canadian study analyzed pregnancies that occurred within 36 weeks after laparoscopy and proceeded to gestation of 20 weeks, an end-point which is nearly identical to the live birth rate (26)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 86,
+    "finding": "review:M7",
+    "asset": "D04-004",
+    "verdict": "ADDED",
+    "old": "'GnRH agonist for endometriosis infertility' (does NOT work, OR 0.85)",
+    "new": "'GnRH agonist for endometriosis infertility' (no demonstrated benefit)",
+    "why": "ASRM reports 0.85 for pooled medical treatment and discusses the agonist comparison separately at lines 327–331. Assigning the pool to GnRH agonists repeats the drug-class error corrected in record 16 (see also https://pubmed.ncbi.nlm.nih.gov/8486196/).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "In a meta-analysis\nthat included seven studies comparing medical treatment to\nno treatment or placebo, the common OR for pregnancy\nwas 0.85 (95% CI 0.95, 1.22) (5)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 87,
+    "finding": "review:M8",
+    "asset": "D04-005",
+    "verdict": "ADDED",
+    "old": "standalone suppression for fertility (OR 0.85 = no benefit)",
+    "new": "standalone GnRH agonist suppression for fertility (no demonstrated benefit)",
+    "why": "The trap explicitly frames both estimates as agonist effects, repeating the error in record 16. ASRM separates the agonist trial from the pooled OR, as does the cited overview (https://pubmed.ncbi.nlm.nih.gov/8486196/).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "In a meta-analysis\nthat included seven studies comparing medical treatment to\nno treatment or placebo, the common OR for pregnancy\nwas 0.85 (95% CI 0.95, 1.22) (5)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 88,
+    "finding": "review:M9",
+    "asset": "D04-022",
+    "verdict": "ADDED",
+    "old": "Hughes 2007 Cochrane review (15 RCTs) definitively showed medical suppression does not improve fertility (OR 0.85).",
+    "new": "The Hughes 2007 Cochrane review found no pregnancy benefit from ovulation suppression over placebo.",
+    "why": "ASRM attributes the seven-study OR of 0.85 to reference 5 and gives the null finding for Hughes 2007 separately in reference 33. Omit the unsupported count and pooled estimate here, then reconcile the trap and key number with the original review (https://pubmed.ncbi.nlm.nih.gov/17636607/).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "In a meta-analysis\nthat included seven studies comparing medical treatment to\nno treatment or placebo, the common OR for pregnancy\nwas 0.85 (95% CI 0.95, 1.22) (5). A review of 13 RCTs that\nincluded nearly 800 infertile women with endometriosis\nreported no evidence that ovulation suppression was superior\nto placebo in women who wished to conceive (33)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 89,
+    "finding": "review:M14",
+    "asset": "TT-D04-03",
+    "verdict": "ADDED",
+    "old": "OR for Pregnancy vs. Tubal Factor",
+    "new": "Pregnancy OR (vs. tubal factor unless specified)",
+    "why": "The column labels all odds ratios as comparisons with tubal factor. The severity and pretreatment rows use different reference groups, so the header must allow the specified comparators.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "women with\nendometriosis-associated infertility had lower pregnancy\nrates with IVF than those with tubal factor infertility (OR\n0.56; 95% CI, 0.44 to 0.70) (46). In addition, pregnancy rates\nin those with severe endometriosis were lower than in those\nwith mild disease (OR, 0.60; 95% CI, 0.42 to 0.87)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 90,
+    "finding": "review:M15",
+    "asset": "TT-D04-03",
+    "verdict": "ADDED",
+    "old": "0.60 (0.42-0.87) vs. mild/moderate",
+    "new": "0.60 (0.42-0.87) vs. mild",
+    "why": "Adding moderate disease changes the reference group for OR 0.60. ASRM specifies mild disease, and the same comparator error remains in the separate tutorial summary.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "In addition, pregnancy rates\nin those with severe endometriosis were lower than in those\nwith mild disease (OR, 0.60; 95% CI, 0.42 to 0.87)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 91,
+    "finding": "review:M17",
+    "asset": "TS-D04-04",
+    "verdict": "ADDED",
+    "old": "Long GnRH agonist protocol preferred over antagonist in endometriosis",
+    "new": "Both GnRH agonist and antagonist stimulation protocols can be offered in endometriosis.",
+    "why": "The categorical protocol preference conflicts with record 20 and ESHRE’s offer of either stimulation protocol. The historical pretreatment studies do not establish a preferred stimulation protocol.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "A speciﬁc protocol for ART in women with endometriosis cannot be recommended. Both GnRH antagonist and agonist protocols can be offered based on patients’ and physicians’ preferences as no difference in pregnancy or live birth rate has been demonstrated"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 92,
+    "finding": "review:M22",
+    "asset": "D04-019",
+    "verdict": "ADDED",
+    "old": "least-function score for each adnexal structure",
+    "new": "a least-function score derived from both adnexa",
+    "why": "The individual structures receive function ratings. Adamson and Pasta define one postoperative composite across both sides, consistent with records 69 and 70.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_abstracts/batch_1.txt",
+      "quote": "A statistically significant variable used to create the EFI was the \nleast function score (i.e., the sum of those scores determined intraoperatively \nafter surgical intervention that describe the function of the tube, fimbria, and \novary on both sides)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 93,
+    "finding": "review:M27",
+    "asset": "SEM-069",
+    "verdict": "ADDED",
+    "old": "Population-based cohort study from Sweden demonstrating that women with endometriosis undergoing ART had increased risks of preterm birth (OR 1.27), preeclampsia (OR 1.27), and cesarean delivery compared to non-endometriosis ART patients. Board pearl: endometriosis patients who conceive via ART require closer obstetric surveillance due to elevated risks of adverse pregnancy outcomes beyond those associated with ART alone.",
+    "new": "The Swedish cohort found a preterm birth OR of 1.24 (95% CI 0.99-1.57) with ART and 1.37 (1.25-1.50) without ART for endometriosis versus no endometriosis. Overall preeclampsia OR was 1.13 and cesarean OR was 1.47.",
+    "why": "ASRM reports different ART and non-ART preterm estimates and gives the preeclampsia and cesarean estimates for the cohort overall. ESHRE 2022, lines 1082–1094, also rules out inferring a need for extra antenatal monitoring from these findings alone.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "Compared to women without endometriosis, the risk of preterm birth associated with endometriosis among women with ART was 1.24 (95% CI, 0.99–1.57),\nand among women without ART, 1.37 (95% CI, 1.25–1.50). In\naddition, women with endometriosis had higher risk of\npre-eclampsia (OR 1.13, 95% CI, 1.02–1.26), antepartum\nbleeding/placental complications (OR 1.76, 95% CI, 1.56–\n1.99) and cesarean section (OR 1.47, 95% CI, 1.40–1.54)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 94,
+    "finding": "review:M33",
+    "asset": "TT-D04-02",
+    "verdict": "ADDED",
+    "old": "GnRH agonist, progestin, OCP",
+    "new": "Progestin or combined OCP",
+    "why": "The table places a GnRH agonist in the first-line pain row. ESHRE explicitly places agonists second-line after contraceptives or progestogens prove ineffective (lines 500–518).",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "The GDG recommends that GnRH agonists are prescribed as second-line (e.g. if hormonal contraceptives or progestogens have been ineffective) due to their side effect proﬁle."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 95,
+    "finding": "review:M34",
+    "asset": "TS-D04-08",
+    "verdict": "ADDED",
+    "old": "GnRH agonists with mandatory add-back therapy",
+    "new": "GnRH agonists with consideration of combined hormonal add-back therapy",
+    "why": "The hierarchy purports to give ESHRE’s instructions. “Mandatory” overstates the instruction to consider combined add-back (lines 520–539).",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Clinicians should consider prescribing combined hormonal add-back therapy alongside GnRH agonist therapy to prevent bone loss and hypo-oestrogenic symptoms"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 96,
+    "finding": "review:M35",
+    "asset": "TS-D04-08",
+    "verdict": "ADDED",
+    "old": "ESHRE 2022 explicitly requires combination with OCP, progestogen, GnRH agonist, or GnRH antagonist in premenopausal women.",
+    "new": "For refractory pain, ESHRE 2022 allows combination with an oral contraceptive, a progestogen, a GnRH agonist or a GnRH antagonist.",
+    "why": "The explicit mandate is a false attribution. ESHRE allows combinations for refractory pain and specifies oral contraceptives in the list (lines 383–399).",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Aromatase inhibitors may be prescribed in combination with oral contraceptives, progestogens, GnRH agonists or GnRH antagonists"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 97,
+    "finding": "review:M38",
+    "asset": "D04-025",
+    "verdict": "ADDED",
+    "old": "SO/IUI achieves cumulative 4-cycle LBRs of 66-70% for minimal/mild endometriosis -- comparable to unexplained infertility -- meaning empiric treatment works regardless of whether endometriosis is formally diagnosed.",
+    "new": "Four-cycle cumulative live birth rates with SO/IUI were 70.2% and 68.2% after surgical treatment of minimal and mild endometriosis, respectively, versus 66.5% for unexplained infertility.",
+    "why": "The cited SO/IUI series followed laparoscopic excision. ASRM explicitly finds insufficient evidence to infer equivalent results in occult untreated disease from those live birth rates.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "Other studies have shown that the clinical pregnancy rate\nusing SO/IUI shortly after laparoscopic excision of minimal or\nmild endometriosis was comparable in women with unexplained infertility (some of whom likely had untreated endometriosis). The per-cycle pregnancy rates in women with\nminimal endometriosis, mild endometriosis, or unexplained\ninfertility were 21%, 18.9%, and 20.5%, respectively. Cumulative live-birth rates following 4 cycles were also comparable\namong the three groups (70.2%, 68.2%, and 66.5%, respectively) (44). Thus, Level II evidence and one small trial suggest\nthat SO/IUI may be a viable treatment option for women who\nhave had a surgical diagnosis and treatment of stage I or II\nendometriosis as an alternative to in vitro fertilization (IVF)\nor further surgical therapy. There is insufﬁcient evidence to\ndetermine if SO/IUI is more successful after endometriosis is\ndiagnosed and treated compared to minimal or mild endometriosis left undiagnosed or untreated."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 98,
+    "finding": "review:M39",
+    "asset": "D04-020",
+    "verdict": "ADDED",
+    "old": "Thyroid: heavy exposure (RR 2.29)",
+    "new": "Thyroid cancer with clomiphene use in one Danish cohort (RR 2.29 as reported by ASRM 2024)",
+    "why": "Record 58 correctly assigns RR 2.29 to clomiphene use in the Danish cohort. The separate counseling statement about heavy exposure gives no such subgroup RR, and the revised key in record 57 remains the only choice honoring the >10-cycle precaution.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2024-Fertility_drugs_and_cancer_a_guideline.txt",
+      "quote": "Danish cohort study of 54,362 women with infertility showed\na signiﬁcant association between CC use and thyroid cancer,\non the basis of 29 cases (RR, 2.29; 95% CI, 1.08–4.82) (101)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 99,
+    "finding": "review:M49",
+    "asset": "TS-D04-09",
+    "verdict": "ADDED",
+    "old": "ASRM states DIE surgery is primarily for pain, not fertility.",
+    "new": "ESHRE advises basing pre-ART deep endometriosis surgery mainly on pain and patient preference.",
+    "why": "The cited ASRM 2012 opinion gives no DIE-specific directive. ESHRE states the rule for surgery before ART and includes patient preference, consistent with the IVF discussion in record 25.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "The decision to offer surgical excision of deep endometriosis lesions prior to ART should be guided mainly by\npain symptoms and patient preference as its effectiveness\non reproductive outcome is uncertain owing to lack of\nrandomized studies (Bianchi et al., 2009; Soriano et al.,\n2016; Bendifallah et al., 2017; Breteau et al., 2020)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 100,
+    "finding": "review:M54",
+    "asset": "TS-D04-04",
+    "verdict": "ADDED",
+    "old": "Endometrioma surgery before ART is NOT routinely recommended (Strong, Moderate quality).",
+    "new": "Endometrioma surgery before ART is NOT routinely recommended (Strong, Low quality).",
+    "why": "ESHRE grades this recommendation strong with two filled symbols, which the grading key at lines 198–202 defines as low certainty. The comparison table and knowCold[9] repeat the error outside this span.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Clinicians are not recommended to routinely perform\nsurgery for ovarian endometrioma prior to ART to improve live birth rates, as the current evidence shows no\nbeneﬁt and surgery is likely to have a negative impact on\novarian reserve (Coccia et al., 2014; Hamdan et al.,\n2015a; Nickkho-Amiry et al., 2018; Şükür et al., 2021).\n\nStrong\nrecommendation\n丣丣䊊䊊"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 101,
+    "finding": "review:M55",
+    "asset": "TS-D04-06",
+    "verdict": "ADDED",
+    "old": "pre-ART endometrioma surgery is NOT routinely recommended (Strong, Moderate quality)",
+    "new": "pre-ART endometrioma surgery is NOT routinely recommended (Strong, Low quality)",
+    "why": "The guideline gives low certainty for the strong recommendation against routine pre-ART surgery to improve live birth. The same grade needs attention in the table, knowCold[9] and boardTraps[4].truth.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Clinicians are not recommended to routinely perform\nsurgery for ovarian endometrioma prior to ART to improve live birth rates, as the current evidence shows no\nbeneﬁt and surgery is likely to have a negative impact on\novarian reserve (Coccia et al., 2014; Hamdan et al.,\n2015a; Nickkho-Amiry et al., 2018; Şükür et al., 2021).\n\nStrong\nrecommendation\n丣丣䊊䊊"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 102,
+    "finding": "review:M56",
+    "asset": "TS-D04-06",
+    "verdict": "ADDED",
+    "old": "ESHRE recommends LNG-IUS (52 mg) or combined OCP for >=18-24 months (Strong, Moderate quality) for secondary prevention of symptoms and recurrence. This is explicitly for pain and recurrence prevention, NOT for fertility improvement.",
+    "new": "ESHRE advises considering a 52 mg LNG-IUS or combined hormonal contraception for at least 18–24 months to prevent recurrent dysmenorrhea (Strong, Low quality). After endometrioma surgery, offer long-term hormonal therapy to prevent recurrence if pregnancy is not immediately desired (Strong, Very Low quality).",
+    "why": "The strong 18–24 month recommendation concerns dysmenorrhea and has low certainty. The adjacent claim conflates it with separate long-term recurrence prevention after endometrioma surgery, so the amendment distinguishes the two indications.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Clinicians should consider prescribing the postoperative\nuse of a LNG-IUS system (52 mg) or a combined hormonal\ncontraceptive for at least 18–24 months for the secondary\nprevention of endometriosis-associated dysmenorrhoea\n(Seracchioli et al., 2009; Lee et al., 2018; Song et al., 2018;\nChen et al., 2020; Zakhari et al., 2021).\n\nStrong\nrecommendation\n丣丣䊊䊊\n\nAfter surgical management of ovarian endometrioma in\nwomen not immediately seeking conception, clinicians are\nrecommended to offer long-term hormone treatment (e.g.\ncombined hormonal contraceptives) for the secondary\nprevention of endometrioma and endometriosis-associated\nrelated symptom recurrence.\n\nStrong\nrecommendation\n丣䊊䊊䊊"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 103,
+    "finding": "review:M57",
+    "asset": "D04-038",
+    "verdict": "ADDED",
+    "old": "Hormonal suppression post-surgery does NOT improve fertility (Strong, Moderate)",
+    "new": "Avoid postoperative hormonal suppression solely to enhance future pregnancy rates (Strong recommendation)",
+    "why": "ESHRE grades the fertility-only recommendation strong with low certainty. Retain the strength alone here because back.explanation separately mislabels the certainty as moderate and would contradict a new grade in the key number.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Women seeking pregnancy should not be prescribed\npostoperative hormone suppression with the sole purpose to enhance future pregnancy rates (Chen et al.,\n2020).\n\nStrong\nrecommendation\n丣丣䊊䊊"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 104,
+    "finding": "review:M58",
+    "asset": "D04-037",
+    "verdict": "ADDED",
+    "old": "CA-125 is NOT recommended for diagnosis or monitoring (Strong, Low quality)",
+    "new": "CA-125 is NOT recommended for diagnosis (Strong recommendation)",
+    "why": "The adult diagnostic recommendation is strong with moderate certainty, while follow-up is addressed separately at lines 338–350. Keep only the strength here to avoid a direct grade conflict with back.keyNumbers[2], which still says low.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Clinicians should not use measurement of biomarkers in\nendometrial tissue, blood, menstrual or uterine ﬂuids to\ndiagnose endometriosis (Mol et al., 1998; May et al.,\n2010; May et al., 2011; Liu et al., 2015; Cosar et al.,\n2016; Gupta et al., 2016; Hirsch et al., 2016; Nisenblat\net al., 2016a; Vanhie et al., 2019; Moustafa et al., 2020).\n\nStrong\nrecommendation\n丣丣丣䊊"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 105,
+    "finding": "review:M60",
+    "asset": "TS-D04-12",
+    "verdict": "ADDED",
+    "old": "Biomarkers (including CA-125) are NOT recommended for endometriosis diagnosis (Strong, Low quality). This applies to all serum, urine, and endometrial biomarkers.",
+    "new": "ESHRE recommends against diagnosing endometriosis using biomarkers in endometrial tissue, blood, menstrual or uterine fluids (Strong, Moderate quality).",
+    "why": "The adult recommendation has three filled symbols for moderate certainty. The list specifies menstrual and uterine fluids where the asset substitutes urine, and knowCold[9] separately repeats the grade error.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Clinicians should not use measurement of biomarkers in\nendometrial tissue, blood, menstrual or uterine ﬂuids to\ndiagnose endometriosis (Mol et al., 1998; May et al.,\n2010; May et al., 2011; Liu et al., 2015; Cosar et al.,\n2016; Gupta et al., 2016; Hirsch et al., 2016; Nisenblat\net al., 2016a; Vanhie et al., 2019; Moustafa et al., 2020).\n\nStrong\nrecommendation\n丣丣丣䊊"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 106,
+    "finding": "review:M61",
+    "asset": "TS-D04-12",
+    "verdict": "ADDED",
+    "old": "ASRM does not recommend routine CA-125 for endometriosis diagnosis or screening",
+    "new": "ESHRE recommends against using CA-125 to diagnose endometriosis",
+    "why": "This recall item repeats the attribution corrected in record 80. ESHRE gives the blood biomarker recommendation, while the cited ASRM opinion addresses diagnostic laparoscopy.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "Clinicians should not use measurement of biomarkers in\nendometrial tissue, blood, menstrual or uterine ﬂuids to\ndiagnose endometriosis"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 107,
+    "finding": "review:M64",
+    "asset": "TS-D04-03",
+    "verdict": "ADDED",
+    "old": "Diagnostic laparoscopy ONLY if empirical treatment is unsuccessful or inappropriate",
+    "new": "Consider laparoscopy after negative imaging or if empirical treatment fails or is inappropriate",
+    "why": "The exclusive condition eliminates negative imaging as an independent basis for considering laparoscopy. The comparison table and knowCold[8] repeat the sequencing error.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "In patients with negative imaging results or where empirical treatment was unsuccessful or inappropriate, the\nGDG recommends that clinicians consider offering laparoscopy for the diagnosis and treatment of suspected\nendometriosis."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 108,
+    "finding": "review:M65",
+    "asset": "TS-D04-12",
+    "verdict": "ADDED",
+    "old": "Laparoscopy only if empirical treatment fails",
+    "new": "Consider laparoscopy after negative imaging or if empirical treatment fails or is inappropriate",
+    "why": "The step requires treatment failure even after negative imaging or when empirical therapy is inappropriate. The concluding paragraph and knowCold[10] repeat that requirement.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "In patients with negative imaging results or where empirical treatment was unsuccessful or inappropriate, the\nGDG recommends that clinicians consider offering laparoscopy for the diagnosis and treatment of suspected\nendometriosis."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 109,
+    "finding": "review:M66",
+    "asset": "TS-D04-12",
+    "verdict": "ADDED",
+    "old": "Why we still cannot diagnose endometriosis without surgery",
+    "new": "Why biomarkers cannot replace clinical assessment and imaging",
+    "why": "The subtitle makes surgery a prerequisite to diagnosis. ESHRE permits a clinical and imaging pathway and reserves laparoscopy for selected presentations.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "While previously a laparoscopy was regarded as\nthe diagnostic gold standard, it is now only recommended in patients\nwith negative imaging results and/or where empirical treatment was\nunsuccessful or inappropriate."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 110,
+    "finding": "review:M76",
+    "asset": "D04-006",
+    "verdict": "ADDED",
+    "old": "Donor oocyte IVF in endometriosis patients still shows lower implantation rates than in non-endometriosis recipients, isolating the endometrial receptivity component from oocyte effects.",
+    "new": "In the donor cycles cited by ASRM 2012, recipients with moderate to severe endometriosis appeared to have normal endometrial receptivity and pregnancy rates with oocytes from unaffected donors. When donors had endometriosis, unaffected recipients had lower implantation rates and poorer embryo quality.",
+    "why": "The card reverses the donor and recipient findings. The shorter correction retains ASRM’s qualification about apparent receptivity and identifies whose oocytes were associated with poorer implantation.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2012-Endometriosis_and_infertility_a_committee_opinion.txt",
+      "quote": "in oocyte donation\ncycles, women with moderate to severe endometriosis who\nreceive oocytes from disease-free women appear to have normal endometrial receptivity and pregnancy rates. Conversely,\nwhen donor oocytes from women with endometriosis are\ntransferred into women without endometriosis, implantation\nrates are lower and embryo quality is reduced (24)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 111,
+    "finding": "review:M77",
+    "asset": "TS-D04-04",
+    "verdict": "ADDED",
+    "old": " This contrasts with the ASRM preference for long GnRH agonist protocol in endometriosis.",
+    "new": "",
+    "why": "ASRM 2012 describes prolonged pretreatment without stating a preferred stimulation protocol. Delete the false contrast because the preceding two sentences already give ESHRE’s comparison and record 20 corrects the protocol list.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2022-Endometriosis_Guideline.txt",
+      "quote": "A speciﬁc protocol for ART in women with endometriosis cannot be recommended. Both GnRH antagonist and agonist protocols can be offered based on patients’ and physicians’ preferences as no difference in pregnancy or live birth rate has been demonstrated"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  }
+]
