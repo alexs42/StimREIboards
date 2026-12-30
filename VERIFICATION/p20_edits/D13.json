@@ -1,0 +1,1776 @@
+[
+  {
+    "finding": "D13-F001",
+    "asset": "D13-011",
+    "verdict": "CONFIRMED",
+    "old": "This physiologic TSH suppression means the nonpregnant upper limit of normal would misclassify many euthyroid pregnant women as hypothyroid.",
+    "new": "This physiologic TSH suppression is why the upper limit of normal is reduced by 0.5 mIU/L in the first trimester; the unadjusted nonpregnant limit would miss mild TSH elevations.",
+    "why": "Direction reversed. TSH falls in the first trimester, so the first-trimester upper limit is lower than the nonpregnant one; the higher nonpregnant limit can only under-call an elevated TSH, it cannot label euthyroid women hypothyroid.",
+    "source": {
+      "doc": "ASRM guideline: Subclinical hypothyroidism in the infertile female population. Fertil Steril 2024;121(5)",
+      "file": "src/asrm_flow/PractG-2024-Subclinical_hypothyroidism_in_the_infertile_female_population.txt",
+      "quote": "with a typical decrease in TSH levels during the ﬁrst trimester, which can be attributed to the weak thyroid stimulatory effect of human chorionic gonadotropin (15, 19). [...] When local laboratory pregnancy cutoffs are unavailable, the upper limit or normal TSH levels can be reduced by 0.5 mIU/L in the ﬁrst trimester and by nonpregnant thresholds later in pregnancy (12)."
+    },
+    "n": 1,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F002",
+    "asset": "D13-011",
+    "verdict": "CONFIRMED",
+    "old": "does not require antithyroid treatment unless free T4 is significantly elevated.",
+    "new": "does not require antithyroid treatment, even when free T4 is elevated.",
+    "why": "Gestational transient thyrotoxicosis may present with or without a raised free T4, and antithyroid drugs are not recommended in either case; a raised free T4 is not by itself an indication for them.",
+    "source": {
+      "doc": "FEBRASGO Position Statement No. 8: Screening, diagnosis and management of hyperthyroidism in pregnancy. Rev Bras Ginecol Obstet 2022;44:806-818 (PMID 36075227; PMC9948172; doi:10.1055/s-0042-1756521); the recommendation cites the 2017 ATA pregnancy guideline (Alexander et al., PMID 28056690), which could not be read in full",
+      "file": "PubMed Central full text (not in src/)",
+      "quote": "Antithyroid drugs are not recommended for the treatment of GTT, because in this condition, spontaneous normalization of TH concentrations occurs until the end of the first trimester and may persist until week 18 of pregnancy, and these drugs are associated with congenital malformations and fetal hypothyroidism."
+    },
+    "source2": {
+      "doc": "Same document",
+      "file": "PubMed Central full text (not in src/)",
+      "quote": "Gestational transient thyrotoxicosis (GTT) [...] is characterized by a reduction in TSH, with or without an increase in FT4. Elevated hCG at the beginning of pregnancy is the cause of thyroid stimulation, causing mild and transient hyperthyroidism, which may be associated with hyperemesis gravidarum."
+    },
+    "n": 2,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F003",
+    "asset": "D13-012",
+    "verdict": "CONFIRMED",
+    "old": "The Abdel Rahman study reported that levothyroxine treatment of SCH during pregnancy improved offspring IQ -- with effect sizes 4-8 times larger than any comparable trial.",
+    "new": "Abdel Rahman et al. reported improved clinical pregnancy with levothyroxine for SCH in women undergoing IVF. Using the editor's reconstruction, ASRM found a clinical pregnancy RR 4-8 times that in other randomized trials.",
+    "why": "The excluded trial was an IVF trial with pregnancy outcomes, not a study of offspring IQ; the 4-8 fold figure is the guideline's comparison of its relative risk for clinical pregnancy with other randomized trials.",
+    "source": {
+      "doc": "ASRM guideline: Subclinical hypothyroidism in the infertile female population. Fertil Steril 2024;121(5)",
+      "file": "src/asrm_flow/PractG-2024-Subclinical_hypothyroidism_in_the_infertile_female_population.txt",
+      "quote": "The study from Abdel Rahman et al. (71) had such a strong effect size on clinical pregnancy outcomes (100% with treatment and 28% without—by best guess from the editor) that its RR is 4–8 times larger than the RRs in any other randomized trial."
+    },
+    "source2": {
+      "doc": "Same guideline, reference 71",
+      "file": "src/asrm_flow/PractG-2024-Subclinical_hypothyroidism_in_the_infertile_female_population.txt",
+      "quote": "Abdel Rahman AH, Aly Abbassy H, Abbassy AA. Improved in vitro fertilization outcomes after treatment of subclinical hypothyroidism in infertile women."
+    },
+    "n": 3,
+    "authorNew": "The Abdel Rahman study reported that levothyroxine treatment of SCH in infertile women undergoing IVF improved clinical pregnancy -- with a relative risk 4-8 times larger than in any other randomized trial.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The IVF endpoint is right. The investigators reported “35% and 10% vs 26% and 3%, respectively” for clinical pregnancy and delivery (https://pubmed.ncbi.nlm.nih.gov/20350920/). ASRM's 4–8 comparison uses the editor's estimated 100% versus 28%, so the replacement still misattributes the magnitude."
+    }
+  },
+  {
+    "finding": "D13-F003",
+    "asset": "D13-012",
+    "verdict": "CONFIRMED",
+    "old": "The remaining three high-quality RCTs (CATS trial, Casey et al. NEJM 2017, and the Mannisto cohort)",
+    "new": "On the separate question of neurodevelopment, CATS, Casey et al. (NEJM 2017), and the CATS II follow-up by Hales et al.",
+    "why": "Follows from the previous record: Abdel Rahman was not one of the neurodevelopment trials, so the three RCTs are not what \"remains\" after its exclusion.",
+    "source": {
+      "doc": "ASRM guideline: Subclinical hypothyroidism in the infertile female population. Fertil Steril 2024;121(5)",
+      "file": "src/asrm_flow/PractG-2024-Subclinical_hypothyroidism_in_the_infertile_female_population.txt",
+      "quote": "There is strong evidence, on the basis of three randomized clinical trials, that levothyroxine therapy for women with SCH diagnosed in pregnancy has no beneﬁt for obstetrical, neonatal, childhood IQ, or neurodevelopmental outcomes."
+    },
+    "n": 4,
+    "authorNew": "On the separate question of neurodevelopment, three high-quality RCTs",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. Both amendments remove Mannisto. I prefer my shorter text because ASRM counts three reports as trials, but Hales explicitly retested the CATS children. Calling CATS II a follow-up preserves the age sequence without implying a third randomization."
+    }
+  },
+  {
+    "finding": "D13-F004",
+    "asset": "TT-D13-02",
+    "verdict": "PARTLY",
+    "old": "This multiplicative interaction makes CHC relatively contraindicated in known Factor V Leiden carriers.",
+    "new": "This multiplicative interaction makes CHC contraindicated (US MEC Category 4) in known Factor V Leiden carriers.",
+    "why": "Known thrombophilia, with the factor V Leiden mutation named as the example, is Category 4 (unacceptable health risk) for combined hormonal contraceptives, not a relative contraindication. The next sentences of the reveal (no routine screening; use another method) already agree.",
+    "source": {
+      "doc": "CDC. U.S. Medical Eligibility Criteria for Contraceptive Use, 2024. MMWR Recomm Rep 2024;73(RR-4):1-126 (PMID 39106314; PMC11315372; doi:10.15585/mmwr.rr7304a1), Appendix D, Classifications for Combined Hormonal Contraceptives",
+      "file": "PubMed Central full text (not in src/)",
+      "quote": "Thrombophilia (e.g., factor V Leiden mutation; prothrombin gene mutation; protein S, protein C, and antithrombin deficiencies; or antiphospholipid syndrome) [...] 4 Clarification: Routine screening in the general population before contraceptive initiation is not recommended."
+    },
+    "source2": {
+      "doc": "Same document, Box 1",
+      "file": "PubMed Central full text (not in src/)",
+      "quote": "U.S. MEC 4 = A condition that represents an unacceptable health risk if the contraceptive method is used"
+    },
+    "n": 5,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F004",
+    "asset": "D13-014",
+    "verdict": "PARTLY",
+    "old": " and is generally considered an absolute contraindication to CHC. The heterozygous RR of 64.7 applies to the more common carrier state.",
+    "new": ". Known FVL, heterozygous or homozygous, is US MEC Category 4 for CHC. Routine population screening before prescribing CHC is not recommended.",
+    "why": "The edge case reserved the contraindication for homozygotes, which lets the reader conclude that CHC is acceptable in a known heterozygote such as the patient in the stem. The eligibility criteria classify thrombophilia, factor V Leiden mutation included, as Category 4 without restriction to homozygotes, and separately advise against routine screening.",
+    "source": {
+      "doc": "",
+      "file": "https://www.cdc.gov/contraception/hcp/usmec/combined-hormonal-contraceptives.html and https://stacks.cdc.gov/view/cdc/261419/cdc_261419_DS2.pdf#page=3",
+      "quote": "Thrombophilia (e.g., factor V Leiden mutation […] 4 […] Routine screening in the general population before contraceptive initiation is not recommended.\n[…]\n19 with factor V Leiden [zygosity not reported] […] VTE crude OR […] 64.7 (6.0-693.8)"
+    },
+    "source2": {
+      "doc": "Same document, Box 1",
+      "file": "PubMed Central full text (not in src/)",
+      "quote": "U.S. MEC 4 = A condition that represents an unacceptable health risk if the contraceptive method is used"
+    },
+    "n": 6,
+    "authorNew": ". A known FVL mutation, heterozygous or homozygous, is US MEC Category 4 for CHC (thrombophilia), although routine screening before prescribing is not recommended. The heterozygous RR of 64.7 applies to the more common carrier state.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. The US MEC assigns category 4 to known factor V Leiden without a zygosity restriction. The study table gives 64.7 as a crude odds ratio and reports no zygosity breakdown."
+    }
+  },
+  {
+    "finding": "D13-F004",
+    "asset": "TS-D13-05",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "TS-D13-05 (Clinical Detail, Know Cold 10) and TS-D13-12 (Overview, Know Cold 8) already place known thrombophilia in Category 4 for CHC, which is the category the US MEC gives. They name the WHO criteria as the source; the WHO document is not in src/ and was not read, the US MEC 2024 was. No edit.",
+    "source": {
+      "doc": "CDC. U.S. Medical Eligibility Criteria for Contraceptive Use, 2024. MMWR Recomm Rep 2024;73(RR-4):1-126 (PMID 39106314; PMC11315372; doi:10.15585/mmwr.rr7304a1), Appendix D, Classifications for Combined Hormonal Contraceptives",
+      "file": "PubMed Central full text (not in src/)",
+      "quote": "Thrombophilia (e.g., factor V Leiden mutation; prothrombin gene mutation; protein S, protein C, and antithrombin deficiencies; or antiphospholipid syndrome) [...] 4 Clarification: Routine screening in the general population before contraceptive initiation is not recommended."
+    },
+    "n": 7,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "finding": "D13-F005",
+    "asset": "D13-014",
+    "verdict": "PARTLY",
+    "old": "FVL baseline RR (2.6) multiplied by OC RR (approximately 25) produces the observed RR of 64.7 for first/second-generation OCs, rather than the additive 27.6 that would be expected.",
+    "new": "ASRM Table 1 lists VTE risk estimates of 2.6 for FVL without OC use and 64.7 with first/second-generation OCs. Separate comparisons with nonuse give RRs of 3.2 for first-generation and 2.8 for second-generation COCs.",
+    "why": "The OC-alone RR of \"approximately 25\" and the \"additive 27.6\" were back-calculated from 64.7/2.6; no source gives them. ASRM Table 1 gives RRs of 3.2 and 2.8 for first- and second-generation COC use alone, and 2.6, 64.7 and 29.6 for factor V Leiden as observed estimates. The sentence now reports the estimates and no longer presents 64.7 as the result of a multiplication.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2016-Combined_hormonal_contraception_and_the_risk_of.txt and https://eprints.gla.ac.uk/4271/1/oral2contraceptives_hormone_replacement.pdf#page=9",
+      "quote": "RR of VTE (16, 17):\nNon-use vs. 1st generation (norethindrone COC) users: 3.2 (95% CI, 2.0–5.1)\nNon-use vs. 2nd generation (levonorgestrel COC) users: 2.8 (95% CI, 2.0–4.1)\n[…]\nFactor V Leiden: 2.6 no OC, 64.7 1st/2nd generation, 29.6 3rd generation\nOther heritable thrombophilia: 2.6 no OC, 63.3 1st/2nd generation; 52.5\n3rd generation (28)\n[…]\nOR 64.7 compared with 29.6"
+    },
+    "n": 8,
+    "authorNew": "FVL alone carries an RR of 2.6 and first/second-generation OC use alone approximately 3, whereas the observed joint RR is 64.7, far more than additive.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. The formulation RRs are 3.2 and 2.8. The 64.7 figure is a joint odds ratio from a separate study, so division by 2.6 cannot establish an OC-alone RR of 25."
+    }
+  },
+  {
+    "finding": "D13-F005",
+    "asset": "TS-D12-05",
+    "verdict": "PARTLY",
+    "old": "The FVL + OC interaction is MULTIPLICATIVE, not additive. FVL (RR 2.6) x OC (RR ~4) does not equal 6.6 -- it equals 64.7. This is one of the most dramatic gene-environment synergies in medicine.",
+    "new": "ASRM lists a VTE risk estimate of 2.6 for FVL without OC use and 64.7 with first/second-generation OCs. The joint estimate cannot be calculated from the separate risk ratios.",
+    "why": "Arithmetic: 2.6 x 4 is 10.4, not 64.7, and 6.6 is the sum of the two figures, not what \"x\" yields. 64.7 is an observed estimate, not the result of a calculation. The rest of the trap is unchanged.",
+    "source": {
+      "doc": "ASRM guideline: Combined hormonal contraception and the risk of venous thromboembolism. Fertil Steril 2017;107:43-51",
+      "file": "src/asrm_flow/PractG-2016-Combined_hormonal_contraception_and_the_risk_of.txt",
+      "quote": "One meta-analysis, which included 23 studies, reported that COCs increased the risk of venous thrombosis 4fold. [...] Factor V Leiden: 2.6 no OC, 64.7 1st/2nd generation, 29.6 3rd generation"
+    },
+    "n": 9,
+    "authorNew": "FVL (RR 2.6) and OC (RR ~4) do not sum to 6.6 -- the observed joint RR is 64.7.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The numbers do sum to 6.6. Neither that sum nor their product is the joint estimate. I prefer my shorter replacement because ASRM's fourfold population estimate and the thrombophilia row do not supply the common comparison groups needed to establish agy's supra-multiplicative model."
+    }
+  },
+  {
+    "finding": "D13-F005",
+    "asset": "D13-034",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "D13-034 (question, answer, key numbers), TS-D13-05 (Clinical Detail, Know Cold 3, board trap 2) and TT-D13-02 (steps 3 and 6) give 2.6, 64.7 and 29.6 as observed estimates, as ASRM Table 1 does, and D13-034 puts OC use alone at RR ~3-5 (ASRM: 2.8-3.8, \"4-fold\"). None of them derives 64.7 by multiplication. \"Multiplicative, not additive\" is loose but defensible and is left here and in D13-014 (mechanism, pearls) and TS-D12-05 (Overview, Know Cold 2): in the Leiden study these cards cite, the joint RR (34.7) is close to the product of the separate RRs (3.8 and 7.9).",
+    "source": {
+      "doc": "Vandenbroucke JP et al. Increased risk of venous thrombosis in oral-contraceptive users who are carriers of factor V Leiden mutation. Lancet 1994;344:1453-7 (PMID 7968118)",
+      "file": "src/seminal_abstracts/batch_1.txt",
+      "quote": "The risk of thrombosis among users of oral contraceptives was increased 4-fold (relative risk 3.8 [95% CI 2.4-6.0]). The risk of thrombosis among carriers of the mutation compared with non-carriers was increased 8-fold (7.9 [3.2-19.4]). [...] the risk of thrombosis among those with both risk factors was increased more than 30-fold (34.7 [7.8-154])."
+    },
+    "n": 10,
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting chose codex's text. Multiplying 2.6 by 3–5 gives 7.8–13. The card’s answer contradicts its question and settled record 9 by deriving 64.7 from those figures."
+    }
+  },
+  {
+    "finding": "D13-F006",
+    "asset": "D13-018",
+    "verdict": "CONFIRMED",
+    "old": "At what BMI does anovulatory infertility risk increase, and what are the miscarriage ORs for obesity and BMI >40?",
+    "new": "What was the highest BMI category at age 18 in the Nurses' Health Study analysis of anovulatory infertility, and what are the miscarriage ORs and euploid share of losses in obesity?",
+    "why": "The question asked for a BMI >40 figure that the source does not give; the euploid figure belongs to women with obesity and is a share of losses. Wording follows the corrected D01-027.",
+    "source": {
+      "doc": "ASRM committee opinion: Obesity and reproduction. Fertil Steril 2021;116:1266-85",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "women with obesity with recurrent pregnancy loss have a 58% chance of having a euploid loss compared with 37% in women without obesity (RR, 1.63; 95% CI, 2.08–2.47) (112). Similarly, an unselected analysis of products of conception from one academic center indicated that women with obesity had a 46% euploid loss compared with 34% in nonobese individuals (OR, 1.56; 95% CI, 1.25–1.95) (113)."
+    },
+    "n": 11,
+    "authorNew": "and what are the miscarriage ORs and the euploid share of losses in obesity?",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The author's second clause fixes the denominator. The first still asks when risk increases, yet the key gives ≥32 and the same RR of 2.7 already occurs at 30–31.9. The original study states “The relative risks for all categories of body mass index above 23.9 were statistically significantly elevated"
+    }
+  },
+  {
+    "finding": "D13-F006",
+    "asset": "D13-018",
+    "verdict": "CONFIRMED",
+    "old": "OR 1.20 for recurrent loss, and 34-37% euploid loss at BMI >40",
+    "new": "OR 1.20 for recurrent loss, and 34-37% of losses euploid in obesity",
+    "why": "Distractor reworded to the corrected quantity so that the four options stay parallel; still wrong (34-37% is the non-obese figure).",
+    "source": {
+      "doc": "ASRM committee opinion: Obesity and reproduction. Fertil Steril 2021;116:1266-85",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "women with obesity with recurrent pregnancy loss have a 58% chance of having a euploid loss compared with 37% in women without obesity (RR, 1.63; 95% CI, 2.08–2.47) (112). Similarly, an unselected analysis of products of conception from one academic center indicated that women with obesity had a 46% euploid loss compared with 34% in nonobese individuals (OR, 1.56; 95% CI, 1.25–1.95) (113)."
+    },
+    "n": 12,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F006",
+    "asset": "D13-018",
+    "verdict": "CONFIRMED",
+    "old": "and 25-30% euploid loss at BMI >40",
+    "new": "and 25-30% of losses euploid in obesity",
+    "why": "Distractor reworded to the corrected quantity; still wrong.",
+    "source": {
+      "doc": "ASRM committee opinion: Obesity and reproduction. Fertil Steril 2021;116:1266-85",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "women with obesity with recurrent pregnancy loss have a 58% chance of having a euploid loss compared with 37% in women without obesity (RR, 1.63; 95% CI, 2.08–2.47) (112). Similarly, an unselected analysis of products of conception from one academic center indicated that women with obesity had a 46% euploid loss compared with 34% in nonobese individuals (OR, 1.56; 95% CI, 1.25–1.95) (113)."
+    },
+    "n": 13,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F006",
+    "asset": "D13-018",
+    "verdict": "CONFIRMED",
+    "old": "OR 1.31 for recurrent loss, and 34-37% euploid loss at BMI >40",
+    "new": "OR 1.31 for recurrent loss, and 34-37% of losses euploid in obesity",
+    "why": "Distractor reworded to the corrected quantity; still wrong (ORs transposed, non-obese figure).",
+    "source": {
+      "doc": "ASRM committee opinion: Obesity and reproduction. Fertil Steril 2021;116:1266-85",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "women with obesity with recurrent pregnancy loss have a 58% chance of having a euploid loss compared with 37% in women without obesity (RR, 1.63; 95% CI, 2.08–2.47) (112). Similarly, an unselected analysis of products of conception from one academic center indicated that women with obesity had a 46% euploid loss compared with 34% in nonobese individuals (OR, 1.56; 95% CI, 1.25–1.95) (113)."
+    },
+    "n": 14,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F006",
+    "asset": "D13-018",
+    "verdict": "CONFIRMED",
+    "old": "and 46-58% euploid loss at BMI >40",
+    "new": "and 46-58% of losses euploid in obesity",
+    "why": "46% and 58% are the proportions of pregnancy losses that were euploid in women with obesity (34% and 37% without), from a products-of-conception analysis and an RPL database; they are not a miscarriage rate of euploid pregnancies, and the source gives them for obesity, not for BMI >40.",
+    "source": {
+      "doc": "ASRM committee opinion: Obesity and reproduction. Fertil Steril 2021;116:1266-85",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "women with obesity with recurrent pregnancy loss have a 58% chance of having a euploid loss compared with 37% in women without obesity (RR, 1.63; 95% CI, 2.08–2.47) (112). Similarly, an unselected analysis of products of conception from one academic center indicated that women with obesity had a 46% euploid loss compared with 34% in nonobese individuals (OR, 1.56; 95% CI, 1.25–1.95) (113)."
+    },
+    "n": 15,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F006",
+    "asset": "D13-018",
+    "verdict": "CONFIRMED",
+    "old": "Euploid miscarriage rate at BMI >40: 46-58% vs. 34-37% in non-obese.",
+    "new": "Euploid share of miscarriages in obese women: 46-58% vs. 34-37% in non-obese.",
+    "why": "46% and 58% are the proportions of pregnancy losses that were euploid in women with obesity (34% and 37% without), from a products-of-conception analysis and an RPL database; they are not a miscarriage rate of euploid pregnancies, and the source gives them for obesity, not for BMI >40.",
+    "source": {
+      "doc": "ASRM committee opinion: Obesity and reproduction. Fertil Steril 2021;116:1266-85",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "women with obesity with recurrent pregnancy loss have a 58% chance of having a euploid loss compared with 37% in women without obesity (RR, 1.63; 95% CI, 2.08–2.47) (112). Similarly, an unselected analysis of products of conception from one academic center indicated that women with obesity had a 46% euploid loss compared with 34% in nonobese individuals (OR, 1.56; 95% CI, 1.25–1.95) (113)."
+    },
+    "n": 16,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F006",
+    "asset": "D13-018",
+    "verdict": "CONFIRMED",
+    "old": "the euploid miscarriage rate at BMI >40: 46-58% of chromosomally normal pregnancies are lost versus 34-37% in non-obese women. This establishes obesity as",
+    "new": "the euploid share of miscarriages: 46-58% of losses in obese women are chromosomally normal versus 34-37% in non-obese women. This points to obesity as",
+    "why": "46% and 58% are the proportions of pregnancy losses that were euploid in women with obesity (34% and 37% without), from a products-of-conception analysis and an RPL database; they are not a miscarriage rate of euploid pregnancies, and the source gives them for obesity, not for BMI >40. ASRM draws the inference with \"suggests\".",
+    "source": {
+      "doc": "ASRM committee opinion: Obesity and reproduction. Fertil Steril 2021;116:1266-85",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "women with obesity with recurrent pregnancy loss have a 58% chance of having a euploid loss compared with 37% in women without obesity (RR, 1.63; 95% CI, 2.08–2.47) (112). Similarly, an unselected analysis of products of conception from one academic center indicated that women with obesity had a 46% euploid loss compared with 34% in nonobese individuals (OR, 1.56; 95% CI, 1.25–1.95) (113)."
+    },
+    "source2": {
+      "doc": "Same document",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "The observed higher rate of euploid miscarriages in women with obesity suggests that higher BMI is an independent risk factor for miscarriage."
+    },
+    "n": 17,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F006",
+    "asset": "D13-018",
+    "verdict": "CONFIRMED",
+    "old": "Euploid miscarriage BMI >40: 46-58%",
+    "new": "Euploid share of miscarriages (obese women): 46-58% vs. 34-37% non-obese",
+    "why": "Key number carried the wrong denominator and stratum. Same wording as the corrected D07-022.",
+    "source": {
+      "doc": "ASRM committee opinion: Obesity and reproduction. Fertil Steril 2021;116:1266-85",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "women with obesity with recurrent pregnancy loss have a 58% chance of having a euploid loss compared with 37% in women without obesity (RR, 1.63; 95% CI, 2.08–2.47) (112). Similarly, an unselected analysis of products of conception from one academic center indicated that women with obesity had a 46% euploid loss compared with 34% in nonobese individuals (OR, 1.56; 95% CI, 1.25–1.95) (113)."
+    },
+    "n": 18,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F006",
+    "asset": "D13-018",
+    "verdict": "CONFIRMED",
+    "old": "The elevated euploid miscarriage rate at BMI >40 (46-58% vs 34-37%) demonstrates that",
+    "new": "The higher euploid share of miscarriages in obese women (46-58% vs 34-37%) suggests that",
+    "why": "Same denominator and stratum error in the mechanism. ASRM draws its inference from these figures with \"suggests\", so \"demonstrates\" is softened; the rest of the sentence is kept.",
+    "source": {
+      "doc": "ASRM committee opinion: Obesity and reproduction. Fertil Steril 2021;116:1266-85",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "women with obesity with recurrent pregnancy loss have a 58% chance of having a euploid loss compared with 37% in women without obesity (RR, 1.63; 95% CI, 2.08–2.47) (112). Similarly, an unselected analysis of products of conception from one academic center indicated that women with obesity had a 46% euploid loss compared with 34% in nonobese individuals (OR, 1.56; 95% CI, 1.25–1.95) (113)."
+    },
+    "source2": {
+      "doc": "Same document",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "The observed higher rate of euploid miscarriages in women with obesity suggests that higher BMI is an independent risk factor for miscarriage."
+    },
+    "n": 19,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F006",
+    "asset": "D13-018",
+    "verdict": "CONFIRMED",
+    "old": "The euploid miscarriage data show obesity is an INDEPENDENT risk factor -- even chromosomally normal embryos have significantly higher loss rates in women with BMI >40.",
+    "new": "The euploid miscarriage data suggest obesity is an INDEPENDENT risk factor -- a larger share of losses is chromosomally normal in obese women (46-58% vs 34-37%).",
+    "why": "The data do not show that euploid embryos are lost at higher rates at BMI >40; they show a larger euploid fraction among the losses of women with obesity.",
+    "source": {
+      "doc": "ASRM committee opinion: Obesity and reproduction. Fertil Steril 2021;116:1266-85",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "women with obesity with recurrent pregnancy loss have a 58% chance of having a euploid loss compared with 37% in women without obesity (RR, 1.63; 95% CI, 2.08–2.47) (112). Similarly, an unselected analysis of products of conception from one academic center indicated that women with obesity had a 46% euploid loss compared with 34% in nonobese individuals (OR, 1.56; 95% CI, 1.25–1.95) (113)."
+    },
+    "source2": {
+      "doc": "Same document",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "The observed higher rate of euploid miscarriages in women with obesity suggests that higher BMI is an independent risk factor for miscarriage."
+    },
+    "n": 20,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F006",
+    "asset": "D13-018",
+    "verdict": "CONFIRMED",
+    "old": "euploid loss at BMI >40 is 46-58% vs 34-37% in non-obese, meaning",
+    "new": "46-58% of losses in obese women are euploid vs 34-37% in non-obese, meaning",
+    "why": "46% and 58% are the proportions of pregnancy losses that were euploid in women with obesity (34% and 37% without), from a products-of-conception analysis and an RPL database; they are not a miscarriage rate of euploid pregnancies, and the source gives them for obesity, not for BMI >40.",
+    "source": {
+      "doc": "ASRM committee opinion: Obesity and reproduction. Fertil Steril 2021;116:1266-85",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "women with obesity with recurrent pregnancy loss have a 58% chance of having a euploid loss compared with 37% in women without obesity (RR, 1.63; 95% CI, 2.08–2.47) (112). Similarly, an unselected analysis of products of conception from one academic center indicated that women with obesity had a 46% euploid loss compared with 34% in nonobese individuals (OR, 1.56; 95% CI, 1.25–1.95) (113)."
+    },
+    "n": 21,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F006",
+    "asset": "D13-038",
+    "verdict": "CONFIRMED",
+    "old": "higher miscarriage rates including euploid miscarriage at 46-58% for BMI >40)",
+    "new": "higher miscarriage rates, with 46-58% of losses in obese women euploid)",
+    "why": "46% and 58% are the proportions of pregnancy losses that were euploid in women with obesity (34% and 37% without), from a products-of-conception analysis and an RPL database; they are not a miscarriage rate of euploid pregnancies, and the source gives them for obesity, not for BMI >40.",
+    "source": {
+      "doc": "ASRM committee opinion: Obesity and reproduction. Fertil Steril 2021;116:1266-85",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "women with obesity with recurrent pregnancy loss have a 58% chance of having a euploid loss compared with 37% in women without obesity (RR, 1.63; 95% CI, 2.08–2.47) (112). Similarly, an unselected analysis of products of conception from one academic center indicated that women with obesity had a 46% euploid loss compared with 34% in nonobese individuals (OR, 1.56; 95% CI, 1.25–1.95) (113)."
+    },
+    "n": 22,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F006",
+    "asset": "D13-038",
+    "verdict": "CONFIRMED",
+    "old": "The elevated euploid miscarriage rate in BMI >40 (46-58% vs 34-37%)",
+    "new": "The higher euploid share of miscarriages in obese women (46-58% vs 34-37%)",
+    "why": "Same denominator and stratum error in the mechanism; the hedged inference that follows (\"suggests ...\") is left as written.",
+    "source": {
+      "doc": "ASRM committee opinion: Obesity and reproduction. Fertil Steril 2021;116:1266-85",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "women with obesity with recurrent pregnancy loss have a 58% chance of having a euploid loss compared with 37% in women without obesity (RR, 1.63; 95% CI, 2.08–2.47) (112). Similarly, an unselected analysis of products of conception from one academic center indicated that women with obesity had a 46% euploid loss compared with 34% in nonobese individuals (OR, 1.56; 95% CI, 1.25–1.95) (113)."
+    },
+    "n": 23,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F006",
+    "asset": "D13-038",
+    "verdict": "CONFIRMED",
+    "old": "BMI >40 euploid miscarriage: 46-58% vs non-obese 34-37%",
+    "new": "Euploid share of miscarriages (obese women): 46-58% vs. 34-37% non-obese",
+    "why": "Key number carried the wrong denominator and stratum.",
+    "source": {
+      "doc": "ASRM committee opinion: Obesity and reproduction. Fertil Steril 2021;116:1266-85",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "women with obesity with recurrent pregnancy loss have a 58% chance of having a euploid loss compared with 37% in women without obesity (RR, 1.63; 95% CI, 2.08–2.47) (112). Similarly, an unselected analysis of products of conception from one academic center indicated that women with obesity had a 46% euploid loss compared with 34% in nonobese individuals (OR, 1.56; 95% CI, 1.25–1.95) (113)."
+    },
+    "n": 24,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F006",
+    "asset": "TS-D13-07",
+    "verdict": "CONFIRMED",
+    "old": "among women with BMI >40, euploid miscarriage rates are 46-58% versus 34-37% in non-obese women. This demonstrates that",
+    "new": "among obese women, 46-58% of miscarriages are euploid versus 34-37% in non-obese women. This suggests that",
+    "why": "46% and 58% are the proportions of pregnancy losses that were euploid in women with obesity (34% and 37% without), from a products-of-conception analysis and an RPL database; they are not a miscarriage rate of euploid pregnancies, and the source gives them for obesity, not for BMI >40. ASRM draws the inference with \"suggests\".",
+    "source": {
+      "doc": "ASRM committee opinion: Obesity and reproduction. Fertil Steril 2021;116:1266-85",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "women with obesity with recurrent pregnancy loss have a 58% chance of having a euploid loss compared with 37% in women without obesity (RR, 1.63; 95% CI, 2.08–2.47) (112). Similarly, an unselected analysis of products of conception from one academic center indicated that women with obesity had a 46% euploid loss compared with 34% in nonobese individuals (OR, 1.56; 95% CI, 1.25–1.95) (113)."
+    },
+    "source2": {
+      "doc": "Same document",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "The observed higher rate of euploid miscarriages in women with obesity suggests that higher BMI is an independent risk factor for miscarriage."
+    },
+    "n": 25,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F006",
+    "asset": "TS-D13-07",
+    "verdict": "CONFIRMED",
+    "old": "euploid loss 46-58% at BMI >40 vs 34-37% non-obese",
+    "new": "46-58% of losses euploid in obese women vs 34-37% non-obese",
+    "why": "46% and 58% are the proportions of pregnancy losses that were euploid in women with obesity (34% and 37% without), from a products-of-conception analysis and an RPL database; they are not a miscarriage rate of euploid pregnancies, and the source gives them for obesity, not for BMI >40.",
+    "source": {
+      "doc": "ASRM committee opinion: Obesity and reproduction. Fertil Steril 2021;116:1266-85",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "women with obesity with recurrent pregnancy loss have a 58% chance of having a euploid loss compared with 37% in women without obesity (RR, 1.63; 95% CI, 2.08–2.47) (112). Similarly, an unselected analysis of products of conception from one academic center indicated that women with obesity had a 46% euploid loss compared with 34% in nonobese individuals (OR, 1.56; 95% CI, 1.25–1.95) (113)."
+    },
+    "n": 26,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F006",
+    "asset": "TS-D13-07",
+    "verdict": "CONFIRMED",
+    "old": "Euploid miscarriage rate of 46-58% at BMI >40 proves obesity is",
+    "new": "The euploid share of miscarriages in obese women (46-58% vs 34-37% in non-obese) suggests obesity is",
+    "why": "46% and 58% are the proportions of pregnancy losses that were euploid in women with obesity (34% and 37% without), from a products-of-conception analysis and an RPL database; they are not a miscarriage rate of euploid pregnancies, and the source gives them for obesity, not for BMI >40. \"Proves\" goes beyond the source.",
+    "source": {
+      "doc": "ASRM committee opinion: Obesity and reproduction. Fertil Steril 2021;116:1266-85",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "women with obesity with recurrent pregnancy loss have a 58% chance of having a euploid loss compared with 37% in women without obesity (RR, 1.63; 95% CI, 2.08–2.47) (112). Similarly, an unselected analysis of products of conception from one academic center indicated that women with obesity had a 46% euploid loss compared with 34% in nonobese individuals (OR, 1.56; 95% CI, 1.25–1.95) (113)."
+    },
+    "source2": {
+      "doc": "Same document",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "The observed higher rate of euploid miscarriages in women with obesity suggests that higher BMI is an independent risk factor for miscarriage."
+    },
+    "n": 27,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F006",
+    "asset": "KN-231",
+    "apply": false,
+    "verdict": "CONFIRMED",
+    "why": "No edit in this packet, as instructed: KN-231 states the same wrong fact and is corrected by records 132-133 of the D07 packet (identical text in records 70-71 of the D01 packet) to \"Euploid share of miscarriages (women with obesity)\", context \"Proportion of losses that are euploid; 34-37% in women without obesity\". I agree with that wording; the records above use the same terms.",
+    "source": {
+      "doc": "ASRM committee opinion: Obesity and reproduction. Fertil Steril 2021;116:1266-85",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "women with obesity with recurrent pregnancy loss have a 58% chance of having a euploid loss compared with 37% in women without obesity (RR, 1.63; 95% CI, 2.08–2.47) (112). Similarly, an unselected analysis of products of conception from one academic center indicated that women with obesity had a 46% euploid loss compared with 34% in nonobese individuals (OR, 1.56; 95% CI, 1.25–1.95) (113)."
+    },
+    "n": 28,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "finding": "D13-F007",
+    "asset": "D13-018",
+    "verdict": "CONFIRMED",
+    "old": "(insulin acts on theca cell LH receptors, driving androgen synthesis independent of LH)",
+    "new": "(insulin acts through its own receptor on theca cells to stimulate androgen synthesis)",
+    "why": "Insulin does not act through the LH receptor. In human theca cells its stimulation of testosterone synthesis is abolished by blocking the insulin receptor; \"independent of LH\" has no source and is dropped.",
+    "source": {
+      "doc": "Nestler JE et al. Insulin stimulates testosterone biosynthesis by human thecal cells from women with polycystic ovary syndrome by activating its own receptor and using inositolglycan mediators as the signal transduction system. J Clin Endocrinol Metab 1998;83:2001-5 (PMID 9626131; doi:10.1210/jcem.83.6.4886)",
+      "file": "PubMed abstract (not in src/)",
+      "quote": "Insulin and insulin-like growth factor I stimulated thecal testosterone biosynthesis. Antibody blockade of the insulin receptor abolished insulin's stimulatory action, whereas effective antibody blockade of the insulin-like growth factor I receptor did not alter insulin's stimulation of thecal testosterone biosynthesis."
+    },
+    "source2": {
+      "doc": "ASRM committee opinion: Obesity and reproduction. Fertil Steril 2021;116:1266-85",
+      "file": "src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "Insulin resistance promulgates hyperandrogenemia through direct actions on the ovary and through decreased hepatic sex hormone-binding globulin production"
+    },
+    "n": 29,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F008",
+    "asset": "D13-024",
+    "verdict": "PARTLY",
+    "old": "The fertile window spans 3-4 days before ovulation through the day of ovulation",
+    "new": "The fertile window is the 6-day interval ending on the day of ovulation",
+    "why": "\"3-4 days before ovulation\" is the counseling sentence of the 2019 prepregnancy opinion, which cites the ASRM natural-fertility opinion as its source. That opinion, in its current (2022) edition, defines the fertile window as the 6-day interval ending on the day of ovulation, and KN-026, KN-298, D05-020 and D01-031 now teach that definition. I follow the 2022 document for the definition; the intercourse frequency is the same in both.",
+    "source": {
+      "doc": "ASRM committee opinion: Optimizing natural fertility. Fertil Steril 2022;117:53-63",
+      "file": "src/asrm_flow/CommOp-2022-Optimizing_natural_fertility_a_committee_opinion.txt",
+      "quote": "For counseling purposes, the ‘‘fertile window’’ is best deﬁned as the 6-day interval ending on the day of ovulation (13, 14). [...] In a study of 221 presumed fertile women, peak fecundability was observed when intercourse occurred within 2 days before ovulation (14)"
+    },
+    "source2": {
+      "doc": "ACOG/ASRM committee opinion: Prepregnancy counseling. Fertil Steril 2019;111:32-42",
+      "file": "src/asrm_flow/CommOp-2019-Prepregnancy_counseling.txt",
+      "quote": "Patients desiring pregnancy should be counseled that the fertile window is having sexual intercourse in the 3–4 days before ovulation and that intercourse every 1–2 days yields the highest pregnancy rates (11)."
+    },
+    "source3": {
+      "doc": "Reference 11 of the 2019 opinion",
+      "file": "src/asrm_flow/CommOp-2019-Prepregnancy_counseling.txt",
+      "quote": "Optimizing natural fertility: a committee opinion. Practice Committee of the American Society for Reproductive Medicine in collaboration with the Society for Reproductive Endocrinology and Infertility. Fertil Steril 2017;107:52–8."
+    },
+    "n": 30,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F008",
+    "asset": "D13-024",
+    "verdict": "PARTLY",
+    "old": "3-4 days before ovulation",
+    "new": "6 days ending on ovulation day",
+    "why": "Same fact in the keyed option, the answer, the key number and the mechanism (four occurrences left after the previous record, which must be applied first; \"all\" is set). The key keeps its form; the distractors (ovulation day only, from 7 days before, after ovulation) stay wrong. \"3-4 days before ovulation\" is the counseling sentence of the 2019 prepregnancy opinion, which cites the ASRM natural-fertility opinion as its source. That opinion, in its current (2022) edition, defines the fertile window as the 6-day interval ending on the day of ovulation, and KN-026, KN-298, D05-020 and D01-031 now teach that definition. I follow the 2022 document for the definition; the intercourse frequency is the same in both.",
+    "source": {
+      "doc": "ASRM committee opinion: Optimizing natural fertility. Fertil Steril 2022;117:53-63",
+      "file": "src/asrm_flow/CommOp-2022-Optimizing_natural_fertility_a_committee_opinion.txt",
+      "quote": "For counseling purposes, the ‘‘fertile window’’ is best deﬁned as the 6-day interval ending on the day of ovulation (13, 14). [...] In a study of 221 presumed fertile women, peak fecundability was observed when intercourse occurred within 2 days before ovulation (14)"
+    },
+    "all": true,
+    "source2": {
+      "doc": "ACOG/ASRM committee opinion: Prepregnancy counseling. Fertil Steril 2019;111:32-42",
+      "file": "src/asrm_flow/CommOp-2019-Prepregnancy_counseling.txt",
+      "quote": "Patients desiring pregnancy should be counseled that the fertile window is having sexual intercourse in the 3–4 days before ovulation and that intercourse every 1–2 days yields the highest pregnancy rates (11)."
+    },
+    "n": 31,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F008",
+    "asset": "TS-D13-09",
+    "verdict": "PARTLY",
+    "old": "The fertile window encompasses the 3-4 days before ovulation.",
+    "new": "The fertile window is the 6-day interval ending on the day of ovulation (ASRM natural-fertility opinion, 2022); PCD-055 words its counseling as intercourse in the 3-4 days before ovulation.",
+    "why": "This topic summarizes PCD-055, so its wording is kept and attributed, and the definition from the document it cites is put first. \"3-4 days before ovulation\" is the counseling sentence of the 2019 prepregnancy opinion, which cites the ASRM natural-fertility opinion as its source. That opinion, in its current (2022) edition, defines the fertile window as the 6-day interval ending on the day of ovulation, and KN-026, KN-298, D05-020 and D01-031 now teach that definition. I follow the 2022 document for the definition; the intercourse frequency is the same in both.",
+    "source": {
+      "doc": "ASRM committee opinion: Optimizing natural fertility. Fertil Steril 2022;117:53-63",
+      "file": "src/asrm_flow/CommOp-2022-Optimizing_natural_fertility_a_committee_opinion.txt",
+      "quote": "For counseling purposes, the ‘‘fertile window’’ is best deﬁned as the 6-day interval ending on the day of ovulation (13, 14). [...] In a study of 221 presumed fertile women, peak fecundability was observed when intercourse occurred within 2 days before ovulation (14)"
+    },
+    "source2": {
+      "doc": "ACOG/ASRM committee opinion: Prepregnancy counseling. Fertil Steril 2019;111:32-42",
+      "file": "src/asrm_flow/CommOp-2019-Prepregnancy_counseling.txt",
+      "quote": "Patients desiring pregnancy should be counseled that the fertile window is having sexual intercourse in the 3–4 days before ovulation and that intercourse every 1–2 days yields the highest pregnancy rates (11)."
+    },
+    "n": 32,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F008",
+    "asset": "TS-D13-09",
+    "verdict": "PARTLY",
+    "old": "Fertile window: 3-4 days before ovulation; intercourse every 1-2 days",
+    "new": "Fertile window: 6-day interval ending on ovulation day (PCD-055 counsels the 3-4 days before ovulation); intercourse every 1-2 days",
+    "why": "Know Cold item brought into line with the previous record and with KN-026.",
+    "source": {
+      "doc": "ASRM committee opinion: Optimizing natural fertility. Fertil Steril 2022;117:53-63",
+      "file": "src/asrm_flow/CommOp-2022-Optimizing_natural_fertility_a_committee_opinion.txt",
+      "quote": "For counseling purposes, the ‘‘fertile window’’ is best deﬁned as the 6-day interval ending on the day of ovulation (13, 14). [...] In a study of 221 presumed fertile women, peak fecundability was observed when intercourse occurred within 2 days before ovulation (14)"
+    },
+    "source2": {
+      "doc": "ACOG/ASRM committee opinion: Prepregnancy counseling. Fertil Steril 2019;111:32-42",
+      "file": "src/asrm_flow/CommOp-2019-Prepregnancy_counseling.txt",
+      "quote": "Patients desiring pregnancy should be counseled that the fertile window is having sexual intercourse in the 3–4 days before ovulation and that intercourse every 1–2 days yields the highest pregnancy rates (11)."
+    },
+    "n": 33,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F008",
+    "asset": "KN-298",
+    "apply": false,
+    "verdict": "PARTLY",
+    "why": "No edit in this packet: KN-298 is corrected to the 2022 wording by record 14 of the D05 packet and records 84-85 of the D01 packet (value \"Within 2 days before ovulation\", peak fecundability within the 6-day window). KN-026 is correct. The summary of ASRM-PCD-055 (\"Fertile window 3-4 days before ovulation\") reports that document accurately and is left.",
+    "source": {
+      "doc": "ASRM committee opinion: Optimizing natural fertility. Fertil Steril 2022;117:53-63",
+      "file": "src/asrm_flow/CommOp-2022-Optimizing_natural_fertility_a_committee_opinion.txt",
+      "quote": "For counseling purposes, the ‘‘fertile window’’ is best deﬁned as the 6-day interval ending on the day of ovulation (13, 14). [...] In a study of 221 presumed fertile women, peak fecundability was observed when intercourse occurred within 2 days before ovulation (14)"
+    },
+    "n": 34,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "finding": "D13-F009",
+    "asset": "D13-029",
+    "verdict": "PARTLY",
+    "old": "prolactin 62 ng/mL, TSH 1.9 mIU/L. She has no galactorrhea and no visual complaints.",
+    "new": "prolactin 62 ng/mL (confirmed on repeat), TSH 1.9 mIU/L. She takes no medications and has no galactorrhea or visual complaints.",
+    "why": "ASRM recommends MRI when prolactin is persistently elevated, and the card's own edge case says medications are excluded before MRI. The stem now establishes both, so that pituitary MRI is the single best next step.",
+    "source": {
+      "doc": "ASRM committee opinion: Current evaluation of amenorrhea. Fertil Steril 2024;122:52-61",
+      "file": "src/asrm_flow/CommOp-2024-Current_evaluation_of_amenorrhea_a_committee_opinion.txt",
+      "quote": "The likelihood of a pituitary tumor is unrelated to the level of prolactin (19), and only 16% of the variability in tumor size is associated with prolactin level (r ¼ 0.40, P< .001) (20). Therefore, an MRI should be performed whenever prolactin levels are persistently elevated."
+    },
+    "source2": {
+      "doc": "ASRM committee opinion: Current evaluation of amenorrhea. Fertil Steril 2024;122:52-61",
+      "file": "src/asrm_flow/CommOp-2024-Current_evaluation_of_amenorrhea_a_committee_opinion.txt",
+      "quote": "Circulating prolactin levels are fairly stable throughout the day but are transiently increased in numerous scenarios. Some of these include but are not limited to, sleeping, exercise, breast stimulation, a variety of drugs that lower dopamine levels or inhibit dopamine action, and eating."
+    },
+    "n": 35,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F009",
+    "asset": "D13-029",
+    "verdict": "PARTLY",
+    "old": "Order pituitary MRI, because prolactin 62 ng/mL exceeds the mild elevations expected from FHA alone",
+    "new": "Order pituitary MRI, because persistently elevated prolactin of 62 ng/mL is not explained by FHA alone",
+    "why": "MRI stays the keyed step. Its stated reason assumed that FHA produces mild hyperprolactinemia; it does not. Length and form of the key are unchanged.",
+    "source": {
+      "doc": "Berga SL et al. Neuroendocrine aberrations in women with functional hypothalamic amenorrhea. J Clin Endocrinol Metab 1989;68:301-8 (PMID 2493024; doi:10.1210/jcem-68-2-301)",
+      "file": "PubMed abstract (not in src/)",
+      "quote": "In contrast, the 24-h serum PRL levels were markedly lower at all times (P less than 0.0001), the sleep-associated nocturnal elevation of PRL was proportionately greater (P less than 0.05), and serum GH levels were increased at night in the women with FHA (P less than 0.05)."
+    },
+    "source2": {
+      "doc": "ASRM committee opinion: Current evaluation of amenorrhea. Fertil Steril 2024;122:52-61",
+      "file": "src/asrm_flow/CommOp-2024-Current_evaluation_of_amenorrhea_a_committee_opinion.txt",
+      "quote": "The likelihood of a pituitary tumor is unrelated to the level of prolactin (19), and only 16% of the variability in tumor size is associated with prolactin level (r ¼ 0.40, P< .001) (20). Therefore, an MRI should be performed whenever prolactin levels are persistently elevated."
+    },
+    "n": 36,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F009",
+    "asset": "D13-029",
+    "verdict": "PARTLY",
+    "old": "FHA typically causes mild prolactin elevations (20-40 ng/mL at most from hypothalamic dopamine suppression). Prolactin >50 ng/mL warrants MRI",
+    "new": "In FHA, 24-hour prolactin levels are lower than normal, not higher, and the rise that follows exercise is transient and usually below 50 ng/mL. Persistently elevated prolactin warrants MRI",
+    "why": "FHA does not raise prolactin (24-hour prolactin is lower in FHA than in normal women), and ASRM ties pituitary MRI to persistent elevation, not to a level: it states that the likelihood of a tumor is unrelated to the prolactin level. The 20-40 ng/mL \"FHA ceiling\" and the >50 ng/mL imaging threshold have no source.",
+    "source": {
+      "doc": "Berga SL et al. Neuroendocrine aberrations in women with functional hypothalamic amenorrhea. J Clin Endocrinol Metab 1989;68:301-8 (PMID 2493024; doi:10.1210/jcem-68-2-301)",
+      "file": "PubMed abstract (not in src/)",
+      "quote": "In contrast, the 24-h serum PRL levels were markedly lower at all times (P less than 0.0001), the sleep-associated nocturnal elevation of PRL was proportionately greater (P less than 0.05), and serum GH levels were increased at night in the women with FHA (P less than 0.05)."
+    },
+    "source2": {
+      "doc": "ASRM committee opinion: Current evaluation of amenorrhea. Fertil Steril 2024;122:52-61",
+      "file": "src/asrm_flow/CommOp-2024-Current_evaluation_of_amenorrhea_a_committee_opinion.txt",
+      "quote": "The likelihood of a pituitary tumor is unrelated to the level of prolactin (19), and only 16% of the variability in tumor size is associated with prolactin level (r ¼ 0.40, P< .001) (20). Therefore, an MRI should be performed whenever prolactin levels are persistently elevated."
+    },
+    "source3": {
+      "doc": "Majumdar A, Mangal NS. Hyperprolactinemia. J Hum Reprod Sci 2013;6:168-75 (review; PMID 24347930; PMC3853872; doi:10.4103/0974-1208.121400)",
+      "file": "PubMed Central full text (not in src/)",
+      "quote": "Other common conditions which must be excluded when considering raised prolactin levels are non-fasting sample, excessive exercise, history of drug intake, chest wall surgery or trauma, renal disease, cirrhosis, and seizure within 1-2 hours. These conditions usually cause PRL elevation of <50 ng/ml. Hyperprolactinemia without an identified cause requires imaging of the hypothalamic-pituitary area."
+    },
+    "n": 37,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F009",
+    "asset": "D13-029",
+    "verdict": "PARTLY",
+    "old": "FHA can modestly elevate prolactin because reduced hypothalamic dopaminergic tone (which normally tonically inhibits prolactin) accompanies GnRH suppression. However, this effect rarely pushes prolactin above 40 ng/mL. The prolactin of 62 ng/mL is in the range where tumor prevalence increases substantially.",
+    "new": "FHA does not elevate prolactin: 24-hour prolactin levels are markedly lower in women with FHA than in normal women, and the transient rise that follows exercise is usually below 50 ng/mL. A prolactin of 62 ng/mL that persists on repeat is therefore a separate finding, and ASRM advises MRI whenever prolactin is persistently elevated because the likelihood of a pituitary tumor is unrelated to the prolactin level.",
+    "why": "FHA does not raise prolactin (24-hour prolactin is lower in FHA than in normal women), and ASRM ties pituitary MRI to persistent elevation, not to a level: it states that the likelihood of a tumor is unrelated to the prolactin level. The 20-40 ng/mL \"FHA ceiling\" and the >50 ng/mL imaging threshold have no source.",
+    "source": {
+      "doc": "Berga SL et al. Neuroendocrine aberrations in women with functional hypothalamic amenorrhea. J Clin Endocrinol Metab 1989;68:301-8 (PMID 2493024; doi:10.1210/jcem-68-2-301)",
+      "file": "PubMed abstract (not in src/)",
+      "quote": "In contrast, the 24-h serum PRL levels were markedly lower at all times (P less than 0.0001), the sleep-associated nocturnal elevation of PRL was proportionately greater (P less than 0.05), and serum GH levels were increased at night in the women with FHA (P less than 0.05)."
+    },
+    "source2": {
+      "doc": "ASRM committee opinion: Current evaluation of amenorrhea. Fertil Steril 2024;122:52-61",
+      "file": "src/asrm_flow/CommOp-2024-Current_evaluation_of_amenorrhea_a_committee_opinion.txt",
+      "quote": "The likelihood of a pituitary tumor is unrelated to the level of prolactin (19), and only 16% of the variability in tumor size is associated with prolactin level (r ¼ 0.40, P< .001) (20). Therefore, an MRI should be performed whenever prolactin levels are persistently elevated."
+    },
+    "source3": {
+      "doc": "Majumdar A, Mangal NS. Hyperprolactinemia. J Hum Reprod Sci 2013;6:168-75 (review; PMID 24347930; PMC3853872; doi:10.4103/0974-1208.121400)",
+      "file": "PubMed Central full text (not in src/)",
+      "quote": "Other common conditions which must be excluded when considering raised prolactin levels are non-fasting sample, excessive exercise, history of drug intake, chest wall surgery or trauma, renal disease, cirrhosis, and seizure within 1-2 hours. These conditions usually cause PRL elevation of <50 ng/ml. Hyperprolactinemia without an identified cause requires imaging of the hypothalamic-pituitary area."
+    },
+    "n": 38,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F009",
+    "asset": "D13-029",
+    "verdict": "PARTLY",
+    "old": "In FHA, reduced GnRH pulsatility may be accompanied by modestly reduced dopamine release, causing mild prolactin elevation. However, a pituitary adenoma",
+    "new": "In FHA, reduced GnRH pulsatility is accompanied by lower, not higher, 24-hour prolactin levels. A pituitary adenoma",
+    "why": "The proposed mechanism (less dopamine, more prolactin in FHA) is contradicted by measurement: 24-hour prolactin is markedly lower in FHA.",
+    "source": {
+      "doc": "Berga SL et al. Neuroendocrine aberrations in women with functional hypothalamic amenorrhea. J Clin Endocrinol Metab 1989;68:301-8 (PMID 2493024; doi:10.1210/jcem-68-2-301)",
+      "file": "PubMed abstract (not in src/)",
+      "quote": "In contrast, the 24-h serum PRL levels were markedly lower at all times (P less than 0.0001), the sleep-associated nocturnal elevation of PRL was proportionately greater (P less than 0.05), and serum GH levels were increased at night in the women with FHA (P less than 0.05)."
+    },
+    "n": 39,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F009",
+    "asset": "D13-029",
+    "verdict": "PARTLY",
+    "old": ", but levels >50-100 ng/mL significantly increase pretest probability of a lesion.",
+    "new": ", and ASRM states that the likelihood of a pituitary tumor is unrelated to the prolactin level.",
+    "why": "The cited ASRM opinion says the opposite of the original clause.",
+    "source": {
+      "doc": "ASRM committee opinion: Current evaluation of amenorrhea. Fertil Steril 2024;122:52-61",
+      "file": "src/asrm_flow/CommOp-2024-Current_evaluation_of_amenorrhea_a_committee_opinion.txt",
+      "quote": "The likelihood of a pituitary tumor is unrelated to the level of prolactin (19), and only 16% of the variability in tumor size is associated with prolactin level (r ¼ 0.40, P< .001) (20). Therefore, an MRI should be performed whenever prolactin levels are persistently elevated."
+    },
+    "n": 40,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F009",
+    "asset": "D13-029",
+    "verdict": "PARTLY",
+    "old": "Prolactin >50 ng/mL: high suspicion for tumor",
+    "new": "Persistently elevated prolactin: MRI at any level",
+    "why": "Key number replaced by the ASRM rule; a 50 ng/mL tumor threshold has no source.",
+    "source": {
+      "doc": "ASRM committee opinion: Current evaluation of amenorrhea. Fertil Steril 2024;122:52-61",
+      "file": "src/asrm_flow/CommOp-2024-Current_evaluation_of_amenorrhea_a_committee_opinion.txt",
+      "quote": "The likelihood of a pituitary tumor is unrelated to the level of prolactin (19), and only 16% of the variability in tumor size is associated with prolactin level (r ¼ 0.40, P< .001) (20). Therefore, an MRI should be performed whenever prolactin levels are persistently elevated."
+    },
+    "n": 41,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F009",
+    "asset": "D13-029",
+    "verdict": "PARTLY",
+    "old": "FHA prolactin elevation: typically 20-40 ng/mL max",
+    "new": "Exercise-related prolactin rise: transient, usually <50 ng/mL",
+    "why": "FHA does not elevate prolactin; what a published review does support is that exercise and similar transient causes usually stay below 50 ng/mL.",
+    "source": {
+      "doc": "Majumdar A, Mangal NS. Hyperprolactinemia. J Hum Reprod Sci 2013;6:168-75 (review; PMID 24347930; PMC3853872; doi:10.4103/0974-1208.121400)",
+      "file": "PubMed Central full text (not in src/)",
+      "quote": "Other common conditions which must be excluded when considering raised prolactin levels are non-fasting sample, excessive exercise, history of drug intake, chest wall surgery or trauma, renal disease, cirrhosis, and seizure within 1-2 hours. These conditions usually cause PRL elevation of <50 ng/ml. Hyperprolactinemia without an identified cause requires imaging of the hypothalamic-pituitary area."
+    },
+    "source2": {
+      "doc": "Berga SL et al. Neuroendocrine aberrations in women with functional hypothalamic amenorrhea. J Clin Endocrinol Metab 1989;68:301-8 (PMID 2493024; doi:10.1210/jcem-68-2-301)",
+      "file": "PubMed abstract (not in src/)",
+      "quote": "In contrast, the 24-h serum PRL levels were markedly lower at all times (P less than 0.0001), the sleep-associated nocturnal elevation of PRL was proportionately greater (P less than 0.05), and serum GH levels were increased at night in the women with FHA (P less than 0.05)."
+    },
+    "n": 42,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F009",
+    "asset": "TS-D13-02",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "TS-D13-02 (Overview: 20-40 ng/mL repeated, persistent elevation mandates MRI; board traps 1 and 3), TS-D13-01, TT-D13-01 step 4, D13-004 and D13-006 tie MRI to persistent hyperprolactinemia after repeat testing, medication review and macroprolactin exclusion, as ASRM does. No edit. In D13-029 the keyed step (pituitary MRI) also stands; what was wrong there is the reasoning and the two thresholds (records above).",
+    "source": {
+      "doc": "ASRM committee opinion: Current evaluation of amenorrhea. Fertil Steril 2024;122:52-61",
+      "file": "src/asrm_flow/CommOp-2024-Current_evaluation_of_amenorrhea_a_committee_opinion.txt",
+      "quote": "Prolactin levels that are mildly elevated (20–40 ng/mL) should be repeated and conﬁrmed before the diagnosis of hyperprolactinemia is made. [...] Therefore, an MRI should be performed whenever prolactin levels are persistently elevated."
+    },
+    "n": 43,
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting chose codex's text. The 20–40 ng/mL range triggers confirmation. Requiring a persistent level above that range excludes mild elevations that meet ASRM’s imaging criterion and contradicts record 41."
+    }
+  },
+  {
+    "finding": "D13-F010",
+    "asset": "D13-032",
+    "verdict": "PARTLY",
+    "old": "(TSH above upper limit but below ~4.12 mIU/L with normal free T4)",
+    "new": "(TSH above the upper limit of normal, default 4.12 mIU/L, with normal free T4)",
+    "why": "The parenthesis contradicted itself: 4.12 mIU/L is the default upper limit, so SCH is a TSH above it, not between the upper limit and 4.12. The next sentence of the answer already says 3.8 is below the limit and does not meet SCH criteria.",
+    "source": {
+      "doc": "ASRM guideline: Subclinical hypothyroidism in the infertile female population. Fertil Steril 2024;121(5)",
+      "file": "src/asrm_flow/PractG-2024-Subclinical_hypothyroidism_in_the_infertile_female_population.txt",
+      "quote": "Subclinical hypothyroidism is diagnosed as a TSH concentration above the upper limit of the normal range and a serumfree thyroxine (T4) concentration within the normal range. [...] When an age-based upper limit of normal is not available, an upper limit of normal of 4.12 mIU/L should be used for patients who live in an iodine-sufﬁcient area (15, 16)."
+    },
+    "n": 44,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F010",
+    "asset": "D13-010",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "D13-010 (key, answer, explanation), TS-D13-04, DEF-072 and KN-017 define SCH as TSH above the upper limit of normal (default 4.12 mIU/L) with normal free T4, as the guideline does. Only the parenthesis in the D13-032 answer was wrong.",
+    "source": {
+      "doc": "ASRM guideline: Subclinical hypothyroidism in the infertile female population. Fertil Steril 2024;121(5)",
+      "file": "src/asrm_flow/PractG-2024-Subclinical_hypothyroidism_in_the_infertile_female_population.txt",
+      "quote": "Subclinical hypothyroidism is diagnosed as a TSH concentration above the upper limit of the normal range and a serumfree thyroxine (T4) concentration within the normal range. [...] When an age-based upper limit of normal is not available, an upper limit of normal of 4.12 mIU/L should be used for patients who live in an iodine-sufﬁcient area (15, 16)."
+    },
+    "n": 45,
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "no-change",
+      "note": "Vetting chose codex's text. The question includes pregnant patients. A fixed 4.12 mIU/L cutoff misclassifies first-trimester patients, while the applicable upper limit preserves one correct option and the default given in the explanation."
+    }
+  },
+  {
+    "finding": "D13-F011",
+    "asset": "D13-034",
+    "verdict": "CONFIRMED",
+    "old": "Carriers have APC resistance measurable by a prolonged aPTT-based APC resistance ratio.",
+    "new": "Carriers have APC resistance, measurable as a low aPTT-based APC ratio.",
+    "why": "Reversed: in APC resistance added APC fails to prolong the aPTT normally, so the APC ratio is low, not prolonged.",
+    "source": {
+      "doc": "Svensson PJ, Dahlback B. Resistance to activated protein C as a basis for venous thrombosis. N Engl J Med 1994;330:517-22 (PMID 8302317; doi:10.1056/NEJM199402243300801)",
+      "file": "PubMed abstract (not in src/)",
+      "quote": "The anticoagulant response to APC was measured with a modified version of the activated partial-thromboplastin time test; the results were expressed as APC ratios. [...] For 33 percent of patients, the APC ratio was below the 5th percentile of the control values"
+    },
+    "source2": {
+      "doc": "Dahlback B, Carlsson M, Svensson PJ. Proc Natl Acad Sci U S A 1993;90:1004-8 (PMID 8430067; doi:10.1073/pnas.90.3.1004)",
+      "file": "PubMed abstract (not in src/)",
+      "quote": "The addition of APC to his plasma did not result in a normal anticoagulant response as measured by prolongation of clotting time in an activated partial thromboplastin time (APTT) assay."
+    },
+    "n": 46,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F012",
+    "asset": "D13-037",
+    "verdict": "PARTLY",
+    "old": "For women with confirmed hereditary thrombophilia (FVL, prothrombin mutation) and severe vasomotor symptoms unresponsive to non-hormonal alternatives, shared decision-making with hematology consultation may lead to transdermal estrogen + low-dose anticoagulation in selected cases.",
+    "new": "US labeling lists known thrombophilic disorders as a contraindication to transdermal estradiol.",
+    "why": "No source supports adding anticoagulation in order to give estrogen to a woman with hereditary thrombophilia; neither document the card cites mentions it. What the ESTHER data do support is the route: transdermal estrogen added no risk in carriers of a prothrombotic mutation. The unsupported half of the clause is removed.",
+    "source": {
+      "doc": "",
+      "file": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bf185599-2138-4083-9c52-2b95dce09ae0",
+      "quote": "ESTRADIOL TRANSDERMAL SYSTEM is contraindicated in women with any of the following conditions: […] Protein C, protein S, or antithrombin deficiency, or other known thrombophilic disorders"
+    },
+    "n": 47,
+    "authorNew": "may lead to transdermal estrogen in selected cases.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. The estradiol patch label explicitly contraindicates use in known thrombophilic disorders. Removing anticoagulation alone would still conflict with the label and TS-D13-08."
+    }
+  },
+  {
+    "finding": "D13-F012",
+    "asset": "TS-D13-08",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "TS-D13-08 lists known thrombophilia among the contraindications to menopausal HT and proposes no anticoagulation; there is nothing to correct. Whether hereditary thrombophilia rules out transdermal therapy as well is not settled by a document I could read in full (see Open questions).",
+    "source": {
+      "doc": "Straczek C et al. (ESTHER Study Group). Prothrombotic mutations, hormone therapy, and venous thromboembolism among postmenopausal women: impact of the route of estrogen administration. Circulation 2005;112:3495-500 (PMID 16301339; doi:10.1161/CIRCULATIONAHA.105.565556)",
+      "file": "PubMed abstract (not in src/)",
+      "quote": "However, the risk for women with prothrombotic mutation using transdermal estrogen was similar to that of women with a mutation who were not using estrogen (OR, 4.4; 95% CI, 2.0 to 9.9; and OR, 4.1; 95% CI, 2.3 to 7.4, respectively). CONCLUSIONS: In contrast to oral estrogen, transdermal estrogen does not confer additional risk on women who carry a prothrombotic mutation."
+    },
+    "n": 48,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "finding": "D13-F013",
+    "asset": "D13-041",
+    "verdict": "CONFIRMED",
+    "old": "has an absent uterus but streak gonads and NO breast development (unlike CAIS)",
+    "new": "has a uterus (the streak gonads make no AMH) and NO breast development (unlike CAIS)",
+    "why": "In 46,XY gonadal dysgenesis no AMH is produced, so the Mullerian structures persist; the uterus is present.",
+    "source": {
+      "doc": "ASRM committee opinion: Current evaluation of amenorrhea. Fertil Steril 2024;122:52-61",
+      "file": "src/asrm_flow/CommOp-2024-Current_evaluation_of_amenorrhea_a_committee_opinion.txt",
+      "quote": "Genetically XY individuals with gonadal failure will have female internal genitalia because antimϋllerian hormone (AMH) and testosterone will not be produced."
+    },
+    "n": 49,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F013",
+    "asset": "TS-D13-03",
+    "verdict": "CONFIRMED",
+    "old": "A 46,XY individual with absent breast development and absent uterus has Swyer syndrome",
+    "new": "A 46,XY individual with absent breast development and a uterus has Swyer syndrome",
+    "why": "The board trap contradicted the topic's own Clinical Detail (\"a phenotypic female with a uterus\") and the source: without AMH the uterus is present.",
+    "source": {
+      "doc": "ASRM committee opinion: Current evaluation of amenorrhea. Fertil Steril 2024;122:52-61",
+      "file": "src/asrm_flow/CommOp-2024-Current_evaluation_of_amenorrhea_a_committee_opinion.txt",
+      "quote": "Genetically XY individuals with gonadal failure will have female internal genitalia because antimϋllerian hormone (AMH) and testosterone will not be produced."
+    },
+    "n": 50,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F014",
+    "asset": "D13-041",
+    "verdict": "PARTLY",
+    "old": "Do not order testosterone as the distinguishing test for boards -- karyotype is the gold standard and the expected answer. Testosterone helps confirm but karyotype is definitive.",
+    "new": "Do not dismiss serum testosterone: ASRM calls it the simplest means of distinguishing the two (normal male range or higher in CAIS), with a 46,XY karyotype confirming the diagnosis.",
+    "why": "The trap told the reader not to order the test that ASRM names as the simplest discriminator, and contradicted TS-D13-03, TT-D13-01 and TT-D10-01. ASRM gives testosterone that role and has the karyotype confirm.",
+    "source": {
+      "doc": "ASRM committee opinion: Current evaluation of amenorrhea. Fertil Steril 2024;122:52-61",
+      "file": "src/asrm_flow/CommOp-2024-Current_evaluation_of_amenorrhea_a_committee_opinion.txt",
+      "quote": "The simplest means of distinguishing between M€ ullerian agenesis and complete androgen insensitivity is by measuring serum testosterone, which is in the normal male range or higher in the latter [condition] [...] The diagnosis can be conﬁrmed by a 46, XY karyotype."
+    },
+    "n": 51,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F014",
+    "asset": "TS-D13-03",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "TS-D13-03 (Overview, Clinical Detail, Know Cold 5, board trap 1), TT-D13-01 (steps 2 and 8), TT-D10-01 (step 4 feedback, step 8) and D13-003 teach testosterone together with karyotype, as ASRM does. The key of D13-041 (\"karyotype distinguishes them\") is also left: ASRM names both tests as useful in distinguishing the two and has the 46,XY karyotype confirm CAIS. Only the D13-041 board trap contradicted the source.",
+    "source": {
+      "doc": "ASRM committee opinion: Current evaluation of amenorrhea. Fertil Steril 2024;122:52-61",
+      "file": "src/asrm_flow/CommOp-2024-Current_evaluation_of_amenorrhea_a_committee_opinion.txt",
+      "quote": "karyotype and testosterone level are useful in distinguishing between M€ ullerian agenesis and androgen insensitivity syndrome."
+    },
+    "n": 52,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "finding": "D13-F015",
+    "asset": "TS-D13-02",
+    "verdict": "PARTLY",
+    "old": "a very high level (above 200 ng/mL) strongly suggests macroprolactinoma but does not predict exact size",
+    "new": "a very high level (above 250 ng/mL) makes a prolactinoma likely but does not predict exact size",
+    "why": "Above about 250 ng/mL a prolactinoma is likely, but not specifically a macroadenoma; only at 500 ng/mL or more is the level diagnostic of a macroprolactinoma, and drugs such as risperidone and metoclopramide can exceed 200 ng/mL.",
+    "source": {
+      "doc": "Majumdar A, Mangal NS. Hyperprolactinemia. J Hum Reprod Sci 2013;6:168-75 (review; PMID 24347930; PMC3853872; doi:10.4103/0974-1208.121400); the passage restates the Endocrine Society guideline (Melmed 2011, PMID 21296991), which could not be read in full",
+      "file": "PubMed Central full text (not in src/)",
+      "quote": "A prolactinoma is likely if the prolactin level is greater than 250 ng/mL[25] and a level of 500 ng/mL or greater is diagnostic of a macroprolactinoma. Selected drugs including risperidone and metoclopramide may cause prolactin elevations above 200 ng/mL.[26]"
+    },
+    "source2": {
+      "doc": "Vilar L et al. Diagnosis and management of hyperprolactinemia: results of a Brazilian multicenter study with 1234 patients. J Endocrinol Invest 2008;31:436-44 (PMID 18560262; doi:10.1007/BF03346388)",
+      "file": "PubMed abstract (not in src/)",
+      "quote": "Although PRL levels could not reliably define the etiology of hyperprolactinemia, PRL values >500 ng/ml were exclusively seen in patients with prolactinomas."
+    },
+    "n": 53,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F015",
+    "asset": "TS-D13-02",
+    "verdict": "PARTLY",
+    "old": "Marked elevation above 200-250 ng/mL is virtually diagnostic of macroprolactinoma,",
+    "new": "Marked elevation above 250 ng/mL makes a prolactinoma likely, and a level above 500 ng/mL is diagnostic of a macroprolactinoma,",
+    "why": "Same statement in Clinical Detail. The rest of the sentence (level correlates with tumor mass in functioning adenomas, overall r = 0.40) is kept.",
+    "source": {
+      "doc": "",
+      "file": "https://academic.oup.com/jcem/article/96/2/273/2709487",
+      "quote": "greater than 250 μg/liter usually indicates the presence of a prolactinoma"
+    },
+    "source2": {
+      "doc": "Vilar L et al. Diagnosis and management of hyperprolactinemia: results of a Brazilian multicenter study with 1234 patients. J Endocrinol Invest 2008;31:436-44 (PMID 18560262; doi:10.1007/BF03346388)",
+      "file": "PubMed abstract (not in src/)",
+      "quote": "Although PRL levels could not reliably define the etiology of hyperprolactinemia, PRL values >500 ng/ml were exclusively seen in patients with prolactinomas."
+    },
+    "n": 54,
+    "authorNew": "Marked elevation above 250 ng/mL makes a prolactinoma likely, and 500 ng/mL or more is diagnostic of a macroprolactinoma,",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose a text of its own. The 2011 Endocrine Society guideline makes prolactinoma likely above 250 ng/mL. Its macroprolactinoma criterion, quoted in record 55, excludes the author’s boundary value of 500."
+    }
+  },
+  {
+    "finding": "D13-F015",
+    "asset": "TS-D13-02",
+    "verdict": "PARTLY",
+    "old": "Prolactin >200 ng/mL: virtually diagnostic of macroprolactinoma",
+    "new": "Prolactin >250 ng/mL makes a prolactinoma likely. The Endocrine Society considers >500 ng/mL diagnostic of a macroprolactinoma.",
+    "why": "Know Cold item brought into line with the two records above.",
+    "source": {
+      "doc": "",
+      "file": "https://academic.oup.com/jcem/article/96/2/273/2709487",
+      "quote": "greater than 500 μg/liter is diagnostic of a macroprolactinoma"
+    },
+    "source2": {
+      "doc": "Vilar L et al. Diagnosis and management of hyperprolactinemia: results of a Brazilian multicenter study with 1234 patients. J Endocrinol Invest 2008;31:436-44 (PMID 18560262; doi:10.1007/BF03346388)",
+      "file": "PubMed abstract (not in src/)",
+      "quote": "Although PRL levels could not reliably define the etiology of hyperprolactinemia, PRL values >500 ng/ml were exclusively seen in patients with prolactinomas."
+    },
+    "n": 55,
+    "authorNew": "Prolactin >250 ng/mL: prolactinoma likely; >=500 ng/mL: diagnostic of macroprolactinoma",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose a text of its own. Keep the likelihood threshold quoted in record 54 and the guideline’s diagnostic wording above 500 ng/mL. The two teaching fields must agree."
+    }
+  },
+  {
+    "finding": "D13-F015",
+    "asset": "D13-006",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "D13-006 says tumor size correlates poorly with the prolactin level (r=0.40, 16% of variability) and that 200 ng/mL can come from a microadenoma. That is the ASRM statement; no edit.",
+    "source": {
+      "doc": "ASRM committee opinion: Current evaluation of amenorrhea. Fertil Steril 2024;122:52-61",
+      "file": "src/asrm_flow/CommOp-2024-Current_evaluation_of_amenorrhea_a_committee_opinion.txt",
+      "quote": "The likelihood of a pituitary tumor is unrelated to the level of prolactin (19), and only 16% of the variability in tumor size is associated with prolactin level (r ¼ 0.40, P< .001) (20). Therefore, an MRI should be performed whenever prolactin levels are persistently elevated."
+    },
+    "n": 56,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "finding": "D13-F016",
+    "asset": "TS-D13-03",
+    "verdict": "CONFIRMED",
+    "old": "An aortic size index (ASI) above 2.5 cm/m2 is a relative contraindication to pregnancy.",
+    "new": "An aortic size index (ASI) above 2.5 cm/m2, or of 2.0 cm/m2 or more with a cardiac anomaly or other risk factor, is an absolute contraindication to pregnancy (ASRM 2024).",
+    "why": "ASRM 2024 makes these findings an absolute contraindication; \"relative\" describes Turner syndrome in general. The topic's own ESHRE section and Know Cold 11 already call ASI >2.5 a contraindication.",
+    "source": {
+      "doc": "ASRM committee opinion: Maternal cardiovascular morbidity and mortality associated with pregnancy in individuals with Turner syndrome. Fertil Steril 2024;122:612-21",
+      "file": "src/asrm_flow/CommOp-2024-Maternal_cardiovascular_morbidity_and_mortality_associated_with.txt",
+      "quote": "Cardiac MRI revealing an ASI of >2.5 cm/m2 or an ASI of R2.0 cm/m2 with any signiﬁcant abnormality or other risk factor represents an absolute contraindication for attempting pregnancy in an individual with TS on the basis of expert opinion."
+    },
+    "n": 57,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F017",
+    "asset": "TS-D13-06",
+    "verdict": "CONFIRMED",
+    "old": "(48.8% vs. 63.6%; RR 2.13)",
+    "new": "(48.8% vs. 63.6%; RR 0.77)",
+    "why": "The RR does not fit the proportions. The topic copied a misprint in the ASRM opinion, which prints RR 2.13 for clinical pregnancy; in the trial report 2.13 is the RR for pregnancy loss after frozen transfer and the RR for clinical pregnancy is 0.77.",
+    "source": {
+      "doc": "Wei D et al. Effect of pretreatment with oral contraceptives and progestins on IVF outcomes in women with polycystic ovary syndrome. Hum Reprod 2017;32:354-61 (PMID 27999118; doi:10.1093/humrep/dew325)",
+      "file": "PubMed abstract (not in src/)",
+      "quote": "With fresh embryo transfer, women with OC-induced menses had lower rates of clinical pregnancy (48.8% vs 63.6%, relative rate (RR): 0.77, 95% CI: 0.66-0.89) and live birth (36.1% vs 48.1%, RR: 0.75, 95% CI: 0.61-0.92) than women with spontaneous menses. [...] a higher pregnancy loss rate (27.7% vs 13.0%, RR: 2.13, 95% CI: 1.28-3.52)"
+    },
+    "source2": {
+      "doc": "ASRM committee opinion: The use of hormonal contraceptives in fertility treatments. Fertil Steril 2024;122:243-50",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_hormonal_contraceptives_in_fertility.txt",
+      "quote": "had lower rates of clinical pregnancy (48.8% vs. 63.6%; relative risk [RR], 2.13) and LB (36.1% vs. 48.1%; RR, 0.75) after a fresh embryo transfer than those with spontaneous menses."
+    },
+    "n": 58,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F018",
+    "asset": "TS-D13-10",
+    "verdict": "CONFIRMED",
+    "old": "Alternatively, gonadotropin therapy or clomiphene/letrozole can induce ovulation, though these carry multiple gestation risk.",
+    "new": "Alternatively, gonadotropin preparations with both FSH and LH activity can induce ovulation, though these carry multiple gestation risk; women with hypothalamic amenorrhea are unlikely to respond to clomiphene or letrozole.",
+    "why": "Oral agents were offered as an equal alternative in hypothalamic amenorrhea; ASRM states that these women are unlikely to respond to them and that treatment should use gonadotropins with both FSH and LH activity.",
+    "source": {
+      "doc": "ASRM committee opinion: Use of exogenous gonadotropins for ovulation induction in anovulatory women. Fertil Steril 2020;113:66-70",
+      "file": "src/asrm_flow/CommOp-2020-Use_of_exogenous_gonadotropins_for_ovulation_induction.txt",
+      "quote": "Women with hypothalamic amenorrhea are unlikely to respond to oral agents such as clomiphene citrate and letrozole. Treatment of hypothalamic amenorrhea should include gonadotropin preparations with both FSH and LH activity to effectively stimulate steroidogenesis and folliculogenesis (7)."
+    },
+    "n": 59,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "finding": "D13-F019",
+    "asset": "TT-D13-03",
+    "verdict": "CONFIRMED",
+    "old": "had a hysterectomy for fibroids 3 years ago",
+    "new": "had a hysterectomy for fibroids 8 years ago",
+    "why": "As written she took estrogen alone for three years with her uterus in place, which the reveal (\"Since she is hysterectomized, she does not need progestogen\") ignores. Moving the hysterectomy before the start of therapy (6 years ago) removes the contradiction; nothing else in the case changes.",
+    "source": {
+      "doc": "ASRM/NAMS/Endocrine Society: A decade after the Women's Health Initiative - the experts do agree. Fertil Steril 2012;98:313-4",
+      "file": "src/asrm_flow/CommOp-2012-A_decade_after_the_Womens_Health_Initiativethe.txt",
+      "quote": "Estrogen therapy as a single agent is sufﬁcient in women who have undergone hysterectomy. Progestogen therapy is required to prevent endometrial cancer when estrogen is used systemically in women with a uterus."
+    },
+    "n": 60,
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 61,
+    "finding": "review:M1",
+    "asset": "D13-012",
+    "verdict": "ADDED",
+    "old": "A third cohort study confirmed no benefit at 9.5 years.",
+    "new": "CATS II found no IQ benefit at 9.5 years.",
+    "why": "The treatment comparison at 9.5 years followed the original CATS children. Calling it a third cohort conflicts with the follow-up identified in settled record 4.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/29346569/",
+      "quote": "We have measured IQ in the same children at age 9.5 years\n[…]\nMaternal thyroxine during pregnancy did not improve child cognition at age 9.5 years."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 62,
+    "finding": "review:M2",
+    "asset": "D13-012",
+    "verdict": "ADDED",
+    "old": "three RCTs (CATS, Casey NEJM 2017, Mannisto)",
+    "new": "CATS, Casey NEJM 2017 and the CATS II follow-up by Hales",
+    "why": "The pearl still credits Mannisto for the 9.5-year result. ASRM identifies Hales as the CATS II author, consistent with record 4.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2024-Subclinical_hypothyroidism_in_the_infertile_female_population.txt and https://academic.oup.com/jcem/article-pdf/103/4/1583/24565707/jc.2017-02378.pdf#page=2",
+      "quote": "Hales C, Taylor PN, Channon S, Paradice R, McEwan K, Zhang L, et al.\nControlled antenatal thyroid screening II: Effect of treating maternal suboptimal thyroid function on child cognition. J Clin Endocrinol Metab\n2018;103:1583–91.\nCasey BM, Thom EA, Peaceman AM, Varner MW, Sorokin Y, Hirtz DG,\net al. Treatment of subclinical hypothyroidism or hypothyroxinemia in pregnancy. N Engl J Med 2017;376:815–25.\n[…]\nAll CATS mothers from\nthe UK SGTF-treated and SGTF-untreated groups (n = 609)\nwere invited to participate by letter."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 63,
+    "finding": "review:M3",
+    "asset": "D13-012",
+    "verdict": "ADDED",
+    "old": "Casey et al. (NEJM 2017) randomized 677 women with SCH or hypothyroxinemia and found no IQ benefit at age 5 (levothyroxine group mean IQ 97 vs placebo 94, P=0.71).",
+    "new": "In the SCH trial, Casey et al. (NEJM 2017) randomized 677 women and found no IQ benefit at age 5 (median IQ 97 with levothyroxine vs 94 with placebo, P=0.71).",
+    "why": "Casey randomized 677 women in the SCH trial alone and a separate 526 in the hypothyroxinemia trial. The IQ values are medians.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_xml/SEM-106_28249134.xml",
+      "quote": "The primary outcome was the IQ score at 5 years of age (or at 3 years of age if the 5-year examination was missing) or death at an age of less than 3 years.\n[…]\nA total of 677 women with subclinical hypothyroidism underwent randomization at a mean of 16.7 weeks of gestation, and 526 with hypothyroxinemia at a mean of 17.8 weeks of gestation. In the subclinical hypothyroidism trial, the median IQ score of the children was 97 (95% confidence interval [CI], 94 to 99) in the levothyroxine group and 94 (95% CI, 92 to 96) in the placebo group (P = 0.71)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 64,
+    "finding": "review:M4",
+    "asset": "D13-012",
+    "verdict": "ADDED",
+    "old": "The Abdel Rahman et al. (2011) study was excluded for significant data integrity concerns with 4-8x larger effect sizes than other trials.",
+    "new": "ASRM excluded the Abdel Rahman IVF trial (2010, corrected 2011) over data integrity concerns. The reconstructed clinical pregnancy RR was 4-8 times that of other trials.",
+    "why": "The trial appeared in 2010 and the erratum in 2011. Record 3 correctly ties the 4–8-fold comparison to the editor’s reconstruction of clinical pregnancy in IVF.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2024-Subclinical_hypothyroidism_in_the_infertile_female_population.txt",
+      "quote": "Abdel Rahman AH, Aly Abbassy H, Abbassy AA. Improved in vitro fertilization\noutcomes after treatment of subclinical hypothyroidism in infertile women.\nEndocr Pract 2010;16:792–7, Erratum in: Endocr Pract 2011;17:526.\n[…]\nA low-quality randomized trial by Abdel Rahman et al.\n(71) was excluded because of unclear data reporting and major data integrity concerns.\n[…]\nThe study from Abdel Rahman et al. (71) had such a strong effect size on clinical pregnancy outcomes (100% with treatment and 28% without—by\nbest guess from the editor) that its RR is 4–8 times larger than\nthe RRs in any other randomized trial."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 65,
+    "finding": "review:M8",
+    "asset": "TT-D13-02",
+    "verdict": "ADDED",
+    "old": "but a 2017 Cochrane review of 29 RCTs found no clear difference in pregnancy or live birth rates.",
+    "new": "and Cochrane found lower odds of live birth or ongoing pregnancy with combined OC pretreatment versus none in antagonist cycles.",
+    "why": "Cochrane found lower odds for the combined outcome in the direct antagonist comparison. The result concerns live birth or ongoing pregnancy, distinct from the live-birth-only shorthand in step 6.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt and https://www.cochrane.org/evidence/CD006109_pretreatments-vitro-fertilisationintra-cytoplasmic-sperm-injection-cycles",
+      "quote": "A Cochrane systematic and meta-analysis reported that in the GnRH antagonist protocol with COCP\npre-treatment (12-28 days), the rate of live birth/ongoing pregnancy was lower than with no pretreatment (OR 0.74, 95% CI 0.58-0.95, 6 RCT, 1335 women).\n[…]\nWith antagonist cycles in both groups the rate of live birth or ongoing pregnancy was lower in the pretreatment group"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 66,
+    "finding": "review:M11",
+    "asset": "TS-D13-05",
+    "verdict": "ADDED",
+    "old": "Factor V Leiden + OC risk is RR 64.7, NOT odds ratio. This is one of the highest multiplicative risk interactions in medicine.",
+    "new": "ASRM Table 1 lists 64.7 for FVL with first/second-generation OCs and 29.6 with third-generation OCs.",
+    "why": "The trap explicitly rules out an odds ratio, but Wu reports both generation-specific values as odds ratios. The replacement keeps the two estimates consistent with ASRM’s table.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2016-Combined_hormonal_contraception_and_the_risk_of.txt and https://eprints.gla.ac.uk/4271/1/oral2contraceptives_hormone_replacement.pdf#page=9",
+      "quote": "Factor V Leiden: 2.6 no OC, 64.7 1st/2nd generation, 29.6 3rd generation\n[…]\nOR 64.7 compared with 29.6"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 67,
+    "finding": "review:M12",
+    "asset": "TS-D13-05",
+    "verdict": "ADDED",
+    "old": "Targeted screening is appropriate for personal history of VTE, first-degree relative with VTE before age 50, or known familial thrombophilia.",
+    "new": "For COC decisions, ASH suggests selective testing in women with a family history of VTE and known familial antithrombin, protein C or protein S deficiency.",
+    "why": "The original advises screening for any known familial thrombophilia, including familial FVL. ASH recommendation 19 advises against testing for familial FVL to guide COC use and supports selective testing for the listed high-risk deficiencies.",
+    "source": {
+      "doc": "",
+      "file": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10709681/",
+      "quote": "known FVL or PGM in the family (low-risk thrombophilia), the ASH guideline panel suggests not testing\n[…]\nFor women with a family history of VTE and known antithrombin, protein C, or protein S deficiency in the family (high-risk thrombophilia), the ASH guideline panel suggests testing for the known familial thrombophilia."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 68,
+    "finding": "review:M16",
+    "asset": "D13-034",
+    "verdict": "ADDED",
+    "old": "Third-generation progestins paradoxically show lower combined risk with FVL (29.6 vs 64.7) because the comparison groups differ in study designs",
+    "new": "ASRM lists a lower point estimate for FVL with third-generation OCs than with first/second-generation OCs (29.6 vs 64.7)",
+    "why": "ASRM cites one case-control study for both FVL strata. Differences in study design cannot explain the two point estimates.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2016-Combined_hormonal_contraception_and_the_risk_of.txt and https://pubmed.ncbi.nlm.nih.gov/9459317/",
+      "quote": "Factor V Leiden: 2.6 no OC, 64.7 1st/2nd generation, 29.6 3rd generation\nOther heritable thrombophilia: 2.6 no OC, 63.3 1st/2nd generation; 52.5\n3rd generation (28)\n[…]\nAndersen BS, Olsen J, Nielsen GL, Steffensen FH, Sorensen HT, Baech J, et al.\nThird generation oral contraceptives and heritable thrombophilia as risk factors of non-fatal venous thromboembolism. Thromb Haemost 1998;79:\n28–31. Level II-2.\n[…]\nSixty-seven cases with VTE were compared with 134 controls."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 69,
+    "finding": "review:M17",
+    "asset": "D13-034",
+    "verdict": "ADDED",
+    "old": "the absolute risk remains in single digits per 10,000 woman-years",
+    "new": "fatal VTE is rare in the overall candidate population",
+    "why": "The CDC evidence table reports 28.5 events per 10,000 person-years for FVL carriers using OCs. ASRM bases its screening calculation on the rarity of fatal events among all candidates.",
+    "source": {
+      "doc": "",
+      "file": "https://stacks.cdc.gov/view/cdc/261419/cdc_261419_DS2.pdf#page=3 and src/asrm_flow/PractG-2016-Combined_hormonal_contraception_and_the_risk_of.txt",
+      "quote": "VTE incidence per 10,000 person-years […] Yes Use 28.5\n[…]\nGiven the rarity of fatal VTE, one\ngroup of investigators concluded that screening more\nthan 1 million CHC candidates for thrombophilia would\nat best prevent two oral contraceptive-associated deaths\n(85)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 70,
+    "finding": "review:M18",
+    "asset": "D13-018",
+    "verdict": "ADDED",
+    "old": "The Nurses' Health Study established that anovulatory infertility risk increases significantly at BMI >=32 (RR 2.7), with adjusted RR for anovulation of 2.4 above BMI 27 (95% CI 1.7-3.3).",
+    "new": "In the Nurses' Health Study, anovulatory infertility risk rose above BMI 23.9 at age 18 and reached RR 2.7 at both 30-31.9 and >=32. A separate case-control study found adjusted RR 2.4 above BMI 27 (95% CI 1.7-3.3).",
+    "why": "The adjusted RR of 2.4 above BMI 27 came from the separate 597-case study. The nurses’ two highest categories shared RR 2.7, so the explanation must match record 11’s question about the highest category.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/8030695/ and src/asrm_flow/CommOp-2021-Obesity_and_reproduction_a_committee_opinion.txt",
+      "quote": "2.7 (body mass index 30 to 31.9), and 2.7 (body mass index > or = 32). […] above 23.9 were statistically significantly elevated.\n[…]\ncase-control study of 597 women with anovulatory primary\ninfertility compared with 1,695 primiparous controls, the\ncrude and adjusted (for age and exercise) relative risks of primary anovulatory infertility were 3.1 (95% conﬁdence interval [CI], 2.2–4.4) and 2.4 (95% CI, 1.7–3.3) above a BMI of 27\nkg/m2 (25)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 71,
+    "finding": "review:M27",
+    "asset": "D13-037",
+    "verdict": "ADDED",
+    "old": "while oral estrogen approximately doubles VTE risk.",
+    "new": "while oral estrogen was associated with higher odds of VTE (adjusted OR 4.2).",
+    "why": "The answer attributes a doubling to ESTHER. Its adjusted oral estrogen OR was 4.2, as the explanation and key number already state.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/17309934/",
+      "quote": "odds ratios (ORs) for VTE in current users of oral and transdermal estrogen compared with nonusers were 4.2 (95% CI, 1.5 to 11.6)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 72,
+    "finding": "review:M31",
+    "asset": "D13-041",
+    "verdict": "ADDED",
+    "old": "Diagnose CAIS in the patient with sparse hair and MRKH in the patient with normal hair; karyotype distinguishes them and only CAIS needs gonadectomy",
+    "new": "Diagnose CAIS in A and MRKH in B, confirm with karyotype and offer gonadectomy after puberty only for CAIS",
+    "why": "The key makes gonadectomy compulsory. Offering it after puberty leaves one correct option pairing A with CAIS and B with MRKH, with karyotype confirmation as in record 51.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Current_evaluation_of_amenorrhea_a_committee_opinion.txt",
+      "quote": "Complete androgen insensitivity is suggested by\nfamily history, the absence of pubic hair, and the occasional\npresence of inguinal masses. The diagnosis can be conﬁrmed\nby a 46, XY karyotype. The incidence of gonadal malignancy\nis 14%–22%, but it rarely occurs before the age of 20 (25, 26).\nRemoval of the gonads should be offered through a patientcentered process after breast development and the attainment\nof adult stature."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 73,
+    "finding": "review:M32",
+    "asset": "D13-041",
+    "verdict": "ADDED",
+    "old": "with a 14-22% lifetime gonadal malignancy risk requiring gonadectomy, typically deferred until AFTER puberty to allow spontaneous breast development.",
+    "new": "with a reported gonadal malignancy risk of 14-22%. Offer gonadectomy after breast development and attainment of adult stature.",
+    "why": "The answer repeats the mandatory surgery claim. ASRM gives the reported incidence and calls for an offer after breast development and adult stature, consistent with M31.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Current_evaluation_of_amenorrhea_a_committee_opinion.txt",
+      "quote": "The incidence of gonadal malignancy\nis 14%–22%, but it rarely occurs before the age of 20 (25, 26).\nRemoval of the gonads should be offered through a patientcentered process after breast development and the attainment\nof adult stature."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 74,
+    "finding": "review:M37",
+    "asset": "D13-004",
+    "verdict": "ADDED",
+    "old": "galactorrhea is present in only about 50% of hyperprolactinemic women",
+    "new": "galactorrhea is present in only about one third of women with hyperprolactinemia",
+    "why": "ASRM gives about one third for galactorrhea. The nearby 50–60% estimate concerns pituitary tumors.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Current_evaluation_of_amenorrhea_a_committee_opinion.txt",
+      "quote": "However, only approximately 1/3 of women\nwith hyperprolactinemia will have galactorrhea."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 75,
+    "finding": "review:M38",
+    "asset": "D13-016",
+    "verdict": "ADDED",
+    "old": "The 2017 Cochrane review (29 RCTs) addressed whether OCP pretreatment before IVF improved outcomes: it increases gonadotropin requirement by 542 IU and stimulation duration by 1.41 days, but shows no clear difference in pregnancy or live birth rates.",
+    "new": "A meta-analysis of four trials in GnRH antagonist IVF cycles found that OC pretreatment increased total gonadotropin dose by 542 IU and stimulation duration by 1.41 days on average. In antagonist cycles, Cochrane found lower odds of live birth or ongoing pregnancy with combined OC pretreatment versus none.",
+    "why": "The four-trial meta-analysis supplied the dose and duration estimates. Cochrane’s antagonist comparison found lower odds for the combined endpoint, and the replacement needs to identify what the 542 IU measured.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-The_use_of_hormonal_contraceptives_in_fertility.txt and src/eshre_flow/ESHRE-2025-Ovarian_Stimulation_Update.txt and https://www.cochrane.org/evidence/CD006109_pretreatments-vitro-fertilisationintra-cytoplasmic-sperm-injection-cycles",
+      "quote": "Subsequently, a meta-analysis of 4\nrandomized controlled trials (RCTs) demonstrated that the\nongoing pregnancy rate (odds ratio, 0.74) and oocyte yield\nwere similar for women with pretreatment hormonal contraception vs. no pretreatment hormonal contraception in\ngonadotropin-releasing hormone (GnRH) antagonist cycles.\nThe duration of treatment (weighted mean difference, þ1.41\ndays; 95% conﬁdence interval, þ1.13 to þ1.68) and total\ngonadotropin dose (weighted mean difference, þ542 IU;\n95% conﬁdence interval, þ127 to þ956) were signiﬁcantly\nhigher in the hormonal contraception pretreatment group (7).\n[…]\nA Cochrane systematic and meta-analysis reported that in the GnRH antagonist protocol with COCP\npre-treatment (12-28 days), the rate of live birth/ongoing pregnancy was lower than with no pretreatment (OR 0.74, 95% CI 0.58-0.95, 6 RCT, 1335 women)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 76,
+    "finding": "review:M39",
+    "asset": "D13-033",
+    "verdict": "ADDED",
+    "old": "Multiple observational studies and the Abdel Rahman 2011 RCT showed benefit of levothyroxine for SCH in pregnancy, driving widespread practice of treating TSH >2.5 mIU/L. The Abdel Rahman study reported 4-8x larger effect sizes than any other trial.",
+    "new": "Observational data and the Abdel Rahman IVF trial (2010, erratum 2011) influenced SCH treatment recommendations. Using the editor’s reconstruction, ASRM found a clinical pregnancy RR 4-8 times that in other randomized trials.",
+    "why": "The 2010 trial enrolled women undergoing IVF, and the 2011 publication was a correction. The next sentence also credits the investigators with the editor’s reconstructed effect, contradicting record 3.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2024-Subclinical_hypothyroidism_in_the_infertile_female_population.txt",
+      "quote": "Abdel Rahman AH, Aly Abbassy H, Abbassy AA. Improved in vitro fertilization\noutcomes after treatment of subclinical hypothyroidism in infertile women.\nEndocr Pract 2010;16:792–7, Erratum in: Endocr Pract 2011;17:526.\n[…]\nThe study from Abdel Rahman et al. (71) had such a strong effect size on clinical pregnancy outcomes (100% with treatment and 28% without—by\nbest guess from the editor) that its RR is 4–8 times larger than\nthe RRs in any other randomized trial.\n[…]\nMany international society guidelines cite this RCT, and\nthe available meta-analyses are largely driven by this single\nRCT when discussing the one to three clinical trials that inﬂuence their recommendations for the treatment of SCH in pregnancy and women attempting pregnancy, including the last\niteration of this previous ASRM Guideline.\n[…]\nIn an intermediate-quality retrospective cohort study of\n5,405 pregnant women with SCH from a large administrative\ndatabase, treatment with levothyroxine was associated with a\nsigniﬁcant reduction in the rate of pregnancy loss compared\nwith no treatment (aOR 0.62; 95% CI 0.48–0.82) (80)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 77,
+    "finding": "review:M40",
+    "asset": "D13-033",
+    "verdict": "ADDED",
+    "old": "The statistical impact of removing the Abdel Rahman study: it was a heavily weighted study in prior meta-analyses due to its large effect size and sample size.",
+    "new": "In Rao’s meta-analysis, excluding the Abdel Rahman trial (35 women per arm) reduced heterogeneity in clinical pregnancy rates (I² fell from 86% to 12%).",
+    "why": "The trial enrolled 70 of the 787 participants in Rao’s analysis. Its extreme result drove heterogeneity, which the card conflates with statistical weight from a large sample.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2024-Subclinical_hypothyroidism_in_the_infertile_female_population.txt and https://pmc.ncbi.nlm.nih.gov/articles/PMC6154908/",
+      "quote": "A high-quality systematic review and meta-analysis of\nfour RCTs included 787 women with SCH or TAI undergoing\nIVF treatment (74).\n[…]\neven though each arm\nonly had 35 subjects.\n[…]\nThey also note that removing the Abdel Rahman\net al. (71) study resulted in a change from high heterogeneity\nto low heterogeneity among the studies.\n[…]\nI2 = 86%, moderate quality evidence) […] the study by Rahman, as the I2 decreased to 12%"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 78,
+    "finding": "review:M42",
+    "asset": "KN-236",
+    "verdict": "ADDED",
+    "old": "Factor V Leiden + OC relative risk for VTE",
+    "new": "VTE risk estimate for Factor V Leiden with first/second-generation OCs (ASRM Table 1)",
+    "why": "This standalone number supplies 64.7 for OC use without any stratum. ASRM assigns 64.7 to first/second-generation OCs, and Wu’s pooled estimate across OCs differs.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2016-Combined_hormonal_contraception_and_the_risk_of.txt and src/seminal_abstracts/batch_2.txt",
+      "quote": "Factor V Leiden: 2.6 no OC, 64.7 1st/2nd generation, 29.6 3rd generation\n[…]\nFor oral contraceptive \nuse, significant associations of the risk of venous thromboembolism were found \nin women with factor V Leiden (OR 15.62; 95%CI 8.66 to 28.15)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 79,
+    "finding": "review:M44",
+    "asset": "SEM-105",
+    "verdict": "ADDED",
+    "old": "Risk is highest in gonadal dysgenesis with Y material (~30-50% if gonads retained).",
+    "new": "Cools et al. classified intra-abdominal dysgenetic gonads with Y material as high risk for germ cell malignancy (15-35%).",
+    "why": "Table 7 classifies intra-abdominal Y-positive dysgenesis at 15–35% and lists higher estimates in other groups. The endpoint is germ cell malignancy, which the preceding reference to gonadoblastoma alone could obscure.",
+    "source": {
+      "doc": "",
+      "file": "https://backoffice.biblio.ugent.be/download/848136/848138#page=14",
+      "quote": "risk of germ cell malignancy […] High GDa (⫹Y)b intra-abd 15–35 […] Frasier 60"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 80,
+    "finding": "review:M45",
+    "asset": "SEM-105",
+    "verdict": "ADDED",
+    "old": "CAIS patients have a lower risk (~3-5%)",
+    "new": "the CAIS series had a lower reported risk (1/120, 0.8%)",
+    "why": "Cools reported 1 of 120 in the CAIS series. The proposed denominator keeps the study finding separate from the broader ASRM counseling figure.",
+    "source": {
+      "doc": "",
+      "file": "https://backoffice.biblio.ugent.be/download/848136/848138#page=4",
+      "quote": "complete variant (CAIS)\n[1 of 120 patients (0.8%)]"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 81,
+    "finding": "review:M47",
+    "asset": "TS-D01-12",
+    "verdict": "ADDED",
+    "old": "LT4 group mean IQ 97 vs placebo 94",
+    "new": "median IQ 97 with LT4 vs 94 with placebo",
+    "why": "The original trial identifies these IQ scores as medians. D01 records 112–113 address antibody screening elsewhere in this topic.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_xml/SEM-106_28249134.xml",
+      "quote": "In the subclinical hypothyroidism trial, the median IQ score of the children was 97 (95% confidence interval [CI], 94 to 99) in the levothyroxine group and 94 (95% CI, 92 to 96) in the placebo group (P = 0.71)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 82,
+    "finding": "review:M48",
+    "asset": "TS-D13-04",
+    "verdict": "ADDED",
+    "old": "levothyroxine group mean IQ 97 versus placebo 94",
+    "new": "median IQ 97 with levothyroxine versus 94 with placebo",
+    "why": "The topic repeats the same mean/median error as M3. The trial report establishes the statistic and P value.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_xml/SEM-106_28249134.xml",
+      "quote": "In the subclinical hypothyroidism trial, the median IQ score of the children was 97 (95% confidence interval [CI], 94 to 99) in the levothyroxine group and 94 (95% CI, 92 to 96) in the placebo group (P = 0.71)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 83,
+    "finding": "review:M49",
+    "asset": "TS-D13-04",
+    "verdict": "ADDED",
+    "old": "The Casey trial (formally a screening study nested within a treatment RCT, n = 4,562)",
+    "new": "The Negro et al. trial (n = 4,562)",
+    "why": "Negro randomized the 4,562 participants to screening strategies. This comparison was independent of Casey’s treatment trial, and the same misattribution remains in citations[4].",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2024-Subclinical_hypothyroidism_in_the_infertile_female_population.txt and https://pubmed.ncbi.nlm.nih.gov/20130074/",
+      "quote": "Negro R, Schwartz A, Gismondi R, Tinelli A, Mangieri T, Stagnaro-Green A.\nUniversal screening versus case ﬁnding for detection and treatment of thyroid hormonal dysfunction during pregnancy. J Clin Endocrinol Metab\n2010;95:1699–707.\n[…]\nA total of 4562 women were randomly assigned to the universal screening or case-finding group."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 84,
+    "finding": "review:M50",
+    "asset": "TS-D13-04",
+    "verdict": "ADDED",
+    "old": "The Casey and Lazarus (CATS) trials are both screening trials that showed no benefit of universal screening -- they are not treatment trials. The Casey trial (n=4,562)",
+    "new": "Casey randomized women to levothyroxine or placebo. The Negro trial (n=4,562)",
+    "why": "Casey randomized treatment. Negro compared screening strategies, so both the classification and the attribution in the trap are wrong.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_xml/SEM-106_28249134.xml and src/asrm_flow/PractG-2024-Subclinical_hypothyroidism_in_the_infertile_female_population.txt",
+      "quote": "In separate trials for the two conditions, women were randomly assigned to receive levothyroxine or placebo.\n[…]\nAnother high-quality RCT was designed to compare a\nuniversal screening strategy with a case-ﬁnding strategy on\nthe basis of the presence or absence of risk factors for thyroid\ndisease (100). A total of 4,562 women were randomly assigned to either immediately receive testing for FT4, TSH,\nand TPOAbs levels or receive the same testing only when\nrisk factors for thyroid disease were identiﬁed.\n[…]\nNegro R, Schwartz A, Gismondi R, Tinelli A, Mangieri T, Stagnaro-Green A.\nUniversal screening versus case ﬁnding for detection and treatment of thyroid hormonal dysfunction during pregnancy. J Clin Endocrinol Metab\n2010;95:1699–707."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 85,
+    "finding": "review:M51",
+    "asset": "TT-D01-04",
+    "verdict": "ADDED",
+    "old": "levothyroxine mean 97 vs. placebo 94",
+    "new": "median 97 with levothyroxine vs. 94 with placebo",
+    "why": "Casey reports median IQ for this comparison. D01 edits other parts of the tutorial and leaves this five-year result untouched.",
+    "source": {
+      "doc": "",
+      "file": "src/seminal_xml/SEM-106_28249134.xml",
+      "quote": "In the subclinical hypothyroidism trial, the median IQ score of the children was 97 (95% confidence interval [CI], 94 to 99) in the levothyroxine group and 94 (95% CI, 92 to 96) in the placebo group (P = 0.71)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 86,
+    "finding": "review:M52",
+    "asset": "TT-D10-01",
+    "verdict": "ADDED",
+    "old": "requiring gonadectomy after breast development and adult stature.",
+    "new": "with gonadectomy offered after breast development and attainment of adult stature.",
+    "why": "The feedback requires surgery where ASRM calls for an offer. D10 has no edit to this passage, and the same error is corrected in M31 and M32.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Current_evaluation_of_amenorrhea_a_committee_opinion.txt",
+      "quote": "Removal of the gonads should be offered through a patientcentered process after breast development and the attainment\nof adult stature."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 87,
+    "finding": "review:M53",
+    "asset": "TT-D13-01",
+    "verdict": "ADDED",
+    "old": "tumor size is unrelated to prolactin level (only 16% variability explained, r=0.40)",
+    "new": "tumor likelihood is unrelated to prolactin level, which correlates weakly with tumor size (16% variability explained, r=0.40)",
+    "why": "A correlation of 0.40 contradicts the claim of no relationship with size. ASRM distinguishes the likelihood of a tumor from the variation in its size, consistent with record 40.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Current_evaluation_of_amenorrhea_a_committee_opinion.txt",
+      "quote": "The likelihood of a pituitary tumor is unrelated to the level of prolactin (19), and only 16% of the variability in tumor size is associated with prolactin level (r ¼\n0.40, P< .001) (20)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  }
+]

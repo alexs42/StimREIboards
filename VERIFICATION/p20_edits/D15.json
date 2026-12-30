@@ -1,0 +1,2164 @@
+[
+  {
+    "n": 1,
+    "finding": "D15-F001",
+    "asset": "D15-003",
+    "verdict": "CONFIRMED",
+    "old": "quantitative semen analysis and hormone assays as high-complexity",
+    "new": "quantitative semen analysis as high-complexity",
+    "why": "The keyed option classed all hormone assays as high-complexity. ASRM names only \"some hormone analyses\" (2021) and the 2022 guidance classes automated-immunoanalyzer endocrine testing as moderate complexity; the clause is dropped so the key states only what holds in every edition (no hedge added to one option).",
+    "source": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "source2": {
+      "doc": "ASRM/SART Practice Committees, Minimum standards for practices offering assisted reproductive technologies (2021)",
+      "file": "src/asrm_flow/CommOp-2021-Minimum_standards_for_practices_offering_assisted_reproductive.txt",
+      "quote": "Laboratories that participate in highcomplexity procedures (i.e., quantitative sperm preparations and some hormone analyses) must be supervised by a laboratory director that is certiﬁed as an H.C.L.D."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 2,
+    "finding": "D15-F001",
+    "asset": "D15-003",
+    "verdict": "CONFIRMED",
+    "old": "morphology) and hormone assays. NOT high-complexity",
+    "new": "morphology) and some hormone assays. NOT high-complexity",
+    "why": "Not every hormone assay is high-complexity: ASRM limits the high-complexity category to quantitative semen analysis and \"some hormone analyses\" (2014, 2021), and the 2022 laboratory guidance classes endocrine laboratories running automated immunoanalyzers as moderate complexity.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees, Minimum standards for practices offering assisted reproductive technologies (2021)",
+      "file": "src/asrm_flow/CommOp-2021-Minimum_standards_for_practices_offering_assisted_reproductive.txt",
+      "quote": "Laboratories that participate in highcomplexity procedures (i.e., quantitative sperm preparations and some hormone analyses) must be supervised by a laboratory director that is certiﬁed as an H.C.L.D."
+    },
+    "source2": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 3,
+    "finding": "D15-F001",
+    "asset": "D15-003",
+    "verdict": "CONFIRMED",
+    "old": "and hormone immunoassays ARE high-complexity, requiring HCLD (High-Complexity Clinical Laboratory Director) certification for the supervising director.",
+    "new": "and some hormone analyses ARE high-complexity, requiring HCLD (High-Complexity Clinical Laboratory Director) certification for the supervising director; hormone testing on automated immunoanalyzers is considered moderate-complexity.",
+    "why": "The explanation taught that hormone immunoassays as a class are high-complexity. The 2022 ASRM laboratory guidance, which replaces the 2014 opinion the card cites, classes endocrine laboratories using automated immunoanalyzers as moderate complexity; the 2014 and 2021 texts say \"some hormone analyses\".",
+    "source": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "source2": {
+      "doc": "ASRM/SART Practice Committees, Minimum standards for practices offering assisted reproductive technologies (2021)",
+      "file": "src/asrm_flow/CommOp-2021-Minimum_standards_for_practices_offering_assisted_reproductive.txt",
+      "quote": "Laboratories that participate in highcomplexity procedures (i.e., quantitative sperm preparations and some hormone analyses) must be supervised by a laboratory director that is certiﬁed as an H.C.L.D."
+    },
+    "source3": {
+      "doc": "ASRM/SRBT Practice Committees, Recommended practices for the management of embryology, andrology, and endocrinology laboratories (2014), Endocrine laboratories",
+      "file": "src/asrm_flow/CommOp-2014-Recommended_practices_for_the_management_of_embryology.txt",
+      "quote": "All high-complexity hormone testing performed in endocrine laboratories as deﬁned by CLIA'88 must be supervised by a certiﬁed HCLD (4). If the hormone testing performed in an endocrine laboratory is classiﬁed as being of moderate complexity, the laboratory can be supervised by a laboratory supervisor (1, 2)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 4,
+    "finding": "D15-F001",
+    "asset": "D15-003",
+    "verdict": "CONFIRMED",
+    "old": "morphology) and hormone immunoassays require standardized",
+    "new": "morphology) requires standardized",
+    "why": "The sentence presented hormone immunoassays as carrying \"the hallmarks of high-complexity testing\"; automated immunoassay is moderate complexity under the 2022 guidance. Quantitative semen analysis, which is high-complexity, is kept as the example.",
+    "source": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "source2": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "If the andrology laboratory provides quantitative semen analysis (SA) or any procedure that includes diagnostic quantitative analysis of sperm concentration (sperm count), the laboratory must satisfy the requirements of and be registered as a high-complexity clinical laboratory as speciﬁed in the CLIA regulations (5)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "accepted",
+      "note": "Reviewers differed; vetting kept the author's text. Pairing hormone immunoassays with quantitative semen analysis as examples of high complexity misclassifies routine automated testing. The deletion leaves a valid example, and the sentence does not claim that quality controls are exclusive to this group."
+    }
+  },
+  {
+    "n": 5,
+    "finding": "D15-F001",
+    "asset": "D15-003",
+    "verdict": "CONFIRMED",
+    "old": "quantitative semen analysis or endocrine testing --",
+    "new": "quantitative semen analysis or high-complexity hormone testing --",
+    "why": "An ELD-only director is barred from high-complexity testing, and hormone testing is not high-complexity as a class: ASRM says \"some hormone analyses\" (2021), and the 2022 guidance classes endocrine laboratories on automated immunoanalyzers as moderate complexity.",
+    "source": {
+      "doc": "ASRM/SRBT Practice Committees, Recommended practices for the management of embryology, andrology, and endocrinology laboratories (2014)",
+      "file": "src/asrm_flow/CommOp-2014-Recommended_practices_for_the_management_of_embryology.txt",
+      "quote": "Individuals who have an embryology laboratory director certiﬁcation and do not have an HCLD certiﬁcation may not direct high-complexity testing laboratories."
+    },
+    "source2": {
+      "doc": "ASRM/SART Practice Committees, Minimum standards for practices offering assisted reproductive technologies (2021)",
+      "file": "src/asrm_flow/CommOp-2021-Minimum_standards_for_practices_offering_assisted_reproductive.txt",
+      "quote": "Laboratories that participate in highcomplexity procedures (i.e., quantitative sperm preparations and some hormone analyses) must be supervised by a laboratory director that is certiﬁed as an H.C.L.D."
+    },
+    "source3": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 6,
+    "finding": "D15-F001",
+    "asset": "D15-003",
+    "verdict": "CONFIRMED",
+    "old": "NOT quantitative andrology or endocrine labs -- if both are performed",
+    "new": "NOT quantitative andrology or high-complexity hormone testing -- if both are performed",
+    "why": "An ELD-only director is barred from high-complexity testing, and hormone testing is not high-complexity as a class: ASRM says \"some hormone analyses\" (2021), and the 2022 guidance classes endocrine laboratories on automated immunoanalyzers as moderate complexity.",
+    "source": {
+      "doc": "ASRM/SRBT Practice Committees, Recommended practices for the management of embryology, andrology, and endocrinology laboratories (2014)",
+      "file": "src/asrm_flow/CommOp-2014-Recommended_practices_for_the_management_of_embryology.txt",
+      "quote": "Individuals who have an embryology laboratory director certiﬁcation and do not have an HCLD certiﬁcation may not direct high-complexity testing laboratories."
+    },
+    "source2": {
+      "doc": "ASRM/SART Practice Committees, Minimum standards for practices offering assisted reproductive technologies (2021)",
+      "file": "src/asrm_flow/CommOp-2021-Minimum_standards_for_practices_offering_assisted_reproductive.txt",
+      "quote": "Laboratories that participate in highcomplexity procedures (i.e., quantitative sperm preparations and some hormone analyses) must be supervised by a laboratory director that is certiﬁed as an H.C.L.D."
+    },
+    "source3": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "accepted",
+      "note": "Reviewers differed; vetting kept the author's text. The original bars an ELD from endocrine laboratories as a class. The corrected first clause excludes each high-complexity service independently, and the example with both services states a sufficient condition."
+    }
+  },
+  {
+    "n": 7,
+    "finding": "D15-F001",
+    "asset": "D15-017",
+    "verdict": "CONFIRMED",
+    "old": "ELD can direct embryology but NOT quantitative andrology or endocrine labs",
+    "new": "ELD can direct embryology but NOT quantitative andrology or high-complexity hormone testing",
+    "why": "An ELD-only director is barred from high-complexity testing, and hormone testing is not high-complexity as a class: ASRM says \"some hormone analyses\" (2021), and the 2022 guidance classes endocrine laboratories on automated immunoanalyzers as moderate complexity.",
+    "source": {
+      "doc": "ASRM/SRBT Practice Committees, Recommended practices for the management of embryology, andrology, and endocrinology laboratories (2014)",
+      "file": "src/asrm_flow/CommOp-2014-Recommended_practices_for_the_management_of_embryology.txt",
+      "quote": "Individuals who have an embryology laboratory director certiﬁcation and do not have an HCLD certiﬁcation may not direct high-complexity testing laboratories."
+    },
+    "source2": {
+      "doc": "ASRM/SART Practice Committees, Minimum standards for practices offering assisted reproductive technologies (2021)",
+      "file": "src/asrm_flow/CommOp-2021-Minimum_standards_for_practices_offering_assisted_reproductive.txt",
+      "quote": "Laboratories that participate in highcomplexity procedures (i.e., quantitative sperm preparations and some hormone analyses) must be supervised by a laboratory director that is certiﬁed as an H.C.L.D."
+    },
+    "source3": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 8,
+    "finding": "D15-F001",
+    "asset": "D15-017",
+    "verdict": "CONFIRMED",
+    "old": "quantitative andrology/endocrinology (high-complexity)",
+    "new": "quantitative andrology (high-complexity)",
+    "why": "Endocrinology testing is not high-complexity as a class; the 2022 guidance classes automated-immunoanalyzer endocrine laboratories as moderate complexity. The card is about quantitative semen analysis, which is high-complexity.",
+    "source": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "source2": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "If the andrology laboratory provides quantitative semen analysis (SA) or any procedure that includes diagnostic quantitative analysis of sperm concentration (sperm count), the laboratory must satisfy the requirements of and be registered as a high-complexity clinical laboratory as speciﬁed in the CLIA regulations (5)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 9,
+    "finding": "D15-F001",
+    "asset": "D15-019",
+    "verdict": "CONFIRMED",
+    "old": "keep quantitative semen and hormone testing under HCLD",
+    "new": "keep quantitative semen testing under HCLD",
+    "why": "The keyed option put all hormone testing under HCLD. Only \"some hormone analyses\" are high-complexity (2021) and automated-immunoanalyzer testing is moderate complexity (2022); the clause is dropped so the key stays true without a hedge the distractors lack.",
+    "source": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "source2": {
+      "doc": "ASRM/SART Practice Committees, Minimum standards for practices offering assisted reproductive technologies (2021)",
+      "file": "src/asrm_flow/CommOp-2021-Minimum_standards_for_practices_offering_assisted_reproductive.txt",
+      "quote": "Laboratories that participate in highcomplexity procedures (i.e., quantitative sperm preparations and some hormone analyses) must be supervised by a laboratory director that is certiﬁed as an H.C.L.D."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 10,
+    "finding": "D15-F001",
+    "asset": "D15-019",
+    "verdict": "CONFIRMED",
+    "old": "(andrology quantitative assays, hormone assays)",
+    "new": "(andrology quantitative assays, some hormone assays)",
+    "why": "Not every hormone assay is high-complexity: ASRM limits the high-complexity category to quantitative semen analysis and \"some hormone analyses\" (2014, 2021), and the 2022 laboratory guidance classes endocrine laboratories running automated immunoanalyzers as moderate complexity.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees, Minimum standards for practices offering assisted reproductive technologies (2021)",
+      "file": "src/asrm_flow/CommOp-2021-Minimum_standards_for_practices_offering_assisted_reproductive.txt",
+      "quote": "Laboratories that participate in highcomplexity procedures (i.e., quantitative sperm preparations and some hormone analyses) must be supervised by a laboratory director that is certiﬁed as an H.C.L.D."
+    },
+    "source2": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 11,
+    "finding": "D15-F001",
+    "asset": "D15-019",
+    "verdict": "CONFIRMED",
+    "old": "performs quantitative semen analysis or hormone assays, those functions require HCLD oversight",
+    "new": "performs quantitative semen analysis or high-complexity hormone assays, those functions require HCLD oversight",
+    "why": "Not every hormone assay is high-complexity: ASRM limits the high-complexity category to quantitative semen analysis and \"some hormone analyses\" (2014, 2021), and the 2022 laboratory guidance classes endocrine laboratories running automated immunoanalyzers as moderate complexity.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees, Minimum standards for practices offering assisted reproductive technologies (2021)",
+      "file": "src/asrm_flow/CommOp-2021-Minimum_standards_for_practices_offering_assisted_reproductive.txt",
+      "quote": "Laboratories that participate in highcomplexity procedures (i.e., quantitative sperm preparations and some hormone analyses) must be supervised by a laboratory director that is certiﬁed as an H.C.L.D."
+    },
+    "source2": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 12,
+    "finding": "D15-F001",
+    "asset": "D15-019",
+    "verdict": "CONFIRMED",
+    "old": "NOT andrology quantitative testing or hormone assays",
+    "new": "NOT andrology quantitative testing or high-complexity hormone assays",
+    "why": "An ELD-only director is barred from high-complexity testing, and hormone testing is not high-complexity as a class: ASRM says \"some hormone analyses\" (2021), and the 2022 guidance classes endocrine laboratories on automated immunoanalyzers as moderate complexity.",
+    "source": {
+      "doc": "ASRM/SRBT Practice Committees, Recommended practices for the management of embryology, andrology, and endocrinology laboratories (2014)",
+      "file": "src/asrm_flow/CommOp-2014-Recommended_practices_for_the_management_of_embryology.txt",
+      "quote": "Individuals who have an embryology laboratory director certiﬁcation and do not have an HCLD certiﬁcation may not direct high-complexity testing laboratories."
+    },
+    "source2": {
+      "doc": "ASRM/SART Practice Committees, Minimum standards for practices offering assisted reproductive technologies (2021)",
+      "file": "src/asrm_flow/CommOp-2021-Minimum_standards_for_practices_offering_assisted_reproductive.txt",
+      "quote": "Laboratories that participate in highcomplexity procedures (i.e., quantitative sperm preparations and some hormone analyses) must be supervised by a laboratory director that is certiﬁed as an H.C.L.D."
+    },
+    "source3": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 13,
+    "finding": "D15-F001",
+    "asset": "D15-024",
+    "verdict": "CONFIRMED",
+    "old": "(quantitative andrology, hormone assays)",
+    "new": "(quantitative andrology, some hormone assays)",
+    "why": "Not every hormone assay is high-complexity: ASRM limits the high-complexity category to quantitative semen analysis and \"some hormone analyses\" (2014, 2021), and the 2022 laboratory guidance classes endocrine laboratories running automated immunoanalyzers as moderate complexity.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees, Minimum standards for practices offering assisted reproductive technologies (2021)",
+      "file": "src/asrm_flow/CommOp-2021-Minimum_standards_for_practices_offering_assisted_reproductive.txt",
+      "quote": "Laboratories that participate in highcomplexity procedures (i.e., quantitative sperm preparations and some hormone analyses) must be supervised by a laboratory director that is certiﬁed as an H.C.L.D."
+    },
+    "source2": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "review": {
+      "codex": "REJECT -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 14,
+    "finding": "D15-F001",
+    "asset": "TS-D15-01",
+    "verdict": "CONFIRMED",
+    "old": "Hormone assays are also classified as high-complexity and require HCLD oversight.",
+    "new": "Some hormone analyses are also classified as high-complexity and require HCLD oversight, whereas endocrine laboratories using automated immunoanalyzers are considered moderate-complexity.",
+    "why": "The topic classed all hormone assays as high-complexity. The minimum-standards opinion it cites says \"some hormone analyses\", and the 2022 laboratory guidance (which replaces the 2014 opinion it cites) classes automated-immunoanalyzer endocrine laboratories as moderate complexity, as TS-D02-14 already teaches.",
+    "source": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "source2": {
+      "doc": "ASRM/SART Practice Committees, Minimum standards for practices offering assisted reproductive technologies (2021)",
+      "file": "src/asrm_flow/CommOp-2021-Minimum_standards_for_practices_offering_assisted_reproductive.txt",
+      "quote": "Laboratories that participate in highcomplexity procedures (i.e., quantitative sperm preparations and some hormone analyses) must be supervised by a laboratory director that is certiﬁed as an H.C.L.D."
+    },
+    "source3": {
+      "doc": "ASRM/SRBT Practice Committees, Recommended practices for the management of embryology, andrology, and endocrinology laboratories (2014), Endocrine laboratories",
+      "file": "src/asrm_flow/CommOp-2014-Recommended_practices_for_the_management_of_embryology.txt",
+      "quote": "All high-complexity hormone testing performed in endocrine laboratories as deﬁned by CLIA'88 must be supervised by a certiﬁed HCLD (4). If the hormone testing performed in an endocrine laboratory is classiﬁed as being of moderate complexity, the laboratory can be supervised by a laboratory supervisor (1, 2)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 15,
+    "finding": "D15-F001",
+    "asset": "TS-D15-01",
+    "verdict": "CONFIRMED",
+    "old": "such as quantitative semen analysis or hormone assays",
+    "new": "such as quantitative semen analysis or some hormone analyses",
+    "why": "Not every hormone assay is high-complexity: ASRM limits the high-complexity category to quantitative semen analysis and \"some hormone analyses\" (2014, 2021), and the 2022 laboratory guidance classes endocrine laboratories running automated immunoanalyzers as moderate complexity.",
+    "source": {
+      "doc": "ASRM/SRBT Practice Committees, Recommended practices for the management of embryology, andrology, and endocrinology laboratories (2014)",
+      "file": "src/asrm_flow/CommOp-2014-Recommended_practices_for_the_management_of_embryology.txt",
+      "quote": "Laboratories that participate in high-complexity testing (i.e., quantitative semen analyses and some hormone analyses) must be supervised by a laboratory director who meets the CLIA'88 standards as a high-complexity laboratory director (HCLD; 1, 4)."
+    },
+    "source2": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. Record 14 immediately distinguishes high-complexity hormone analyses from automated assays. In that context the examples illustrate the high-complexity subset, and adding “some” repeats the distinction."
+    }
+  },
+  {
+    "n": 16,
+    "finding": "D15-F001",
+    "asset": "TS-D15-01",
+    "verdict": "CONFIRMED",
+    "old": "quantitative andrology or hormone assays -- requires HCLD",
+    "new": "quantitative andrology or high-complexity hormone assays -- requires HCLD",
+    "why": "An ELD-only director is barred from high-complexity testing, and hormone testing is not high-complexity as a class: ASRM says \"some hormone analyses\" (2021), and the 2022 guidance classes endocrine laboratories on automated immunoanalyzers as moderate complexity.",
+    "source": {
+      "doc": "ASRM/SRBT Practice Committees, Recommended practices for the management of embryology, andrology, and endocrinology laboratories (2014)",
+      "file": "src/asrm_flow/CommOp-2014-Recommended_practices_for_the_management_of_embryology.txt",
+      "quote": "Individuals who have an embryology laboratory director certiﬁcation and do not have an HCLD certiﬁcation may not direct high-complexity testing laboratories."
+    },
+    "source2": {
+      "doc": "ASRM/SART Practice Committees, Minimum standards for practices offering assisted reproductive technologies (2021)",
+      "file": "src/asrm_flow/CommOp-2021-Minimum_standards_for_practices_offering_assisted_reproductive.txt",
+      "quote": "Laboratories that participate in highcomplexity procedures (i.e., quantitative sperm preparations and some hormone analyses) must be supervised by a laboratory director that is certiﬁed as an H.C.L.D."
+    },
+    "source3": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 17,
+    "finding": "D15-F001",
+    "asset": "TS-D15-01",
+    "verdict": "CONFIRMED",
+    "old": "performs quantitative semen analysis or hormone assays; embryology alone",
+    "new": "performs quantitative semen analysis or high-complexity hormone assays; embryology alone",
+    "why": "Not every hormone assay is high-complexity: ASRM limits the high-complexity category to quantitative semen analysis and \"some hormone analyses\" (2014, 2021), and the 2022 laboratory guidance classes endocrine laboratories running automated immunoanalyzers as moderate complexity.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees, Minimum standards for practices offering assisted reproductive technologies (2021)",
+      "file": "src/asrm_flow/CommOp-2021-Minimum_standards_for_practices_offering_assisted_reproductive.txt",
+      "quote": "Laboratories that participate in highcomplexity procedures (i.e., quantitative sperm preparations and some hormone analyses) must be supervised by a laboratory director that is certiﬁed as an H.C.L.D."
+    },
+    "source2": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 18,
+    "finding": "D15-F001",
+    "asset": "TS-D15-09",
+    "verdict": "CONFIRMED",
+    "old": "such as quantitative semen analysis or hormone assays, which require HCLD certification",
+    "new": "such as quantitative semen analysis or some hormone analyses, which require HCLD certification",
+    "why": "Not every hormone assay is high-complexity: ASRM limits the high-complexity category to quantitative semen analysis and \"some hormone analyses\" (2014, 2021), and the 2022 laboratory guidance classes endocrine laboratories running automated immunoanalyzers as moderate complexity.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees, Minimum standards for practices offering assisted reproductive technologies (2021)",
+      "file": "src/asrm_flow/CommOp-2021-Minimum_standards_for_practices_offering_assisted_reproductive.txt",
+      "quote": "Laboratories that participate in highcomplexity procedures (i.e., quantitative sperm preparations and some hormone analyses) must be supervised by a laboratory director that is certiﬁed as an H.C.L.D."
+    },
+    "source2": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 19,
+    "finding": "D15-F001",
+    "asset": "TS-D15-09",
+    "verdict": "CONFIRMED",
+    "old": "and andrology/endocrinology testing (high-complexity)",
+    "new": "and quantitative andrology testing (high-complexity)",
+    "why": "Endocrinology testing is not high-complexity as a class (moderate complexity on automated immunoanalyzers, 2022), and qualitative andrology is not either; the high-complexity side of the distinction is quantitative semen analysis.",
+    "source": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "source2": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "If the andrology laboratory provides quantitative semen analysis (SA) or any procedure that includes diagnostic quantitative analysis of sperm concentration (sperm count), the laboratory must satisfy the requirements of and be registered as a high-complexity clinical laboratory as speciﬁed in the CLIA regulations (5)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 20,
+    "finding": "D15-F001",
+    "asset": "TS-D15-09",
+    "verdict": "CONFIRMED",
+    "old": "Hormone assays are high-complexity.",
+    "new": "Some hormone analyses are high-complexity, but automated immunoanalyzer testing is considered moderate-complexity.",
+    "why": "Blanket statement replaced by what the sources say: \"some hormone analyses\" are high-complexity (2021 minimum standards, cited by the topic); endocrine laboratories using automated immunoanalyzers are moderate complexity (2022 guidance).",
+    "source": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "source2": {
+      "doc": "ASRM/SART Practice Committees, Minimum standards for practices offering assisted reproductive technologies (2021)",
+      "file": "src/asrm_flow/CommOp-2021-Minimum_standards_for_practices_offering_assisted_reproductive.txt",
+      "quote": "Laboratories that participate in highcomplexity procedures (i.e., quantitative sperm preparations and some hormone analyses) must be supervised by a laboratory director that is certiﬁed as an H.C.L.D."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 21,
+    "finding": "D15-F001",
+    "asset": "TS-D15-09",
+    "verdict": "CONFIRMED",
+    "old": "(quantitative andrology, hormone assays)",
+    "new": "(quantitative andrology, some hormone assays)",
+    "why": "Not every hormone assay is high-complexity: ASRM limits the high-complexity category to quantitative semen analysis and \"some hormone analyses\" (2014, 2021), and the 2022 laboratory guidance classes endocrine laboratories running automated immunoanalyzers as moderate complexity.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees, Minimum standards for practices offering assisted reproductive technologies (2021)",
+      "file": "src/asrm_flow/CommOp-2021-Minimum_standards_for_practices_offering_assisted_reproductive.txt",
+      "quote": "Laboratories that participate in highcomplexity procedures (i.e., quantitative sperm preparations and some hormone analyses) must be supervised by a laboratory director that is certiﬁed as an H.C.L.D."
+    },
+    "source2": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 22,
+    "finding": "D15-F001",
+    "asset": "TT-D15-01",
+    "verdict": "CONFIRMED",
+    "old": "Hormone assays are also high-complexity, requiring HCLD supervision.",
+    "new": "Some hormone analyses are also high-complexity, requiring HCLD supervision, whereas endocrine laboratories using automated immunoanalyzers are considered moderate-complexity.",
+    "why": "The teaching step classed all hormone assays as high-complexity. ASRM says \"some hormone analyses\" (2021), and the 2022 laboratory guidance classes automated-immunoanalyzer endocrine laboratories as moderate complexity.",
+    "source": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "source2": {
+      "doc": "ASRM/SART Practice Committees, Minimum standards for practices offering assisted reproductive technologies (2021)",
+      "file": "src/asrm_flow/CommOp-2021-Minimum_standards_for_practices_offering_assisted_reproductive.txt",
+      "quote": "Laboratories that participate in highcomplexity procedures (i.e., quantitative sperm preparations and some hormone analyses) must be supervised by a laboratory director that is certiﬁed as an H.C.L.D."
+    },
+    "source3": {
+      "doc": "ASRM/SRBT Practice Committees, Recommended practices for the management of embryology, andrology, and endocrinology laboratories (2014), Endocrine laboratories",
+      "file": "src/asrm_flow/CommOp-2014-Recommended_practices_for_the_management_of_embryology.txt",
+      "quote": "All high-complexity hormone testing performed in endocrine laboratories as deﬁned by CLIA'88 must be supervised by a certiﬁed HCLD (4). If the hormone testing performed in an endocrine laboratory is classiﬁed as being of moderate complexity, the laboratory can be supervised by a laboratory supervisor (1, 2)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 23,
+    "finding": "D15-F001",
+    "asset": "TT-D15-01",
+    "verdict": "CONFIRMED",
+    "old": "quantitative semen analyses or hormone testing.",
+    "new": "quantitative semen analyses or high-complexity hormone testing.",
+    "why": "An ELD-only director is barred from high-complexity testing, and hormone testing is not high-complexity as a class: ASRM says \"some hormone analyses\" (2021), and the 2022 guidance classes endocrine laboratories on automated immunoanalyzers as moderate complexity.",
+    "source": {
+      "doc": "ASRM/SRBT Practice Committees, Recommended practices for the management of embryology, andrology, and endocrinology laboratories (2014)",
+      "file": "src/asrm_flow/CommOp-2014-Recommended_practices_for_the_management_of_embryology.txt",
+      "quote": "Individuals who have an embryology laboratory director certiﬁcation and do not have an HCLD certiﬁcation may not direct high-complexity testing laboratories."
+    },
+    "source2": {
+      "doc": "ASRM/SART Practice Committees, Minimum standards for practices offering assisted reproductive technologies (2021)",
+      "file": "src/asrm_flow/CommOp-2021-Minimum_standards_for_practices_offering_assisted_reproductive.txt",
+      "quote": "Laboratories that participate in highcomplexity procedures (i.e., quantitative sperm preparations and some hormone analyses) must be supervised by a laboratory director that is certiﬁed as an H.C.L.D."
+    },
+    "source3": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 24,
+    "finding": "D15-F001",
+    "asset": "TT-D15-01",
+    "verdict": "CONFIRMED",
+    "old": "quantitative semen analysis and hormone assays ARE.",
+    "new": "quantitative semen analysis and some hormone assays ARE.",
+    "why": "Not every hormone assay is high-complexity: ASRM limits the high-complexity category to quantitative semen analysis and \"some hormone analyses\" (2014, 2021), and the 2022 laboratory guidance classes endocrine laboratories running automated immunoanalyzers as moderate complexity.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees, Minimum standards for practices offering assisted reproductive technologies (2021)",
+      "file": "src/asrm_flow/CommOp-2021-Minimum_standards_for_practices_offering_assisted_reproductive.txt",
+      "quote": "Laboratories that participate in highcomplexity procedures (i.e., quantitative sperm preparations and some hormone analyses) must be supervised by a laboratory director that is certiﬁed as an H.C.L.D."
+    },
+    "source2": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Endocrine laboratories typically use automated immunoanalyzers to report serum fertility hormone levels for patients. Due to the automated nature of the analyzer, these laboratories are considered of moderate complexity. Both andrology and endocrine testings are considered nonwaived by the CLIA."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 25,
+    "finding": "D15-F002",
+    "asset": "D15-008",
+    "verdict": "CONFIRMED",
+    "old": "Category III experimental codes (0058T for ovarian tissue cryopreservation, 0357T for immature oocyte cryopreservation) indicate procedures still considered experimental.",
+    "new": "ASRM’s 2016 guidance listed 0058T for ovarian tissue cryopreservation and 0357T for immature oocyte cryopreservation as Category III tracking codes. ASRM no longer considers ovarian tissue cryopreservation experimental.",
+    "why": "The card said both procedures are \"still considered experimental\". ASRM's 2026 fertility-preservation opinion states that ovarian tissue cryopreservation is no longer considered experimental, and the 2016 coding opinion defines Category III codes as tracking codes for new and emerging technology. No current status is asserted for immature oocyte cryopreservation.",
+    "source": {
+      "doc": "ASRM Practice Committee, Fertility preservation in patients with medical indications: a committee opinion (2026)",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Ovarian tissue cryopreservation is an acceptable technique and is no longer considered experimental. (37, 38)."
+    },
+    "source2": {
+      "doc": "ASRM Coding Committee, Correct coding for laboratory procedures during assisted reproductive technology cycles (2016)",
+      "file": "src/asrm_flow/CommOp-2016-Correct_coding_for_laboratory_procedures_during_assisted.txt",
+      "quote": "These are both Category III codes. This category of CPT codes allows for the collection of speciﬁc data used to assess the clinical efﬁcacy, utilization, and outcomes of the described services. Category III codes are tracking codes used for new and emerging technology. These two procedures are both considered experimental by the ASRM Practice Committee (1, 2)."
+    },
+    "authorNew": "Category III codes (0058T for ovarian tissue cryopreservation, 0357T for immature oocyte cryopreservation) are tracking codes for new and emerging technology; ASRM no longer considers ovarian tissue cryopreservation experimental.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. I prefer my shorter historical wording because the [2021 CMS deletion table](https://www.cms.gov/files/document/r10540cp.pdf#page=23) lists “0058T 2021-01-01 Cryopreservation ovary tiss” and the [2020 table](https://www.cms.gov/files/document/r4528cp.pdf#page=117) lists “0357T 2020-01-01 Cryopreserv"
+    }
+  },
+  {
+    "n": 26,
+    "finding": "D15-F002",
+    "asset": "D15-009",
+    "verdict": "CONFIRMED",
+    "old": "Category III experimental codes: 0058T",
+    "new": "Former Category III tracking codes included 0058T",
+    "why": "\"Experimental\" is not what Category III means: the 2016 coding opinion defines these as tracking codes for new and emerging technology and tied the word to ASRM's then view of the two procedures; ASRM now states that ovarian tissue cryopreservation is no longer considered experimental (2026).",
+    "source": {
+      "doc": "ASRM Coding Committee, Correct coding for laboratory procedures during assisted reproductive technology cycles (2016)",
+      "file": "src/asrm_flow/CommOp-2016-Correct_coding_for_laboratory_procedures_during_assisted.txt",
+      "quote": "These are both Category III codes. This category of CPT codes allows for the collection of speciﬁc data used to assess the clinical efﬁcacy, utilization, and outcomes of the described services. Category III codes are tracking codes used for new and emerging technology. These two procedures are both considered experimental by the ASRM Practice Committee (1, 2)."
+    },
+    "source2": {
+      "doc": "ASRM Practice Committee, Fertility preservation in patients with medical indications: a committee opinion (2026)",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Ovarian tissue cryopreservation is an acceptable technique and is no longer considered experimental. (37, 38)."
+    },
+    "authorNew": "Category III tracking codes: 0058T",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. I would keep my shorter opening. The 2016 opinion gives these mappings, but the CMS deletions quoted in 25 predate this card’s CPT edition. “Former” fixes both entries without introducing an unsupported billing instruction for immature oocytes."
+    }
+  },
+  {
+    "n": 27,
+    "finding": "D15-F002",
+    "asset": "D15-009",
+    "verdict": "CONFIRMED",
+    "old": "Category III experimental codes identify emerging technologies: 0058T (ovarian tissue cryopreservation) and 0357T (immature oocyte cryopreservation) carry experimental designation, which may affect insurance coverage and informed consent requirements.",
+    "new": "Category III codes track new and emerging technologies. ASRM’s 2016 examples were 0058T (ovarian tissue cryopreservation) and 0357T (immature oocyte cryopreservation). ASRM no longer considers ovarian tissue cryopreservation experimental.",
+    "why": "The explanation gave both codes an \"experimental designation\" with consent consequences. Category III codes are tracking codes for new and emerging technology (2016), and ASRM no longer considers ovarian tissue cryopreservation experimental (2026). The consent clause, which rested on experimental status, is removed; the card's own (unsourced) coverage remark is left.",
+    "source": {
+      "doc": "ASRM Practice Committee, Fertility preservation in patients with medical indications: a committee opinion (2026)",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Ovarian tissue cryopreservation is an acceptable technique and is no longer considered experimental. (37, 38)."
+    },
+    "source2": {
+      "doc": "ASRM Coding Committee, Correct coding for laboratory procedures during assisted reproductive technology cycles (2016)",
+      "file": "src/asrm_flow/CommOp-2016-Correct_coding_for_laboratory_procedures_during_assisted.txt",
+      "quote": "These are both Category III codes. This category of CPT codes allows for the collection of speciﬁc data used to assess the clinical efﬁcacy, utilization, and outcomes of the described services. Category III codes are tracking codes used for new and emerging technology. These two procedures are both considered experimental by the ASRM Practice Committee (1, 2)."
+    },
+    "authorNew": "Category III codes track new and emerging technologies: 0058T (ovarian tissue cryopreservation) and 0357T (immature oocyte cryopreservation) carry this designation, which may affect insurance coverage; ASRM no longer considers ovarian tissue cryopreservation experimental.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The two codes no longer carry a current billing designation, as the deletion tables in 25 show. I prefer my shorter text separating the 2016 examples from ASRM’s present clinical position. Neither a consent rule nor a common substitute code for both procedures follows from the classification."
+    }
+  },
+  {
+    "n": 28,
+    "finding": "D15-F002",
+    "asset": "D15-009",
+    "verdict": "CONFIRMED",
+    "old": "0058T, 0357T: Category III (experimental)",
+    "new": "0058T and 0357T were Category III tracking codes",
+    "why": "\"Experimental\" is not what Category III means: the 2016 coding opinion defines these as tracking codes for new and emerging technology and tied the word to ASRM's then view of the two procedures; ASRM now states that ovarian tissue cryopreservation is no longer considered experimental (2026).",
+    "source": {
+      "doc": "ASRM Coding Committee, Correct coding for laboratory procedures during assisted reproductive technology cycles (2016)",
+      "file": "src/asrm_flow/CommOp-2016-Correct_coding_for_laboratory_procedures_during_assisted.txt",
+      "quote": "These are both Category III codes. This category of CPT codes allows for the collection of speciﬁc data used to assess the clinical efﬁcacy, utilization, and outcomes of the described services. Category III codes are tracking codes used for new and emerging technology. These two procedures are both considered experimental by the ASRM Practice Committee (1, 2)."
+    },
+    "source2": {
+      "doc": "ASRM Practice Committee, Fertility preservation in patients with medical indications: a committee opinion (2026)",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Ovarian tissue cryopreservation is an acceptable technique and is no longer considered experimental. (37, 38)."
+    },
+    "authorNew": "0058T, 0357T: Category III (tracking codes)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. In a list of codes to recall, the author’s wording leaves both deleted numbers current. I would use my shorter past-tense entry, which covers the two deletions in 25 without directing use of 89398 for both."
+    }
+  },
+  {
+    "n": 29,
+    "finding": "D15-F002",
+    "asset": "D15-009",
+    "verdict": "CONFIRMED",
+    "old": "Category III codes indicate experimental/emerging technology",
+    "new": "Category III codes are tracking codes for new and emerging technology",
+    "why": "\"Experimental\" is not what Category III means: the 2016 coding opinion defines these as tracking codes for new and emerging technology and tied the word to ASRM's then view of the two procedures; ASRM now states that ovarian tissue cryopreservation is no longer considered experimental (2026).",
+    "source": {
+      "doc": "ASRM Coding Committee, Correct coding for laboratory procedures during assisted reproductive technology cycles (2016)",
+      "file": "src/asrm_flow/CommOp-2016-Correct_coding_for_laboratory_procedures_during_assisted.txt",
+      "quote": "These are both Category III codes. This category of CPT codes allows for the collection of speciﬁc data used to assess the clinical efﬁcacy, utilization, and outcomes of the described services. Category III codes are tracking codes used for new and emerging technology. These two procedures are both considered experimental by the ASRM Practice Committee (1, 2)."
+    },
+    "source2": {
+      "doc": "ASRM Practice Committee, Fertility preservation in patients with medical indications: a committee opinion (2026)",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Ovarian tissue cryopreservation is an acceptable technique and is no longer considered experimental. (37, 38)."
+    },
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted",
+      "note": "Reviewers differed; vetting kept the author's text. In this card the pearl invites the same inference of experimental status that record 31 removes from the other pearl. The tracking definition keeps the two consistent with ASRM’s separate clinical assessment of ovarian tissue cryopreservation."
+    }
+  },
+  {
+    "n": 30,
+    "finding": "D15-F002",
+    "asset": "D15-009",
+    "verdict": "CONFIRMED",
+    "old": "Category III codes (0058T for ovarian tissue cryopreservation, 0357T for immature oocyte cryopreservation) indicate experimental/emerging technology status. These codes may have limited insurance acceptance and are subject to reclassification as evidence evolves.",
+    "new": "ASRM’s 2016 guidance listed 0058T for ovarian tissue cryopreservation and 0357T for immature oocyte cryopreservation. These former Category III codes tracked emerging technology.",
+    "why": "\"Experimental\" is not what Category III means: the 2016 coding opinion defines these as tracking codes for new and emerging technology and tied the word to ASRM's then view of the two procedures; ASRM now states that ovarian tissue cryopreservation is no longer considered experimental (2026). The next sentence of the field (reclassification as evidence evolves) agrees with the 2016 text (source3) and is left.",
+    "source": {
+      "doc": "ASRM Coding Committee, Correct coding for laboratory procedures during assisted reproductive technology cycles (2016)",
+      "file": "src/asrm_flow/CommOp-2016-Correct_coding_for_laboratory_procedures_during_assisted.txt",
+      "quote": "These are both Category III codes. This category of CPT codes allows for the collection of speciﬁc data used to assess the clinical efﬁcacy, utilization, and outcomes of the described services. Category III codes are tracking codes used for new and emerging technology. These two procedures are both considered experimental by the ASRM Practice Committee (1, 2)."
+    },
+    "source2": {
+      "doc": "ASRM Practice Committee, Fertility preservation in patients with medical indications: a committee opinion (2026)",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Ovarian tissue cryopreservation is an acceptable technique and is no longer considered experimental. (37, 38)."
+    },
+    "source3": {
+      "doc": "ASRM Coding Committee, Correct coding for laboratory procedures during assisted reproductive technology cycles (2016)",
+      "file": "src/asrm_flow/CommOp-2016-Correct_coding_for_laboratory_procedures_during_assisted.txt",
+      "quote": "A Category III code may be converted to a Category I code if it becomes evident that the procedure is in widespread use and is no longer deemed experimental."
+    },
+    "authorNew": "track new and emerging technology",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. I agree with agy on the span and prefer my shorter replacement. The second sentence still suggests that these particular codes await reclassification even though CMS lists both as deleted (25). The proposed universal substitution is unverified."
+    }
+  },
+  {
+    "n": 31,
+    "finding": "D15-F002",
+    "asset": "D15-009",
+    "verdict": "CONFIRMED",
+    "old": "Category III codes (0058T, 0357T) signal experimental status -- may limit insurance coverage and require specific informed consent",
+    "new": "Former Category III codes 0058T and 0357T tracked emerging technology without establishing clinical experimental status",
+    "why": "The pearl read experimental status, and a consent requirement, from the code category. Category III codes are tracking codes for new and emerging technology (2016), and ovarian tissue cryopreservation is no longer considered experimental (2026). The pearl's own coverage remark is left.",
+    "source": {
+      "doc": "ASRM Coding Committee, Correct coding for laboratory procedures during assisted reproductive technology cycles (2016)",
+      "file": "src/asrm_flow/CommOp-2016-Correct_coding_for_laboratory_procedures_during_assisted.txt",
+      "quote": "These are both Category III codes. This category of CPT codes allows for the collection of speciﬁc data used to assess the clinical efﬁcacy, utilization, and outcomes of the described services. Category III codes are tracking codes used for new and emerging technology. These two procedures are both considered experimental by the ASRM Practice Committee (1, 2)."
+    },
+    "source2": {
+      "doc": "ASRM Practice Committee, Fertility preservation in patients with medical indications: a committee opinion (2026)",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Ovarian tissue cryopreservation is an acceptable technique and is no longer considered experimental. (37, 38)."
+    },
+    "authorNew": "Category III codes (0058T, 0357T) are tracking codes for new and emerging technology -- may limit insurance coverage",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The coverage claim still treats both numbers as usable, contrary to the deletion tables in 25. My shorter text preserves the tracking purpose and removes the inference about consent without introducing a new billing rule."
+    }
+  },
+  {
+    "n": 32,
+    "finding": "D15-F002",
+    "asset": "TS-D15-03",
+    "verdict": "CONFIRMED",
+    "old": "The codes fall within the 89250-89398 range plus two Category III experimental codes.",
+    "new": "The 2016 guidance listed codes in the 89250–89398 range and two now-retired Category III codes.",
+    "why": "\"Experimental\" is not what Category III means: the 2016 coding opinion defines these as tracking codes for new and emerging technology and tied the word to ASRM's then view of the two procedures; ASRM now states that ovarian tissue cryopreservation is no longer considered experimental (2026).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2016-Correct_coding_for_laboratory_procedures_during_assisted.txt; https://www.ama-assn.org/sites/ama-assn.org/files/corp/media-browser/public/physicians/cpt/february-2018-summary-panel-actions.pdf#page=5; https://www.ama-assn.org/system/files/2019-03/february-2019-summary-panel-actions_0.pdf#page=4",
+      "quote": "The following CPT codes (89250–\n89398, as well as CPT level III codes\n0058T and 0357T) may be applicable […] Accepted archiving of Category III codes, 0205T, 0206T, 0341T, 0342T, 0357T […] Accepted archiving of Category III codes 0058T"
+    },
+    "source2": {
+      "doc": "ASRM Practice Committee, Fertility preservation in patients with medical indications: a committee opinion (2026)",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Ovarian tissue cryopreservation is an acceptable technique and is no longer considered experimental. (37, 38)."
+    },
+    "authorNew": "plus two Category III codes",
+    "review": {
+      "codex": "ACCEPT -> AMEND",
+      "agy": "AMEND -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose a text of its own. The present tense lists two archived codes as current. Dating the list to the 2016 publication preserves the historical range and agrees with records 33 and 35."
+    }
+  },
+  {
+    "n": 33,
+    "finding": "D15-F002",
+    "asset": "TS-D15-03",
+    "verdict": "CONFIRMED",
+    "old": "Two Category III (experimental) codes exist",
+    "new": "ASRM’s 2016 guidance listed two now-retired Category III codes",
+    "why": "\"Experimental\" is not what Category III means: the 2016 coding opinion defines these as tracking codes for new and emerging technology and tied the word to ASRM's then view of the two procedures; ASRM now states that ovarian tissue cryopreservation is no longer considered experimental (2026).",
+    "source": {
+      "doc": "ASRM Coding Committee, Correct coding for laboratory procedures during assisted reproductive technology cycles (2016)",
+      "file": "src/asrm_flow/CommOp-2016-Correct_coding_for_laboratory_procedures_during_assisted.txt",
+      "quote": "These are both Category III codes. This category of CPT codes allows for the collection of speciﬁc data used to assess the clinical efﬁcacy, utilization, and outcomes of the described services. Category III codes are tracking codes used for new and emerging technology. These two procedures are both considered experimental by the ASRM Practice Committee (1, 2)."
+    },
+    "source2": {
+      "doc": "ASRM Practice Committee, Fertility preservation in patients with medical indications: a committee opinion (2026)",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Ovarian tissue cryopreservation is an acceptable technique and is no longer considered experimental. (37, 38)."
+    },
+    "authorNew": "Two Category III codes exist",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. “Exist” makes the 2016 examples current despite both deletions documented in 25. I would use my shorter dated introduction and retain both procedure names after it. ASRM’s ovarian example does not establish the same substitution for immature oocytes."
+    }
+  },
+  {
+    "n": 34,
+    "finding": "D15-F002",
+    "asset": "TS-D15-03",
+    "verdict": "CONFIRMED",
+    "old": "Category III codes are temporary codes assigned to emerging or experimental technologies and carry different reimbursement patterns.",
+    "new": "Category III codes are tracking codes used for new and emerging technology and carry different reimbursement patterns; ASRM no longer considers ovarian tissue cryopreservation experimental.",
+    "why": "The definition is brought to the wording of the 2016 coding opinion, and the topic now says what ASRM says of the first of the two procedures: ovarian tissue cryopreservation is no longer considered experimental (2026). The topic's reimbursement remark is left as it was.",
+    "source": {
+      "doc": "ASRM Coding Committee, Correct coding for laboratory procedures during assisted reproductive technology cycles (2016)",
+      "file": "src/asrm_flow/CommOp-2016-Correct_coding_for_laboratory_procedures_during_assisted.txt",
+      "quote": "These are both Category III codes. This category of CPT codes allows for the collection of speciﬁc data used to assess the clinical efﬁcacy, utilization, and outcomes of the described services. Category III codes are tracking codes used for new and emerging technology. These two procedures are both considered experimental by the ASRM Practice Committee (1, 2)."
+    },
+    "source2": {
+      "doc": "ASRM Practice Committee, Fertility preservation in patients with medical indications: a committee opinion (2026)",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Ovarian tissue cryopreservation is an acceptable technique and is no longer considered experimental. (37, 38)."
+    },
+    "source3": {
+      "doc": "ASRM Practice Committee, Fertility preservation in patients with medical indications: a committee opinion (2026)",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Given the data on efficacy and safety, ovarian tissue cryopreservation should be considered an established fertility preservation technique with limited effectiveness and offered to carefully selected patients."
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The sentence describes the kinds of procedures that may receive temporary codes. Its “or” leaves room for emerging technologies without assigning experimental status to ovarian tissue cryopreservation, and record 33 dates both examples."
+    }
+  },
+  {
+    "n": 35,
+    "finding": "D15-F002",
+    "asset": "TS-D15-03",
+    "verdict": "CONFIRMED",
+    "old": "Category III experimental codes: 0058T (ovarian tissue) and 0357T (immature oocyte)",
+    "new": "Former Category III tracking codes included 0058T (ovarian tissue) and 0357T (immature oocyte)",
+    "why": "\"Experimental\" is not what Category III means: the 2016 coding opinion defines these as tracking codes for new and emerging technology and tied the word to ASRM's then view of the two procedures; ASRM now states that ovarian tissue cryopreservation is no longer considered experimental (2026).",
+    "source": {
+      "doc": "ASRM Coding Committee, Correct coding for laboratory procedures during assisted reproductive technology cycles (2016)",
+      "file": "src/asrm_flow/CommOp-2016-Correct_coding_for_laboratory_procedures_during_assisted.txt",
+      "quote": "These are both Category III codes. This category of CPT codes allows for the collection of speciﬁc data used to assess the clinical efﬁcacy, utilization, and outcomes of the described services. Category III codes are tracking codes used for new and emerging technology. These two procedures are both considered experimental by the ASRM Practice Committee (1, 2)."
+    },
+    "source2": {
+      "doc": "ASRM Practice Committee, Fertility preservation in patients with medical indications: a committee opinion (2026)",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Ovarian tissue cryopreservation is an acceptable technique and is no longer considered experimental. (37, 38)."
+    },
+    "authorNew": "Category III tracking codes: 0058T (ovarian tissue) and 0357T (immature oocyte)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The recall item would still list two retired codes as current (25). My shorter wording keeps both mappings while avoiding the unsupported instruction to bill both under 89398."
+    }
+  },
+  {
+    "n": 36,
+    "finding": "D15-F002",
+    "asset": "TT-D15-02",
+    "verdict": "CONFIRMED",
+    "old": "Two Category III (experimental) codes exist",
+    "new": "ASRM’s 2016 guidance listed two now-retired Category III codes",
+    "why": "\"Experimental\" is not what Category III means: the 2016 coding opinion defines these as tracking codes for new and emerging technology and tied the word to ASRM's then view of the two procedures; ASRM now states that ovarian tissue cryopreservation is no longer considered experimental (2026).",
+    "source": {
+      "doc": "ASRM Coding Committee, Correct coding for laboratory procedures during assisted reproductive technology cycles (2016)",
+      "file": "src/asrm_flow/CommOp-2016-Correct_coding_for_laboratory_procedures_during_assisted.txt",
+      "quote": "These are both Category III codes. This category of CPT codes allows for the collection of speciﬁc data used to assess the clinical efﬁcacy, utilization, and outcomes of the described services. Category III codes are tracking codes used for new and emerging technology. These two procedures are both considered experimental by the ASRM Practice Committee (1, 2)."
+    },
+    "source2": {
+      "doc": "ASRM Practice Committee, Fertility preservation in patients with medical indications: a committee opinion (2026)",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Ovarian tissue cryopreservation is an acceptable technique and is no longer considered experimental. (37, 38)."
+    },
+    "authorNew": "Two Category III codes exist",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. This tutorial cites the current CPT manual. I prefer my shorter amendment from 33 because it dates both codes, matches the deletions in 25 and leaves just the two intended table cells for 38."
+    }
+  },
+  {
+    "n": 37,
+    "finding": "D15-F002",
+    "asset": "TT-D15-02",
+    "verdict": "CONFIRMED",
+    "old": "These carry lower reimbursement rates and signal to payers that the procedure is investigational.",
+    "new": "Category III codes track new and emerging technology. ASRM no longer considers ovarian tissue cryopreservation experimental.",
+    "why": "A Category III code does not make a procedure investigational: the 2016 coding opinion calls these tracking codes for new and emerging technology, and ASRM's 2026 opinion says ovarian tissue cryopreservation is no longer considered experimental. The step's reimbursement remark is left as it was.",
+    "source": {
+      "doc": "ASRM Practice Committee, Fertility preservation in patients with medical indications: a committee opinion (2026)",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Ovarian tissue cryopreservation is an acceptable technique and is no longer considered experimental. (37, 38)."
+    },
+    "source2": {
+      "doc": "ASRM Coding Committee, Correct coding for laboratory procedures during assisted reproductive technology cycles (2016)",
+      "file": "src/asrm_flow/CommOp-2016-Correct_coding_for_laboratory_procedures_during_assisted.txt",
+      "quote": "These are both Category III codes. This category of CPT codes allows for the collection of speciﬁc data used to assess the clinical efﬁcacy, utilization, and outcomes of the described services. Category III codes are tracking codes used for new and emerging technology. These two procedures are both considered experimental by the ASRM Practice Committee (1, 2)."
+    },
+    "authorNew": "These carry lower reimbursement rates; they are tracking codes for new and emerging technology, and ASRM no longer considers ovarian tissue cryopreservation experimental.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. “These carry lower reimbursement rates” treats the retired examples as reimbursable and implies a uniform payment rule. The AMA leaves payment to payer policy (34). I would use my shorter version retaining the tracking definition and ASRM’s clinical conclusion."
+    }
+  },
+  {
+    "n": 38,
+    "finding": "D15-F002",
+    "asset": "TT-D15-02",
+    "verdict": "CONFIRMED",
+    "old": "Category III (experimental)",
+    "new": "Former Category III tracking code",
+    "why": "\"Experimental\" is not what Category III means: the 2016 coding opinion defines these as tracking codes for new and emerging technology and tied the word to ASRM's then view of the two procedures; ASRM now states that ovarian tissue cryopreservation is no longer considered experimental (2026). Both table cells (rows 0058T and 0357T) carry the label; record 36 removes its third occurrence first.",
+    "source": {
+      "doc": "ASRM Coding Committee, Correct coding for laboratory procedures during assisted reproductive technology cycles (2016)",
+      "file": "src/asrm_flow/CommOp-2016-Correct_coding_for_laboratory_procedures_during_assisted.txt",
+      "quote": "These are both Category III codes. This category of CPT codes allows for the collection of speciﬁc data used to assess the clinical efﬁcacy, utilization, and outcomes of the described services. Category III codes are tracking codes used for new and emerging technology. These two procedures are both considered experimental by the ASRM Practice Committee (1, 2)."
+    },
+    "source2": {
+      "doc": "ASRM Practice Committee, Fertility preservation in patients with medical indications: a committee opinion (2026)",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Ovarian tissue cryopreservation is an acceptable technique and is no longer considered experimental. (37, 38)."
+    },
+    "all": true,
+    "authorNew": "Category III (tracking code)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. After 36 there are two table cells with the same label. My shorter label correctly marks both codes as historical (25), whereas the longer one would tell readers to bill 89398 for immature oocytes without explicit support."
+    }
+  },
+  {
+    "n": 39,
+    "finding": "D15-F002",
+    "asset": "TT-D15-02",
+    "verdict": "CONFIRMED",
+    "old": "Category III experimental: 0058T (ovarian tissue) and 0357T (immature oocytes).",
+    "new": "Former Category III tracking codes included 0058T (ovarian tissue) and 0357T (immature oocytes).",
+    "why": "\"Experimental\" is not what Category III means: the 2016 coding opinion defines these as tracking codes for new and emerging technology and tied the word to ASRM's then view of the two procedures; ASRM now states that ovarian tissue cryopreservation is no longer considered experimental (2026).",
+    "source": {
+      "doc": "ASRM Coding Committee, Correct coding for laboratory procedures during assisted reproductive technology cycles (2016)",
+      "file": "src/asrm_flow/CommOp-2016-Correct_coding_for_laboratory_procedures_during_assisted.txt",
+      "quote": "These are both Category III codes. This category of CPT codes allows for the collection of speciﬁc data used to assess the clinical efﬁcacy, utilization, and outcomes of the described services. Category III codes are tracking codes used for new and emerging technology. These two procedures are both considered experimental by the ASRM Practice Committee (1, 2)."
+    },
+    "source2": {
+      "doc": "ASRM Practice Committee, Fertility preservation in patients with medical indications: a committee opinion (2026)",
+      "file": "src/asrm_2026/fertility-preservation-in-patients-with-medical-indications-a-committee-opinion-2026.txt",
+      "quote": "Ovarian tissue cryopreservation is an acceptable technique and is no longer considered experimental. (37, 38)."
+    },
+    "authorNew": "Category III tracking codes: 0058T (ovarian tissue) and 0357T (immature oocytes).",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The summary needs to distinguish these deleted examples from the current codes beside them. I would keep my shorter text, leaving the clinical update to 37 and omitting the unverified instruction to use 89398 for both (25)."
+    }
+  },
+  {
+    "n": 40,
+    "finding": "D15-F003",
+    "asset": "D15-025",
+    "apply": false,
+    "verdict": "ALREADY-FIXED",
+    "why": "The quoted clause (\"poor prognosis alone does not justify refusal\") is gone. The keyed option now ends \"protecting success rates is not an ethical basis for refusal\", and back.answer, back.explanation, back.mechanism and back.pearls say the same; TS-D15-06 sections[1] and knowCold[4] also speak only of refusal to protect success rates. Nothing in either asset now denies that clinicians may refuse futile or very-poor-prognosis treatment (source). The success-rate sentence itself could be checked only against the AI-written extract (source2): the full text of the 2024 opinion is not in src/.",
+    "source": {
+      "doc": "ASRM Ethics Committee, Fertility treatment when the prognosis is very poor or futile: an Ethics Committee opinion. Fertil Steril 2024;122:1002-7 (PubMed abstract, PMID 39425708, doi:10.1016/j.fertnstert.2024.09.034)",
+      "file": "PubMed PMID 39425708 (abstract; full text not in src/)",
+      "quote": "clinicians ethically may refuse to provide treatment believed to be futile or to carry a very poor prognosis."
+    },
+    "source2": {
+      "doc": "SECONDARY ONLY (AI-written extract of the 2019 edition)",
+      "file": "knowledgebase/ASRM-EC-031_futile_poor_prognosis.md",
+      "quote": "Protection of a fertility center's success rates is NOT an ethical basis for refusing."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 41,
+    "finding": "D15-F004",
+    "asset": "D15-026",
+    "verdict": "CONFIRMED",
+    "old": "ICSI codes (89260/89261 sperm isolation) INCLUDE semen analysis",
+    "new": "Sperm isolation codes (89260/89261) INCLUDE semen analysis",
+    "why": "89260 and 89261 are the sperm isolation codes, and it is these that include semen analysis; the ICSI codes are 89280/89281 and do not include sperm isolation (source2). The card's own code list and D15-008, D15-016, TS-D15-03 and TT-D15-02 already say so.",
+    "source": {
+      "doc": "ASRM Coding Committee, Correct coding for laboratory procedures during assisted reproductive technology cycles (2016), 89260",
+      "file": "src/asrm_flow/CommOp-2016-Correct_coding_for_laboratory_procedures_during_assisted.txt",
+      "quote": "This code includes the work involved in sperm wash and swim-up for either insemination or diagnosis. It includes semen analysis (89300, 89310, 89320, 89321); therefore, semen analysis is not reported separately."
+    },
+    "source2": {
+      "doc": "ASRM Coding Committee, Correct coding for laboratory procedures during assisted reproductive technology cycles (2016), 89280/89281",
+      "file": "src/asrm_flow/CommOp-2016-Correct_coding_for_laboratory_procedures_during_assisted.txt",
+      "quote": "These codes do not include the sperm isolation (89260, 89261, 89264, 89257) nor do they include assisted hatching (89253)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 42,
+    "finding": "D15-F005",
+    "asset": "D15-028",
+    "verdict": "CONFIRMED",
+    "old": "Three KPIs are below competency",
+    "new": "Five KPIs are below competency",
+    "why": "All five values in the stem fall outside the Vienna competency values (ICSI fertilization 58% vs >=65%, ICSI damage 13% vs <=10%, blastocyst development 32% vs >=40%, IVF fertilization 54% vs >=60%, cleavage 90% vs 95%). The keyed option and the rest of the answer already list five; only the count was wrong.",
+    "source": {
+      "doc": "ESHRE/Alpha, The Vienna consensus: report of an expert meeting on the development of ART laboratory performance indicators (2017), ICSI normal fertilization rate",
+      "file": "src/eshre_flow/ESHRE-2017-Vienna_Consensus_Lab_KPIs.txt",
+      "quote": "Reference values were agreed by the expert panel: competence ≥ 65%; benchmark ≥ 80%."
+    },
+    "source2": {
+      "doc": "ESHRE/Alpha, The Vienna consensus: report of an expert meeting on the development of ART laboratory performance indicators (2017), ICSI damage rate",
+      "file": "src/eshre_flow/ESHRE-2017-Vienna_Consensus_Lab_KPIs.txt",
+      "quote": "The reference values for ICSI damage rate are: competence ≤10%; benchmark ≤5%."
+    },
+    "source3": {
+      "doc": "ESHRE/Alpha, The Vienna consensus: report of an expert meeting on the development of ART laboratory performance indicators (2017), blastocyst development rate",
+      "file": "src/eshre_flow/ESHRE-2017-Vienna_Consensus_Lab_KPIs.txt",
+      "quote": "The reference values are: competency ≥ 40%; benchmark ≥ 60% (Day 5)."
+    },
+    "source4": {
+      "doc": "ESHRE/Alpha, The Vienna consensus: report of an expert meeting on the development of ART laboratory performance indicators (2017), normal IVF fertilization rate",
+      "file": "src/eshre_flow/ESHRE-2017-Vienna_Consensus_Lab_KPIs.txt",
+      "quote": "The reference values are: competency ≥60%; benchmark ≥75%."
+    },
+    "source5": {
+      "doc": "ESHRE/Alpha, The Vienna consensus: report of an expert meeting on the development of ART laboratory performance indicators (2017), cleavage rate",
+      "file": "src/eshre_flow/ESHRE-2017-Vienna_Consensus_Lab_KPIs.txt",
+      "quote": "The reference values are: competency > 95%; benchmark > 99%."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 43,
+    "finding": "D15-F006",
+    "asset": "D15-030",
+    "verdict": "CONFIRMED",
+    "old": "showed non-inferiority of deep learning vs manual morphology, but AI has not yet been shown",
+    "new": "could not demonstrate non-inferiority of deep learning vs manual morphology for clinical pregnancy, and AI has not yet been shown",
+    "why": "The result was reversed. The trial (primary endpoint clinical pregnancy, non-inferiority margin 5%) did not demonstrate non-inferiority of iDAScore: 46.5% vs 48.2%, risk difference -1.7% (95% CI -7.7 to 4.3).",
+    "source": {
+      "doc": "ASRM Practice Committee, Artificial intelligence in the in vitro fertilization laboratory: a committee opinion (asrm.org page saved 2026-12-19)",
+      "file": "src/asrm_2026/artificial-intelligence-in-the-in-vitro-fertilization-laboratory-a-committee-opinion.txt",
+      "quote": "More importantly, the largest RCT (16) has recently been published and was unable to demonstrate the noninferiority of deep learning for clinical pregnancy rate when compared with standard morphology and a predefined prioritization scheme."
+    },
+    "source2": {
+      "doc": "Illingworth PJ, et al. Deep learning versus manual morphology-based embryo selection in IVF: a randomized, double-blind noninferiority trial. Nat Med 2024;30:3114-20 (PubMed abstract, PMID 39122964, doi:10.1038/s41591-024-03166-5)",
+      "file": "PubMed PMID 39122964 (abstract)",
+      "quote": "This study was not able to demonstrate noninferiority of deep learning for clinical pregnancy rate when compared to standard morphology and a predefined prioritization scheme."
+    },
+    "source3": {
+      "doc": "Illingworth PJ, et al. Deep learning versus manual morphology-based embryo selection in IVF: a randomized, double-blind noninferiority trial. Nat Med 2024;30:3114-20 (PubMed abstract, PMID 39122964, doi:10.1038/s41591-024-03166-5)",
+      "file": "PubMed PMID 39122964 (abstract)",
+      "quote": "The primary endpoint was a clinical pregnancy rate with a noninferiority margin of 5%. The trial included 1,066 patients (533 in the iDAScore group and 533 in the morphology group). The iDAScore group exhibited a clinical pregnancy rate of 46.5% (248 of 533 patients), compared to 48.2% (257 of 533 patients) in the morphology arm (risk difference -1.7%; 95% confidence interval -7.7, 4.3; P = 0.62)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 44,
+    "finding": "D15-F007",
+    "asset": "D15-032",
+    "verdict": "CONFIRMED",
+    "old": "the fellow is between the minimum for independent qualification (30 supervised + independent practice) and the 250 OPU threshold for expert-level performance. The Maribor Consensus suggests proficiency is reached at approximately 200 procedures.",
+    "new": "the fellow falls short of the 50 independent OPUs required for full qualification. ESHRE recommends at least 30 supervised OPUs for initial competency and at least 250 OPUs for expert-level performance. Maribor’s estimate of 200 procedures for proficiency is a general average.",
+    "why": "The answer placed the fellow past qualification. ESHRE sets 30 supervised OPUs as the minimum for competency and at least 50 independent OPUs before qualification, so 45 independent procedures fall short of it; the card's own explanation and TS-D15-09 give the same two numbers. The keyed option (\"below ~200-case proficiency\") stays true.",
+    "source": {
+      "doc": "ESHRE Clinic PI Working Group, The Maribor consensus (2021)",
+      "file": "src/eshre_flow/ESHRE-2021-Maribor_Consensus_Clinical_KPIs.txt",
+      "quote": "the number of procedures to be performed while in training to reach the minimum criteria for competency was set to be a minimum of 30 OPUs under supervision, but this can vary depending on the type of training, background, and progress of trainees. In addition, at least 50 OPUs should be performed independently before the acquirement of the full qualification"
+    },
+    "source2": {
+      "doc": "ESHRE Working Group on Ultrasound in ART, Recommendations for good practice in ultrasound: oocyte pick up (2019)",
+      "file": "src/eshre_flow/ESHRE-2019-Oocyte_Pickup_Ultrasound.txt",
+      "quote": "Adequate training in OPU includes basic training in IVF US, and at least 30 OPU procedures should be performed under supervision to reach the minimum criteria for competency (but this can vary depending on the type of training, background and progress of trainees) and at least 50 OPUs should be performed independently before the acquirement of the qualiﬁcation."
+    },
+    "source3": {
+      "doc": "ESHRE Working Group on Ultrasound in ART, Recommendations for good practice in ultrasound: oocyte pick up (2019)",
+      "file": "src/eshre_flow/ESHRE-2019-Oocyte_Pickup_Ultrasound.txt",
+      "quote": "To reach an expert level in OPU, at least 250 OPUs should be performed, based on a large retrospective analysis showing an association of the expertise of the operator with the risk of complications, and signiﬁcantly fewer complications if the operator has performed at least 250 OPUs (Levi-Setti et al., 2018)."
+    },
+    "authorNew": "the fellow has not yet completed the 50 independent OPUs required before full qualification (which follow a minimum of 30 under supervision) and is far below the 250 OPU threshold for expert-level performance.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The two sources agree on 30 supervised and 50 independent OPUs. The stem gives only the independent count, so the distance from 250 total OPUs is unknown. Maribor’s general estimate quoted at M35 cannot establish an OPU proficiency threshold for this fellow."
+    }
+  },
+  {
+    "n": 45,
+    "finding": "D15-F007",
+    "asset": "D15-032",
+    "verdict": "CONFIRMED",
+    "old": "it is the minimum for initial qualification only",
+    "new": "it is the supervised minimum for competency, with 50 independent OPUs required for qualification",
+    "why": "Thirty supervised OPUs are the minimum criterion for competency, not for qualification, which requires at least 50 further OPUs performed independently.",
+    "source": {
+      "doc": "ESHRE Working Group on Ultrasound in ART, Recommendations for good practice in ultrasound: oocyte pick up (2019)",
+      "file": "src/eshre_flow/ESHRE-2019-Oocyte_Pickup_Ultrasound.txt",
+      "quote": "Adequate training in OPU includes basic training in IVF US, and at least 30 OPU procedures should be performed under supervision to reach the minimum criteria for competency (but this can vary depending on the type of training, background and progress of trainees) and at least 50 OPUs should be performed independently before the acquirement of the qualiﬁcation."
+    },
+    "source2": {
+      "doc": "ESHRE Clinic PI Working Group, The Maribor consensus (2021)",
+      "file": "src/eshre_flow/ESHRE-2021-Maribor_Consensus_Clinical_KPIs.txt",
+      "quote": "the number of procedures to be performed while in training to reach the minimum criteria for competency was set to be a minimum of 30 OPUs under supervision, but this can vary depending on the type of training, background, and progress of trainees. In addition, at least 50 OPUs should be performed independently before the acquirement of the full qualification"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 46,
+    "finding": "D15-F007",
+    "asset": "TS-D15-09",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "TS-D15-09 sections[2] states the milestones as the sources do (\"Thirty OPUs under supervision are the minimum for initial competency; 50 independent OPUs are required for qualification\", expert level at 250). The finding cites this topic as the correct version; the error was only in D15-032.",
+    "source": {
+      "doc": "ESHRE Clinic PI Working Group, The Maribor consensus (2021)",
+      "file": "src/eshre_flow/ESHRE-2021-Maribor_Consensus_Clinical_KPIs.txt",
+      "quote": "the number of procedures to be performed while in training to reach the minimum criteria for competency was set to be a minimum of 30 OPUs under supervision, but this can vary depending on the type of training, background, and progress of trainees. In addition, at least 50 OPUs should be performed independently before the acquirement of the full qualification"
+    },
+    "source2": {
+      "doc": "ESHRE Working Group on Ultrasound in ART, Recommendations for good practice in ultrasound: oocyte pick up (2019)",
+      "file": "src/eshre_flow/ESHRE-2019-Oocyte_Pickup_Ultrasound.txt",
+      "quote": "To reach an expert level in OPU, at least 250 OPUs should be performed, based on a large retrospective analysis showing an association of the expertise of the operator with the risk of complications, and signiﬁcantly fewer complications if the operator has performed at least 250 OPUs (Levi-Setti et al., 2018)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 47,
+    "finding": "D15-F008",
+    "asset": "DEF-049",
+    "apply": false,
+    "verdict": "PARTLY",
+    "why": "The definition repeats the gestational-carrier opinion it cites almost word for word (source2), so it is right in that setting; as a stand-alone definition of FDA-ineligible tissue it omits that such tissue cannot be used for nondirected donation and that directed use requires labeling as well as consent (source). No edit here because packets/D11.json record 11 (finding D11-F002) already replaces the same span (\"does NOT mean excluded; acceptable with informed consent\") with that qualification from the same source; a second edit of the span would collide with it. In TS-D15-08 the same confusion is corrected under D15-F011 (records 54 to 58).",
+    "source": {
+      "doc": "ASRM/SART Practice Committees, Gamete and embryo donation guidance (2024)",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "When a donor is deemed ‘‘ineligible’’ on the basis of the FDA guidance detailed below, the tissue cannot be used for a nondirected (anonymous) donation. However, for a directed or known donation, the ‘‘ineligible’’ tissue may be used when both parties are aware of the theoretical infectious or genetic risk and consent to move forward with the donation."
+    },
+    "source2": {
+      "doc": "ASRM/SART Practice Committees, Recommendations for practices using gestational carriers (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Recommendations_for_practices_using_gestational_carriers_a.txt",
+      "quote": "The term ‘‘ineligible’’ does not mean excluded, but acceptable with appropriate informed consent."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 48,
+    "finding": "D15-F009",
+    "asset": "TS-D15-14",
+    "verdict": "PARTLY",
+    "old": "Even near-misses should be disclosed (recommended), and the event must be documented and analyzed",
+    "new": "If the wrong gametes or embryos were actually used, disclosure is immediate and without exception even though no transfer occurred; a near miss intercepted before use should still be disclosed (recommended), and the event must be documented and analyzed",
+    "why": "The trap treated every mix-up found before transfer as a near miss with recommended disclosure, against the topic's own sections[1]. ASRM separates misdirection (tissue actually used, including fertilization with the wrong sperm), where disclosure is immediate and without exception, from near misses averted before reaching the patient, where it is recommended. The sentence the finding quotes (a no-match at the witnessing check is documented as a near miss) agrees with the 2026 witnessing opinion (source4) and is not changed.",
+    "source": {
+      "doc": "ASRM Ethics Committee, Disclosure of medical errors and untoward events involving gametes and embryos (2024)",
+      "file": "src/asrm_flow/EthicsOp-2024-Disclosure_of_medical_errors_and_untoward_events.txt",
+      "quote": "In the second instance, in which gametes or embryos are misdirected, the ethical obligation to disclose errors is immediate and without exception."
+    },
+    "source2": {
+      "doc": "ASRM Ethics Committee, Disclosure of medical errors and untoward events involving gametes and embryos (2024), Key Points",
+      "file": "src/asrm_flow/EthicsOp-2024-Disclosure_of_medical_errors_and_untoward_events.txt",
+      "quote": "including in cases in which the wrong sperm is used for insemination or gametes or embryos are mistakenly switched, resulting in fertilization, embryo transfer, implantation, or the birth of a child with a different genetic parentage than intended as soon as the error is discovered."
+    },
+    "source3": {
+      "doc": "ASRM Ethics Committee, Disclosure of medical errors and untoward events involving gametes and embryos (2024), abstract",
+      "file": "src/asrm_flow/EthicsOp-2024-Disclosure_of_medical_errors_and_untoward_events.txt",
+      "quote": "Medical providers have an ethical duty to disclose clinically signiﬁcant errors involving gametes and embryos. Although not mandatory, disclosure of errors causing no harm or near misses is recommended."
+    },
+    "source4": {
+      "doc": "ASRM/SRBT Practice Committees, Witnessing and protocol deviations in the in vitro fertilization and andrology laboratory: a committee opinion (2026)",
+      "file": "src/asrm_2026/witnessing-and-protocol-deviations-in-the-in-vitro-fertilization-and-andrology-laboratory-.txt",
+      "quote": "Witnessing, either manually or by EWS, must take place before gamete/embryo movement/manipulation to prevent an error from occurring. Staff must be knowledgeable of the importance of following the standard operating procedures of the EWS. All no-matches between samples must be investigated, as these represent ‘‘near-misses.’’"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 49,
+    "finding": "D15-F009",
+    "asset": "TS-D15-05",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "TS-D15-05 says mix-ups in which the wrong sperm is used or embryos are transferred to the wrong patient \"require mandatory disclosure regardless of clinical outcome\" and that for near misses \"caught before patient impact\" disclosure is \"recommended but not mandatory\". Both statements match the opinion; the topic does not class a detected discrepancy after erroneous use as a near miss.",
+    "source": {
+      "doc": "ASRM Ethics Committee, Disclosure of medical errors and untoward events involving gametes and embryos (2024)",
+      "file": "src/asrm_flow/EthicsOp-2024-Disclosure_of_medical_errors_and_untoward_events.txt",
+      "quote": "In the second instance, in which gametes or embryos are misdirected, the ethical obligation to disclose errors is immediate and without exception."
+    },
+    "source2": {
+      "doc": "ASRM Ethics Committee, Disclosure of medical errors and untoward events involving gametes and embryos (2024), abstract",
+      "file": "src/asrm_flow/EthicsOp-2024-Disclosure_of_medical_errors_and_untoward_events.txt",
+      "quote": "Medical providers have an ethical duty to disclose clinically signiﬁcant errors involving gametes and embryos. Although not mandatory, disclosure of errors causing no harm or near misses is recommended."
+    },
+    "source3": {
+      "doc": "ASRM Ethics Committee, Disclosure of medical errors and untoward events involving gametes and embryos (2024)",
+      "file": "src/asrm_flow/EthicsOp-2024-Disclosure_of_medical_errors_and_untoward_events.txt",
+      "quote": "‘‘Near misses,’’ that is, possible errors averted before producing any clinical impact that reaches the patient, also occur."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 50,
+    "finding": "D15-F009",
+    "asset": "TS-D15-13",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "TS-D15-13 states that clinically significant errors must be disclosed and that disclosure of near misses and errors causing no harm is recommended but not mandatory, which is the wording of the opinion's abstract. It says nothing that makes disclosure after actual misdirection discretionary.",
+    "source": {
+      "doc": "ASRM Ethics Committee, Disclosure of medical errors and untoward events involving gametes and embryos (2024), abstract",
+      "file": "src/asrm_flow/EthicsOp-2024-Disclosure_of_medical_errors_and_untoward_events.txt",
+      "quote": "Medical providers have an ethical duty to disclose clinically signiﬁcant errors involving gametes and embryos. Although not mandatory, disclosure of errors causing no harm or near misses is recommended."
+    },
+    "source2": {
+      "doc": "ASRM Ethics Committee, Disclosure of medical errors and untoward events involving gametes and embryos (2024)",
+      "file": "src/asrm_flow/EthicsOp-2024-Disclosure_of_medical_errors_and_untoward_events.txt",
+      "quote": "In the second instance, in which gametes or embryos are misdirected, the ethical obligation to disclose errors is immediate and without exception."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 51,
+    "finding": "D15-F010",
+    "asset": "TS-D15-08",
+    "verdict": "CONFIRMED",
+    "old": "RPR or VDRL for syphilis, and CMV (total antibody or IgG/IgM). Additional testing may include HTLV-I/II antibody, Chlamydia trachomatis NAT, and Neisseria gonorrhoeae NAT depending on tissue type and state requirements.",
+    "new": "treponemal or nontreponemal syphilis serology, HBV NAT, seasonal or year-round West Nile virus NAT, Chlamydia trachomatis NAT, and Neisseria gonorrhoeae NAT. Sperm donors are additionally tested for HTLV-I/II and CMV (IgM and IgG).",
+    "why": "Chlamydia and gonorrhea testing are FDA-required for gamete donors, not optional additions; HBV NAT and West Nile virus NAT were missing; HTLV-I/II and CMV are required of sperm donors only. The HCV wording (antibody plus NAT) is left: the gestational-carrier table lists both, so that part of the finding is not confirmed.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2022-Recommendations_for_practices_using_gestational_carriers_a.txt; src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt; https://www.asrm.org/practice-guidance/practice-committee-documents/guidance-regarding-gamete-and-embryo-donation/; https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/testing-donors-human-cells-tissues-and-cellular-and-tissue-based-products-hctp-specific-requirements; https://www.law.cornell.edu/cfr/text/21/1271.85",
+      "quote": "Laboratory tests required for US Food and Drug Administration\neligibility determination.\nChlamydia (NAT)\nGonorrhea (NAT) […] Hepatitis C antibody\nHIV, HBV, HCV NAT\nRPR\nWest Nile virus NAT\nHTLV-1 and -2 (sperm only)\nCMV IgM and IgG (sperm only) […] Note: Either year-round or seasonal testing when gametes are recovered between June 1 and\nOctober 31. […] Serologic test for syphilis (nontreponemal or treponemal screening test) […] FDA-licensed donor screening NAT assay for HBV […] Chlamydia trachomatis […] Neisseria gonorrhea"
+    },
+    "source2": {
+      "doc": "ASRM/SART Practice Committees, Gamete and embryo donation guidance (2024), Table 4 (two-column table; the text extraction interleaves the columns)",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Laboratory tests required by FDA for gamete donors. \u0001 Chlamydia \u0001 HIV group O antibody \u0001 Gonorrhea \u0001 Hepatitis C antibody or \u0001 Hepatitis B virus NAAT HCV NAAT"
+    },
+    "source3": {
+      "doc": "ASRM/SART Practice Committees, Gamete and embryo donation guidance (2024), Table 4, last rows",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "West Nile Virus NAAT \u0001 HTLV-I and II (males only)"
+    },
+    "authorNew": "RPR or VDRL for syphilis, HBV NAT, West Nile virus NAT, Chlamydia trachomatis NAT, and Neisseria gonorrhoeae NAT. Sperm donors are additionally tested for HTLV-I/II and CMV (IgM and IgG).",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. The mandatory panel treats chlamydia and gonorrhea as optional and makes CMV universal. The author still requires one of two nontreponemal tests even though a treponemal screen also qualifies."
+    }
+  },
+  {
+    "n": 52,
+    "finding": "D15-F010",
+    "asset": "TS-D15-08",
+    "verdict": "CONFIRMED",
+    "old": "Mandatory testing: HIV-1/2 Ab, HIV-1 NAT, HBsAg, anti-HBc total, anti-HCV, HCV NAT, RPR/VDRL, CMV",
+    "new": "Mandatory testing: HIV-1/2 Ab, HIV-1 NAT, HBsAg, anti-HBc total, HBV NAT, anti-HCV, HCV NAT, syphilis serology, chlamydia and gonorrhea NAT, seasonal or year-round West Nile virus NAT; HTLV-I/II and CMV for sperm donors",
+    "why": "Same correction in the Know Cold list: HBV NAT, chlamydia, gonorrhea and West Nile virus NAT are FDA-required; CMV and HTLV-I/II apply to sperm donors only.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2022-Recommendations_for_practices_using_gestational_carriers_a.txt; src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt; https://www.asrm.org/practice-guidance/practice-committee-documents/guidance-regarding-gamete-and-embryo-donation/; https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/testing-donors-human-cells-tissues-and-cellular-and-tissue-based-products-hctp-specific-requirements",
+      "quote": "Laboratory tests required for US Food and Drug Administration\neligibility determination.\nChlamydia (NAT)\nGonorrhea (NAT) […] Hepatitis C antibody\nHIV, HBV, HCV NAT\nRPR\nWest Nile virus NAT\nHTLV-1 and -2 (sperm only)\nCMV IgM and IgG (sperm only) […] Note: Either year-round or seasonal testing when gametes are recovered between June 1 and\nOctober 31. […] Serologic test for syphilis (nontreponemal or treponemal screening test) […] FDA-licensed donor screening NAT assay for HBV"
+    },
+    "source2": {
+      "doc": "ASRM/SART Practice Committees, Gamete and embryo donation guidance (2024), Table 4, last rows",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "West Nile Virus NAAT \u0001 HTLV-I and II (males only)"
+    },
+    "authorNew": "Mandatory testing: HIV-1/2 Ab, HIV-1 NAT, HBsAg, anti-HBc total, HBV NAT, anti-HCV, HCV NAT, RPR/VDRL, chlamydia and gonorrhea NAT, West Nile virus NAT; HTLV-I/II and CMV for sperm donors",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. A mandatory RPR/VDRL entry excludes an accepted screening method. This keeps the recall panel consistent with record 51, including the timing options for West Nile testing and the sperm-specific tests."
+    }
+  },
+  {
+    "n": 53,
+    "finding": "D15-F010",
+    "asset": "TS-D15-08",
+    "verdict": "CONFIRMED",
+    "old": "Both HIV-1 NAT and HCV NAT are mandatory components of the donor testing panel",
+    "new": "HIV, HBV and HCV NAT are all mandatory components of the donor testing panel",
+    "why": "The board trap named two mandatory NATs; the FDA list has three (HIV, HBV, HCV), in keeping with the corrected panel.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees, Recommendations for practices using gestational carriers (2022), Table 2",
+      "file": "src/asrm_flow/CommOp-2022-Recommendations_for_practices_using_gestational_carriers_a.txt",
+      "quote": "Laboratory tests required for US Food and Drug Administration eligibility determination. Chlamydia (NAT) Gonorrhea (NAT) Hepatitis B surface antigen HIV-2 antibody HIV-2 antibody HIV group O antibody Hepatitis C antibody HIV, HBV, HCV NAT RPR West Nile virus NAT HTLV-1 and -2 (sperm only) CMV IgM and IgG (sperm only)"
+    },
+    "apply": false,
+    "review": {
+      "codex": "REJECT -> REJECT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. The trap asks whether negative antibody tests make NAT optional. Both examples are mandatory and the sentence makes no claim to list every required NAT."
+    }
+  },
+  {
+    "n": 54,
+    "finding": "D15-F011",
+    "asset": "TS-D15-08",
+    "verdict": "CONFIRMED",
+    "old": "Both must be completed before tissues can be released for clinical use, with limited exceptions for directed reproductive donors.",
+    "new": "For routine sperm and oocyte donations, both must be completed before clinical use whether the donor is directed or anonymous.",
+    "why": "Directed donation is not an exception to completing screening and testing: directed donors undergo the same screening and testing as nondirected (\"anonymous\" in this topic) donors. What differs is that tissue from a donor found ineligible may still be used (source2).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt; https://ecfr.io/Title-21/Section-1271.60; https://www.law.cornell.edu/cfr/text/21/1271.90",
+      "quote": "Directed donors must undergo the same\ninfectious-disease screening and testing as nondirected donors. […] Directed oocyte donors must undergo the same screening\nand testing as nondirected (anonymous) donors. […] until completion of the donor-eligibility determination required by § 1271.50. […] When possible, appropriate measures should be taken to screen and test the semen and oocyte donors"
+    },
+    "source2": {
+      "doc": "ASRM/SART Practice Committees, Gamete and embryo donation guidance (2024)",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "However, they are not prohibited from being used for directed donation according to current FDA rules, provided that both parties are aware of the theoretical infectious or genetic risk and consent to move forward with the donation."
+    },
+    "authorNew": "; directed donors undergo the same screening and testing as anonymous donors.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. Directed status alone does not waive screening or testing. The overview also covers embryos, so the gamete-specific wording avoids extending this rule to previously exempt embryos later donated under §1271.90."
+    }
+  },
+  {
+    "n": 55,
+    "finding": "D15-F011",
+    "asset": "TS-D15-08",
+    "verdict": "CONFIRMED",
+    "old": "have a regulatory exception under 21 CFR 1271.90 that permits use of tissue before complete eligibility determination under specific conditions:",
+    "new": "undergo the same screening and testing but have a regulatory exception under 21 CFR Part 1271 that permits use of tissue from a donor determined ineligible under specific conditions:",
+    "why": "The exception concerns tissue from a directed donor who has been determined ineligible, not use before the determination is complete. This also answers D15-F008 for this topic. The subsection number is generalised to Part 1271 because the regulation text is not in src/ and the number cannot be checked (source3 gives the Part).",
+    "source": {
+      "doc": "ASRM/SART Practice Committees, Gamete and embryo donation guidance (2024)",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Directed donors must undergo the same infectious-disease screening and testing as nondirected donors. Directed donors who test positive or demonstrate a risk factor for a hereditary disease are determined ‘‘ineligible’’ for nondirected donation."
+    },
+    "source2": {
+      "doc": "ASRM/SART Practice Committees, Gamete and embryo donation guidance (2024)",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "However, they are not prohibited from being used for directed donation according to current FDA rules, provided that both parties are aware of the theoretical infectious or genetic risk and consent to move forward with the donation."
+    },
+    "source3": {
+      "doc": "ASRM/SRBT Practice Committees, Comprehensive guidance for human embryology, andrology, and endocrinology laboratories: management and operations (2022)",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Sperm, oocytes, and embryos used in ART are classiﬁed as HCTPs by the FDA, and their use is, thus, regulated by Title 21 of the Code of Federal Regulations (CFR), part 1271 (6)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 56,
+    "finding": "D15-F011",
+    "asset": "TS-D15-08",
+    "verdict": "CONFIRMED",
+    "old": "the physician must document that the tissue is for a specific recipient, any ineligibility findings must be disclosed to the recipient, the recipient must sign an informed consent acknowledging the risk, and the tissue must be labeled as from a directed donor not yet determined eligible.",
+    "new": "the tissue must carry the biohazard legend, a communicable-disease warning and any applicable reactive-test warning, and be accompanied by the required records. The establishment must document notifying the treating physician of screening and test results. ASRM calls for recipient counseling with donor consent and informed consent from both parties.",
+    "why": "The label follows from the donor being ineligible, not from an unfinished determination; ASRM summarises the FDA requirement as \"must label and consent appropriately\".",
+    "source": {
+      "doc": "ASRM/SART Practice Committees, Gamete and embryo donation guidance (2024), Table 1 (directed sperm donor, FDA requirement)",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "May use ineligible tissue, but must label and consent appropriately"
+    },
+    "source2": {
+      "doc": "ASRM/SART Practice Committees, Gamete and embryo donation guidance (2024)",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "However, they are not prohibited from being used for directed donation according to current FDA rules, provided that both parties are aware of the theoretical infectious or genetic risk and consent to move forward with the donation."
+    },
+    "authorNew": "and the tissue must be labeled accordingly.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. I agree about the label, but the sentence still attributes mandatory disclosure of every finding to FDA. [21 CFR 1271.65(b)](https://www.law.cornell.edu/cfr/text/21/1271.65) specifies a “Biohazard legend”, warnings, records and documentation that “you notified the physician using the HCT/P of the re"
+    }
+  },
+  {
+    "n": 57,
+    "finding": "D15-F011",
+    "asset": "TS-D15-08",
+    "verdict": "CONFIRMED",
+    "old": "Directed reproductive donors: exception under 21 CFR 1271.90 permits tissue use before full eligibility with informed consent",
+    "new": "Directed reproductive donors: same screening and testing as anonymous donors; tissue from an ineligible donor may be used with labeling and informed consent",
+    "why": "Same correction in the Know Cold list: the exception is for use of ineligible tissue with labeling and consent, after the same screening and testing; the unverifiable subsection number is removed.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees, Gamete and embryo donation guidance (2024)",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Directed donors must undergo the same infectious-disease screening and testing as nondirected donors. Directed donors who test positive or demonstrate a risk factor for a hereditary disease are determined ‘‘ineligible’’ for nondirected donation."
+    },
+    "source2": {
+      "doc": "ASRM/SART Practice Committees, Gamete and embryo donation guidance (2024)",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "However, they are not prohibited from being used for directed donation according to current FDA rules, provided that both parties are aware of the theoretical infectious or genetic risk and consent to move forward with the donation."
+    },
+    "source3": {
+      "doc": "ASRM/SART Practice Committees, Gamete and embryo donation guidance (2024), Table 1 (directed sperm donor, FDA requirement)",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "May use ineligible tissue, but must label and consent appropriately"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 58,
+    "finding": "D15-F011",
+    "asset": "TS-D15-08",
+    "verdict": "CONFIRMED",
+    "old": "the exception permits use BEFORE complete eligibility determination with disclosure and consent",
+    "new": "the exception permits use of tissue from an INELIGIBLE donor with labeling, disclosure and consent",
+    "why": "Same correction in the board trap: the exception is for tissue from a donor determined ineligible, with labeling and consent.",
+    "source": {
+      "doc": "ASRM/SART Practice Committees, Gamete and embryo donation guidance (2024)",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "However, they are not prohibited from being used for directed donation according to current FDA rules, provided that both parties are aware of the theoretical infectious or genetic risk and consent to move forward with the donation."
+    },
+    "source2": {
+      "doc": "ASRM/SART Practice Committees, Gamete and embryo donation guidance (2024), Table 1 (directed sperm donor, FDA requirement)",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "May use ineligible tissue, but must label and consent appropriately"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 59,
+    "finding": "D15-F012",
+    "asset": "TS-D15-08",
+    "verdict": "PARTLY",
+    "old": "Anonymous donor sperm must be quarantined for a minimum of 180 days (6 months), after which the donor must be retested for HIV and hepatitis before the specimen can be released for clinical use. This 180-day quarantine",
+    "new": "Anonymous donor sperm must remain in quarantine until repeat infectious-disease testing on a new specimen collected at least 6 months after donation confirms eligibility for clinical use. This 6-month quarantine",
+    "why": "The source describes the retest after the 6-month quarantine as repeat infectious-disease testing; it does not limit it to HIV and hepatitis.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt; https://www.law.cornell.edu/cfr/text/21/1271.85; https://www.fda.gov/media/73072/download#page=41; https://www.law.cornell.edu/cfr/text/21/1271.60",
+      "quote": "6-mo quarantine with\nrepeat infectious-disease\ntesting […] at least 6 months after the date of donation of semen from anonymous donors, you must collect a new specimen […] repeat testing required under § 1271.85(a) through (c) […] You must quarantine semen from anonymous donors until the retesting required under § 1271.85(d) is complete."
+    },
+    "authorNew": "after which the donor must undergo repeat infectious-disease testing before the specimen can be released",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. The minimum applies to collection of a new donor specimen. A day-180 sample can precede the six-month date, and the retest extends beyond HIV and hepatitis."
+    }
+  },
+  {
+    "n": 60,
+    "finding": "D15-F012",
+    "asset": "TS-D15-08",
+    "verdict": "PARTLY",
+    "old": "have modified requirements and may use fresh specimens under certain conditions, though programs must still complete testing and screening.",
+    "new": "are exempt from quarantine under FDA guidance, which requires only testing within 7 days of donation, but ASRM recommends quarantine for 35 days followed by repeat infectious-disease testing and holds that fresh semen can be justified only for sexually intimate partners.",
+    "why": "The FDA half was defensible (directed donor specimens are exempt from quarantine), but the sentence left out ASRM's recommendation, which runs the other way: 35-day quarantine with retesting for directed donors, and fresh semen only between sexually intimate partners (source2).",
+    "source": {
+      "doc": "ASRM/SART Practice Committees, Gamete and embryo donation guidance (2024)",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "In addition, directed donor specimens are exempt from quarantine under the current FDA guidance, which requires only testing within 7 days of donation. However, in the opinion of the ASRM, quarantine of directed donor specimens for 35 days followed by retesting for infectious diseases is recommended."
+    },
+    "source2": {
+      "doc": "ASRM/SART Practice Committees, Gamete and embryo donation guidance (2024)",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt",
+      "quote": "Use of fresh semen. In the opinion of the ASRM, the use of fresh semen can be justiﬁed only for sexually intimate partners."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 61,
+    "finding": "D15-F012",
+    "asset": "TS-D15-08",
+    "verdict": "PARTLY",
+    "old": "Anonymous donor sperm: 180-day (6-month) quarantine with repeat HIV/hepatitis testing before release",
+    "new": "Quarantine anonymous donor sperm for at least 6 months and complete repeat infectious-disease testing before release",
+    "why": "Same wording in the Know Cold list: the source speaks of repeat infectious-disease testing after the 6-month quarantine.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt; https://ecfr.io/Title-21/Section-1271.85",
+      "quote": "6-mo quarantine with\nrepeat infectious-disease\ntesting […] at least 6 months after the date of donation of semen from anonymous donors"
+    },
+    "authorNew": "with repeat infectious-disease testing before release",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. The recall line repeats both the early day-count threshold and the incomplete panel. Use the same six-month interval and repeat testing as in record 59."
+    }
+  },
+  {
+    "n": 62,
+    "finding": "review:M1",
+    "asset": "SEM-146",
+    "verdict": "ADDED",
+    "old": "CLIA certification is required for any laboratory performing testing on human specimens, including IVF/embryology laboratories. CLIA applies to andrology labs performing semen analysis and to cytogenetics labs performing PGT. Board pearl: IVF labs must be CLIA-certified.",
+    "new": "CLIA covers diagnostic testing, including semen analysis and cytogenetic testing for PGT. Embryology alone is outside CLIA. SART members must have CAP or TJC accreditation for their embryology laboratory.",
+    "why": "The citation and its pearl require CLIA certification for embryology alone. ASRM separates diagnostic testing from the embryology accreditation required for SART membership.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt; https://www.ncbi.nlm.nih.gov/gtr/tests/classic/597619/; https://ecfr.io/Title-42/Section-493.2",
+      "quote": "At present, andrology and endocrine laboratories are considered the reproductive clinical laboratories\nthat fall under the CLIA and state (varies by state) regulations\nand guidelines. The CLIA regulations do not extend to the\nembryology laboratory, but fertility clinics that are members\nof the Society for Assisted Reproductive Technology (SART)\nmust have an embryology laboratory that is accredited by\neither the College of American Pathologists (CAP) or The Joint\nCommission (TJC). […] If the andrology laboratory provides quantitative semen\nanalysis (SA) or any procedure that includes diagnostic quantitative analysis of sperm concentration (sperm count), the\nlaboratory must satisfy the requirements of and be registered\nas a high-complexity clinical laboratory as speciﬁed in the\nCLIA regulations (5). […] In the U.S., clinical tests must be performed under CLIA certification. […] for the purpose of providing information for the diagnosis, prevention, or treatment of any disease"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 63,
+    "finding": "review:M2",
+    "asset": "TS-D02-14",
+    "verdict": "ADDED",
+    "old": "Endocrine laboratories performing hormone assays are moderate-complexity under CLIA.",
+    "new": "Endocrine laboratories using automated immunoanalyzers typically perform moderate-complexity testing. Some hormone analyses are high-complexity.",
+    "why": "The blanket moderate classification conflicts with the high-complexity hormone analyses identified in records 3 and 14. The testing method matters.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt; src/asrm_flow/CommOp-2014-Recommended_practices_for_the_management_of_embryology.txt; https://ecfr.io/Title-42/Section-493.17",
+      "quote": "Endocrine\nlaboratories typically use automated immunoanalyzers to\nreport serum fertility hormone levels for patients. Due to the\nautomated nature of the analyzer, these laboratories are\nconsidered of moderate complexity. […] Laboratories that participate in high-complexity\ntesting (i.e., quantitative semen analyses and some hormone\nanalyses) must be supervised by a laboratory director\nwho meets the CLIA'88 standards as a high-complexity laboratory director (HCLD; 1, 4). Individuals who have an embryology laboratory director certiﬁcation and do not have an\nHCLD certiﬁcation may not direct high-complexity testing\nlaboratories. […] each specific laboratory test system, assay, and examination will be graded for level of complexity"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 64,
+    "finding": "review:M3",
+    "asset": "TS-D02-14",
+    "verdict": "ADDED",
+    "old": "Only andrology (quantitative SA) and endocrine labs fall under CLIA as high-complexity and moderate-complexity, respectively.",
+    "new": "CLIA covers andrology and endocrine testing. Quantitative semen analysis is high-complexity, while automated hormone assays are usually moderate-complexity.",
+    "why": "The trap assigns a single complexity level to each discipline. ASRM distinguishes limited qualitative semen testing from quantitative analysis and recognizes high-complexity hormone tests.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt; src/asrm_flow/CommOp-2014-Recommended_practices_for_the_management_of_embryology.txt",
+      "quote": "If the andrology laboratory provides quantitative semen\nanalysis (SA) or any procedure that includes diagnostic quantitative analysis of sperm concentration (sperm count), the\nlaboratory must satisfy the requirements of and be registered\nas a high-complexity clinical laboratory as speciﬁed in the\nCLIA regulations (5). […] Laboratories or medical practices that\nlimit reporting to the presence or absence of sperm and detection of motility fall beneath the threshold requirement of a\nhigh-complexity clinical laboratory. […] Endocrine\nlaboratories typically use automated immunoanalyzers to\nreport serum fertility hormone levels for patients. Due to the\nautomated nature of the analyzer, these laboratories are\nconsidered of moderate complexity. Both andrology and\nendocrine testings are considered nonwaived by the CLIA. […] Laboratories that participate in high-complexity\ntesting (i.e., quantitative semen analyses and some hormone\nanalyses) must be supervised by a laboratory director\nwho meets the CLIA'88 standards as a high-complexity laboratory director (HCLD; 1, 4). Individuals who have an embryology laboratory director certiﬁcation and do not have an\nHCLD certiﬁcation may not direct high-complexity testing\nlaboratories."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 65,
+    "finding": "review:M4",
+    "asset": "TS-D02-14",
+    "verdict": "ADDED",
+    "old": "HCLD certification from ABB required for ART lab director as of January 1, 2006",
+    "new": "New embryology lab directors require ABB HCLD or ELD certification or equivalent as of January 1, 2006, with HCLD required for high-complexity work",
+    "why": "The recall line excludes the ELD route allowed in the same topic for new embryology directors. The separate HCLD requirement applies to high-complexity work.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-Minimum_standards_for_practices_offering_assisted_reproductive.txt; src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt",
+      "quote": "Effective January 1, 2006, for all new laboratory directors,\nhold a High-complexity Clinical Laboratory Director\n(H.C.L.D.) or Embryology Laboratory Director (E.L.D.)\ncertiﬁcation or its equivalent from the American Board of\nBioanalysis (ABB). Laboratories that participate in highcomplexity procedures (i.e., quantitative sperm preparations and some hormone analyses) must be supervised by\na laboratory director that is certiﬁed as an H.C.L.D. […] As of January 1, 2006, a laboratory director must\nhave earned certiﬁcation as an HCLD or embryology laboratory director from the American Board of Bioanalysis (ABB)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 66,
+    "finding": "review:M5",
+    "asset": "D15-024",
+    "verdict": "ADDED",
+    "old": "If one of the 5 labs performs only quantitative semen analysis (no embryology), it still counts toward the 5-lab maximum because it is a CLIA-licensed laboratory under the director's supervision.",
+    "new": "A quantitative semen analysis laboratory with no embryology counts toward the five nonwaived laboratories, separately from the cap of five embryology laboratories.",
+    "why": "The card’s five-site limit concerns embryology laboratories. Counting a semen-only laboratory against it collapses the two distinct limits in the 2022 guidance.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2022-Comprehensive_guidance_for_human_embryology_andrology_and.txt; https://ecfr.io/Title-42/Section-493.1445",
+      "quote": "Laboratory directors\nmay direct no more than 5 laboratories performing nonwaived testing (5 CLIA certiﬁcates) and no more than 5\nembryology laboratories (non-CLIA). […] If the andrology laboratory provides quantitative semen\nanalysis (SA) or any procedure that includes diagnostic quantitative analysis of sperm concentration (sperm count), the\nlaboratory must satisfy the requirements of and be registered\nas a high-complexity clinical laboratory as speciﬁed in the\nCLIA regulations (5). […] Each individual may direct no more than five laboratories."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 67,
+    "finding": "review:M11",
+    "asset": "D15-026",
+    "verdict": "ADDED",
+    "old": "Report 89254 x1, 89250 x1, 89272 x1, 89281 x1, 89253 x7, 89291 x1, and 89258 x2",
+    "new": "Report 89254 x1, 89250 x1, 89272 x1, 89281 x1, 89253 x1, 89291 x1, and 89258 x2",
+    "why": "ASRM’s 2026 billing instruction for 89253 limits this single cycle to one charge. The distractors still miscode identification, extended culture, biopsy, genetic testing or freezing on separate days, leaving one best answer.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2016-Correct_coding_for_laboratory_procedures_during_assisted.txt; https://www.asrm.org/practice-guidance/coding-resources/coding/coding-committee-documents/coding-guidance-for-laboratory-procedures-during-assisted-reproductive-technology-cycles-2026/",
+      "quote": "89253 Assisted Embryo Hatching, Microtechniques\n(Any Method) […] This code may be billed once per cycle […] 89272 Extended Culture of Oocyte(s)/Embryo(s),\n4–7 Days\nThis code applies to the continuation of oocyte/embryo culture in excess of 3 days and is reported in addition to the culture of oocyte(s)/embryo(s), less than 4 days (89250, 89251). […] 89254 Oocyte Identiﬁcation from Follicular Fluid […] This code is reported only once\nper ART cycle regardless of the number of oocytes identiﬁed. […] 89280 Assisted Oocyte Fertilization,\nMicrotechnique; Less than or Equal to 10 Oocytes;\nGreater than 10 Oocytes (89281) […] 89291 Greater than 5 Embryos […] 89258 Cryopreservation; Embryo(s) […] If embryos are cryopreserved on more than one day during the IVF cycle (i.e., pronuclear stage, cleavage stage, and/or\nblastocyst), it is appropriate to submit this code for each day\nthat additional work is required."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 68,
+    "finding": "review:M12",
+    "asset": "D15-026",
+    "verdict": "ADDED",
+    "old": "89253 x7 -- Assisted hatching (reported per embryo).",
+    "new": "89253 x1 -- Assisted hatching (reported once per cycle).",
+    "why": "Seven embryos are treated in one cycle. The worked answer must use the same unit for 89253 as the key in M11.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2016-Correct_coding_for_laboratory_procedures_during_assisted.txt; https://www.asrm.org/practice-guidance/coding-resources/coding/coding-committee-documents/coding-guidance-for-laboratory-procedures-during-assisted-reproductive-technology-cycles-2026/",
+      "quote": "89253 Assisted Embryo Hatching, Microtechniques\n(Any Method) […] This code may be billed once per cycle"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 69,
+    "finding": "review:M13",
+    "asset": "D15-026",
+    "verdict": "ADDED",
+    "old": "Assisted hatching (89253) is reported per embryo because it involves distinct, separately identifiable work on each.",
+    "new": "Assisted hatching (89253) is reported once in this cycle even though all seven embryos underwent hatching.",
+    "why": "The explanation incorrectly infers a charge per embryo from separate reporting of the procedure. The cycle is the billing unit in the current ASRM guidance.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2016-Correct_coding_for_laboratory_procedures_during_assisted.txt; https://www.asrm.org/practice-guidance/coding-resources/coding/coding-committee-documents/coding-guidance-for-laboratory-procedures-during-assisted-reproductive-technology-cycles-2026/",
+      "quote": "89253 Assisted Embryo Hatching, Microtechniques\n(Any Method) […] This code may be billed once per cycle"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 70,
+    "finding": "review:M16",
+    "asset": "D15-027",
+    "verdict": "ADDED",
+    "old": "Data should ideally be collected monthly with a minimum dataset of 30 cases.",
+    "new": "Ideally collect data monthly. An initial dataset of 30 cases can guide the laboratory in setting its own minimum.",
+    "why": "Vienna leaves the minimum to each laboratory. The sentence incorrectly couples a fixed minimum to the preferred monthly schedule.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2017-Vienna_Consensus_Lab_KPIs.txt",
+      "quote": "(1) Regarding frequency of data collection for indicators, it was the\nconsensus opinion that this should be done, ideally, on a monthly\nbasis. […] The minimum number will depend on the stability of the indicator\nand will need to be developed by the laboratory, although an initial\ndataset of 30 cases could be used as a guideline."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 71,
+    "finding": "review:M17",
+    "asset": "D15-027",
+    "verdict": "ADDED",
+    "old": "Minimum dataset: 30 cases per KPI calculation",
+    "new": "Suggested initial dataset of 30 cases, with minimum volume set by the laboratory",
+    "why": "Thirty cases guide the initial dataset. The recall line imposes that number on every subsequent calculation regardless of indicator stability.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2017-Vienna_Consensus_Lab_KPIs.txt",
+      "quote": "The minimum number will depend on the stability of the indicator\nand will need to be developed by the laboratory, although an initial\ndataset of 30 cases could be used as a guideline."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 72,
+    "finding": "review:M20",
+    "asset": "D15-028",
+    "verdict": "ADDED",
+    "old": "Damage rate is the purest operator-skill metric in the Vienna framework because it is minimally confounded by patient or stimulation factors.",
+    "new": "ICSI damage rate can reflect operator skill or gamete quality, and patient mix and stimulation protocols can skew the result.",
+    "why": "Vienna explicitly warns that patient mix and stimulation can skew the damage rate. Correct that mechanism while retaining the reason to assess operator performance.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2017-Vienna_Consensus_Lab_KPIs.txt",
+      "quote": "It is informative of\ngamete quality and/or operator skill, and excludes damage from\noocyte stripping, which should be very rare. The results can be skewed\nby the patient mix or the stimulation protocols used, so all cycles\nshould be included, to reduce the relative impact of these variables."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 73,
+    "finding": "review:M21",
+    "asset": "D15-027",
+    "verdict": "ADDED",
+    "old": "Similarly, ICSI damage rate measures operator technique specifically.",
+    "new": "ICSI damage rate reflects gamete quality as well as operator technique.",
+    "why": "The claim of specificity excludes gamete quality, which Vienna identifies as another determinant of damage.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2017-Vienna_Consensus_Lab_KPIs.txt",
+      "quote": "It is informative of\ngamete quality and/or operator skill, and excludes damage from\noocyte stripping, which should be very rare. The results can be skewed\nby the patient mix or the stimulation protocols used, so all cycles\nshould be included, to reduce the relative impact of these variables."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 74,
+    "finding": "review:M23",
+    "asset": "D15-030",
+    "verdict": "ADDED",
+    "old": "The 2019 Cochrane review (9 RCTs) found no significant difference in LBR between TLT and conventional incubation (RR 0.95, 95% CI 0.85-1.07, very low certainty evidence).",
+    "new": "The 2019 Cochrane review included nine RCTs. For morphological assessment of still time-lapse images versus conventional incubation and assessment, the effect on live birth or ongoing pregnancy was uncertain (OR 0.91, 95% CI 0.67–1.23, three RCTs, low-certainty evidence).",
+    "why": "The answer gives an incorrect relative risk, endpoint and certainty rating. Only three of the review’s nine trials contributed to this comparison of live birth or ongoing pregnancy.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2023-ART_Add_Ons.txt; https://www.cochrane.org/evidence/CD011320_time-lapse-systems-embryo-incubation-and-embryo-assessment-couples-undergoing-vitro-fertilisation",
+      "quote": "From available data, no significant difference was\nobserved when comparing TLI with morphological assessment of\nstill TLI images versus conventional incubation and assessment\nwith regards to LBR/OPR (OR 0.91; 95% CI 0.67 to 1.23; 3 RCTs;\nn ¼ 826; I2 ¼ 33%; low-quality evidence) […] We included nine RCTs (N = 2955 infertile couples)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 75,
+    "finding": "review:M24",
+    "asset": "D15-030",
+    "verdict": "ADDED",
+    "old": "Cochrane 2019: LBR RR 0.95 (0.85-1.07), 9 RCTs",
+    "new": "Cochrane 2019, still time-lapse images vs conventional assessment, live birth or ongoing pregnancy OR 0.91 (0.67–1.23), 3 RCTs",
+    "why": "The recall entry repeats the incorrect effect measure and assigns all nine trials to a single endpoint. This matches the three-trial comparison in M23.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2023-ART_Add_Ons.txt",
+      "quote": "From available data, no significant difference was\nobserved when comparing TLI with morphological assessment of\nstill TLI images versus conventional incubation and assessment\nwith regards to LBR/OPR (OR 0.91; 95% CI 0.67 to 1.23; 3 RCTs;\nn ¼ 826; I2 ¼ 33%; low-quality evidence)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 76,
+    "finding": "review:M29",
+    "asset": "D15-032",
+    "verdict": "ADDED",
+    "old": "75 OPUs minimum for training (including supervised)",
+    "new": "75 OPUs proposed for training",
+    "why": "Table V labels 75 a challenged proposal. Calling it a training minimum alongside the separate supervision and qualification requirements turns the proposal into a rule.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2021-Maribor_Consensus_Clinical_KPIs.txt",
+      "quote": "Oocyte collection/OPU\n\n75* […] *The numbers are those proposed by the working group, and should be applied in consideration that they were challenged in the survey. […] at least 50 OPUs should be performed independently before the\nacquirement of the full qualification"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 77,
+    "finding": "review:M30",
+    "asset": "D15-032",
+    "verdict": "ADDED",
+    "old": "Training minimum: 75 OPUs",
+    "new": "Proposed training volume of 75 OPUs",
+    "why": "The recall line makes the same proposed volume a fixed minimum. It should match the corrected explanation in M29.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2021-Maribor_Consensus_Clinical_KPIs.txt",
+      "quote": "Oocyte collection/OPU\n\n75* […] *The numbers are those proposed by the working group, and should be applied in consideration that they were challenged in the survey."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 78,
+    "finding": "review:M32",
+    "asset": "D15-032",
+    "verdict": "ADDED",
+    "old": "250 OPUs for expert level is the Maribor threshold",
+    "new": "ESHRE’s 2019 OPU guidance recommends at least 250 procedures for expert level",
+    "why": "The 250-procedure recommendation and its association with fewer complications come from the 2019 OPU guidance. Maribor discusses qualification separately.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2019-Oocyte_Pickup_Ultrasound.txt; src/eshre_flow/ESHRE-2021-Maribor_Consensus_Clinical_KPIs.txt",
+      "quote": "To reach an expert level in OPU, at least 250 OPUs should be\nperformed, based on a large retrospective analysis showing an\nassociation of the expertise of the operator with the risk of complications, and signiﬁcantly fewer complications if the operator has\nperformed at least 250 OPUs (Levi-Setti et al., 2018). […] at least 50 OPUs should be performed independently before the\nacquirement of the full qualification"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 79,
+    "finding": "review:M33",
+    "asset": "TS-D15-09",
+    "verdict": "ADDED",
+    "old": "Procedure minimums for training qualification are: 100 ovarian stimulation cycles (within 2 years), 75 oocyte pickups (OPUs), and 75 embryo transfers.",
+    "new": "Maribor proposed completing 100 ovarian stimulation cycles, 75 oocyte pickups (OPUs) and 75 embryo transfers during two years of training.",
+    "why": "The passage turns Table V’s proposed training volumes into qualification criteria. Maribor separately discusses independent procedures for full OPU qualification.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2021-Maribor_Consensus_Clinical_KPIs.txt",
+      "quote": "Number of procedures to be completed\nfor training (within a period of 2 years) […] 100 cycles*\n\nOvarian stimulation and trigger\nOocyte collection/OPU\n\n75*\n\nEmbryo transfer\n\n75*\n\n*The numbers are those proposed by the working group, and should be applied in consideration that they were challenged in the survey. […] at least 50 OPUs should be performed independently before the\nacquirement of the full qualification"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 80,
+    "finding": "review:M34",
+    "asset": "TS-D15-09",
+    "verdict": "ADDED",
+    "old": "Maribor training: 100 stimulations, 75 OPUs, 75 ETs for qualification",
+    "new": "Maribor proposed training volumes of 100 stimulations, 75 OPUs and 75 ETs",
+    "why": "The recall entry repeats the mistaken qualification requirement. The proposed wording preserves all three training volumes.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2021-Maribor_Consensus_Clinical_KPIs.txt",
+      "quote": "100 cycles*\n\nOvarian stimulation and trigger\nOocyte collection/OPU\n\n75*\n\nEmbryo transfer\n\n75*\n\n*The numbers are those proposed by the working group, and should be applied in consideration that they were challenged in the survey. […] at least 50 OPUs should be performed independently before the\nacquirement of the full qualification"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 81,
+    "finding": "review:M35",
+    "asset": "TS-D15-09",
+    "verdict": "ADDED",
+    "old": "Procedure proficiency (the inflection point on the learning curve) is estimated at approximately 200 procedures for OPU, based on complication rate analysis.",
+    "new": "Maribor’s estimate of approximately 200 repetitions to achieve proficiency is a general average across procedures.",
+    "why": "Maribor gives a general average across procedures. The OPU complication analysis supports the separate expert recommendation at 250, leaving no basis for a second OPU inflection point at 200.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2021-Maribor_Consensus_Clinical_KPIs.txt; src/eshre_flow/ESHRE-2019-Oocyte_Pickup_Ultrasound.txt",
+      "quote": "It is estimated that a procedure needs to be ...\nperformed on average 200 times to achieve proficiency. […] Proﬁciency has been deﬁned as retrieving ≥80% of the oocytes\ncompared with a senior operator performing OPU in the contralateral ovary […] To reach an expert level in OPU, at least 250 OPUs should be\nperformed, based on a large retrospective analysis showing an\nassociation of the expertise of the operator with the risk of complications, and signiﬁcantly fewer complications if the operator has\nperformed at least 250 OPUs (Levi-Setti et al., 2018)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 82,
+    "finding": "review:M36",
+    "asset": "TS-D15-09",
+    "verdict": "ADDED",
+    "old": "250 OPUs for expert level; ~200 for proficiency inflection point",
+    "new": "At least 250 OPUs for expert level",
+    "why": "Only the 200-case inflection point is wrong. Retain the supported expert figure and the adjacent recall entry on comparative yield.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2021-Maribor_Consensus_Clinical_KPIs.txt; src/eshre_flow/ESHRE-2019-Oocyte_Pickup_Ultrasound.txt",
+      "quote": "It is estimated that a procedure needs to be ...\nperformed on average 200 times to achieve proficiency. […] Proﬁciency has been deﬁned as retrieving ≥80% of the oocytes\ncompared with a senior operator performing OPU in the contralateral ovary […] To reach an expert level in OPU, at least 250 OPUs should be\nperformed, based on a large retrospective analysis showing an\nassociation of the expertise of the operator with the risk of complications, and signiﬁcantly fewer complications if the operator has\nperformed at least 250 OPUs (Levi-Setti et al., 2018)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 83,
+    "finding": "review:M37",
+    "asset": "TS-D15-02",
+    "verdict": "ADDED",
+    "old": "Training requirements from Maribor deserve mention: 100 ovarian stimulation cycles (within 2 years), 75 OPUs, and 75 embryo transfers for minimum training; 250 OPUs for expert level (associated with significantly fewer complications).",
+    "new": "Maribor proposed 100 ovarian stimulation cycles, 75 OPUs and 75 embryo transfers over two years of training. ESHRE’s 2019 OPU guidance links at least 250 procedures with expert experience and fewer complications.",
+    "why": "This sentence treats proposed training counts as requirements and assigns the expert volume to the wrong source. The 2019 OPU guidance links the expert threshold to complications.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2021-Maribor_Consensus_Clinical_KPIs.txt; src/eshre_flow/ESHRE-2019-Oocyte_Pickup_Ultrasound.txt",
+      "quote": "Number of procedures to be completed\nfor training (within a period of 2 years) […] 100 cycles*\n\nOvarian stimulation and trigger\nOocyte collection/OPU\n\n75*\n\nEmbryo transfer\n\n75*\n\n*The numbers are those proposed by the working group, and should be applied in consideration that they were challenged in the survey. […] To reach an expert level in OPU, at least 250 OPUs should be\nperformed, based on a large retrospective analysis showing an\nassociation of the expertise of the operator with the risk of complications, and signiﬁcantly fewer complications if the operator has\nperformed at least 250 OPUs (Levi-Setti et al., 2018)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 84,
+    "finding": "review:M38",
+    "asset": "TS-D15-02",
+    "verdict": "ADDED",
+    "old": "Training: 75 OPUs minimum",
+    "new": "Maribor proposed 75 OPUs for training",
+    "why": "Only the first clause converts a proposed volume into a required minimum. The expert figure and complication association can stand.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2021-Maribor_Consensus_Clinical_KPIs.txt; src/eshre_flow/ESHRE-2019-Oocyte_Pickup_Ultrasound.txt",
+      "quote": "Oocyte collection/OPU\n\n75* […] *The numbers are those proposed by the working group, and should be applied in consideration that they were challenged in the survey. […] To reach an expert level in OPU, at least 250 OPUs should be\nperformed, based on a large retrospective analysis showing an\nassociation of the expertise of the operator with the risk of complications, and signiﬁcantly fewer complications if the operator has\nperformed at least 250 OPUs (Levi-Setti et al., 2018)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 85,
+    "finding": "review:M41",
+    "asset": "D11-004",
+    "verdict": "ADDED",
+    "old": "Hepatitis C (Ab or NAAT)",
+    "new": "Hepatitis C (Ab and NAAT)",
+    "why": "The FDA’s explicit conjunction resolves the conflicting “or” in ASRM’s 2024 Table 4. Both tests also appear in ASRM’s 2022 Table 2 and the panel in records 51–52.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2022-Recommendations_for_practices_using_gestational_carriers_a.txt; https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/testing-donors-human-cells-tissues-and-cellular-and-tissue-based-products-hctp-specific-requirements",
+      "quote": "Hepatitis C antibody\nHIV, HBV, HCV NAT […] anti-HCV; and FDA-licensed donor screening NAT assay for HCV"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 86,
+    "finding": "review:M42",
+    "asset": "TS-D02-08",
+    "verdict": "ADDED",
+    "old": "Hepatitis C (antibody or NAAT)",
+    "new": "Hepatitis C (antibody and NAAT)",
+    "why": "The oocyte donor list offers the two HCV tests as alternatives. The FDA requirement quoted in M41 covers oocyte donors and agrees with records 51–52.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2022-Recommendations_for_practices_using_gestational_carriers_a.txt; https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/testing-donors-human-cells-tissues-and-cellular-and-tissue-based-products-hctp-specific-requirements",
+      "quote": "Hepatitis C antibody\nHIV, HBV, HCV NAT"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 87,
+    "finding": "review:M43",
+    "asset": "TS-D11-01",
+    "verdict": "ADDED",
+    "old": "Hepatitis C (antibody or NAAT)",
+    "new": "Hepatitis C (antibody and NAAT)",
+    "why": "The eligibility list repeats the HCV alternative. Both tests are required under the FDA donor panel quoted in M41.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2022-Recommendations_for_practices_using_gestational_carriers_a.txt; https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/testing-donors-human-cells-tissues-and-cellular-and-tissue-based-products-hctp-specific-requirements",
+      "quote": "Hepatitis C antibody\nHIV, HBV, HCV NAT"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 88,
+    "finding": "review:M44",
+    "asset": "TS-D11-05",
+    "verdict": "ADDED",
+    "old": "Hepatitis C (antibody or NAAT)",
+    "new": "Hepatitis C (antibody and NAAT)",
+    "why": "The gestational-carrier guidance lists anti-HCV and HCV NAT separately for donor eligibility, in agreement with the FDA passage in M41.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2022-Recommendations_for_practices_using_gestational_carriers_a.txt; https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/testing-donors-human-cells-tissues-and-cellular-and-tissue-based-products-hctp-specific-requirements",
+      "quote": "Hepatitis C antibody\nHIV, HBV, HCV NAT"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 89,
+    "finding": "review:M45",
+    "asset": "TS-D11-05",
+    "verdict": "ADDED",
+    "old": "Hep C (Ab or NAAT)",
+    "new": "Hep C (Ab and NAAT)",
+    "why": "The abbreviated list would retain an either-or choice after M44. The same two tests are required here under the FDA rule quoted in M41.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2022-Recommendations_for_practices_using_gestational_carriers_a.txt; https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/testing-donors-human-cells-tissues-and-cellular-and-tissue-based-products-hctp-specific-requirements",
+      "quote": "Hepatitis C antibody\nHIV, HBV, HCV NAT"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 90,
+    "finding": "review:M46",
+    "asset": "TT-D11-01",
+    "verdict": "ADDED",
+    "old": "Hepatitis C (antibody or NAAT)",
+    "new": "Hepatitis C (antibody and NAAT)",
+    "why": "The tutorial incorrectly lets either assay satisfy the HCV requirement. Changing the conjunction aligns the panel with the FDA text in M41 and records 51–52.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2022-Recommendations_for_practices_using_gestational_carriers_a.txt; https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/testing-donors-human-cells-tissues-and-cellular-and-tissue-based-products-hctp-specific-requirements",
+      "quote": "Hepatitis C antibody\nHIV, HBV, HCV NAT"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 91,
+    "finding": "review:M50",
+    "asset": "SEM-043",
+    "verdict": "ADDED",
+    "old": "quarantine of donor sperm for 180 days with repeat testing is the current FDA standard.",
+    "new": "FDA requires quarantine of nondirected donor sperm pending repeat testing at least 6 months after donation.",
+    "why": "This generalization extends the six-month retest to directed donors despite the express exclusion and record 60. The minimum runs from donation.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt; https://www.fda.gov/media/73072/download#page=42; https://ecfr.io/Title-21/Section-1271.85",
+      "quote": "6-mo quarantine with\nrepeat infectious-disease\ntesting […] In addition, directed donor specimens are exempt from\nquarantine under the current FDA guidance, which requires\nonly testing within 7 days of donation. […] we do not require follow-up testing when semen is donated for directed use. […] at least 6 months after the date of donation"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 92,
+    "finding": "review:M52",
+    "asset": "SEM-147",
+    "verdict": "ADDED",
+    "old": "Mandates quarantine of anonymous donor sperm for >= 180 days with repeat testing. Board pearl: know the FDA-required donor screening panel and the 180-day quarantine for anonymous donor sperm.",
+    "new": "Anonymous donor sperm must remain in quarantine until repeat testing at least 6 months after donation. Know the FDA donor testing panel and this minimum interval.",
+    "why": "Day 180 can precede the earliest permissible repeat specimen. The regulation requires continued quarantine pending the six-month retest, consistent with records 59 and 61.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2024-Gamete_and_embryo_donation_guidance.txt; https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol8/pdf/CFR-2025-title21-vol8-sec1271-85.pdf#page=2; https://ecfr.io/Title-21/Section-1271.60",
+      "quote": "6-mo quarantine with\nrepeat infectious-disease\ntesting […] at least 6 months after the date of donation of semen from anonymous donors, you must collect a new specimen […] until the retesting required under § 1271.85(d) is complete."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  }
+]
