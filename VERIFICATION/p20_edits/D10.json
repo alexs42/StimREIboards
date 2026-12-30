@@ -1,0 +1,1341 @@
+[
+  {
+    "n": 1,
+    "finding": "D10-F001",
+    "asset": "D10-002",
+    "verdict": "CONFIRMED",
+    "old": "which has an angle >90 degrees",
+    "new": "which has an external fundal indentation >1 cm",
+    "why": "MAC 2021 defines the bicornuate uterus by an external fundal indentation >1 cm, not by the internal angle; an indentation <1 cm with an angle >90 degrees is arcuate/normal.",
+    "source": {
+      "doc": "ASRM Mullerian anomalies classification 2021. Fertil Steril 2021;116:1238-52",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "In a similar fashion, we have deﬁned the bicornuate uterus as having an external fundal indentation of >1.0 cm (Fig. 10), which does not represent a change from 2016 (13)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 2,
+    "finding": "D10-F001",
+    "asset": "D10-029",
+    "verdict": "CONFIRMED",
+    "old": "bicornuate (fusion failure, indented fundus, >90 degree angle)",
+    "new": "bicornuate (fusion failure, external fundal indentation >1 cm)",
+    "why": "MAC 2021 defines the bicornuate uterus by an external fundal indentation >1 cm, not by the internal angle; an indentation <1 cm with an angle >90 degrees is arcuate/normal.",
+    "source": {
+      "doc": "ASRM Mullerian anomalies classification 2021. Fertil Steril 2021;116:1238-52",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "In a similar fashion, we have deﬁned the bicornuate uterus as having an external fundal indentation of >1.0 cm (Fig. 10), which does not represent a change from 2016 (13)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 3,
+    "finding": "D10-F001",
+    "asset": "TS-D10-01",
+    "verdict": "CONFIRMED",
+    "old": "This angle criterion is the critical differentiating feature -- the bicornuate uterus has a fundal indentation with a broader angle (>90 degrees) and an externally visible cleft",
+    "new": "The external contour, not the angle, differentiates it from the bicornuate uterus -- the bicornuate uterus has an external fundal indentation greater than 1 cm",
+    "why": "The text made the internal angle the feature that separates septate from bicornuate. MAC 2021 defines the bicornuate uterus by an external fundal indentation >1 cm, not by the internal angle; an indentation <1 cm with an angle >90 degrees is arcuate/normal.",
+    "source": {
+      "doc": "ASRM Mullerian anomalies classification 2021. Fertil Steril 2021;116:1238-52",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "In a similar fashion, we have deﬁned the bicornuate uterus as having an external fundal indentation of >1.0 cm (Fig. 10), which does not represent a change from 2016 (13)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 4,
+    "finding": "D10-F001",
+    "asset": "TS-D10-01",
+    "verdict": "CONFIRMED",
+    "old": "The angle criterion (<90 degrees) distinguishes septate from bicornuate -- not the depth of indentation alone",
+    "new": "The external fundal indentation (>1 cm) distinguishes bicornuate from septate -- the angle criterion (<90 degrees, with depth >1 cm) separates septate from arcuate/normal",
+    "why": "In MAC 2021 the angle and depth separate septate from arcuate/normal; bicornuate is defined by the external indentation.",
+    "source": {
+      "doc": "ASRM Mullerian anomalies classification 2021. Fertil Steril 2021;116:1238-52 (text and Fig. 1)",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "In a similar fashion, we have deﬁned the bicornuate uterus as having an external fundal indentation of >1.0 cm (Fig. 10), which does not represent a change from 2016 (13). [...] Arcuate/Normal length <1cm angle >90o"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 5,
+    "finding": "D10-F001",
+    "asset": "TT-D10-01",
+    "verdict": "CONFIRMED",
+    "old": "rests on a single criterion: the septate uterus has an endometrial septum length greater than 1 cm from the bicornual line with a leading edge angle less than 90 degrees. If the angle is 90 degrees or greater, or the fundal contour is concave, the diagnosis shifts toward bicornuate.",
+    "new": "rests on the external fundal contour. The septate uterus has an endometrial septum length greater than 1 cm from the bicornual line with a leading edge angle less than 90 degrees (an indentation under 1 cm with an angle over 90 degrees is arcuate/normal); the bicornuate uterus has an external fundal indentation greater than 1 cm.",
+    "why": "An angle of 90 degrees or more does not make a uterus bicornuate. MAC 2021 defines the bicornuate uterus by an external fundal indentation >1 cm, not by the internal angle; an indentation <1 cm with an angle >90 degrees is arcuate/normal.",
+    "source": {
+      "doc": "ASRM Mullerian anomalies classification 2021. Fertil Steril 2021;116:1238-52 (text and Fig. 1)",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "In a similar fashion, we have deﬁned the bicornuate uterus as having an external fundal indentation of >1.0 cm (Fig. 10), which does not represent a change from 2016 (13). [...] Arcuate/Normal length <1cm angle >90o"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 6,
+    "finding": "D10-F001",
+    "asset": "TT-D10-01",
+    "verdict": "CONFIRMED",
+    "old": "Concave fundal indentation; two horns; angle >=90 degrees",
+    "new": "External fundal indentation >1 cm; two horns",
+    "why": "MAC 2021 defines the bicornuate uterus by an external fundal indentation >1 cm, not by the internal angle; an indentation <1 cm with an angle >90 degrees is arcuate/normal.",
+    "source": {
+      "doc": "ASRM Mullerian anomalies classification 2021. Fertil Steril 2021;116:1238-52",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "In a similar fashion, we have deﬁned the bicornuate uterus as having an external fundal indentation of >1.0 cm (Fig. 10), which does not represent a change from 2016 (13)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 7,
+    "finding": "D10-F002",
+    "asset": "D10-003",
+    "verdict": "CONFIRMED",
+    "old": "Perform renal imaging for every Mullerian anomaly; risk is substantial in MRKH and highest with unilateral obstruction",
+    "new": "Perform renal imaging for Mullerian agenesis (~40%) and unilateral obstruction (up to 95% with obstructed hemivagina)",
+    "why": "The key taught imaging for every anomaly. MAC 2021 strongly recommends renal imaging for Mullerian agenesis and unilateral obstructed anomalies and says the data are insufficient for other anomalies; the 2024 septum guideline says routine renal evaluation is not necessary for a septate uterus. Only the scope is changed; the three distractors remain wrong (each restricts imaging to one of the two groups or to symptoms).",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "Renal anomalies were associated with m€ ullerian agenesis, with a variable incidence that might approach 40% (6–9). In addition, unilateral obstructed anomalies, such as obstructed hemivagina and uterine remnant, were highly correlated with ipsilateral renal agenesis or anomaly. In the case of obstructed hemivagina, the incidence of ipsilateral renal agenesis or anomaly was as high as 95% (10–12). Thus, renal imaging is strongly recommended in the presence of m€ ullerian agenesis and unilateral obstructed vaginal and uterine anomalies."
+    },
+    "authorNew": "Perform renal imaging for Mullerian agenesis and unilateral obstructed anomalies;",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose codex's text. The partial edit leaves an unsupported ranking. This option gives both screening groups and confines the 95% estimate to obstructed hemivagina, matching record 8 and the length of the three distractors."
+    }
+  },
+  {
+    "n": 8,
+    "finding": "D10-F002",
+    "asset": "D10-003",
+    "verdict": "CONFIRMED",
+    "old": "Screen for renal anomalies in ALL patients with Mullerian anomalies. Mullerian agenesis: ~40% incidence. Unilateral obstructed anomalies: ipsilateral renal agenesis in up to 95%.",
+    "new": "ASRM strongly recommends renal imaging for Mullerian agenesis and unilateral obstructed vaginal or uterine anomalies. Renal anomalies may approach 40% in Mullerian agenesis. With an obstructed hemivagina, ipsilateral renal agenesis or another renal anomaly was reported in up to 95%. Routine renal evaluation is unnecessary for an isolated septate uterus.",
+    "why": "MAC 2021 strongly recommends renal imaging for Mullerian agenesis and unilateral obstructed anomalies and says the data are insufficient for other anomalies; the 2024 septum guideline says routine renal evaluation is not necessary for a septate uterus.",
+    "source": {
+      "doc": "ASRM Mullerian anomalies classification 2021. Fertil Steril 2021;116:1238-52; ASRM Practice Committee. Evidence-based diagnosis and treatment for uterine septum: a guideline. Fertil Steril 2024;122:251-65",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt; src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "Thus, renal imaging is strongly recommended in the presence of m€ ullerian agenesis and unilateral obstructed vaginal and uterine anomalies. [...] However, data do not suggest an association between the septate uterus and renal anomalies, and, as such, it is not necessary to routinely evaluate the renal system in patients with a uterine septum."
+    },
+    "authorNew": "Renal imaging is strongly recommended for Mullerian agenesis and unilateral obstructed anomalies (MAC 2021); a septate uterus does not need routine renal evaluation (ASRM 2024).",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The new screening sentence is accurate. The same answer still assigns 95% to agenesis alone across all unilateral obstructions, contradicting the corrected explanation and key number in M1–M2. I would change the full answer."
+    }
+  },
+  {
+    "n": 9,
+    "finding": "D10-F002",
+    "asset": "D10-003",
+    "verdict": "CONFIRMED",
+    "old": "Renal ultrasound should be ordered for EVERY Mullerian anomaly diagnosis",
+    "new": "Septate uterus: data do not suggest a renal association, so routine renal evaluation is not necessary (ASRM 2024)",
+    "why": "MAC 2021 strongly recommends renal imaging for Mullerian agenesis and unilateral obstructed anomalies and says the data are insufficient for other anomalies; the 2024 septum guideline says routine renal evaluation is not necessary for a septate uterus.",
+    "source": {
+      "doc": "ASRM Practice Committee. Evidence-based diagnosis and treatment for uterine septum: a guideline. Fertil Steril 2024;122:251-65",
+      "file": "src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "However, data do not suggest an association between the septate uterus and renal anomalies, and, as such, it is not necessary to routinely evaluate the renal system in patients with a uterine septum."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 10,
+    "finding": "D10-F002",
+    "asset": "D10-003",
+    "verdict": "CONFIRMED",
+    "old": "Failing to order renal imaging for a Mullerian anomaly. Screening is MANDATORY for ALL types, not just obstructed anomalies.",
+    "new": "Failing to order renal imaging for Mullerian agenesis or a unilateral obstructed anomaly. The opposite error is treating it as mandatory for every type: a septate uterus does not need routine renal evaluation (ASRM 2024).",
+    "why": "MAC 2021 strongly recommends renal imaging for Mullerian agenesis and unilateral obstructed anomalies and says the data are insufficient for other anomalies; the 2024 septum guideline says routine renal evaluation is not necessary for a septate uterus.",
+    "source": {
+      "doc": "ASRM Mullerian anomalies classification 2021. Fertil Steril 2021;116:1238-52; ASRM Practice Committee. Evidence-based diagnosis and treatment for uterine septum: a guideline. Fertil Steril 2024;122:251-65",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt; src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "Thus, renal imaging is strongly recommended in the presence of m€ ullerian agenesis and unilateral obstructed vaginal and uterine anomalies. [...] However, data do not suggest an association between the septate uterus and renal anomalies, and, as such, it is not necessary to routinely evaluate the renal system in patients with a uterine septum."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 11,
+    "finding": "D10-F002",
+    "asset": "KN-165",
+    "verdict": "CONFIRMED",
+    "old": "Screen all patients with Mullerian anomalies",
+    "new": "Renal imaging strongly recommended for Mullerian agenesis and unilateral obstructed anomalies",
+    "why": "MAC 2021 strongly recommends renal imaging for Mullerian agenesis and unilateral obstructed anomalies and says the data are insufficient for other anomalies; the 2024 septum guideline says routine renal evaluation is not necessary for a septate uterus.",
+    "source": {
+      "doc": "ASRM Mullerian anomalies classification 2021. Fertil Steril 2021;116:1238-52",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "Thus, renal imaging is strongly recommended in the presence of m€ ullerian agenesis and unilateral obstructed vaginal and uterine anomalies. The data were not sufﬁcient to determine the incidence of renal abnormalities seen in conjunction with other m€ ullerian anomalies."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 12,
+    "finding": "D10-F002",
+    "asset": "TS-D10-01",
+    "verdict": "CONFIRMED",
+    "old": "Unilateral obstructed anomalies carry the highest renal association: ipsilateral renal agenesis occurs in up to 95% of cases. This makes renal imaging mandatory in all patients with a diagnosed Mullerian anomaly, regardless of category.",
+    "new": "In obstructed hemivagina, ipsilateral renal agenesis or another renal anomaly has been reported in up to 95% of cases. MAC 2021 strongly recommends renal imaging for Mullerian agenesis and unilateral obstructed vaginal or uterine anomalies. ASRM 2024 finds routine renal evaluation unnecessary for a septate uterus.",
+    "why": "MAC 2021 strongly recommends renal imaging for Mullerian agenesis and unilateral obstructed anomalies and says the data are insufficient for other anomalies; the 2024 septum guideline says routine renal evaluation is not necessary for a septate uterus.",
+    "source": {
+      "doc": "ASRM Mullerian anomalies classification 2021. Fertil Steril 2021;116:1238-52; ASRM Practice Committee. Evidence-based diagnosis and treatment for uterine septum: a guideline. Fertil Steril 2024;122:251-65",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt; src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "Thus, renal imaging is strongly recommended in the presence of m€ ullerian agenesis and unilateral obstructed vaginal and uterine anomalies. [...] However, data do not suggest an association between the septate uterus and renal anomalies, and, as such, it is not necessary to routinely evaluate the renal system in patients with a uterine septum."
+    },
+    "authorNew": "Renal imaging is therefore strongly recommended for Mullerian agenesis and unilateral obstructed anomalies; for the septate uterus, the 2024 ASRM guideline states that routine renal evaluation is not necessary.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. I agree on both indications and the septate exception. The sentence supplying the rationale still turns a combined renal outcome in one subgroup into an agenesis rate for the entire group. It would also conflict with M9 and the corrected trap."
+    }
+  },
+  {
+    "n": 13,
+    "finding": "D10-F002",
+    "asset": "TS-D10-01",
+    "verdict": "CONFIRMED",
+    "old": "Screen for renal anomalies in ALL patients with Mullerian anomalies",
+    "new": "Renal imaging: strongly recommended for Mullerian agenesis and unilateral obstructed anomalies; NOT routinely necessary for septate uterus (ASRM 2024)",
+    "why": "MAC 2021 strongly recommends renal imaging for Mullerian agenesis and unilateral obstructed anomalies and says the data are insufficient for other anomalies; the 2024 septum guideline says routine renal evaluation is not necessary for a septate uterus.",
+    "source": {
+      "doc": "ASRM Mullerian anomalies classification 2021. Fertil Steril 2021;116:1238-52; ASRM Practice Committee. Evidence-based diagnosis and treatment for uterine septum: a guideline. Fertil Steril 2024;122:251-65",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt; src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "Thus, renal imaging is strongly recommended in the presence of m€ ullerian agenesis and unilateral obstructed vaginal and uterine anomalies. [...] However, data do not suggest an association between the septate uterus and renal anomalies, and, as such, it is not necessary to routinely evaluate the renal system in patients with a uterine septum."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 14,
+    "finding": "D10-F002",
+    "asset": "TS-D10-01",
+    "verdict": "CONFIRMED",
+    "old": "Renal screening is indicated for ALL Mullerian anomalies, not just agenesis -- the 95% ipsilateral renal agenesis applies to unilateral obstructed anomalies specifically",
+    "new": "Renal imaging is strongly recommended for Mullerian agenesis and unilateral obstructed anomalies. With obstructed hemivagina, ipsilateral renal agenesis or another renal anomaly occurs in up to 95%. A septate uterus needs no routine renal evaluation (ASRM 2024).",
+    "why": "MAC 2021 strongly recommends renal imaging for Mullerian agenesis and unilateral obstructed anomalies and says the data are insufficient for other anomalies; the 2024 septum guideline says routine renal evaluation is not necessary for a septate uterus.",
+    "source": {
+      "doc": "ASRM Mullerian anomalies classification 2021. Fertil Steril 2021;116:1238-52; ASRM Practice Committee. Evidence-based diagnosis and treatment for uterine septum: a guideline. Fertil Steril 2024;122:251-65",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt; src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "Thus, renal imaging is strongly recommended in the presence of m€ ullerian agenesis and unilateral obstructed vaginal and uterine anomalies. [...] However, data do not suggest an association between the septate uterus and renal anomalies, and, as such, it is not necessary to routinely evaluate the renal system in patients with a uterine septum."
+    },
+    "authorNew": "Renal imaging is strongly recommended for unilateral obstructed anomalies as well as agenesis -- the 95% ipsilateral renal agenesis applies to unilateral obstructed anomalies specifically; the septate uterus needs no routine renal evaluation (ASRM 2024)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The proposed trap explicitly retains a fixed 95% agenesis rate across unilateral obstructions. MAC gives an upper bound for agenesis or another ipsilateral renal anomaly with obstructed hemivagina."
+    }
+  },
+  {
+    "n": 15,
+    "finding": "D10-F002",
+    "asset": "TS-D10-13",
+    "verdict": "CONFIRMED",
+    "old": " Both ESHRE and ASRM agree that renal imaging is mandatory for all Mullerian anomalies, with ESHRE citing the same high rates of ipsilateral renal agenesis in unilateral obstructive variants.",
+    "new": "",
+    "why": "Neither attribution holds. The ESHRE/ESGE 2013 consensus text (src/eshre_flow/ESHRE-2013-Mullerian_Classification_CONUTA.txt) makes no statement on renal imaging or renal agenesis rates (the word \"renal\" does not occur in it), and ASRM recommends imaging for agenesis and unilateral obstructed anomalies only. The sentence is deleted; the ASRM position is stated in the corrected Know Cold and Board Trap items of the same topic.",
+    "source": {
+      "doc": "ASRM Mullerian anomalies classification 2021. Fertil Steril 2021;116:1238-52",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "Thus, renal imaging is strongly recommended in the presence of m€ ullerian agenesis and unilateral obstructed vaginal and uterine anomalies. The data were not sufﬁcient to determine the incidence of renal abnormalities seen in conjunction with other m€ ullerian anomalies."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 16,
+    "finding": "D10-F002",
+    "asset": "TS-D10-13",
+    "verdict": "CONFIRMED",
+    "old": "Renal imaging is mandatory for ALL patients with Mullerian anomalies (ASRM PCD-030)",
+    "new": "Renal imaging is strongly recommended for Mullerian agenesis and unilateral obstructed anomalies (ASRM PCD-030); not routinely necessary for septate uterus (ASRM PCD-010)",
+    "why": "MAC 2021 strongly recommends renal imaging for Mullerian agenesis and unilateral obstructed anomalies and says the data are insufficient for other anomalies; the 2024 septum guideline says routine renal evaluation is not necessary for a septate uterus.",
+    "source": {
+      "doc": "ASRM Mullerian anomalies classification 2021. Fertil Steril 2021;116:1238-52; ASRM Practice Committee. Evidence-based diagnosis and treatment for uterine septum: a guideline. Fertil Steril 2024;122:251-65",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt; src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "Thus, renal imaging is strongly recommended in the presence of m€ ullerian agenesis and unilateral obstructed vaginal and uterine anomalies. [...] However, data do not suggest an association between the septate uterus and renal anomalies, and, as such, it is not necessary to routinely evaluate the renal system in patients with a uterine septum."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 17,
+    "finding": "D10-F002",
+    "asset": "TS-D10-13",
+    "verdict": "CONFIRMED",
+    "old": "Renal imaging is mandatory for ALL Mullerian anomalies, not just agenesis. The 95% ipsilateral renal agenesis rate applies specifically to unilateral obstructed anomalies.",
+    "new": "Renal imaging is strongly recommended for Mullerian agenesis and unilateral obstructed anomalies. The estimate of up to 95% concerns ipsilateral renal agenesis or another renal anomaly in patients with an obstructed hemivagina.",
+    "why": "MAC 2021 strongly recommends renal imaging for Mullerian agenesis and unilateral obstructed anomalies and says the data are insufficient for other anomalies; the 2024 septum guideline says routine renal evaluation is not necessary for a septate uterus.",
+    "source": {
+      "doc": "ASRM Mullerian anomalies classification 2021. Fertil Steril 2021;116:1238-52",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "Thus, renal imaging is strongly recommended in the presence of m€ ullerian agenesis and unilateral obstructed vaginal and uterine anomalies. The data were not sufﬁcient to determine the incidence of renal abnormalities seen in conjunction with other m€ ullerian anomalies."
+    },
+    "authorNew": "Renal imaging is strongly recommended for unilateral obstructed anomalies as well as agenesis.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The revised first sentence matches MAC. The next sentence in the same trap still teaches that the 95% is specific to agenesis across all unilateral obstructions. That conflicts with the subgroup and outcome in M10–M11."
+    }
+  },
+  {
+    "n": 18,
+    "finding": "D10-F002",
+    "asset": "TS-D10-13",
+    "verdict": "CONFIRMED",
+    "old": "Even categories with lower renal association rates warrant imaging because the consequences of missing renal anomalies are significant.",
+    "new": "For the septate uterus, data do not suggest a renal association and routine renal evaluation is not necessary (ASRM PCD-010).",
+    "why": "The \"truth\" line asserted imaging for every category. MAC 2021 strongly recommends renal imaging for Mullerian agenesis and unilateral obstructed anomalies and says the data are insufficient for other anomalies; the 2024 septum guideline says routine renal evaluation is not necessary for a septate uterus.",
+    "source": {
+      "doc": "ASRM Practice Committee. Evidence-based diagnosis and treatment for uterine septum: a guideline. Fertil Steril 2024;122:251-65",
+      "file": "src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "However, data do not suggest an association between the septate uterus and renal anomalies, and, as such, it is not necessary to routinely evaluate the renal system in patients with a uterine septum."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 19,
+    "finding": "D10-F002",
+    "asset": "TT-D10-01",
+    "verdict": "CONFIRMED",
+    "old": "All patients diagnosed with any Mullerian anomaly must undergo renal imaging.",
+    "new": "Renal imaging is strongly recommended for patients with Mullerian agenesis or a unilateral obstructed anomaly.",
+    "why": "MAC 2021 strongly recommends renal imaging for Mullerian agenesis and unilateral obstructed anomalies and says the data are insufficient for other anomalies; the 2024 septum guideline says routine renal evaluation is not necessary for a septate uterus.",
+    "source": {
+      "doc": "ASRM Mullerian anomalies classification 2021. Fertil Steril 2021;116:1238-52",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "Thus, renal imaging is strongly recommended in the presence of m€ ullerian agenesis and unilateral obstructed vaginal and uterine anomalies. The data were not sufﬁcient to determine the incidence of renal abnormalities seen in conjunction with other m€ ullerian anomalies."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 20,
+    "finding": "D10-F002",
+    "asset": "TT-D10-01",
+    "verdict": "CONFIRMED",
+    "old": "Unilateral obstructed anomalies -- such as an obstructed hemivagina with ipsilateral renal agenesis (OHVIRA syndrome) -- have ipsilateral renal agenesis in up to 95% of cases. Even septate and bicornuate uteri, though the association is weaker, justify at minimum a screening renal ultrasound. Board questions frequently test whether a candidate remembers to order renal imaging -- failure to screen is considered a management error.",
+    "new": "With an obstructed hemivagina, ipsilateral renal agenesis or another renal anomaly has been reported in up to 95% of cases. For a septate uterus, ASRM 2024 states that routine renal evaluation is unnecessary because the data do not suggest a renal association.",
+    "why": "MAC 2021 strongly recommends renal imaging for Mullerian agenesis and unilateral obstructed anomalies and says the data are insufficient for other anomalies; the 2024 septum guideline says routine renal evaluation is not necessary for a septate uterus. For bicornuate uterus neither document makes a recommendation, so the claim is removed rather than replaced.",
+    "source": {
+      "doc": "ASRM Practice Committee. Evidence-based diagnosis and treatment for uterine septum: a guideline. Fertil Steril 2024;122:251-65",
+      "file": "src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "However, data do not suggest an association between the septate uterus and renal anomalies, and, as such, it is not necessary to routinely evaluate the renal system in patients with a uterine septum."
+    },
+    "authorNew": "For the septate uterus, data do not suggest an association with renal anomalies, and the 2024 ASRM guideline states that routine renal evaluation is not necessary.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. We agree that the blanket management-error statement contradicts the septate exception. I would use my shorter version because it also fixes the preceding 95% claim and #19 already supplies the positive indications."
+    }
+  },
+  {
+    "n": 21,
+    "finding": "D10-F002",
+    "asset": "TT-D10-01",
+    "verdict": "CONFIRMED",
+    "old": "Renal screening is mandatory for ALL Mullerian anomalies -- 40% of MRKH and up to 95% of unilateral obstructed anomalies have associated renal defects.",
+    "new": "Renal imaging is strongly recommended for Mullerian agenesis and unilateral obstructed anomalies. Renal anomalies may approach 40% in MRKH. Ipsilateral renal agenesis or another renal anomaly has been reported in up to 95% with obstructed hemivagina. Routine renal evaluation is unnecessary for an isolated septate uterus.",
+    "why": "MAC 2021 strongly recommends renal imaging for Mullerian agenesis and unilateral obstructed anomalies and says the data are insufficient for other anomalies; the 2024 septum guideline says routine renal evaluation is not necessary for a septate uterus.",
+    "source": {
+      "doc": "ASRM Mullerian anomalies classification 2021. Fertil Steril 2021;116:1238-52; ASRM Practice Committee. Evidence-based diagnosis and treatment for uterine septum: a guideline. Fertil Steril 2024;122:251-65",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt; src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "Thus, renal imaging is strongly recommended in the presence of m€ ullerian agenesis and unilateral obstructed vaginal and uterine anomalies. [...] However, data do not suggest an association between the septate uterus and renal anomalies, and, as such, it is not necessary to routinely evaluate the renal system in patients with a uterine septum."
+    },
+    "authorNew": "Renal imaging is strongly recommended for Mullerian agenesis and unilateral obstructed anomalies -- 40% of MRKH and up to 95% of unilateral obstructed anomalies have associated renal defects -- but is not routinely necessary for a septate uterus.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The indications are correct. The summary still applies the 95% estimate to the entire screening group, contrary to the corrected tutorial step. MAC singles out obstructed hemivagina and describes variable incidence in agenesis."
+    }
+  },
+  {
+    "n": 22,
+    "finding": "D10-F003",
+    "asset": "D10-014",
+    "verdict": "CONFIRMED",
+    "old": "Peritoneal non-closure results in fewer adhesions in primary cesarean",
+    "new": "Exception: parietal peritoneal closure at primary cesarean yielded significantly fewer dense and filmy adhesions",
+    "why": "Reversed. The ASRM opinion reports fewer adhesions with closure, not non-closure, at primary cesarean; the 16% vs 22% figures are for the closure site after laparotomy.",
+    "source": {
+      "doc": "ASRM Practice Committee. Postoperative adhesions in gynecologic surgery: a committee opinion. Fertil Steril 2019;112:458-63",
+      "file": "src/asrm_flow/CommOp-2019-Postoperative_adhesions_in_gynecologic_surgery_a_committee.txt",
+      "quote": "However, parietal peritoneal closure at primary cesarean delivery has been observed to yield signiﬁcantly fewer dense and ﬁlmy adhesions (39)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 23,
+    "finding": "D10-F003",
+    "asset": "TS-D10-09",
+    "verdict": "CONFIRMED",
+    "old": "Peritoneal non-closure at cesarean delivery results in a lower adhesion rate (~16%) compared to closure (~22%), which is relevant for patients undergoing repeat cesarean after reproductive surgery.",
+    "new": "After laparotomy, closure-site adhesions occurred in about 16% without peritoneal closure and 22% with closure, a nonsignificant difference. At primary cesarean, parietal peritoneal closure was associated with significantly fewer dense and filmy adhesions.",
+    "why": "The 16% vs 22% comparison is for laparotomy closure sites; at primary cesarean the opinion reports the opposite direction (closure better).",
+    "source": {
+      "doc": "ASRM Practice Committee. Postoperative adhesions in gynecologic surgery: a committee opinion. Fertil Steril 2019;112:458-63",
+      "file": "src/asrm_flow/CommOp-2019-Postoperative_adhesions_in_gynecologic_surgery_a_committee.txt",
+      "quote": "Evidence suggests that the incidence of adhesions at the site of closure after laparotomy is approximately 22% with peritoneal closure and 16% without peritoneal closure (36). [...] However, parietal peritoneal closure at primary cesarean delivery has been observed to yield signiﬁcantly fewer dense and ﬁlmy adhesions (39)."
+    },
+    "authorNew": "Peritoneal non-closure after laparotomy results in a lower adhesion rate at the closure site (~16%) compared to closure (~22%), although parietal peritoneal closure at primary cesarean delivery has yielded significantly fewer dense and filmy adhesions.",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. The reviewer correctly identifies both surgical settings. But “results in a lower adhesion rate” teaches a preventive effect even though the laparotomy study found no significant difference. I would report the observed rates and distinguish the significant cesarean finding."
+    }
+  },
+  {
+    "n": 24,
+    "finding": "D10-F004",
+    "asset": "D10-016",
+    "verdict": "PARTLY",
+    "old": "and favor IVF",
+    "new": "and favor IVF over anastomosis",
+    "why": "In this vignette one tube was opened, and the card itself teaches that unilateral proximal occlusion needs no intervention; \"favor IVF\" without its comparator reads as IVF now. The opinion prefers IVF over resection and anastomosis of a tube that could not be cannulated. Adding the comparator keeps the vignette and the distractors as written.",
+    "source": {
+      "doc": "ASRM Practice Committee. Role of tubal surgery in the era of assisted reproductive technology: a committee opinion. Fertil Steril 2021;115:1143-50",
+      "file": "src/asrm_flow/CommOp-2021-Role_of_tubal_surgery_in_the_era.txt",
+      "quote": "Excision of the proximal tubes in cases of failed tubal cannulation revealed salpingitis isthmica nodosa, chronic salpingitis, or obliterative ﬁbrosis in 93% of patients (25). In these cases, IVF is preferred over resection and microsurgical anastomosis. [...] Therefore, there is no requirement for intervention with a unilateral proximal tubal obstruction with no distal abnormalities."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 25,
+    "finding": "D10-F004",
+    "asset": "D10-016",
+    "verdict": "PARTLY",
+    "old": "obliterative fibrosis; IVF is preferred.",
+    "new": "obliterative fibrosis; IVF is preferred over resection and microsurgical anastomosis.",
+    "why": "Same comparator added to the answer so that key, answer, pearl and board trap agree.",
+    "source": {
+      "doc": "ASRM Practice Committee. Role of tubal surgery in the era of assisted reproductive technology: a committee opinion. Fertil Steril 2021;115:1143-50",
+      "file": "src/asrm_flow/CommOp-2021-Role_of_tubal_surgery_in_the_era.txt",
+      "quote": "Excision of the proximal tubes in cases of failed tubal cannulation revealed salpingitis isthmica nodosa, chronic salpingitis, or obliterative ﬁbrosis in 93% of patients (25). In these cases, IVF is preferred over resection and microsurgical anastomosis."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 26,
+    "finding": "D10-F005",
+    "asset": "D10-032",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "The question asks for the diagnosis and for how post-myomectomy pregnancies should be managed to prevent rupture; it does not ask for acute management, and the key answers what is asked (uterine rupture; planned cesarean after cavity entry or deep dissection). Adding resuscitation and emergency laparotomy would be a new teaching point, not a correction. No document in src/ covers obstetric management of rupture (the cited ASRM myoma guideline does not mention rupture or cesarean). The systematic review quoted supports the diagnosis and the card's 0.5-1% estimate; it also shows most ruptures occur before labor, so \"prevent\" is loose wording, noted for the editor.",
+    "source": {
+      "doc": "Gambacorti-Passerini Z et al. Trial of labor after myomectomy and uterine rupture: a systematic review. Acta Obstet Gynecol Scand 2016;95:724-34",
+      "file": "PubMed PMID 27154306 (abstract), https://doi.org/10.1111/aogs.12920",
+      "quote": "Twenty-three studies with at least five cases of pregnancy after myomectomy were identified, with an overall incidence of uterine rupture of 0.6% (0.3-1.1%) (n = 11/1825). [...] The present systematic review of the literature revealed that uterine rupture after prior myomectomy occurred mainly before 36 weeks and before labor."
+    },
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 27,
+    "finding": "D10-F006",
+    "asset": "D10-036",
+    "verdict": "CONFIRMED",
+    "old": "Step 5: If cannulation fails, obtain pathology -- 93% show salpingitis isthmica nodosa (SIN), chronic salpingitis, or fibrosis.",
+    "new": "Step 5: If cannulation fails, assume a true anatomic occlusion -- excised proximal tubes in such cases showed salpingitis isthmica nodosa (SIN), chronic salpingitis, or obliterative fibrosis in 93%.",
+    "why": "The 93% figure is the combined frequency of three diagnoses in proximal tubes excised after failed cannulation, not the frequency of SIN, and the opinion does not call for tissue after a failed cannulation: a true anatomic occlusion is assumed and the procedure is terminated.",
+    "source": {
+      "doc": "ASRM Practice Committee. Role of tubal surgery in the era of assisted reproductive technology: a committee opinion. Fertil Steril 2021;115:1143-50",
+      "file": "src/asrm_flow/CommOp-2021-Role_of_tubal_surgery_in_the_era.txt",
+      "quote": "If the obstruction is not overcome by tubal cannulation with gentle pressure, a true anatomic occlusion is assumed, and the procedure is terminated. Excision of the proximal tubes in cases of failed tubal cannulation revealed salpingitis isthmica nodosa, chronic salpingitis, or obliterative ﬁbrosis in 93% of patients (25)."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 28,
+    "finding": "D10-F006",
+    "asset": "D10-036",
+    "verdict": "CONFIRMED",
+    "old": "When cannulation fails, tissue obtained shows pathologic obstruction",
+    "new": "When cannulation fails, a true anatomic occlusion is assumed; tubes excised in this setting show pathologic obstruction",
+    "why": "The 93% figure is the combined frequency of three diagnoses in proximal tubes excised after failed cannulation, not the frequency of SIN, and the opinion does not call for tissue after a failed cannulation: a true anatomic occlusion is assumed and the procedure is terminated.",
+    "source": {
+      "doc": "ASRM Practice Committee. Role of tubal surgery in the era of assisted reproductive technology: a committee opinion. Fertil Steril 2021;115:1143-50",
+      "file": "src/asrm_flow/CommOp-2021-Role_of_tubal_surgery_in_the_era.txt",
+      "quote": "If the obstruction is not overcome by tubal cannulation with gentle pressure, a true anatomic occlusion is assumed, and the procedure is terminated. Excision of the proximal tubes in cases of failed tubal cannulation revealed salpingitis isthmica nodosa, chronic salpingitis, or obliterative ﬁbrosis in 93% of patients (25)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 29,
+    "finding": "D10-F006",
+    "asset": "D10-036",
+    "verdict": "CONFIRMED",
+    "old": "It is found in 93% of failed cannulation specimens",
+    "new": "It was identified in 42% of proximal tubal specimens excised after failed cannulation",
+    "why": "The 93% figure is the combined frequency of three diagnoses in proximal tubes excised after failed cannulation, not the frequency of SIN, and the opinion does not call for tissue after a failed cannulation: a true anatomic occlusion is assumed and the procedure is terminated.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/1936314/; src/asrm_flow/CommOp-2021-Role_of_tubal_surgery_in_the_era.txt",
+      "quote": "Histologic examination of excised cornual and isthmic tubal segments revealed abnormalities in 93% of specimens. […] salpingitis isthmica nodosa (42%) […] Excision of the proximal tubes in cases of failed tubal cannulation revealed salpingitis isthmica nodosa, chronic salpingitis, or obliterative ﬁbrosis in 93% of patients (25)."
+    },
+    "authorNew": "Together with chronic salpingitis and obliterative fibrosis, it was found in 93% of proximal tubes excised after failed cannulation",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "amended",
+      "note": "Vetting chose a text of its own. The author still makes SIN the subject of the 93% claim. Histology showed SIN in 42% of specimens, while records 27–28 and the key number already cover the broader pathology finding."
+    }
+  },
+  {
+    "n": 30,
+    "finding": "D10-F007",
+    "asset": "TT-D10-01",
+    "verdict": "PARTLY",
+    "old": ", and this remains the standard recommendation for symptomatic patients with recurrent loss.",
+    "new": ", and the 2024 ASRM guideline recommends offering septum incision to patients with recurrent miscarriage in a shared decision-making model.",
+    "why": "The guideline recommends offering incision within shared decision-making; it is not a standing recommendation to operate. The branch stays the best answer: the 2026 RPL opinion (src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt) repeats the recommendation to offer.",
+    "source": {
+      "doc": "ASRM Practice Committee. Evidence-based diagnosis and treatment for uterine septum: a guideline. Fertil Steril 2024;122:251-65",
+      "file": "src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "It is recommended to offer hysteroscopic septum incision to patients with a septum and a history of recurrent miscarriage in a shared decision-making model (Strength of Evidence: B; Strength of Recommendation: Moderate)."
+    },
+    "source2": {
+      "doc": "ASRM Practice Committee. Recurrent pregnancy loss: a committee opinion (2026)",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "According to the ASRM uterine septum guideline, it is recommended to offer hysteroscopic septum incision to patients with a septum and RPL in a shared decision-making model (53)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 31,
+    "finding": "D10-F007",
+    "asset": "TT-D10-01",
+    "verdict": "PARTLY",
+    "old": "intervention is warranted in this clinical context.",
+    "new": "the 2024 ASRM guideline recommends offering septum incision in a shared decision-making model.",
+    "why": "\"Intervention is warranted\" rules out an informed choice of expectant management, which shared decision-making allows. The branch remains suboptimal because its stated reasoning (two losses are chance) skips the offer.",
+    "source": {
+      "doc": "ASRM Practice Committee. Evidence-based diagnosis and treatment for uterine septum: a guideline. Fertil Steril 2024;122:251-65",
+      "file": "src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "It is recommended to offer hysteroscopic septum incision to patients with a septum and a history of recurrent miscarriage in a shared decision-making model (Strength of Evidence: B; Strength of Recommendation: Moderate)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 32,
+    "finding": "D10-F007",
+    "asset": "ASRM-PCD-010",
+    "verdict": "PARTLY",
+    "old": "Septum resection recommended for recurrent pregnancy loss patients and decreases malpresentation.",
+    "new": "Septum incision should be offered to recurrent pregnancy loss patients in a shared decision-making model; it decreases malpresentation.",
+    "why": "The summary contrasted a flat recommendation for RPL with shared decision-making for infertility; the guideline places both inside shared decision-making and recommends offering incision for recurrent miscarriage.",
+    "source": {
+      "doc": "ASRM Practice Committee. Evidence-based diagnosis and treatment for uterine septum: a guideline. Fertil Steril 2024;122:251-65",
+      "file": "src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "It is recommended to offer hysteroscopic septum incision to patients with a septum and a history of recurrent miscarriage in a shared decision-making model (Strength of Evidence: B; Strength of Recommendation: Moderate)."
+    },
+    "apply": false,
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> AMEND",
+      "decision": "rejected",
+      "note": "Vetting: the original stands. OTHER-PACKET — D07 #93 (also D07a #93) replaces this entire span and the imaging sentence. Apply that record once to cover shared decision-making, malpresentation and first-line imaging."
+    }
+  },
+  {
+    "n": 33,
+    "finding": "D10-F007",
+    "asset": "D10-039",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "Key and answer already say \"offer ... through shared decision-making\" and name the negative TRUST result. The back-of-card remarks that risk-benefit favors intervention and that most specialists would recommend it in RPL are opinion consistent with the guideline, which recommends offering incision for recurrent miscarriage and concludes that resection improves outcomes in RPL. Left as written. (A different error in this explanation, the TRUST population, is in the notes.)",
+    "source": {
+      "doc": "ASRM Practice Committee. Evidence-based diagnosis and treatment for uterine septum: a guideline. Fertil Steril 2024;122:251-65",
+      "file": "src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "Resection of a septum has been shown to improve outcomes in patients with recurrent pregnancy loss and to decrease the likelihood of malpresentation. In the setting of infertility, it is recommended to use a shared decisionmaking model after appropriate counseling to determine whether or not to proceed with septum resection."
+    },
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "no-change",
+      "note": "Vetting chose a text of its own. TRUST reported an overall live-birth result in a mixed cohort and could not establish a separate effect in RPL. The risk-benefit pearl is clinical judgment, and this trial clause is separate from D07 #68–69 but duplicates pending D07a M90."
+    }
+  },
+  {
+    "n": 34,
+    "finding": "D10-F007",
+    "asset": "D10-043",
+    "apply": false,
+    "verdict": "NOT-CONFIRMED",
+    "why": "The question is about ESHRE/ESGE class and which anomaly is amenable to hysteroscopic surgery; \"hysteroscopic metroplasty is appropriate\" states suitability of the approach (U2 vs U3), and the explanation carries the shared-decision qualifier. The patient has two prior losses, for whom ASRM recommends offering incision.",
+    "source": {
+      "doc": "ASRM Practice Committee. Evidence-based diagnosis and treatment for uterine septum: a guideline. Fertil Steril 2024;122:251-65",
+      "file": "src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "It is recommended to offer hysteroscopic septum incision to patients with a septum and a history of recurrent miscarriage in a shared decision-making model (Strength of Evidence: B; Strength of Recommendation: Moderate)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "no-change"
+    }
+  },
+  {
+    "n": 35,
+    "finding": "D10-F008",
+    "asset": "D10-044",
+    "verdict": "PARTLY",
+    "old": ", with a maximum of 15 months without response before reconsidering definitive surgery",
+    "new": "; the maximum time to achieve complete response is 15 months, and absence of any response at 6 months calls for multidisciplinary counselling to adapt management",
+    "why": "In the guideline 15 months is the outer limit for reaching a complete response, not a period that may pass without response; absence of any response at 6 months already triggers multidisciplinary counselling to adapt management.",
+    "source": {
+      "doc": "ESGO/ESHRE/ESGE guidelines for the fertility-sparing treatment of patients with endometrial carcinoma. Hum Reprod Open 2023;2023(1):hoac057",
+      "file": "src/eshre_flow/ESHRE-2023-Fertility_Sparing_Endometrial_Cancer.txt",
+      "quote": "The maximum time to achieve complete response should not exceed 15 months (Level of evidence IV, Grade C). • In the absence of any kind of response at 6 months, multidisciplinary counselling is recommended for adapting the management on a case-by-case basis"
+    },
+    "review": {
+      "codex": "ACCEPT -> ACCEPT",
+      "agy": "AMEND -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 36,
+    "finding": "D10-F008",
+    "asset": "D10-044",
+    "verdict": "PARTLY",
+    "old": "Maximum treatment: 15 months without response",
+    "new": "Maximum time to complete response: 15 months; no response at 6 months: multidisciplinary counselling",
+    "why": "In the guideline 15 months is the outer limit for reaching a complete response, not a period that may pass without response; absence of any response at 6 months already triggers multidisciplinary counselling to adapt management.",
+    "source": {
+      "doc": "ESGO/ESHRE/ESGE guidelines for the fertility-sparing treatment of patients with endometrial carcinoma. Hum Reprod Open 2023;2023(1):hoac057",
+      "file": "src/eshre_flow/ESHRE-2023-Fertility_Sparing_Endometrial_Cancer.txt",
+      "quote": "The maximum time to achieve complete response should not exceed 15 months (Level of evidence IV, Grade C). • In the absence of any kind of response at 6 months, multidisciplinary counselling is recommended for adapting the management on a case-by-case basis"
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 37,
+    "finding": "D10-F009",
+    "asset": "TS-D10-02",
+    "verdict": "CONFIRMED",
+    "old": "A Belgian cohort reported 2 ruptures in 90 septoplasty patients.",
+    "new": "In a Belgian nationwide cohort of uterine rupture, only 2 of 90 ruptures occurred in patients with a previous septoplasty (versus 73 with a prior cesarean).",
+    "why": "The denominator was reversed: 90 is the number of ruptures in the population cohort, of which 2 followed septoplasty. The study gives no rupture rate among septoplasty patients.",
+    "source": {
+      "doc": "ASRM Practice Committee. Evidence-based diagnosis and treatment for uterine septum: a guideline. Fertil Steril 2024;122:251-65",
+      "file": "src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "A Belgium nationwide population-based cohort study of uterine rupture found only 2 of 90 ruptures occurred in patients who had undergone previous septoplasty (in comparison with 73 with a prior c-section), with an overall very low rupture rate in the population (64)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 38,
+    "finding": "D10-F010",
+    "asset": "TS-D10-08",
+    "verdict": "PARTLY",
+    "old": "A fluid deficit exceeding 1,000-1,500 mL with hypotonic media or 2,500 mL with isotonic media should prompt procedure termination.",
+    "new": "In healthy women, stop hysteroscopy immediately when the fluid deficit reaches 1,000 mL with hypotonic media or 2,500 mL with isotonic media.",
+    "why": "The society guideline sets the stopping limit for hypotonic media at 1,000 mL in a healthy woman; a range up to 1,500 mL exceeds it. The isotonic limit of 2,500 mL is as written. No ASRM or ESHRE document covers this; the AAGL 2013 and ACOG 2020 abstracts carry no figures, so the BSGE/ESGE guideline (full text on PubMed Central) is quoted.",
+    "source": {
+      "doc": "Umranikar S et al. BSGE/ESGE guideline on management of fluid distension media in operative hysteroscopy. Gynecol Surg 2016;13:289-303",
+      "file": "PubMed Central PMC5133285 (PMID 28003797), https://doi.org/10.1007/s10397-016-0983-z",
+      "quote": "A maximum fluid deficit of 1000 ml should be set when using a hypotonic solution in a healthy woman and surgery immediately stopped on reaching this limit [C] A maximum fluid deficit of 2500 ml should be set when using an isotonic solution in a healthy woman and surgery immediately stopped on reaching this limit [GPP]"
+    },
+    "authorNew": "A fluid deficit of 1,000 mL with hypotonic media",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. I agree on mannitol and address it separately at M55. I would keep my shorter stopping rule because the unqualified maxima would still apply to patients for whom the guideline calls for lower limits. The additional examples and pulmonary edema teaching are unnecessary to fix that error."
+    }
+  },
+  {
+    "n": 39,
+    "finding": "D10-F010",
+    "asset": "TS-D10-08",
+    "verdict": "PARTLY",
+    "old": "Fluid deficit limits: 1,000-1,500 mL for hypotonic media; 2,500 mL for isotonic media",
+    "new": "In healthy women, stop at a deficit of 1,000 mL with hypotonic media or 2,500 mL with isotonic media",
+    "why": "The society guideline sets the stopping limit for hypotonic media at 1,000 mL in a healthy woman; a range up to 1,500 mL exceeds it. The isotonic limit of 2,500 mL is as written. No ASRM or ESHRE document covers this; the AAGL 2013 and ACOG 2020 abstracts carry no figures, so the BSGE/ESGE guideline (full text on PubMed Central) is quoted.",
+    "source": {
+      "doc": "Umranikar S et al. BSGE/ESGE guideline on management of fluid distension media in operative hysteroscopy. Gynecol Surg 2016;13:289-303",
+      "file": "PubMed Central PMC5133285 (PMID 28003797), https://doi.org/10.1007/s10397-016-0983-z",
+      "quote": "A maximum fluid deficit of 1000 ml should be set when using a hypotonic solution in a healthy woman and surgery immediately stopped on reaching this limit [C] A maximum fluid deficit of 2500 ml should be set when using an isotonic solution in a healthy woman and surgery immediately stopped on reaching this limit [GPP]"
+    },
+    "authorNew": "1,000 mL for hypotonic media",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Both reviewers agreed on this text in place of the author's. I would keep my shorter version. The guideline limits the standard maxima to healthy women and describes lower figures as suggestions. Listing the latter without qualification would turn examples into fixed limits."
+    }
+  },
+  {
+    "n": 40,
+    "finding": "D10-F011",
+    "asset": "TS-D10-09",
+    "verdict": "PARTLY",
+    "old": "that allows tissue extraction without peritoneal dissemination",
+    "new": "intended to limit peritoneal dissemination during tissue extraction, although spillage still occurs (9.2% of contained cases in one prospective cohort)",
+    "why": "Containment is not shown to prevent dissemination: in a prospective multicenter cohort, dye or tissue leaked in 9.2% of contained morcellations with intact bags. Only the absolute claim is changed; later FDA patient-selection guidance is not in PubMed and is left to the editor (see notes).",
+    "source": {
+      "doc": "Cohen SL et al. Contained tissue extraction using power morcellation: prospective evaluation of leakage parameters. Am J Obstet Gynecol 2016;214:257.e1-6",
+      "file": "PubMed PMID 26348384 (abstract), https://doi.org/10.1016/j.ajog.2015.08.076",
+      "quote": "Contained tissue extraction techniques have been developed in an effort to mitigate morcellation-related risks. [...] Spillage of dye or tissue was noted in 7 cases (9.2%), although containment bags were intact in each of these instances."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 41,
+    "finding": "D10-F012",
+    "asset": "TS-D10-10",
+    "verdict": "CONFIRMED",
+    "old": "The Fetal Medicine Foundation trial (OPPTIMUM) and the meta-analysis by Romero et al. (2018) established this",
+    "new": "The Fetal Medicine Foundation trial (Fonseca et al., 2007) and the meta-analysis by Romero et al. (2018), which followed the negative OPPTIMUM trial (2016), established this",
+    "why": "OPPTIMUM (Norman 2016) is not the Fetal Medicine Foundation trial and was negative on its primary outcomes. The positive FMF trial in women with a short cervix is Fonseca 2007 (NEJM, PMID 17671254: spontaneous delivery before 34 weeks 19.2% vs 34.4%, RR 0.56, 95% CI 0.36-0.86). Romero 2018 (PMID 29157866) states that efficacy \"has been questioned after publication of the OPPTIMUM study\" and found RR 0.62 for preterm birth <33 weeks.",
+    "source": {
+      "doc": "Norman JE et al. Vaginal progesterone prophylaxis for preterm birth (the OPPTIMUM study): a multicentre, randomised, double-blind trial. Lancet 2016;387:2106-16",
+      "file": "PubMed PMID 26921136 (abstract), https://doi.org/10.1016/S0140-6736(16)00350-0",
+      "quote": "Vaginal progesterone was not associated with reduced risk of preterm birth or composite neonatal adverse outcomes, and had no long-term benefit or harm on outcomes in children at 2 years of age."
+    },
+    "source2": {
+      "doc": "Fonseca EB et al.; Fetal Medicine Foundation Second Trimester Screening Group. Progesterone and the risk of preterm birth among women with a short cervix. N Engl J Med 2007;357:462-9",
+      "file": "PubMed PMID 17671254 (abstract), https://doi.org/10.1056/NEJMoa067815",
+      "quote": "Spontaneous delivery before 34 weeks of gestation was less frequent in the progesterone group than in the placebo group (19.2% vs. 34.4%; relative risk, 0.56; 95% confidence interval [CI], 0.36 to 0.86)."
+    },
+    "source3": {
+      "doc": "Romero R et al. Vaginal progesterone for preventing preterm birth and adverse perinatal outcomes in singleton gestations with a short cervix: a meta-analysis of individual patient data. Am J Obstet Gynecol 2018;218:161-80",
+      "file": "PubMed PMID 29157866 (abstract), https://doi.org/10.1016/j.ajog.2017.11.576",
+      "quote": "The efficacy of vaginal progesterone for preventing preterm birth and adverse perinatal outcomes in singleton gestations with a short cervix has been questioned after publication of the OPPTIMUM study."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 42,
+    "finding": "D10-F012",
+    "asset": "TS-D10-10",
+    "verdict": "CONFIRMED",
+    "old": "based on the Goya et al. RCT (2012) showing reduced preterm birth, but subsequent larger trials (PECEP trial) did not confirm benefit",
+    "new": "based on the PECEP RCT (Goya et al., 2012) showing reduced preterm birth, but a subsequent larger trial (Nicolaides et al., 2016) did not confirm benefit",
+    "why": "Goya 2012 is the PECEP trial and was positive (385 women). The larger negative trial in women with a short cervix is Nicolaides 2016 (NEJM, PMID 26981934; 932 women; spontaneous delivery before 34 weeks 12.0% vs 10.8%, OR 1.12, 95% CI 0.75-1.69).",
+    "source": {
+      "doc": "Goya M et al. Cervical pessary in pregnant women with a short cervix (PECEP): an open-label randomised controlled trial. Lancet 2012;379:1800-6",
+      "file": "PubMed PMID 22475493 (abstract), https://doi.org/10.1016/S0140-6736(12)60030-0",
+      "quote": "The Pesario Cervical para Evitar Prematuridad (PECEP) trial was undertaken in five hospitals in Spain. [...] Spontaneous delivery before 34 weeks of gestation was significantly less frequent in the pessary group than in the expectant management group (12 [6%] vs 51 [27%], odds ratio 0·18, 95% CI 0·08-0·37; p<0·0001)."
+    },
+    "source2": {
+      "doc": "Nicolaides KH et al. A randomized trial of a cervical pessary to prevent preterm singleton birth. N Engl J Med 2016;374:1044-52",
+      "file": "PubMed PMID 26981934 (abstract), https://doi.org/10.1056/NEJMoa1511014",
+      "quote": "In an intention-to-treat analysis, there was no significant difference between the pessary group (465 participants) and the control group (467 participants) in the rate of spontaneous delivery before 34 weeks (12.0% and 10.8%, respectively; odds ratio in the pessary group, 1.12; 95% confidence interval, 0.75 to 1.69; P=0.57)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 43,
+    "finding": "D10-F012",
+    "asset": "TS-D10-10",
+    "verdict": "CONFIRMED",
+    "old": "positive in Goya 2012, but the larger PECEP trial did not confirm benefit.",
+    "new": "positive in PECEP (Goya 2012), but a larger trial (Nicolaides 2016) did not confirm benefit.",
+    "why": "Same correction: PECEP is Goya 2012 (positive); the larger negative trial is Nicolaides 2016 (NEJM, PMID 26981934; 12.0% vs 10.8%, OR 1.12, 95% CI 0.75-1.69).",
+    "source": {
+      "doc": "Goya M et al. Cervical pessary in pregnant women with a short cervix (PECEP): an open-label randomised controlled trial. Lancet 2012;379:1800-6",
+      "file": "PubMed PMID 22475493 (abstract), https://doi.org/10.1016/S0140-6736(12)60030-0",
+      "quote": "The Pesario Cervical para Evitar Prematuridad (PECEP) trial was undertaken in five hospitals in Spain. [...] Spontaneous delivery before 34 weeks of gestation was significantly less frequent in the pessary group than in the expectant management group (12 [6%] vs 51 [27%], odds ratio 0·18, 95% CI 0·08-0·37; p<0·0001)."
+    },
+    "source2": {
+      "doc": "Nicolaides KH et al. A randomized trial of a cervical pessary to prevent preterm singleton birth. N Engl J Med 2016;374:1044-52",
+      "file": "PubMed PMID 26981934 (abstract), https://doi.org/10.1056/NEJMoa1511014",
+      "quote": "In an intention-to-treat analysis, there was no significant difference between the pessary group (465 participants) and the control group (467 participants) in the rate of spontaneous delivery before 34 weeks (12.0% and 10.8%, respectively; odds ratio in the pessary group, 1.12; 95% confidence interval, 0.75 to 1.69; P=0.57)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 44,
+    "finding": "D10-F013",
+    "asset": "TS-D10-11",
+    "verdict": "PARTLY",
+    "old": "Normal early pregnancy shows a minimum 49% rise in beta-hCG over 48 hours (previously 66% was taught, but the lower threshold reduces misclassification).",
+    "new": "Normal early pregnancy shows a minimum beta-hCG rise over 48 hours that depends on the initial value: 49% below 1,500 mIU/mL, 40% at 1,500-3,000, and 33% above 3,000 (previously 66% was taught, but the lower thresholds reduce misclassification).",
+    "why": "The 49% minimum applies only to an initial hCG below 1,500 mIU/mL; the minimum rise is slower at higher starting values, so a single 49% cutoff would misclassify viable pregnancies presenting with higher hCG.",
+    "source": {
+      "doc": "Barnhart KT et al. Differences in serum human chorionic gonadotropin rise in early pregnancy by race and value at presentation. Obstet Gynecol 2016;128:504-11",
+      "file": "PubMed PMID 27500326 (abstract), https://doi.org/10.1097/AOG.0000000000001568",
+      "quote": "For initial hCG values of less than 1,500, 1,500-3,000 and greater than 3,000 milli-international units/mL, the predicted 2-day minimal (first percentile) rise was 49%, 40%, and 33%, respectively."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 45,
+    "finding": "D10-F013",
+    "asset": "TS-D10-11",
+    "verdict": "PARTLY",
+    "old": "minimum 49% rise in 48 hours for normal IUP",
+    "new": "minimum 48-hour rise for normal IUP: 49% if initial hCG <1,500, 40% at 1,500-3,000, 33% if >3,000",
+    "why": "The 49% minimum applies only to an initial hCG below 1,500 mIU/mL; the minimum rise is slower at higher starting values, so a single 49% cutoff would misclassify viable pregnancies presenting with higher hCG.",
+    "source": {
+      "doc": "Barnhart KT et al. Differences in serum human chorionic gonadotropin rise in early pregnancy by race and value at presentation. Obstet Gynecol 2016;128:504-11",
+      "file": "PubMed PMID 27500326 (abstract), https://doi.org/10.1097/AOG.0000000000001568",
+      "quote": "For initial hCG values of less than 1,500, 1,500-3,000 and greater than 3,000 milli-international units/mL, the predicted 2-day minimal (first percentile) rise was 49%, 40%, and 33%, respectively."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 46,
+    "finding": "D10-F013",
+    "asset": "TS-D10-11",
+    "verdict": "PARTLY",
+    "old": "The minimum 49% beta-hCG rise in 48 hours (not 66%) is the current threshold for normal early pregnancy.",
+    "new": "The minimum beta-hCG rise in 48 hours for normal early pregnancy is 49% only when the initial value is below 1,500 mIU/mL (40% at 1,500-3,000; 33% above 3,000), not 66%.",
+    "why": "The 49% minimum applies only to an initial hCG below 1,500 mIU/mL; the minimum rise is slower at higher starting values, so a single 49% cutoff would misclassify viable pregnancies presenting with higher hCG.",
+    "source": {
+      "doc": "Barnhart KT et al. Differences in serum human chorionic gonadotropin rise in early pregnancy by race and value at presentation. Obstet Gynecol 2016;128:504-11",
+      "file": "PubMed PMID 27500326 (abstract), https://doi.org/10.1097/AOG.0000000000001568",
+      "quote": "For initial hCG values of less than 1,500, 1,500-3,000 and greater than 3,000 milli-international units/mL, the predicted 2-day minimal (first percentile) rise was 49%, 40%, and 33%, respectively."
+    },
+    "review": {
+      "codex": "AMEND -> ACCEPT",
+      "agy": "ACCEPT -> ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 47,
+    "finding": "D10-F014",
+    "asset": "TS-D10-11",
+    "verdict": "PARTLY",
+    "old": "Multi-dose MTX (1 mg/kg on days 1, 3, 5, 7 alternating with leucovorin 0.1 mg/kg on days 2, 4, 6, 8) has the highest success rate (approximately 93%) but greater side effect burden and is reserved for higher beta-hCG levels.",
+    "new": "Give multidose MTX 1 mg/kg IM on days 1, 3, 5 and 7 as needed (maximum four doses), alternating with leucovorin 0.1 mg/kg IM on days 2, 4, 6 and 8. Check beta-hCG on scheduled MTX days. If it falls by >15% from the previous measurement, stop MTX and monitor weekly to a nonpregnant level. One randomized trial reported 92.6% success with multidose MTX. Adverse effects are more frequent than with single-dose therapy.",
+    "why": "The multi-dose regimen is not a fixed eight-day course: in the trial that established it, methotrexate and leucovorin were alternated only until hCG had fallen by 15%. Only this stopping rule is added. The contraindication list (\"include ...\") and the two-dose description are incomplete rather than wrong, and no guideline text for them is available here (ACOG PB 193 and ASRM 2013 abstracts carry no protocol detail); see notes.",
+    "source": {
+      "doc": "",
+      "file": "https://gynerisq.fr/wp-content/uploads/2018/12/ACOG-2018_GEU.pdf (ACOG Practice Bulletin 193, Box 2 and pp. e95–e97); https://pubmed.ncbi.nlm.nih.gov/16650421/; https://pubmed.ncbi.nlm.nih.gov/30629908/",
+      "quote": "methotrexate dose days […] 15% from its previous measurement […] greater than 15%, discontinue administration […] Of the 54 patients on the multiple-dose protocol, 50 participants responded to the treatment (92.6%). […] a higher chance of side effects (OR, 2.10; 95% CI, 1.24, 3.54)."
+    },
+    "authorNew": "alternating with leucovorin 0.1 mg/kg on days 2, 4, 6, 8, stopped once beta-hCG has fallen by 15%)",
+    "review": {
+      "codex": "AMEND -> AMEND",
+      "agy": "AMEND -> AMEND",
+      "decision": "amended",
+      "note": "Vetting chose a text of its own. ACOG Box 2 specifies a comparison on consecutive scheduled MTX days and uses >15% in its discontinuation instruction. The trial supports the approximate success figure, while the comparative evidence establishes neither a highest success rate nor a restriction to high initial hCG."
+    }
+  },
+  {
+    "n": 48,
+    "finding": "D10-F015",
+    "asset": "TT-D10-01",
+    "verdict": "CONFIRMED",
+    "old": "observational data suggest miscarriage rates decrease from approximately 64% preoperative to approximately 7% postoperative",
+    "new": "a meta-analysis of 1,589 participants found a lower miscarriage rate after septum incision (pooled OR 0.45, 95% CI 0.22-0.90)",
+    "why": "63.6% to 7.1% is the before-after pregnancy-loss figure from a laparoscopic myomectomy cohort in the ASRM myoma guideline, not a septum result. The septum guideline gives a pooled OR of 0.45 for miscarriage (first passage quoted: septum guideline; second: myoma guideline).",
+    "source": {
+      "doc": "ASRM Practice Committee. Evidence-based diagnosis and treatment for uterine septum: a guideline. Fertil Steril 2024;122:251-65; ASRM Practice Committee. Removal of myomas in asymptomatic patients to improve fertility and/or reduce miscarriage rate: a guideline. Fertil Steril 2017;108:416-25",
+      "file": "src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt; src/asrm_flow/PractG-2017-Removal_of_myomas_in_asymptomatic_patients_to.txt",
+      "quote": "For the 1,589 participants included in the meta-analysis, a statistically signiﬁcant reduction in the rate of miscarriage in those undergoing septum correction was noted overall (pooled OR 0.45; 95% CI: 0.22–0.90) [...] In this retrospective study, the rates of pregnancy loss were reduced from a preoperative rate of 63.6% to a postoperative rate of 7.1% (P¼ .007) in the laparoscopic group (54)."
+    },
+    "review": {
+      "codex": "ACCEPT",
+      "agy": "ACCEPT",
+      "decision": "accepted"
+    }
+  },
+  {
+    "n": 49,
+    "finding": "review:M1",
+    "asset": "D10-003",
+    "verdict": "ADDED",
+    "old": "The association is particularly strong with unilateral obstructed anomalies, where nearly all patients have ipsilateral renal agenesis.",
+    "new": "Obstructed hemivagina carries up to a 95% incidence of ipsilateral renal agenesis or another renal anomaly.",
+    "why": "The explanation makes agenesis nearly universal across all unilateral obstructions. MAC reports a composite renal outcome for obstructed hemivagina, as in record 8.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "In addition, unilateral obstructed anomalies, such as obstructed hemivagina and uterine remnant, were highly correlated with ipsilateral renal agenesis or anomaly. In the case of obstructed hemivagina, the incidence of ipsilateral renal agenesis or anomaly was as high as 95% (10–12)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 50,
+    "finding": "review:M2",
+    "asset": "D10-003",
+    "verdict": "ADDED",
+    "old": "Unilateral obstruction: up to 95% ipsilateral renal agenesis",
+    "new": "Obstructed hemivagina carries up to a 95% incidence of ipsilateral renal agenesis or another renal anomaly",
+    "why": "Both the subgroup and the outcome in the key number conflict with record 8.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "In the case of obstructed hemivagina, the incidence of ipsilateral renal agenesis or anomaly was as high as 95% (10–12)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 51,
+    "finding": "review:M3",
+    "asset": "KN-166",
+    "verdict": "ADDED",
+    "old": "Renal anomaly rate in unilateral obstruction",
+    "new": "Ipsilateral renal anomaly rate with obstructed hemivagina",
+    "why": "The parameter assigns the displayed upper bound to all unilateral obstructions. MAC restricts that estimate to obstructed hemivagina.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "In the case of obstructed hemivagina, the incidence of ipsilateral renal agenesis or anomaly was as high as 95% (10–12)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 52,
+    "finding": "review:M4",
+    "asset": "KN-166",
+    "verdict": "ADDED",
+    "old": "Ipsilateral renal agenesis with obstructed anomalies",
+    "new": "Includes ipsilateral renal agenesis and other ipsilateral renal anomalies",
+    "why": "The current context counts only agenesis. The value includes other ipsilateral anomalies in the subgroup identified in M3.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "In the case of obstructed hemivagina, the incidence of ipsilateral renal agenesis or anomaly was as high as 95% (10–12)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 53,
+    "finding": "review:M7",
+    "asset": "D10-029",
+    "verdict": "ADDED",
+    "old": "Unilateral obstructed anomalies: ipsilateral renal agenesis up to 95%",
+    "new": "Obstructed hemivagina carries up to a 95% incidence of ipsilateral renal agenesis or another renal anomaly",
+    "why": "The number assigns a composite outcome in one subgroup to agenesis alone across all unilateral obstructions.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "In the case of obstructed hemivagina, the incidence of ipsilateral renal agenesis or anomaly was as high as 95% (10–12)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 54,
+    "finding": "review:M8",
+    "asset": "D10-029",
+    "verdict": "ADDED",
+    "old": "When it fails to form (renal agenesis), the ipsilateral Mullerian duct also fails, explaining the near-universal ipsilateral renal agenesis with obstructed unilateral anomalies.",
+    "new": "Unilateral obstructed vaginal and uterine anomalies are strongly associated with ipsilateral renal agenesis or another renal anomaly.",
+    "why": "The pearl converts a strong association with a range of renal anomalies into near-universal agenesis. The correction keeps the preceding embryologic explanation and agrees with M7.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "In addition, unilateral obstructed anomalies, such as obstructed hemivagina and uterine remnant, were highly correlated with ipsilateral renal agenesis or anomaly. In the case of obstructed hemivagina, the incidence of ipsilateral renal agenesis or anomaly was as high as 95% (10–12)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 55,
+    "finding": "review:M9",
+    "asset": "TS-D10-01",
+    "verdict": "ADDED",
+    "old": "in unilateral obstructed anomalies: up to 95% ipsilateral renal agenesis",
+    "new": "with obstructed hemivagina, up to 95% have ipsilateral renal agenesis or another ipsilateral renal anomaly",
+    "why": "The recall line repeats the incorrect population and outcome corrected in records 12 and 14. The agenesis figure in its first clause remains intact.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "In the case of obstructed hemivagina, the incidence of ipsilateral renal agenesis or anomaly was as high as 95% (10–12)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 56,
+    "finding": "review:M10",
+    "asset": "TS-D10-13",
+    "verdict": "ADDED",
+    "old": "The unilateral obstructed anomalies (e.g., obstructed hemivagina with ipsilateral renal agenesis, also known as Herlyn-Werner-Wunderlich syndrome) deserve special emphasis because they carry the highest rate of associated renal anomalies: ipsilateral renal agenesis occurs in up to 95% of cases (ASRM PCD-030). The classic triad is",
+    "new": "With an obstructed hemivagina, ipsilateral renal agenesis or another renal anomaly has been reported in up to 95% of cases (ASRM PCD-030). The classic triad of Herlyn-Werner-Wunderlich syndrome is",
+    "why": "The estimate is specific to obstructed hemivagina and includes other ipsilateral anomalies. Keep the syndrome name attached to the triad in the following sentence.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "In the case of obstructed hemivagina, the incidence of ipsilateral renal agenesis or anomaly was as high as 95% (10–12). Thus, renal imaging is strongly recommended in the presence of m€ ullerian agenesis and unilateral obstructed vaginal and uterine anomalies. The data were not sufﬁcient to determine the incidence of renal abnormalities seen in conjunction with other m€ ullerian anomalies. […] For example, double uterus, obstructed hemivagina, and ipsilateral renal agenesis; obstructed hemivagina, ipsilateral renal anomaly (OHVIRA); and HWW (Herlyn-Werner-Wonderlich) all refer to the same anomaly"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 57,
+    "finding": "review:M11",
+    "asset": "TS-D10-13",
+    "verdict": "ADDED",
+    "old": "Unilateral obstructed anomalies: ipsilateral renal agenesis in up to 95% (ASRM PCD-030)",
+    "new": "Obstructed hemivagina carries up to a 95% incidence of ipsilateral renal agenesis or another renal anomaly (ASRM PCD-030)",
+    "why": "The recall line repeats the broader population and narrower renal outcome corrected in record 17.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "In the case of obstructed hemivagina, the incidence of ipsilateral renal agenesis or anomaly was as high as 95% (10–12)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 58,
+    "finding": "review:M13",
+    "asset": "TT-D10-01",
+    "verdict": "ADDED",
+    "old": "Hysteroscopic septum incision, then attempt natural conception",
+    "new": "Offer hysteroscopic septum incision through shared decision-making",
+    "why": "The optimal branch directs immediate surgery despite the offer and shared decision specified in records 30–31. The shorter label stays parallel in length with the other two branches.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "It is recommended to offer hysteroscopic septum incision to patients with a septum and a history of recurrent miscarriage in a shared decision-making model"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 59,
+    "finding": "review:M14",
+    "asset": "D10-002",
+    "verdict": "ADDED",
+    "old": "3D ultrasound and MRI are needed for characterization",
+    "new": "3D transvaginal ultrasound with or without saline infusion is first line",
+    "why": "Requiring both tests conflicts with the guideline endorsing 3D TVUS alone or with saline. D07 #67 addresses histology in a separate field.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "3D TVUS without saline infusion has been found to be over 88% accurate for diagnosing uterine septa in 3 studies compared with hysteroscopy/laparoscopy (12–14). […] It is recommended to use 3D TVUS with or without saline infusion as the ﬁrst-line noninvasive diagnostic tool in uterine shape assessment"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 60,
+    "finding": "review:M15",
+    "asset": "D10-002",
+    "verdict": "ADDED",
+    "old": "3D ultrasound or MRI is required.",
+    "new": "Evaluate both the cavity and external contour, preferably by 3D TVUS.",
+    "why": "MAC permits other ways to assess both contours, so the two named tests are not the only options after HSG. D07 #67 edits the mechanism only.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt; src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "any technique (two-dimensional ultrasound, threedimensional ultrasound, MRI, sonohysterogram, hysteroscopy [combined with imaging of external contour of uterus], or combined hysteroscopy-laparoscopy). […] essential to visualize both the external and internal contours of the uterus (Fig. 1). […] It is recommended to use 3D TVUS with or without saline infusion as the ﬁrst-line noninvasive diagnostic tool in uterine shape assessment"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 61,
+    "finding": "review:M16",
+    "asset": "TT-D10-01",
+    "verdict": "ADDED",
+    "old": "MRI is the definitive modality",
+    "new": "MRI may help clarify the anatomy",
+    "why": "The tutorial designates MRI as definitive for the septate–bicornuate distinction despite documented misclassification. The edit preserves its role after uncertain ultrasound findings.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "Three-dimensional transvaginal ultrasound diagnoses, as judged by intraoperative ﬁndings, were correct in 100 % of cases, whereas the MRI diagnoses in the same group were correct in only 7 of 13 cases […] Other methods including 2D US, MRI and hysteroscopy may be useful but are less accurate."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 62,
+    "finding": "review:M17",
+    "asset": "TT-D10-01",
+    "verdict": "ADDED",
+    "old": "MRI is the definitive imaging modality",
+    "new": "MRI can help clarify uterine anatomy",
+    "why": "The summary repeats the claim that MRI resolves an inconclusive scan. A short correction preserves the general imaging takeaway without adding a septum-specific consultation step.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt; src/asrm_2026/fertility-evaluation-of-infertile-women-a-committee-opinion-2026.txt",
+      "quote": "Other methods including 2D US, MRI and hysteroscopy may be useful but are less accurate. […] Other imaging modalities, such as three-dimensional ultrasound and pelvic magnetic resonance imaging, may be used to further evaluate the uterus, most often to further characterize findings of an initial study, such as a pelvic ultrasound or hysterosalpingography (HSG)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; amended and accepted at vetting."
+    }
+  },
+  {
+    "n": 63,
+    "finding": "review:M43",
+    "asset": "SEM-193",
+    "verdict": "ADDED",
+    "old": "Landmark international multicenter RCT (n=80 women with septate uterus and RPL or infertility) -- TRUST trial. Septum resection did NOT improve live birth rate vs expectant management (31% vs 35%, RR 0.88, 95% CI 0.47-1.65). Trial was stopped early for futility.",
+    "new": "TRUST randomized 80 women with a septate uterus and subfertility, pregnancy loss or preterm birth. Septum incision did not significantly improve live birth versus expectant management (31% vs 35%, RR 0.88, 95% CI 0.47–1.65).",
+    "why": "Eligible histories included subfertility, a single loss or preterm birth. TRUST randomized 80 against a planned minimum of 68 with no planned interim analysis, and the investigators report no futility stop.",
+    "source": {
+      "doc": "",
+      "file": "https://rcastoragev2.blob.core.windows.net/f511d524d549096479cf9408a781cb09/PMC8058590.pdf; src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt; src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt",
+      "quote": "a minimum of 68 women needed to be randomized. […] we did not plan an interim analysis. […] 80 participants with a septate uterus and a history of either infertility, pregnancy loss, or preterm birth were randomized to septum incision (n ¼ 40) or expectant management (n ¼ 40) […] Although not designed to specifically assess a role for septum resection in RPL, a multicenter, international randomized controlled trial (RCT) comparing septum resection vs. no resection in women with a history of subfertility, one prior early miscarriage or history of preterm birth and a documented uterine septum did not find an improvement in live birth rate (LBR) with septum resection (31%) compared with expectant management (35%) (RR 0.88, 95% CI 0.47 to 1.65) (52)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 64,
+    "finding": "review:M44",
+    "asset": "TS-D10-02",
+    "verdict": "ADDED",
+    "old": "RPL meta-analysis (1,589 pts)",
+    "new": "Septum incision vs expectant management (1,589 participants)",
+    "why": "The reported miscarriage OR pools all eligible women, including those with no prior pregnancy failure. The label assigns the estimate to RPL alone.",
+    "source": {
+      "doc": "",
+      "file": "https://pubmed.ncbi.nlm.nih.gov/34648934/; src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt",
+      "quote": "Eligible population consisted of infertile women, women with poor obstetrical history, or women without previous pregnancy failures and a diagnosis of septate uterus. […] In addition to the RCT, 10 observational studies met the inclusion criterion of comparing patients undergoing hysteroscopic septum incision to expectant management (50). For the 1,589 participants included in the meta-analysis, a statistically signiﬁcant reduction in the rate of miscarriage in those undergoing septum correction was noted overall (pooled OR 0.45; 95% CI: 0.22–0.90)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 65,
+    "finding": "review:M45",
+    "asset": "TS-D10-13",
+    "verdict": "ADDED",
+    "old": "in an RPL meta-analysis of 1,589 participants",
+    "new": "in a meta-analysis of 1,589 participants with varied reproductive histories",
+    "why": "This is the same pooled OR as M44. The synthesis included participants with a range of reproductive histories.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_2026/recurrent-pregnancy-loss-a-committee-opinion-2026.txt; src/asrm_flow/PractG-2024-Evidence-based_diagnosis_and_treatment_for_uterine_septum.txt; https://pubmed.ncbi.nlm.nih.gov/34648934/",
+      "quote": "A meta-analysis of 10 observational studies of all comers showed a reduction in miscarriage and malpresentation but no difference in live birth after hysteroscopic metroplasty (45–51). […] In addition to the RCT, 10 observational studies met the inclusion criterion of comparing patients undergoing hysteroscopic septum incision to expectant management (50). For the 1,589 participants included in the meta-analysis, a statistically signiﬁcant reduction in the rate of miscarriage in those undergoing septum correction was noted overall (pooled OR 0.45; 95% CI: 0.22–0.90)"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 66,
+    "finding": "review:M53",
+    "asset": "D10-044",
+    "verdict": "ADDED",
+    "old": "Maintenance LNG-IUD until pregnancy and after delivery.",
+    "new": "Use maintenance therapy after complete response until pregnancy is planned. After delivery, recommend an LNG-IUD if surgery is declined and another pregnancy is deferred.",
+    "why": "Keeping an LNG-IUD in place until pregnancy conflicts with the instruction to try to conceive. The guideline also conditions postpartum maintenance on both declining surgery and deferring another pregnancy.",
+    "source": {
+      "doc": "",
+      "file": "src/eshre_flow/ESHRE-2023-Fertility_Sparing_Endometrial_Cancer.txt",
+      "quote": "The complete response is mandatory to consider follow-up with maintenance treatment until pregnancy is planned (Level of evidence II, Grade A). […] Close surveillance by a multidisciplinary team should be continued and maintenance therapy with a levonorgestrel-intra-uterine device should be recommended to women who decline surgery after delivery and who do not plan their second pregnancy immediately after the ﬁrst one (Level of evidence III, Grade B)."
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 67,
+    "finding": "review:M65",
+    "asset": "D10-021",
+    "verdict": "ADDED",
+    "old": "(MAC Category 1: Mullerian agenesis)",
+    "new": "(Mullerian agenesis)",
+    "why": "This standalone diagnosis assigns MRKH an official MAC number. The descriptive diagnosis is correct without the number.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "Unlike the AFS classiﬁcation, anomaly categories are no longer numbered but instead are identiﬁed by descriptive terminology: […] • Müllerian agenesis • Mayer-Rokitansky-KusterHauser syndrome • MRKH"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 68,
+    "finding": "review:M67",
+    "asset": "D10-031",
+    "verdict": "ADDED",
+    "old": "It adds cervical agenesis (MAC 2), longitudinal vaginal septum (MAC 7), transverse vaginal septum (MAC 8), and complex anomalies (MAC 9).",
+    "new": "MAC 2021 lists cervical agenesis separately and identifies longitudinal vaginal septum, transverse vaginal septum and complex anomalies as the three additional groups.",
+    "why": "MAC names three additional groups and lists cervical agenesis separately. The revision corrects that count and removes the purported codes in this sentence, though the separate edge case still calls complex anomalies MAC category 9.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "In addition, the categories were modiﬁed to include three additional groups: longitudinal vaginal septum, transverse vaginal septum, and complex anomalies. […] Unlike the AFS classiﬁcation, anomaly categories are no longer numbered but instead are identiﬁed by descriptive terminology: […] Cervical agenesis"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  },
+  {
+    "n": 69,
+    "finding": "review:M69",
+    "asset": "TS-D10-10",
+    "verdict": "ADDED",
+    "old": "The MAC 2021 classification includes cervical agenesis as Category 2",
+    "new": "MAC 2021 includes cervical agenesis as a distinct category",
+    "why": "This sentence explicitly assigns the number 2 to cervical agenesis under MAC. The classification uses a descriptive category for it.",
+    "source": {
+      "doc": "",
+      "file": "src/asrm_flow/CommOp-2021-ASRM_mllerian_anomalies_classification_2021.txt",
+      "quote": "Unlike the AFS classiﬁcation, anomaly categories are no longer numbered but instead are identiﬁed by descriptive terminology: […] Cervical agenesis"
+    },
+    "review": {
+      "decision": "added",
+      "note": "Proposed in review by Codex and agy; accepted at vetting."
+    }
+  }
+]

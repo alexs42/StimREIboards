@@ -191,7 +191,7 @@
         "table": {
           "columns": [
             "Treatment",
-            "LBR per Cycle",
+            "Live Birth Rate (trial course unless noted; natural-cycle IUI per cycle)",
             "Multiple Rate",
             "ASRM Grade",
             "Recommended?"
@@ -213,14 +213,14 @@
             ],
             [
               "CC + timed intercourse",
-              "~11%",
+              "11-12% (clinical pregnancy)",
               "Low",
               "B/Moderate",
               "NO"
             ],
             [
               "Letrozole + timed intercourse",
-              "~11%",
+              "11-12% (clinical pregnancy)",
               "Low",
               "B/Moderate",
               "NO"
@@ -234,7 +234,7 @@
             ],
             [
               "Letrozole-IUI",
-              "~24.5%",
+              "18.7% live birth over ≤4 cycles",
               "1.3%",
               "A/Strong",
               "YES -- first-line"
@@ -248,13 +248,13 @@
             ],
             [
               "Low-dose gonadotropin-IUI",
-              "~25.7%",
+              "25.7% pregnancy per cycle (one small RCT)",
               "1.4%",
               "B/Moderate",
               "NO (not better than oral)"
             ],
             [
-              "IVF per cycle",
+              "IVF (pregnancy rate per cycle)",
               "30.7%",
               "eSET minimizes",
               "B/Moderate",
@@ -267,13 +267,13 @@
         "id": "s3",
         "type": "checkpoint",
         "prompt": "A colleague argues that gonadotropin-IUI should be first-line for unexplained infertility because it has the highest pregnancy rate. What is wrong with this reasoning?",
-        "reveal": "While gonadotropin-IUI does achieve a higher per-cycle live birth rate (32.2% vs. 23.3% for CC-IUI), it comes with an unacceptably high multiple gestation rate of 31.8% compared to 9.4% for CC-IUI. The 2020 ASRM guideline gives a Grade A/Strong recommendation AGAINST conventional-dose gonadotropin-IUI as initial treatment specifically because the multiple gestation risk outweighs the modest pregnancy rate advantage. Additionally, low-dose gonadotropin-IUI is more complex and expensive and likely no more effective than OS with oral medications."
+        "reveal": "While gonadotropin-IUI does achieve a higher live birth rate over up to 4 cycles (32.2% vs. 23.3% for CC-IUI), it comes with an unacceptably high multiple gestation rate of 31.8% compared to 9.4% for CC-IUI. The 2020 ASRM guideline gives a Grade A/Strong recommendation AGAINST conventional-dose gonadotropin-IUI as initial treatment specifically because the multiple gestation risk outweighs the modest pregnancy rate advantage. Additionally, low-dose gonadotropin-IUI is more complex and expensive and likely no more effective than OS with oral medications."
       },
       {
         "id": "s4",
         "type": "teach",
         "heading": "The FASTT Trial and Age-Based Decision Making",
-        "content": "The FASTT trial (n=503, women under 35) is one of the most practically important studies in unexplained infertility management. It compared a conventional stepwise approach (CC-IUI, then gonadotropin-IUI, then IVF) to an accelerated approach (CC-IUI directly to IVF, skipping the gonadotropin-IUI step). The accelerated protocol resulted in a shorter time to pregnancy: 8 versus 11 months (HR 1.25, P=0.045). This supports the recommendation that after 3-4 failed cycles of OS-IUI with oral agents, patients should proceed directly to IVF rather than adding a gonadotropin-IUI step. Age is a critical modifier of this algorithm. In women aged 38-42 (n=161), immediate IVF produced a live birth rate of 31.4% compared to 15.7% for CC-IUI and 13.5% for FSH-IUI after just 2 cycles (P=0.035). This doubling of the live birth rate with immediate IVF in older women supports more aggressive initial treatment in women 38 and older, potentially bypassing OS-IUI altogether."
+        "content": "The FASTT trial (n=503, women aged 21-39) is one of the most practically important studies in unexplained infertility management. It compared a conventional stepwise approach (CC-IUI, then gonadotropin-IUI, then IVF) to an accelerated approach (CC-IUI directly to IVF, skipping the gonadotropin-IUI step). The accelerated protocol resulted in a shorter time to pregnancy: 8 versus 11 months (HR 1.25, P=0.045). This supports the recommendation that after 3-4 failed cycles of OS-IUI with oral agents, patients should proceed directly to IVF rather than adding a gonadotropin-IUI step. Age is a critical modifier of this algorithm. In women aged 38-42 (n=161), immediate IVF produced a live birth rate of 31.4% compared to 15.7% for CC-IUI and 13.5% for FSH-IUI after just 2 cycles (P=0.035). This doubling of the live birth rate with immediate IVF in older women supports more aggressive initial treatment in women 38 and older, potentially bypassing OS-IUI altogether."
       },
       {
         "id": "s5",
@@ -394,13 +394,13 @@
         "id": "s3",
         "type": "teach",
         "heading": "Differentiating Obstructive from Non-Obstructive Azoospermia",
-        "content": "The distinction between obstructive azoospermia (OA) and non-obstructive azoospermia (NOA) drives the entire management pathway. The clinical pattern for OA is: normal semen volume, normal FSH, and normal testis size on examination. The pattern for NOA is: low semen volume, elevated FSH, and small testes. This distinction is high-yield because the treatment and prognosis differ dramatically. CFTR mutation prevalence in CBAVD is up to 80%, in CUAVD 20%, and in idiopathic epididymal obstruction 21%. Men with Klinefelter syndrome (47,XXY) have NOA, but 50-60% have rare foci of spermatogenesis that can be retrieved by micro-TESE. Men with AZFc microdeletion have at least a 50% chance of successful sperm retrieval. In contrast, AZFa or AZFb deletions predict complete absence of spermatogenesis, and sperm retrieval is not expected. For surgical retrieval, micro-TESE is 1.5 times more successful than conventional TESE for NOA, and TESE is 2 times more likely to succeed than testicular aspiration. Fresh versus cryopreserved sperm for ICSI are both acceptable options."
+        "content": "The distinction between obstructive azoospermia (OA) and non-obstructive azoospermia (NOA) drives the entire management pathway. The clinical pattern for OA is: normal FSH and normal testis size on examination, with low semen volume when the obstruction is distal or the vasa are absent. The pattern for NOA is: normal semen volume, elevated FSH, and small testes. This distinction is high-yield because the treatment and prognosis differ dramatically. CFTR mutation prevalence in CBAVD is up to 80%, in CUAVD 20%, and in idiopathic epididymal obstruction 21%. Men with Klinefelter syndrome (47,XXY) have NOA, but 50-60% have rare foci of spermatogenesis that can be retrieved by micro-TESE. Men with AZFc microdeletion have at least a 50% chance of successful sperm retrieval. In contrast, AZFa or AZFb deletions predict complete absence of spermatogenesis, and sperm retrieval is not expected. For surgical retrieval, micro-TESE is 1.5 times more successful than conventional TESE for NOA, and TESE is 2 times more likely to succeed than testicular aspiration. Fresh versus cryopreserved sperm for ICSI are both acceptable options."
       },
       {
         "id": "s4",
         "type": "checkpoint",
-        "prompt": "A 32-year-old man has azoospermia, normal semen volume of 3 mL, FSH of 6 IU/L, and normal-sized testes bilaterally. His physical exam reveals bilateral absence of the vas deferens. What is the most likely diagnosis and what testing do you order?",
-        "reveal": "This is congenital bilateral absence of the vas deferens (CBAVD) with obstructive azoospermia (normal volume, normal FSH, normal testes). Up to 80% of men with CBAVD carry CFTR mutations. You should order: (1) CFTR mutation analysis including the 5T allele, (2) CFTR testing of the female partner, (3) renal ultrasound (10% renal anomaly rate with bilateral vasal agenesis), and (4) genetic counseling. Sperm can be retrieved by epididymal aspiration or testicular extraction for ICSI."
+        "prompt": "A 32-year-old man has azoospermia, a low semen volume of 0.8 mL, FSH of 6 IU/L, and normal-sized testes bilaterally. His physical exam reveals bilateral absence of the vas deferens. What is the most likely diagnosis and what testing do you order?",
+        "reveal": "This is congenital bilateral absence of the vas deferens (CBAVD) with obstructive azoospermia (low volume, normal FSH, normal testes). Up to 80% of men with CBAVD carry CFTR mutations. You should order: (1) CFTR mutation analysis including the 5T allele, (2) CFTR testing of the female partner, (3) renal ultrasound (10% renal anomaly rate with bilateral vasal agenesis), and (4) genetic counseling. Sperm can be retrieved by epididymal aspiration or testicular extraction for ICSI."
       },
       {
         "id": "s5",
@@ -464,7 +464,7 @@
             [
               "TRUS",
               "Not needed unless ejaculatory duct obstruction suspected",
-              "Acidic + azoospermic + volume <1.5 mL + normal T + palpable vas"
+              "Acidic + azoospermic + volume <1.4 mL + normal T + palpable vas"
             ],
             [
               "Abdominal imaging for isolated right varicocele",
@@ -478,7 +478,7 @@
         "id": "s8",
         "type": "summary",
         "heading": "Key Takeaways: Male Factor Decision Tree",
-        "content": "Male factor contributes to 50% of infertility; both partners need concurrent evaluation. SA is the cornerstone; 1-6% harbor undiagnosed medical pathology. OA pattern: normal volume/FSH/testes; NOA pattern: low volume, elevated FSH, small testes. CFTR testing for vasal agenesis (80% in CBAVD). Karyotype + Y-microdeletion for azoospermia/severe oligo. AZFc deletion: at least 50% retrieval success; AZFa/b: no expected retrieval. Micro-TESE is 1.5x better than conventional TESE for NOA. TESTOSTERONE MONOTHERAPY IS CONTRAINDICATED for fertility -- use SERMs, AI, or hCG. Subinguinal microsurgical varicocelectomy: 42% pregnancy rate; do NOT operate on subclinical varicoceles. Wait 12 months post-gonadotoxic therapy before assessing SA.",
+        "content": "Male factor contributes to 50% of infertility; both partners need concurrent evaluation. SA is the cornerstone; 1-6% harbor undiagnosed medical pathology. OA pattern: normal FSH/testes, low volume if distal or vasal agenesis; NOA pattern: normal volume, elevated FSH, small testes. CFTR testing for vasal agenesis (80% in CBAVD). Karyotype + Y-microdeletion for azoospermia/severe oligo. AZFc deletion: at least 50% retrieval success; AZFa/b: no expected retrieval. Micro-TESE is 1.5x better than conventional TESE for NOA. TESTOSTERONE MONOTHERAPY IS CONTRAINDICATED for fertility -- use SERMs, AI, or hCG. Subinguinal microsurgical varicocelectomy: 42% pregnancy rate; do NOT operate on subclinical varicoceles. Wait 12 months post-gonadotoxic therapy before assessing SA.",
         "testCards": [
           "D01-004",
           "D01-005",
@@ -508,19 +508,19 @@
         "id": "s1",
         "type": "teach",
         "heading": "Why Everything You Were Taught About TSH 2.5 May Be Wrong",
-        "content": "The 2024 ASRM guideline on subclinical hypothyroidism represents one of the most significant paradigm shifts in recent REI practice. For years, a TSH cutoff of 2.5 mIU/L was treated as gospel in fertility clinics, with widespread levothyroxine prescribing to any infertile woman above this threshold. The new guideline systematically dismantles this practice. The updated default TSH upper limit is 4.12 mIU/L for nonpregnant women when laboratory-specific cutoffs are unavailable. For the first trimester, reduce this upper limit by 0.5 mIU/L to account for hCG-mediated TSH suppression. Second and third trimesters revert to nonpregnant thresholds. The guideline found that the evidence supporting SCH treatment was largely built on low-quality observational data and one pivotal clinical trial -- Abdel Rahman et al. (2011) -- that was excluded from the guideline due to significant data integrity concerns. This study had effect sizes 4-8 times larger than any other trial and was adjudicated by Cochrane as having high risk of error. When this study is removed from meta-analyses, the treatment benefit for levothyroxine disappears entirely. Specifically: SCH is NOT associated with increased miscarriage risk. TSH between 2.5 and 4.0 mIU/L is NOT associated with increased miscarriage. SCH is NOT associated with increased obstetric risk. And levothyroxine treatment does NOT improve developmental outcomes in offspring."
+        "content": "The 2024 ASRM guideline on subclinical hypothyroidism represents one of the most significant paradigm shifts in recent REI practice. For years, a TSH cutoff of 2.5 mIU/L was treated as gospel in fertility clinics, with widespread levothyroxine prescribing to any infertile woman above this threshold. The new guideline systematically dismantles this practice. The updated default TSH upper limit is 4.12 mIU/L for nonpregnant women when laboratory-specific cutoffs are unavailable. For the first trimester, reduce this upper limit by 0.5 mIU/L to account for hCG-mediated TSH suppression. Second and third trimesters revert to nonpregnant thresholds. The guideline found that the evidence supporting SCH treatment was largely built on low-quality observational data and one pivotal clinical trial -- Abdel Rahman et al. (2010) -- that was excluded from the guideline due to significant data integrity concerns. This study had effect sizes 4-8 times larger than any other trial and was adjudicated by Cochrane as having high risk of error. When this study is removed from meta-analyses, the treatment benefit for levothyroxine disappears entirely. Specifically: SCH is NOT associated with increased miscarriage risk. TSH between 2.5 and 4.0 mIU/L is NOT associated with increased miscarriage. SCH is NOT associated with increased obstetric risk. And levothyroxine treatment does NOT improve developmental outcomes in offspring."
       },
       {
         "id": "s2",
         "type": "checkpoint",
         "prompt": "A 35-year-old woman undergoing IVF has a TSH of 3.2 mIU/L and normal free T4. Her previous REI started levothyroxine. Should you continue it?",
-        "reveal": "Per the 2024 ASRM guideline, a TSH of 3.2 mIU/L with normal free T4 represents subclinical hypothyroidism only if it exceeds the laboratory-specific upper limit. Using the default 4.12 mIU/L cutoff, 3.2 is within normal range and does NOT meet criteria for SCH. The guideline explicitly recommends AGAINST treating SCH with levothyroxine in women desiring pregnancy or already pregnant, as treatment has not been proven to reduce pregnancy loss or improve live birth outcomes (Grade B/Moderate). However, if she is already on levothyroxine and becomes pregnant, increase the dosage by 30-60% in the first trimester. The key clinical point is that targeting TSH <2.5 has resulted in significant delays for women receiving appropriate infertility treatment."
+        "reveal": "Per the 2024 ASRM guideline, a TSH of 3.2 mIU/L with normal free T4 represents subclinical hypothyroidism only if it exceeds the laboratory-specific upper limit. Using the default 4.12 mIU/L cutoff, 3.2 is within normal range and does NOT meet criteria for SCH. The guideline explicitly recommends AGAINST treating SCH with levothyroxine in women desiring pregnancy or already pregnant, as treatment has not been proven to reduce pregnancy loss or improve live birth outcomes (Grade B/Moderate). The first-trimester 30–60% dose increase applies to women treated for established hypothyroidism before conception. The key clinical point is that targeting TSH <2.5 has resulted in significant delays for women receiving appropriate infertility treatment."
       },
       {
         "id": "s3",
         "type": "teach",
         "heading": "The Evidence That Changed Practice",
-        "content": "Three high-quality RCTs of neurodevelopmental outcomes all showed NO benefit of levothyroxine in SCH pregnancies: no IQ difference at 3 years, no IQ difference at 5 years (levothyroxine mean 97 vs. placebo 94, P=0.71), and no neurocognitive difference at 9.5 years. The Rao meta-analysis of 4 RCTs (n=787), after excluding the problematic Abdel Rahman study, showed no improvement in pregnancy loss, clinical pregnancy rate (RR 1.46; 95% CI 0.86-2.48), or live birth rate (RR 2.05; 95% CI 0.96-4.36). A small IVF RCT (n=64) did show higher live birth with levothyroxine (53.1% vs. 25.0%, P=0.04), but this was driven by zero miscarriages in the treatment group in a very small sample. A high-quality RCT in TPO-antibody-positive euthyroid women (n=72) showed levothyroxine did NOT reduce miscarriage (33% vs. 52%, P=0.24) or improve live birth (37% vs. 23%, P=0.24). The guideline does acknowledge that thyroid autoimmune antibodies show associations with subfertility (OR 1.5), miscarriage (OR 3.73), and recurrent miscarriage (OR 2.3) in meta-analyses, but conflicting prospective data and varied SCH definitions make this actionable only for targeted screening in RPL."
+        "content": "Three high-quality RCTs of neurodevelopmental outcomes all showed NO benefit of levothyroxine in SCH pregnancies: no IQ difference at 3 years, no IQ difference at 5 years (levothyroxine mean 97 vs. placebo 94, P=0.71), and no neurocognitive difference at 9.5 years. The Rao meta-analysis of 4 RCTs (n=787), after excluding the problematic Abdel Rahman study, showed no improvement in pregnancy loss, clinical pregnancy rate (RR 1.46; 95% CI 0.86-2.48), or live birth rate (RR 2.05; 95% CI 0.96-4.36). A small IVF RCT (n=64) did show higher live birth with levothyroxine (53.1% vs. 25.0%, P=0.04), but this was driven by zero miscarriages in the treatment group in a very small sample. A high-quality RCT in TPO-antibody-positive euthyroid women (n=72) showed levothyroxine did NOT reduce miscarriage (33% vs. 52%, P=0.24) or improve live birth (37% vs. 23%, P=0.24). The guideline does acknowledge that thyroid autoimmune antibodies show associations with subfertility (OR 1.5), miscarriage (OR 3.73), and recurrent miscarriage (OR 2.3) in meta-analyses, but conflicting prospective data and varied SCH definitions make this actionable at most for targeted screening in RPL (a weak recommendation, and one the 2026 ASRM RPL opinion does not share)."
       },
       {
         "id": "s4",
@@ -530,17 +530,17 @@
           {
             "label": "No treatment needed -- the 2024 guideline says not to treat SCH",
             "optimal": false,
-            "feedback": "This patient has overt SCH (TSH 4.8 exceeds the 4.12 default cutoff) in the context of recurrent pregnancy loss. The 2024 guideline recommendations against treatment apply to subclinical hypothyroidism -- a TSH that exceeds the upper limit with normal free T4 still warrants evaluation and possibly treatment, particularly in the RPL context where the TSH cutoff of 2.5 mIU/L has historically been used. Additionally, TPO antibodies in RPL merit targeted attention."
+            "feedback": "The 2024 guideline does not settle this case: it states that it does not review the screening and treatment of SCH in women with RPL. The 2026 ASRM RPL committee opinion recommends treating women with RPL when TSH is >4 mIU/L or above the laboratory upper limit, and her TSH is 4.8. What that opinion lists as without benefit is thyroid hormone for isolated TPO antibodies or a TSH below 4 mIU/L."
           },
           {
-            "label": "Start levothyroxine targeting TSH <2.5, given RPL + elevated TSH + positive TPO antibodies",
+            "label": "Start levothyroxine -- in RPL a TSH above 4 mIU/L is treated, whatever the TPO result",
             "optimal": true,
-            "feedback": "Correct. This case involves multiple risk-modifying factors. The TSH of 4.8 exceeds the default upper limit of 4.12, making this true SCH. In the RPL context, the older 2.5 threshold remains relevant because TAI is associated with recurrent miscarriage (OR 2.3). The 2024 guideline states targeted antibody screening may be considered in women with RPL history (Grade C/Weak). With confirmed SCH plus positive TPO in an RPL patient, treatment is reasonable while acknowledging the evidence is not definitive."
+            "feedback": "Correct. The 2026 ASRM RPL committee opinion recommends TSH screening in RPL (after a euploid loss or when losses were not tested) and treatment if TSH is >4 mIU/L or above the laboratory upper limit; 4.8 qualifies whether free T4 is low (overt hypothyroidism) or normal (SCH). The 2024 SCH guideline does not review SCH in RPL. TPO positivity does not drive the decision, and neither document sets a treatment target of TSH <2.5: the 2026 opinion does not recommend thyroid antibody screening, because treating euthyroid antibody-positive women has shown no benefit, and the 2024 guideline only allows that targeted antibody screening may be considered in RPL (Grade C/Weak)."
           },
           {
             "label": "Check free T4 first -- if normal, do not treat regardless of TPO status",
             "optimal": false,
-            "feedback": "Free T4 is already implied in the SCH diagnosis (elevated TSH with normal free T4). But this misses the clinical context. The combination of RPL, elevated TSH above the upper limit, AND positive TPO antibodies creates a clinical scenario where treatment is warranted. The guideline is nuanced -- it argues against universal treatment, not against treating clear SCH in high-risk populations."
+            "feedback": "Free T4 is not given in the stem and is worth checking, because it separates overt hypothyroidism (low free T4) from SCH (normal free T4). A normal result does not mean no treatment here: the 2026 ASRM RPL committee opinion cites evidence that women with RPL and SCH should be treated with levothyroxine, and its summary sets the threshold at TSH >4 mIU/L or the laboratory upper limit. The 2024 guideline's recommendation against treating SCH does not extend to RPL, which that guideline does not review."
           }
         ]
       },
@@ -576,7 +576,7 @@
               "C / Weak"
             ],
             [
-              "Treat SCH (TSH 2.5-4.0) in pregnancy?",
+              "Treat a TSH of 2.5-4.0 mIU/L in pregnancy?",
               "NO",
               "B / Moderate"
             ],
@@ -602,7 +602,7 @@
         "id": "s6",
         "type": "summary",
         "heading": "Key Takeaways: SCH Paradigm Shift",
-        "content": "Default TSH upper limit: 4.12 mIU/L (not 2.5). First trimester: reduce by 0.5 mIU/L. SCH is NOT associated with increased miscarriage, obstetric complications, or neurodevelopmental harm. Do NOT treat SCH with levothyroxine in infertile or pregnant women. Do NOT universally screen for thyroid function or antibodies. The evidence base was built on a compromised pivotal study (Abdel Rahman 2011, excluded for data integrity). Three high-quality RCTs show no neurodevelopmental benefit. Targeting TSH <2.5 has caused treatment delays. Existing levothyroxine patients: increase 30-60% in first trimester. TPO antibody screening is reasonable only in RPL. Clinical judgment still applies for overt SCH (TSH above 4.12) with risk factors.",
+        "content": "Default TSH upper limit: 4.12 mIU/L (not 2.5). First trimester: reduce by 0.5 mIU/L. SCH is NOT associated with increased miscarriage, obstetric complications, or neurodevelopmental harm. Outside RPL, ASRM 2024 recommends against levothyroxine for SCH to improve pregnancy outcomes. Do NOT universally screen for thyroid function or antibodies. The evidence base was built on a compromised pivotal study (Abdel Rahman 2011, excluded for data integrity). Three high-quality RCTs show no neurodevelopmental benefit. Targeting TSH <2.5 has caused treatment delays. For established hypothyroidism treated before conception, increase levothyroxine by 30–60% in the first trimester. For RPL after a euploid or untested miscarriage, ASRM 2026 recommends checking TSH and treating if it exceeds 4 mIU/L or the laboratory upper limit. Thyroid antibody screening is not recommended.",
         "testCards": [
           "D01-015",
           "D01-016",
@@ -1455,13 +1455,13 @@
         "id": "s5",
         "type": "checkpoint",
         "prompt": "Your PCOS patient has been on clomiphene for 8 cycles over 14 months without pregnancy. What safety concern should you address?",
-        "reveal": "Prolonged clomiphene use beyond 2,000 mg cumulative dose or more than 7-10 cycles is associated with increased endometrial cancer risk (RR 1.69). At 8 cycles, she is approaching or may have exceeded this threshold depending on her dose. Additionally, after 3-4 failed cycles of OS-IUI with oral agents, the recommended next step is IVF (or gonadotropins for the PCOS-specific pathway), not continuing the same failed approach. She should be counseled about both the safety concern and the need to advance to the next treatment tier."
+        "reveal": "Prolonged clomiphene use beyond 2,000 mg cumulative dose or more than 7-10 cycles is associated with increased endometrial cancer risk (RR 1.69). At 8 cycles, she is past 7 cycles and may also have exceeded 2,000 mg depending on her dose. Additionally, after 3-4 failed cycles of OS-IUI with oral agents, the recommended next step is IVF (or gonadotropins for the PCOS-specific pathway), not continuing the same failed approach. She should be counseled about both the safety concern and the need to advance to the next treatment tier."
       },
       {
         "id": "s6",
         "type": "summary",
         "heading": "Key Takeaways: Letrozole vs. Clomiphene",
-        "content": "Letrozole is first-line for PCOS ovulation induction (2023 international guideline). Superior to CC for ovulation rate, pregnancy rate, and LBR. Lower multiple pregnancy rate (1.3% vs. up to 12.5%). No anti-estrogenic endometrial or cervical mucus effects. Not FDA-approved but endorsed as effective. CC is second-line; avoid >2,000 mg cumulative or >7-10 cycles (endometrial cancer RR 1.69). Metformin can improve clinical pregnancy and LBR in anovulatory PCOS but is significantly less effective than letrozole or CC (second-line per 2023 guideline). Third-line: gonadotropins with low-dose step-up. Cancel: >2 follicles >=16mm or >=3 follicles >=10mm. Metformin preferred over inositol for metabolic management.",
+        "content": "Letrozole is first-line for PCOS ovulation induction (2023 international guideline). Superior to CC for ovulation rate, pregnancy rate, and LBR. Lower multiple pregnancy rate (1.3% vs. up to 12.5%). No anti-estrogenic endometrial or cervical mucus effects. Not FDA-approved but endorsed as effective. CC is second-line; avoid >10 cycles (endometrial cancer RR 1.69 reported at >2,000 mg or >7 cycles). Metformin can improve clinical pregnancy and LBR in anovulatory PCOS but is significantly less effective than letrozole or CC (second-line per 2023 guideline). Third-line: gonadotropins with low-dose step-up. Cancel: >2 follicles >=16mm or >=3 follicles >=10mm. Metformin preferred over inositol for metabolic management.",
         "testCards": [
           "D03-009",
           "D03-010",
