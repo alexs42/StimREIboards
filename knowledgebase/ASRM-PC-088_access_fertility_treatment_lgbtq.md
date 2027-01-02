@@ -1,5 +1,7 @@
 # Access to Fertility Treatment by Gays, Lesbians, and Unmarried Persons: A Committee Opinion
 
+> **Superseded edition.** This note summarises an earlier edition of the document. The current edition (Fertil Steril 2021;116:326–330) is summarised in `ASRM-EC-055_access_to_fertility_treatment_irrespective_of_2021.md`.
+
 **ASRM ID:** ASRM-PC-088 | **PMID:** 24094420 | **Year:** 2013 | **Category:** Ethics Committee
 **DOI:** 10.1016/j.fertnstert.2013.08.042
 **Source URL:** https://www.asrm.org/practice-guidance/practice-committee-documents/access-to-fertility-treatment-by-gays-lesbians-and-unmarried-persons/

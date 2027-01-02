@@ -1,5 +1,7 @@
 # Diagnosis and Treatment of Luteal Phase Deficiency: A Committee Opinion (2021)
 
+> **Superseded edition.** This note summarises an earlier edition of the document. The current edition (Fertil Steril 2026;126:633–639) is summarised in `ASRM-PCD-035_diagnosis_and_treatment_of_luteal_phase_2026.md`.
+
 **ASRM ID:** ASRM-PCD-035
 **Year:** 2021
 **Category:** Practice Committee Opinion

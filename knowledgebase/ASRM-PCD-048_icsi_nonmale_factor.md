@@ -1,5 +1,7 @@
 # Intracytoplasmic Sperm Injection (ICSI) for Non-Male Factor Indications: A Committee Opinion (2020)
 
+> **Superseded edition.** This note summarises an earlier edition of the document. The current edition (Fertil Steril 2026;126:49–56) is summarised in `ASRM-PCD-048_intracytoplasmic_sperm_injection_for_nonmale_factor_2026.md`.
+
 **ASRM ID:** ASRM-PCD-048
 **Year:** 2020
 **Category:** Practice Committee Opinion

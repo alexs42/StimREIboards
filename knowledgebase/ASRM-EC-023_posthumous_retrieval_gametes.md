@@ -1,5 +1,7 @@
 # Posthumous Retrieval and Use of Gametes or Embryos: An Ethics Committee Opinion
 
+> **Superseded edition.** This note summarises an earlier edition of the document. The current edition (Fertil Steril 2026 (volume and pages uncertain)) is summarised in `ASRM-EC-023_posthumous_reproduction_2026.md`.
+
 **ASRM ID:** ASRM-EC-023
 **PMID:** 33926716
 **Year:** 2021 (replaces 2018 version)

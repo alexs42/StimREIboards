@@ -1,5 +1,7 @@
 # Evaluation and Treatment of Recurrent Pregnancy Loss: A Committee Opinion
 
+> **Superseded edition.** This note summarises an earlier edition of the document. The current edition (Fertil Steril 2026;125:1023–1041) is summarised in `ASRM-PCD-069_recurrent_pregnancy_loss_2026.md`.
+
 **ASRM ID:** ASRM-PC-050
 **PMID:** 32111480 (batch-assigned; true PMID may differ)
 **Year:** 2020

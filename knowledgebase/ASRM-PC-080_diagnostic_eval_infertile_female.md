@@ -1,5 +1,7 @@
 # Diagnostic Evaluation of the Infertile Female: A Committee Opinion
 
+> **Superseded edition.** This note summarises an earlier edition of the document. The current edition (Fertil Steril 2026;126:1027–1036) is summarised in `ASRM-PCD-031_fertility_evaluation_of_infertile_women_2026.md`.
+
 **ASRM ID:** ASRM-PC-080 | **PMID:** 25439810 | **Year:** 2015 | **Category:** Practice Committee
 **DOI:** 10.1016/j.fertnstert.2014.09.006
 **Source URL:** https://www.asrm.org/practice-guidance/practice-committee-documents/diagnostic-evaluation-of-the-infertile-female/

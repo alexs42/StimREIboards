@@ -1,5 +1,7 @@
 # Fertility Evaluation of Infertile Women: A Committee Opinion (2021)
 
+> **Superseded edition.** This note summarises an earlier edition of the document. The current edition (Fertil Steril 2026;126:1027–1036) is summarised in `ASRM-PCD-031_fertility_evaluation_of_infertile_women_2026.md`.
+
 **ASRM ID:** ASRM-PCD-031
 **Year:** 2021
 **Category:** Practice Committee Opinion

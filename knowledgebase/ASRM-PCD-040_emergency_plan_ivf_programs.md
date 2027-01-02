@@ -1,5 +1,7 @@
 # Development of an Emergency Plan for In Vitro Fertilization Programs: A Committee Opinion (2021)
 
+> **Superseded edition.** This note summarises an earlier edition of the document. The current edition (Fertil Steril 2026 (volume and pages uncertain)) is summarised in `ASRM-PCD-040_development_of_an_emergency_plan_for_2026.md`.
+
 **ASRM ID:** ASRM-PCD-040
 **Year:** 2021
 **Category:** Practice Committee Opinion

@@ -1,5 +1,7 @@
 # The International Glossary on Infertility and Fertility Care, 2017
 
+> **Superseded edition.** This note summarises an earlier edition of the document. The current edition (Fertil Steril 2026;126:127–149) is summarised in `ASRM-PCD-060_the_international_glossary_on_infertility_and_2026.md`.
+
 **ASRM ID:** ASRM-PCD-060
 **Year:** 2017
 **Category:** Practice Committee Document / Consensus Glossary
