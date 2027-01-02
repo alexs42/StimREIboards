@@ -79,28 +79,28 @@
     ],
     "front": {
       "stem": "A radiation oncologist asks about gonadal radiation dose thresholds for counseling a patient scheduled for pelvic radiation.",
-      "question": "What are the radiation dose thresholds for ovarian failure in adults, prepubertal females, spermatogenesis, and Leydig cell damage?",
+      "question": "What are the approximate radiation dose thresholds for high infertility risk in adult women, immediate ovarian failure in the youngest prepubertal girls, impaired spermatogenesis, and Leydig cell damage?",
       "distractors": [
         "Adult ovary >10 Gy; prepubertal ovary >30 Gy; spermatogenesis >2 Gy; Leydig cells >10 Gy",
         "Adult ovary >2 Gy; prepubertal ovary >6 Gy; spermatogenesis >1 Gy; Leydig cells >5 Gy",
         "Adult ovary >6 Gy; prepubertal ovary >10 Gy; spermatogenesis >2 Gy; Leydig cells >2 Gy"
       ],
-      "correctChoice": "Adult ovary ~2/>6 Gy; prepubertal ovary >20 Gy; spermatogenesis >0.1 Gy; Leydig cells >20 Gy"
+      "correctChoice": "Adult ovary >6 Gy; prepubertal ovary >20 Gy; spermatogenesis >0.1 Gy; Leydig cells >20 Gy"
     },
     "back": {
-      "answer": "Adult ovary: oocyte LD50 <2 Gy, failure likely at >6 Gy. Prepubertal ovary: more resistant, failure at >20 Gy. Spermatogenesis: affected at >0.1 Gy. Leydig cells: damage at >20 Gy.",
-      "explanation": "These thresholds reflect fundamental differences in cellular radiosensitivity. The adult ovary contains a finite, non-renewable pool of primordial follicles; granulosa cells of growing follicles are particularly radiosensitive, and oocytes undergo apoptosis at low doses. Wallace et al. (2005) established a model predicting ovarian failure based on dose and age, with the LD50 for the human oocyte estimated at <2 Gy. The prepubertal ovary tolerates higher doses because it contains a larger primordial follicle reserve. Spermatogonia are among the most radiosensitive cells in the body, with damage at doses as low as 0.1 Gy, though recovery is possible over 2-5 years. Leydig cells are relatively radioresistant (>20 Gy) because they are post-mitotic, explaining why testosterone production may be preserved even when spermatogenesis is ablated. This dissociation is a board-critical concept.",
+      "answer": "Adult ovary: oocyte LD50 <2 Gy, high infertility risk at ≥6 Gy to the pelvis. Prepubertal ovary: more resistant, classic failure threshold >20 Gy in the youngest patients. Spermatogenesis: affected at >0.1 Gy. Leydig cells: damage at >20 Gy.",
+      "explanation": "These thresholds reflect fundamental differences in cellular radiosensitivity. The adult ovary contains a finite, non-renewable pool of primordial follicles; granulosa cells of growing follicles are particularly radiosensitive, and oocytes undergo apoptosis at low doses. Wallace et al. estimated the human oocyte LD50 at <2 Gy in 2003 and modeled ovarian failure by dose and age at treatment in 2005. The prepubertal ovary tolerates higher doses because it contains a larger primordial follicle reserve. Spermatogonia are among the most radiosensitive cells in the body, with damage at doses as low as 0.1 Gy, though recovery is possible over 2-5 years. Leydig cells are relatively radioresistant (>20 Gy) because they are post-mitotic, explaining why testosterone production may be preserved even when spermatogenesis is ablated. This dissociation is a board-critical concept.",
       "mechanism": "Radiation causes DNA double-strand breaks. Actively dividing cells (spermatogonia, granulosa cells) are most vulnerable because they cannot repair damage before entering mitosis. Dormant primordial follicles are more resistant but still undergo apoptosis via the p63-mediated pathway. Leydig cells are post-mitotic and repair DNA damage without dividing, conferring radioresistance.",
       "boardTrap": "Assuming normal testosterone levels after radiation means spermatogenesis is intact. Leydig cells (testosterone) and spermatogonia have vastly different radiosensitivities (>20 Gy vs. >0.1 Gy). A man can be azoospermic with normal testosterone after pelvic radiation.",
       "edgeCases": "Fractionated radiation is generally less gonadotoxic than single-dose because it allows partial DNA repair between fractions. However, for spermatogenesis, fractionation may paradoxically cause more damage at lower total doses because the stem cell pool is repeatedly depleted before repopulation can occur.",
       "keyNumbers": [
-        "Adult ovary failure: >6 Gy",
-        "Prepubertal ovary failure: >20 Gy",
-        "Spermatogenesis damage: >0.1 Gy",
-        "Leydig cell damage: >20 Gy"
+        "Adult pelvic radiation: high infertility risk at ≥6 Gy (Michalczyk & Cymbaluk-Ploska 2021)",
+        "Prepubertal ovary failure: >20 Gy (approximate, age-dependent, Wallace 2005)",
+        "Spermatogenesis damage: >0.1 Gy (Goossens 2020)",
+        "Leydig cell damage: >20 Gy (Shalet 1993)"
       ],
       "pearls": [
-        "Spermatogenesis recovery at lower doses takes 2-5 years because surviving type A spermatogonia must undergo multiple mitotic divisions before differentiating through spermatocytes to spermatozoa.",
+        "Recovery of spermatogenesis after radiation-induced azoospermia can take 2–5 years because surviving type A spermatogonia must undergo multiple mitotic divisions before differentiating through spermatocytes to spermatozoa.",
         "Leydig cell preservation explains why a man may have normal libido and testosterone but complete azoospermia after pelvic radiation."
       ],
       "citations": [
@@ -303,7 +303,7 @@
       "boardTrap": "Recommending GnRH agonist to protect ovaries in a prepubertal patient. The HPO axis is already quiescent before puberty, so GnRHa provides no additional suppression. OTC is the only option.",
       "edgeCases": "Postpubertal premenarchal girls (Tanner 2-3) may be candidates for COS even before first menses if sufficient follicular development is present on ultrasound. This requires coordination between pediatric endocrinology and REI.",
       "keyNumbers": [
-        "Prepubertal ovary: failure at >20 Gy (more resistant than adult)",
+        "Prepubertal ovary: >20 Gy is an approximate figure for failure in the youngest patients (Wallace 2005)",
         "Live birth reported from tissue cryopreserved before menarche"
       ],
       "pearls": [
