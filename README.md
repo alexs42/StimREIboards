@@ -1,12 +1,12 @@
 # Stim Room for the Boards
 
-**Version:** v0.99.11 (beta) | **Author:** Aleks S & the Agentic Swarm | **Inspired by a request from Liz R.**
+**Version:** v0.99.12 (beta) | **Author:** Aleks S & the Agentic Swarm | **Inspired by a request from Liz R.**
 
 > "remember to bring your towel when hitchhiking through the universe of REI boards"
 
 A comprehensive, interactive study application for **Reproductive Endocrinology and Infertility (REI) fellowship board preparation** (ABOG subspecialty oral/certifying exam). Independently authored study notes and teaching syntheses informed by published ASRM guidelines and landmark literature.
 
-**Single-file HTML application** — open `StimREIboards_v0_99_11.html` in any browser. No server, no dependencies, no installation.
+**Single-file HTML application** — open `StimREIboards_v0_99_12.html` in any browser. No server, no dependencies, no installation.
 
 ## What's Inside
 
@@ -26,7 +26,7 @@ The 15 domains are this guide's own grouping of the material. They are not an AB
 
 1. Infertility Evaluation & Management
 2. ART (IVF, ICSI, PGT, Cryopreservation)
-3. PCOS
+3. PMOS (polyendocrine metabolic ovarian syndrome, formerly PCOS)
 4. Endometriosis
 5. Diminished Ovarian Reserve & Ovarian Aging
 6. Male Factor Infertility
@@ -69,7 +69,7 @@ Board-style MCQ with substantive explanations. Filter by domain.
 ### Detailed Study — "The Reading Room"
 200 long-form topic summaries organized by domain (~13 per domain). Each includes:
 - Structured sections with clinical algorithms and evidence hierarchies
-- **Comparison tables** (e.g., 3 PCOS diagnostic criteria, STRAW+10 stages, MAC classification)
+- **Comparison tables** (e.g., 3 PMOS diagnostic criteria, STRAW+10 stages, MAC classification)
 - **Know Cold for Boards** — highlighted must-memorize items (amber callouts)
 - **Board Traps** — common misconceptions with corrections (red callouts)
 - Cross-links to flashcards and key numbers
@@ -103,7 +103,7 @@ Study notes are informed by published ASRM practice committee documents, ethics 
 
 **Checked against outside sources on 2026-12-20:** every seminal-paper PubMed ID against PubMed, and the DOI, year and link of every guideline entry against Crossref, PubMed and asrm.org. The records used are in `VERIFICATION/p19_seminal_pubmed.json` and `VERIFICATION/p19_guideline_metadata.json`.
 
-**Corrections reviewed item by item (v0.99.1 to v0.99.11):** all 241 findings that the December 2026 audit rated critical have been worked through, one domain at a time. Each was checked against the text of the source document, corrected with the smallest change that makes it right, and challenged by two independent reviewers (Codex and agy) over two rounds before it was applied: 1,645 corrections in 17 packets. v0.99.11 adds 103 more, which carry out five decisions of the author on points the review had left open (among them the 14-day rule for embryo research, radiation dose thresholds, and a note on recurrent-pregnancy-loss cards saying what the 2012 opinion taught). The corrections, with the source passage and both reviewers' verdicts for each, are in `VERIFICATION/p20_edits/`; its README describes the method, lists every packet, and says what was proposed and not applied. `node _replay_content_edits.js` confirms that the data files are exactly the v0.99 data plus those packets.
+**Corrections reviewed item by item (v0.99.1 to v0.99.12):** all 241 findings that the December 2026 audit rated critical have been worked through, one domain at a time. Each was checked against the text of the source document, corrected with the smallest change that makes it right, and challenged by two independent reviewers (Codex and agy) over two rounds before it was applied: 1,645 corrections in 17 packets. v0.99.11 adds 103 more, which carry out five decisions of the author on points the review had left open (among them the 14-day rule for embryo research, radiation dose thresholds, and a note on recurrent-pregnancy-loss cards saying what the 2012 opinion taught). v0.99.12 adopts the new name of polycystic ovary syndrome, polyendocrine metabolic ovarian syndrome (PMOS; Teede et al., Lancet 2026), throughout the app's own text, with "(formerly PCOS)" once in each item; published titles, trial and society names and quotations keep the old name, and a search for either name finds both. The rename is a script (`_repair_p21_pmos.js`) whose output two reviewers checked line by line. The corrections, with the source passage and both reviewers' verdicts for each, are in `VERIFICATION/p20_edits/`; its README describes the method, lists every packet, and says what was proposed and not applied. `node _replay_content_edits.js` confirms that the data files are exactly the v0.99 data plus those packets.
 
 **Not done:** the clinical content has been reviewed against source text in targeted passes, not line by line. Open items:
 
@@ -189,7 +189,8 @@ _citations.json                 <- 142 guideline citations (ASRM + ESHRE)
 _seminal_citations.json         <- 210 seminal papers
 _repair_p19_*.js                <- v0.98-v0.99 repairs (dry run by default; --write applies)
 _apply_content_edits.js         <- applies the reviewed correction packets in VERIFICATION/p20_edits/ (dry run by default)
-_replay_content_edits.js        <- checks that the data files equal the v0.99 data plus all correction packets
+_replay_content_edits.js        <- checks that the data files equal the v0.99 data plus all correction packets and repair steps
+_repair_p21_pmos.js             <- renames PCOS to PMOS in the app's own text (dry run by default; safe to run twice)
 
 ASRM_INTELLIGENCE_DB.md         <- Board study reference (15 domains, 2816 lines)
 ASRM_MANIFEST.json / .tsv       <- Master catalog of 148 ASRM documents

@@ -2,43 +2,43 @@
   {
     "id": "D03-029",
     "domain": 3,
-    "subdomain": "Lean PCOS",
+    "subdomain": "Lean PMOS",
     "difficulty": 3,
     "type": "edge_case",
     "tags": [
-      "PCOS",
-      "lean-PCOS",
+      "PMOS",
+      "lean-PMOS",
       "insulin-resistance",
       "atypical-presentation",
       "phenotype"
     ],
     "front": {
-      "stem": "A 26-year-old woman with BMI 21 presents with oligomenorrhea (cycles every 45-60 days) and mild hirsutism. Total testosterone is elevated at 68 ng/dL. Her primary care physician told her she cannot have PCOS because she is not overweight.",
-      "question": "Is this assessment correct? What metabolic screening is indicated even in lean PCOS?",
+      "stem": "A 26-year-old woman with BMI 21 presents with oligomenorrhea (cycles every 45-60 days) and mild hirsutism. Total testosterone is elevated at 68 ng/dL. Her primary care physician told her she cannot have PMOS (formerly PCOS) because she is not overweight.",
+      "question": "Is this assessment correct? What metabolic screening is indicated even in lean PMOS?",
       "distractors": [
-        "Exclude PCOS because BMI below 25 effectively rules out the syndrome, and defer all metabolic screening unless obesity develops",
-        "Exclude OGTT because lean PCOS does not carry meaningful dysglycemia risk, and use fasting glucose alone for reassurance",
+        "Exclude PMOS because BMI below 25 effectively rules out the syndrome, and defer all metabolic screening unless obesity develops",
+        "Exclude OGTT because lean PMOS does not carry meaningful dysglycemia risk, and use fasting glucose alone for reassurance",
         "Exclude Rotterdam diagnosis unless ultrasound shows PCOM, because oligomenorrhea plus biochemical hyperandrogenism is incomplete in lean women"
       ],
-      "correctChoice": "Diagnose PCOS despite the normal BMI, because 2 of 3 Rotterdam criteria are met, and order a 75 g OGTT as for every woman with PCOS"
+      "correctChoice": "Diagnose PMOS despite the normal BMI, because 2 of 3 Rotterdam criteria are met, and order a 75 g OGTT as for every woman with PMOS"
     },
     "back": {
-      "answer": "The assessment is incorrect. PCOS is diagnosed by Rotterdam criteria (2 of 3: anovulation, hyperandrogenism, PCOM) regardless of BMI. This patient meets 2 of 3 criteria (oligomenorrhea + biochemical hyperandrogenism). A 75g OGTT is recommended at diagnosis and every 1-3 years for ALL women with PCOS regardless of BMI, because lean PCOS women harbor intrinsic insulin resistance independent of adiposity.",
-      "explanation": "Lean PCOS accounts for approximately 20-30% of PCOS patients. These women have a post-receptor insulin signaling defect that is specific to the metabolic (glucose disposal) pathway while the mitogenic and steroidogenic pathways remain intact -- a phenomenon termed 'selective insulin resistance.' This means the ovary continues to respond to insulin as a co-gonadotropin, driving theca cell androgen production, even though peripheral tissues resist insulin-mediated glucose uptake. Consequently, lean PCOS patients develop hyperandrogenism and anovulation through the same fundamental mechanism as obese PCOS patients, though the metabolic burden is typically less severe. The 2023 international guideline explicitly mandates OGTT for all PCOS women regardless of BMI because fasting glucose alone misses 35-40% of glucose intolerance in this population. Lean PCOS women still have an approximately 40% lifetime risk of T2DM and carry CVD markers 2-3x higher than BMI-matched controls.",
-      "mechanism": "Selective insulin resistance in PCOS involves a tissue-specific post-binding defect in insulin receptor substrate (IRS) phosphorylation. The PI3K/Akt pathway (metabolic: glucose transport) is impaired while the MAPK/ERK pathway (mitogenic: steroidogenesis, proliferation) remains active. Ovarian theca cells therefore continue producing androgens in response to insulin, even as skeletal muscle and adipose tissue resist glucose disposal.",
+      "answer": "The assessment is incorrect. PMOS is diagnosed by Rotterdam criteria (2 of 3: anovulation, hyperandrogenism, PCOM) regardless of BMI. This patient meets 2 of 3 criteria (oligomenorrhea + biochemical hyperandrogenism). A 75g OGTT is recommended at diagnosis and every 1-3 years for ALL women with PMOS regardless of BMI, because lean PMOS women harbor intrinsic insulin resistance independent of adiposity.",
+      "explanation": "Lean PMOS accounts for approximately 20-30% of PMOS patients. These women have a post-receptor insulin signaling defect that is specific to the metabolic (glucose disposal) pathway while the mitogenic and steroidogenic pathways remain intact -- a phenomenon termed 'selective insulin resistance.' This means the ovary continues to respond to insulin as a co-gonadotropin, driving theca cell androgen production, even though peripheral tissues resist insulin-mediated glucose uptake. Consequently, lean PMOS patients develop hyperandrogenism and anovulation through the same fundamental mechanism as obese PMOS patients, though the metabolic burden is typically less severe. The 2023 international guideline explicitly mandates OGTT for all PMOS women regardless of BMI because fasting glucose alone misses 35-40% of glucose intolerance in this population. Lean PMOS women still have an approximately 40% lifetime risk of T2DM and carry CVD markers 2-3x higher than BMI-matched controls.",
+      "mechanism": "Selective insulin resistance in PMOS involves a tissue-specific post-binding defect in insulin receptor substrate (IRS) phosphorylation. The PI3K/Akt pathway (metabolic: glucose transport) is impaired while the MAPK/ERK pathway (mitogenic: steroidogenesis, proliferation) remains active. Ovarian theca cells therefore continue producing androgens in response to insulin, even as skeletal muscle and adipose tissue resist glucose disposal.",
       "keyNumbers": [
-        "20-30% of PCOS is lean",
+        "20-30% of PMOS is lean",
         "OGTT for ALL regardless of BMI",
         "Fasting glucose misses 35-40%",
         "~40% T2DM by 4th decade"
       ],
       "pearls": [
-        "Lean PCOS is NOT a milder variant -- selective insulin resistance drives hyperandrogenism through intact ovarian signaling",
-        "BMI is not a diagnostic criterion for PCOS under any classification system",
-        "CVD markers are 2-3x elevated even in lean PCOS vs. BMI-matched controls"
+        "Lean PMOS is NOT a milder variant -- selective insulin resistance drives hyperandrogenism through intact ovarian signaling",
+        "BMI is not a diagnostic criterion for PMOS under any classification system",
+        "CVD markers are 2-3x elevated even in lean PMOS vs. BMI-matched controls"
       ],
       "boardTrap": "The exam loves presenting a lean patient who 'cannot have PCOS.' Weight is not a diagnostic criterion. Equally common: assuming lean patients do not need metabolic screening.",
-      "edgeCases": "Some lean PCOS patients have phenotype D (anovulation + PCOM without hyperandrogenism), which carries the lowest metabolic risk profile. However, OGTT screening is still recommended.",
+      "edgeCases": "Some lean PMOS patients have phenotype D (anovulation + PCOM without hyperandrogenism), which carries the lowest metabolic risk profile. However, OGTT screening is still recommended.",
       "citations": [
         {
           "id": "ASRM-PCD-020",
@@ -67,11 +67,11 @@
   {
     "id": "D03-030",
     "domain": 3,
-    "subdomain": "OHSS in PCOS",
+    "subdomain": "OHSS in PMOS",
     "difficulty": 4,
     "type": "complication_management",
     "tags": [
-      "PCOS",
+      "PMOS",
       "OHSS",
       "IVF",
       "GnRH-antagonist",
@@ -79,19 +79,19 @@
       "complications"
     ],
     "front": {
-      "stem": "A 29-year-old woman with PCOS is undergoing IVF. On day 10 of stimulation, she has 28 follicles >=12 mm, estradiol 5,200 pg/mL. She was on a GnRH antagonist protocol.",
-      "question": "What is the most effective OHSS prevention strategy at this point, and why is PCOS the highest-risk group?",
+      "stem": "A 29-year-old woman with PMOS (formerly PCOS) is undergoing IVF. On day 10 of stimulation, she has 28 follicles >=12 mm, estradiol 5,200 pg/mL. She was on a GnRH antagonist protocol.",
+      "question": "What is the most effective OHSS prevention strategy at this point, and why is PMOS the highest-risk group?",
       "distractors": [
         "Use reduced-dose hCG trigger with fresh transfer because cabergoline provides the main OHSS protection in high responders",
         "Use cycle cancellation rather than agonist trigger because triggering is unsafe once estradiol exceeds 5000 pg/mL",
-        "Use IUI conversion rather than egg retrieval because multifollicular response in PCOS is safer outside IVF"
+        "Use IUI conversion rather than egg retrieval because multifollicular response in PMOS is safer outside IVF"
       ],
       "correctChoice": "Use a GnRH agonist trigger instead of hCG with freeze-all, removing the luteotropic effect of hCG that drives OHSS"
     },
     "back": {
-      "answer": "Use GnRH agonist trigger (e.g., leuprolide 1 mg) instead of hCG, combined with a freeze-all strategy. This eliminates the sustained luteotropic effect of hCG that drives OHSS. Cabergoline (0.5 mg daily for 8 days starting on trigger day) can be added as adjunctive prevention. PCOS patients are at highest OHSS risk because their large pool of antral follicles produces an exaggerated multifollicular response with supraphysiologic estradiol and VEGF levels.",
-      "explanation": "OHSS is an iatrogenic complication driven by hCG-mediated VEGF release from granulosa cells. PCOS ovaries contain a large reservoir of recruitable antral follicles, and these theca-lutein cells produce excessive VEGF when exposed to hCG. The GnRH agonist trigger works only in antagonist protocols because it induces an endogenous LH/FSH surge that is self-limited (24-36 hours) rather than the sustained LH receptor stimulation produced by exogenous hCG. This shorter luteal stimulus dramatically reduces VEGF expression and substantially reduces severe OHSS risk. Freeze-all is preferred in this high responder. Fresh transfer after agonist trigger requires adequate luteal support. ASRM reports reduced OHSS risk with metformin (pooled RR 0.44, 95% CI 0.26-0.77). The benefit applies to GnRH agonist protocols. Do not add metformin solely for OHSS prevention in this antagonist cycle. Low-dose step-up gonadotropin protocols (starting 37.5-75 IU/day) are the primary prevention strategy.",
-      "mechanism": "hCG binds the LH receptor on granulosa-lutein cells, upregulating VEGF expression. VEGF increases vascular permeability, causing third-space fluid shifts (ascites, pleural effusion). In PCOS, the excessive number of granulosa cells amplifies total VEGF production. GnRH agonist trigger induces a physiologic, self-limited LH surge without the prolonged receptor activation that drives sustained VEGF release.",
+      "answer": "Use GnRH agonist trigger (e.g., leuprolide 1 mg) instead of hCG, combined with a freeze-all strategy. This eliminates the sustained luteotropic effect of hCG that drives OHSS. Cabergoline (0.5 mg daily for 8 days starting on trigger day) can be added as adjunctive prevention. PMOS patients are at highest OHSS risk because their large pool of antral follicles produces an exaggerated multifollicular response with supraphysiologic estradiol and VEGF levels.",
+      "explanation": "OHSS is an iatrogenic complication driven by hCG-mediated VEGF release from granulosa cells. PMOS ovaries contain a large reservoir of recruitable antral follicles, and these theca-lutein cells produce excessive VEGF when exposed to hCG. The GnRH agonist trigger works only in antagonist protocols because it induces an endogenous LH/FSH surge that is self-limited (24-36 hours) rather than the sustained LH receptor stimulation produced by exogenous hCG. This shorter luteal stimulus dramatically reduces VEGF expression and substantially reduces severe OHSS risk. Freeze-all is preferred in this high responder. Fresh transfer after agonist trigger requires adequate luteal support. ASRM reports reduced OHSS risk with metformin (pooled RR 0.44, 95% CI 0.26-0.77). The benefit applies to GnRH agonist protocols. Do not add metformin solely for OHSS prevention in this antagonist cycle. Low-dose step-up gonadotropin protocols (starting 37.5-75 IU/day) are the primary prevention strategy.",
+      "mechanism": "hCG binds the LH receptor on granulosa-lutein cells, upregulating VEGF expression. VEGF increases vascular permeability, causing third-space fluid shifts (ascites, pleural effusion). In PMOS, the excessive number of granulosa cells amplifies total VEGF production. GnRH agonist trigger induces a physiologic, self-limited LH surge without the prolonged receptor activation that drives sustained VEGF release.",
       "keyNumbers": [
         "GnRH agonist trigger + freeze-all = near-zero severe OHSS",
         "hCG elimination half-life ~32-33 h",
@@ -103,7 +103,7 @@
         "Freeze-all is preferred with agonist trigger in high responders",
         "Cabergoline reduces OHSS via dopamine receptor-mediated VEGF suppression on granulosa cells"
       ],
-      "boardTrap": "GnRH agonist trigger cannot be used in a long GnRH agonist (lupron downregulation) protocol because the pituitary is already desensitized. The exam may present a PCOS patient on a long protocol who develops high response -- switching to agonist trigger is NOT an option.",
+      "boardTrap": "GnRH agonist trigger cannot be used in a long GnRH agonist (lupron downregulation) protocol because the pituitary is already desensitized. The exam may present a PMOS patient on a long protocol who develops high response -- switching to agonist trigger is NOT an option.",
       "edgeCases": "If a patient on antagonist protocol has already received hCG trigger and develops early OHSS, cabergoline can be started within 24 hours. If pregnancy results, OHSS may worsen due to rising endogenous hCG.",
       "citations": [
         {
@@ -136,7 +136,7 @@
     "difficulty": 3,
     "type": "pathophysiology",
     "tags": [
-      "PCOS",
+      "PMOS",
       "insulin-resistance",
       "selective-IR",
       "pathophysiology",
@@ -144,18 +144,18 @@
     ],
     "front": {
       "stem": "",
-      "question": "Explain the concept of 'selective insulin resistance' in PCOS and why hyperinsulinemia worsens hyperandrogenism despite peripheral insulin resistance.",
+      "question": "Explain the concept of 'selective insulin resistance' in PMOS (formerly PCOS) and why hyperinsulinemia worsens hyperandrogenism despite peripheral insulin resistance.",
       "distractors": [
-        "Treat insulin resistance in PCOS as a global signaling defect in which ovarian steroidogenesis is reduced alongside glucose uptake",
-        "Treat insulin resistance in PCOS as primarily hepatic, with preserved muscle glucose uptake and minimal ovarian insulin action",
-        "Treat insulin resistance in PCOS as ovarian insulin resistance, so hyperinsulinemia cannot directly worsen androgen excess"
+        "Treat insulin resistance in PMOS as a global signaling defect in which ovarian steroidogenesis is reduced alongside glucose uptake",
+        "Treat insulin resistance in PMOS as primarily hepatic, with preserved muscle glucose uptake and minimal ovarian insulin action",
+        "Treat insulin resistance in PMOS as ovarian insulin resistance, so hyperinsulinemia cannot directly worsen androgen excess"
       ],
-      "correctChoice": "Treat insulin resistance in PCOS as selective: impaired glucose transport in muscle, intact ovarian steroidogenic signalling"
+      "correctChoice": "Treat insulin resistance in PMOS as selective: impaired glucose transport in muscle, intact ovarian steroidogenic signalling"
     },
     "back": {
-      "answer": "In PCOS, insulin resistance is 'selective' -- the metabolic pathway (PI3K/Akt, responsible for glucose transport) is impaired in muscle and adipose tissue, while the mitogenic/steroidogenic pathway (MAPK/ERK) remains intact in the ovary. Compensatory hyperinsulinemia therefore fails to normalize glucose disposal but continues to stimulate ovarian theca cell androgen production, synergizing with LH to amplify testosterone synthesis. Additionally, hyperinsulinemia suppresses hepatic SHBG production, increasing bioavailable free testosterone.",
-      "explanation": "This dual-pathway dissociation is the central paradox of PCOS pathophysiology and explains why lean patients (with less adipose-driven insulin resistance) can still develop hyperandrogenism. The insulin receptor on theca cells has intact downstream signaling through the MAPK/ERK pathway, which upregulates CYP17A1 (the enzyme responsible for androgen biosynthesis). Simultaneously, insulin acts as a co-gonadotropin by potentiating LH-stimulated androgen production via increased LH receptor expression. The hepatic effect is equally critical: insulin suppresses SHBG synthesis in a dose-dependent manner, so hyperinsulinemia reduces SHBG and increases the fraction of free, biologically active testosterone. This creates a self-reinforcing cycle: hyperinsulinemia increases androgens, and androgens promote visceral adiposity, which worsens insulin resistance. Breaking this cycle is the rationale for insulin-sensitizing agents. In isolated anovulatory infertility due to PCOS, metformin can improve clinical pregnancy and live birth rates, although more effective ovulation induction agents are available.",
-      "mechanism": "Insulin signals through two major intracellular cascades: (1) PI3K/Akt (metabolic -- GLUT4 translocation, glucose uptake, glycogen synthesis) and (2) MAPK/ERK (mitogenic -- cell growth, steroidogenesis, gene expression). In PCOS, serine phosphorylation of IRS-1 selectively impairs the PI3K/Akt pathway while leaving MAPK/ERK intact. The same serine kinase may also directly phosphorylate P450c17 (CYP17A1), increasing its 17,20-lyase activity and androgen production.",
+      "answer": "In PMOS, insulin resistance is 'selective' -- the metabolic pathway (PI3K/Akt, responsible for glucose transport) is impaired in muscle and adipose tissue, while the mitogenic/steroidogenic pathway (MAPK/ERK) remains intact in the ovary. Compensatory hyperinsulinemia therefore fails to normalize glucose disposal but continues to stimulate ovarian theca cell androgen production, synergizing with LH to amplify testosterone synthesis. Additionally, hyperinsulinemia suppresses hepatic SHBG production, increasing bioavailable free testosterone.",
+      "explanation": "This dual-pathway dissociation is the central paradox of PMOS pathophysiology and explains why lean patients (with less adipose-driven insulin resistance) can still develop hyperandrogenism. The insulin receptor on theca cells has intact downstream signaling through the MAPK/ERK pathway, which upregulates CYP17A1 (the enzyme responsible for androgen biosynthesis). Simultaneously, insulin acts as a co-gonadotropin by potentiating LH-stimulated androgen production via increased LH receptor expression. The hepatic effect is equally critical: insulin suppresses SHBG synthesis in a dose-dependent manner, so hyperinsulinemia reduces SHBG and increases the fraction of free, biologically active testosterone. This creates a self-reinforcing cycle: hyperinsulinemia increases androgens, and androgens promote visceral adiposity, which worsens insulin resistance. Breaking this cycle is the rationale for insulin-sensitizing agents. In isolated anovulatory infertility due to PMOS, metformin can improve clinical pregnancy and live birth rates, although more effective ovulation induction agents are available.",
+      "mechanism": "Insulin signals through two major intracellular cascades: (1) PI3K/Akt (metabolic -- GLUT4 translocation, glucose uptake, glycogen synthesis) and (2) MAPK/ERK (mitogenic -- cell growth, steroidogenesis, gene expression). In PMOS, serine phosphorylation of IRS-1 selectively impairs the PI3K/Akt pathway while leaving MAPK/ERK intact. The same serine kinase may also directly phosphorylate P450c17 (CYP17A1), increasing its 17,20-lyase activity and androgen production.",
       "keyNumbers": [
         "SHBG suppression is insulin dose-dependent",
         "CYP17A1 activity increased by insulin",
@@ -206,26 +206,26 @@
     "difficulty": 3,
     "type": "yes_no_decision",
     "tags": [
-      "PCOS",
+      "PMOS",
       "metformin",
       "fertility",
       "decision",
       "board-trap"
     ],
     "front": {
-      "stem": "A 31-year-old woman with PCOS (BMI 32, oligomenorrhea, elevated testosterone) is trying to conceive. She asks whether metformin will help her get pregnant.",
+      "stem": "A 31-year-old woman with PMOS (BMI 32, oligomenorrhea, elevated testosterone) is trying to conceive. She asks whether metformin will help her get pregnant.",
       "question": "Is metformin indicated for improving fertility outcomes in this patient?",
       "distractors": [
         "Use metformin as the first-line fertility drug because obesity makes it more effective than letrozole for live birth",
         "Use metformin plus letrozole as the standard initial fertility regimen because combined therapy outperforms letrozole alone",
-        "Use metformin only after 6 months of lifestyle therapy because it does not improve ovulation or live birth in PCOS"
+        "Use metformin only after 6 months of lifestyle therapy because it does not improve ovulation or live birth in PMOS"
       ],
       "correctChoice": "Use letrozole first-line, because metformin alone is significantly less effective than letrozole or clomiphene"
     },
     "back": {
-      "answer": "Metformin is not the best first-line fertility agent. The 2023 guideline acknowledges that metformin CAN be used alone in anovulatory PCOS to improve clinical pregnancy and live birth, but letrozole and clomiphene are significantly MORE effective. In the PPCOS I trial, metformin alone achieved only 7.2% LBR vs. 22.5% for clomiphene. Letrozole is first-line for fertility. However, metformin IS indicated in this patient for METABOLIC reasons (BMI >=25, impaired insulin sensitivity). Metformin may be continued alongside for metabolic benefit. For OHSS prevention, consider metformin if she undergoes IVF with a long GnRH agonist protocol.",
-      "explanation": "This is the single most tested distinction in the PCOS domain. The PPCOS I trial (Legro et al. NEJM 2007, 626 women) showed metformin alone achieved 7.2% LBR vs. 22.5% for clomiphene. The 2023 guideline positions metformin as a second-line fertility option -- it can improve ovulation, clinical pregnancy, and live birth compared to placebo, but is significantly inferior to letrozole or clomiphene. The key is that metformin has real but modest fertility benefit, not zero benefit. The metabolic benefit is also real. The 2023 guideline recommends letrozole as first-line, with metformin as a valid but less effective alternative. Metformin's additional roles include OHSS risk reduction during IVF with GnRH agonist protocols (RR 0.44). Metformin has NOT been proven to prevent GDM or major obstetric complications in PCOS pregnancies per the 2023 guideline.",
-      "mechanism": "Metformin activates AMPK, reducing hepatic gluconeogenesis and improving peripheral insulin sensitivity. While hyperinsulinemia contributes to anovulation, correcting it with metformin produces modest improvements in ovulation rate and some improvement in live birth compared to placebo. However, the effect size is significantly smaller than with letrozole or clomiphene, suggesting PCOS infertility involves mechanisms beyond insulin-driven anovulation alone.",
+      "answer": "Metformin is not the best first-line fertility agent. The 2023 guideline acknowledges that metformin CAN be used alone in anovulatory PMOS (formerly PCOS) to improve clinical pregnancy and live birth, but letrozole and clomiphene are significantly MORE effective. In the PPCOS I trial, metformin alone achieved only 7.2% LBR vs. 22.5% for clomiphene. Letrozole is first-line for fertility. However, metformin IS indicated in this patient for METABOLIC reasons (BMI >=25, impaired insulin sensitivity). Metformin may be continued alongside for metabolic benefit. For OHSS prevention, consider metformin if she undergoes IVF with a long GnRH agonist protocol.",
+      "explanation": "This is the single most tested distinction in the PMOS domain. The PPCOS I trial (Legro et al. NEJM 2007, 626 women) showed metformin alone achieved 7.2% LBR vs. 22.5% for clomiphene. The 2023 guideline positions metformin as a second-line fertility option -- it can improve ovulation, clinical pregnancy, and live birth compared to placebo, but is significantly inferior to letrozole or clomiphene. The key is that metformin has real but modest fertility benefit, not zero benefit. The metabolic benefit is also real. The 2023 guideline recommends letrozole as first-line, with metformin as a valid but less effective alternative. Metformin's additional roles include OHSS risk reduction during IVF with GnRH agonist protocols (RR 0.44). Metformin has NOT been proven to prevent GDM or major obstetric complications in PMOS pregnancies per the 2023 guideline.",
+      "mechanism": "Metformin activates AMPK, reducing hepatic gluconeogenesis and improving peripheral insulin sensitivity. While hyperinsulinemia contributes to anovulation, correcting it with metformin produces modest improvements in ovulation rate and some improvement in live birth compared to placebo. However, the effect size is significantly smaller than with letrozole or clomiphene, suggesting PMOS infertility involves mechanisms beyond insulin-driven anovulation alone.",
       "keyNumbers": [
         "PPCOS I: metformin LBR 7.2%",
         "Clomiphene LBR 22.5%",
@@ -238,7 +238,7 @@
         "The exam tests whether candidates use metformin as first-line for fertility -- letrozole is always first-line"
       ],
       "boardTrap": "If the exam asks 'Is metformin indicated in this patient?' the answer depends on the clinical question. For FERTILITY: metformin can help but letrozole is first-line. For METABOLIC management: yes (BMI 32). Read the question carefully.",
-      "edgeCases": "In clomiphene-resistant PCOS, adding metformin to clomiphene may improve ovulation rates modestly, but switching to letrozole is the evidence-based approach per the 2023 guideline.",
+      "edgeCases": "In clomiphene-resistant PMOS, adding metformin to clomiphene may improve ovulation rates modestly, but switching to letrozole is the evidence-based approach per the 2023 guideline.",
       "citations": [
         {
           "id": "ASRM-PCD-020",
@@ -267,11 +267,11 @@
   {
     "id": "D03-033",
     "domain": 3,
-    "subdomain": "PCOS Diagnostic Criteria Evolution",
+    "subdomain": "PMOS Diagnostic Criteria Evolution",
     "difficulty": 3,
     "type": "guideline_evolution",
     "tags": [
-      "PCOS",
+      "PMOS",
       "Rotterdam",
       "NIH",
       "diagnostic-evolution",
@@ -280,7 +280,7 @@
     ],
     "front": {
       "stem": "",
-      "question": "Trace the evolution of PCOS diagnostic criteria from NIH 1990 through the 2023 international guideline update. What specific thresholds changed and why?",
+      "question": "Trace the evolution of PMOS diagnostic criteria from NIH 1990 through the 2023 international guideline update. What specific thresholds changed and why?",
       "distractors": [
         "Start with NIH 1990 using 2 of 3 features, expand Rotterdam 2003 to require all three, and keep FNPO at 12 in 2023",
         "Start with NIH 1990 using PCOM plus ovulatory dysfunction, align AE-PCOS 2006 with Rotterdam, and remove AMH from adult assessment in 2023",
@@ -290,8 +290,8 @@
     },
     "back": {
       "answer": "NIH 1990: required both hyperandrogenism AND anovulation (most restrictive). Rotterdam 2003: expanded to 2 of 3 (anovulation, hyperandrogenism, PCOM) -- adding PCOM as a criterion and creating 4 phenotypes. AE-PCOS Society 2006: mandated hyperandrogenism plus either anovulation or PCOM. 2023 International Guideline: reaffirmed Rotterdam but updated the FNPO threshold from >=12 to >=20 follicles per ovary (reflecting improved ultrasound resolution that was producing false-positive PCOM in up to 50% of healthy young women). Also introduced AMH as a PCOM surrogate in adults only.",
-      "explanation": "The evolution reflects progressive broadening of the diagnostic net balanced by threshold adjustments to maintain specificity. NIH 1990 identified only the most metabolically severe phenotypes (A and B). Rotterdam deliberately expanded the definition to include phenotype C (hyperandrogenism + PCOM) and phenotype D (anovulation + PCOM), recognizing that PCOS is a spectrum. The AE-PCOS Society compromise required hyperandrogenism, acknowledging that phenotype D (normal androgens) has uncertain metabolic significance. The 2023 FNPO threshold increase from 12 to 20 was driven by technology: modern high-frequency transvaginal probes (7-12 MHz) resolve 2-3 mm follicles invisible to 2003-era equipment, meaning the old threshold of 12 was no longer discriminatory. At the old cutoff, 40-50% of healthy young women met PCOM criteria on modern machines. The 2023 guideline further refined adolescent diagnosis to require only hyperandrogenism plus ovulatory dysfunction, advising against ultrasound and AMH for PCOM assessment in adolescents due to poor specificity during normal pubertal HPO axis maturation.",
-      "mechanism": "Each criterion revision reflects the tension between sensitivity (capturing the full PCOS spectrum) and specificity (avoiding overdiagnosis). Rotterdam maximizes sensitivity; NIH maximizes specificity for metabolic risk. The 2023 update improves PCOM specificity without changing the overall diagnostic framework.",
+      "explanation": "The evolution reflects progressive broadening of the diagnostic net balanced by threshold adjustments to maintain specificity. NIH 1990 identified only the most metabolically severe phenotypes (A and B). Rotterdam deliberately expanded the definition to include phenotype C (hyperandrogenism + PCOM) and phenotype D (anovulation + PCOM), recognizing that PMOS (formerly PCOS) is a spectrum. The AE-PCOS Society compromise required hyperandrogenism, acknowledging that phenotype D (normal androgens) has uncertain metabolic significance. The 2023 FNPO threshold increase from 12 to 20 was driven by technology: modern high-frequency transvaginal probes (7-12 MHz) resolve 2-3 mm follicles invisible to 2003-era equipment, meaning the old threshold of 12 was no longer discriminatory. At the old cutoff, 40-50% of healthy young women met PCOM criteria on modern machines. The 2023 guideline further refined adolescent diagnosis to require only hyperandrogenism plus ovulatory dysfunction, advising against ultrasound and AMH for PCOM assessment in adolescents due to poor specificity during normal pubertal HPO axis maturation.",
+      "mechanism": "Each criterion revision reflects the tension between sensitivity (capturing the full PMOS spectrum) and specificity (avoiding overdiagnosis). Rotterdam maximizes sensitivity; NIH maximizes specificity for metabolic risk. The 2023 update improves PCOM specificity without changing the overall diagnostic framework.",
       "keyNumbers": [
         "NIH: both required",
         "Rotterdam: 2 of 3",
@@ -299,7 +299,7 @@
         "40-50% false-positive at old threshold"
       ],
       "pearls": [
-        "The FNPO threshold change was technology-driven, not disease-driven -- PCOS itself did not change",
+        "The FNPO threshold change was technology-driven, not disease-driven -- PMOS itself did not change",
         "Phenotype D (anovulation + PCOM, no hyperandrogenism) is captured only by Rotterdam and carries the lowest metabolic risk",
         "AMH as PCOM surrogate in adults reflects the assay maturation that occurred between 2003 and 2023"
       ],
@@ -343,7 +343,7 @@
     "difficulty": 3,
     "type": "guideline_evolution",
     "tags": [
-      "PCOS",
+      "PMOS",
       "letrozole",
       "clomiphene",
       "PPCOS-II",
@@ -351,7 +351,7 @@
     ],
     "front": {
       "stem": "",
-      "question": "What trial established letrozole as first-line over clomiphene for PCOS ovulation induction, and what were the specific outcomes that drove the guideline change?",
+      "question": "What trial established letrozole as first-line over clomiphene for PMOS ovulation induction, and what were the specific outcomes that drove the guideline change?",
       "distractors": [
         "Cite PPCOS I as the head-to-head trial, with metformin outperforming clomiphene and establishing letrozole by extrapolation",
         "Cite AMIGOS as the defining trial, with letrozole improving clinical pregnancy but not live birth compared with clomiphene",
@@ -360,7 +360,7 @@
       "correctChoice": "Cite PPCOS II, with letrozole giving higher ovulation (61.7% vs 48.3%) and live birth (27.5% vs 19.1%) than clomiphene"
     },
     "back": {
-      "answer": "The PPCOS II trial (Legro et al. NEJM 2014, 750 women with PCOS) was the landmark RCT. Letrozole improved ovulation (61.7% vs. 48.3%) and cumulative live birth (27.5% vs. 19.1%, P=0.007) over clomiphene. Twin pregnancy rates did not differ significantly (3.4% vs. 7.4%). This was a head-to-head, double-blind, multicenter trial that replaced decades of clomiphene dominance as first-line treatment.",
+      "answer": "The PPCOS II trial (Legro et al. NEJM 2014, 750 women with PMOS [formerly PCOS]) was the landmark RCT. Letrozole improved ovulation (61.7% vs. 48.3%) and cumulative live birth (27.5% vs. 19.1%, P=0.007) over clomiphene. Twin pregnancy rates did not differ significantly (3.4% vs. 7.4%). This was a head-to-head, double-blind, multicenter trial that replaced decades of clomiphene dominance as first-line treatment.",
       "explanation": "Before PPCOS II, clomiphene citrate had been the undisputed first-line ovulation induction agent since 1967. Several smaller trials suggested letrozole equivalence or superiority, but the PPCOS II trial provided definitive Level A evidence. The trial design was rigorous: double-blind, multicenter, 750 women randomized to letrozole 2.5-7.5 mg or clomiphene 50-150 mg for up to 5 cycles with dose escalation for non-responders. The live birth advantage was clinically meaningful (8.4 absolute percentage points, NNT ~12 for one additional live birth). The lower multiple pregnancy rate with letrozole reflects its pharmacokinetic advantage: short half-life (48 hours vs. clomiphene's 5 days) allows normal negative feedback to resume, promoting monofollicular development. Notably, the PPCOS I trial (Legro et al. NEJM 2007) was a different study that compared clomiphene vs. metformin vs. both -- it did not include letrozole.",
       "mechanism": "Letrozole inhibits aromatase peripherally, reducing estrogen-mediated negative feedback at the hypothalamus. The resulting FSH rise is physiologic and self-limited due to letrozole's short half-life. Clomiphene blocks estrogen receptors centrally for 5+ days (long half-life), producing a more prolonged and less physiologic FSH elevation that increases multifollicular recruitment risk.",
       "keyNumbers": [
@@ -371,11 +371,11 @@
       ],
       "pearls": [
         "PPCOS I (2007) = metformin vs clomiphene. PPCOS II (2014) = letrozole vs clomiphene. Do not confuse them.",
-        "Letrozole remains off-label in the US (FDA-approved for breast cancer) but is ASRM first-line for PCOS",
+        "Letrozole remains off-label in the US (FDA-approved for breast cancer) but is ASRM first-line for PMOS",
         "The NNT of ~12 for letrozole over clomiphene means about 1 additional live birth per 12 women treated"
       ],
       "boardTrap": "The exam may reference 'the PPCOS trial' without specifying I or II. Know both: PPCOS I showed metformin is significantly inferior to clomiphene for fertility (LBR 7.2% vs 22.5%); PPCOS II established letrozole superiority over clomiphene.",
-      "edgeCases": "Letrozole is off-label and may not be covered by insurance in all settings. Clomiphene remains a reasonable second-line alternative. In clomiphene-resistant PCOS, switching to letrozole (rather than adding metformin) is the evidence-based approach.",
+      "edgeCases": "Letrozole is off-label and may not be covered by insurance in all settings. Clomiphene remains a reasonable second-line alternative. In clomiphene-resistant PMOS, switching to letrozole (rather than adding metformin) is the evidence-based approach.",
       "citations": [
         {
           "id": "ASRM-PCD-020",
@@ -406,38 +406,38 @@
     "difficulty": 3,
     "type": "yes_no_decision",
     "tags": [
-      "PCOS",
+      "PMOS",
       "sleep-apnea",
       "OSA",
       "screening",
       "decision"
     ],
     "front": {
-      "stem": "A 33-year-old woman with PCOS (BMI 35) reports daytime fatigue. Her husband notes loud snoring. She asks if sleep apnea testing is warranted.",
-      "question": "Should PCOS patients be screened for obstructive sleep apnea? What is the recommended approach?",
+      "stem": "A 33-year-old woman with PMOS (BMI 35) reports daytime fatigue. Her husband notes loud snoring. She asks if sleep apnea testing is warranted.",
+      "question": "Should PMOS patients be screened for obstructive sleep apnea? What is the recommended approach?",
       "distractors": [
-        "Screen only women with BMI above 40 for sleep apnea, because PCOS does not independently increase OSA risk",
-        "Screen with formal polysomnography as the initial test in all PCOS patients rather than symptom questions or questionnaires",
-        "Screen only after diabetes or hypertension develops, because daytime fatigue alone does not justify OSA evaluation in PCOS"
+        "Screen only women with BMI above 40 for sleep apnea, because PMOS does not independently increase OSA risk",
+        "Screen with formal polysomnography as the initial test in all PMOS patients rather than symptom questions or questionnaires",
+        "Screen only after diabetes or hypertension develops, because daytime fatigue alone does not justify OSA evaluation in PMOS"
       ],
-      "correctChoice": "Screen all PCOS patients for sleep apnea symptoms by questionnaire, and reserve polysomnography for confirmation"
+      "correctChoice": "Screen all PMOS patients for sleep apnea symptoms by questionnaire, and reserve polysomnography for confirmation"
     },
     "back": {
-      "answer": "YES. The 2023 international PCOS guideline recommends screening for OSA symptoms in all PCOS patients. Screen with symptom questions: snoring plus waking unrefreshed, daytime sleepiness, or fatigue. The Berlin questionnaire is an acceptable screening tool. Formal sleep study (polysomnography) is reserved for diagnosis confirmation after positive screening. PCOS increases OSA risk independent of BMI, though obesity amplifies the risk.",
-      "explanation": "OSA prevalence in PCOS is substantially higher than in BMI-matched controls, suggesting an independent androgen-mediated mechanism. Testosterone increases upper airway collapsibility and alters central respiratory drive. The association is clinically important because untreated OSA worsens insulin resistance, increases cardiovascular risk, and impairs quality of life -- all of which compound the existing metabolic burden of PCOS. The guideline takes a stepwise approach: symptom screening first (low cost, no false negatives for severe cases), then formal testing only for positive screens. This avoids the cost and access barriers of universal polysomnography while still capturing clinically significant OSA.",
+      "answer": "YES. The 2023 international PMOS guideline recommends screening for OSA symptoms in all PMOS patients. Screen with symptom questions: snoring plus waking unrefreshed, daytime sleepiness, or fatigue. The Berlin questionnaire is an acceptable screening tool. Formal sleep study (polysomnography) is reserved for diagnosis confirmation after positive screening. PMOS (formerly PCOS) increases OSA risk independent of BMI, though obesity amplifies the risk.",
+      "explanation": "OSA prevalence in PMOS is substantially higher than in BMI-matched controls, suggesting an independent androgen-mediated mechanism. Testosterone increases upper airway collapsibility and alters central respiratory drive. The association is clinically important because untreated OSA worsens insulin resistance, increases cardiovascular risk, and impairs quality of life -- all of which compound the existing metabolic burden of PMOS. The guideline takes a stepwise approach: symptom screening first (low cost, no false negatives for severe cases), then formal testing only for positive screens. This avoids the cost and access barriers of universal polysomnography while still capturing clinically significant OSA.",
       "mechanism": "Androgens increase pharyngeal fat deposition and upper airway collapsibility. Testosterone may also alter chemoreceptor sensitivity at the carotid body, reducing the ventilatory response to hypoxia. The resulting intermittent hypoxemia activates the sympathetic nervous system and increases oxidative stress, worsening insulin resistance through independent pathways.",
       "keyNumbers": [
-        "Screen ALL PCOS patients for OSA symptoms",
+        "Screen ALL PMOS patients for OSA symptoms",
         "Berlin questionnaire acceptable",
         "Polysomnography for confirmation only"
       ],
       "pearls": [
-        "OSA in PCOS is not solely obesity-driven -- androgens independently increase risk",
-        "Untreated OSA worsens insulin resistance, creating a vicious cycle with PCOS metabolic features",
+        "OSA in PMOS is not solely obesity-driven -- androgens independently increase risk",
+        "Untreated OSA worsens insulin resistance, creating a vicious cycle with PMOS metabolic features",
         "Step-wise screening (symptoms first, then polysomnography) is cost-effective"
       ],
-      "boardTrap": "The exam may present a lean PCOS patient with fatigue and ask whether OSA screening is indicated. Yes -- screening is for ALL PCOS patients regardless of BMI.",
-      "edgeCases": "CPAP treatment in PCOS patients with OSA has been shown to improve insulin sensitivity in small studies, though the effect on fertility outcomes is not established.",
+      "boardTrap": "The exam may present a lean PMOS patient with fatigue and ask whether OSA screening is indicated. Yes -- screening is for ALL PMOS patients regardless of BMI.",
+      "edgeCases": "CPAP treatment in PMOS patients with OSA has been shown to improve insulin sensitivity in small studies, though the effect on fertility outcomes is not established.",
       "citations": [
         {
           "id": "ASRM-PCD-020",
@@ -456,30 +456,30 @@
   {
     "id": "D03-036",
     "domain": 3,
-    "subdomain": "PCOS and Endometrial Cancer",
+    "subdomain": "PMOS and Endometrial Cancer",
     "difficulty": 3,
     "type": "multi_step",
     "tags": [
-      "PCOS",
+      "PMOS",
       "endometrial-cancer",
       "prevention",
       "progestogen",
       "multi-step"
     ],
     "front": {
-      "stem": "A 34-year-old woman with PCOS has had only 3 menstrual periods in the past year. She is not currently seeking fertility. Endometrial thickness on ultrasound is 14 mm.",
+      "stem": "A 34-year-old woman with PMOS (formerly PCOS) has had only 3 menstrual periods in the past year. She is not currently seeking fertility. Endometrial thickness on ultrasound is 14 mm.",
       "question": "Walk through the clinical reasoning: (1) What is her endometrial cancer risk? (2) Is routine endometrial cancer screening recommended? (3) What is the correct prevention strategy? (4) When should endometrial biopsy be considered?",
       "distractors": [
-        "Manage PCOS endometrial risk with annual transvaginal ultrasound screening and defer biopsy until postmenopausal bleeding occurs",
-        "Manage PCOS endometrial risk with metformin alone for cycle regulation and reserve progestogens for women pursuing pregnancy",
-        "Manage PCOS endometrial risk as low enough to avoid intervention unless atypical cells are seen on office cytology"
+        "Manage PMOS endometrial risk with annual transvaginal ultrasound screening and defer biopsy until postmenopausal bleeding occurs",
+        "Manage PMOS endometrial risk with metformin alone for cycle regulation and reserve progestogens for women pursuing pregnancy",
+        "Manage PMOS endometrial risk as low enough to avoid intervention unless atypical cells are seen on office cytology"
       ],
-      "correctChoice": "Manage PCOS endometrial risk by prevention, not routine screening, with progestogen withdrawal every 1-3 months"
+      "correctChoice": "Manage PMOS endometrial risk by prevention, not routine screening, with progestogen withdrawal every 1-3 months"
     },
     "back": {
-      "answer": "Step 1: Endometrial cancer risk is 2.7-fold increased in PCOS (driven by chronic unopposed estrogen from anovulation). Step 2: Routine endometrial cancer screening is NOT recommended per the 2023 guideline -- prevention is the strategy. Step 3: Prevention triad: (a) cycle regulation with progestogen withdrawal every 1-3 months (OCP, cyclic progesterone, or Mirena IUD), (b) weight management, and (c) ovulation induction if seeking fertility. Step 4: Endometrial biopsy should be considered for: excessive endometrial thickness, abnormal uterine bleeding patterns unresponsive to treatment, or prolonged amenorrhea (>3 months) without progestogen protection.",
-      "explanation": "PCOS produces chronic anovulation, meaning the endometrium is exposed to estrogen without the opposing effect of progesterone from a corpus luteum. This creates endometrial hyperplasia, which can progress to cancer. The 2.7-fold risk increase (Hardiman et al. Lancet 2003) sounds alarming but the absolute risk remains low in reproductive-age women, and PCOS-associated endometrial cancers are typically well-differentiated, early-stage, and carry a good prognosis. The 2023 guideline does NOT recommend routine screening because the incidence is too low to justify universal surveillance with biopsy or imaging. Instead, the strategy is prevention through regular progestogen exposure. The 14 mm endometrial thickness in this patient after months of anovulation warrants investigation because it may represent hyperplasia -- consider endometrial biopsy with histologic assessment and a withdrawal bleed.",
-      "mechanism": "Chronic estrogen stimulation without progesterone opposition drives endometrial glandular proliferation (simple hyperplasia) that can progress to complex hyperplasia with atypia and ultimately to type 1 (endometrioid) endometrial carcinoma. This follows the estrogen-driven 'type 1' endometrial cancer pathway. The PCOS-specific contribution is the absence of regular ovulation and corpus luteum formation.",
+      "answer": "Step 1: Endometrial cancer risk is 2.7-fold increased in PMOS (driven by chronic unopposed estrogen from anovulation). Step 2: Routine endometrial cancer screening is NOT recommended per the 2023 guideline -- prevention is the strategy. Step 3: Prevention triad: (a) cycle regulation with progestogen withdrawal every 1-3 months (OCP, cyclic progesterone, or Mirena IUD), (b) weight management, and (c) ovulation induction if seeking fertility. Step 4: Endometrial biopsy should be considered for: excessive endometrial thickness, abnormal uterine bleeding patterns unresponsive to treatment, or prolonged amenorrhea (>3 months) without progestogen protection.",
+      "explanation": "PMOS produces chronic anovulation, meaning the endometrium is exposed to estrogen without the opposing effect of progesterone from a corpus luteum. This creates endometrial hyperplasia, which can progress to cancer. The 2.7-fold risk increase (Hardiman et al. Lancet 2003) sounds alarming but the absolute risk remains low in reproductive-age women, and PMOS-associated endometrial cancers are typically well-differentiated, early-stage, and carry a good prognosis. The 2023 guideline does NOT recommend routine screening because the incidence is too low to justify universal surveillance with biopsy or imaging. Instead, the strategy is prevention through regular progestogen exposure. The 14 mm endometrial thickness in this patient after months of anovulation warrants investigation because it may represent hyperplasia -- consider endometrial biopsy with histologic assessment and a withdrawal bleed.",
+      "mechanism": "Chronic estrogen stimulation without progesterone opposition drives endometrial glandular proliferation (simple hyperplasia) that can progress to complex hyperplasia with atypia and ultimately to type 1 (endometrioid) endometrial carcinoma. This follows the estrogen-driven 'type 1' endometrial cancer pathway. The PMOS-specific contribution is the absence of regular ovulation and corpus luteum formation.",
       "keyNumbers": [
         "2.7-fold cancer risk increase",
         "Usually well-differentiated, good prognosis",
@@ -488,11 +488,11 @@
       ],
       "pearls": [
         "Prevention over surveillance -- the guideline explicitly recommends against routine endometrial cancer screening",
-        "Mirena IUD provides continuous progestogen protection and is an excellent option for PCOS patients not seeking fertility",
-        "PCOS does NOT increase ovarian or breast cancer risk -- only endometrial"
+        "Mirena IUD provides continuous progestogen protection and is an excellent option for PMOS patients not seeking fertility",
+        "PMOS does NOT increase ovarian or breast cancer risk -- only endometrial"
       ],
-      "boardTrap": "The exam may offer annual endometrial biopsy or annual ultrasound as an answer choice for PCOS endometrial cancer screening. Neither is recommended. Prevention (progestogen) is the correct strategy.",
-      "edgeCases": "In PCOS patients who refuse hormonal therapy and continue with prolonged amenorrhea, the threshold for biopsy should be lower. Metformin alone does NOT provide adequate endometrial protection.",
+      "boardTrap": "The exam may offer annual endometrial biopsy or annual ultrasound as an answer choice for PMOS endometrial cancer screening. Neither is recommended. Prevention (progestogen) is the correct strategy.",
+      "edgeCases": "In PMOS patients who refuse hormonal therapy and continue with prolonged amenorrhea, the threshold for biopsy should be lower. Metformin alone does NOT provide adequate endometrial protection.",
       "citations": [
         {
           "id": "ASRM-PCD-020",
@@ -523,14 +523,14 @@
     "difficulty": 3,
     "type": "yes_no_decision",
     "tags": [
-      "PCOS",
+      "PMOS",
       "AMH",
       "adolescent",
       "PCOM",
       "decision"
     ],
     "front": {
-      "stem": "A 16-year-old girl has oligomenorrhea and elevated testosterone. Her pediatrician ordered an AMH level, which returned at 8.2 ng/mL, and diagnosed PCOS based on hyperandrogenism plus 'elevated AMH as a PCOM surrogate.'",
+      "stem": "A 16-year-old girl has oligomenorrhea and elevated testosterone. Her pediatrician ordered an AMH level, which returned at 8.2 ng/mL, and diagnosed PMOS based on hyperandrogenism plus 'elevated AMH as a PCOM surrogate.'",
       "question": "Is AMH validated as a PCOM surrogate in adolescents?",
       "distractors": [
         "Use AMH as an adolescent PCOM surrogate because age-adjusted cutoffs make it equivalent to ultrasound for diagnosis",
@@ -540,22 +540,22 @@
       "correctChoice": "Use neither AMH nor ultrasound in adolescents, because diagnosis does not require ovarian morphology"
     },
     "back": {
-      "answer": "NO. AMH is NOT validated as a PCOM surrogate in adolescents. The 2023 guideline advises AGAINST using either ultrasound or AMH for PCOM assessment in adolescents due to poor specificity. More fundamentally, adolescent PCOS diagnosis does not require PCOM at all -- it requires only hyperandrogenism PLUS ovulatory dysfunction. Ovarian morphology is excluded from the adolescent diagnostic algorithm because normal pubertal physiology produces multi-follicular ovaries and physiologically elevated AMH.",
+      "answer": "NO. AMH is NOT validated as a PCOM surrogate in adolescents. The 2023 guideline advises AGAINST using either ultrasound or AMH for PCOM assessment in adolescents due to poor specificity. More fundamentally, adolescent PMOS diagnosis does not require PCOM at all -- it requires only hyperandrogenism PLUS ovulatory dysfunction. Ovarian morphology is excluded from the adolescent diagnostic algorithm because normal pubertal physiology produces multi-follicular ovaries and physiologically elevated AMH.",
       "explanation": "AMH levels peak between ages 20-25 and are normally elevated in healthy adolescents due to the large pool of growing follicles present during pubertal ovarian development. There are no validated adolescent-specific AMH cutoffs for PCOM diagnosis. A value of 8.2 ng/mL could be entirely physiologic in a 16-year-old. The 2023 guideline advises against using ultrasound or AMH in adolescents because ovarian morphology is not part of the adolescent diagnostic criteria. For this patient, correct diagnostic assessment requires clinical or biochemical hyperandrogenism (elevated testosterone here) and irregular cycles assessed by time since menarche (confirm timing), after exclusion of mimics. PCOM is not required and should not be assessed for diagnostic purposes in this age group.",
       "mechanism": "AMH is produced by granulosa cells of preantral and small antral follicles. In adolescents, the normal physiologic wave of primordial follicle recruitment produces a large cohort of AMH-secreting follicles, elevating AMH independent of any pathology. This pool gradually diminishes with age, which is why AMH peaks at 20-25 and declines thereafter.",
       "keyNumbers": [
         "AMH PCOM surrogate: adults ONLY",
         "AMH peaks age 20-25",
-        "Adolescent PCOS: hyperandrogenism + ovulatory dysfunction only; ultrasound/AMH not recommended",
+        "Adolescent PMOS (formerly PCOS): hyperandrogenism + ovulatory dysfunction only; ultrasound/AMH not recommended",
         "No validated adolescent AMH cutoff"
       ],
       "pearls": [
-        "AMH values in healthy adolescents overlap with PCOS values -- the test cannot discriminate",
+        "AMH values in healthy adolescents overlap with PMOS values -- the test cannot discriminate",
         "Even in adults, AMH as PCOM surrogate requires population- and assay-specific cutoffs (not standardized across platforms)",
         "AMH on hormonal contraceptives may be suppressed ~30% -- another source of error"
       ],
       "boardTrap": "The exam may present an adolescent with high AMH or multi-follicular ovaries and ask if PCOM criterion is met. The 2023 guideline advises against using ultrasound or AMH in adolescents -- PCOM is not part of the adolescent diagnostic criteria at all.",
-      "edgeCases": "Even if an adolescent has clearly enlarged ovarian volume, this finding should not be used to diagnose PCOS. Adolescent diagnosis requires only hyperandrogenism plus ovulatory dysfunction. The PCOM finding may prompt monitoring but does not contribute to the diagnosis.",
+      "edgeCases": "Even if an adolescent has clearly enlarged ovarian volume, this finding should not be used to diagnose PMOS. Adolescent diagnosis requires only hyperandrogenism plus ovulatory dysfunction. The PCOM finding may prompt monitoring but does not contribute to the diagnosis.",
       "citations": [
         {
           "id": "ASRM-PCD-020",
@@ -583,41 +583,41 @@
   {
     "id": "D03-038",
     "domain": 3,
-    "subdomain": "Spontaneous Ovulation in PCOS",
+    "subdomain": "Spontaneous Ovulation in PMOS",
     "difficulty": 3,
     "type": "edge_case",
     "tags": [
-      "PCOS",
+      "PMOS",
       "spontaneous-ovulation",
       "contraception",
       "anovulation",
       "edge-case"
     ],
     "front": {
-      "stem": "A 28-year-old woman with well-documented PCOS (Rotterdam phenotype A) tells you she does not need contraception because 'I have PCOS, so I don't ovulate.' She is not currently seeking pregnancy.",
-      "question": "Is this assumption safe? What does the evidence show about spontaneous ovulation in PCOS?",
+      "stem": "A 28-year-old woman with well-documented PMOS (Rotterdam phenotype A) tells you she does not need contraception because 'I have PCOS, so I don't ovulate.' She is not currently seeking pregnancy.",
+      "question": "Is this assumption safe? What does the evidence show about spontaneous ovulation in PMOS (formerly PCOS)?",
       "distractors": [
-        "Assume pregnancy risk is negligible in PCOS because ovulation is absent unless fertility treatment is being used",
+        "Assume pregnancy risk is negligible in PMOS because ovulation is absent unless fertility treatment is being used",
         "Assume contraception is optional unless she is taking spironolactone, because spontaneous ovulation occurs only rarely in phenotype A",
-        "Assume amenorrhea protects against conception in PCOS, because ovulation requires regular menstrual cycles"
+        "Assume amenorrhea protects against conception in PMOS, because ovulation requires regular menstrual cycles"
       ],
-      "correctChoice": "Assume pregnancy remains possible, because spontaneous ovulation occurs in up to 32% of PCOS cycles"
+      "correctChoice": "Assume pregnancy remains possible, because spontaneous ovulation occurs in up to 32% of PMOS cycles"
     },
     "back": {
-      "answer": "This assumption is NOT safe. Spontaneous ovulation occurs in up to 32% of PCOS cycles, even in women with documented oligoanovulation. PCOS is characterized by oligo-ovulation, not necessarily complete anovulation. Contraception is essential if pregnancy is not desired. Additionally, anti-androgen therapy (spironolactone, finasteride, cyproterone acetate) is teratogenic and absolutely requires reliable contraception.",
-      "explanation": "The 32% spontaneous ovulation rate comes from the Amsterdam consensus (ASRM-PCD-073) and reflects studies using serial progesterone measurements in PCOS women. Many PCOS patients have intermittent rather than absent ovulation -- cycles may be infrequent and unpredictable, but ovulation does occur. This is clinically important for two reasons: (1) unintended pregnancy risk is real and cannot be dismissed, and (2) anti-androgens carry a risk of undervirilization of a male fetus, making contraception a safety requirement, not merely a recommendation. The OCP serves a dual therapeutic purpose in this context: contraception plus cycle regulation and androgen suppression.",
-      "mechanism": "PCOS anovulation results from arrested folliculogenesis at the antral stage due to relative FSH deficiency and intra-ovarian androgen excess. However, this arrest is not absolute -- intermittent FSH surges (particularly after long anovulatory intervals where estrogen levels fluctuate) can occasionally rescue a dominant follicle and trigger ovulation. The longer the anovulatory interval, the more erratic and unpredictable ovulation becomes.",
+      "answer": "This assumption is NOT safe. Spontaneous ovulation occurs in up to 32% of PMOS cycles, even in women with documented oligoanovulation. PMOS is characterized by oligo-ovulation, not necessarily complete anovulation. Contraception is essential if pregnancy is not desired. Additionally, anti-androgen therapy (spironolactone, finasteride, cyproterone acetate) is teratogenic and absolutely requires reliable contraception.",
+      "explanation": "The 32% spontaneous ovulation rate comes from the Amsterdam consensus (ASRM-PCD-073) and reflects studies using serial progesterone measurements in PMOS women. Many PMOS patients have intermittent rather than absent ovulation -- cycles may be infrequent and unpredictable, but ovulation does occur. This is clinically important for two reasons: (1) unintended pregnancy risk is real and cannot be dismissed, and (2) anti-androgens carry a risk of undervirilization of a male fetus, making contraception a safety requirement, not merely a recommendation. The OCP serves a dual therapeutic purpose in this context: contraception plus cycle regulation and androgen suppression.",
+      "mechanism": "PMOS anovulation results from arrested folliculogenesis at the antral stage due to relative FSH deficiency and intra-ovarian androgen excess. However, this arrest is not absolute -- intermittent FSH surges (particularly after long anovulatory intervals where estrogen levels fluctuate) can occasionally rescue a dominant follicle and trigger ovulation. The longer the anovulatory interval, the more erratic and unpredictable ovulation becomes.",
       "keyNumbers": [
-        "Up to 32% of PCOS cycles have spontaneous ovulation",
+        "Up to 32% of PMOS cycles have spontaneous ovulation",
         "All anti-androgens are teratogenic"
       ],
       "pearls": [
-        "PCOS is oligo-ovulation, not necessarily anovulation -- a critical distinction for contraceptive counseling",
+        "PMOS is oligo-ovulation, not necessarily anovulation -- a critical distinction for contraceptive counseling",
         "Anti-androgen therapy requires contraception as a SAFETY mandate, not just a recommendation",
-        "OPK (urinary LH) may give false positives in PCOS due to tonically elevated LH levels"
+        "OPK (urinary LH) may give false positives in PMOS due to tonically elevated LH levels"
       ],
-      "boardTrap": "The exam may present a PCOS patient on spironolactone who becomes pregnant and ask about the teratogenic risk. The answer includes ambiguous genitalia in a male fetus (anti-androgen effect). This is preventable with reliable contraception.",
-      "edgeCases": "Even in amenorrheic PCOS patients (no periods for months), a single unpredictable ovulation can result in pregnancy. The absence of menstruation does not equal the absence of ovulation risk.",
+      "boardTrap": "The exam may present a PMOS patient on spironolactone who becomes pregnant and ask about the teratogenic risk. The answer includes ambiguous genitalia in a male fetus (anti-androgen effect). This is preventable with reliable contraception.",
+      "edgeCases": "Even in amenorrheic PMOS patients (no periods for months), a single unpredictable ovulation can result in pregnancy. The absence of menstruation does not equal the absence of ovulation risk.",
       "citations": [
         {
           "id": "ASRM-PCD-073",
@@ -1521,7 +1521,7 @@
     },
     "back": {
       "answer": "NO. ASRM guidelines explicitly state that ovarian reserve markers should NOT be used as a fertility test in women who are not infertile, should NOT be used to promote planned oocyte cryopreservation, and should NOT be used to screen women with untested fertility. The EAGER trial showed that women with AMH <1.0 ng/mL had SIMILAR cumulative pregnancy rates as women with normal AMH. The Time to Conceive study (750 women, ages 30-44) found that AMH <0.7 ng/mL did NOT predict reduced 6- or 12-cycle natural pregnancy rates. AMH predicts oocyte QUANTITY (IVF yield), not reproductive POTENTIAL.",
-      "explanation": "This scenario illustrates a growing problem in clinical practice: the misuse of AMH as a fertility crystal ball. The fundamental distinction is that AMH predicts ovarian reserve (the remaining oocyte pool) but NOT current reproductive capacity. A woman with low AMH may have fewer eggs remaining but the eggs she does produce can be perfectly competent. The EAGER trial enrolled women aged 30-44 who were attempting natural conception and found no difference in cumulative pregnancy rates between low (<1.0 ng/mL) and normal AMH groups. The Time to Conceive study confirmed this: low AMH and even high FSH did not predict reduced natural fertility. These are Grade A findings (multiple large prospective studies). The appropriate uses of AMH are: (1) counseling infertile patients about expected IVF response, (2) predicting poor response/cycle cancellation risk, and (3) contributing to the PCOM criteria in PCOS diagnosis (adults only). Decisions about fertility preservation should be based on AGE and REPRODUCTIVE PLANS, not AMH.",
+      "explanation": "This scenario illustrates a growing problem in clinical practice: the misuse of AMH as a fertility crystal ball. The fundamental distinction is that AMH predicts ovarian reserve (the remaining oocyte pool) but NOT current reproductive capacity. A woman with low AMH may have fewer eggs remaining but the eggs she does produce can be perfectly competent. The EAGER trial enrolled women aged 30-44 who were attempting natural conception and found no difference in cumulative pregnancy rates between low (<1.0 ng/mL) and normal AMH groups. The Time to Conceive study confirmed this: low AMH and even high FSH did not predict reduced natural fertility. These are Grade A findings (multiple large prospective studies). The appropriate uses of AMH are: (1) counseling infertile patients about expected IVF response, (2) predicting poor response/cycle cancellation risk, and (3) contributing to the PCOM criteria in PMOS (formerly PCOS) diagnosis (adults only). Decisions about fertility preservation should be based on AGE and REPRODUCTIVE PLANS, not AMH.",
       "mechanism": "AMH reflects the size of the recruitable follicle pool (preantral and small antral follicles). Natural fertility depends on producing ONE competent egg per cycle -- not on the total remaining pool. A woman with 50 remaining follicles may produce the same quality single egg as a woman with 500, because egg quality is primarily determined by age (meiotic competence), not pool size. This is why AMH predicts YIELD (quantity) but not QUALITY (pregnancy/LBR).",
       "keyNumbers": [
         "EAGER trial: low AMH = similar pregnancy rates",
@@ -1798,37 +1798,37 @@
     "type": "edge_case",
     "tags": [
       "STRAW",
-      "PCOS",
+      "PMOS",
       "hypothalamic-amenorrhea",
       "limitations",
       "staging"
     ],
     "front": {
-      "stem": "A 41-year-old woman with well-documented PCOS (diagnosed at age 24) now has cycles every 28-30 days (previously irregular at 45-90 days). FSH is 14 IU/L and AMH is 1.8 ng/mL. Her gynecologist states she is in 'STRAW Stage -3a because her cycles are shortening and FSH is rising.'",
+      "stem": "A 41-year-old woman with well-documented PMOS (diagnosed at age 24) now has cycles every 28-30 days (previously irregular at 45-90 days). FSH is 14 IU/L and AMH is 1.8 ng/mL. Her gynecologist states she is in 'STRAW Stage -3a because her cycles are shortening and FSH is rising.'",
       "question": "Is STRAW+10 staging appropriate for this patient? What confounding factors exist?",
       "distractors": [
-        "Assign STRAW Stage -3a because cycle normalization with rising FSH in PCOS reliably marks early menopausal transition",
+        "Assign STRAW Stage -3a because cycle normalization with rising FSH in PMOS reliably marks early menopausal transition",
         "Assign STRAW Stage -2 because any cycle-length change in a woman over 40 reflects menopausal transition",
-        "Avoid STRAW only because her AMH remains above the menopausal range; menstrual criteria still apply in PCOS"
+        "Avoid STRAW only because her AMH remains above the menopausal range; menstrual criteria still apply in PMOS"
       ],
-      "correctChoice": "Avoid STRAW staging, because its menstrual criteria do not apply in PCOS, where cycles regularize with age"
+      "correctChoice": "Avoid STRAW staging, because its menstrual criteria do not apply in PMOS, where cycles regularize with age"
     },
     "back": {
-      "answer": "NO. STRAW+10 menstrual cycle criteria are explicitly NOT applicable to women with PCOS, hypothalamic amenorrhea, or other conditions that independently affect cycle regularity. In this PCOS patient, the 'normalizing' cycles likely reflect the natural improvement in cycle regularity that occurs as PCOS women age (declining androgen levels, improving ovulatory function) -- not the onset of menopausal transition. The FSH of 14 IU/L is modestly elevated but cannot be interpreted the same way as in a woman without PCOS, because PCOS baseline FSH tends to be relatively suppressed by the high LH:FSH ratio. The AMH of 1.8 ng/mL is within normal range and does not support an advanced reproductive aging interpretation.",
-      "explanation": "PCOS fundamentally disrupts the menstrual cycle patterns that STRAW uses for staging. In PCOS, cycles may regularize with age as hyperandrogenism attenuates and relative FSH deficiency improves -- this is the OPPOSITE of the STRAW pattern where cycles become more variable before becoming regular again (in a shorter pattern). Applying STRAW to PCOS women would produce false staging: the improving regularity of PCOS would mimic 'peak reproductive' staging, while the FSH elevation could be misinterpreted as menopausal transition. The STRAW+10 authors explicitly excluded PCOS from the framework for this reason. In this patient, endocrine markers (AMH 1.8 ng/mL) are more reliable than menstrual patterns for assessing ovarian reserve. The guideline also specifies that after hysterectomy or endometrial ablation, endocrine markers should be used instead of menstrual patterns (wait >=3 months post-surgery before testing).",
-      "mechanism": "PCOS cycles regularize with age because declining ovarian androgen production (as the theca cell mass decreases with follicular depletion) reduces the intra-ovarian androgen excess that was arresting folliculogenesis. Additionally, decreasing AMH with age reduces the 'anti-FSH' effect of AMH on granulosa cells, allowing FSH to more effectively rescue dominant follicles. This is fundamentally different from the STRAW mechanism of increasing FSH due to diminishing inhibin B feedback.",
+      "answer": "NO. STRAW+10 menstrual cycle criteria are explicitly NOT applicable to women with PMOS (formerly PCOS), hypothalamic amenorrhea, or other conditions that independently affect cycle regularity. In this PMOS patient, the 'normalizing' cycles likely reflect the natural improvement in cycle regularity that occurs as PMOS women age (declining androgen levels, improving ovulatory function) -- not the onset of menopausal transition. The FSH of 14 IU/L is modestly elevated but cannot be interpreted the same way as in a woman without PMOS, because PMOS baseline FSH tends to be relatively suppressed by the high LH:FSH ratio. The AMH of 1.8 ng/mL is within normal range and does not support an advanced reproductive aging interpretation.",
+      "explanation": "PMOS fundamentally disrupts the menstrual cycle patterns that STRAW uses for staging. In PMOS, cycles may regularize with age as hyperandrogenism attenuates and relative FSH deficiency improves -- this is the OPPOSITE of the STRAW pattern where cycles become more variable before becoming regular again (in a shorter pattern). Applying STRAW to PMOS women would produce false staging: the improving regularity of PMOS would mimic 'peak reproductive' staging, while the FSH elevation could be misinterpreted as menopausal transition. The STRAW+10 authors explicitly excluded PMOS from the framework for this reason. In this patient, endocrine markers (AMH 1.8 ng/mL) are more reliable than menstrual patterns for assessing ovarian reserve. The guideline also specifies that after hysterectomy or endometrial ablation, endocrine markers should be used instead of menstrual patterns (wait >=3 months post-surgery before testing).",
+      "mechanism": "PMOS cycles regularize with age because declining ovarian androgen production (as the theca cell mass decreases with follicular depletion) reduces the intra-ovarian androgen excess that was arresting folliculogenesis. Additionally, decreasing AMH with age reduces the 'anti-FSH' effect of AMH on granulosa cells, allowing FSH to more effectively rescue dominant follicles. This is fundamentally different from the STRAW mechanism of increasing FSH due to diminishing inhibin B feedback.",
       "keyNumbers": [
-        "STRAW does NOT apply to: PCOS, hypothalamic amenorrhea, chronic illness",
+        "STRAW does NOT apply to: PMOS, hypothalamic amenorrhea, chronic illness",
         "Post-hysterectomy: wait >=3 months for endocrine staging",
-        "PCOS cycles may regularize with age (improved, not declining, function)"
+        "PMOS cycles may regularize with age (improved, not declining, function)"
       ],
       "pearls": [
-        "STRAW exclusions are absolute -- never apply menstrual-cycle-based staging to PCOS patients",
-        "In PCOS women, use AMH and AFC (not menstrual patterns or FSH) to assess ovarian reserve trajectory",
-        "Cycle regularization in aging PCOS is a sign of IMPROVING (not declining) ovulatory function"
+        "STRAW exclusions are absolute -- never apply menstrual-cycle-based staging to PMOS patients",
+        "In PMOS women, use AMH and AFC (not menstrual patterns or FSH) to assess ovarian reserve trajectory",
+        "Cycle regularization in aging PMOS is a sign of IMPROVING (not declining) ovulatory function"
       ],
-      "boardTrap": "The exam may present a PCOS patient with regularizing cycles and ask about STRAW staging. The correct answer is that STRAW is not applicable. Endocrine markers (AMH) should guide reserve assessment.",
-      "edgeCases": "When a PCOS patient eventually does develop true menopausal transition, AMH decline and sustained FSH elevation (>25 IU/L with amenorrhea >60 days) are the reliable indicators. Menstrual patterns remain unreliable throughout.",
+      "boardTrap": "The exam may present a PMOS patient with regularizing cycles and ask about STRAW staging. The correct answer is that STRAW is not applicable. Endocrine markers (AMH) should guide reserve assessment.",
+      "edgeCases": "When a PMOS patient eventually does develop true menopausal transition, AMH decline and sustained FSH elevation (>25 IU/L with amenorrhea >60 days) are the reliable indicators. Menstrual patterns remain unreliable throughout.",
       "citations": [
         {
           "id": "ASRM-PCD-072",
@@ -1946,7 +1946,7 @@
       "pearls": [
         "Always ask about hormonal contraceptive use before interpreting AMH -- a falsely low value can cause unnecessary panic",
         "Both AMH and AFC may be suppressed on OCP -- both primary markers are affected",
-        "3-month OCP washout before definitive AMH testing parallels the 3-month washout required for androgen testing in PCOS"
+        "3-month OCP washout before definitive AMH testing parallels the 3-month washout required for androgen testing in PMOS (formerly PCOS)"
       ],
       "boardTrap": "The exam may present a low AMH in a woman on OCP and ask for interpretation. The correct answer acknowledges the OCP confound and recommends re-testing off OCP.",
       "edgeCases": "Long-acting progestins (depot medroxyprogesterone, levonorgestrel IUD) may have variable effects on AMH. The data are less clear for progestin-only methods. When in doubt, interpret AMH drawn on any hormonal method with caution.",

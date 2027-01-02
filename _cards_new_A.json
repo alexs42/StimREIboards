@@ -284,7 +284,7 @@
       ],
       "pearls": [
         "WHO Type I patients also need luteal phase support with all gonadotropin OI cycles",
-        "For WHO Type II (PCOS) patients, GnRH agonist trigger IS appropriate and highly effective for OHSS prevention",
+        "For WHO Type II (PMOS [formerly PCOS]) patients, GnRH agonist trigger IS appropriate and highly effective for OHSS prevention",
         "Always check the WHO classification before selecting a trigger -- this is a board favorite"
       ],
       "boardTrap": "Common mistake: reflexively choosing GnRH agonist trigger whenever OHSS risk is present, without considering the patient's hypothalamic-pituitary axis status. WHO Type I patients cannot mount the LH surge needed for agonist trigger efficacy.",
@@ -705,7 +705,7 @@
     },
     "back": {
       "answer": "ASRM states that obesity should NOT be the sole criterion for denying treatment access, and no society-wide BMI threshold for ART exists. Pre-IVF weight loss has NOT improved live birth rates in ovulatory women. However, obesity increases miscarriage risk (OR 1.31, 95% CI 1.18-1.46), recurrent miscarriage risk (OR 1.75), and the euploid share of pregnancy losses (46-58% vs. 34-37% in non-obese). Bariatric surgery patients should defer pregnancy a minimum of 12-18 months post-procedure.",
-      "explanation": "This is a nuanced board topic that tests ethics, evidence, and clinical judgment simultaneously. While obesity increases anesthetic risk and reduces IVF success, ASRM permits program-specific BMI limits based solely on the ability to perform procedures safely. The euploid-loss data are particularly illuminating: a larger share of losses is euploid in women with obesity (46-58% vs. 34-37% on analysis of pregnancy losses), which suggests that higher BMI is a risk factor for miscarriage independent of embryo aneuploidy. Pre-IVF weight loss trials in ovulatory women have failed to show LBR improvement, though anovulatory women with PCOS do benefit from weight loss for ovulation restoration.",
+      "explanation": "This is a nuanced board topic that tests ethics, evidence, and clinical judgment simultaneously. While obesity increases anesthetic risk and reduces IVF success, ASRM permits program-specific BMI limits based solely on the ability to perform procedures safely. The euploid-loss data are particularly illuminating: a larger share of losses is euploid in women with obesity (46-58% vs. 34-37% on analysis of pregnancy losses), which suggests that higher BMI is a risk factor for miscarriage independent of embryo aneuploidy. Pre-IVF weight loss trials in ovulatory women have failed to show LBR improvement, though anovulatory women with PMOS (formerly PCOS) do benefit from weight loss for ovulation restoration.",
       "mechanism": "Obesity impairs endometrial receptivity through chronic low-grade inflammation, altered adipokine signaling (elevated leptin, reduced adiponectin), insulin resistance affecting endometrial decidualization, and altered steroid hormone metabolism. The higher euploid share of losses suggests an effect independent of embryo aneuploidy; donor-oocyte recipient analyses of an endometrial contribution are conflicting.",
       "keyNumbers": [
         "Miscarriage OR in obesity: 1.31 (95% CI 1.18-1.46)",
@@ -720,7 +720,7 @@
         "Pre-IVF weight loss shows no LBR benefit in ovulatory women specifically"
       ],
       "boardTrap": "Common mistake: imposing arbitrary BMI cutoffs as absolute contraindications to IVF. ASRM says obesity should not be the sole denial criterion. Another trap: recommending weight loss to improve LBR in ovulatory obese women -- the data do not support this.",
-      "edgeCases": "Anovulatory obese women with PCOS DO benefit from weight loss -- even 5-10% weight reduction can restore ovulation. The distinction between ovulatory and anovulatory populations is critical. Post-bariatric surgery patients need micronutrient monitoring and must wait 12-18 months before conception.",
+      "edgeCases": "Anovulatory obese women with PMOS DO benefit from weight loss -- even 5-10% weight reduction can restore ovulation. The distinction between ovulatory and anovulatory populations is critical. Post-bariatric surgery patients need micronutrient monitoring and must wait 12-18 months before conception.",
       "citations": [
         {
           "id": "ASRM-PCD-032",
@@ -1578,7 +1578,7 @@
       "implantation-paradox"
     ],
     "front": {
-      "stem": "An IVF program is considering implementing in vitro maturation (IVM) for PCOS patients to avoid stimulation-related OHSS. The embryologist asks whether ICSI should be used for all IVM oocytes, citing higher fertilization rates.",
+      "stem": "An IVF program is considering implementing in vitro maturation (IVM) for PMOS (formerly PCOS) patients to avoid stimulation-related OHSS. The embryologist asks whether ICSI should be used for all IVM oocytes, citing higher fertilization rates.",
       "question": "What is the IVM-ICSI paradox, and which insemination method produces better clinical outcomes for IVM oocytes?",
       "distractors": [
         "ICSI improves fertilization of IVM oocytes and remains the preferred insemination method because those gains carry through to live birth.",
@@ -1589,7 +1589,7 @@
     },
     "back": {
       "answer": "The IVM-ICSI paradox: ICSI produces significantly higher fertilization rates (69.3% vs. 37.7%) but LOWER implantation (14.8% vs. 24.2%) and clinical pregnancy rates (20.0% vs. 34.5%) compared to conventional IVF for IVM oocytes. Despite the intuitive logic of maximizing fertilization, conventional IVF appears to produce better clinical outcomes with IVM.",
-      "explanation": "This paradox is one of the most intellectually stimulating findings in ART biology. IVM oocytes that undergo conventional IVF may be self-selecting for higher developmental competence: only oocytes with complete cytoplasmic maturation (including cortical granule redistribution and zona receptor expression) can be fertilized by standard insemination. ICSI bypasses these selection mechanisms, allowing fertilization of oocytes with incomplete cytoplasmic maturation that then fail at later developmental stages. The IVM field is evolving, with ASRM noting that the first IVM pregnancy was reported in 1991 (Cha et al.) and subsequent work has established clinical protocols primarily for PCOS patients.",
+      "explanation": "This paradox is one of the most intellectually stimulating findings in ART biology. IVM oocytes that undergo conventional IVF may be self-selecting for higher developmental competence: only oocytes with complete cytoplasmic maturation (including cortical granule redistribution and zona receptor expression) can be fertilized by standard insemination. ICSI bypasses these selection mechanisms, allowing fertilization of oocytes with incomplete cytoplasmic maturation that then fail at later developmental stages. The IVM field is evolving, with ASRM noting that the first IVM pregnancy was reported in 1991 (Cha et al.) and subsequent work has established clinical protocols primarily for PMOS patients.",
       "mechanism": "In vitro matured oocytes complete nuclear maturation (meiosis I to MII) but may have incomplete cytoplasmic maturation (cortical granule positioning, mitochondrial redistribution, mRNA storage). Conventional IVF requires sperm binding to the zona pellucida and cumulus cell interaction, which depend on oocyte surface maturity markers. ICSI bypasses all extracellular selection, injecting sperm directly into oocytes regardless of cytoplasmic maturation status. The result: ICSI fertilizes more oocytes (including cytoplasmically immature ones) but these embryos have lower developmental competence, leading to the implantation/pregnancy paradox.",
       "keyNumbers": [
         "IVM + ICSI fertilization: 69.3%",
@@ -1601,7 +1601,7 @@
       ],
       "pearls": [
         "First IVM pregnancy: Cha et al. 1991",
-        "IVM primarily offered for PCOS patients to avoid OHSS",
+        "IVM primarily offered for PMOS patients to avoid OHSS",
         "The paradox demonstrates that fertilization rate alone is an insufficient outcome measure",
         "Cytoplasmic maturation is the key missing link -- nuclear maturity does not guarantee developmental competence"
       ],
@@ -1707,7 +1707,7 @@
       "hemoconcentration"
     ],
     "front": {
-      "stem": "A 28-year-old PCOS patient develops severe OHSS 10 days after embryo transfer (Hct 48%, WBC 28,000, ascites, bilateral pleural effusions, weight gain 3 kg in 24 hours). On day 3 of hospitalization, she develops sudden left arm pain and pallor with diminished radial pulse.",
+      "stem": "A 28-year-old PMOS (formerly PCOS) patient develops severe OHSS 10 days after embryo transfer (Hct 48%, WBC 28,000, ascites, bilateral pleural effusions, weight gain 3 kg in 24 hours). On day 3 of hospitalization, she develops sudden left arm pain and pallor with diminished radial pulse.",
       "question": "What is the thrombotic risk profile in severe OHSS, and why might this patient have an arterial rather than venous thrombotic event?",
       "distractors": [
         "Recognize severe OHSS as a venous-only thrombosis state; arterial limb ischemia should prompt a separate embolic workup.",
@@ -1768,7 +1768,7 @@
       "luteolysis"
     ],
     "front": {
-      "stem": "Step 1: A 26-year-old PCOS patient on an antagonist protocol has 22 follicles >=12 mm and E2 of 4,800 pg/mL on day of trigger decision.\n\nStep 2: You elect a GnRH agonist trigger. Post-retrieval, 28 oocytes are obtained. The patient wants a fresh embryo transfer.\n\nStep 3: The patient returns at day 9 post-retrieval with increasing abdominal distension, Hct 43%, and mild ascites on ultrasound despite the agonist trigger.",
+      "stem": "Step 1: A 26-year-old PMOS patient on an antagonist protocol has 22 follicles >=12 mm and E2 of 4,800 pg/mL on day of trigger decision.\n\nStep 2: You elect a GnRH agonist trigger. Post-retrieval, 28 oocytes are obtained. The patient wants a fresh embryo transfer.\n\nStep 3: The patient returns at day 9 post-retrieval with increasing abdominal distension, Hct 43%, and mild ascites on ultrasound despite the agonist trigger.",
       "question": "At each step, what are the evidence-based management decisions? Why can late-onset OHSS still occur after an agonist trigger?",
       "distractors": [
         "Choose hCG trigger plus freeze-all because avoiding pregnancy eliminates both early and late OHSS after the trigger.",
@@ -1778,7 +1778,7 @@
       "correctChoice": "Choose agonist trigger plus cabergoline, strongly favor freeze-all, and remember pregnancy after fresh transfer can still cause late OHSS."
     },
     "back": {
-      "answer": "Step 1: GnRH agonist trigger is correct for this high-risk patient (22 follicles, E2 4,800, PCOS). Also start cabergoline 0.5 mg/day for 8 days. Step 2: STRONGLY recommend freeze-all. Fresh transfer after agonist trigger has lower LBR (OR 0.47) due to rapid luteolysis, AND if she conceives, endogenous pregnancy hCG can trigger late-onset OHSS. If she insists on fresh transfer, intensive luteal support is mandatory (progesterone IM + E2). Step 3: This is late-onset OHSS driven by pregnancy hCG. Even with an agonist trigger, a conception restarts the hCG-VEGF cascade. Manage with hydration, monitoring, and consider paracentesis if symptoms worsen.",
+      "answer": "Step 1: GnRH agonist trigger is correct for this high-risk patient (22 follicles, E2 4,800, PMOS [formerly PCOS]). Also start cabergoline 0.5 mg/day for 8 days. Step 2: STRONGLY recommend freeze-all. Fresh transfer after agonist trigger has lower LBR (OR 0.47) due to rapid luteolysis, AND if she conceives, endogenous pregnancy hCG can trigger late-onset OHSS. If she insists on fresh transfer, intensive luteal support is mandatory (progesterone IM + E2). Step 3: This is late-onset OHSS driven by pregnancy hCG. Even with an agonist trigger, a conception restarts the hCG-VEGF cascade. Manage with hydration, monitoring, and consider paracentesis if symptoms worsen.",
       "explanation": "This multi-step scenario tests the most nuanced aspect of OHSS prevention: the GnRH agonist trigger substantially reduces early-onset OHSS (0% vs. 31% for any OHSS in a high-risk RCT) by inducing an endogenous LH/FSH surge instead of exogenous hCG. However, it does NOT prevent late-onset OHSS because that form is driven by pregnancy-derived hCG, not the trigger. The critical limitation of agonist trigger is rapid luteolysis: without the sustained hCG signal, the corpus luteum involutes, causing LBR OR 0.47 in fresh cycles without intensive luteal support. Freeze-all after an agonist trigger is the cleanest solution: it minimizes both early and late OHSS risk (no trigger hCG + no pregnancy hCG) while preserving comparable cumulative LBR. Agonist trigger followed by low-dose hCG (1,500 IU 35 hours after the trigger) with intensive luteal support is a compromise that balances OHSS prevention with fresh transfer feasibility: OHSS 5% vs. 14% (P=0.047) with comparable pregnancy rates.",
       "mechanism": "GnRH agonist trigger acts by inducing an endogenous LH/FSH surge (flare effect) that matures oocytes but is short-lived (~24-36 hours, vs. sustained LH-receptor stimulation from hCG with its longer half-life). Without sustained LH-like activity, the corpus luteum cannot maintain progesterone production beyond a few days, causing luteolysis. If freeze-all is performed, no pregnancy occurs, no endogenous hCG is produced, and OHSS risk approaches zero. If fresh transfer results in conception, the trophoblast-derived hCG restimulates the already-sensitized ovaries, triggering the VEGF-permeability cascade that characterizes late-onset OHSS.",
       "keyNumbers": [
@@ -1795,7 +1795,7 @@
         "In patients with hypothalamic suppression, if trigger-day LH is measured, an undetectable LH carries a 25% chance of suboptimal response (post-trigger LH <15)"
       ],
       "boardTrap": "Common mistake: believing agonist trigger eliminates all OHSS risk. It substantially reduces early-onset OHSS only. If the patient conceives from a fresh transfer, late-onset OHSS can still develop from pregnancy hCG. Another trap: performing fresh transfer without recognizing the luteolysis issue (OR 0.47).",
-      "edgeCases": "Low-dose hCG added to an agonist trigger reintroduces OHSS risk even at low doses -- with 1,000 IU given at trigger, moderate-to-severe OHSS was 8% vs. 0% with agonist alone in one retrospective study. Metformin may provide additional protection in PCOS patients on agonist protocols (RR 0.44) but is NOT effective in antagonist protocols.",
+      "edgeCases": "Low-dose hCG added to an agonist trigger reintroduces OHSS risk even at low doses -- with 1,000 IU given at trigger, moderate-to-severe OHSS was 8% vs. 0% with agonist alone in one retrospective study. Metformin may provide additional protection in PMOS patients on agonist protocols (RR 0.44) but is NOT effective in antagonist protocols.",
       "citations": [
         {
           "id": "ASRM-PCD-016",
@@ -1891,18 +1891,18 @@
       "late-onset"
     ],
     "front": {
-      "stem": "A 32-year-old Black woman with PCOS develops moderate OHSS after IVF (Hct 42%, ascites on ultrasound, 15 follicles at trigger). Her colleague, a 32-year-old White woman with the same follicle count, developed only mild symptoms. The first patient's OHSS progresses to severe grade over 48 hours.",
+      "stem": "A 32-year-old Black woman with PMOS develops moderate OHSS after IVF (Hct 42%, ascites on ultrasound, 15 follicles at trigger). Her colleague, a 32-year-old White woman with the same follicle count, developed only mild symptoms. The first patient's OHSS progresses to severe grade over 48 hours.",
       "question": "What do the data show about racial disparities in OHSS severity, and what other demographic risk factors beyond ovarian response modify OHSS risk?",
       "distractors": [
         "Recognize follicle count as the only meaningful OHSS predictor; racial differences disappear once AFC and estradiol are matched.",
         "Recognize age over 40 as lowering both OHSS incidence and complication severity because ovarian response is diminished.",
-        "Recognize Hispanic ethnicity as a stronger OHSS risk factor than Black race, especially when PCOS is present."
+        "Recognize Hispanic ethnicity as a stronger OHSS risk factor than Black race, especially when PMOS is present."
       ],
       "correctChoice": "Recognize higher OHSS risk in Black women and lower risk in Hispanic women; age over 40 raises complication severity more than incidence."
     },
     "back": {
       "answer": "Significant racial disparities exist: Black women have any-OHSS OR 1.88 and severe OHSS OR 2.93 versus White women. Hispanic women have lower risk (OR 0.79). Age >40 does not increase the overall incidence of OHSS but increases the risk of life-threatening complications among those who develop severe OHSS. The racial figures are observational associations (adjusted odds ratios from a SART registry cohort); ASRM considers markers of ovarian reserve better predictors of OHSS risk than demographics.",
-      "explanation": "The racial disparity in OHSS severity is an important board-level knowledge gap. The 2.93 for severe OHSS in Black women is an adjusted odds ratio from a SART registry cohort (214,219 cycles, 2004-2006); the reason for the disparity is not established, and ASRM finds insufficient evidence for a genetic predisposition to OHSS (Grade C). ASRM directs risk-reducing strategies at patients with elevated AMH, PCOS, and anticipated high oocyte yields and makes no race-specific stimulation recommendation. The age >40 finding is nuanced: older patients are less likely to develop OHSS (lower ovarian response) but when they do, complications are more severe (reduced cardiopulmonary and renal reserve). ASRM explicitly notes that ethnicity-based aneuploidy risk stratification is NOT indicated for PGT-A, but the OHSS racial data DO influence stimulation planning.",
+      "explanation": "The racial disparity in OHSS severity is an important board-level knowledge gap. The 2.93 for severe OHSS in Black women is an adjusted odds ratio from a SART registry cohort (214,219 cycles, 2004-2006); the reason for the disparity is not established, and ASRM finds insufficient evidence for a genetic predisposition to OHSS (Grade C). ASRM directs risk-reducing strategies at patients with elevated AMH, PMOS (formerly PCOS), and anticipated high oocyte yields and makes no race-specific stimulation recommendation. The age >40 finding is nuanced: older patients are less likely to develop OHSS (lower ovarian response) but when they do, complications are more severe (reduced cardiopulmonary and renal reserve). ASRM explicitly notes that ethnicity-based aneuploidy risk stratification is NOT indicated for PGT-A, but the OHSS racial data DO influence stimulation planning.",
       "mechanism": "The biological basis for racial OHSS disparities is not established. ASRM finds insufficient evidence that a genetic predisposition plays a role in OHSS (Grade C), citing a small case-control study of the FSH receptor N680S variant and a case series of FLT4 variants. The age interaction likely reflects decreased physiologic reserve: reduced albumin production capacity, lower cardiac output, and diminished renal function in older patients make the same degree of capillary leak produce more severe clinical consequences.",
       "keyNumbers": [
         "Black women: any OHSS OR 1.88, severe OR 2.93 vs. White",
@@ -1913,11 +1913,11 @@
       "pearls": [
         "OHSS racial disparities are observational registry associations; ovarian reserve markers are better predictors",
         "Age >40 paradox: lower OHSS incidence but higher complication severity",
-        "Demographics give preliminary risk stratification; prevention is directed by AMH, PCOS, and anticipated oocyte yield",
-        "PCOS is consistently associated with higher OHSS incidence across all racial groups"
+        "Demographics give preliminary risk stratification; prevention is directed by AMH, PMOS, and anticipated oocyte yield",
+        "PMOS is consistently associated with higher OHSS incidence across all racial groups"
       ],
       "boardTrap": "Common mistake: ignoring demographic associations altogether, or treating them as stronger predictors than ovarian reserve markers. Demographics provide preliminary risk stratification; AMH, AFC, and ovarian response are the better predictors and direct prevention.",
-      "edgeCases": "In a Black patient with PCOS, AFC >24, and AMH >10 ng/mL, the compounded risk may warrant the most aggressive prevention: antagonist protocol, agonist trigger, freeze-all, AND cabergoline. The indication rests on her PCOS, AFC, and AMH; ASRM makes no race-specific prevention recommendation.",
+      "edgeCases": "In a Black patient with PMOS, AFC >24, and AMH >10 ng/mL, the compounded risk may warrant the most aggressive prevention: antagonist protocol, agonist trigger, freeze-all, AND cabergoline. The indication rests on her PMOS, AFC, and AMH; ASRM makes no race-specific prevention recommendation.",
       "citations": [
         {
           "id": "ASRM-PCD-016",
@@ -1949,17 +1949,17 @@
       "follitropin-delta"
     ],
     "front": {
-      "stem": "A 30-year-old with PCOS (AMH 8.5 ng/mL, BMI 24) is about to start her first IVF cycle. The standard starting dose at your clinic is 225 IU FSH/day. The attending asks whether the dose should be individualized based on her risk profile.",
+      "stem": "A 30-year-old with PMOS (AMH 8.5 ng/mL, BMI 24) is about to start her first IVF cycle. The standard starting dose at your clinic is 225 IU FSH/day. The attending asks whether the dose should be individualized based on her risk profile.",
       "question": "Is individualized gonadotropin dosing recommended for OHSS prevention, and what evidence supports lower starting doses?",
       "distractors": [
-        "Use fixed 225 IU starts in PCOS because aggressive early recruitment reduces later OHSS and shortens stimulation.",
+        "Use fixed 225 IU starts in PMOS because aggressive early recruitment reduces later OHSS and shortens stimulation.",
         "Use individualized dosing only after the first IVF cycle fails, because baseline AMH and BMI do not predict OHSS reliably.",
         "Use oral agents only after gonadotropin failure, because combining them with IVF stimulation raises rather than lowers OHSS."
       ],
       "correctChoice": "Use individualized FSH dosing in high-risk patients; 100 to <150 IU starts and AMH/weight-based algorithms lower OHSS without hurting live birth."
     },
     "back": {
-      "answer": "Yes, individualized gonadotropin dosing is recommended for OHSS prevention (Grade B). Multiple approaches are supported: (1) Follitropin delta individualized by AMH/body weight produced 50% lower moderate-severe OHSS versus follitropin alpha. (2) Low starting dose (100 IU/day) versus standard (150 IU/day): OHSS 5.2% vs. 11.8% (RR 0.44) with no LBR difference. (3) Oral agents (letrozole/clomiphene) combined with lower gonadotropin doses: OHSS OR 0.21 versus gonadotropins alone. For this patient with AMH 8.5 ng/mL and PCOS, a reduced starting dose of 100 to <150 IU is appropriate.",
+      "answer": "Yes, individualized gonadotropin dosing is recommended for OHSS prevention (Grade B). Multiple approaches are supported: (1) Follitropin delta individualized by AMH/body weight produced 50% lower moderate-severe OHSS versus follitropin alpha. (2) Low starting dose (100 IU/day) versus standard (150 IU/day): OHSS 5.2% vs. 11.8% (RR 0.44) with no LBR difference. (3) Oral agents (letrozole/clomiphene) combined with lower gonadotropin doses: OHSS OR 0.21 versus gonadotropins alone. For this patient with AMH 8.5 ng/mL and PMOS (formerly PCOS), a reduced starting dose of 100 to <150 IU is appropriate.",
       "explanation": "Gonadotropin dosing is the first-line modifiable factor in OHSS prevention. The traditional approach of fixed high doses (225 IU) developed in an era before AMH-based risk stratification. Current evidence supports multiple dose-reduction strategies, all of which reduce OHSS without compromising pregnancy rates. The oral agent co-stimulation approach is particularly efficient: adding letrozole or clomiphene allows lower gonadotropin doses while maintaining an adequate number of follicles, with OHSS OR 0.21. For high-risk patients like this one, the combination of individualized low-dose gonadotropins + antagonist protocol + agonist trigger + freeze-all represents the maximum prevention strategy.",
       "mechanism": "OHSS risk is directly proportional to the degree of multifollicular development, which is primarily driven by gonadotropin dose. Higher doses recruit more antral follicles into the growing pool, each producing estradiol and VEGF after luteinization. The dose-response relationship is not linear -- it follows a sigmoidal curve where small dose increases above the individual's threshold produce dramatic increases in follicle recruitment. Individualized dosing aims to find the minimum effective dose for adequate (not maximal) follicular development. Oral agents contribute by raising the FSH threshold through different mechanisms (clomiphene blocks estrogen feedback; letrozole reduces estrogen production), allowing lower exogenous FSH dosing.",
       "keyNumbers": [
@@ -1972,7 +1972,7 @@
       "pearls": [
         "Individualized dosing is both effective and cost-saving -- fewer monitoring visits, less medication",
         "The combination of oral agent + low-dose gonadotropin achieves 80% OHSS reduction (OR 0.21)",
-        "Metformin in PCOS: effective for OHSS prevention in agonist protocols (RR 0.44) but NOT in antagonist protocols",
+        "Metformin in PMOS: effective for OHSS prevention in agonist protocols (RR 0.44) but NOT in antagonist protocols",
         "hCG dose reduction should NOT be relied upon as primary prevention"
       ],
       "boardTrap": "Common mistake: using a fixed high starting dose for all patients regardless of AMH/AFC. Another trap: relying on hCG dose reduction as a primary OHSS prevention strategy -- ASRM says this is NOT reliable (Grade C).",
@@ -2090,7 +2090,7 @@
         "IV albumin pregnancy effect: OR 0.72 (detrimental)",
         "Coasting: Grade C (NOT primary strategy)",
         "Aspirin: mixed results (NOT recommended)",
-        "Glucocorticoids: no significant reduction in PCOS (NOT recommended)",
+        "Glucocorticoids: no significant reduction in PMOS (NOT recommended)",
         "Metformin: NOT effective in antagonist protocols"
       ],
       "pearls": [
@@ -2267,7 +2267,7 @@
     },
     "back": {
       "answer": "BRCA carriers: fertility treatment is NOT associated with increased cancer risk. This patient can be reassured. In women with subfertility, higher cumulative clomiphene exposure (>2,000 mg or >7 cycles) was associated with increased endometrial cancer risk (RR 1.69). Her 6 cycles falls short of the >7-cycle exposure, although whether she exceeded 2,000 mg depends on the dose she took. Gonadotropins are NOT associated with increased risk of invasive ovarian, breast, endometrial, thyroid, colon, or cervical cancer. Ovarian cancer: there may be a small increase (~3 more cases per 100,000 person-years) confounded by underlying infertility, endometriosis, and nulliparity. Breast cancer: NO increased risk with ART.",
-      "explanation": "This question addresses two common patient concerns simultaneously. For BRCA carriers specifically, the data are reassuring: multiple studies have shown no increased cancer risk from ovarian stimulation, likely because the gonadotropin exposure is brief compared to the decades of endogenous hormonal cycling. The clomiphene concern is real but dose-dependent: the antiestrogen effect on the endometrium, when prolonged, may promote unopposed endometrial proliferation during non-treatment cycles. The general ART-cancer association is heavily confounded: infertile women have underlying risk factors (nulliparity, endometriosis, PCOS, chronic anovulation) that independently increase cancer risk, making it difficult to isolate the drug effect.",
+      "explanation": "This question addresses two common patient concerns simultaneously. For BRCA carriers specifically, the data are reassuring: multiple studies have shown no increased cancer risk from ovarian stimulation, likely because the gonadotropin exposure is brief compared to the decades of endogenous hormonal cycling. The clomiphene concern is real but dose-dependent: the antiestrogen effect on the endometrium, when prolonged, may promote unopposed endometrial proliferation during non-treatment cycles. The general ART-cancer association is heavily confounded: infertile women have underlying risk factors (nulliparity, endometriosis, PMOS [formerly PCOS], chronic anovulation) that independently increase cancer risk, making it difficult to isolate the drug effect.",
       "mechanism": "Clomiphene is a selective estrogen receptor modulator (SERM) that occupies estrogen receptors in the hypothalamus, blocking negative feedback and increasing GnRH/FSH secretion. In the endometrium, prolonged antiestrogen effect may paradoxically promote proliferation by sensitizing the endometrium to subsequent estrogen exposure during non-treatment cycles, or by promoting endometrial atypical hyperplasia through chronic hormonal disruption. Gonadotropins do not have direct oncogenic effects; the transient supraphysiologic estradiol during stimulation has not been shown to promote malignant transformation in ovarian or breast tissue.",
       "keyNumbers": [
         "BRCA carriers: fertility treatment NOT associated with increased cancer risk",
@@ -2386,7 +2386,7 @@
       "grade-A-strategies"
     ],
     "front": {
-      "stem": "Step 1: A 29-year-old with PCOS (AMH 12.4 ng/mL, AFC 38) is about to start her first IVF cycle.\n\nStep 2: Stimulation is planned.\n\nStep 3: On day of trigger, she has 24 follicles >=12 mm and E2 of 5,200 pg/mL.\n\nStep 4: Post-retrieval (30 oocytes), she is being managed.",
+      "stem": "Step 1: A 29-year-old with PMOS (AMH 12.4 ng/mL, AFC 38) is about to start her first IVF cycle.\n\nStep 2: Stimulation is planned.\n\nStep 3: On day of trigger, she has 24 follicles >=12 mm and E2 of 5,200 pg/mL.\n\nStep 4: Post-retrieval (30 oocytes), she is being managed.",
       "question": "At each step, what prevention strategies should be implemented? List the five Grade A/Strong OHSS prevention strategies and their evidence.",
       "distractors": [
         "Start with standard-dose agonist stimulation, then reduce hCG dose at trigger and add metformin after retrieval if needed.",
@@ -2397,7 +2397,7 @@
     },
     "back": {
       "answer": "Step 1 (Pre-cycle): Risk-stratify using AMH >10 (>3-fold risk) and AFC >24 (8.6% vs. 2.2% OHSS). Select antagonist protocol (Grade A, OR 0.61). Consider low-dose gonadotropin start (100 IU, RR 0.44 for OHSS) or oral agent co-stimulation (OR 0.21). Step 2 (Stimulation): Monitor closely; individualized dosing with AMH/body weight (follitropin delta: 50% less moderate-severe OHSS). Step 3 (Trigger): GnRH agonist trigger (Grade A, 0% vs. 31% OHSS). Start cabergoline 0.5 mg/day for 8 days (Grade A, RR 0.38). Plan freeze-all (Grade A, OR 0.26). Step 4 (Post-retrieval): Confirm freeze-all. Ensure adequate luteal support only if fresh transfer insisted upon (Grade A). Monitor for late-onset OHSS if pregnancy in fresh cycle.\n\nThe five Grade A strategies: (1) GnRH antagonist over agonist protocol, (2) GnRH agonist trigger, (3) Adequate luteal support with agonist trigger, (4) Cabergoline starting trigger day x 8 days, (5) Freeze-all for high-risk patients.",
-      "explanation": "This card synthesizes the entire OHSS prevention algorithm into a temporal sequence. The key principle is that prevention is a multi-layered strategy implemented at every decision point, not a single intervention. Pre-cycle risk stratification determines protocol selection. Stimulation dosing is individualized. At trigger, the most impactful decisions are made (trigger type, freeze-all). Post-retrieval monitoring catches the patients who develop OHSS despite prevention. Each Grade A strategy reduces OHSS independently, and they are additive when combined. This patient (AMH 12.4, AFC 38, PCOS) represents maximum risk and warrants maximum prevention at every step.",
+      "explanation": "This card synthesizes the entire OHSS prevention algorithm into a temporal sequence. The key principle is that prevention is a multi-layered strategy implemented at every decision point, not a single intervention. Pre-cycle risk stratification determines protocol selection. Stimulation dosing is individualized. At trigger, the most impactful decisions are made (trigger type, freeze-all). Post-retrieval monitoring catches the patients who develop OHSS despite prevention. Each Grade A strategy reduces OHSS independently, and they are additive when combined. This patient (AMH 12.4, AFC 38, PMOS [formerly PCOS]) represents maximum risk and warrants maximum prevention at every step.",
       "mechanism": "The five Grade A strategies target different nodes in the OHSS cascade: (1) Antagonist protocols allow flexible trigger timing without premature LH surge; (2) Agonist trigger avoids exogenous hCG (the primary driver of OHSS) by inducing a short-lived endogenous LH surge; (3) Luteal support overcomes the rapid luteolysis from agonist trigger if fresh transfer is performed; (4) Cabergoline blocks VEGFR-2 phosphorylation via D2R signaling; (5) Freeze-all eliminates pregnancy-derived hCG, preventing late-onset OHSS. Together, they address both early and late OHSS pathways.",
       "keyNumbers": [
         "Antagonist vs. agonist protocol: OHSS OR 0.61",
@@ -2603,26 +2603,26 @@
       "2025",
       "COS",
       "myo-inositol",
-      "PCOS",
+      "PMOS",
       "adjunct-therapy",
       "add-ons"
     ],
     "front": {
-      "stem": "A 30-year-old with PCOS undergoing IVF asks about myo-inositol supplementation. She read online that it improves egg quality and IVF outcomes. Her friend with unexplained infertility also wants to try it.",
+      "stem": "A 30-year-old with PMOS (formerly PCOS) undergoing IVF asks about myo-inositol supplementation. She read online that it improves egg quality and IVF outcomes. Her friend with unexplained infertility also wants to try it.",
       "question": "What does the 2025 ESHRE COS guideline recommend regarding myo-inositol for women undergoing IVF? How does the recommendation strength differ by population?",
       "distractors": [
-        "ESHRE 2025 recommends myo-inositol for PCOS but not for non-PCOS women, because insulin-signaling benefits translate into higher live birth.",
+        "ESHRE 2025 recommends myo-inositol for PMOS but not for non-PMOS women, because insulin-signaling benefits translate into higher live birth.",
         "ESHRE 2025 recommends myo-inositol mainly for low responders, because mitochondrial effects improve mature oocyte yield.",
         "ESHRE 2025 gives myo-inositol an amber add-on rating for all IVF patients because the evidence is promising but incomplete."
       ],
-      "correctChoice": "ESHRE 2025 does not recommend myo-inositol for IVF outcomes in PCOS, low responders, or non-PCOS women."
+      "correctChoice": "ESHRE 2025 does not recommend myo-inositol for IVF outcomes in PMOS, low responders, or non-PMOS women."
     },
     "back": {
-      "answer": "ESHRE 2025 issues 3 new negative recommendations: (1) myo-inositol is probably NOT recommended for PCOS (Conditional, very low quality); (2) NOT recommended for low responders (Strong, moderate quality); (3) NOT recommended for non-PCOS women (Strong, moderate quality). The key evidence is the Showell 2018 Cochrane showing no LBR difference with myo-inositol vs folic acid in PCOS (OR 2.42, 95% CI 0.75-7.83, only 84 women). For non-PCOS women, Lisi 2012 showed fewer MII oocytes with myo-inositol. ESHRE states there is 'no biological rationale' for myo-inositol in non-PCOS and low responder populations.",
-      "explanation": "This is a high-yield board topic because myo-inositol is heavily marketed directly to patients, yet no major guideline society recommends it. The PCOS recommendation is Conditional (not Strong) because of a theoretical biological rationale — inositol mediates insulin signaling and could theoretically reduce hyperandrogenism — but the clinical evidence is profoundly underpowered (84 women in the Cochrane). The wide confidence interval (0.75-7.83) means the point estimate of OR 2.42 is statistically meaningless. For non-PCOS women and low responders, the recommendation is Strong because there is neither biological rationale nor clinical evidence. ASRM has not specifically addressed myo-inositol in IVF. ESHRE's add-ons guideline (GL-012) also does not separately evaluate myo-inositol, making the COS 2025 the definitive source.",
-      "mechanism": "Myo-inositol is a precursor of phosphatidylinositol, which participates in the PI3K/Akt signaling cascade downstream of the insulin receptor. In PCOS, where insulin resistance drives hyperandrogenism, the theoretical rationale is that supplemental myo-inositol could restore insulin sensitivity and secondarily improve follicular steroidogenesis. However, this intracellular signaling rationale has not translated into measurable clinical benefit in IVF outcomes. The lack of effect likely reflects that systemic oral supplementation does not meaningfully alter intrafollicular inositol concentrations.",
-      "boardTrap": "The trap is confusing 'biological rationale exists' with 'clinical benefit demonstrated.' Myo-inositol has a plausible mechanism in PCOS through insulin signaling, but plausibility is not evidence. The board expects you to distinguish theoretical pathways from proven clinical outcomes.",
-      "edgeCases": "In the context of PCOS management outside of IVF (e.g., menstrual regularity, metabolic parameters), some evidence supports myo-inositol supplementation. The ESHRE 2025 negative recommendations are specific to IVF/ICSI outcomes (LBR, oocyte yield). Do not extrapolate the IVF-specific rejection to all clinical contexts.",
+      "answer": "ESHRE 2025 issues 3 new negative recommendations: (1) myo-inositol is probably NOT recommended for PMOS (Conditional, very low quality); (2) NOT recommended for low responders (Strong, moderate quality); (3) NOT recommended for non-PMOS women (Strong, moderate quality). The key evidence is the Showell 2018 Cochrane showing no LBR difference with myo-inositol vs folic acid in PMOS (OR 2.42, 95% CI 0.75-7.83, only 84 women). For non-PMOS women, Lisi 2012 showed fewer MII oocytes with myo-inositol. ESHRE states there is 'no biological rationale' for myo-inositol in non-PMOS and low responder populations.",
+      "explanation": "This is a high-yield board topic because myo-inositol is heavily marketed directly to patients, yet no major guideline society recommends it. The PMOS recommendation is Conditional (not Strong) because of a theoretical biological rationale — inositol mediates insulin signaling and could theoretically reduce hyperandrogenism — but the clinical evidence is profoundly underpowered (84 women in the Cochrane). The wide confidence interval (0.75-7.83) means the point estimate of OR 2.42 is statistically meaningless. For non-PMOS women and low responders, the recommendation is Strong because there is neither biological rationale nor clinical evidence. ASRM has not specifically addressed myo-inositol in IVF. ESHRE's add-ons guideline (GL-012) also does not separately evaluate myo-inositol, making the COS 2025 the definitive source.",
+      "mechanism": "Myo-inositol is a precursor of phosphatidylinositol, which participates in the PI3K/Akt signaling cascade downstream of the insulin receptor. In PMOS, where insulin resistance drives hyperandrogenism, the theoretical rationale is that supplemental myo-inositol could restore insulin sensitivity and secondarily improve follicular steroidogenesis. However, this intracellular signaling rationale has not translated into measurable clinical benefit in IVF outcomes. The lack of effect likely reflects that systemic oral supplementation does not meaningfully alter intrafollicular inositol concentrations.",
+      "boardTrap": "The trap is confusing 'biological rationale exists' with 'clinical benefit demonstrated.' Myo-inositol has a plausible mechanism in PMOS through insulin signaling, but plausibility is not evidence. The board expects you to distinguish theoretical pathways from proven clinical outcomes.",
+      "edgeCases": "In the context of PMOS management outside of IVF (e.g., menstrual regularity, metabolic parameters), some evidence supports myo-inositol supplementation. The ESHRE 2025 negative recommendations are specific to IVF/ICSI outcomes (LBR, oocyte yield). Do not extrapolate the IVF-specific rejection to all clinical contexts.",
       "citations": [
         {
           "id": "ESHRE-GL-001",
@@ -2793,7 +2793,7 @@
       "growth-hormone",
       "adjunct-therapy",
       "poor-responders",
-      "PCOS"
+      "PMOS"
     ],
     "front": {
       "stem": "A 42-year-old poor responder is on her third IVF cycle. After two cycles yielding only 2-3 oocytes each, she asks about adding growth hormone (GH) co-treatment to improve her response. Her AMH is 0.3 ng/mL.",
@@ -2801,13 +2801,13 @@
       "distractors": [
         "ESHRE 2025 recommends growth hormone for poor responders because meta-analysis signals are strong enough to outweigh small trial size.",
         "ESHRE 2025 recommends growth hormone for normal responders with repeated implantation failure because its live-birth benefit is established.",
-        "ESHRE 2025 limits growth hormone use to PCOS because insulin resistance makes that group the most evidence-based target."
+        "ESHRE 2025 limits growth hormone use to PMOS because insulin resistance makes that group the most evidence-based target."
       ],
-      "correctChoice": "ESHRE 2025 does not recommend growth hormone for normal responders or PCOS and probably not for poor responders."
+      "correctChoice": "ESHRE 2025 does not recommend growth hormone for normal responders or PMOS and probably not for poor responders."
     },
     "back": {
-      "answer": "ESHRE 2025 issues three population-specific negative recommendations: (1) GH for normal responders is NOT recommended (Strong, very low quality); (2) GH for poor responders is probably NOT recommended (Conditional, very low quality); (3) GH for women with PCOS is NOT recommended (Strong, moderate quality). The largest RCT for normal responders (Mourad 2025, 288 women) showed 32% vs 33% LBR (NS). For poor responders, despite the Liu 2025 umbrella review showing OR 1.80 for LBR, studies were underpowered and definitions heterogeneous.",
-      "explanation": "The 2025 update replaced the single 2020 GH recommendation with three population-stratified recommendations, reflecting a more granular evidence assessment. For normal responders, the Mourad 2025 RCT (the largest to date, 288 women) definitively showed no benefit. For PCOS, the Gong 2020 RCT showed no benefit. The poor responder recommendation is notably Conditional rather than Strong — the GDG acknowledged the OR 1.80 signal from meta-analysis but judged that heterogeneous poor-responder definitions (Bologna, POSEIDON groups 3-4, clinic-specific criteria) and underpowered individual RCTs prevented a confident conclusion. This nuance is board-testable: GH has the weakest negative recommendation (Conditional) in the population where it is most commonly used (poor responders).",
+      "answer": "ESHRE 2025 issues three population-specific negative recommendations: (1) GH for normal responders is NOT recommended (Strong, very low quality); (2) GH for poor responders is probably NOT recommended (Conditional, very low quality); (3) GH for women with PMOS (formerly PCOS) is NOT recommended (Strong, moderate quality). The largest RCT for normal responders (Mourad 2025, 288 women) showed 32% vs 33% LBR (NS). For poor responders, despite the Liu 2025 umbrella review showing OR 1.80 for LBR, studies were underpowered and definitions heterogeneous.",
+      "explanation": "The 2025 update replaced the single 2020 GH recommendation with three population-stratified recommendations, reflecting a more granular evidence assessment. For normal responders, the Mourad 2025 RCT (the largest to date, 288 women) definitively showed no benefit. For PMOS, the Gong 2020 RCT showed no benefit. The poor responder recommendation is notably Conditional rather than Strong — the GDG acknowledged the OR 1.80 signal from meta-analysis but judged that heterogeneous poor-responder definitions (Bologna, POSEIDON groups 3-4, clinic-specific criteria) and underpowered individual RCTs prevented a confident conclusion. This nuance is board-testable: GH has the weakest negative recommendation (Conditional) in the population where it is most commonly used (poor responders).",
       "mechanism": "Growth hormone acts via GH receptors on granulosa cells and through local hepatic IGF-1 production. IGF-1 amplifies FSH signaling by enhancing FSH receptor expression and potentiating aromatase activity (CYP19A1). In theory, this synergistic effect should improve follicular recruitment and steroidogenesis in women with limited antral follicle reserve. The disconnect between biological plausibility and clinical outcomes may reflect that poor responders' fundamental problem is primordial follicle depletion, not inadequate FSH signal transduction.",
       "boardTrap": "The board may cite the OR 1.80 for GH in poor responders from meta-analysis and ask if GH should be offered. The correct answer is that ESHRE rates this as 'probably not recommended' despite the positive signal, because the evidence is underpowered and heterogeneous. Know the distinction between a promising signal and a validated recommendation.",
       "edgeCases": "Some POSEIDON group 4 patients (older age + low reserve) may represent a subgroup where GH has biological plausibility beyond the general poor responder population. However, no subgroup analysis has demonstrated benefit, and ESHRE does not carve out an exception. Individual clinician judgment may apply, but it cannot be cited as guideline-supported.",

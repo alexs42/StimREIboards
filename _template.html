@@ -881,7 +881,7 @@ const TOPICS = /*TOPICS_DATA*/[];
 const TUTORIALS = /*TUTORIALS_DATA*/[];
 const SEMINAL_CITATIONS = /*SEMINAL_DATA*/[];
 
-const APP_VERSION = 'v0.99.11-beta';
+const APP_VERSION = 'v0.99.12-beta';
 
 // ======================== KEYBOARD ACCESS ========================
 // Most controls in this app are <div>/<span>/<tr> elements with a click handler. Each one is made
@@ -912,7 +912,7 @@ const store={
 const DOMAINS=[
 {id:1,name:"Infertility Evaluation & Management",short:"Infertility",color:"#4493f8",icon:'<circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M8 8h4M10 6v4M7 13h6" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>'},
 {id:2,name:"ART: IVF, ICSI, PGT, Cryopreservation",short:"ART/IVF",color:"#a371f7",icon:'<path d="M8 3v8M12 3v8M6 11a4 4 0 008 0" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>'},
-{id:3,name:"Polycystic Ovary Syndrome",short:"PCOS",color:"#d4a574",icon:'<circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="8" cy="8" r="1" fill="currentColor"/><circle cx="12" cy="9" r="1" fill="currentColor"/><circle cx="9" cy="12" r="1" fill="currentColor"/>'},
+{id:3,name:"Polyendocrine Metabolic Ovarian Syndrome (formerly PCOS)",short:"PMOS",color:"#d4a574",icon:'<circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="8" cy="8" r="1" fill="currentColor"/><circle cx="12" cy="9" r="1" fill="currentColor"/><circle cx="9" cy="12" r="1" fill="currentColor"/>'},
 {id:4,name:"Endometriosis",short:"Endometriosis",color:"#f0883e",icon:'<circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="10" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="1.3"/>'},
 {id:5,name:"Diminished Ovarian Reserve & Aging",short:"DOR/Aging",color:"#3fb950",icon:'<path d="M10 3v14M6 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 17h10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>'},
 {id:6,name:"Male Factor Infertility",short:"Male Factor",color:"#388bfd",icon:'<circle cx="8" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M11 9l5-5M13 4h3v3" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>'},
@@ -1142,11 +1142,17 @@ const searchInput=$('search-input'),searchResults=$('search-results');let search
 searchInput.addEventListener('input',function(){clearTimeout(searchTO);const q=this.value.trim().toLowerCase();
   if(q.length<2){searchResults.classList.remove('open');return;}searchTO=setTimeout(()=>doSearch(q),150);});
 searchInput.addEventListener('blur',()=>setTimeout(()=>searchResults.classList.remove('open'),200));
+// Polycystic ovary syndrome was renamed in 2026. A search for the old name also finds the new one, and the reverse,
+// so text that uses either name (the app's own text, or the published title of a paper) is found by both.
+const NAME_ALIASES=[['pcos','pmos'],['polycystic ovary syndrome','polyendocrine metabolic ovarian syndrome']];
+function qHit(hay,q){if(hay.indexOf(q)>=0)return true;
+  for(const [a,b] of NAME_ALIASES){if(q.indexOf(a)>=0&&hay.indexOf(q.split(a).join(b))>=0)return true;
+    if(q.indexOf(b)>=0&&hay.indexOf(q.split(b).join(a))>=0)return true;}return false;}
 // Results are grouped by type and interleaved (cards first in each round), so a common word does not
 // fill the list with cards alone; an exact ID match (D07-010, KN-016, TS-D03-05 ...) is listed first.
 function doSearch(q){const groups={Card:[],Number:[],Definition:[],Topic:[],Tutorial:[]};const exact=[];
   const put=(r,hay)=>{const id=String(r.id||'').toLowerCase();
-    if(id===q)exact.push(r);else if(id.indexOf(q)>=0||hay.toLowerCase().includes(q))groups[r.type].push(r);};
+    if(id===q)exact.push(r);else if(id.indexOf(q)>=0||qHit(hay.toLowerCase(),q))groups[r.type].push(r);};
   CARDS.forEach(c=>put({type:'Card',id:c.id,domain:c.domain,title:c.front.question.slice(0,80),ctx:c.back.answer.slice(0,60)},
     (c.front.stem||'')+' '+c.front.question+' '+c.back.answer+' '+(c.back.explanation||'')));
   KEY_NUMBERS.forEach(k=>put({type:'Number',id:k.id,domain:k.domain,title:k.parameter,ctx:String(k.value)},k.parameter+' '+k.value+' '+(k.context||'')));
@@ -1559,7 +1565,7 @@ function renderReference(el){el.textContent='';const v=h('div','reference-view f
   const wrap=h('div','table-scroll');wrap.id='ref-table-wrap';v.appendChild(wrap);el.appendChild(v);filterRef();}
 
 function filterRef(){const q=($('ref-search')?.value||'').toLowerCase();
-  let items=KEY_NUMBERS;if(q)items=items.filter(k=>(k.id+' '+k.parameter+' '+k.value+' '+(k.context||'')+' '+(k.category||'')).toLowerCase().includes(q));
+  let items=KEY_NUMBERS;if(q)items=items.filter(k=>qHit((k.id+' '+k.parameter+' '+k.value+' '+(k.context||'')+' '+(k.category||'')).toLowerCase(),q));
   const groups={};items.forEach(k=>{const cat=k.category||'Other';if(!groups[cat])groups[cat]=[];groups[cat].push(k);});
   const wrap=$('ref-table-wrap');if(!wrap)return;wrap.textContent='';
   if(!items.length){wrap.appendChild(h('p','muted','No matching entries.'));return;}
@@ -1604,7 +1610,7 @@ function renderGlossary(el){el.textContent='';const v=h('div','glossary-view fad
   const list=h('div','');list.id='glossary-list';v.appendChild(list);el.appendChild(v);filterGlos();}
 
 function filterGlos(){const q=($('glos-search')?.value||'').toLowerCase();
-  const all=sortedDefinitions();const items=q?all.filter(d=>(d.term+' '+d.definition).toLowerCase().includes(q)):all;
+  const all=sortedDefinitions();const items=q?all.filter(d=>qHit((d.term+' '+d.definition).toLowerCase(),q)):all;
   const list=$('glossary-list');if(!list)return;list.textContent='';const used={};let lastLetter='';
   items.forEach(d=>{const letter=glossaryLetter(d.term);const item=h('div','glossary-item');
     if(letter!==lastLetter){item.dataset.letter=letter;lastLetter=letter;used[letter]=true;}
@@ -1650,7 +1656,7 @@ function buildCiteList(items){const list=$('citation-list');if(!list)return;list
 
 function filterCites(){const q=($('cite-search')?.value||'').toLowerCase();
   var pool=CITATIONS;if(S.domain)pool=pool.filter(c=>c.domains&&c.domains.includes(S.domain));
-  const items=q?pool.filter(c=>(c.id+' '+c.title+' '+(c.category||'')+' '+c.year).toLowerCase().includes(q)):pool;
+  const items=q?pool.filter(c=>qHit((c.id+' '+c.title+' '+(c.category||'')+' '+c.year).toLowerCase(),q)):pool;
   buildCiteList(items);}
 
 // A PubMed ID is all digits. Placeholders such as "N/A" must never become a pubmed.ncbi.nlm.nih.gov link.
@@ -1796,9 +1802,7 @@ function renderSeminalIndex(el,domain){
     var q=search.value.toLowerCase();
     if(!q){renderRows(items);return;}
     renderRows(items.filter(function(s){
-      return (s.short||'').toLowerCase().indexOf(q)!==-1||
-             (s.title||'').toLowerCase().indexOf(q)!==-1||
-             (s.keyFinding||'').toLowerCase().indexOf(q)!==-1||
+      return qHit(((s.short||'')+' '+(s.title||'')+' '+(s.keyFinding||'')).toLowerCase(),q)||
              String(s.pmid||'').indexOf(q)!==-1;
     }));
   });

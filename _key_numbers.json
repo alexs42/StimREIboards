@@ -753,7 +753,7 @@
     "domain": 3,
     "category": "diagnostic_threshold",
     "tags": [
-      "PCOS",
+      "PMOS",
       "PCOM",
       "ultrasound"
     ]
@@ -762,12 +762,12 @@
     "id": "KN-055",
     "parameter": "PCOM: ovarian volume threshold",
     "value": ">=10 mL",
-    "context": "In either ovary for PCOS diagnosis",
+    "context": "In either ovary for PMOS (formerly PCOS) diagnosis",
     "source": "ASRM-PCD-020",
     "domain": 3,
     "category": "diagnostic_threshold",
     "tags": [
-      "PCOS",
+      "PMOS",
       "PCOM",
       "ovarian volume"
     ]
@@ -781,77 +781,77 @@
     "domain": 3,
     "category": "diagnostic_threshold",
     "tags": [
-      "PCOS",
+      "PMOS",
       "PCOM",
       "historical"
     ]
   },
   {
     "id": "KN-057",
-    "parameter": "PCOS prevalence (NIH criteria)",
+    "parameter": "PMOS prevalence (NIH criteria)",
     "value": "6-10%",
     "context": "Using more restrictive NIH 1990 criteria",
     "source": "ASRM-PCD-073",
     "domain": 3,
     "category": "prevalence",
     "tags": [
-      "PCOS",
+      "PMOS",
       "prevalence",
       "NIH"
     ]
   },
   {
     "id": "KN-058",
-    "parameter": "PCOS prevalence (Rotterdam criteria)",
+    "parameter": "PMOS prevalence (Rotterdam criteria)",
     "value": "Up to 15%",
     "context": "Using broader Rotterdam 2003 criteria",
     "source": "ASRM-PCD-073",
     "domain": 3,
     "category": "prevalence",
     "tags": [
-      "PCOS",
+      "PMOS",
       "prevalence",
       "Rotterdam"
     ]
   },
   {
     "id": "KN-059",
-    "parameter": "T2DM by 4th decade in PCOS",
+    "parameter": "T2DM by 4th decade in PMOS",
     "value": "~40%",
-    "context": "Type 2 diabetes prevalence in PCOS women by age 40",
+    "context": "Type 2 diabetes prevalence in PMOS (formerly PCOS) women by age 40",
     "source": "ASRM-PCD-073",
     "domain": 3,
     "category": "complication_rate",
     "tags": [
-      "PCOS",
+      "PMOS",
       "diabetes",
       "metabolic"
     ]
   },
   {
     "id": "KN-060",
-    "parameter": "GDM in PCOS pregnancy",
+    "parameter": "GDM in PMOS pregnancy",
     "value": "40-50%",
-    "context": "Very high gestational diabetes rate in PCOS pregnancies",
+    "context": "Very high gestational diabetes rate in PMOS (formerly PCOS) pregnancies",
     "source": "ASRM-PCD-073",
     "domain": 3,
     "category": "complication_rate",
     "tags": [
-      "PCOS",
+      "PMOS",
       "GDM",
       "pregnancy"
     ]
   },
   {
     "id": "KN-061",
-    "parameter": "Endometrial cancer risk increase in PCOS",
+    "parameter": "Endometrial cancer risk increase in PMOS",
     "value": "2.7-fold",
     "context": "Usually well-differentiated with good prognosis",
     "source": "ASRM-PCD-073",
     "domain": 3,
     "category": "risk_factor",
     "tags": [
-      "PCOS",
+      "PMOS",
       "endometrial cancer",
       "risk"
     ]
@@ -860,13 +860,13 @@
     "id": "KN-062",
     "parameter": "Metformin max adult dose",
     "value": "2.5 g/day",
-    "context": "Maximum metformin dose for adult PCOS patients",
+    "context": "Maximum metformin dose for adult PMOS (formerly PCOS) patients",
     "source": "ASRM-PCD-020",
     "domain": 3,
     "category": "dosing",
     "tags": [
       "metformin",
-      "PCOS",
+      "PMOS",
       "dosing"
     ]
   },
@@ -874,27 +874,27 @@
     "id": "KN-063",
     "parameter": "Metformin max adolescent dose",
     "value": "2.0 g/day",
-    "context": "Maximum metformin dose for adolescent PCOS patients",
+    "context": "Maximum metformin dose for adolescent PMOS (formerly PCOS) patients",
     "source": "ASRM-PCD-020",
     "domain": 3,
     "category": "dosing",
     "tags": [
       "metformin",
-      "PCOS",
+      "PMOS",
       "adolescent"
     ]
   },
   {
     "id": "KN-064",
-    "parameter": "OCP estrogen dose range for PCOS",
+    "parameter": "OCP estrogen dose range for PMOS",
     "value": "20-30 mcg EE",
-    "context": "Ethinyl estradiol dose in OCPs for PCOS management",
+    "context": "Ethinyl estradiol dose in OCPs for PMOS (formerly PCOS) management",
     "source": "ASRM-PCD-020",
     "domain": 3,
     "category": "dosing",
     "tags": [
       "OCP",
-      "PCOS",
+      "PMOS",
       "estrogen"
     ]
   },
@@ -908,27 +908,27 @@
     "category": "dosing",
     "tags": [
       "cyproterone",
-      "PCOS",
+      "PMOS",
       "antiandrogen"
     ]
   },
   {
     "id": "KN-066",
-    "parameter": "Exercise recommendation (PCOS)",
+    "parameter": "Exercise recommendation (PMOS)",
     "value": "150-300 min/week moderate",
-    "context": "Physical activity recommendation for PCOS management",
+    "context": "Physical activity recommendation for PMOS (formerly PCOS) management",
     "source": "ASRM-PCD-020",
     "domain": 3,
     "category": "diagnostic_threshold",
     "tags": [
       "exercise",
-      "PCOS",
+      "PMOS",
       "lifestyle"
     ]
   },
   {
     "id": "KN-067",
-    "parameter": "OGTT screening frequency in PCOS",
+    "parameter": "OGTT screening frequency in PMOS",
     "value": "Every 1-3 years",
     "context": "Oral glucose tolerance test screening interval",
     "source": "ASRM-PCD-020",
@@ -936,15 +936,15 @@
     "category": "screening_interval",
     "tags": [
       "OGTT",
-      "PCOS",
+      "PMOS",
       "diabetes screening"
     ]
   },
   {
     "id": "KN-068",
-    "parameter": "Asian BMI threshold for OGTT in PCOS (superseded)",
-    "value": ">25 kg/m2 (historical; now universal OGTT for all PCOS)",
-    "context": "Older BMI-stratified threshold from Amsterdam consensus. The 2023 guideline recommends 75g OGTT for ALL adults and adolescents with PCOS at diagnosis regardless of BMI",
+    "parameter": "Asian BMI threshold for OGTT in PMOS (superseded)",
+    "value": ">25 kg/m2 (historical; now universal OGTT for all PMOS [formerly PCOS])",
+    "context": "Older BMI-stratified threshold from Amsterdam consensus. The 2023 guideline recommends 75g OGTT for ALL adults and adolescents with PMOS at diagnosis regardless of BMI",
     "source": "ASRM-PCD-020",
     "domain": 3,
     "category": "diagnostic_threshold",
@@ -956,9 +956,9 @@
   },
   {
     "id": "KN-069",
-    "parameter": "Non-Asian BMI threshold for OGTT in PCOS (superseded)",
-    "value": ">30 kg/m2 (historical; now universal OGTT for all PCOS)",
-    "context": "Older BMI-stratified threshold from Amsterdam consensus. The 2023 guideline recommends 75g OGTT for ALL adults and adolescents with PCOS at diagnosis regardless of BMI",
+    "parameter": "Non-Asian BMI threshold for OGTT in PMOS (superseded)",
+    "value": ">30 kg/m2 (historical; now universal OGTT for all PMOS [formerly PCOS])",
+    "context": "Older BMI-stratified threshold from Amsterdam consensus. The 2023 guideline recommends 75g OGTT for ALL adults and adolescents with PMOS at diagnosis regardless of BMI",
     "source": "ASRM-PCD-020",
     "domain": 3,
     "category": "diagnostic_threshold",
@@ -970,21 +970,21 @@
   },
   {
     "id": "KN-070",
-    "parameter": "Spontaneous ovulation rate in PCOS cycles",
+    "parameter": "Spontaneous ovulation rate in PMOS cycles",
     "value": "Up to 32%",
-    "context": "Spontaneous ovulation occurs in some PCOS cycles",
+    "context": "Spontaneous ovulation occurs in some PMOS (formerly PCOS) cycles",
     "source": "ASRM-PCD-073",
     "domain": 3,
     "category": "prevalence",
     "tags": [
-      "PCOS",
+      "PMOS",
       "ovulation",
       "spontaneous"
     ]
   },
   {
     "id": "KN-071",
-    "parameter": "PCOS first-line fertility treatment",
+    "parameter": "PMOS first-line fertility treatment",
     "value": "Letrozole",
     "context": "Preferred over clomiphene as first-line ovulation induction",
     "source": "ASRM-PCD-020",
@@ -992,20 +992,20 @@
     "category": "treatment_outcome",
     "tags": [
       "letrozole",
-      "PCOS",
+      "PMOS",
       "ovulation induction"
     ]
   },
   {
     "id": "KN-072",
-    "parameter": "CVD risk in PCOS vs. general population",
+    "parameter": "CVD risk in PMOS vs. general population",
     "value": "3x higher",
     "context": "Cardiovascular disease risk compared to general population",
     "source": "ASRM-PCD-073",
     "domain": 3,
     "category": "risk_factor",
     "tags": [
-      "PCOS",
+      "PMOS",
       "cardiovascular",
       "risk"
     ]
@@ -3542,15 +3542,15 @@
   },
   {
     "id": "KN-254",
-    "parameter": "Post-bariatric PCOS prevalence",
+    "parameter": "Post-bariatric PMOS prevalence",
     "value": "46% pre to 7% post",
-    "context": "Dramatic reduction in PCOS prevalence after bariatric surgery",
+    "context": "Dramatic reduction in PMOS (formerly PCOS) prevalence after bariatric surgery",
     "source": "ASRM-PCD-032",
     "domain": 13,
     "category": "treatment_outcome",
     "tags": [
       "bariatric",
-      "PCOS",
+      "PMOS",
       "prevalence"
     ]
   },
